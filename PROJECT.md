@@ -279,6 +279,27 @@ Add sensible indexes (e.g. on questions by subject, topic and difficulty; attemp
     - the Auth rate limits;
     - sign-ups switched off there when they must really stop.
 
+**As built (Phase 9, deploy), in progress:** the code side is ready; the account steps are in `docs/launch-checklist.md`.
+- **Decisions (13 Dec 2026):**
+  - launch on the free `.vercel.app` address first and add a domain later;
+  - backups: Supabase Pro plus a free nightly copy;
+  - code goes to Vercel through a private GitHub repository.
+- **Hosting:** `vercel.json` pins the server to Mumbai (`bom1`). Email links use `NEXT_PUBLIC_SITE_URL` if it is set; otherwise they use Vercel's production address, which becomes your domain once one is added.
+- **Overdue tests:** a `pg_cron` job (`expire-overdue-attempts`, migration `…11_expire_job.sql`) runs `expire_overdue_attempts()` every minute for everyone.
+- **Error tracking:** Sentry (`@sentry/nextjs`), in `src/instrumentation.ts`, `src/instrumentation-client.ts` and the error pages.
+  - It is off until `NEXT_PUBLIC_SENTRY_DSN` is set.
+  - Browser reports go through our own site (tunnel), so the CSP stays "this site only".
+  - Reports carry no user details, cookies, headers, form contents or query strings, and there is no performance tracing.
+  - Source maps upload only when `SENTRY_AUTH_TOKEN`, `SENTRY_ORG` and `SENTRY_PROJECT` are set.
+  - Cost: Lighthouse performance went from 100 to 99.
+- **Backups:**
+  - `.github/workflows/backup.yml` dumps roles, schema and data every night at 02:00 Pakistan time with the Supabase CLI.
+  - It fails if the dump lacks `auth.users` or the main tables.
+  - Each copy is kept 30 days as a GitHub artifact.
+  - It needs the `SUPABASE_DB_URL` secret.
+  - Restore steps are in `docs/backup-and-restore.md`.
+- **Emails:** Supabase's built-in sender only reaches members of the Supabase team. Until there is a domain, send through a dedicated Gmail account with an app password; after that, use Resend.
+
 ## 6. The test engine
 
 **Starting a test**

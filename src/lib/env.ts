@@ -45,12 +45,26 @@ export function parseServerEnv(source: Record<string, string | undefined>): Serv
   return result.data;
 }
 
+/**
+ * The site's public address, for email links. On Vercel, if NEXT_PUBLIC_SITE_URL
+ * is not set, use the project's production address (the free .vercel.app one,
+ * or your own domain once it is added there).
+ */
+export function siteUrlFrom(source: Record<string, string | undefined>): string | undefined {
+  if (source.NEXT_PUBLIC_SITE_URL) return source.NEXT_PUBLIC_SITE_URL;
+  const vercel = source.NEXT_PUBLIC_VERCEL_PROJECT_PRODUCTION_URL;
+  return vercel ? `https://${vercel}` : undefined;
+}
+
 /** Public env. NEXT_PUBLIC_* must be referenced literally so Next.js can inline them. */
 export function getPublicEnv(): PublicEnv {
   return parsePublicEnv({
     NEXT_PUBLIC_SUPABASE_URL: process.env.NEXT_PUBLIC_SUPABASE_URL,
     NEXT_PUBLIC_SUPABASE_ANON_KEY: process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY,
-    NEXT_PUBLIC_SITE_URL: process.env.NEXT_PUBLIC_SITE_URL,
+    NEXT_PUBLIC_SITE_URL: siteUrlFrom({
+      NEXT_PUBLIC_SITE_URL: process.env.NEXT_PUBLIC_SITE_URL,
+      NEXT_PUBLIC_VERCEL_PROJECT_PRODUCTION_URL: process.env.NEXT_PUBLIC_VERCEL_PROJECT_PRODUCTION_URL,
+    }),
   });
 }
 

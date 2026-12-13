@@ -16,6 +16,7 @@
     "import:questions": "node --env-file-if-exists=.env.local scripts/import-questions.ts"
   },
   "dependencies": {
+    "@sentry/nextjs": "^11.27.0",
     "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.120.0",
     "katex": "^0.19.1",

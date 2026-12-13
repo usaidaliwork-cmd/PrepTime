@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { parsePublicEnv, parseServerEnv } from "./env";
+import { parsePublicEnv, parseServerEnv, siteUrlFrom } from "./env";
 
 const validPublic = {
   NEXT_PUBLIC_SUPABASE_URL: "https://abcdefgh.supabase.co",
@@ -41,5 +41,13 @@ describe("parseServerEnv", () => {
     } catch (e) {
       expect(String(e)).not.toContain("short-secret");
     }
+  });
+});
+
+describe("site address", () => {
+  it("uses NEXT_PUBLIC_SITE_URL when set, else the Vercel production address", () => {
+    expect(siteUrlFrom({ NEXT_PUBLIC_SITE_URL: "https://example.pk", NEXT_PUBLIC_VERCEL_PROJECT_PRODUCTION_URL: "x.vercel.app" })).toBe("https://example.pk");
+    expect(siteUrlFrom({ NEXT_PUBLIC_VERCEL_PROJECT_PRODUCTION_URL: "net-prep.vercel.app" })).toBe("https://net-prep.vercel.app");
+    expect(siteUrlFrom({})).toBeUndefined();
   });
 });

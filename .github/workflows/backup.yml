@@ -1,0 +1,60 @@
+# Nightly database backup (free). Runs at 02:00 Pakistan time, and on demand
+# from GitHub -> Actions -> "Nightly database backup" -> "Run workflow".
+#
+# Needs one repository secret (GitHub -> Settings -> Secrets and variables -> Actions):
+#   SUPABASE_DB_URL = the "Session pooler" connection string from
+#                     Supabase -> Connect, with your database password filled in.
+#
+# Each run keeps one backup for 30 days, downloadable from the run's page.
+# The files contain student data (emails, hashed passwords, answers): keep the
+# repository private. How to restore: docs/backup-and-restore.md
+name: Nightly database backup
+
+on:
+  schedule:
+    - cron: "0 21 * * *" # 21:00 UTC = 02:00 in Pakistan
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: supabase/setup-cli@v1
+        with:
+          version: latest
+
+      - name: Dump roles, schema and data
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          set -euo pipefail
+          if [ -z "${SUPABASE_DB_URL}" ]; then echo "Add the SUPABASE_DB_URL secret first." >&2; exit 1; fi
+          mkdir backup
+          supabase db dump --db-url "$SUPABASE_DB_URL" -f backup/roles.sql --role-only
+          supabase db dump --db-url "$SUPABASE_DB_URL" -f backup/schema.sql
+          supabase db dump --db-url "$SUPABASE_DB_URL" -f backup/data.sql --use-copy --data-only
+
+      - name: Check the backup is complete
+        run: |
+          set -euo pipefail
+          # fail loudly (GitHub emails you) if accounts or our main tables are missing
+          for t in auth.users public.profiles public.questions public.question_keys public.attempts public.responses; do
+            schema="${t%%.*}"; table="${t#*.}"
+            if ! grep -Eq "^COPY \"?${schema}\"?\.\"?${table}\"? " backup/data.sql; then
+              echo "Backup is missing table ${t}" >&2; exit 1
+            fi
+          done
+          grep -q "CREATE TABLE" backup/schema.sql
+          ls -la backup
+          gzip -9 backup/*.sql
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: supabase-backup-${{ github.run_id }}
+          path: backup/
+          retention-days: 30
+          if-no-files-found: error
