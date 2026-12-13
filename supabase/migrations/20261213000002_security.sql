@@ -48,6 +48,13 @@ alter table public.settings          enable row level security;
 alter table public.admin_audit_log   enable row level security;
 
 -- ---------- Table privileges (defence in depth, on top of RLS) -------
+-- We do not rely on Supabase's "grant API access to new tables automatically";
+-- every grant is explicit here.
+-- The server's service role (never sent to browsers) needs full access.
+grant usage on schema public to anon, authenticated, service_role;
+grant all on all tables in schema public to service_role;
+grant all on all sequences in schema public to service_role;
+
 -- Logged-out visitors (anon) get no access except public catalogue data.
 revoke all on all tables in schema public from anon;
 grant select on public.exams, public.subjects, public.exam_subjects, public.topics,

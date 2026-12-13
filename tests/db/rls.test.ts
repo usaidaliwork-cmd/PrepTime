@@ -211,6 +211,25 @@ describe("roles", () => {
     });
   });
 
+  it("an admin can write an audit entry in their own name", async () => {
+    const affected = await asUser(db, admin, async (tx) =>
+      (await tx.query("insert into public.admin_audit_log (admin_id, action, target) values ($1, 'test', 'x')", [admin]))
+        .affectedRows,
+    );
+    expect(affected).toBe(1);
+  });
+
+  it("the server's service role can read and write every table", async () => {
+    await db.transaction(async (tx) => {
+      await tx.exec("set local role service_role");
+      expect((await tx.query("select 1 from public.question_keys")).rows).toHaveLength(2);
+      expect((await tx.query("select 1 from public.attempts")).rows).toHaveLength(1);
+      await tx.query("update public.responses set time_spent_seconds = 5 where attempt_id = $1", [attemptA]);
+      await tx.query("insert into public.admin_audit_log (admin_id, action, target) values ($1, 'svc', 'x')", [admin]);
+      await tx.rollback();
+    });
+  });
+
   it("admins can only write audit entries in their own name", async () => {
     await expect(
       asUser(db, admin, (tx) =>

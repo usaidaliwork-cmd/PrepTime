@@ -29,11 +29,8 @@ const SUPABASE_IMITATION = `
     select nullif(current_setting('request.jwt.claims', true)::jsonb ->> 'sub', '')::uuid
   $$;
 
-  -- What Supabase grants by default in the public schema; our migrations narrow it.
-  grant usage on schema public to anon, authenticated, service_role;
-  alter default privileges in schema public grant all on tables to anon, authenticated, service_role;
-  alter default privileges in schema public grant all on functions to anon, authenticated, service_role;
-  alter default privileges in schema public grant all on sequences to anon, authenticated, service_role;
+  -- Strictest Supabase setting ("grant API access to new tables automatically" OFF):
+  -- no default table grants, so our migrations must grant everything explicitly.
 `;
 
 export type Db = PGlite;
