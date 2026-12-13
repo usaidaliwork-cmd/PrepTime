@@ -1,7 +1,15 @@
 import { SubmitButton } from "@/components/ui/SubmitButton";
 import { googleSignInAction } from "../actions";
 
+/**
+ * Google sign-in is shown only when NEXT_PUBLIC_GOOGLE_AUTH_ENABLED=true in
+ * .env.local, so students never see a button that leads to an error page
+ * before Google is set up in Supabase.
+ */
+export const googleAuthEnabled = process.env.NEXT_PUBLIC_GOOGLE_AUTH_ENABLED === "true";
+
 export function GoogleButton({ next }: { next?: string }) {
+  if (!googleAuthEnabled) return null;
   return (
     <form action={googleSignInAction}>
       <input type="hidden" name="next" value={next ?? ""} />
@@ -19,6 +27,7 @@ export function GoogleButton({ next }: { next?: string }) {
 }
 
 export function OrDivider() {
+  if (!googleAuthEnabled) return null;
   return (
     <div className="my-5 flex items-center gap-3 text-xs text-subtle uppercase">
       <span className="h-px flex-1 bg-line" />
