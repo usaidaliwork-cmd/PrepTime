@@ -34,7 +34,7 @@ Do not add other large libraries without asking me first.
 **Setup decisions (Phase 1):**
 - Next.js 16 (App Router, `cacheComponents` on), React 19, Tailwind CSS 4. Tailwind 4 has no `tailwind.config.js`: the single theme config is the `@theme` block in `src/app/globals.css`.
 - Source code lives under `src/` (`src/app`, `src/components`, `src/features/*`, `src/lib`).
-- Supabase via `@supabase/supabase-js` + `@supabase/ssr`; the Supabase CLI is a dev dependency (for migrations).
+- Supabase via `@supabase/supabase-js` + `@supabase/ssr`; the Supabase CLI is a dev dependency (for migrations). `@electric-sql/pglite` (dev only) runs the migrations in memory for database tests.
 - Environment variables are validated with Zod in `src/lib/env.ts`.
 
 ## 3. The question bank (already exists)
@@ -94,6 +94,18 @@ Create these tables with SQL migrations (in `supabase/migrations/`). Adjust name
 - `admin_audit_log`: admin_id, action, target, details, created_at
 
 Add sensible indexes (e.g. on questions by subject, topic and difficulty; attempts by user; responses by attempt).
+
+**As built (Phase 2)**, see `supabase/migrations/`:
+- **Question versions:** each `questions` row is one immutable version. `external_id` is unique per version (`unique (external_id, version)`), and only one row per `external_id` has `is_current = true`. Editing inserts version + 1, so old attempts keep showing exactly what the student saw. `question_keys` belongs to a specific version.
+- Options are stored as a 4-item array; `question_keys.correct_option` and `responses.selected_option` are indexes 0–3 into that array (not the shuffled display order). `attempt_questions.option_order` holds the display order.
+- `exam_subjects` links subjects to exams (a subject can belong to several exams).
+- `topics.default_weight` holds the topic's share of a full mock (from the weightage files); a template section with `topic_distribution: null` uses these.
+- `test_templates` also has `slug` and `code` (the short code on the exam screen, e.g. MOCK-01).
+- `attempts.template_snapshot` copies the template at start time, so later template edits never change old attempts.
+- `settings.is_public` marks settings everyone may read (feature flags); others are admin-only.
+- `user_topic_stats` uses `subtopic = ''` for the whole-topic row.
+- **Writes:** students cannot write attempts, attempt questions or responses directly; the server (Phase 5) does it after checking ownership, time and input. Students may only update their own `full_name` and `avatar_path`; a trigger blocks role changes. New users always start as `student` (never from sign-up metadata). Admins are promoted by SQL or the service role.
+- **Tests:** `npm test` runs the migrations in an in-memory Postgres (PGlite) and checks every rule; `npm run test:security` runs the student A/B checks against the real Supabase project.
 
 ## 5. Security requirements (non-negotiable)
 
