@@ -1,7 +1,9 @@
 import type { Metadata, Viewport } from "next";
+import { Suspense } from "react";
 import { Geist, Geist_Mono } from "next/font/google";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
+import { Notice } from "@/components/ui/Notice";
 import { siteConfig } from "@/lib/site";
 import "./globals.css";
 
@@ -24,6 +26,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col">
         <SiteHeader />
+        <Suspense>
+          <Notice />
+        </Suspense>
         <main className="flex-1">{children}</main>
         <SiteFooter />
       </body>

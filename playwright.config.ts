@@ -1,4 +1,8 @@
 import { defineConfig, devices } from "@playwright/test";
+import { existsSync } from "node:fs";
+
+// Tests that talk to Supabase read the same keys as the app.
+if (existsSync(".env.local")) process.loadEnvFile(".env.local");
 
 const PORT = 3100;
 
@@ -18,6 +22,7 @@ export default defineConfig({
   webServer: {
     command: `npm run build && npm run start -- --port ${PORT}`,
     url: `http://localhost:${PORT}`,
+    env: { NEXT_PUBLIC_SITE_URL: `http://localhost:${PORT}` },
     reuseExistingServer: !process.env.CI,
     timeout: 300_000,
   },
