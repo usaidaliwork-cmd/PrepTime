@@ -41,6 +41,9 @@ async function HeaderNav() {
       <ButtonLink href="/dashboard" variant="ghost">
         Dashboard
       </ButtonLink>
+      <ButtonLink href="/tests" variant="ghost">
+        Tests
+      </ButtonLink>
       <ButtonLink href="/settings" variant="ghost" className="hidden sm:inline-flex">
         Settings
       </ButtonLink>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
+import { ButtonLink } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { requireUser } from "@/features/auth/session";
 
@@ -15,7 +16,10 @@ export default function DashboardPage() {
         <div className="mt-6 grid gap-4 sm:grid-cols-2">
           <Card>
             <h2 className="font-semibold">Start a test</h2>
-            <p className="mt-1 text-sm text-muted">Full mocks and topic practice arrive in the next phase.</p>
+            <p className="mt-1 text-sm text-muted">Full mocks, subject tests and topic practice, timed like the real test.</p>
+            <ButtonLink href="/tests" className="mt-4">
+              Choose a test
+            </ButtonLink>
           </Card>
           <Card>
             <h2 className="font-semibold">Your progress</h2>

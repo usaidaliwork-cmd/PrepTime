@@ -121,6 +121,48 @@ Add sensible indexes (e.g. on questions by subject, topic and difficulty; attemp
 - Code that reads cookies runs inside `<Suspense>` and calls `connection()` first (required by `cacheComponents`).
 - **Making an admin:** `update profiles set role = 'admin' where id = (select id from auth.users where email = '…');` in the Supabase SQL editor.
 
+**As built (Phase 5, test engine):** see `supabase/migrations/20261213000005_test_engine.sql` and `src/features/tests/`.
+- **All fairness rules run in the database.** Students can call only five functions: `start_attempt(template)`, `start_practice(subject, topics, count, difficulty)`, `get_attempt(id)`, `save_responses(id, items)` and `submit_attempt(id)`. Each one checks the login, the verified email and ownership itself. Everything else (`_pick_section_questions`, `_grade_attempt`, …) cannot be called from outside.
+- **Access** goes through one function, `can_access_template(user, template)`: published and free today; later it also accepts a valid entitlement (payments).
+- **Question selection** (per section):
+  1. Each topic gets a share of the questions from its weight (largest-remainder rounding). The weight comes from `topic_distribution` if set, otherwise from `topics.default_weight`. For a chosen topic list, every topic gets an equal share.
+  2. Within each topic, questions are spread over easy/medium/hard by the difficulty mix, so small topics still get a hard question now and then.
+  3. A topic short of a difficulty is topped up from its other difficulties, then from any allowed topic.
+  4. Questions seen in the last `recent_question_window_days` (30) are picked last.
+  5. The question order and each question's option order are shuffled and stored.
+
+  On the real bank, a full mock's Mathematics section came out easy 42 / medium 51 / hard 7.
+- **Resume:** starting a test you already have open resumes it. At most 10 open tests per student.
+- **Topic practice:** 5–50 questions, at 54 seconds per question (the real test's pace), with difficulty mixed/easy/medium/hard. It is stored with no template (`template_id` null, code `PRACTICE`).
+- **Answers** are sent as the option's place on screen (0–3) and mapped back to the real option in the database, so the page never learns which original option is which. `get_attempt` never includes answers or solutions.
+- **Time:** `ends_at` is set by the database. Saves later than `ends_at` plus `answer_save_grace_seconds` (10) are refused. Overdue attempts are graded as `expired` whenever the student next loads a page. `expire_overdue_attempts()` (service role only) can also be run on a schedule; we'll set that up in Phase 9.
+- **Grading** happens once, in `_grade_attempt`. It uses the snapshot's marking scheme (negative marking supported) and stores `result_summary`, which has:
+  - totals;
+  - a breakdown per section and per topic → subtopic, with time;
+  - the five slowest questions;
+  - wrong answers given in under 15 seconds.
+
+  It also updates `user_topic_stats` (only answered questions count as attempted; the last 100 history entries are kept).
+- **Saving from the browser:** `POST /api/attempts/[id]/responses` and `POST /api/attempts/[id]/submit`. These are route handlers rather than server actions, so a save can finish while the tab is closing. They accept only same-origin JSON requests (CSRF protection).
+- **Autosave queue** (`engine/saveQueue.ts`):
+  - keeps the latest change per question;
+  - sends in batches;
+  - keeps unsent changes in `localStorage` (`exam-answers:<attempt id>`);
+  - retries with growing pauses, up to 30 seconds.
+- **Exam screen** (`components/ExamScreen.tsx`) matches the CBNET layout, plus:
+  - section tabs (with answered counts);
+  - a "Mark for review" checkbox;
+  - a "Clear answer" link;
+  - a save indicator.
+
+  The timer is corrected for a wrong device clock. KaTeX is loaded only when a question contains `$…$`. The profile photograph shows "Your Image here" until photo upload exists.
+- **Pages:**
+  - `/tests`: the list, resume, and the topic practice form;
+  - `/tests/[slug]`: instructions, with Start or Resume;
+  - `/tests/attempt/[id]`: the exam screen;
+  - `/results/[id]`: a short score summary for now (the full results are Phase 6).
+- **Size:** a full mock's 200 questions are about 13 KB to download (compressed), all in one request.
+
 ## 5. Security requirements (non-negotiable)
 
 1. **Row Level Security ON for every table**, with explicit policies:

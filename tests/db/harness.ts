@@ -23,6 +23,7 @@ const SUPABASE_IMITATION = `
   create table auth.users (
     id uuid primary key default gen_random_uuid(),
     email text unique,
+    email_confirmed_at timestamptz default now(),
     raw_user_meta_data jsonb not null default '{}'
   );
   create function auth.uid() returns uuid language sql stable as $$
@@ -51,11 +52,19 @@ export async function createTestDb(): Promise<Db> {
   return db;
 }
 
-/** Create an auth user (the sign-up trigger creates the profile). Returns the id. */
-export async function createUser(db: Db, email: string, meta: object = {}): Promise<string> {
+/**
+ * Create an auth user (the sign-up trigger creates the profile). Returns the id.
+ * Users have a confirmed email unless `verified: false` is passed.
+ */
+export async function createUser(
+  db: Db,
+  email: string,
+  meta: object = {},
+  { verified = true }: { verified?: boolean } = {},
+): Promise<string> {
   const res = await db.query<{ id: string }>(
-    "insert into auth.users (email, raw_user_meta_data) values ($1, $2) returning id",
-    [email, JSON.stringify(meta)],
+    "insert into auth.users (email, raw_user_meta_data, email_confirmed_at) values ($1, $2, case when $3 then now() end) returning id",
+    [email, JSON.stringify(meta), verified],
   );
   return res.rows[0].id;
 }
