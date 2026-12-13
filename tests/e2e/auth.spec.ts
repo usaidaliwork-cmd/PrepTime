@@ -44,7 +44,15 @@ test.describe("auth pages", () => {
 test.describe("account lifecycle", () => {
   test.skip(!configured, "needs .env.local");
 
+  // cleanup in afterEach also runs when the test is cut off by its time limit
+  let userId = "";
+  test.afterEach(async () => {
+    if (userId) await admin().auth.admin.deleteUser(userId).catch(() => {});
+    userId = "";
+  });
+
   test("log in, change name, log out, log in again, delete account", async ({ page }) => {
+    test.slow(); // many logins over the network
     const email = `e2e-${randomUUID().slice(0, 8)}@example.com`;
     const password = `Pw${randomBytes(9).toString("base64url")}1`;
     const { data, error } = await admin().auth.admin.createUser({
@@ -54,7 +62,7 @@ test.describe("account lifecycle", () => {
       user_metadata: { full_name: "Test Student" },
     });
     if (error) throw error;
-    const userId = data.user.id;
+    userId = data.user.id;
 
     try {
       // Log in, landing on the page we originally asked for

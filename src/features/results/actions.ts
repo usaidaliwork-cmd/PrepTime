@@ -1,0 +1,33 @@
+"use server";
+
+import { redirect } from "next/navigation";
+import { z } from "zod";
+import { requireUser } from "@/features/auth/session";
+import { engineErrorMessage } from "@/features/tests/errors";
+import { createSupabaseServerClient } from "@/lib/supabase/server";
+
+const focusSchema = z.object({
+  topicId: z.uuid(),
+  subtopic: z.string().max(200).default(""),
+});
+
+export type FocusState = { message?: string };
+
+/** "Practice this topic": 15 questions, favouring ones not seen or got wrong before. */
+export async function startFocusPracticeAction(_prev: FocusState, formData: FormData): Promise<FocusState> {
+  await requireUser("/progress");
+  const parsed = focusSchema.safeParse({
+    topicId: formData.get("topicId"),
+    subtopic: formData.get("subtopic") ?? "",
+  });
+  if (!parsed.success) return { message: "This topic is not available." };
+
+  const supabase = await createSupabaseServerClient();
+  const { data, error } = await supabase.rpc("start_focus_practice", {
+    p_topic_id: parsed.data.topicId,
+    p_subtopic: parsed.data.subtopic || null,
+    p_count: 15,
+  });
+  if (error || typeof data !== "string") return { message: engineErrorMessage(error?.message) };
+  redirect(`/tests/attempt/${data}`);
+}

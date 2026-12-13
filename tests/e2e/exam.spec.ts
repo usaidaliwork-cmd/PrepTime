@@ -62,7 +62,9 @@ test.describe("taking a test", () => {
 
     await expect(page.getByTestId("question-number")).toHaveText("Question No : 1 of 5");
     await expect(page.getByTestId("section-name")).toHaveText("Mathematics");
-    await expect(page.locator(".katex").first()).toBeVisible(); // maths rendered
+    // maths rendered: no raw $...$ left (a few questions have no maths at all)
+    await expect(page.getByTestId("question-text")).not.toContainText("$");
+    await expect(page.getByTestId("options")).not.toContainText("$");
     await page.screenshot({ path: `test-results/exam-${info.project.name}.png`, fullPage: false });
 
     // answer question 1: saved in the background

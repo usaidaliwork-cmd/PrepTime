@@ -2,6 +2,7 @@ import "server-only";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 import { engineErrorCode } from "./errors";
 import { uuidSchema } from "./schemas";
+import type { ResultSummary } from "@/features/results/types";
 import type { ExamAttempt } from "./types";
 
 /*
@@ -136,6 +137,7 @@ export async function getAttemptForExam(id: string): Promise<AttemptResult> {
 
 export type AttemptRow = {
   id: string;
+  template_id: string | null;
   status: "in_progress" | "submitted" | "expired";
   started_at: string;
   submitted_at: string | null;
@@ -146,29 +148,6 @@ export type AttemptRow = {
   code: string;
 };
 
-export type ResultSummary = {
-  total: number;
-  correct: number;
-  wrong: number;
-  unanswered: number;
-  score: number;
-  max_score: number;
-  percentage: number;
-  time_spent_seconds: number;
-  avg_time_seconds: number;
-  sections: {
-    index: number;
-    name: string;
-    total: number;
-    correct: number;
-    wrong: number;
-    unanswered: number;
-    score: number;
-    max_score: number;
-    time_spent_seconds: number;
-  }[];
-};
-
 /** One of the student's own attempts (RLS: only their own rows are visible). */
 export async function getOwnAttempt(id: string): Promise<AttemptRow | null> {
   if (!uuidSchema.safeParse(id).success) return null;
@@ -176,7 +155,7 @@ export async function getOwnAttempt(id: string): Promise<AttemptRow | null> {
   const { data } = await supabase
     .from("attempts")
     .select(
-      "id, status, started_at, submitted_at, score, max_score, result_summary, template_snapshot->>name, template_snapshot->>code",
+      "id, status, template_id, started_at, submitted_at, score, max_score, result_summary, name:template_snapshot->>name, code:template_snapshot->>code",
     )
     .eq("id", id)
     .maybeSingle();

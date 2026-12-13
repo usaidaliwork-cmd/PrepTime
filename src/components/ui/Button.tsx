@@ -21,7 +21,9 @@ const sizes: Record<Size, string> = {
 };
 
 export function buttonClasses(variant: Variant = "primary", size: Size = "md", extra = "") {
-  return [base, variants[variant], sizes[size], extra].filter(Boolean).join(" ");
+  // "hidden sm:inline-flex" in `extra` must win, so drop our own display rule then
+  const display = /(^|\s)hidden(\s|$)/.test(extra) ? base.replace("inline-flex ", "") : base;
+  return [display, variants[variant], sizes[size], extra].filter(Boolean).join(" ");
 }
 
 type ButtonProps = ComponentProps<"button"> & { variant?: Variant; size?: Size };

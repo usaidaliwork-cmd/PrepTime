@@ -160,8 +160,25 @@ Add sensible indexes (e.g. on questions by subject, topic and difficulty; attemp
   - `/tests`: the list, resume, and the topic practice form;
   - `/tests/[slug]`: instructions, with Start or Resume;
   - `/tests/attempt/[id]`: the exam screen;
-  - `/results/[id]`: a short score summary for now (the full results are Phase 6).
+  - `/results/[id]`: the result (Phase 6 below).
 - **Size:** a full mock's 200 questions are about 13 KB to download (compressed), all in one request.
+
+**As built (Phase 6, results and progress):** see `supabase/migrations/20261213000006_results.sql` and `src/features/results/`.
+- **Answers appear only after the test ends.** `get_attempt_review(id)` returns each question with the student's answer, the correct answer (both as places on screen, 0–3), the solution and the time spent. It refuses while the test is still running (`attempt_in_progress`) and refuses other students' attempts.
+- **Ranking:** `get_attempt_percentile(id)` compares each student's *first* finished attempt at the same test (ties count half). It returns nothing for topic practice, and it waits until `percentile_min_attempts` students have taken the test; until then the page says how many more are needed.
+- **"Practice this topic":** `start_focus_practice(topic, subtopic, count)` makes a 10–20 question practice (the buttons use 15). It picks questions in this order: never seen or last answered wrong, then seen but skipped, then answered correctly.
+- **Judging a topic** (`analysis.ts`, unit tested):
+  - In one test, a topic or subtopic needs 3 or more questions before it is called weak (below 80%, the lowest three) or strong (60% or more, the highest three). A topic is never both.
+  - Over all tests (topic progress page), it needs 5 answered questions: Strong 80%+, Okay 60–79%, Weak below 60%, otherwise "Not enough data".
+  - The trend compares the latest answers with the earlier ones; it shows only with enough answers on both sides and a change of 10 points or more.
+  - Times are compared with the real test's 54 seconds per question.
+- **Pages:**
+  - `/results/[id]`: score, ranking, correct/wrong/unanswered, sections, "work on these" (with practice buttons) and strengths, topics that open to subtopics, and time (the five slowest questions and wrong answers given in under 15 seconds, each linking to the review);
+  - `/results/[id]/review`: every question with the answers marked by a tick or cross plus words, and the solution. You can filter by section, wrong/unanswered/marked/correct, and topic. The filters live in the address, so a link can point at one question;
+  - `/history`: all tests, newest first, 20 per page; unfinished ones show Resume;
+  - `/progress`: every topic you have answered, weakest first by default, filter by subject, with a small trend line, subtopics and a practice button;
+  - `/dashboard`: score chart (plain SVG, with a table view), recent tests, the three weakest topics with practice buttons.
+- Dates are shown in Pakistan time.
 
 ## 5. Security requirements (non-negotiable)
 
