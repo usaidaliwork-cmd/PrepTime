@@ -109,7 +109,7 @@ test.describe("taking a test", () => {
     const finish = page.getByRole("dialog", { name: "Finish your test?" });
     await expect(finish.getByRole("alert")).toContainText("unanswered");
     await finish.getByRole("button", { name: "Yes, finish test" }).click();
-    await expect(page).toHaveURL(new RegExp(`/results/${attemptId}$`));
+    await expect(page).toHaveURL(new RegExp(`/results/${attemptId}$`), { timeout: 15_000 }); // submitting grades on the server
     await expect(page.getByTestId("score")).toContainText("/ 5");
 
     const { data: attempt } = await admin().from("attempts").select("status, result_summary").eq("id", attemptId).single();

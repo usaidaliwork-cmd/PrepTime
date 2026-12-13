@@ -2,7 +2,7 @@
  * Server-side checks for admin forms (the database checks again).
  * Pure Zod, shared by the actions and the unit tests.
  */
-import { z } from "zod";
+import { z } from "@/lib/zod";
 
 export const DIFFICULTIES = ["easy", "medium", "hard"] as const;
 export const TEMPLATE_TYPES = ["full_mock", "subject", "topic", "custom"] as const;

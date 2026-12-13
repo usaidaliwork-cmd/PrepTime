@@ -176,7 +176,7 @@ export function ImportForm({ subjects }: { subjects: Subject[] }) {
             className="mt-1 block w-full text-sm file:mr-3 file:rounded-control file:border-0 file:bg-brand-50 file:px-3 file:py-2 file:font-semibold file:text-brand-800"
           />
         </label>
-        <button type="button" onClick={check} disabled={busy} className="rounded-control bg-brand-600 px-4 py-2 text-sm font-semibold text-white hover:bg-brand-700 disabled:opacity-60">
+        <button type="button" onClick={check} disabled={busy} className="rounded-control bg-brand-700 px-4 py-2 text-sm font-semibold text-white hover:bg-brand-800 disabled:opacity-60">
           Check file
         </button>
       </div>
@@ -240,7 +240,7 @@ export function ImportForm({ subjects }: { subjects: Subject[] }) {
             type="button"
             onClick={apply}
             disabled={busy || toWrite === 0}
-            className="mt-4 rounded-control bg-brand-600 px-4 py-2 text-sm font-semibold text-white hover:bg-brand-700 disabled:opacity-60"
+            className="mt-4 rounded-control bg-brand-700 px-4 py-2 text-sm font-semibold text-white hover:bg-brand-800 disabled:opacity-60"
           >
             {toWrite === 0 ? "Nothing to import" : `Import ${toWrite} question${toWrite === 1 ? "" : "s"}`}
           </button>

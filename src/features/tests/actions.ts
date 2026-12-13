@@ -2,6 +2,7 @@
 
 import { redirect } from "next/navigation";
 import { requireUser } from "@/features/auth/session";
+import { allowMe } from "@/lib/rateLimit";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 import { engineErrorMessage } from "./errors";
 import { practiceSchema, uuidSchema } from "./schemas";
@@ -20,6 +21,7 @@ export async function startTestAction(_prev: StartState, formData: FormData): Pr
   const parsed = uuidSchema.safeParse(formData.get("templateId"));
   if (!parsed.success) return { message: "This test is not available." };
 
+  if (!(await allowMe("start"))) return { message: "You have started a lot of tests in a short time. Please wait a few minutes and try again." };
   const supabase = await createSupabaseServerClient();
   const { data, error } = await supabase.rpc("start_attempt", { p_template_id: parsed.data });
   if (error || typeof data !== "string") return { message: engineErrorMessage(error?.message) };
@@ -48,6 +50,7 @@ export async function startPracticeAction(_prev: PracticeState, formData: FormDa
     return { fieldErrors };
   }
 
+  if (!(await allowMe("start"))) return { message: "You have started a lot of tests in a short time. Please wait a few minutes and try again." };
   const supabase = await createSupabaseServerClient();
   const { data, error } = await supabase.rpc("start_practice", {
     p_subject_id: parsed.data.subjectId,

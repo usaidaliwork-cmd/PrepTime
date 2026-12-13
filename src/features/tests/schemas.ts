@@ -1,4 +1,4 @@
-import { z } from "zod";
+import { z } from "@/lib/zod";
 
 /** Server-side input checks for the test engine (the database checks again). */
 

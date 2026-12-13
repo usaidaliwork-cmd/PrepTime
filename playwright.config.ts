@@ -7,6 +7,9 @@ if (existsSync(".env.local")) process.loadEnvFile(".env.local");
 const PORT = 3100;
 
 export default defineConfig({
+  // These tests use the real Supabase project in Mumbai over the internet, where one database
+  // round trip can take a second or more; a page or save makes several.
+  expect: { timeout: 10_000 },
   testDir: "./tests/e2e",
   fullyParallel: true,
   retries: process.env.CI ? 2 : 0,

@@ -117,7 +117,7 @@ Add sensible indexes (e.g. on questions by subject, topic and difficulty; attemp
   - Supabase URL Configuration: Site URL = the site address; Redirect URLs include `<site>/**`.
 - **Google:** `/auth/callback` finishes Google sign-in. The button is hidden until `NEXT_PUBLIC_GOOGLE_AUTH_ENABLED=true` in `.env.local` (after Google is set up in Supabase).
 - **Settings page:** change name, change password (asks for the current one), delete account (type DELETE; removes the auth user, and the database deletes all their data by cascade).
-- Error messages never reveal whether an email is registered. Rate limits are Supabase Auth's built-in ones for now; app-level limits come in Phase 8.
+- Error messages never reveal whether an email is registered. Rate limits: our own (Phase 8) plus Supabase Auth's built-in ones.
 - Code that reads cookies runs inside `<Suspense>` and calls `connection()` first (required by `cacheComponents`).
 - **Making an admin:** `update profiles set role = 'admin' where id = (select id from auth.users where email = '…');` in the Supabase SQL editor.
 
@@ -227,6 +227,57 @@ Add sensible indexes (e.g. on questions by subject, topic and difficulty; attemp
 10. Email verification required before taking tests. Password reset by expiring email link. Google sign-in as an option.
 11. Admin accounts: role checked on the server for every admin route and action; hiding buttons is not enough. Log every admin change in `admin_audit_log`.
 12. Students can delete their account and data from their settings page.
+
+**As built (Phase 8, polish and hardening):** see `next.config.ts`, `src/lib/rateLimit.ts`, and migrations `…08_rate_limits.sql`, `…09_hardening.sql`, `…10_settle_overdue.sql`.
+- **Security headers on every response:**
+  - Content-Security-Policy. Scripts, styles, fonts, images and connections come from this site only, because the browser never talks to Supabase directly. Also `frame-ancestors 'none'`, `object-src 'none'`, and forms only to this site, Supabase and Google.
+  - HSTS (2 years), X-Frame-Options DENY, nosniff, Referrer-Policy, Permissions-Policy and Cross-Origin-Opener-Policy.
+  - Scripts allow `'unsafe-inline'` because Next.js inlines small scripts in every page. Per-request nonces would stop public pages from being cached. Injection is blocked at the source instead: React escapes text and KaTeX runs with `trust: false`.
+  - Zod is imported from `@/lib/zod`, which sets `jitless`, so it never tries `eval()`. A lint rule enforces this.
+- **Rate limits**, counted in the database so they hold across every server instance:
+
+  | Action | Limits |
+  |---|---|
+  | Log in | 30 per 5 min per address; 10 per 15 min per email |
+  | Sign up, password reset, resend verification | 10 per hour per address; 3 per hour per email |
+  | Save answers | 240 per minute per student. The save queue retries on 429, so no answer is lost |
+  | Submit | 30 per minute per student |
+  | Start a test | 30 per 10 min per student |
+  | Change password | 10 per 15 min per student |
+
+  Emails are stored only as hashes. Requests from this computer to localhost skip the per-address limit (development and tests). If the limit check itself fails, the request is allowed. Supabase Auth's own limits apply on top.
+- **Overdue tests** ("check on next request"): history, dashboard, progress and the tests list first close and grade the student's own tests whose time ran out (`expire_my_overdue_attempts`). The scheduled job for everyone is still Phase 9.
+- **Pages:**
+  - `error.tsx` ("Something went wrong", try again; technical details stay in the server log);
+  - `global-error.tsx`;
+  - About, Privacy and Terms (plain drafts: please read them and change anything you disagree with).
+- **Accessibility:**
+  - primary buttons and the logo use brand-700 for 4.5:1 contrast;
+  - warning text is `#b45309`;
+  - the exam timer green is `#007a2e`;
+  - the logo link has a name.
+- **Lighthouse** (mobile: simulated slow phone on Slow 4G, production build) scored 100 for performance, accessibility, best practices and SEO on:
+  - home, login, sign-up, about and privacy;
+  - dashboard, tests and the exam screen.
+- **Tests:** `tests/e2e/main-flow.spec.ts` checks:
+  - every public page loads with the security headers and no console errors or policy violations;
+  - log in → dashboard → practice test → finish → result → review → history → progress, with no answer key in anything received during the test;
+  - student B cannot open, save into, submit or list student A's running test;
+  - the per-email login limit.
+- **Security review (section 5)**, in the order of the list:
+  1. RLS is on for all 17 tables, and visitors and students have no direct write permission on any table. Students also can no longer set `avatar_path` (photos are not built yet). The unused audit-insert policy was dropped.
+  2. The service key is in none of the 104 browser files and nowhere in git history. It is used in only two places (account deletion after checking the user, and the rate limiter). `.env.example` has placeholders only.
+  3. During a test, answers are absent from every response; three browser tests check this.
+  4. Overdue tests are now closed on the next page load.
+  6. Every server action and route validates its input with Zod.
+  9. KaTeX runs with `trust: false`, and a test proves HTML and `\href` are refused.
+  11. Every admin function checks the role and writes the audit log.
+  - `npm audit` reports 0 vulnerabilities.
+  - **Not fixable in code:** the anon key is public, so Supabase's sign-up and login can be called directly, skipping our forms, our rate limits and `signups_enabled`. Supabase's own limits protect that path. Check these in the Supabase dashboard:
+    - minimum password length 8;
+    - leaked-password protection;
+    - the Auth rate limits;
+    - sign-ups switched off there when they must really stop.
 
 ## 6. The test engine
 

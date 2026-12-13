@@ -1,5 +1,6 @@
 import "server-only";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
+import { settleMyOverdueAttempts } from "@/features/tests/settle";
 import { engineErrorCode } from "./errors";
 import { uuidSchema } from "./schemas";
 import type { ResultSummary } from "@/features/results/types";
@@ -102,6 +103,7 @@ export type OpenAttempt = {
 
 /** The student's unfinished tests that still have time left. */
 export async function listOpenAttempts(): Promise<OpenAttempt[]> {
+  await settleMyOverdueAttempts();
   const supabase = await createSupabaseServerClient();
   const { data } = await supabase
     .from("attempts")

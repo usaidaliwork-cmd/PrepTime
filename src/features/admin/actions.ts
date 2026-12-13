@@ -2,7 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
-import { z } from "zod";
+import { z } from "@/lib/zod";
 import { requireAdmin } from "@/features/auth/session";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 import { adminErrorMessage } from "./errors";

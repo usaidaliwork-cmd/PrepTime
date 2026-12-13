@@ -2,6 +2,7 @@ import type { NextRequest } from "next/server";
 import { engineErrorCode } from "@/features/tests/errors";
 import { saveRequestSchema, uuidSchema } from "@/features/tests/schemas";
 import { isJson, isSameOrigin, json, readJson } from "@/lib/http";
+import { allowMe } from "@/lib/rateLimit";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 
 /**
@@ -23,6 +24,8 @@ export async function POST(request: NextRequest, ctx: RouteContext<"/api/attempt
   const parsed = saveRequestSchema.safeParse(body);
   if (!parsed.success) return json({ ok: false, error: "invalid_input" }, 400);
 
+  // the save queue retries later on 429, so no answer is lost
+  if (!(await allowMe("save"))) return json({ ok: false, error: "rate_limited" }, 429);
   const supabase = await createSupabaseServerClient();
   const { data, error } = await supabase.rpc("save_responses", { p_attempt_id: id, p_items: parsed.data.items });
   if (error) {

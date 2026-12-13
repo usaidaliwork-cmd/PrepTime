@@ -1,4 +1,4 @@
-import { z } from "zod";
+import { z } from "@/lib/zod";
 
 /** Form validation, used on the server for every auth form (and shown to the user). */
 

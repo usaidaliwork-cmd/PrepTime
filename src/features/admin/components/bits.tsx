@@ -12,7 +12,7 @@ export const inputClass = `w-full ${fieldClass}`;
 export function SmallSubmit({ children, pending = "Saving…", variant = "primary" }: { children: React.ReactNode; pending?: string; variant?: "primary" | "secondary" | "danger" }) {
   const { pending: busy } = useFormStatus();
   const style = {
-    primary: "bg-brand-600 text-white hover:bg-brand-700",
+    primary: "bg-brand-700 text-white hover:bg-brand-800",
     secondary: "border border-line bg-surface text-ink hover:bg-canvas",
     danger: "bg-danger text-white hover:bg-red-700",
   }[variant];

@@ -68,7 +68,7 @@ test.describe("admin panel", () => {
     const u = await makeUser("admin");
     users.push(u.id);
     await logIn(page, u, "/admin");
-    await expect(shown(page.getByRole("heading", { name: "Admin overview" }))).toBeVisible();
+    await expect(shown(page.getByRole("heading", { name: "Admin overview" }))).toBeVisible({ timeout: 15_000 }); // statistics: several database round trips
     await expect(shown(page.getByRole("img", { name: /tests started per day/i }))).toBeVisible();
     await page.screenshot({ path: "test-results/admin-overview.png", fullPage: true });
 

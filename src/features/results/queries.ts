@@ -2,6 +2,7 @@ import "server-only";
 import { engineErrorCode } from "@/features/tests/errors";
 import { uuidSchema } from "@/features/tests/schemas";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
+import { settleMyOverdueAttempts } from "@/features/tests/settle";
 import type { Review, TopicStat } from "./types";
 
 /*
@@ -69,6 +70,7 @@ function toHistoryRow(r: Record<string, unknown>): HistoryRow {
 
 /** Past attempts, newest first, a page at a time. */
 export async function listHistory(page: number, pageSize = 20): Promise<{ rows: HistoryRow[]; total: number }> {
+  await settleMyOverdueAttempts();
   const supabase = await createSupabaseServerClient();
   const from = (page - 1) * pageSize;
   const { data, count } = await supabase
@@ -81,6 +83,7 @@ export async function listHistory(page: number, pageSize = 20): Promise<{ rows: 
 
 /** Finished attempts, oldest first, for the progress chart. */
 export async function listFinishedAttempts(limit = 30): Promise<HistoryRow[]> {
+  await settleMyOverdueAttempts();
   const supabase = await createSupabaseServerClient();
   const { data } = await supabase
     .from("attempts")
@@ -102,6 +105,7 @@ export type ProgressTopic = {
 
 /** Every topic the student has answered questions in, with its subtopics. */
 export async function getTopicProgress(): Promise<{ subjects: { id: string; name: string }[]; topics: ProgressTopic[] }> {
+  await settleMyOverdueAttempts();
   const supabase = await createSupabaseServerClient();
   const [{ data: stats }, { data: topics }, { data: subjects }] = await Promise.all([
     supabase.from("user_topic_stats").select("topic_id, subtopic, attempted, correct, total_time_seconds, history"),

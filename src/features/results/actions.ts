@@ -1,9 +1,10 @@
 "use server";
 
 import { redirect } from "next/navigation";
-import { z } from "zod";
+import { z } from "@/lib/zod";
 import { requireUser } from "@/features/auth/session";
 import { engineErrorMessage } from "@/features/tests/errors";
+import { allowMe } from "@/lib/rateLimit";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 
 const focusSchema = z.object({
@@ -22,6 +23,7 @@ export async function startFocusPracticeAction(_prev: FocusState, formData: Form
   });
   if (!parsed.success) return { message: "This topic is not available." };
 
+  if (!(await allowMe("start"))) return { message: "You have started a lot of tests in a short time. Please wait a few minutes and try again." };
   const supabase = await createSupabaseServerClient();
   const { data, error } = await supabase.rpc("start_focus_practice", {
     p_topic_id: parsed.data.topicId,

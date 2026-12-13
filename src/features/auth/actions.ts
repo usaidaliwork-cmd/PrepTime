@@ -1,5 +1,6 @@
 "use server";
 
+import { TOO_MANY, allowVisitor } from "@/lib/rateLimit";
 import { redirect } from "next/navigation";
 import { createClient } from "@supabase/supabase-js";
 import { getPublicEnv } from "@/lib/env";
@@ -54,6 +55,7 @@ export async function signUpAction(_prev: FormState, formData: FormData): Promis
   const parsed = signUpSchema.safeParse(raw);
   const values = { fullName: raw.fullName ?? "", email: raw.email ?? "" };
   if (!parsed.success) return { fieldErrors: fieldErrorsOf(parsed.error), values };
+  if (!(await allowVisitor("signup", parsed.data.email))) return { message: TOO_MANY, values };
 
   const supabase = await createSupabaseServerClient();
   // Admin switch (Settings). It closes this form; Supabase Auth has its own switch for a full stop.
@@ -80,6 +82,7 @@ export async function loginAction(_prev: FormState, formData: FormData): Promise
   const parsed = loginSchema.safeParse(raw);
   const values = { email: raw.email ?? "" };
   if (!parsed.success) return { fieldErrors: fieldErrorsOf(parsed.error), values };
+  if (!(await allowVisitor("login", parsed.data.email))) return { message: TOO_MANY, values };
 
   const supabase = await createSupabaseServerClient();
   const { error } = await supabase.auth.signInWithPassword(parsed.data);
@@ -108,6 +111,7 @@ export async function googleSignInAction(formData: FormData): Promise<void> {
 export async function resendVerificationAction(_prev: FormState, formData: FormData): Promise<FormState> {
   const parsed = emailOnlySchema.safeParse(formToObject(formData));
   if (!parsed.success) return { fieldErrors: fieldErrorsOf(parsed.error) };
+  if (!(await allowVisitor("verify", parsed.data.email))) return { message: TOO_MANY };
   const supabase = await createSupabaseServerClient();
   const { error } = await supabase.auth.resend({
     type: "signup",
@@ -125,6 +129,7 @@ export async function forgotPasswordAction(_prev: FormState, formData: FormData)
   const raw = formToObject(formData);
   const parsed = emailOnlySchema.safeParse(raw);
   if (!parsed.success) return { fieldErrors: fieldErrorsOf(parsed.error), values: { email: raw.email ?? "" } };
+  if (!(await allowVisitor("reset", parsed.data.email))) return { message: TOO_MANY, values: { email: raw.email ?? "" } };
   const supabase = await createSupabaseServerClient();
   const { error } = await supabase.auth.resetPasswordForEmail(parsed.data.email, {
     redirectTo: siteUrl("/auth/callback?next=/reset-password"),
@@ -175,6 +180,12 @@ export async function changePasswordAction(_prev: FormState, formData: FormData)
   const user = await requireUser("/settings");
   const parsed = changePasswordSchema.safeParse(formToObject(formData));
   if (!parsed.success) return { fieldErrors: fieldErrorsOf(parsed.error) };
+  {
+    // limits guessing the current password: 10 tries per 15 minutes per account
+    const limiter = await createSupabaseServerClient();
+    const { data: allowed } = await limiter.rpc("rate_limit_me", { p_action: "account" });
+    if (allowed === false) return { message: TOO_MANY };
+  }
 
   if (user.hasPassword) {
     // Check the current password with a separate, throwaway client so the

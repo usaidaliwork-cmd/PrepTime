@@ -90,7 +90,7 @@ function TemplateSection({ title, templates }: { title: string; templates: Templ
 
 function ListSkeleton() {
   return (
-    <div className="mt-8 grid gap-3 sm:grid-cols-2" aria-hidden>
+    <div className="mt-8 grid min-h-svh content-start gap-3 sm:grid-cols-2" aria-hidden>
       {Array.from({ length: 4 }, (_, i) => (
         <div key={i} className="h-28 animate-pulse rounded-card bg-line" />
       ))}

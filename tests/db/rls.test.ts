@@ -193,6 +193,12 @@ describe("roles", () => {
     expect(affected).toBe(1);
   });
 
+  it("a student cannot set a profile photo path (photos are not built yet)", async () => {
+    await expect(
+      asUser(db, studentA, (tx) => tx.query("update public.profiles set avatar_path = 'x' where id = $1", [studentA])),
+    ).rejects.toThrow(DENIED);
+  });
+
   it("sign-up metadata cannot grant the admin role", async () => {
     const id = await createUser(db, "sneaky@example.com", { full_name: "Sneaky", role: "admin" });
     const res = await db.query<{ role: string }>("select role from public.profiles where id = $1", [id]);

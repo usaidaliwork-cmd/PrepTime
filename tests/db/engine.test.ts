@@ -413,6 +413,36 @@ describe("finishing a test", () => {
       expect(Number(row.rows[0].score)).toBe(1); // the answer saved in time still counts
     });
   });
+
+  it("a student's list pages close only their own overdue tests", async () => {
+    await asUser(db, studentA, async (tx) => {
+      const become = async (user: string | null) => {
+        await tx.exec("reset role");
+        if (!user) return; // database owner
+        await tx.query("select set_config('request.jwt.claims', $1, true)", [JSON.stringify({ sub: user, role: "authenticated" })]);
+        await tx.exec("set local role authenticated");
+      };
+      // A and B each have a test whose time ran out while the tab was closed
+      const idA = await start(tx);
+      await become(studentB);
+      const idB = await start(tx);
+      await become(null);
+      await tx.query(
+        "update public.attempts set started_at = now() - interval '2 hours', ends_at = now() - interval '1 hour' where id = any($1)",
+        [[idA, idB]]);
+
+      await become(studentA);
+      const r = await tx.query<{ n: number }>("select public.expire_my_overdue_attempts() as n");
+      expect(r.rows[0].n).toBe(1);
+
+      await become(null);
+      const rows = await tx.query<{ id: string; status: string }>("select id, status from public.attempts where id = any($1)", [[idA, idB]]);
+      const status = Object.fromEntries(rows.rows.map((x) => [x.id, x.status]));
+      expect(status[idA]).toBe("expired");
+      expect(status[idB]).toBe("in_progress"); // B's test is left for B (or the scheduled job)
+    });
+    await expect(asUser(db, null, (tx) => tx.query("select public.expire_my_overdue_attempts()"))).rejects.toThrow(/permission denied/);
+  });
 });
 
 describe("the real templates", () => {
