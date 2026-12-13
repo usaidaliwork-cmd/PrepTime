@@ -1,0 +1,962 @@
+[
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Truth tables",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In the truth table of $(p\\vee q)\\wedge\\neg q$, how many rows have the value True?",
+  "options": [
+   "$2$",
+   "$1$",
+   "$4$",
+   "$0$"
+  ],
+  "answer": "B",
+  "solution": "Evaluate on the four assignments of $(p,q)$: 1 are true.",
+  "id": "MATH-OL-1001"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Logical reasoning",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "All teachers are students and all students are players. Which conclusion must be true?",
+  "options": [
+   "All players are teachers.",
+   "All teachers are players.",
+   "Some teachers are not players.",
+   "No teachers is players."
+  ],
+  "answer": "B",
+  "solution": "Chain the two statements: every member of the first group is in the second, and every member of the second is in the third.",
+  "id": "MATH-OL-1002"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Negation",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The negation of the statement \"There exists a prime number that is even.\" is",
+  "options": [
+   "\"Some cat is a dog.\"",
+   "\"It is not raining or it is not cold.\"",
+   "\"Some student did not pass the test.\"",
+   "\"Every prime number is odd.\""
+  ],
+  "answer": "D",
+  "solution": "Apply De Morgan's laws and negate the quantifier.",
+  "id": "MATH-OL-1003"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Logic concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The converse of $p\\rightarrow q$ is",
+  "options": [
+   "$p\\leftrightarrow q$",
+   "$\\neg p\\rightarrow\\neg q$",
+   "$q\\rightarrow p$",
+   "$\\neg q\\rightarrow\\neg p$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $q\\rightarrow p$.",
+  "id": "MATH-OL-1004"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Negation",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The negation of the statement \"All students passed the test.\" is",
+  "options": [
+   "\"Some student did not pass the test.\"",
+   "\"It is not raining or it is not cold.\"",
+   "\"Every prime number is odd.\"",
+   "\"No bird can swim.\""
+  ],
+  "answer": "A",
+  "solution": "Apply De Morgan's laws and negate the quantifier.",
+  "id": "MATH-OL-1005"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Logic concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The statement $p\\rightarrow q$ is logically equivalent to its",
+  "options": [
+   "inverse $\\neg p\\rightarrow\\neg q$",
+   "contrapositive $\\neg q\\rightarrow\\neg p$",
+   "negation",
+   "converse $q\\rightarrow p$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is contrapositive $\\neg q\\rightarrow\\neg p$.",
+  "id": "MATH-OL-1006"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Logical reasoning",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "All artists are teachers and all teachers are writers. Which conclusion must be true?",
+  "options": [
+   "All artists are writers.",
+   "No artists is writers.",
+   "Some artists are not writers.",
+   "All writers are artists."
+  ],
+  "answer": "A",
+  "solution": "Chain the two statements: every member of the first group is in the second, and every member of the second is in the third.",
+  "id": "MATH-OL-1007"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Converse, inverse and contrapositive",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The converse of the statement \"If a figure is a square, then it is a rectangle.\" is",
+  "options": [
+   "\"If it is not the case that a figure is a square, then it is not the case that it is a rectangle.\"",
+   "\"If it is not the case that it is a rectangle, then it is not the case that a figure is a square.\"",
+   "\"A figure is a square if and only if it is a rectangle.\"",
+   "\"If it is a rectangle, then a figure is a square.\""
+  ],
+  "answer": "D",
+  "solution": "Converse: If it is a rectangle, then a figure is a square.",
+  "id": "MATH-OL-1008"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Converse, inverse and contrapositive",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The inverse of the statement \"If x>5, then x>3.\" is",
+  "options": [
+   "\"If it is not the case that x>5, then it is not the case that x>3.\"",
+   "\"If it is not the case that x>3, then it is not the case that x>5.\"",
+   "\"X>5 if and only if x>3.\"",
+   "\"If x>3, then x>5.\""
+  ],
+  "answer": "A",
+  "solution": "Inverse: If it is not the case that x>5, then it is not the case that x>3.",
+  "id": "MATH-OL-1009"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Logical reasoning",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Ali is taller than Ehsan, and Ehsan is taller than Chand. Who is the shortest?",
+  "options": [
+   "Ehsan",
+   "Cannot be determined",
+   "Chand",
+   "Ali"
+  ],
+  "answer": "C",
+  "solution": "The order is Ali > Ehsan > Chand.",
+  "id": "MATH-OL-1010"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Tautology and contradiction",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following is a contingency?",
+  "options": [
+   "$p\\wedge(\\neg p\\vee q)\\wedge\\neg q$",
+   "$p\\rightarrow(p\\vee q)$",
+   "$p\\rightarrow q$",
+   "$p\\wedge\\neg p$"
+  ],
+  "answer": "C",
+  "solution": "Evaluate the statement for all truth assignments; it is sometimes true and sometimes false only for this option.",
+  "id": "MATH-OL-1011"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Tautology and contradiction",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following is a contradiction?",
+  "options": [
+   "$\\neg(p\\vee q)\\leftrightarrow(\\neg p\\wedge\\neg q)$",
+   "$p\\vee\\neg p$",
+   "$(p\\rightarrow q)\\leftrightarrow(\\neg q\\rightarrow\\neg p)$",
+   "$p\\wedge(\\neg p\\vee q)\\wedge\\neg q$"
+  ],
+  "answer": "D",
+  "solution": "Evaluate the statement for all truth assignments; it is always false only for this option.",
+  "id": "MATH-OL-1012"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Logical reasoning",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Chand is taller than Ali, and Ali is taller than Danish. Who is the shortest?",
+  "options": [
+   "Chand",
+   "Ali",
+   "Danish",
+   "Cannot be determined"
+  ],
+  "answer": "C",
+  "solution": "The order is Chand > Ali > Danish.",
+  "id": "MATH-OL-1013"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Logic laws",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$p\\vee\\neg p$ is always",
+  "options": [
+   "false",
+   "equal to $p$",
+   "true (a tautology)",
+   "equal to $\\neg p$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is true (a tautology).",
+  "id": "MATH-OL-1014"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Logic laws",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$p\\wedge\\neg p$ is always",
+  "options": [
+   "true",
+   "false (a contradiction)",
+   "equal to $p$",
+   "equal to $q$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is false (a contradiction).",
+  "id": "MATH-OL-1015"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Negation",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The negation of the statement \"No cat is a dog.\" is",
+  "options": [
+   "\"Some cat is a dog.\"",
+   "\"Some rose is not red.\"",
+   "\"It is not raining or it is not cold.\"",
+   "\"Every prime number is odd.\""
+  ],
+  "answer": "A",
+  "solution": "Apply De Morgan's laws and negate the quantifier.",
+  "id": "MATH-OL-1016"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Truth values",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $p$ is True and $q$ is False, what is the truth value of $(p\\wedge q)\\vee\\neg p$?",
+  "options": [
+   "True",
+   "Cannot be determined",
+   "False",
+   "Neither true nor false"
+  ],
+  "answer": "C",
+  "solution": "Evaluate the connectives step by step: the result is False.",
+  "id": "MATH-OL-1017"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Tautology and contradiction",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following is a contradiction?",
+  "options": [
+   "$p\\wedge\\neg p$",
+   "$p\\wedge q$",
+   "$(p\\vee q)\\leftrightarrow(q\\vee p)$",
+   "$p\\vee\\neg p$"
+  ],
+  "answer": "A",
+  "solution": "Evaluate the statement for all truth assignments; it is always false only for this option.",
+  "id": "MATH-OL-1018"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Converse, inverse and contrapositive",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The inverse of the statement \"If a triangle is equilateral, then it is isosceles.\" is",
+  "options": [
+   "\"If it is not the case that a triangle is equilateral, then it is not the case that it is isosceles.\"",
+   "\"If it is not the case that it is isosceles, then it is not the case that a triangle is equilateral.\"",
+   "\"If it is isosceles, then a triangle is equilateral.\"",
+   "\"A triangle is equilateral if and only if it is isosceles.\""
+  ],
+  "answer": "A",
+  "solution": "Inverse: If it is not the case that a triangle is equilateral, then it is not the case that it is isosceles.",
+  "id": "MATH-OL-1019"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Logic concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The statement $p\\rightarrow q$ is logically equivalent to",
+  "options": [
+   "$p\\vee\\neg q$",
+   "$\\neg p\\wedge q$",
+   "$\\neg p\\vee q$",
+   "$q\\rightarrow p$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $\\neg p\\vee q$.",
+  "id": "MATH-OL-1020"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Logical reasoning",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Bilal is older than Chand, and Chand is older than Ali. Who is the youngest?",
+  "options": [
+   "Cannot be determined",
+   "Bilal",
+   "Chand",
+   "Ali"
+  ],
+  "answer": "D",
+  "solution": "The order is Bilal > Chand > Ali.",
+  "id": "MATH-OL-1021"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Tautology and contradiction",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following is a tautology?",
+  "options": [
+   "$\\neg(p\\vee q)\\leftrightarrow(\\neg p\\wedge\\neg q)$",
+   "$p\\wedge\\neg p$",
+   "$p\\wedge(\\neg p\\vee q)\\wedge\\neg q$",
+   "$p\\wedge q$"
+  ],
+  "answer": "A",
+  "solution": "Evaluate the statement for all truth assignments; it is always true only for this option.",
+  "id": "MATH-OL-1022"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Negation",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The negation of the statement \"Some birds can swim.\" is",
+  "options": [
+   "\"Some student did not pass the test.\"",
+   "\"Every prime number is odd.\"",
+   "\"No bird can swim.\"",
+   "\"Ali is not tall and Bilal is not short.\""
+  ],
+  "answer": "C",
+  "solution": "Apply De Morgan's laws and negate the quantifier.",
+  "id": "MATH-OL-1023"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Truth tables",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "How many rows are there in the truth table of a compound statement with 3 distinct simple statements?",
+  "options": [
+   "$-8$",
+   "$8$",
+   "$7$",
+   "$10$"
+  ],
+  "answer": "B",
+  "solution": "$2^n=2^{3}=8$ rows.",
+  "id": "MATH-OL-1024"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Converse, inverse and contrapositive",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The contrapositive of the statement \"If a number is divisible by 4, then it is even.\" is",
+  "options": [
+   "\"If it is even, then a number is divisible by 4.\"",
+   "\"If it is not the case that a number is divisible by 4, then it is not the case that it is even.\"",
+   "\"A number is divisible by 4 if and only if it is even.\"",
+   "\"If it is not the case that it is even, then it is not the case that a number is divisible by 4.\""
+  ],
+  "answer": "D",
+  "solution": "Contrapositive: If it is not the case that it is even, then it is not the case that a number is divisible by 4.",
+  "id": "MATH-OL-1025"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Tautology and contradiction",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following is a tautology?",
+  "options": [
+   "$p\\wedge q$",
+   "$(p\\rightarrow q)\\leftrightarrow(\\neg q\\rightarrow\\neg p)$",
+   "$p\\rightarrow(p\\vee q)$",
+   "$p\\wedge\\neg p$"
+  ],
+  "answer": "C",
+  "solution": "Evaluate the statement for all truth assignments; it is always true only for this option.",
+  "id": "MATH-OL-1026"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Negation",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The negation of the statement \"Every even number is divisible by 2.\" is",
+  "options": [
+   "\"Some even number is not divisible by 2.\"",
+   "\"Some rose is not red.\"",
+   "\"No bird can swim.\"",
+   "\"Some student did not pass the test.\""
+  ],
+  "answer": "A",
+  "solution": "Apply De Morgan's laws and negate the quantifier.",
+  "id": "MATH-OL-1027"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Converse, inverse and contrapositive",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The converse of the statement \"If it rains, then the ground is wet.\" is",
+  "options": [
+   "\"If it is not the case that the ground is wet, then it is not the case that it rains.\"",
+   "\"If it is not the case that it rains, then it is not the case that the ground is wet.\"",
+   "\"If the ground is wet, then it rains.\"",
+   "\"It rains if and only if the ground is wet.\""
+  ],
+  "answer": "C",
+  "solution": "Converse: If the ground is wet, then it rains.",
+  "id": "MATH-OL-1028"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Logical reasoning",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "All artists are doctors and all doctors are students. Which conclusion must be true?",
+  "options": [
+   "All artists are students.",
+   "Some artists are not students.",
+   "No artists is students.",
+   "All students are artists."
+  ],
+  "answer": "A",
+  "solution": "Chain the two statements: every member of the first group is in the second, and every member of the second is in the third.",
+  "id": "MATH-OL-1029"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Logic laws",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The identity law states that $p\\wedge T$ equals",
+  "options": [
+   "$\\neg p$",
+   "$p$",
+   "$F$",
+   "$T$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $p$.",
+  "id": "MATH-OL-1030"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Truth values",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $p$ is True and $q$ is True, what is the truth value of $p\\wedge\\neg q$?",
+  "options": [
+   "Neither true nor false",
+   "Cannot be determined",
+   "True",
+   "False"
+  ],
+  "answer": "D",
+  "solution": "Evaluate the connectives step by step: the result is False.",
+  "id": "MATH-OL-1031"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Truth tables",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In the truth table of $\\neg(p\\wedge q)$, how many rows have the value True?",
+  "options": [
+   "$2$",
+   "$3$",
+   "$1$",
+   "$0$"
+  ],
+  "answer": "B",
+  "solution": "Evaluate on the four assignments of $(p,q)$: 3 are true.",
+  "id": "MATH-OL-1032"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Truth tables",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In the truth table of $(p\\wedge q)\\vee\\neg p$, how many rows have the value True?",
+  "options": [
+   "$1$",
+   "$3$",
+   "$4$",
+   "$2$"
+  ],
+  "answer": "B",
+  "solution": "Evaluate on the four assignments of $(p,q)$: 3 are true.",
+  "id": "MATH-OL-1033"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Truth values",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $p$ is True and $q$ is True, what is the truth value of $(p\\wedge q)\\vee\\neg p$?",
+  "options": [
+   "False",
+   "True",
+   "Neither true nor false",
+   "Cannot be determined"
+  ],
+  "answer": "B",
+  "solution": "Evaluate the connectives step by step: the result is True.",
+  "id": "MATH-OL-1034"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Logical reasoning",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Ali is older than Chand, and Chand is older than Ehsan. Who is the youngest?",
+  "options": [
+   "Ehsan",
+   "Ali",
+   "Cannot be determined",
+   "Chand"
+  ],
+  "answer": "A",
+  "solution": "The order is Ali > Chand > Ehsan.",
+  "id": "MATH-OL-1035"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Converse, inverse and contrapositive",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The contrapositive of the statement \"If x>5, then x>3.\" is",
+  "options": [
+   "\"If it is not the case that x>3, then it is not the case that x>5.\"",
+   "\"If x>3, then x>5.\"",
+   "\"X>5 if and only if x>3.\"",
+   "\"If it is not the case that x>5, then it is not the case that x>3.\""
+  ],
+  "answer": "A",
+  "solution": "Contrapositive: If it is not the case that x>3, then it is not the case that x>5.",
+  "id": "MATH-OL-1036"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Logic concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The negation of $p\\vee q$ is",
+  "options": [
+   "$\\neg p\\vee\\neg q$",
+   "$p\\wedge q$",
+   "$\\neg p\\wedge q$",
+   "$\\neg p\\wedge\\neg q$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $\\neg p\\wedge\\neg q$.",
+  "id": "MATH-OL-1037"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Tautology and contradiction",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following is a tautology?",
+  "options": [
+   "$p\\wedge(\\neg p\\vee q)\\wedge\\neg q$",
+   "$p\\wedge q$",
+   "$p\\vee\\neg p$",
+   "$p\\rightarrow q$"
+  ],
+  "answer": "C",
+  "solution": "Evaluate the statement for all truth assignments; it is always true only for this option.",
+  "id": "MATH-OL-1038"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Truth tables",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In the truth table of $p\\wedge q$, how many rows have the value True?",
+  "options": [
+   "$0$",
+   "$3$",
+   "$4$",
+   "$1$"
+  ],
+  "answer": "D",
+  "solution": "Evaluate on the four assignments of $(p,q)$: 1 are true.",
+  "id": "MATH-OL-1039"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Converse, inverse and contrapositive",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The converse of the statement \"If a number is divisible by 4, then it is even.\" is",
+  "options": [
+   "\"A number is divisible by 4 if and only if it is even.\"",
+   "\"If it is even, then a number is divisible by 4.\"",
+   "\"If it is not the case that a number is divisible by 4, then it is not the case that it is even.\"",
+   "\"If it is not the case that it is even, then it is not the case that a number is divisible by 4.\""
+  ],
+  "answer": "B",
+  "solution": "Converse: If it is even, then a number is divisible by 4.",
+  "id": "MATH-OL-1040"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Converse, inverse and contrapositive",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The converse of the statement \"If a triangle is equilateral, then it is isosceles.\" is",
+  "options": [
+   "\"A triangle is equilateral if and only if it is isosceles.\"",
+   "\"If it is isosceles, then a triangle is equilateral.\"",
+   "\"If it is not the case that a triangle is equilateral, then it is not the case that it is isosceles.\"",
+   "\"If it is not the case that it is isosceles, then it is not the case that a triangle is equilateral.\""
+  ],
+  "answer": "B",
+  "solution": "Converse: If it is isosceles, then a triangle is equilateral.",
+  "id": "MATH-OL-1041"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Logical reasoning",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "All engineers are writers and all writers are teachers. Which conclusion must be true?",
+  "options": [
+   "No engineers is teachers.",
+   "All teachers are engineers.",
+   "Some engineers are not teachers.",
+   "All engineers are teachers."
+  ],
+  "answer": "D",
+  "solution": "Chain the two statements: every member of the first group is in the second, and every member of the second is in the third.",
+  "id": "MATH-OL-1042"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Logical reasoning",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "All doctors are students and all students are players. Which conclusion must be true?",
+  "options": [
+   "No doctors is players.",
+   "All players are doctors.",
+   "Some doctors are not players.",
+   "All doctors are players."
+  ],
+  "answer": "D",
+  "solution": "Chain the two statements: every member of the first group is in the second, and every member of the second is in the third.",
+  "id": "MATH-OL-1043"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Truth values",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $p$ is True and $q$ is True, what is the truth value of $\\neg p\\vee q$?",
+  "options": [
+   "True",
+   "Cannot be determined",
+   "False",
+   "Neither true nor false"
+  ],
+  "answer": "A",
+  "solution": "Evaluate the connectives step by step: the result is True.",
+  "id": "MATH-OL-1044"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Logic laws",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The absorption law states that $p\\vee(p\\wedge q)$ equals",
+  "options": [
+   "$q$",
+   "$p\\wedge q$",
+   "$p\\vee q$",
+   "$p$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $p$.",
+  "id": "MATH-OL-1045"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Converse, inverse and contrapositive",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The inverse of the statement \"If a number ends in 0, then it is divisible by 5.\" is",
+  "options": [
+   "\"If it is divisible by 5, then a number ends in 0.\"",
+   "\"If it is not the case that it is divisible by 5, then it is not the case that a number ends in 0.\"",
+   "\"A number ends in 0 if and only if it is divisible by 5.\"",
+   "\"If it is not the case that a number ends in 0, then it is not the case that it is divisible by 5.\""
+  ],
+  "answer": "D",
+  "solution": "Inverse: If it is not the case that a number ends in 0, then it is not the case that it is divisible by 5.",
+  "id": "MATH-OL-1046"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Logical reasoning",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Chand is faster than Bilal, and Bilal is faster than Ali. Who is the slowest?",
+  "options": [
+   "Ali",
+   "Bilal",
+   "Chand",
+   "Cannot be determined"
+  ],
+  "answer": "A",
+  "solution": "The order is Chand > Bilal > Ali.",
+  "id": "MATH-OL-1047"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Truth values",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $p$ is False and $q$ is True, what is the truth value of $(p\\wedge q)\\vee\\neg p$?",
+  "options": [
+   "Neither true nor false",
+   "True",
+   "Cannot be determined",
+   "False"
+  ],
+  "answer": "B",
+  "solution": "Evaluate the connectives step by step: the result is True.",
+  "id": "MATH-OL-1048"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Negation",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The negation of the statement \"All roses are red.\" is",
+  "options": [
+   "\"Some student did not pass the test.\"",
+   "\"It is not raining or it is not cold.\"",
+   "\"Some even number is not divisible by 2.\"",
+   "\"Some rose is not red.\""
+  ],
+  "answer": "D",
+  "solution": "Apply De Morgan's laws and negate the quantifier.",
+  "id": "MATH-OL-1049"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Negation",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The negation of the statement \"Ali is tall or Bilal is short.\" is",
+  "options": [
+   "\"Some rose is not red.\"",
+   "\"Ali is not tall and Bilal is not short.\"",
+   "\"Some even number is not divisible by 2.\"",
+   "\"It is not raining or it is not cold.\""
+  ],
+  "answer": "B",
+  "solution": "Apply De Morgan's laws and negate the quantifier.",
+  "id": "MATH-OL-1050"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Tautology and contradiction",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following is a contingency?",
+  "options": [
+   "$(p\\wedge q)\\rightarrow p$",
+   "$p\\wedge\\neg p$",
+   "$p\\wedge q$",
+   "$\\neg(p\\vee q)\\leftrightarrow(\\neg p\\wedge\\neg q)$"
+  ],
+  "answer": "C",
+  "solution": "Evaluate the statement for all truth assignments; it is sometimes true and sometimes false only for this option.",
+  "id": "MATH-OL-1051"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Logical reasoning",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Sara says \"Omar always tells the truth\", and Omar says \"Sara is lying\". If exactly one of them tells the truth, who is lying about the other?",
+  "options": [
+   "Sara",
+   "Omar",
+   "Both",
+   "Neither"
+  ],
+  "answer": "B",
+  "solution": "Test each case: only one consistent assignment leaves exactly one truth-teller.",
+  "id": "MATH-OL-1052"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Truth tables",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "How many rows are there in the truth table of a compound statement with 2 distinct simple statements?",
+  "options": [
+   "$4$",
+   "$6$",
+   "$-4$",
+   "$1$"
+  ],
+  "answer": "A",
+  "solution": "$2^n=2^{2}=4$ rows.",
+  "id": "MATH-OL-1053"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Tautology and contradiction",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following is a contingency?",
+  "options": [
+   "$(p\\rightarrow q)\\leftrightarrow(\\neg q\\rightarrow\\neg p)$",
+   "$(p\\wedge q)\\rightarrow p$",
+   "$p\\wedge(\\neg p\\vee q)\\wedge\\neg q$",
+   "$\\neg(p\\vee q)\\leftrightarrow(\\neg p\\wedge\\neg q)$"
+  ],
+  "answer": "A",
+  "solution": "Evaluate the statement for all truth assignments; it is sometimes true and sometimes false only for this option.",
+  "id": "MATH-OL-1054"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Truth tables",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "How many rows are there in the truth table of a compound statement with 5 distinct simple statements?",
+  "options": [
+   "$31$",
+   "$32$",
+   "$\\dfrac{1}{32}$",
+   "$64$"
+  ],
+  "answer": "B",
+  "solution": "$2^n=2^{5}=32$ rows.",
+  "id": "MATH-OL-1055"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Negation",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The negation of the statement \"It is raining and it is cold.\" is",
+  "options": [
+   "\"Some even number is not divisible by 2.\"",
+   "\"It is not raining or it is not cold.\"",
+   "\"Every prime number is odd.\"",
+   "\"Some student did not pass the test.\""
+  ],
+  "answer": "B",
+  "solution": "Apply De Morgan's laws and negate the quantifier.",
+  "id": "MATH-OL-1056"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Logical reasoning",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Sara says \"Hina always tells the truth\", and Hina says \"Sara is lying\". If exactly one of them tells the truth, who is lying about the other?",
+  "options": [
+   "Hina",
+   "Sara",
+   "Both",
+   "Neither"
+  ],
+  "answer": "A",
+  "solution": "Test each case: only one consistent assignment leaves exactly one truth-teller.",
+  "id": "MATH-OL-1057"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Logic concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The inverse of $p\\rightarrow q$ is",
+  "options": [
+   "$\\neg q\\rightarrow\\neg p$",
+   "$p\\wedge q$",
+   "$\\neg p\\rightarrow\\neg q$",
+   "$q\\rightarrow p$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $\\neg p\\rightarrow\\neg q$.",
+  "id": "MATH-OL-1058"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Logic laws",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The distributive law of logic states that $p\\wedge(q\\vee r)$ equals",
+  "options": [
+   "$(p\\wedge q)\\vee(p\\wedge r)$",
+   "$(p\\wedge q)\\wedge r$",
+   "$p\\vee(q\\wedge r)$",
+   "$(p\\vee q)\\wedge(p\\vee r)$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $(p\\wedge q)\\vee(p\\wedge r)$.",
+  "id": "MATH-OL-1059"
+ },
+ {
+  "topic": "Other (Logic)",
+  "subtopic": "Logic concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The negation of $p\\wedge q$ is",
+  "options": [
+   "$p\\vee q$",
+   "$\\neg p\\vee\\neg q$",
+   "$\\neg p\\wedge\\neg q$",
+   "$\\neg p\\vee q$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $\\neg p\\vee\\neg q$.",
+  "id": "MATH-OL-1060"
+ }
+]

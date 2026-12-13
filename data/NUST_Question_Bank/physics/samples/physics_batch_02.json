@@ -1,0 +1,283 @@
+[
+ {
+  "id": "PHY-S2-01",
+  "topic": "WAV",
+  "style": "Numerical",
+  "question": "IR remote at 950 nm. Period of the EM wave? (c = 3.00×10⁸ m/s)",
+  "options": [
+   "3.17×10⁻¹⁵ s",
+   "9.50×10⁻⁷ s",
+   "3.17×10⁻¹² s",
+   "3.17×10⁻¹⁶ s"
+  ],
+  "answer": "A",
+  "solution": "T = λ/c = 950×10⁻⁹/3×10⁸ = 3.17×10⁻¹⁵ s."
+ },
+ {
+  "id": "PHY-S2-02",
+  "topic": "ELC",
+  "style": "Concept",
+  "question": "TTL gate receives 3.5 V. How is it recognised?",
+  "options": [
+   "Low (0)",
+   "High (1)",
+   "Needs amplification",
+   "Needs voltage conversion"
+  ],
+  "answer": "B",
+  "solution": "TTL: ≥ ~2 V is logic high."
+ },
+ {
+  "id": "PHY-S2-03",
+  "topic": "MEAS",
+  "style": "Formula",
+  "question": "How is fractional uncertainty calculated?",
+  "options": [
+   "Measured value × absolute uncertainty",
+   "Measured value / 100",
+   "Absolute uncertainty / measured value",
+   "Absolute uncertainty + measured value"
+  ],
+  "answer": "C",
+  "solution": "Fractional uncertainty = Δx / x."
+ },
+ {
+  "id": "PHY-S2-04",
+  "topic": "AC",
+  "style": "Numerical",
+  "question": "150 µF capacitor on 50 Hz AC. Capacitive reactance (1 d.p., π≈3.14)?",
+  "options": [
+   "2.1 Ω",
+   "21.2 Ω",
+   "212 Ω",
+   "0.047 Ω"
+  ],
+  "answer": "B",
+  "solution": "Xc = 1/(2πfC) = 1/(2×3.14×50×150×10⁻⁶) ≈ 21.2 Ω."
+ },
+ {
+  "id": "PHY-S2-05",
+  "topic": "CUR",
+  "style": "Numerical",
+  "question": "[REPEAT of S1-04] Heater 1200 W at 120 V on 60 V supply: new power?",
+  "options": [
+   "1125 W",
+   "600 W",
+   "300 W",
+   "900 W"
+  ],
+  "answer": "C",
+  "solution": "P ∝ V²: 1200/4 = 300 W.",
+  "repeat_of": "PHY-S1-04"
+ },
+ {
+  "id": "PHY-S2-06",
+  "topic": "NUC",
+  "style": "Concept",
+  "question": "Significance of RBE factor in radiation dosimetry?",
+  "options": [
+   "Total energy released in nuclear reaction",
+   "Rate of decay of isotope",
+   "Compares biological damage of different radiation types for same absorbed dose",
+   "Ratio of absorbed dose to exposure"
+  ],
+  "answer": "C",
+  "solution": "RBE = relative biological damage per equal absorbed dose."
+ },
+ {
+  "id": "PHY-S2-07",
+  "topic": "NUC",
+  "style": "Concept",
+  "question": "Radiation stopped by thin paper and slightly deflected by magnetic field. Most likely?",
+  "options": [
+   "Gamma rays",
+   "Beta particles",
+   "Alpha particles",
+   "Positrons"
+  ],
+  "answer": "C",
+  "solution": "Alpha: stopped by paper, heavy so only slightly deflected. Beta is not stopped by paper; gamma not deflected."
+ },
+ {
+  "id": "PHY-S2-08",
+  "topic": "WEN",
+  "style": "Concept",
+  "question": "On a force–displacement graph, how is net work found?",
+  "options": [
+   "Add only areas above axis",
+   "Signed sum of areas between curve and axis",
+   "Slope of curve",
+   "Max force × total time"
+  ],
+  "answer": "B",
+  "solution": "W = ∫F dx; areas below the axis count negative."
+ },
+ {
+  "id": "PHY-S2-09",
+  "topic": "SOL",
+  "style": "Concept",
+  "question": "Smallest 3-D structure repeating to form a crystalline solid?",
+  "options": [
+   "Molecule",
+   "Crystal lattice",
+   "Unit cell",
+   "Supercell"
+  ],
+  "answer": "C",
+  "solution": "The unit cell is the repeating building block."
+ },
+ {
+  "id": "PHY-S2-10",
+  "topic": "COM",
+  "style": "Applied",
+  "question": "Jungle outpost with severe electrical disturbances: AM or FM?",
+  "options": [
+   "AM, longer distance less attenuation",
+   "FM, designed to minimise effect of electrical interference",
+   "AM, more robust against fading",
+   "FM, higher frequency range for multiplexing"
+  ],
+  "answer": "B",
+  "solution": "Noise adds amplitude variation; FM carries information in frequency so is resistant to it."
+ },
+ {
+  "id": "PHY-S2-11",
+  "topic": "WAV",
+  "style": "Concept",
+  "question": "Points on a rope as a transverse periodic wave travels along it?",
+  "options": [
+   "Travel along with wave",
+   "Oscillate perpendicular to wave direction",
+   "Remain stationary",
+   "Rotate in circles"
+  ],
+  "answer": "B",
+  "solution": "Transverse wave: particle motion ⟂ propagation, no net transport."
+ },
+ {
+  "id": "PHY-S2-12",
+  "topic": "CUR",
+  "style": "Formula",
+  "question": "Relationship between emf E, terminal pd V, current I, internal resistance r?",
+  "options": [
+   "E = V − Ir",
+   "E = V + Ir",
+   "V = E + Ir",
+   "I = E/(V − r)"
+  ],
+  "answer": "B",
+  "solution": "V = E − Ir ⇒ E = V + Ir."
+ },
+ {
+  "id": "PHY-S2-13",
+  "topic": "ELC",
+  "style": "Concept",
+  "question": "Which bias lowers p-n junction barrier and allows substantial current?",
+  "options": [
+   "Reverse saturation",
+   "Zero bias",
+   "Forward bias",
+   "Avalanche breakdown"
+  ],
+  "answer": "C",
+  "solution": "Forward bias narrows depletion region."
+ },
+ {
+  "id": "PHY-S2-14",
+  "topic": "EMI",
+  "style": "Formula",
+  "question": "Flux through each turn Φ related to N, L, I?",
+  "options": [
+   "Φ = L/(N×I)",
+   "Φ = (N×I)/L",
+   "Φ = (L×I)/N",
+   "Φ = L×I×N"
+  ],
+  "answer": "C",
+  "solution": "NΦ = LI ⇒ Φ = LI/N."
+ },
+ {
+  "id": "PHY-S2-15",
+  "topic": "MEAS",
+  "style": "Concept",
+  "question": "Precision of a measurement is primarily determined by?",
+  "options": [
+   "Experimental design",
+   "Skill of experimenter",
+   "Instrument or device used",
+   "Number of significant figures"
+  ],
+  "answer": "C",
+  "solution": "Precision is limited by the instrument's resolution. (Arguable: sig figs reflect it.)"
+ },
+ {
+  "id": "PHY-S2-16",
+  "topic": "MOD",
+  "style": "Concept",
+  "question": "Primary function of a mass spectrograph?",
+  "options": [
+   "Generate high-energy particles",
+   "Measure temperature of vaporised elements",
+   "Separate isotopes and determine relative abundances and masses",
+   "Same, with accuracy of 0.01 u"
+  ],
+  "answer": "C",
+  "solution": "Marked C (general). D adds a specific accuracy claim not in the definition."
+ },
+ {
+  "id": "PHY-S2-17",
+  "topic": "WEN",
+  "style": "Applied",
+  "question": "Suitcase carried horizontally at constant velocity. Work done by hand?",
+  "options": [
+   "Positive",
+   "Negative",
+   "Zero, force perpendicular to displacement",
+   "Depends on velocity, work = force × velocity"
+  ],
+  "answer": "C",
+  "solution": "Hand force is vertical, displacement horizontal: W = Fd cos90° = 0."
+ },
+ {
+  "id": "PHY-S2-18",
+  "topic": "MOD",
+  "style": "Concept",
+  "question": "X-ray photon hits stationary electron; longer wavelength, deflected. Phenomenon?",
+  "options": [
+   "Photoelectric effect",
+   "Compton scattering",
+   "Pair production",
+   "Rayleigh scattering"
+  ],
+  "answer": "B",
+  "solution": "Wavelength increase after scattering from an electron = Compton effect."
+ },
+ {
+  "id": "PHY-S2-19",
+  "topic": "CUR",
+  "style": "Numerical",
+  "question": "Junction: 6 A in, one branch 2.5 A, other has 10 Ω. pd across 10 Ω?",
+  "options": [
+   "25 V",
+   "35 V",
+   "60 V",
+   "85 V"
+  ],
+  "answer": "B",
+  "solution": "I = 6 − 2.5 = 3.5 A; V = IR = 35 V."
+ },
+ {
+  "id": "PHY-S2-20",
+  "topic": "MOD",
+  "style": "Applied",
+  "question": "Astronaut at significant fraction of c. Earth observer's measurement of pulse rate?",
+  "options": [
+   "Faster",
+   "Slower",
+   "Same",
+   "No pulse"
+  ],
+  "answer": "B",
+  "solution": "Time dilation: moving clocks (and pulse) run slow."
+ }
+]

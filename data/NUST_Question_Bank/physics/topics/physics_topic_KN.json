@@ -1,0 +1,1442 @@
+[
+ {
+  "topic": "Kinematics",
+  "subtopic": "meeting time",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "Two cars 100 m apart move towards each other at 30 m/s and 10 m/s. After how long do they meet?",
+  "options": [
+   "2.5 s",
+   "3.33 s",
+   "5 s",
+   "10 s"
+  ],
+  "answer": "A",
+  "solution": "Relative speed = 30 + 10 = 40 m/s; t = d/v = 2.5 s.",
+  "id": "PHY-KN-1001"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A body thrown horizontally from a height and one dropped from the same height reach the ground",
+  "options": [
+   "at the same time",
+   "the thrown one first",
+   "the dropped one later by u/g",
+   "at different times depending on mass"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is at the same time.",
+  "id": "PHY-KN-1002"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "kinematics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A car brakes to rest with constant deceleration. If the initial speed is doubled with all other quantities held constant, what happens to the stopping time?",
+  "options": [
+   "It doubles",
+   "It remains unchanged",
+   "It becomes four times as large",
+   "It is halved"
+  ],
+  "answer": "A",
+  "solution": "stopping time ∝ (initial speed)^(1), so changing the initial speed by a factor 2 changes the stopping time by 2^(1) = 2.",
+  "id": "PHY-KN-1003"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "free fall",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A stone is dropped from rest from a height of 80 m. Ignoring air resistance, what is its speed just before hitting the ground? (Use g = 9.8 m/s².)",
+  "options": [
+   "784 m/s",
+   "39.6 m/s",
+   "28 m/s",
+   "19.8 m/s"
+  ],
+  "answer": "B",
+  "solution": "v = √(2gh) = √(2×9.8×80) = 39.6 m/s.",
+  "id": "PHY-KN-1004"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A body can have zero velocity but non-zero acceleration at",
+  "options": [
+   "the highest point of a vertical throw",
+   "rest on a table",
+   "uniform circular motion",
+   "uniform motion on a straight line"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is the highest point of a vertical throw.",
+  "id": "PHY-KN-1005"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "At the top of its trajectory, the velocity of a projectile launched at an angle is",
+  "options": [
+   "horizontal",
+   "vertical",
+   "zero",
+   "directed along the original direction"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is horizontal.",
+  "id": "PHY-KN-1006"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "v² = u² + 2as",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A car starts at 3 m/s and accelerates uniformly at 6 m/s² over a distance of 40 m. What is its final speed?",
+  "options": [
+   "489 m/s",
+   "15.5 m/s",
+   "22.1 m/s",
+   "243 m/s"
+  ],
+  "answer": "C",
+  "solution": "v² = u² + 2as = 489, v = 22.1 m/s.",
+  "id": "PHY-KN-1007"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "v² = u² + 2as",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A car starts at 4 m/s and accelerates uniformly at 6 m/s² over a distance of 50 m. What is its final speed?",
+  "options": [
+   "49.6 m/s",
+   "28.5 m/s",
+   "17.3 m/s",
+   "24.8 m/s"
+  ],
+  "answer": "D",
+  "solution": "v² = u² + 2as = 616, v = 24.8 m/s.",
+  "id": "PHY-KN-1008"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "vertical throw",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A ball is thrown vertically upward with a speed of 10 m/s. What maximum height does it reach? (Use g = 9.8 m/s².)",
+  "options": [
+   "490 m",
+   "2.55 m",
+   "5.1 m",
+   "10.2 m"
+  ],
+  "answer": "C",
+  "solution": "H = u²/2g = 10²/(2×9.8) = 5.1 m.",
+  "id": "PHY-KN-1009"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "kinematics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A projectile is launched at a fixed angle. If the launch speed is doubled with all other quantities held constant, what happens to the maximum height?",
+  "options": [
+   "It becomes four times as large",
+   "It remains unchanged",
+   "It doubles",
+   "It becomes sixteen times as large"
+  ],
+  "answer": "A",
+  "solution": "maximum height ∝ (launch speed)^(2), so changing the launch speed by a factor 2 changes the maximum height by 2^(2) = 4.",
+  "id": "PHY-KN-1010"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "average speed",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A car covers the first half of a journey at 60 km/h and the second half (the same distance) at 30 km/h. What is its average speed for the whole journey?",
+  "options": [
+   "45 km/h",
+   "40 km/h",
+   "20 km/h",
+   "42.4 km/h"
+  ],
+  "answer": "B",
+  "solution": "Average speed = total distance / total time = 2v₁v₂/(v₁+v₂) = 40 km/h.",
+  "id": "PHY-KN-1011"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "kinematic quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in m?",
+  "options": [
+   "time",
+   "displacement",
+   "acceleration",
+   "jerk"
+  ],
+  "answer": "B",
+  "solution": "The SI unit of displacement is m.",
+  "id": "PHY-KN-1012"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "v = u + at",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A car starts with a velocity of 0 m/s and accelerates uniformly at 5 m/s² for 10 s. What is its final velocity?",
+  "options": [
+   "100 m/s",
+   "50 m/s",
+   "250 m/s",
+   "5 m/s"
+  ],
+  "answer": "B",
+  "solution": "v = u + at = 0 + 5×10 = 50 m/s.",
+  "id": "PHY-KN-1013"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "kinematics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A projectile is launched at a fixed angle. If the launch speed is quadrupled with all other quantities held constant, what happens to the horizontal range?",
+  "options": [
+   "It becomes one-sixteenth of its value",
+   "It becomes eight times as large",
+   "It becomes four times as large",
+   "It becomes sixteen times as large"
+  ],
+  "answer": "D",
+  "solution": "horizontal range ∝ (launch speed)^(2), so changing the launch speed by a factor 4 changes the horizontal range by 4^(2) = 16.",
+  "id": "PHY-KN-1014"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "kinematics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A car brakes to rest with constant deceleration. If the initial speed is reduced to one-quarter with all other quantities held constant, what happens to the stopping time?",
+  "options": [
+   "It remains unchanged",
+   "It becomes one-quarter of its value",
+   "It becomes one-sixteenth of its value",
+   "It becomes four times as large"
+  ],
+  "answer": "B",
+  "solution": "stopping time ∝ (initial speed)^(1), so changing the initial speed by a factor 1/4 changes the stopping time by 1/4^(1) = 1/4.",
+  "id": "PHY-KN-1015"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "horizontal projection",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A ball rolls off a horizontal table-top that is 45 m high with a horizontal speed of 20 m/s. How far from the base of the table does it land? (Use g = 9.8 m/s².)",
+  "options": [
+   "184 m",
+   "60.6 m",
+   "42.9 m",
+   "121 m"
+  ],
+  "answer": "B",
+  "solution": "t = √(2h/g) = 3.03 s; R = ut = 60.6 m.",
+  "id": "PHY-KN-1016"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "v = u + at",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A car starts with a velocity of 20 m/s and accelerates uniformly at 0.5 m/s² for 10 s. What is its final velocity?",
+  "options": [
+   "25 m/s",
+   "225 m/s",
+   "15 m/s",
+   "5 m/s"
+  ],
+  "answer": "A",
+  "solution": "v = u + at = 20 + 0.5×10 = 25 m/s.",
+  "id": "PHY-KN-1017"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "kinematics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A projectile is launched at a fixed angle. If the launch speed is reduced to one-third with all other quantities held constant, what happens to the horizontal range?",
+  "options": [
+   "It becomes one-third of its value",
+   "It remains unchanged",
+   "It becomes one-ninth of its value",
+   "It triples"
+  ],
+  "answer": "C",
+  "solution": "horizontal range ∝ (launch speed)^(2), so changing the launch speed by a factor 1/3 changes the horizontal range by 1/3^(2) = 1/9.",
+  "id": "PHY-KN-1018"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "kinematics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A projectile is launched at a fixed angle. If the launch speed is halved with all other quantities held constant, what happens to the maximum height?",
+  "options": [
+   "It becomes one-eighth of its value",
+   "It becomes one-quarter of its value",
+   "It becomes one-sixteenth of its value",
+   "It becomes four times as large"
+  ],
+  "answer": "B",
+  "solution": "maximum height ∝ (launch speed)^(2), so changing the launch speed by a factor 1/2 changes the maximum height by 1/2^(2) = 1/4.",
+  "id": "PHY-KN-1019"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "kinematic quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of time?",
+  "options": [
+   "m",
+   "m/s³",
+   "s",
+   "m/s"
+  ],
+  "answer": "C",
+  "solution": "Time has SI unit s.",
+  "id": "PHY-KN-1020"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "braking",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A car travelling at 15 m/s brakes with a constant deceleration of 8 m/s². How long does it take to stop?",
+  "options": [
+   "0.938 s",
+   "0.533 s",
+   "1.88 s",
+   "120 s"
+  ],
+  "answer": "C",
+  "solution": "t = v/a = 1.88 s.",
+  "id": "PHY-KN-1021"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "kinematics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A projectile is launched at a fixed angle. If the launch speed is halved with all other quantities held constant, what happens to the horizontal range?",
+  "options": [
+   "It becomes one-eighth of its value",
+   "It becomes one-sixteenth of its value",
+   "It becomes one-quarter of its value",
+   "It becomes four times as large"
+  ],
+  "answer": "C",
+  "solution": "horizontal range ∝ (launch speed)^(2), so changing the launch speed by a factor 1/2 changes the horizontal range by 1/2^(2) = 1/4.",
+  "id": "PHY-KN-1022"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Displacement of a body that returns to its starting point is",
+  "options": [
+   "double the distance",
+   "zero",
+   "always positive",
+   "equal to the distance"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is zero.",
+  "id": "PHY-KN-1023"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "free fall",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A ball is released from rest from a height of 30 m. Ignoring air resistance, how long does it take to reach the ground? (Use g = 9.8 m/s².)",
+  "options": [
+   "6.12 s",
+   "2.47 s",
+   "0.875 s",
+   "4.95 s"
+  ],
+  "answer": "B",
+  "solution": "t = √(2h/g) = √(2×30/9.8) = 2.47 s.",
+  "id": "PHY-KN-1024"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Relative velocity of A with respect to B is",
+  "options": [
+   "v_A × v_B",
+   "v_B − v_A",
+   "v_A − v_B",
+   "v_A + v_B"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is v_A − v_B.",
+  "id": "PHY-KN-1025"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "braking",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A car travelling at 25 m/s brakes with a constant deceleration of 10 m/s². What distance does it travel before stopping?",
+  "options": [
+   "3120 m",
+   "2.5 m",
+   "15.6 m",
+   "31.2 m"
+  ],
+  "answer": "D",
+  "solution": "s = v²/2a = 25²/(2×10) = 31.2 m.",
+  "id": "PHY-KN-1026"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "average speed",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A car covers the first half of a journey at 60 km/h and the second half (the same distance) at 120 km/h. What is its average speed for the whole journey?",
+  "options": [
+   "84.9 km/h",
+   "80 km/h",
+   "40 km/h",
+   "90 km/h"
+  ],
+  "answer": "B",
+  "solution": "Average speed = total distance / total time = 2v₁v₂/(v₁+v₂) = 80 km/h.",
+  "id": "PHY-KN-1027"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "kinematic quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a scalar quantity?",
+  "options": [
+   "acceleration",
+   "speed",
+   "velocity",
+   "displacement"
+  ],
+  "answer": "B",
+  "solution": "Speed has magnitude only.",
+  "id": "PHY-KN-1028"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "free fall",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A ball is released from rest from a height of 80 m. Ignoring air resistance, how long does it take to reach the ground? (Use g = 9.8 m/s².)",
+  "options": [
+   "39.6 s",
+   "4.04 s",
+   "16.3 s",
+   "8.16 s"
+  ],
+  "answer": "B",
+  "solution": "t = √(2h/g) = √(2×80/9.8) = 4.04 s.",
+  "id": "PHY-KN-1029"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "projectile",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A projectile is launched at 20 m/s at 30° above the horizontal. What is its time of flight? (Use g = 9.8 m/s².)",
+  "options": [
+   "2.04 s",
+   "4.08 s",
+   "1.02 s",
+   "3.53 s"
+  ],
+  "answer": "A",
+  "solution": "T = 2u sinθ / g = 2.04 s.",
+  "id": "PHY-KN-1030"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The acceleration of a body in free fall near the Earth's surface (ignoring air) is",
+  "options": [
+   "inversely proportional to its mass",
+   "zero",
+   "proportional to its mass",
+   "independent of its mass"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is independent of its mass.",
+  "id": "PHY-KN-1031"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Instantaneous velocity is the",
+  "options": [
+   "distance divided by total time",
+   "rate of change of speed squared",
+   "average of initial and final velocities",
+   "limit of displacement/time as time interval tends to zero"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is limit of displacement/time as time interval tends to zero.",
+  "id": "PHY-KN-1032"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "projectile",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A projectile is launched at 20 m/s at 45° above the horizontal. What is its maximum height? (Use g = 9.8 m/s².)",
+  "options": [
+   "20.4 m",
+   "40.8 m",
+   "10.2 m",
+   "0.102 m"
+  ],
+  "answer": "C",
+  "solution": "H = u² sin²θ / 2g = 10.2 m.",
+  "id": "PHY-KN-1033"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "formula",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "Which formula gives the maximum height of a projectile of speed u at angle θ?",
+  "options": [
+   "u sinθ / g",
+   "u² sin²θ / 2g",
+   "u² cos²θ / 2g",
+   "u² sin2θ / g"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is u² sin²θ / 2g.",
+  "id": "PHY-KN-1034"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "kinematics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A body falls freely from rest. If the height is reduced to one-quarter with all other quantities held constant, what happens to the speed on reaching the ground?",
+  "options": [
+   "It becomes four times as large",
+   "It becomes one-quarter of its value",
+   "It doubles",
+   "It is halved"
+  ],
+  "answer": "D",
+  "solution": "speed on reaching the ground ∝ (height)^(1/2), so changing the height by a factor 1/4 changes the speed on reaching the ground by 1/4^(1/2) = 1/2.",
+  "id": "PHY-KN-1035"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "kinematic quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of velocity?",
+  "options": [
+   "m/s",
+   "m/s²",
+   "s",
+   "m/s³"
+  ],
+  "answer": "A",
+  "solution": "Velocity has SI unit m/s.",
+  "id": "PHY-KN-1036"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Terminal velocity is reached when",
+  "options": [
+   "gravity vanishes",
+   "the body stops",
+   "the net force is double the weight",
+   "the drag force equals the weight"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is the drag force equals the weight.",
+  "id": "PHY-KN-1037"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "graphs",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The slope of a displacement–time graph gives",
+  "options": [
+   "distance",
+   "velocity",
+   "acceleration",
+   "speed squared"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is velocity.",
+  "id": "PHY-KN-1038"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "kinematic quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in m/s?",
+  "options": [
+   "jerk",
+   "velocity",
+   "time",
+   "acceleration"
+  ],
+  "answer": "B",
+  "solution": "The SI unit of velocity is m/s.",
+  "id": "PHY-KN-1039"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "v² = u² + 2as",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A car starts at 4 m/s and accelerates uniformly at 6 m/s² over a distance of 20 m. What is its final speed?",
+  "options": [
+   "32 m/s",
+   "124 m/s",
+   "256 m/s",
+   "16 m/s"
+  ],
+  "answer": "D",
+  "solution": "v² = u² + 2as = 256, v = 16 m/s.",
+  "id": "PHY-KN-1040"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "s = ut + ½at²",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A cyclist with an initial speed of 10 m/s accelerates uniformly at 2 m/s² for 6 s. How far does the cyclist travel in this time?",
+  "options": [
+   "132 m",
+   "96 m",
+   "46 m",
+   "60 m"
+  ],
+  "answer": "B",
+  "solution": "s = ut + ½at² = 96 m.",
+  "id": "PHY-KN-1041"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "formula",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "Which formula gives the horizontal range of a projectile of speed u at angle θ?",
+  "options": [
+   "u² sin²θ / 2g",
+   "2u sinθ / g",
+   "u² sin2θ / g",
+   "u² cosθ / g"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is u² sin2θ / g.",
+  "id": "PHY-KN-1042"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "projectile",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A projectile is launched at 30 m/s at 60° above the horizontal. What is its horizontal range? (Use g = 9.8 m/s².)",
+  "options": [
+   "119 m",
+   "39.8 m",
+   "79.5 m",
+   "91.8 m"
+  ],
+  "answer": "C",
+  "solution": "R = u² sin2θ / g = 79.5 m.",
+  "id": "PHY-KN-1043"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "projectile",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A projectile is launched at 40 m/s at 30° above the horizontal. What is its horizontal range? (Use g = 9.8 m/s².)",
+  "options": [
+   "163 m",
+   "141 m",
+   "70.7 m",
+   "81.6 m"
+  ],
+  "answer": "B",
+  "solution": "R = u² sin2θ / g = 141 m.",
+  "id": "PHY-KN-1044"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "kinematics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A body falls freely from rest. If the height is reduced to one-quarter with all other quantities held constant, what happens to the time of fall?",
+  "options": [
+   "It is halved",
+   "It doubles",
+   "It remains unchanged",
+   "It becomes one-quarter of its value"
+  ],
+  "answer": "A",
+  "solution": "time of fall ∝ (height)^(1/2), so changing the height by a factor 1/4 changes the time of fall by 1/4^(1/2) = 1/2.",
+  "id": "PHY-KN-1045"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "v² = u² + 2as",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A car starts at 10 m/s and accelerates uniformly at 5 m/s² over a distance of 100 m. What is its final speed?",
+  "options": [
+   "510 m/s",
+   "22.4 m/s",
+   "33.2 m/s",
+   "1100 m/s"
+  ],
+  "answer": "C",
+  "solution": "v² = u² + 2as = 1100, v = 33.2 m/s.",
+  "id": "PHY-KN-1046"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "free fall",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A stone is dropped from rest from a height of 45 m. Ignoring air resistance, what is its speed just before hitting the ground? (Use g = 9.8 m/s².)",
+  "options": [
+   "29.7 m/s",
+   "441 m/s",
+   "2.14 m/s",
+   "14.8 m/s"
+  ],
+  "answer": "A",
+  "solution": "v = √(2gh) = √(2×9.8×45) = 29.7 m/s.",
+  "id": "PHY-KN-1047"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "average speed",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A car covers the first half of a journey at 40 km/h and the second half (the same distance) at 60 km/h. What is its average speed for the whole journey?",
+  "options": [
+   "50 km/h",
+   "49 km/h",
+   "24 km/h",
+   "48 km/h"
+  ],
+  "answer": "D",
+  "solution": "Average speed = total distance / total time = 2v₁v₂/(v₁+v₂) = 48 km/h.",
+  "id": "PHY-KN-1048"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "v = u + at",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A train's speed increases uniformly from 5 m/s to 14 m/s in 6 s. What is its acceleration?",
+  "options": [
+   "84 m/s²",
+   "1.5 m/s²",
+   "2.33 m/s²",
+   "3.17 m/s²"
+  ],
+  "answer": "B",
+  "solution": "a = (v − u)/t = 1.5 m/s².",
+  "id": "PHY-KN-1049"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The slope of a distance–time graph can never be",
+  "options": [
+   "zero",
+   "constant",
+   "negative",
+   "positive"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is negative.",
+  "id": "PHY-KN-1050"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Two trains moving in opposite directions at speeds v₁ and v₂ have relative speed",
+  "options": [
+   "v₁ + v₂",
+   "(v₁ + v₂)/2",
+   "v₁ − v₂",
+   "v₁v₂"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is v₁ + v₂.",
+  "id": "PHY-KN-1051"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "graphs",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The slope of a velocity–time graph is steeper for a body with",
+  "options": [
+   "greater displacement",
+   "greater acceleration",
+   "greater mass",
+   "greater velocity"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is greater acceleration.",
+  "id": "PHY-KN-1052"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "graphs",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A straight inclined line on a displacement–time graph indicates",
+  "options": [
+   "increasing acceleration",
+   "uniform acceleration",
+   "uniform velocity",
+   "rest"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is uniform velocity.",
+  "id": "PHY-KN-1053"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "kinematics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A car brakes to rest with constant deceleration. If the initial speed is doubled with all other quantities held constant, what happens to the stopping distance?",
+  "options": [
+   "It remains unchanged",
+   "It becomes four times as large",
+   "It becomes eight times as large",
+   "It doubles"
+  ],
+  "answer": "B",
+  "solution": "stopping distance ∝ (initial speed)^(2), so changing the initial speed by a factor 2 changes the stopping distance by 2^(2) = 4.",
+  "id": "PHY-KN-1054"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "s = ut + ½at²",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A cyclist with an initial speed of 0 m/s accelerates uniformly at 1 m/s² for 2 s. How far does the cyclist travel in this time?",
+  "options": [
+   "1 m",
+   "0.02 m",
+   "2 m",
+   "4 m"
+  ],
+  "answer": "C",
+  "solution": "s = ut + ½at² = 2 m.",
+  "id": "PHY-KN-1055"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "projectile",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A projectile is launched at 40 m/s at 60° above the horizontal. What is its horizontal range? (Use g = 9.8 m/s².)",
+  "options": [
+   "70.7 m",
+   "94.3 m",
+   "163 m",
+   "141 m"
+  ],
+  "answer": "D",
+  "solution": "R = u² sin2θ / g = 141 m.",
+  "id": "PHY-KN-1056"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "formula",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The average velocity for uniformly accelerated motion is",
+  "options": [
+   "√(uv)",
+   "uv",
+   "(u + v)/2",
+   "(v − u)/2"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is (u + v)/2.",
+  "id": "PHY-KN-1057"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "kinematics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A projectile is launched at a fixed angle. If the launch speed is reduced to one-quarter with all other quantities held constant, what happens to the maximum height?",
+  "options": [
+   "It becomes one-sixteenth of its value",
+   "It becomes four times as large",
+   "It becomes one-quarter of its value",
+   "It remains unchanged"
+  ],
+  "answer": "A",
+  "solution": "maximum height ∝ (launch speed)^(2), so changing the launch speed by a factor 1/4 changes the maximum height by 1/4^(2) = 1/16.",
+  "id": "PHY-KN-1058"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "kinematics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A body falls freely from rest. If the height is increased to nine times with all other quantities held constant, what happens to the time of fall?",
+  "options": [
+   "It remains unchanged",
+   "It becomes nine times as large",
+   "It becomes one-third of its value",
+   "It triples"
+  ],
+  "answer": "D",
+  "solution": "time of fall ∝ (height)^(1/2), so changing the height by a factor 9 changes the time of fall by 9^(1/2) = 3.",
+  "id": "PHY-KN-1059"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "vertical throw",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A ball is thrown vertically upward with a speed of 40 m/s. What maximum height does it reach? (Use g = 9.8 m/s².)",
+  "options": [
+   "163 m",
+   "40.8 m",
+   "7840 m",
+   "81.6 m"
+  ],
+  "answer": "D",
+  "solution": "H = u²/2g = 40²/(2×9.8) = 81.6 m.",
+  "id": "PHY-KN-1060"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In the absence of air, a feather and a coin dropped from the same height",
+  "options": [
+   "the coin reaches first",
+   "the feather reaches first",
+   "reach the ground together",
+   "the heavier lands twice as fast"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is reach the ground together.",
+  "id": "PHY-KN-1061"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "s = ut + ½at²",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A cyclist with an initial speed of 2 m/s accelerates uniformly at 3 m/s² for 3 s. How far does the cyclist travel in this time?",
+  "options": [
+   "15.5 m",
+   "19.5 m",
+   "33 m",
+   "6 m"
+  ],
+  "answer": "B",
+  "solution": "s = ut + ½at² = 19.5 m.",
+  "id": "PHY-KN-1062"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "vertical throw",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A ball is thrown vertically upward with a speed of 20 m/s. What maximum height does it reach? (Use g = 9.8 m/s².)",
+  "options": [
+   "1960 m",
+   "40.8 m",
+   "20.4 m",
+   "10.2 m"
+  ],
+  "answer": "C",
+  "solution": "H = u²/2g = 20²/(2×9.8) = 20.4 m.",
+  "id": "PHY-KN-1063"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "graphs",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The slope of a velocity–time graph gives",
+  "options": [
+   "velocity",
+   "acceleration",
+   "jerk",
+   "displacement"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is acceleration.",
+  "id": "PHY-KN-1064"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "meeting time",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "Two cars 100 m apart move towards each other at 30 m/s and 15 m/s. After how long do they meet?",
+  "options": [
+   "2.22 s",
+   "6.67 s",
+   "3.33 s",
+   "4.44 s"
+  ],
+  "answer": "A",
+  "solution": "Relative speed = 30 + 15 = 45 m/s; t = d/v = 2.22 s.",
+  "id": "PHY-KN-1065"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "v-t graph",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A velocity–time graph shows a body's velocity rising uniformly from 0 to 12 m/s in 10 s and then staying constant for another 10 s. What is the total distance travelled?",
+  "options": [
+   "240 m",
+   "180 m",
+   "120 m",
+   "60 m"
+  ],
+  "answer": "B",
+  "solution": "Area under the graph = ½×10×12 + 12×10 = 180 m.",
+  "id": "PHY-KN-1066"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The distance covered by a body falling from rest is proportional to",
+  "options": [
+   "the square of the time",
+   "the time",
+   "the cube of the time",
+   "the square root of the time"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is the square of the time.",
+  "id": "PHY-KN-1067"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "kinematic quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a scalar quantity?",
+  "options": [
+   "velocity",
+   "displacement",
+   "time",
+   "jerk"
+  ],
+  "answer": "C",
+  "solution": "Time has magnitude only.",
+  "id": "PHY-KN-1068"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "graphs",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The area under a velocity–time graph gives",
+  "options": [
+   "displacement",
+   "acceleration",
+   "force",
+   "velocity"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is displacement.",
+  "id": "PHY-KN-1069"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "free fall",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A stone is dropped from rest from a height of 10 m. Ignoring air resistance, what is its speed just before hitting the ground? (Use g = 9.8 m/s².)",
+  "options": [
+   "14 m/s",
+   "7 m/s",
+   "98 m/s",
+   "196 m/s"
+  ],
+  "answer": "A",
+  "solution": "v = √(2gh) = √(2×9.8×10) = 14 m/s.",
+  "id": "PHY-KN-1070"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "horizontal projection",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A ball rolls off a horizontal table-top that is 20 m high with a horizontal speed of 4 m/s. How far from the base of the table does it land? (Use g = 9.8 m/s².)",
+  "options": [
+   "16.2 m",
+   "20 m",
+   "5.71 m",
+   "8.08 m"
+  ],
+  "answer": "D",
+  "solution": "t = √(2h/g) = 2.02 s; R = ut = 8.08 m.",
+  "id": "PHY-KN-1071"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "horizontal projection",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A ball rolls off a horizontal table-top that is 80 m high with a horizontal speed of 4 m/s. How long is it in the air? (Use g = 9.8 m/s².)",
+  "options": [
+   "16.3 s",
+   "0.408 s",
+   "8.16 s",
+   "4.04 s"
+  ],
+  "answer": "D",
+  "solution": "The vertical motion is free fall: t = √(2h/g) = 4.04 s.",
+  "id": "PHY-KN-1072"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Distance differs from displacement because distance",
+  "options": [
+   "is a scalar and displacement is a vector",
+   "is a vector",
+   "is always smaller",
+   "can never be zero"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is is a scalar and displacement is a vector.",
+  "id": "PHY-KN-1073"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "v-t graph",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A velocity–time graph shows a body's velocity rising uniformly from 0 to 30 m/s in 6 s and then staying constant for another 3 s. What is the total distance travelled?",
+  "options": [
+   "270 m",
+   "180 m",
+   "135 m",
+   "90 m"
+  ],
+  "answer": "B",
+  "solution": "Area under the graph = ½×6×30 + 30×3 = 180 m.",
+  "id": "PHY-KN-1074"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "nth second",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A body starting with a velocity of 4 m/s moves with a uniform acceleration of 8 m/s². How far does it travel in the 3rd second of its motion?",
+  "options": [
+   "32 m",
+   "28 m",
+   "48 m",
+   "24 m"
+  ],
+  "answer": "D",
+  "solution": "s_n = u + a(2n − 1)/2 = 24 m.",
+  "id": "PHY-KN-1075"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "vertical throw",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A ball is thrown vertically upward with a speed of 30 m/s. What maximum height does it reach? (Use g = 9.8 m/s².)",
+  "options": [
+   "91.8 m",
+   "45.9 m",
+   "4410 m",
+   "23 m"
+  ],
+  "answer": "B",
+  "solution": "H = u²/2g = 30²/(2×9.8) = 45.9 m.",
+  "id": "PHY-KN-1076"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "formula",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "Which formula gives the time of flight of a projectile of speed u at angle θ?",
+  "options": [
+   "2u cosθ / g",
+   "u² sin2θ / g",
+   "2u sinθ / g",
+   "u sinθ / 2g"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is 2u sinθ / g.",
+  "id": "PHY-KN-1077"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "graphs",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A curved (parabolic) displacement–time graph indicates",
+  "options": [
+   "zero velocity",
+   "uniform velocity",
+   "uniform acceleration",
+   "rest"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is uniform acceleration.",
+  "id": "PHY-KN-1078"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "kinematic quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the acceleration?",
+  "options": [
+   "a = t/v",
+   "a = dv/dt",
+   "a = v/t²",
+   "a = v·t"
+  ],
+  "answer": "B",
+  "solution": "Acceleration = a = dv/dt.",
+  "id": "PHY-KN-1079"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "braking",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A car travelling at 10 m/s brakes with a constant deceleration of 5 m/s². What distance does it travel before stopping?",
+  "options": [
+   "2 m",
+   "20 m",
+   "10 m",
+   "25 m"
+  ],
+  "answer": "C",
+  "solution": "s = v²/2a = 10²/(2×5) = 10 m.",
+  "id": "PHY-KN-1080"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "kinematic quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the jerk?",
+  "options": [
+   "j = dv/dt",
+   "j = a/t²",
+   "j = a·t",
+   "j = da/dt"
+  ],
+  "answer": "D",
+  "solution": "Jerk = j = da/dt.",
+  "id": "PHY-KN-1081"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The expression v = u + at holds only when",
+  "options": [
+   "acceleration is variable",
+   "velocity is constant",
+   "the body is at rest",
+   "acceleration is constant"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is acceleration is constant.",
+  "id": "PHY-KN-1082"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "formula",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The distance travelled in the nth second of uniformly accelerated motion is",
+  "options": [
+   "u + a(2n − 1)/2",
+   "u + a(2n + 1)/2",
+   "u + a(n − 1)",
+   "u + an²"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is u + a(2n − 1)/2.",
+  "id": "PHY-KN-1083"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "kinematics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A body falls freely from rest. If the height is increased to sixteen times with all other quantities held constant, what happens to the time of fall?",
+  "options": [
+   "It becomes sixteen times as large",
+   "It becomes eight times as large",
+   "It becomes four times as large",
+   "It becomes one-quarter of its value"
+  ],
+  "answer": "C",
+  "solution": "time of fall ∝ (height)^(1/2), so changing the height by a factor 16 changes the time of fall by 16^(1/2) = 4.",
+  "id": "PHY-KN-1084"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "At the highest point of a vertical throw, the acceleration of the ball is",
+  "options": [
+   "zero",
+   "g, directed downward",
+   "2g downward",
+   "g, directed upward"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is g, directed downward.",
+  "id": "PHY-KN-1085"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "meeting time",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "Two cars 450 m apart move towards each other at 30 m/s and 30 m/s. After how long do they meet?",
+  "options": [
+   "7.5 s",
+   "15 s",
+   "11.2 s",
+   "2.5 s"
+  ],
+  "answer": "A",
+  "solution": "Relative speed = 30 + 30 = 60 m/s; t = d/v = 7.5 s.",
+  "id": "PHY-KN-1086"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "kinematic quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the velocity?",
+  "options": [
+   "v = ds/dt",
+   "v = t/s",
+   "v = s/t²",
+   "v = s·t"
+  ],
+  "answer": "A",
+  "solution": "Velocity = v = ds/dt.",
+  "id": "PHY-KN-1087"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "v = u + at",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A body moving at 10 m/s accelerates uniformly at 0.5 m/s² until its speed becomes 12 m/s. How long does this take?",
+  "options": [
+   "44 s",
+   "2 s",
+   "1 s",
+   "4 s"
+  ],
+  "answer": "D",
+  "solution": "t = (v − u)/a = (12 − 10)/0.5 = 4 s.",
+  "id": "PHY-KN-1088"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "nth second",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A body starting with a velocity of 0 m/s moves with a uniform acceleration of 4 m/s². How far does it travel in the 4th second of its motion?",
+  "options": [
+   "14 m",
+   "8 m",
+   "32 m",
+   "18 m"
+  ],
+  "answer": "A",
+  "solution": "s_n = u + a(2n − 1)/2 = 14 m.",
+  "id": "PHY-KN-1089"
+ },
+ {
+  "topic": "Kinematics",
+  "subtopic": "vertical throw",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A stone is thrown vertically upward with a speed of 40 m/s and returns to the thrower's hand. What is the total time of flight? (Use g = 9.8 m/s².)",
+  "options": [
+   "4.08 s",
+   "8.16 s",
+   "2.04 s",
+   "163 s"
+  ],
+  "answer": "B",
+  "solution": "T = 2u/g = 2×40/9.8 = 8.16 s.",
+  "id": "PHY-KN-1090"
+ }
+]

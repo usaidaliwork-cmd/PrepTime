@@ -1,0 +1,3842 @@
+[
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The sum of a complex number and its conjugate is",
+  "options": [
+   "a complex number with non-zero imaginary part",
+   "zero always",
+   "purely imaginary",
+   "a real number"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is a real number.",
+  "id": "MATH-NS-1001"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "How many subsets does a set with 8 elements have?",
+  "options": [
+   "$255$",
+   "$264$",
+   "$256$",
+   "$257$"
+  ],
+  "answer": "C",
+  "solution": "A set with $n$ elements has $2^n$ subsets: $2^{8}=256$.",
+  "id": "MATH-NS-1002"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "De Morgan's law states that $(A\\cap B)'$ equals",
+  "options": [
+   "$A'\\cup B'$",
+   "$A\\cap B'$",
+   "$A\\cup B$",
+   "$A'\\cap B'$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $A'\\cup B'$.",
+  "id": "MATH-NS-1003"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Recurring decimals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Express $0.2\\overline{61}$ as a rational number $\\dfrac pq$ in lowest terms.",
+  "options": [
+   "$\\dfrac{259}{495}$",
+   "$\\dfrac{61}{98}$",
+   "$\\dfrac{731}{990}$",
+   "$\\dfrac{259}{990}$"
+  ],
+  "answer": "D",
+  "solution": "Let $x=0.2\\overline{61}$; shift the decimal to isolate the repeating block and subtract: $x=\\dfrac{259}{990}$.",
+  "id": "MATH-NS-1004"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following sets is NOT closed under division (excluding division by zero)?",
+  "options": [
+   "$\\mathbb{C}\\setminus\\{0\\}$",
+   "$\\mathbb{Q}\\setminus\\{0\\}$",
+   "$\\mathbb{R}\\setminus\\{0\\}$",
+   "$\\mathbb{Z}$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $\\mathbb{Z}$.",
+  "id": "MATH-NS-1005"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $n(A)=7$ and $n(B)=8$, find $n(A\\times B)$.",
+  "options": [
+   "$56$",
+   "$112$",
+   "$55$",
+   "$63$"
+  ],
+  "answer": "A",
+  "solution": "$n(A\\times B)=n(A)\\cdot n(B)=56$.",
+  "id": "MATH-NS-1006"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Formulae for complex numbers and surds",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The sum of all $n$-th roots of unity ($n\\ge2$) is",
+  "options": [
+   "$-1$",
+   "$1$",
+   "$0$",
+   "$n$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $0$.",
+  "id": "MATH-NS-1007"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $n(A)=4$ and $n(B)=3$, find $n(A\\times B)$.",
+  "options": [
+   "$6$",
+   "$8$",
+   "$12$",
+   "$11$"
+  ],
+  "answer": "C",
+  "solution": "$n(A\\times B)=n(A)\\cdot n(B)=12$.",
+  "id": "MATH-NS-1008"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "How many proper subsets does a set with 7 elements have?",
+  "options": [
+   "$127$",
+   "$128$",
+   "$254$",
+   "$126$"
+  ],
+  "answer": "A",
+  "solution": "Proper subsets exclude the set itself: $2^{7}-1=127$.",
+  "id": "MATH-NS-1009"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is rational?",
+  "options": [
+   "$-3$",
+   "$\\pi$",
+   "$e$",
+   "$2\\pi$"
+  ],
+  "answer": "A",
+  "solution": "A rational number can be written as $p/q$; its decimal expansion terminates or repeats.",
+  "id": "MATH-NS-1010"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Formulae for complex numbers and surds",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "If $\\omega$ is a complex cube root of unity, then $\\dfrac1\\omega$ equals",
+  "options": [
+   "$\\omega$",
+   "$\\omega^2$",
+   "$1$",
+   "$-\\omega$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $\\omega^2$.",
+  "id": "MATH-NS-1011"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is irrational?",
+  "options": [
+   "$-13$",
+   "$0.\\overline{3}$",
+   "$\\dfrac{1}{5}$",
+   "$\\sqrt[3]{2}$"
+  ],
+  "answer": "D",
+  "solution": "A number is irrational if it cannot be written as $p/q$; its decimal expansion neither terminates nor repeats.",
+  "id": "MATH-NS-1012"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "How many subsets with exactly 2 elements does a set with 3 elements have?",
+  "options": [
+   "$5$",
+   "$9$",
+   "$3$",
+   "$2$"
+  ],
+  "answer": "C",
+  "solution": "$\\binom{3}{2}=3$.",
+  "id": "MATH-NS-1013"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Let $U=\\{1,2,\\ldots,12\\}$, $A=\\{2,8,9,11\\}$ and $B=\\{1,3,6,7,8,9,11\\}$. Find $A\\cap B$.",
+  "options": [
+   "$\\{8,9,11\\}$",
+   "$\\{2\\}$",
+   "$\\{4,5,10,12\\}$",
+   "$\\{1,3,6,7\\}$"
+  ],
+  "answer": "A",
+  "solution": "Apply the definition of the operation element by element: $A\\cap B=\\{8,9,11\\}$.",
+  "id": "MATH-NS-1014"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "In a survey, 31 people read newspaper $A$, 34 read $B$ and 28 read $C$. Also 6 read both $A$ and $B$, 3 read both $B$ and $C$, 5 read both $C$ and $A$, and 1 read all three. How many read at least one newspaper?",
+  "options": [
+   "$79$",
+   "$78$",
+   "$80$",
+   "$81$"
+  ],
+  "answer": "C",
+  "solution": "$n(A\\cup B\\cup C)=31+34+28-6-3-5+1=80$.",
+  "id": "MATH-NS-1015"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Powers of i",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the value of $i^{133}$.",
+  "options": [
+   "$1$",
+   "$-i$",
+   "$i$",
+   "$-1$"
+  ],
+  "answer": "C",
+  "solution": "Since $i^4=1$, reduce the exponent modulo 4: $133\\equiv1 \\pmod 4$, so $i^{133}=i$.",
+  "id": "MATH-NS-1016"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Complex arithmetic",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Simplify $(4+4i)-(-5+4i)$.",
+  "options": [
+   "$-1+8i$",
+   "$9+8i$",
+   "$-9$",
+   "$9$"
+  ],
+  "answer": "D",
+  "solution": "Subtract real and imaginary parts separately.",
+  "id": "MATH-NS-1017"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is rational?",
+  "options": [
+   "$e$",
+   "$0.90$",
+   "$\\sqrt{2}+\\sqrt{3}$",
+   "$\\dfrac{\\sqrt{5}}{2}$"
+  ],
+  "answer": "B",
+  "solution": "A rational number can be written as $p/q$; its decimal expansion terminates or repeats.",
+  "id": "MATH-NS-1018"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is rational?",
+  "options": [
+   "$\\sqrt{18}$",
+   "$0.\\overline{3}$",
+   "$2\\pi$",
+   "$\\sqrt[3]{5}$"
+  ],
+  "answer": "B",
+  "solution": "A rational number can be written as $p/q$; its decimal expansion terminates or repeats.",
+  "id": "MATH-NS-1019"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Complex arithmetic",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the multiplicative inverse of $-3+3i$.",
+  "options": [
+   "$-\\dfrac{1}{3}-\\dfrac{1}{3}i$",
+   "$-\\dfrac{1}{6}+\\dfrac{1}{6}i$",
+   "$-3-3i$",
+   "$-\\dfrac{1}{6}-\\dfrac{1}{6}i$"
+  ],
+  "answer": "D",
+  "solution": "$z^{-1}=\\dfrac{\\bar z}{|z|^2}=\\dfrac{-3-3i}{18}=-\\dfrac{1}{6}-\\dfrac{1}{6}i$.",
+  "id": "MATH-NS-1020"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "In a survey, 29 people read newspaper $A$, 32 read $B$ and 35 read $C$. Also 5 read both $A$ and $B$, 8 read both $B$ and $C$, 8 read both $C$ and $A$, and 4 read all three. How many read at least one newspaper?",
+  "options": [
+   "$96$",
+   "$77$",
+   "$83$",
+   "$79$"
+  ],
+  "answer": "D",
+  "solution": "$n(A\\cup B\\cup C)=29+32+35-5-8-8+4=79$.",
+  "id": "MATH-NS-1021"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The polar form of a complex number $z$ with modulus $r$ and argument $\\theta$ is",
+  "options": [
+   "$r(\\cos\\theta+i\\sin\\theta)$",
+   "$r(\\cos\\theta-i\\sin\\theta)$",
+   "$r(\\sin\\theta+i\\cos\\theta)$",
+   "$r\\theta$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $r(\\cos\\theta+i\\sin\\theta)$.",
+  "id": "MATH-NS-1022"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Complex arithmetic",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $(4+3i)(x+iy)=20-10i$ where $x,y\\in\\mathbb{R}$, find the value of $x$.",
+  "options": [
+   "$2$",
+   "$-2$",
+   "$3$",
+   "$4$"
+  ],
+  "answer": "A",
+  "solution": "Divide by $4+3i$ (multiply by its conjugate) to get $x+iy=2-4i$, so $x=2$.",
+  "id": "MATH-NS-1023"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Formulae for complex numbers and surds",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "For $a,b>0$, $\\sqrt{a}+\\sqrt{b}$ is generally",
+  "options": [
+   "equal to $\\sqrt{a+b}$",
+   "not equal to $\\sqrt{a+b}$",
+   "equal to $a+b$",
+   "equal to $\\sqrt{ab}$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is not equal to $\\sqrt{a+b}$.",
+  "id": "MATH-NS-1024"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modular and binary operations",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "For the binary operation $a*b=\\dfrac{ab}{3}$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+  "options": [
+   "$3$",
+   "$1$",
+   "$-3$",
+   "$6$"
+  ],
+  "answer": "A",
+  "solution": "Solve $a*e=a$ for $e$: $e=3$.",
+  "id": "MATH-NS-1025"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is irrational?",
+  "options": [
+   "$0.\\overline{27}$",
+   "$\\dfrac{22}{7}$",
+   "$\\dfrac{6}{5}$",
+   "$1+\\sqrt{5}$"
+  ],
+  "answer": "D",
+  "solution": "A number is irrational if it cannot be written as $p/q$; its decimal expansion neither terminates nor repeats.",
+  "id": "MATH-NS-1026"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The number $0.\\overline{9}$ is equal to",
+  "options": [
+   "$1$",
+   "$0.99$",
+   "$\\dfrac{9}{10}$",
+   "$0.9$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $1$.",
+  "id": "MATH-NS-1027"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Formulae for complex numbers and surds",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "For complex numbers, $\\arg(z_1z_2)$ equals (up to multiples of $2\\pi$)",
+  "options": [
+   "$\\dfrac{\\arg z_1}{\\arg z_2}$",
+   "$\\arg z_1-\\arg z_2$",
+   "$\\arg z_1\\cdot\\arg z_2$",
+   "$\\arg z_1+\\arg z_2$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $\\arg z_1+\\arg z_2$.",
+  "id": "MATH-NS-1028"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Formulae for complex numbers and surds",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The value of $(1+i)^2$ is",
+  "options": [
+   "$2$",
+   "$1+2i$",
+   "$2i$",
+   "$-2i$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $2i$.",
+  "id": "MATH-NS-1029"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modular and binary operations",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "For the binary operation $a*b=\\dfrac{ab}{6}$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+  "options": [
+   "$-6$",
+   "$5$",
+   "$6$",
+   "$7$"
+  ],
+  "answer": "C",
+  "solution": "Solve $a*e=a$ for $e$: $e=6$.",
+  "id": "MATH-NS-1030"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which number is NOT a real number?",
+  "options": [
+   "$-\\sqrt[3]{8}$",
+   "$\\sqrt{-4}$",
+   "$\\sqrt{4}$",
+   "$\\pi$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $\\sqrt{-4}$.",
+  "id": "MATH-NS-1031"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Complex arithmetic",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find $(5+5i)^3$.",
+  "options": [
+   "$-250-250i$",
+   "$-250+250i$",
+   "$-245+250i$",
+   "$250-250i$"
+  ],
+  "answer": "B",
+  "solution": "Expand by repeated multiplication using $i^2=-1$: $-250+250i$.",
+  "id": "MATH-NS-1032"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is irrational?",
+  "options": [
+   "$\\sqrt{2}+\\sqrt{3}$",
+   "$\\sqrt[3]{64}$",
+   "$\\dfrac{22}{7}$",
+   "$\\sqrt{3}\\cdot\\sqrt{3}$"
+  ],
+  "answer": "A",
+  "solution": "A number is irrational if it cannot be written as $p/q$; its decimal expansion neither terminates nor repeats.",
+  "id": "MATH-NS-1033"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Formulae for complex numbers and surds",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The value of $\\sqrt{a}\\cdot\\sqrt{b}$ for $a,b\\ge0$ is",
+  "options": [
+   "$a\\sqrt b$",
+   "$\\sqrt{a+b}$",
+   "$\\sqrt{ab}$",
+   "$ab$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $\\sqrt{ab}$.",
+  "id": "MATH-NS-1034"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Two sets $A$ and $B$ are disjoint if",
+  "options": [
+   "$A\\cap B=\\varnothing$",
+   "$A\\subset B$",
+   "$A=B$",
+   "$A\\cup B=\\varnothing$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $A\\cap B=\\varnothing$.",
+  "id": "MATH-NS-1035"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Complex arithmetic",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find $(-2-4i)^2$.",
+  "options": [
+   "$16-12i$",
+   "$4+16i$",
+   "$-12+16i$",
+   "$-16+16i$"
+  ],
+  "answer": "C",
+  "solution": "Expand by repeated multiplication using $i^2=-1$: $-12+16i$.",
+  "id": "MATH-NS-1036"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Every composite number can be expressed as a product of primes. This is the",
+  "options": [
+   "Fundamental Theorem of Arithmetic",
+   "Euclid's postulate",
+   "Remainder Theorem",
+   "Division Algorithm"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is Fundamental Theorem of Arithmetic.",
+  "id": "MATH-NS-1037"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "In a group of 53 students, 23 like swimming, 25 like cycling and 22 like both. How many students like only swimming?",
+  "options": [
+   "$2$",
+   "$3$",
+   "$48$",
+   "$1$"
+  ],
+  "answer": "D",
+  "solution": "Only swimming $=n(A)-n(A\\cap B)=23-22=1$.",
+  "id": "MATH-NS-1038"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Formulae for complex numbers and surds",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "For complex numbers $z_1,z_2$, the modulus of the product $|z_1z_2|$ equals",
+  "options": [
+   "$|z_1||z_2|$",
+   "$|z_1|-|z_2|$",
+   "$|z_1|+|z_2|$",
+   "$|z_1|/|z_2|$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $|z_1||z_2|$.",
+  "id": "MATH-NS-1039"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The property $a(b+c)=ab+ac$ is called the",
+  "options": [
+   "commutative law",
+   "distributive law",
+   "closure law",
+   "associative law"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is distributive law.",
+  "id": "MATH-NS-1040"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Complex arithmetic",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the multiplicative inverse of $5-i$.",
+  "options": [
+   "$\\dfrac{5}{26}+\\dfrac{1}{26}i$",
+   "$\\dfrac{1}{5}+i$",
+   "$\\dfrac{5}{26}-\\dfrac{1}{26}i$",
+   "$5+i$"
+  ],
+  "answer": "A",
+  "solution": "$z^{-1}=\\dfrac{\\bar z}{|z|^2}=\\dfrac{5+i}{26}=\\dfrac{5}{26}+\\dfrac{1}{26}i$.",
+  "id": "MATH-NS-1041"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Surds",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Simplify $\\sqrt{32}$.",
+  "options": [
+   "$4\\sqrt{2}$",
+   "$16\\sqrt{2}$",
+   "$8$",
+   "$8\\sqrt{2}$"
+  ],
+  "answer": "A",
+  "solution": "Factor out the perfect square: $\\sqrt{32}=\\sqrt{16\\cdot2}=4\\sqrt{2}$.",
+  "id": "MATH-NS-1042"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $A\\subseteq B$ then $A\\cap B$ equals",
+  "options": [
+   "$B$",
+   "$A$",
+   "$A\\cup B$",
+   "$\\varnothing$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $A$.",
+  "id": "MATH-NS-1043"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is irrational?",
+  "options": [
+   "$1+\\sqrt{2}$",
+   "$\\sqrt{9}$",
+   "$\\sqrt[3]{64}$",
+   "$0.\\overline{3}$"
+  ],
+  "answer": "A",
+  "solution": "A number is irrational if it cannot be written as $p/q$; its decimal expansion neither terminates nor repeats.",
+  "id": "MATH-NS-1044"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $\\omega$ is a complex cube root of unity, then $1+\\omega+\\omega^2$ equals",
+  "options": [
+   "$1$",
+   "$3$",
+   "$-1$",
+   "$0$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $0$.",
+  "id": "MATH-NS-1045"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "In a group of 42 students, 21 like tea, 22 like coffee and 16 like both. How many students like neither tea nor coffee?",
+  "options": [
+   "$16$",
+   "$15$",
+   "$17$",
+   "$27$"
+  ],
+  "answer": "B",
+  "solution": "Union $=21+22-16=27$; so neither $=42-27=15$.",
+  "id": "MATH-NS-1046"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The sum of a rational number and an irrational number is",
+  "options": [
+   "always irrational",
+   "sometimes rational",
+   "always rational",
+   "always an integer"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is always irrational.",
+  "id": "MATH-NS-1047"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Polar form",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the principal argument of $z=-\\sqrt3-i$.",
+  "options": [
+   "$-\\dfrac{5\\pi}{6}$",
+   "$\\dfrac{\\pi}{4}$",
+   "$\\dfrac{5\\pi}{6}$",
+   "$\\dfrac{2\\pi}{3}$"
+  ],
+  "answer": "A",
+  "solution": "Locate $z$ in the Argand plane and use $\\theta=\\tan^{-1}(b/a)$ with the correct quadrant: $\\arg z=-\\dfrac{5\\pi}{6}$.",
+  "id": "MATH-NS-1048"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "In a survey, 31 people read newspaper $A$, 33 read $B$ and 30 read $C$. Also 4 read both $A$ and $B$, 9 read both $B$ and $C$, 4 read both $C$ and $A$, and 3 read all three. How many read at least one newspaper?",
+  "options": [
+   "$83$",
+   "$78$",
+   "$80$",
+   "$94$"
+  ],
+  "answer": "C",
+  "solution": "$n(A\\cup B\\cup C)=31+33+30-4-9-4+3=80$.",
+  "id": "MATH-NS-1049"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Let $U=\\{1,2,\\ldots,12\\}$, $A=\\{1,3,4,5,6,9,12\\}$ and $B=\\{1,5,6,9,10,11,12\\}$. Find $B-A$.",
+  "options": [
+   "$\\{3,4,10,11\\}$",
+   "$\\{1,5,6,9,12\\}$",
+   "$\\{2,7,8\\}$",
+   "$\\{10,11\\}$"
+  ],
+  "answer": "D",
+  "solution": "Apply the definition of the operation element by element: $B-A=\\{10,11\\}$.",
+  "id": "MATH-NS-1050"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modulus and conjugate",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find $|-20-21i|$.",
+  "options": [
+   "$41$",
+   "$29$",
+   "$420$",
+   "$841$"
+  ],
+  "answer": "B",
+  "solution": "$|a+bi|=\\sqrt{a^2+b^2}=\\sqrt{841}=29$.",
+  "id": "MATH-NS-1051"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is rational?",
+  "options": [
+   "$2\\pi$",
+   "$\\pi$",
+   "$\\sqrt{4}$",
+   "$e$"
+  ],
+  "answer": "C",
+  "solution": "A rational number can be written as $p/q$; its decimal expansion terminates or repeats.",
+  "id": "MATH-NS-1052"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $A=\\{x\\in\\mathbb{N} : x \\text{ is a multiple of } 7 \\text{ and } x<100\\}$, find $n(A)$.",
+  "options": [
+   "$12$",
+   "$28$",
+   "$14$",
+   "$13$"
+  ],
+  "answer": "C",
+  "solution": "List the elements: $\\{7,14,21,28,35,42,49,56,63,70,77,84,91,98\\}$, so $n(A)=14$.",
+  "id": "MATH-NS-1053"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Surds",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Simplify $\\sqrt{24}+\\sqrt{96}$.",
+  "options": [
+   "$6\\sqrt{7}$",
+   "$2\\sqrt{30}$",
+   "$20\\sqrt{6}$",
+   "$6\\sqrt{6}$"
+  ],
+  "answer": "D",
+  "solution": "Write each as a multiple of $\\sqrt{6}$: 2$\\sqrt{6}$ and 4$\\sqrt{6}$; combine to $6\\sqrt{6}$.",
+  "id": "MATH-NS-1054"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Let $U=\\{1,2,\\ldots,12\\}$, $A=\\{1,3,4,5,6,9\\}$ and $B=\\{2,3,6,7\\}$. Find $A'$.",
+  "options": [
+   "$\\{2,7\\}$",
+   "$\\{8,10,11,12\\}$",
+   "$\\{1,4,5,9\\}$",
+   "$\\{2,7,8,10,11,12\\}$"
+  ],
+  "answer": "D",
+  "solution": "Apply the definition of the operation element by element: $A'=\\{2,7,8,10,11,12\\}$.",
+  "id": "MATH-NS-1055"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The number of elements in the empty set is",
+  "options": [
+   "$0$",
+   "$1$",
+   "undefined",
+   "infinite"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $0$.",
+  "id": "MATH-NS-1056"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Formulae for complex numbers and surds",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "If $\\omega$ is a complex cube root of unity, then $1+\\omega$ equals",
+  "options": [
+   "$-\\omega^2$",
+   "$-\\omega$",
+   "$\\omega^2$",
+   "$\\omega$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $-\\omega^2$.",
+  "id": "MATH-NS-1057"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The principal argument of a positive real number is",
+  "options": [
+   "$-\\dfrac{\\pi}{2}$",
+   "$0$",
+   "$\\pi$",
+   "$\\dfrac{\\pi}{2}$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $0$.",
+  "id": "MATH-NS-1058"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "In a survey, 30 people read newspaper $A$, 32 read $B$ and 22 read $C$. Also 7 read both $A$ and $B$, 5 read both $B$ and $C$, 6 read both $C$ and $A$, and 4 read all three. How many read at least one newspaper?",
+  "options": [
+   "$84$",
+   "$74$",
+   "$70$",
+   "$71$"
+  ],
+  "answer": "C",
+  "solution": "$n(A\\cup B\\cup C)=30+32+22-7-5-6+4=70$.",
+  "id": "MATH-NS-1059"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "How many subsets with exactly 3 elements does a set with 5 elements have?",
+  "options": [
+   "$11$",
+   "$25$",
+   "$20$",
+   "$10$"
+  ],
+  "answer": "D",
+  "solution": "$\\binom{5}{3}=10$.",
+  "id": "MATH-NS-1060"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "In a group of 51 students, 32 like Physics, 30 like Mathematics and 22 like both. How many students like neither Physics nor Mathematics?",
+  "options": [
+   "$62$",
+   "$11$",
+   "$13$",
+   "$40$"
+  ],
+  "answer": "B",
+  "solution": "Union $=32+30-22=40$; so neither $=51-40=11$.",
+  "id": "MATH-NS-1061"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Complex arithmetic",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find $(-1-3i)^2$.",
+  "options": [
+   "$6-8i$",
+   "$-8+6i$",
+   "$1+9i$",
+   "$-8-6i$"
+  ],
+  "answer": "B",
+  "solution": "Expand by repeated multiplication using $i^2=-1$: $-8+6i$.",
+  "id": "MATH-NS-1062"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "In a group of 91 students, 28 like swimming, 42 like cycling and 20 like both. How many students like neither swimming nor cycling?",
+  "options": [
+   "$41$",
+   "$70$",
+   "$21$",
+   "$61$"
+  ],
+  "answer": "A",
+  "solution": "Union $=28+42-20=50$; so neither $=91-50=41$.",
+  "id": "MATH-NS-1063"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the number of elements in $A=\\{x\\in\\mathbb{N} : x \\text{ divides } 36\\}$.",
+  "options": [
+   "$10$",
+   "$18$",
+   "$9$",
+   "$11$"
+  ],
+  "answer": "C",
+  "solution": "List the elements: $\\{1,2,3,4,6,9,12,18,36\\}$, so $n(A)=9$.",
+  "id": "MATH-NS-1064"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is irrational?",
+  "options": [
+   "$\\dfrac{6}{8}$",
+   "$\\pi$",
+   "$\\dfrac{22}{7}$",
+   "$\\sqrt{49}$"
+  ],
+  "answer": "B",
+  "solution": "A number is irrational if it cannot be written as $p/q$; its decimal expansion neither terminates nor repeats.",
+  "id": "MATH-NS-1065"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the conjugate of $a+bi$?",
+  "options": [
+   "$-a+bi$",
+   "$b+ai$",
+   "$a-bi$",
+   "$-a-bi$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $a-bi$.",
+  "id": "MATH-NS-1066"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modular and binary operations",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "For the binary operation $a*b=a+b+4$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+  "options": [
+   "$5$",
+   "$-4$",
+   "$8$",
+   "$-3$"
+  ],
+  "answer": "B",
+  "solution": "Solve $a*e=a$ for $e$: $e=-4$.",
+  "id": "MATH-NS-1067"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is rational?",
+  "options": [
+   "$\\sqrt{6}$",
+   "$\\sqrt{45}$",
+   "$1+\\sqrt{2}$",
+   "$\\sqrt{16}$"
+  ],
+  "answer": "D",
+  "solution": "A rational number can be written as $p/q$; its decimal expansion terminates or repeats.",
+  "id": "MATH-NS-1068"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modular and binary operations",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "For the binary operation $a*b=a+b+6$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+  "options": [
+   "$-6$",
+   "$0$",
+   "$6$",
+   "$-5$"
+  ],
+  "answer": "A",
+  "solution": "Solve $a*e=a$ for $e$: $e=-6$.",
+  "id": "MATH-NS-1069"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "In a group of 85 students, 33 like swimming, 29 like cycling and 9 like both. How many students like only swimming?",
+  "options": [
+   "$15$",
+   "$24$",
+   "$25$",
+   "$61$"
+  ],
+  "answer": "B",
+  "solution": "Only swimming $=n(A)-n(A\\cap B)=33-9=24$.",
+  "id": "MATH-NS-1070"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "How many subsets does a set with 4 elements have?",
+  "options": [
+   "$32$",
+   "$16$",
+   "$20$",
+   "$17$"
+  ],
+  "answer": "B",
+  "solution": "A set with $n$ elements has $2^n$ subsets: $2^{4}=16$.",
+  "id": "MATH-NS-1071"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modular and binary operations",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A binary operation $*$ is defined on the real numbers by $a*b=a+b+5$. Find $4*6$.",
+  "options": [
+   "$15$",
+   "$30$",
+   "$10$",
+   "$-15$"
+  ],
+  "answer": "A",
+  "solution": "Substitute $a=4$, $b=6$ into $a+b+5$ to get $15$.",
+  "id": "MATH-NS-1072"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The additive inverse of $a+bi$ is",
+  "options": [
+   "$-a+bi$",
+   "$a-bi$",
+   "$-a-bi$",
+   "$\\dfrac{1}{a+bi}$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $-a-bi$.",
+  "id": "MATH-NS-1073"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "How many subsets with exactly 5 elements does a set with 6 elements have?",
+  "options": [
+   "$36$",
+   "$7$",
+   "$5$",
+   "$6$"
+  ],
+  "answer": "D",
+  "solution": "$\\binom{6}{5}=6$.",
+  "id": "MATH-NS-1074"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which statement about complex numbers is false?",
+  "options": [
+   "$i^2=-1$",
+   "Any two complex numbers can be compared using $<$",
+   "The conjugate of a real number is itself",
+   "Every real number is a complex number"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is Any two complex numbers can be compared using $<$.",
+  "id": "MATH-NS-1075"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A complex number $a+bi$ is real when",
+  "options": [
+   "$a=b$",
+   "$b=0$",
+   "$a=0$",
+   "$b=1$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $b=0$.",
+  "id": "MATH-NS-1076"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "In a survey, 33 people read newspaper $A$, 29 read $B$ and 35 read $C$. Also 4 read both $A$ and $B$, 4 read both $B$ and $C$, 7 read both $C$ and $A$, and 2 read all three. How many read at least one newspaper?",
+  "options": [
+   "$82$",
+   "$97$",
+   "$84$",
+   "$85$"
+  ],
+  "answer": "C",
+  "solution": "$n(A\\cup B\\cup C)=33+29+35-4-4-7+2=84$.",
+  "id": "MATH-NS-1077"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The multiplicative inverse of the complex number $z=a+bi\\neq0$ is",
+  "options": [
+   "$\\dfrac{a-bi}{a^2+b^2}$",
+   "$\\dfrac{a+bi}{a^2+b^2}$",
+   "$a-bi$",
+   "$\\dfrac{a-bi}{a^2-b^2}$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $\\dfrac{a-bi}{a^2+b^2}$.",
+  "id": "MATH-NS-1078"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Complex arithmetic",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Express $\\dfrac{-3+5i}{3-6i}$ in the form $a+bi$.",
+  "options": [
+   "$\\dfrac{7}{15}+\\dfrac{11}{15}i$",
+   "$-\\dfrac{13}{15}-\\dfrac{1}{15}i$",
+   "$-39-3i$",
+   "$-1-\\dfrac{5}{6}i$"
+  ],
+  "answer": "B",
+  "solution": "Multiply numerator and denominator by the conjugate $3+6i$; the denominator becomes $45$. Result: $-\\dfrac{13}{15}-\\dfrac{1}{15}i$.",
+  "id": "MATH-NS-1079"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Formulae for complex numbers and surds",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "De Moivre's theorem states that $(\\cos\\theta+i\\sin\\theta)^n$ equals",
+  "options": [
+   "$\\cos\\theta^n+i\\sin\\theta^n$",
+   "$n\\cos\\theta+in\\sin\\theta$",
+   "$\\cos^n\\theta+i\\sin^n\\theta$",
+   "$\\cos n\\theta+i\\sin n\\theta$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $\\cos n\\theta+i\\sin n\\theta$.",
+  "id": "MATH-NS-1080"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $n(A)=6$, find $n(P(A))$ where $P(A)$ is the power set of $A$.",
+  "options": [
+   "$65$",
+   "$32$",
+   "$128$",
+   "$64$"
+  ],
+  "answer": "D",
+  "solution": "$n(P(A))=2^{n(A)}=64$.",
+  "id": "MATH-NS-1081"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The decimal expansion of a rational number is",
+  "options": [
+   "always non-recurring",
+   "either terminating or non-terminating recurring",
+   "non-terminating and non-recurring",
+   "always terminating"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is either terminating or non-terminating recurring.",
+  "id": "MATH-NS-1082"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Recurring decimals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Express $0.\\overline{423}$ as a rational number $\\dfrac pq$ in lowest terms.",
+  "options": [
+   "$\\dfrac{64}{111}$",
+   "$\\dfrac{423}{1001}$",
+   "$\\dfrac{581}{1110}$",
+   "$\\dfrac{47}{111}$"
+  ],
+  "answer": "D",
+  "solution": "Let $x=0.\\overline{423}$; multiply by $10^{3}$ and subtract: $x=\\dfrac{423}{999}=\\dfrac{47}{111}$.",
+  "id": "MATH-NS-1083"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "In a group of 82 students, 42 like cricket, 36 like football and 24 like both. How many students like at least one of the two?",
+  "options": [
+   "$54$",
+   "$55$",
+   "$30$",
+   "$28$"
+  ],
+  "answer": "A",
+  "solution": "$n(A\\cup B)=42+36-24=54$.",
+  "id": "MATH-NS-1084"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Complex arithmetic",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Express $\\dfrac{-1+i}{6+5i}$ in the form $a+bi$.",
+  "options": [
+   "$-1+11i$",
+   "$-\\dfrac{11}{61}+\\dfrac{1}{61}i$",
+   "$-\\dfrac{1}{61}-\\dfrac{11}{61}i$",
+   "$-\\dfrac{1}{61}+\\dfrac{11}{61}i$"
+  ],
+  "answer": "D",
+  "solution": "Multiply numerator and denominator by the conjugate $6-5i$; the denominator becomes $61$. Result: $-\\dfrac{1}{61}+\\dfrac{11}{61}i$.",
+  "id": "MATH-NS-1085"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The set of whole numbers is",
+  "options": [
+   "$\\mathbb{Z}$",
+   "$\\mathbb{Q}$",
+   "$\\mathbb{N}\\cup\\{0\\}$",
+   "$\\mathbb{N}\\setminus\\{1\\}$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $\\mathbb{N}\\cup\\{0\\}$.",
+  "id": "MATH-NS-1086"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The cardinality formula for two finite sets is $n(A\\cup B)=$",
+  "options": [
+   "$n(A)+n(B)-n(A\\cap B)$",
+   "$n(A)-n(B)$",
+   "$n(A)\\cdot n(B)$",
+   "$n(A)+n(B)+n(A\\cap B)$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $n(A)+n(B)-n(A\\cap B)$.",
+  "id": "MATH-NS-1087"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modulus and conjugate",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find $|-7-3i|$.",
+  "options": [
+   "$\\sqrt{58}$",
+   "$58$",
+   "$2\\sqrt{10}$",
+   "$\\sqrt{59}$"
+  ],
+  "answer": "A",
+  "solution": "$|a+bi|=\\sqrt{a^2+b^2}=\\sqrt{58}=\\sqrt{58}$.",
+  "id": "MATH-NS-1088"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The imaginary part of $a+bi$ is",
+  "options": [
+   "$bi$",
+   "$i$",
+   "$b$",
+   "$a$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $b$.",
+  "id": "MATH-NS-1089"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If a set has $n$ elements, the number of its proper subsets is",
+  "options": [
+   "$2^n$",
+   "$2^n-1$",
+   "$n^2-1$",
+   "$2^n-2$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $2^n-1$.",
+  "id": "MATH-NS-1090"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Surds",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Rationalize the denominator of $\\dfrac{1}{\\sqrt{11}+\\sqrt{10}}$.",
+  "options": [
+   "$\\dfrac{\\sqrt{10}-\\sqrt{11}}{1}$",
+   "$\\dfrac{\\sqrt{11}+\\sqrt{10}}{1}$",
+   "$\\sqrt{11}-\\sqrt{10}$",
+   "$\\sqrt{11}+\\sqrt{10}$"
+  ],
+  "answer": "C",
+  "solution": "Multiply by the conjugate: $\\dfrac{\\sqrt{11}-\\sqrt{10}}{11-10}=\\sqrt{11}-\\sqrt{10}$.",
+  "id": "MATH-NS-1091"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "In a group of 42 students, 16 like English, 17 like Urdu and 11 like both. How many students like at least one of the two?",
+  "options": [
+   "$20$",
+   "$33$",
+   "$11$",
+   "$22$"
+  ],
+  "answer": "D",
+  "solution": "$n(A\\cup B)=16+17-11=22$.",
+  "id": "MATH-NS-1092"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Powers of i",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find $(1+i)^2$.",
+  "options": [
+   "$4$",
+   "$2i$",
+   "$4i$",
+   "$2$"
+  ],
+  "answer": "B",
+  "solution": "Use $(1+i)^2=2i$: $(1+i)^2=2i$.",
+  "id": "MATH-NS-1093"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $n(A)=3$, find $n(P(A))$ where $P(A)$ is the power set of $A$.",
+  "options": [
+   "$5$",
+   "$11$",
+   "$8$",
+   "$9$"
+  ],
+  "answer": "C",
+  "solution": "$n(P(A))=2^{n(A)}=8$.",
+  "id": "MATH-NS-1094"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modular and binary operations",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A binary operation $*$ is defined on the real numbers by $a*b=a+b-ab$. Find $8*5$.",
+  "options": [
+   "$-28$",
+   "$-26$",
+   "$40$",
+   "$-27$"
+  ],
+  "answer": "D",
+  "solution": "Substitute $a=8$, $b=5$ into $a+b-ab$ to get $-27$.",
+  "id": "MATH-NS-1095"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is rational?",
+  "options": [
+   "$\\sqrt{18}$",
+   "$\\pi$",
+   "$\\dfrac{1}{5}$",
+   "$\\sqrt{3}$"
+  ],
+  "answer": "C",
+  "solution": "A rational number can be written as $p/q$; its decimal expansion terminates or repeats.",
+  "id": "MATH-NS-1096"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Let $U=\\{1,2,\\ldots,12\\}$, $A=\\{1,3,5,6,8,9,12\\}$ and $B=\\{1,9,10,11\\}$. Find $B-A$.",
+  "options": [
+   "$\\{2,4,7,10,11\\}$",
+   "$\\{2,4,7\\}$",
+   "$\\{10,11\\}$",
+   "$\\{3,5,6,8,10,11,12\\}$"
+  ],
+  "answer": "C",
+  "solution": "Apply the definition of the operation element by element: $B-A=\\{10,11\\}$.",
+  "id": "MATH-NS-1097"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Formulae for complex numbers and surds",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The conjugate of the quotient $\\overline{\\left(\\dfrac{z_1}{z_2}\\right)}$ equals",
+  "options": [
+   "$\\dfrac{z_1}{\\bar z_2}$",
+   "$\\dfrac{\\bar z_1}{\\bar z_2}$",
+   "$\\bar z_1\\bar z_2$",
+   "$\\dfrac{\\bar z_2}{\\bar z_1}$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $\\dfrac{\\bar z_1}{\\bar z_2}$.",
+  "id": "MATH-NS-1098"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Formulae for complex numbers and surds",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The triangle inequality for complex numbers states",
+  "options": [
+   "$|z_1+z_2|\\le|z_1|-|z_2|$",
+   "$|z_1+z_2|\\le|z_1|+|z_2|$",
+   "$|z_1+z_2|=|z_1|+|z_2|$",
+   "$|z_1+z_2|\\ge|z_1|+|z_2|$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $|z_1+z_2|\\le|z_1|+|z_2|$.",
+  "id": "MATH-NS-1099"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $A=\\{x\\in\\mathbb{N} : x \\text{ is a multiple of } 6 \\text{ and } x<80\\}$, find $n(A)$.",
+  "options": [
+   "$15$",
+   "$13$",
+   "$12$",
+   "$26$"
+  ],
+  "answer": "B",
+  "solution": "List the elements: $\\{6,12,18,24,30,36,42,48,54,60,66,72,78\\}$, so $n(A)=13$.",
+  "id": "MATH-NS-1100"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The product of a non-zero rational number and an irrational number is",
+  "options": [
+   "always an integer",
+   "always irrational",
+   "sometimes rational",
+   "always rational"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is always irrational.",
+  "id": "MATH-NS-1101"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Complex arithmetic",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $(1-i)(x+iy)=2+4i$ where $x,y\\in\\mathbb{R}$, find the value of $y$.",
+  "options": [
+   "$2$",
+   "$9$",
+   "$3$",
+   "$4$"
+  ],
+  "answer": "C",
+  "solution": "Divide by $1-i$ (multiply by its conjugate) to get $x+iy=-1+3i$, so $y=3$.",
+  "id": "MATH-NS-1102"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "In a survey, 31 people read newspaper $A$, 25 read $B$ and 27 read $C$. Also 4 read both $A$ and $B$, 8 read both $B$ and $C$, 5 read both $C$ and $A$, and 2 read all three. How many read at least one newspaper?",
+  "options": [
+   "$68$",
+   "$70$",
+   "$66$",
+   "$83$"
+  ],
+  "answer": "A",
+  "solution": "$n(A\\cup B\\cup C)=31+25+27-4-8-5+2=68$.",
+  "id": "MATH-NS-1103"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $n(A)=3$ and $n(B)=7$, find $n(A\\times B)$.",
+  "options": [
+   "$24$",
+   "$42$",
+   "$21$",
+   "$22$"
+  ],
+  "answer": "C",
+  "solution": "$n(A\\times B)=n(A)\\cdot n(B)=21$.",
+  "id": "MATH-NS-1104"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modular and binary operations",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "For the binary operation $a*b=a+b+2$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+  "options": [
+   "$-2$",
+   "$3$",
+   "$-3$",
+   "$-1$"
+  ],
+  "answer": "A",
+  "solution": "Solve $a*e=a$ for $e$: $e=-2$.",
+  "id": "MATH-NS-1105"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The number $1$ is",
+  "options": [
+   "prime",
+   "composite",
+   "neither prime nor composite",
+   "both prime and composite"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is neither prime nor composite.",
+  "id": "MATH-NS-1106"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Polar form",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the principal argument of $z=9-9i$.",
+  "options": [
+   "$\\dfrac{2\\pi}{3}$",
+   "$\\dfrac{\\pi}{4}$",
+   "$\\dfrac{3\\pi}{4}$",
+   "$-\\dfrac{\\pi}{4}$"
+  ],
+  "answer": "D",
+  "solution": "Locate $z$ in the Argand plane and use $\\theta=\\tan^{-1}(b/a)$ with the correct quadrant: $\\arg z=-\\dfrac{\\pi}{4}$.",
+  "id": "MATH-NS-1107"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $n(A)=7$ and $n(B)=4$, find $n(A\\times B)$.",
+  "options": [
+   "$28$",
+   "$49$",
+   "$27$",
+   "$14$"
+  ],
+  "answer": "A",
+  "solution": "$n(A\\times B)=n(A)\\cdot n(B)=28$.",
+  "id": "MATH-NS-1108"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "How many proper subsets does a set with 5 elements have?",
+  "options": [
+   "$31$",
+   "$26$",
+   "$62$",
+   "$25$"
+  ],
+  "answer": "A",
+  "solution": "Proper subsets exclude the set itself: $2^{5}-1=31$.",
+  "id": "MATH-NS-1109"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The only even prime number is",
+  "options": [
+   "$0$",
+   "$2$",
+   "$1$",
+   "$4$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $2$.",
+  "id": "MATH-NS-1110"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $n(A)=4$ and $n(B)=4$, find $n(A\\times B)$.",
+  "options": [
+   "$12$",
+   "$20$",
+   "$16$",
+   "$8$"
+  ],
+  "answer": "C",
+  "solution": "$n(A\\times B)=n(A)\\cdot n(B)=16$.",
+  "id": "MATH-NS-1111"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Surds",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Rationalize the denominator of $\\dfrac{4}{3+3\\sqrt{2}}$.",
+  "options": [
+   "$\\dfrac{-4+4\\sqrt{2}}{6}$",
+   "$\\dfrac{-3+4\\sqrt{2}}{3}$",
+   "$\\dfrac{-4+4\\sqrt{2}}{10}$",
+   "$\\dfrac{-4+4\\sqrt{2}}{3}$"
+  ],
+  "answer": "D",
+  "solution": "Multiply by the conjugate; the denominator becomes $9-18=-9$. The result is $\\dfrac{-4+4\\sqrt{2}}{3}$.",
+  "id": "MATH-NS-1112"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Euler's formula states that $e^{i\\theta}$ equals",
+  "options": [
+   "$\\cos\\theta+i\\sin\\theta$",
+   "$\\cos\\theta-i\\sin\\theta$",
+   "$\\cos\\theta\\sin\\theta$",
+   "$\\sin\\theta+i\\cos\\theta$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $\\cos\\theta+i\\sin\\theta$.",
+  "id": "MATH-NS-1113"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modular and binary operations",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "For the binary operation $a*b=\\dfrac{ab}{4}$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+  "options": [
+   "$0$",
+   "$1$",
+   "$4$",
+   "$5$"
+  ],
+  "answer": "C",
+  "solution": "Solve $a*e=a$ for $e$: $e=4$.",
+  "id": "MATH-NS-1114"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Formulae for complex numbers and surds",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The formula $(a+\\sqrt b)(a-\\sqrt b)$ simplifies to",
+  "options": [
+   "$a^2-b$",
+   "$a-b$",
+   "$a^2-\\sqrt b$",
+   "$a^2+b$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $a^2-b$.",
+  "id": "MATH-NS-1115"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $n(A)=8$ and $n(B)=6$, find $n(A\\times B)$.",
+  "options": [
+   "$56$",
+   "$48$",
+   "$40$",
+   "$47$"
+  ],
+  "answer": "B",
+  "solution": "$n(A\\times B)=n(A)\\cdot n(B)=48$.",
+  "id": "MATH-NS-1116"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "How many subsets does a set with 5 elements have?",
+  "options": [
+   "$25$",
+   "$33$",
+   "$64$",
+   "$32$"
+  ],
+  "answer": "D",
+  "solution": "A set with $n$ elements has $2^n$ subsets: $2^{5}=32$.",
+  "id": "MATH-NS-1117"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The complex cube roots of unity are",
+  "options": [
+   "$1,\\ -1,\\ i$",
+   "$1,\\ \\dfrac{1+i\\sqrt3}{2},\\ \\dfrac{1-i\\sqrt3}{2}$",
+   "$-1,\\ i,\\ -i$",
+   "$1,\\ \\dfrac{-1+i\\sqrt3}{2},\\ \\dfrac{-1-i\\sqrt3}{2}$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $1,\\ \\dfrac{-1+i\\sqrt3}{2},\\ \\dfrac{-1-i\\sqrt3}{2}$.",
+  "id": "MATH-NS-1118"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "In a group of 81 students, 28 like English, 35 like Urdu and 22 like both. How many students like only English?",
+  "options": [
+   "$6$",
+   "$75$",
+   "$28$",
+   "$63$"
+  ],
+  "answer": "A",
+  "solution": "Only English $=n(A)-n(A\\cap B)=28-22=6$.",
+  "id": "MATH-NS-1119"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modular and binary operations",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "For the binary operation $a*b=\\dfrac{ab}{5}$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+  "options": [
+   "$5$",
+   "$6$",
+   "$1$",
+   "$4$"
+  ],
+  "answer": "A",
+  "solution": "Solve $a*e=a$ for $e$: $e=5$.",
+  "id": "MATH-NS-1120"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Formulae for complex numbers and surds",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "For any complex number $z$, $z+\\bar z$ equals",
+  "options": [
+   "$2\\,\\text{Re}(z)$",
+   "$|z|^2$",
+   "$0$",
+   "$2\\,\\text{Im}(z)$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $2\\,\\text{Re}(z)$.",
+  "id": "MATH-NS-1121"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The multiplicative identity in the set of complex numbers is",
+  "options": [
+   "$1+0i$",
+   "$0+0i$",
+   "$-1+0i$",
+   "$0+i$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $1+0i$.",
+  "id": "MATH-NS-1122"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modulus and conjugate",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find $|-6+2i|$.",
+  "options": [
+   "$8$",
+   "$2\\sqrt{10}$",
+   "$4\\sqrt{2}$",
+   "$\\sqrt{41}$"
+  ],
+  "answer": "B",
+  "solution": "$|a+bi|=\\sqrt{a^2+b^2}=\\sqrt{40}=2\\sqrt{10}$.",
+  "id": "MATH-NS-1123"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Polar form",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the principal argument of $z=-5i$.",
+  "options": [
+   "$\\dfrac{\\pi}{3}$",
+   "$\\dfrac{\\pi}{2}$",
+   "$\\dfrac{\\pi}{6}$",
+   "$-\\dfrac{\\pi}{2}$"
+  ],
+  "answer": "D",
+  "solution": "Locate $z$ in the Argand plane and use $\\theta=\\tan^{-1}(b/a)$ with the correct quadrant: $\\arg z=-\\dfrac{\\pi}{2}$.",
+  "id": "MATH-NS-1124"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modular and binary operations",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "For the binary operation $a*b=a+b+7$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+  "options": [
+   "$1$",
+   "$-7$",
+   "$0$",
+   "$-8$"
+  ],
+  "answer": "B",
+  "solution": "Solve $a*e=a$ for $e$: $e=-7$.",
+  "id": "MATH-NS-1125"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is irrational?",
+  "options": [
+   "$0.72$",
+   "$\\sqrt{\\dfrac{9}{16}}$",
+   "$\\dfrac{22}{7}$",
+   "$\\sqrt{13}$"
+  ],
+  "answer": "D",
+  "solution": "A number is irrational if it cannot be written as $p/q$; its decimal expansion neither terminates nor repeats.",
+  "id": "MATH-NS-1126"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $n(A)=5$ and $n(B)=8$, find $n(A\\times B)$.",
+  "options": [
+   "$20$",
+   "$40$",
+   "$45$",
+   "$80$"
+  ],
+  "answer": "B",
+  "solution": "$n(A\\times B)=n(A)\\cdot n(B)=40$.",
+  "id": "MATH-NS-1127"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is rational?",
+  "options": [
+   "$-14$",
+   "$\\sqrt{2}+\\sqrt{3}$",
+   "$e$",
+   "$\\sqrt{28}$"
+  ],
+  "answer": "A",
+  "solution": "A rational number can be written as $p/q$; its decimal expansion terminates or repeats.",
+  "id": "MATH-NS-1128"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modular and binary operations",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "For the binary operation $a*b=\\dfrac{ab}{8}$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+  "options": [
+   "$0$",
+   "$1$",
+   "$9$",
+   "$8$"
+  ],
+  "answer": "D",
+  "solution": "Solve $a*e=a$ for $e$: $e=8$.",
+  "id": "MATH-NS-1129"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modular and binary operations",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "For the binary operation $a*b=\\dfrac{ab}{9}$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+  "options": [
+   "$18$",
+   "$1$",
+   "$10$",
+   "$9$"
+  ],
+  "answer": "D",
+  "solution": "Solve $a*e=a$ for $e$: $e=9$.",
+  "id": "MATH-NS-1130"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Surds",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Rationalize the denominator of $\\dfrac{1}{\\sqrt{7}+\\sqrt{2}}$.",
+  "options": [
+   "$\\dfrac{\\sqrt{7}-\\sqrt{2}}{9}$",
+   "$\\dfrac{\\sqrt{7}+\\sqrt{2}}{5}$",
+   "$\\sqrt{7}+\\sqrt{2}$",
+   "$\\dfrac{\\sqrt{7}-\\sqrt{2}}{5}$"
+  ],
+  "answer": "D",
+  "solution": "Multiply by the conjugate: $\\dfrac{\\sqrt{7}-\\sqrt{2}}{7-2}=\\dfrac{\\sqrt{7}-\\sqrt{2}}{5}$.",
+  "id": "MATH-NS-1131"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modular and binary operations",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "For the binary operation $a*b=a+b+8$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+  "options": [
+   "$16$",
+   "$-8$",
+   "$-9$",
+   "$0$"
+  ],
+  "answer": "B",
+  "solution": "Solve $a*e=a$ for $e$: $e=-8$.",
+  "id": "MATH-NS-1132"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is rational?",
+  "options": [
+   "$\\sqrt[3]{7}$",
+   "$-15$",
+   "$\\sqrt{2}+\\sqrt{3}$",
+   "$2\\pi$"
+  ],
+  "answer": "B",
+  "solution": "A rational number can be written as $p/q$; its decimal expansion terminates or repeats.",
+  "id": "MATH-NS-1133"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If a set has $n$ elements, the number of its subsets is",
+  "options": [
+   "$2^n$",
+   "$n!$",
+   "$2n$",
+   "$n^2$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $2^n$.",
+  "id": "MATH-NS-1134"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modulus and conjugate",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find $|-4-5i|$.",
+  "options": [
+   "$\\sqrt{41}$",
+   "$3$",
+   "$9$",
+   "$\\sqrt{42}$"
+  ],
+  "answer": "A",
+  "solution": "$|a+bi|=\\sqrt{a^2+b^2}=\\sqrt{41}=\\sqrt{41}$.",
+  "id": "MATH-NS-1135"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Powers of i",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the value of $i^{140}$.",
+  "options": [
+   "$1$",
+   "$-1$",
+   "$i$",
+   "$-i$"
+  ],
+  "answer": "A",
+  "solution": "Since $i^4=1$, reduce the exponent modulo 4: $140\\equiv0 \\pmod 4$, so $i^{140}=1$.",
+  "id": "MATH-NS-1136"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Surds",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Simplify $\\sqrt{50}+\\sqrt{2}$.",
+  "options": [
+   "$2\\sqrt{13}$",
+   "$6\\sqrt{2}$",
+   "$5\\sqrt{2}$",
+   "$-6\\sqrt{2}$"
+  ],
+  "answer": "B",
+  "solution": "Write each as a multiple of $\\sqrt{2}$: 5$\\sqrt{2}$ and 1$\\sqrt{2}$; combine to $6\\sqrt{2}$.",
+  "id": "MATH-NS-1137"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Complex arithmetic",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Express $\\dfrac{-3-5i}{1-i}$ in the form $a+bi$.",
+  "options": [
+   "$2-8i$",
+   "$-4-i$",
+   "$1+4i$",
+   "$1-4i$"
+  ],
+  "answer": "D",
+  "solution": "Multiply numerator and denominator by the conjugate $1+i$; the denominator becomes $2$. Result: $1-4i$.",
+  "id": "MATH-NS-1138"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following inclusions is correct?",
+  "options": [
+   "$\\mathbb{Z}\\subset\\mathbb{N}\\subset\\mathbb{Q}\\subset\\mathbb{R}$",
+   "$\\mathbb{Q}\\subset\\mathbb{Z}\\subset\\mathbb{N}\\subset\\mathbb{R}$",
+   "$\\mathbb{R}\\subset\\mathbb{Q}\\subset\\mathbb{Z}\\subset\\mathbb{N}$",
+   "$\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}$.",
+  "id": "MATH-NS-1139"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is rational?",
+  "options": [
+   "$1+\\sqrt{3}$",
+   "$\\pi$",
+   "$\\sqrt{2}+\\sqrt{3}$",
+   "$0.88$"
+  ],
+  "answer": "D",
+  "solution": "A rational number can be written as $p/q$; its decimal expansion terminates or repeats.",
+  "id": "MATH-NS-1140"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Complex arithmetic",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Simplify $(-4-4i)+(-2+i)$.",
+  "options": [
+   "$-6-5i$",
+   "$-2-5i$",
+   "$8-3i$",
+   "$-6-3i$"
+  ],
+  "answer": "D",
+  "solution": "Add real and imaginary parts separately.",
+  "id": "MATH-NS-1141"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Surds",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Simplify $\\sqrt{7}-\\sqrt{63}$.",
+  "options": [
+   "$2\\sqrt{7}$",
+   "$-8\\sqrt{7}$",
+   "$-2\\sqrt{7}$",
+   "$4\\sqrt{2}$"
+  ],
+  "answer": "C",
+  "solution": "Write each as a multiple of $\\sqrt{7}$: 1$\\sqrt{7}$ and 3$\\sqrt{7}$; combine to $-2\\sqrt{7}$.",
+  "id": "MATH-NS-1142"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "De Morgan's law states that $(A\\cup B)'$ equals",
+  "options": [
+   "$A'\\cap B'$",
+   "$A'\\cap B$",
+   "$A\\cap B$",
+   "$A'\\cup B'$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $A'\\cap B'$.",
+  "id": "MATH-NS-1143"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "How many proper subsets does a set with 4 elements have?",
+  "options": [
+   "$19$",
+   "$15$",
+   "$16$",
+   "$30$"
+  ],
+  "answer": "B",
+  "solution": "Proper subsets exclude the set itself: $2^{4}-1=15$.",
+  "id": "MATH-NS-1144"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $n(A)=4$, find $n(P(A))$ where $P(A)$ is the power set of $A$.",
+  "options": [
+   "$17$",
+   "$20$",
+   "$8$",
+   "$16$"
+  ],
+  "answer": "D",
+  "solution": "$n(P(A))=2^{n(A)}=16$.",
+  "id": "MATH-NS-1145"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Surds",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Simplify $\\sqrt{704}$.",
+  "options": [
+   "$8\\sqrt{11}$",
+   "$\\sqrt{19}$",
+   "$16\\sqrt{22}$",
+   "$4\\sqrt{22}$"
+  ],
+  "answer": "A",
+  "solution": "Factor out the perfect square: $\\sqrt{704}=\\sqrt{64\\cdot11}=8\\sqrt{11}$.",
+  "id": "MATH-NS-1146"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "In a group of 67 students, 32 like cricket, 33 like football and 15 like both. How many students like at least one of the two?",
+  "options": [
+   "$65$",
+   "$1$",
+   "$50$",
+   "$51$"
+  ],
+  "answer": "C",
+  "solution": "$n(A\\cup B)=32+33-15=50$.",
+  "id": "MATH-NS-1147"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Cube roots of unity",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $\\omega$ is a complex cube root of unity, find $1+\\omega^{4}+\\omega^{8}$.",
+  "options": [
+   "$2$",
+   "$1$",
+   "$0$",
+   "$-1$"
+  ],
+  "answer": "C",
+  "solution": "If $3\\nmid n$, $1+\\omega^n+\\omega^{2n}=0$; if $3\\mid n$ the three terms equal $1$ so the sum is $3$. Here $n=4$.",
+  "id": "MATH-NS-1148"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Powers of i",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find $(1+i)^4$.",
+  "options": [
+   "$16i$",
+   "$-4i$",
+   "$-4$",
+   "$16$"
+  ],
+  "answer": "C",
+  "solution": "Use $(1+i)^2=2i$: $(1+i)^4=-4$.",
+  "id": "MATH-NS-1149"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modular and binary operations",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "For the binary operation $a*b=\\dfrac{ab}{7}$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+  "options": [
+   "$0$",
+   "$14$",
+   "$7$",
+   "$1$"
+  ],
+  "answer": "C",
+  "solution": "Solve $a*e=a$ for $e$: $e=7$.",
+  "id": "MATH-NS-1150"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is rational?",
+  "options": [
+   "$0.47$",
+   "$\\pi$",
+   "$\\dfrac{\\sqrt{7}}{2}$",
+   "$2\\pi$"
+  ],
+  "answer": "A",
+  "solution": "A rational number can be written as $p/q$; its decimal expansion terminates or repeats.",
+  "id": "MATH-NS-1151"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "In a survey, 26 people read newspaper $A$, 20 read $B$ and 21 read $C$. Also 4 read both $A$ and $B$, 5 read both $B$ and $C$, 3 read both $C$ and $A$, and 1 read all three. How many read at least one newspaper?",
+  "options": [
+   "$54$",
+   "$67$",
+   "$57$",
+   "$56$"
+  ],
+  "answer": "D",
+  "solution": "$n(A\\cup B\\cup C)=26+20+21-4-5-3+1=56$.",
+  "id": "MATH-NS-1152"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the value of $i^2$?",
+  "options": [
+   "$-i$",
+   "$i$",
+   "$-1$",
+   "$1$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $-1$.",
+  "id": "MATH-NS-1153"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Complex arithmetic",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Simplify $(-4-2i)+(4-6i)$.",
+  "options": [
+   "$4i$",
+   "$-8i$",
+   "$-8+4i$",
+   "$-16-8i$"
+  ],
+  "answer": "B",
+  "solution": "Add real and imaginary parts separately.",
+  "id": "MATH-NS-1154"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $\\omega$ is a complex cube root of unity, then $\\omega^3$ equals",
+  "options": [
+   "$1$",
+   "$0$",
+   "$-1$",
+   "$\\omega$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $1$.",
+  "id": "MATH-NS-1155"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The sum of two irrational numbers",
+  "options": [
+   "is always rational",
+   "can be rational or irrational",
+   "is always irrational",
+   "is always an integer"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is can be rational or irrational.",
+  "id": "MATH-NS-1156"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $n(A)=3$ and $n(B)=3$, find $n(A\\times B)$.",
+  "options": [
+   "$18$",
+   "$12$",
+   "$9$",
+   "$8$"
+  ],
+  "answer": "C",
+  "solution": "$n(A\\times B)=n(A)\\cdot n(B)=9$.",
+  "id": "MATH-NS-1157"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Formulae for complex numbers and surds",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "For any complex number $z$, $z-\\bar z$ equals",
+  "options": [
+   "$0$",
+   "$2i\\,\\text{Im}(z)$",
+   "$2\\,\\text{Re}(z)$",
+   "$2\\,\\text{Im}(z)$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $2i\\,\\text{Im}(z)$.",
+  "id": "MATH-NS-1158"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $n(A)=5$ and $n(B)=6$, find $n(A\\times B)$.",
+  "options": [
+   "$31$",
+   "$60$",
+   "$29$",
+   "$30$"
+  ],
+  "answer": "D",
+  "solution": "$n(A\\times B)=n(A)\\cdot n(B)=30$.",
+  "id": "MATH-NS-1159"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Surds",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Simplify $\\sqrt{343}$.",
+  "options": [
+   "$49$",
+   "$3\\sqrt{19}$",
+   "$7\\sqrt{7}$",
+   "$49\\sqrt{7}$"
+  ],
+  "answer": "C",
+  "solution": "Factor out the perfect square: $\\sqrt{343}=\\sqrt{49\\cdot7}=7\\sqrt{7}$.",
+  "id": "MATH-NS-1160"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is irrational?",
+  "options": [
+   "$\\dfrac{2}{8}$",
+   "$\\dfrac{22}{7}$",
+   "$\\sqrt[3]{7}$",
+   "$-26$"
+  ],
+  "answer": "C",
+  "solution": "A number is irrational if it cannot be written as $p/q$; its decimal expansion neither terminates nor repeats.",
+  "id": "MATH-NS-1161"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modulus and conjugate",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find $|-20+21i|$.",
+  "options": [
+   "$29$",
+   "$41$",
+   "$841$",
+   "$420$"
+  ],
+  "answer": "A",
+  "solution": "$|a+bi|=\\sqrt{a^2+b^2}=\\sqrt{841}=29$.",
+  "id": "MATH-NS-1162"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Surds",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Simplify $\\sqrt{891}$.",
+  "options": [
+   "$\\sqrt{445}$",
+   "$9\\sqrt{11}$",
+   "$2\\sqrt{5}$",
+   "$99$"
+  ],
+  "answer": "B",
+  "solution": "Factor out the perfect square: $\\sqrt{891}=\\sqrt{81\\cdot11}=9\\sqrt{11}$.",
+  "id": "MATH-NS-1163"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Complex arithmetic",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $(2+i)(x+iy)=5+10i$ where $x,y\\in\\mathbb{R}$, find the value of $y$.",
+  "options": [
+   "$1$",
+   "$3$",
+   "$5$",
+   "$-3$"
+  ],
+  "answer": "B",
+  "solution": "Divide by $2+i$ (multiply by its conjugate) to get $x+iy=4+3i$, so $y=3$.",
+  "id": "MATH-NS-1164"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "How many subsets with exactly 2 elements does a set with 5 elements have?",
+  "options": [
+   "$15$",
+   "$20$",
+   "$10$",
+   "$9$"
+  ],
+  "answer": "C",
+  "solution": "$\\binom{5}{2}=10$.",
+  "id": "MATH-NS-1165"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Recurring decimals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Express $0.\\overline{07}$ as a rational number $\\dfrac pq$ in lowest terms.",
+  "options": [
+   "$\\dfrac{7}{99}$",
+   "$\\dfrac{169}{990}$",
+   "$\\dfrac{14}{99}$",
+   "$\\dfrac{7}{100}$"
+  ],
+  "answer": "A",
+  "solution": "Let $x=0.\\overline{07}$; multiply by $10^{2}$ and subtract: $x=\\dfrac{7}{99}=\\dfrac{7}{99}$.",
+  "id": "MATH-NS-1166"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is rational?",
+  "options": [
+   "$\\sqrt{2}+\\sqrt{3}$",
+   "$2\\pi$",
+   "$\\sqrt{\\dfrac{9}{16}}$",
+   "$\\sqrt[3]{2}$"
+  ],
+  "answer": "C",
+  "solution": "A rational number can be written as $p/q$; its decimal expansion terminates or repeats.",
+  "id": "MATH-NS-1167"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Complex arithmetic",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the multiplicative inverse of $4+i$.",
+  "options": [
+   "$4-i$",
+   "$\\dfrac{1}{4}-i$",
+   "$\\dfrac{4}{17}-\\dfrac{1}{17}i$",
+   "$-\\dfrac{4}{17}+\\dfrac{1}{17}i$"
+  ],
+  "answer": "C",
+  "solution": "$z^{-1}=\\dfrac{\\bar z}{|z|^2}=\\dfrac{4-i}{17}=\\dfrac{4}{17}-\\dfrac{1}{17}i$.",
+  "id": "MATH-NS-1168"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $A\\subseteq B$ then $A\\cup B$ equals",
+  "options": [
+   "$A$",
+   "$\\varnothing$",
+   "$B$",
+   "$A\\cap B$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $B$.",
+  "id": "MATH-NS-1169"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Powers of i",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Simplify $i^{20}+i^{21}+i^{22}$.",
+  "options": [
+   "$i$",
+   "$1$",
+   "$-1-i$",
+   "$-1$"
+  ],
+  "answer": "A",
+  "solution": "Reduce each power using $i^4=1$ and add: $i$.",
+  "id": "MATH-NS-1170"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is irrational?",
+  "options": [
+   "$\\dfrac{22}{7}$",
+   "$\\sqrt{49}$",
+   "$\\sqrt[3]{125}$",
+   "$2\\pi$"
+  ],
+  "answer": "D",
+  "solution": "A number is irrational if it cannot be written as $p/q$; its decimal expansion neither terminates nor repeats.",
+  "id": "MATH-NS-1171"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Complex arithmetic",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Simplify $(-6-3i)-(3+3i)$.",
+  "options": [
+   "$-9-6i$",
+   "$9+6i$",
+   "$-9$",
+   "$-3$"
+  ],
+  "answer": "A",
+  "solution": "Subtract real and imaginary parts separately.",
+  "id": "MATH-NS-1172"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Cube roots of unity",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $\\omega$ is a complex cube root of unity, simplify $\\omega^{8}$.",
+  "options": [
+   "$-\\omega$",
+   "$\\omega$",
+   "$\\omega^2$",
+   "$1$"
+  ],
+  "answer": "C",
+  "solution": "Since $\\omega^3=1$, $\\omega^{8}=\\omega^{2}=\\omega^2$.",
+  "id": "MATH-NS-1173"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "How many subsets with exactly 2 elements does a set with 6 elements have?",
+  "options": [
+   "$9$",
+   "$17$",
+   "$16$",
+   "$15$"
+  ],
+  "answer": "D",
+  "solution": "$\\binom{6}{2}=15$.",
+  "id": "MATH-NS-1174"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The decimal expansion of an irrational number is",
+  "options": [
+   "always finite",
+   "terminating",
+   "non-terminating and recurring",
+   "non-terminating and non-recurring"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is non-terminating and non-recurring.",
+  "id": "MATH-NS-1175"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "In a group of 79 students, 15 like tea, 28 like coffee and 10 like both. How many students like only tea?",
+  "options": [
+   "$13$",
+   "$6$",
+   "$5$",
+   "$43$"
+  ],
+  "answer": "C",
+  "solution": "Only tea $=n(A)-n(A\\cap B)=15-10=5$.",
+  "id": "MATH-NS-1176"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Cube roots of unity",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $\\omega$ is a complex cube root of unity, find $1+\\omega^{2}+\\omega^{4}$.",
+  "options": [
+   "$0$",
+   "$1$",
+   "$2$",
+   "$3$"
+  ],
+  "answer": "A",
+  "solution": "If $3\\nmid n$, $1+\\omega^n+\\omega^{2n}=0$; if $3\\mid n$ the three terms equal $1$ so the sum is $3$. Here $n=2$.",
+  "id": "MATH-NS-1177"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modulus and conjugate",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find $|z_1|^2|z_2|^2$ where $z_1=-5-3i$ and $z_2=-6+i$.",
+  "options": [
+   "$1258$",
+   "$2516$",
+   "$1256$",
+   "$1259$"
+  ],
+  "answer": "A",
+  "solution": "$|z_1|^2=34$ and $|z_2|^2=37$, so the product is $1258$.",
+  "id": "MATH-NS-1178"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "For any two non-zero natural numbers $a$ and $b$, $\\text{HCF}(a,b)\\times\\text{LCM}(a,b)$ equals",
+  "options": [
+   "$a+b$",
+   "$ab$",
+   "$a^2b^2$",
+   "$\\dfrac ab$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $ab$.",
+  "id": "MATH-NS-1179"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "In a group of 66 students, 40 like Physics, 18 like Mathematics and 12 like both. How many students like neither Physics nor Mathematics?",
+  "options": [
+   "$20$",
+   "$32$",
+   "$8$",
+   "$58$"
+  ],
+  "answer": "A",
+  "solution": "Union $=40+18-12=46$; so neither $=66-46=20$.",
+  "id": "MATH-NS-1180"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Complex arithmetic",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Express $\\dfrac{-5+6i}{-1+i}$ in the form $a+bi$.",
+  "options": [
+   "$-\\dfrac{1}{2}-\\dfrac{11}{2}i$",
+   "$\\dfrac{11}{2}+\\dfrac{1}{2}i$",
+   "$\\dfrac{11}{2}-\\dfrac{1}{2}i$",
+   "$11-i$"
+  ],
+  "answer": "C",
+  "solution": "Multiply numerator and denominator by the conjugate $-1-i$; the denominator becomes $2$. Result: $\\dfrac{11}{2}-\\dfrac{1}{2}i$.",
+  "id": "MATH-NS-1181"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "How many proper subsets does a set with 3 elements have?",
+  "options": [
+   "$6$",
+   "$7$",
+   "$10$",
+   "$14$"
+  ],
+  "answer": "B",
+  "solution": "Proper subsets exclude the set itself: $2^{3}-1=7$.",
+  "id": "MATH-NS-1182"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the value of $i^4$?",
+  "options": [
+   "$-1$",
+   "$i$",
+   "$1$",
+   "$0$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $1$.",
+  "id": "MATH-NS-1183"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $n(A)=7$ and $n(B)=7$, find $n(A\\times B)$.",
+  "options": [
+   "$49$",
+   "$42$",
+   "$98$",
+   "$56$"
+  ],
+  "answer": "A",
+  "solution": "$n(A\\times B)=n(A)\\cdot n(B)=49$.",
+  "id": "MATH-NS-1184"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is irrational?",
+  "options": [
+   "$0.24$",
+   "$\\sqrt{2}$",
+   "$\\sqrt{\\dfrac{9}{16}}$",
+   "$4.2$"
+  ],
+  "answer": "B",
+  "solution": "A number is irrational if it cannot be written as $p/q$; its decimal expansion neither terminates nor repeats.",
+  "id": "MATH-NS-1185"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "In a group of 41 students, 21 like English, 19 like Urdu and 3 like both. How many students like at least one of the two?",
+  "options": [
+   "$38$",
+   "$37$",
+   "$34$",
+   "$40$"
+  ],
+  "answer": "B",
+  "solution": "$n(A\\cup B)=21+19-3=37$.",
+  "id": "MATH-NS-1186"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Surds",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Rationalize the denominator of $\\dfrac{1}{\\sqrt{10}+\\sqrt{2}}$.",
+  "options": [
+   "$\\dfrac{\\sqrt{10}-\\sqrt{2}}{8}$",
+   "$\\dfrac{\\sqrt{10}-\\sqrt{2}}{12}$",
+   "$\\sqrt{10}+\\sqrt{2}$",
+   "$\\dfrac{\\sqrt{10}+\\sqrt{2}}{8}$"
+  ],
+  "answer": "A",
+  "solution": "Multiply by the conjugate: $\\dfrac{\\sqrt{10}-\\sqrt{2}}{10-2}=\\dfrac{\\sqrt{10}-\\sqrt{2}}{8}$.",
+  "id": "MATH-NS-1187"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modulus and conjugate",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the imaginary part of $(-4-i)^2$.",
+  "options": [
+   "$8$",
+   "$1$",
+   "$17$",
+   "$15$"
+  ],
+  "answer": "A",
+  "solution": "$(a+bi)^2=a^2-b^2+2abi$, so Im $=8$.",
+  "id": "MATH-NS-1188"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Complex arithmetic",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Simplify $(4+6i)+(-1-3i)$.",
+  "options": [
+   "$-4+3i$",
+   "$3+9i$",
+   "$3+3i$",
+   "$5+9i$"
+  ],
+  "answer": "C",
+  "solution": "Add real and imaginary parts separately.",
+  "id": "MATH-NS-1189"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "In a survey, 21 people read newspaper $A$, 25 read $B$ and 30 read $C$. Also 4 read both $A$ and $B$, 4 read both $B$ and $C$, 3 read both $C$ and $A$, and 2 read all three. How many read at least one newspaper?",
+  "options": [
+   "$65$",
+   "$68$",
+   "$69$",
+   "$67$"
+  ],
+  "answer": "D",
+  "solution": "$n(A\\cup B\\cup C)=21+25+30-4-4-3+2=67$.",
+  "id": "MATH-NS-1190"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The principal argument of a negative real number is",
+  "options": [
+   "$\\pi$",
+   "$\\dfrac{\\pi}{2}$",
+   "$0$",
+   "$-\\pi$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $\\pi$.",
+  "id": "MATH-NS-1191"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A binary operation $*$ on a set is commutative if",
+  "options": [
+   "$a*a^{-1}=e$",
+   "$a*(b*c)=(a*b)*c$",
+   "$a*e=a$",
+   "$a*b=b*a$ for all $a,b$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $a*b=b*a$ for all $a,b$.",
+  "id": "MATH-NS-1192"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Powers of i",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Simplify $i^{18}+i^{19}+i^{20}$.",
+  "options": [
+   "$-1+i$",
+   "$1$",
+   "$i$",
+   "$-i$"
+  ],
+  "answer": "D",
+  "solution": "Reduce each power using $i^4=1$ and add: $-i$.",
+  "id": "MATH-NS-1193"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Powers of i",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Simplify $i^{4}+i^{5}$.",
+  "options": [
+   "$1+i$",
+   "$-1+i$",
+   "$1-i$",
+   "$-i$"
+  ],
+  "answer": "A",
+  "solution": "Reduce each power using $i^4=1$ and add: $1+i$.",
+  "id": "MATH-NS-1194"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Complex arithmetic",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Express $\\dfrac{-2-4i}{-4-6i}$ in the form $a+bi$.",
+  "options": [
+   "$\\dfrac{1}{2}+\\dfrac{2}{3}i$",
+   "$32+4i$",
+   "$\\dfrac{8}{13}-\\dfrac{1}{13}i$",
+   "$\\dfrac{8}{13}+\\dfrac{1}{13}i$"
+  ],
+  "answer": "D",
+  "solution": "Multiply numerator and denominator by the conjugate $-4+6i$; the denominator becomes $52$. Result: $\\dfrac{8}{13}+\\dfrac{1}{13}i$.",
+  "id": "MATH-NS-1195"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Formulae for complex numbers and surds",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "For any complex number $z$, $z\\bar z$ equals",
+  "options": [
+   "$|z|^2$",
+   "$2\\,\\text{Re}(z)$",
+   "$z^2$",
+   "$|z|$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $|z|^2$.",
+  "id": "MATH-NS-1196"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The product of a complex number and its conjugate is",
+  "options": [
+   "a non-negative real number",
+   "a negative real number",
+   "a purely imaginary number",
+   "always $1$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is a non-negative real number.",
+  "id": "MATH-NS-1197"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A complex number $a+bi$ is purely imaginary when",
+  "options": [
+   "$a=0$ and $b\\neq0$",
+   "$b=0$",
+   "$a=b$",
+   "$a\\neq0$ and $b\\neq0$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $a=0$ and $b\\neq0$.",
+  "id": "MATH-NS-1198"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "In a survey, 35 people read newspaper $A$, 30 read $B$ and 25 read $C$. Also 3 read both $A$ and $B$, 3 read both $B$ and $C$, 7 read both $C$ and $A$, and 2 read all three. How many read at least one newspaper?",
+  "options": [
+   "$79$",
+   "$80$",
+   "$77$",
+   "$81$"
+  ],
+  "answer": "A",
+  "solution": "$n(A\\cup B\\cup C)=35+30+25-3-3-7+2=79$.",
+  "id": "MATH-NS-1199"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Recurring decimals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Express $0.\\overline{64}$ as a rational number $\\dfrac pq$ in lowest terms.",
+  "options": [
+   "$\\dfrac{35}{99}$",
+   "$\\dfrac{739}{990}$",
+   "$\\dfrac{64}{101}$",
+   "$\\dfrac{64}{99}$"
+  ],
+  "answer": "D",
+  "solution": "Let $x=0.\\overline{64}$; multiply by $10^{2}$ and subtract: $x=\\dfrac{64}{99}=\\dfrac{64}{99}$.",
+  "id": "MATH-NS-1200"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is rational?",
+  "options": [
+   "$\\dfrac{8}{4}$",
+   "$\\sqrt{3}$",
+   "$\\pi$",
+   "$e$"
+  ],
+  "answer": "A",
+  "solution": "A rational number can be written as $p/q$; its decimal expansion terminates or repeats.",
+  "id": "MATH-NS-1201"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modular and binary operations",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A binary operation $*$ is defined on the real numbers by $a*b=ab-1$. Find $6*6$.",
+  "options": [
+   "$35$",
+   "$-35$",
+   "$70$",
+   "$34$"
+  ],
+  "answer": "A",
+  "solution": "Substitute $a=6$, $b=6$ into $ab-1$ to get $35$.",
+  "id": "MATH-NS-1202"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "In a group of 94 students, 22 like cricket, 40 like football and 13 like both. How many students like only cricket?",
+  "options": [
+   "$85$",
+   "$18$",
+   "$9$",
+   "$10$"
+  ],
+  "answer": "C",
+  "solution": "Only cricket $=n(A)-n(A\\cap B)=22-13=9$.",
+  "id": "MATH-NS-1203"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Complex arithmetic",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find $(-2-2i)^2$.",
+  "options": [
+   "$8i$",
+   "$8$",
+   "$-8i$",
+   "$-2+8i$"
+  ],
+  "answer": "A",
+  "solution": "Expand by repeated multiplication using $i^2=-1$: $8i$.",
+  "id": "MATH-NS-1204"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Polar form",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the principal argument of $z=\\sqrt3+i$.",
+  "options": [
+   "$\\dfrac{7\\pi}{6}$",
+   "$\\dfrac{\\pi}{4}$",
+   "$\\dfrac{\\pi}{6}$",
+   "$\\dfrac{2\\pi}{3}$"
+  ],
+  "answer": "C",
+  "solution": "Locate $z$ in the Argand plane and use $\\theta=\\tan^{-1}(b/a)$ with the correct quadrant: $\\arg z=\\dfrac{\\pi}{6}$.",
+  "id": "MATH-NS-1205"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A binary operation $*$ on a set is associative if",
+  "options": [
+   "$(a*b)*c=a*(b*c)$ for all $a,b,c$",
+   "$a*e=e*a$",
+   "$a*b=b*a$",
+   "$a*b=a$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $(a*b)*c=a*(b*c)$ for all $a,b,c$.",
+  "id": "MATH-NS-1206"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $n(A)=8$, find $n(P(A))$ where $P(A)$ is the power set of $A$.",
+  "options": [
+   "$255$",
+   "$256$",
+   "$264$",
+   "$512$"
+  ],
+  "answer": "B",
+  "solution": "$n(P(A))=2^{n(A)}=256$.",
+  "id": "MATH-NS-1207"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $n(A)=9$, find $n(P(A))$ where $P(A)$ is the power set of $A$.",
+  "options": [
+   "$513$",
+   "$511$",
+   "$256$",
+   "$512$"
+  ],
+  "answer": "D",
+  "solution": "$n(P(A))=2^{n(A)}=512$.",
+  "id": "MATH-NS-1208"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Recurring decimals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Express $0.3\\overline{7}$ as a rational number $\\dfrac pq$ in lowest terms.",
+  "options": [
+   "$\\dfrac{7}{11}$",
+   "$\\dfrac{17}{45}$",
+   "$\\dfrac{34}{45}$",
+   "$\\dfrac{7}{8}$"
+  ],
+  "answer": "B",
+  "solution": "Let $x=0.3\\overline{7}$; shift the decimal to isolate the repeating block and subtract: $x=\\dfrac{17}{45}$.",
+  "id": "MATH-NS-1209"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Complex arithmetic",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the multiplicative inverse of $-3+2i$.",
+  "options": [
+   "$-\\dfrac{3}{13}-\\dfrac{2}{13}i$",
+   "$-\\dfrac{3}{13}+\\dfrac{2}{13}i$",
+   "$\\dfrac{3}{13}+\\dfrac{2}{13}i$",
+   "$-3-2i$"
+  ],
+  "answer": "A",
+  "solution": "$z^{-1}=\\dfrac{\\bar z}{|z|^2}=\\dfrac{-3-2i}{13}=-\\dfrac{3}{13}-\\dfrac{2}{13}i$.",
+  "id": "MATH-NS-1210"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "In a survey, 25 people read newspaper $A$, 29 read $B$ and 28 read $C$. Also 8 read both $A$ and $B$, 5 read both $B$ and $C$, 6 read both $C$ and $A$, and 1 read all three. How many read at least one newspaper?",
+  "options": [
+   "$64$",
+   "$82$",
+   "$62$",
+   "$65$"
+  ],
+  "answer": "A",
+  "solution": "$n(A\\cup B\\cup C)=25+29+28-8-5-6+1=64$.",
+  "id": "MATH-NS-1211"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The real part of $a+bi$ is",
+  "options": [
+   "$a+b$",
+   "$b$",
+   "$bi$",
+   "$a$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $a$.",
+  "id": "MATH-NS-1212"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modulus and conjugate",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the real part of $(-3-i)^2$.",
+  "options": [
+   "$9$",
+   "$8$",
+   "$10$",
+   "$6$"
+  ],
+  "answer": "B",
+  "solution": "$(a+bi)^2=a^2-b^2+2abi$, so Re $=8$.",
+  "id": "MATH-NS-1213"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Surds",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Simplify $\\sqrt{50}-\\sqrt{2}$.",
+  "options": [
+   "$4\\sqrt{2}$",
+   "$-4\\sqrt{2}$",
+   "$3\\sqrt{2}$",
+   "$5\\sqrt{2}$"
+  ],
+  "answer": "A",
+  "solution": "Write each as a multiple of $\\sqrt{2}$: 5$\\sqrt{2}$ and 1$\\sqrt{2}$; combine to $4\\sqrt{2}$.",
+  "id": "MATH-NS-1214"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Cube roots of unity",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $\\omega$ is a complex cube root of unity, simplify $\\omega^{53}$.",
+  "options": [
+   "$\\omega^2$",
+   "$\\omega$",
+   "$1$",
+   "$-\\omega$"
+  ],
+  "answer": "A",
+  "solution": "Since $\\omega^3=1$, $\\omega^{53}=\\omega^{2}=\\omega^2$.",
+  "id": "MATH-NS-1215"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "How many subsets with exactly 5 elements does a set with 7 elements have?",
+  "options": [
+   "$28$",
+   "$20$",
+   "$22$",
+   "$21$"
+  ],
+  "answer": "D",
+  "solution": "$\\binom{7}{5}=21$.",
+  "id": "MATH-NS-1216"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is irrational?",
+  "options": [
+   "$0.38$",
+   "$\\dfrac{\\sqrt{7}}{2}$",
+   "$0.\\overline{3}$",
+   "$0.\\overline{27}$"
+  ],
+  "answer": "B",
+  "solution": "A number is irrational if it cannot be written as $p/q$; its decimal expansion neither terminates nor repeats.",
+  "id": "MATH-NS-1217"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Formulae for complex numbers and surds",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The magnitude of $e^{i\\theta}$ for real $\\theta$ is",
+  "options": [
+   "$1$",
+   "$\\theta$",
+   "$e$",
+   "$0$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $1$.",
+  "id": "MATH-NS-1218"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Powers of i",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the value of $i^{27}$.",
+  "options": [
+   "$-i$",
+   "$-1$",
+   "$i$",
+   "$1$"
+  ],
+  "answer": "A",
+  "solution": "Since $i^4=1$, reduce the exponent modulo 4: $27\\equiv3 \\pmod 4$, so $i^{27}=-i$.",
+  "id": "MATH-NS-1219"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Formulae for complex numbers and surds",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "For complex numbers $z_1,z_2$ with $z_2\\neq0$, $\\left|\\dfrac{z_1}{z_2}\\right|$ equals",
+  "options": [
+   "$|z_1|-|z_2|$",
+   "$\\dfrac{|z_2|}{|z_1|}$",
+   "$|z_1||z_2|$",
+   "$\\dfrac{|z_1|}{|z_2|}$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $\\dfrac{|z_1|}{|z_2|}$.",
+  "id": "MATH-NS-1220"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modular and binary operations",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "For the binary operation $a*b=a+b-ab$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+  "options": [
+   "$0$",
+   "$-1$",
+   "$6$",
+   "$10$"
+  ],
+  "answer": "A",
+  "solution": "Solve $a*e=a$ for $e$: $e=0$.",
+  "id": "MATH-NS-1221"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is irrational?",
+  "options": [
+   "$\\dfrac{22}{7}$",
+   "$\\sqrt{6}$",
+   "$0.40$",
+   "$0.\\overline{3}$"
+  ],
+  "answer": "B",
+  "solution": "A number is irrational if it cannot be written as $p/q$; its decimal expansion neither terminates nor repeats.",
+  "id": "MATH-NS-1222"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Powers of i",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the value of $i^{9}$.",
+  "options": [
+   "$i$",
+   "$-i$",
+   "$-1$",
+   "$1$"
+  ],
+  "answer": "A",
+  "solution": "Since $i^4=1$, reduce the exponent modulo 4: $9\\equiv1 \\pmod 4$, so $i^{9}=i$.",
+  "id": "MATH-NS-1223"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Surds",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Simplify $\\sqrt{63}$.",
+  "options": [
+   "$9\\sqrt{7}$",
+   "$3\\sqrt{7}$",
+   "$3\\sqrt{21}$",
+   "$\\sqrt{31}$"
+  ],
+  "answer": "B",
+  "solution": "Factor out the perfect square: $\\sqrt{63}=\\sqrt{9\\cdot7}=3\\sqrt{7}$.",
+  "id": "MATH-NS-1224"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modular and binary operations",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "For the binary operation $a*b=a+b-5$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+  "options": [
+   "$5$",
+   "$4$",
+   "$-5$",
+   "$1$"
+  ],
+  "answer": "A",
+  "solution": "Solve $a*e=a$ for $e$: $e=5$.",
+  "id": "MATH-NS-1225"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $A=\\{x\\in\\mathbb{N} : x \\text{ is a perfect square less than } 100\\}$, find $n(A)$.",
+  "options": [
+   "$7$",
+   "$9$",
+   "$10$",
+   "$8$"
+  ],
+  "answer": "B",
+  "solution": "List the elements: $\\{1,4,9,16,25,36,49,64,81\\}$, so $n(A)=9$.",
+  "id": "MATH-NS-1226"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Formulae for complex numbers and surds",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "If $\\omega$ is a complex cube root of unity, then $\\omega^2$ equals",
+  "options": [
+   "$\\bar\\omega$",
+   "$-\\bar\\omega$",
+   "$\\omega$",
+   "$-\\omega$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $\\bar\\omega$.",
+  "id": "MATH-NS-1227"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Powers of i",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the value of $i^{14}$.",
+  "options": [
+   "$i$",
+   "$1$",
+   "$-1$",
+   "$-i$"
+  ],
+  "answer": "C",
+  "solution": "Since $i^4=1$, reduce the exponent modulo 4: $14\\equiv2 \\pmod 4$, so $i^{14}=-1$.",
+  "id": "MATH-NS-1228"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Formulae for complex numbers and surds",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The value of $(1-i)^2$ is",
+  "options": [
+   "$-2$",
+   "$2$",
+   "$-2i$",
+   "$2i$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $-2i$.",
+  "id": "MATH-NS-1229"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Formulae for complex numbers and surds",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Euler's identity states that $e^{i\\pi}+1$ equals",
+  "options": [
+   "$0$",
+   "$1$",
+   "$2$",
+   "$-1$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $0$.",
+  "id": "MATH-NS-1230"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $n(A)=6$ and $n(B)=2$, find $n(A\\times B)$.",
+  "options": [
+   "$24$",
+   "$12$",
+   "$18$",
+   "$6$"
+  ],
+  "answer": "B",
+  "solution": "$n(A\\times B)=n(A)\\cdot n(B)=12$.",
+  "id": "MATH-NS-1231"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $n(A)=3$ and $n(B)=4$, find $n(A\\times B)$.",
+  "options": [
+   "$12$",
+   "$15$",
+   "$24$",
+   "$13$"
+  ],
+  "answer": "A",
+  "solution": "$n(A\\times B)=n(A)\\cdot n(B)=12$.",
+  "id": "MATH-NS-1232"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Modular and binary operations",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "For the binary operation $a*b=a+b+ab$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+  "options": [
+   "$10$",
+   "$0$",
+   "$1$",
+   "$18$"
+  ],
+  "answer": "B",
+  "solution": "Solve $a*e=a$ for $e$: $e=0$.",
+  "id": "MATH-NS-1233"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is rational?",
+  "options": [
+   "$\\pi$",
+   "$\\sqrt[3]{5}$",
+   "$\\sqrt{11}$",
+   "$\\sqrt{100}$"
+  ],
+  "answer": "D",
+  "solution": "A rational number can be written as $p/q$; its decimal expansion terminates or repeats.",
+  "id": "MATH-NS-1234"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The additive identity in the set of complex numbers is",
+  "options": [
+   "$1+0i$",
+   "$1+i$",
+   "$0+i$",
+   "$0+0i$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $0+0i$.",
+  "id": "MATH-NS-1235"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Concepts of number systems",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The modulus of a complex cube root of unity $\\omega\\neq1$ is",
+  "options": [
+   "$0$",
+   "$1$",
+   "$\\sqrt3$",
+   "$2$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $1$.",
+  "id": "MATH-NS-1236"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "In a group of 92 students, 20 like cricket, 23 like football and 11 like both. How many students like neither cricket nor football?",
+  "options": [
+   "$32$",
+   "$61$",
+   "$60$",
+   "$43$"
+  ],
+  "answer": "C",
+  "solution": "Union $=20+23-11=32$; so neither $=92-32=60$.",
+  "id": "MATH-NS-1237"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "In a group of 70 students, 33 like Physics, 19 like Mathematics and 9 like both. How many students like at least one of the two?",
+  "options": [
+   "$44$",
+   "$34$",
+   "$43$",
+   "$27$"
+  ],
+  "answer": "C",
+  "solution": "$n(A\\cup B)=33+19-9=43$.",
+  "id": "MATH-NS-1238"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Powers of i",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find $(1+i)^8$.",
+  "options": [
+   "$256$",
+   "$256i$",
+   "$16i$",
+   "$16$"
+  ],
+  "answer": "D",
+  "solution": "Use $(1+i)^2=2i$: $(1+i)^8=16$.",
+  "id": "MATH-NS-1239"
+ },
+ {
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Rational and irrational numbers",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following numbers is irrational?",
+  "options": [
+   "$\\dfrac{4}{4}$",
+   "$e$",
+   "$\\sqrt{\\dfrac{9}{16}}$",
+   "$\\sqrt{9}$"
+  ],
+  "answer": "B",
+  "solution": "A number is irrational if it cannot be written as $p/q$; its decimal expansion neither terminates nor repeats.",
+  "id": "MATH-NS-1240"
+ }
+]

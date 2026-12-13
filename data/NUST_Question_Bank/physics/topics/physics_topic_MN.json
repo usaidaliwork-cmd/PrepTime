@@ -1,0 +1,3842 @@
+[
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear composition and decay",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A nucleus of atomic number 26 undergoes β⁻ decay. What is the atomic number of the daughter nucleus?",
+  "options": [
+   "25",
+   "27",
+   "24",
+   "26"
+  ],
+  "answer": "B",
+  "solution": "In β⁻ decay a neutron becomes a proton: Z' = 26 + 1 = 27.",
+  "id": "PHY-MN-1001"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Photon energy of light is inversely proportional to",
+  "options": [
+   "its wavelength",
+   "its frequency",
+   "its speed",
+   "its intensity"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is its wavelength.",
+  "id": "PHY-MN-1002"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The kinetic energy of photoelectrons depends on",
+  "options": [
+   "the frequency of the incident light",
+   "the intensity of the light",
+   "the area of the surface",
+   "the time of exposure"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is the frequency of the incident light.",
+  "id": "PHY-MN-1003"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photon energy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the energy, in electron-volts, of a photon of wavelength 300 nm? (h = 6.63 × 10⁻³⁴ J·s, c = 3.00 × 10⁸ m/s, 1 eV = 1.6 × 10⁻¹⁹ J.)",
+  "options": [
+   "2.07 eV",
+   "8.29 eV",
+   "6.63 eV",
+   "4.14 eV"
+  ],
+  "answer": "D",
+  "solution": "E = hc/λ = 4.14 eV.",
+  "id": "PHY-MN-1004"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Davisson and Germer's experiment confirmed",
+  "options": [
+   "the charge of the electron",
+   "the particle nature of light",
+   "the nucleus",
+   "the wave nature of electrons"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is the wave nature of electrons.",
+  "id": "PHY-MN-1005"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the decay constant?",
+  "options": [
+   "λ = 0.693T½",
+   "λ = T½/0.693",
+   "λ = 0.693/T½",
+   "λ = 0.693/T½²"
+  ],
+  "answer": "C",
+  "solution": "Decay constant = λ = 0.693/T½.",
+  "id": "PHY-MN-1006"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear composition and decay",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A nucleus with mass number 12 and atomic number 6 emits an alpha particle. What is the mass number of the daughter nucleus?",
+  "options": [
+   "8",
+   "16",
+   "4",
+   "10"
+  ],
+  "answer": "A",
+  "solution": "An alpha particle carries away 4 nucleons: A' = 12 − 4 = 8 (Z' = 4).",
+  "id": "PHY-MN-1007"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photon energy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the energy of a photon of frequency 3.0×10¹⁵ Hz? (h = 6.63 × 10⁻³⁴ J·s.)",
+  "options": [
+   "3.98×10⁻¹⁸ J",
+   "2.21×10⁻⁴⁹ J",
+   "1.99×10⁻¹⁸ J",
+   "1.99×10⁻¹⁵ J"
+  ],
+  "answer": "C",
+  "solution": "E = hf = 6.63×10⁻³⁴ × 3.0×10¹⁵ = 1.99×10⁻¹⁸ J.",
+  "id": "PHY-MN-1008"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A radioactive sample decays exponentially. If the decay constant is quadrupled with all other quantities held constant, what happens to the half-life?",
+  "options": [
+   "It remains unchanged",
+   "It becomes four times as large",
+   "It becomes one-quarter of its value",
+   "It becomes one-sixteenth of its value"
+  ],
+  "answer": "C",
+  "solution": "half-life ∝ (decay constant)^(-1), so changing the decay constant by a factor 4 changes the half-life by 4^(-1) = 1/4.",
+  "id": "PHY-MN-1009"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "time dilation and length contraction",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A spaceship moves relative to Earth at 0.866c. A pulse of its astronaut lasts 3 s in the astronaut's frame. What interval does an Earth observer measure between pulses?",
+  "options": [
+   "2.6 s",
+   "3 s",
+   "1.5 s",
+   "6 s"
+  ],
+  "answer": "D",
+  "solution": "Δt = γΔt₀ with γ = 2: 6 s. Moving clocks run slow, so Earth observers measure a slower pulse rate.",
+  "id": "PHY-MN-1010"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "radiation dose",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A tissue receives an absorbed dose of 0.5 Gy of radiation with a relative biological effectiveness (RBE) of 5. What is the equivalent dose?",
+  "options": [
+   "0.1 Sv",
+   "2.5 Sv",
+   "25 Sv",
+   "5.5 Sv"
+  ],
+  "answer": "B",
+  "solution": "Equivalent dose = RBE × absorbed dose = 2.5 Sv.",
+  "id": "PHY-MN-1011"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics formulas extra",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The Compton shift of the photon wavelength is",
+  "options": [
+   "(h/mc)(1 − cosθ)",
+   "(h/mc) sinθ",
+   "(mc/h)(1 − cosθ)",
+   "(h/mc)(1 + cosθ)"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is (h/mc)(1 − cosθ).",
+  "id": "PHY-MN-1012"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Characteristic X-rays depend on",
+  "options": [
+   "the tube length",
+   "the filament current",
+   "the target material",
+   "the accelerating voltage only"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is the target material.",
+  "id": "PHY-MN-1013"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The charge of a beta-minus particle is",
+  "options": [
+   "+e",
+   "+2e",
+   "zero",
+   "−e"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is −e.",
+  "id": "PHY-MN-1014"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in J?",
+  "options": [
+   "equivalent dose",
+   "decay constant",
+   "photon energy",
+   "Planck's constant"
+  ],
+  "answer": "C",
+  "solution": "The SI unit of photon energy is J.",
+  "id": "PHY-MN-1015"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Binding energy per nucleon is maximum for nuclei near",
+  "options": [
+   "uranium",
+   "iron (A ≈ 56)",
+   "helium only",
+   "hydrogen"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is iron (A ≈ 56).",
+  "id": "PHY-MN-1016"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "de Broglie wavelength",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A particle has a momentum of 6.6×10⁻²⁴ kg·m/s. What is its de Broglie wavelength? (h = 6.63 × 10⁻³⁴ J·s.)",
+  "options": [
+   "5.0×10⁻¹¹ m",
+   "1.0×10⁻⁷ m",
+   "1.0×10¹⁰ m",
+   "1.0×10⁻¹⁰ m"
+  ],
+  "answer": "D",
+  "solution": "λ = h/p = 1.0×10⁻¹⁰ m.",
+  "id": "PHY-MN-1017"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Nuclear fission is the",
+  "options": [
+   "joining of light nuclei",
+   "splitting of a heavy nucleus into lighter nuclei",
+   "emission of a photon",
+   "emission of an electron"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is splitting of a heavy nucleus into lighter nuclei.",
+  "id": "PHY-MN-1018"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The ionisation energy of hydrogen is",
+  "options": [
+   "0.136 eV",
+   "1.36 eV",
+   "136 eV",
+   "13.6 eV"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is 13.6 eV.",
+  "id": "PHY-MN-1019"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in Gy?",
+  "options": [
+   "work function",
+   "photon energy",
+   "absorbed dose",
+   "decay constant"
+  ],
+  "answer": "C",
+  "solution": "The SI unit of absorbed dose is Gy.",
+  "id": "PHY-MN-1020"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "de Broglie wavelength",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the de Broglie wavelength of an electron moving at 3.0×10⁶ m/s? (h = 6.63 × 10⁻³⁴ J·s, m = 9.11 × 10⁻³¹ kg.)",
+  "options": [
+   "1.21×10⁻¹⁰ m",
+   "2.43×10⁻¹⁰ m",
+   "1.81×10⁻⁵⁷ m",
+   "8.09×10⁻¹⁷ m"
+  ],
+  "answer": "B",
+  "solution": "λ = h/mv = 2.43×10⁻¹⁰ m.",
+  "id": "PHY-MN-1021"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Planck's constant h has the unit",
+  "options": [
+   "J·s",
+   "J·m",
+   "N·s²",
+   "J/s"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is J·s.",
+  "id": "PHY-MN-1022"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Radioisotopes used as tracers in medicine should have",
+  "options": [
+   "high ionising ability at all times",
+   "no radiation",
+   "a short half-life",
+   "a very long half-life"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is a short half-life.",
+  "id": "PHY-MN-1023"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The cut-off (minimum) wavelength of X-rays depends on",
+  "options": [
+   "the filament current",
+   "the target material",
+   "the accelerating voltage",
+   "the tube length"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is the accelerating voltage.",
+  "id": "PHY-MN-1024"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A mass spectrograph separates ions of different mass by",
+  "options": [
+   "heating",
+   "their different radii in a magnetic field",
+   "reflection",
+   "their charge only"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is their different radii in a magnetic field.",
+  "id": "PHY-MN-1025"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "X-rays",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "An X-ray tube operates at 20 kV. What is the minimum wavelength of the X-rays produced? (hc = 1240 eV·nm.)",
+  "options": [
+   "0.0062 nm",
+   "62 nm",
+   "0.062 nm",
+   "16.1 nm"
+  ],
+  "answer": "C",
+  "solution": "λ_min = hc/eV = 1240/(20×10³) = 0.062 nm.",
+  "id": "PHY-MN-1026"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "special relativity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The relation between mass and energy is",
+  "options": [
+   "E = m²c",
+   "E = mc²",
+   "E = mc³",
+   "E = mc"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is E = mc².",
+  "id": "PHY-MN-1027"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "What are the dimensions of photon energy?",
+  "options": [
+   "L²T⁻²",
+   "ML²T⁻²",
+   "T⁻¹",
+   "ML²T⁻¹"
+  ],
+  "answer": "B",
+  "solution": "Dimensions of photon energy: ML²T⁻².",
+  "id": "PHY-MN-1028"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Radioactive decay is",
+  "options": [
+   "dependent on chemical bonds",
+   "controlled by temperature",
+   "random and spontaneous",
+   "predictable for single nuclei"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is random and spontaneous.",
+  "id": "PHY-MN-1029"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photoelectric effect",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Photons of energy 6.2 eV fall on a metal surface with a work function of 2.0 eV. What is the maximum kinetic energy of the emitted electrons?",
+  "options": [
+   "8.2 eV",
+   "12.4 eV",
+   "4.2 eV",
+   "2 eV"
+  ],
+  "answer": "C",
+  "solution": "KE_max = hf − φ = 6.2 − 2.0 = 4.2 eV.",
+  "id": "PHY-MN-1030"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the Planck's constant?",
+  "options": [
+   "E = h/f",
+   "E = hf²",
+   "E = hf",
+   "E = f/h"
+  ],
+  "answer": "C",
+  "solution": "Planck's constant = E = hf.",
+  "id": "PHY-MN-1031"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in J·s?",
+  "options": [
+   "absorbed dose",
+   "Planck's constant",
+   "decay constant",
+   "work function"
+  ],
+  "answer": "B",
+  "solution": "The SI unit of Planck's constant is J·s.",
+  "id": "PHY-MN-1032"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The relativistic energy of a particle at rest is",
+  "options": [
+   "mc²",
+   "½mc²",
+   "zero",
+   "mc"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is mc².",
+  "id": "PHY-MN-1033"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In the Rutherford experiment, most alpha particles passed straight through the foil because",
+  "options": [
+   "alphas are neutral",
+   "atoms are stable",
+   "the atom is mostly empty space",
+   "the foil was very thin metal only"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is the atom is mostly empty space.",
+  "id": "PHY-MN-1034"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Compton scattering demonstrates that photons have",
+  "options": [
+   "momentum",
+   "no energy",
+   "no momentum",
+   "negative energy"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is momentum.",
+  "id": "PHY-MN-1035"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in J?",
+  "options": [
+   "absorbed dose",
+   "work function",
+   "equivalent dose",
+   "activity of a radioactive source"
+  ],
+  "answer": "B",
+  "solution": "The SI unit of work function is J.",
+  "id": "PHY-MN-1036"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Carbon-14 dating can estimate the age of",
+  "options": [
+   "metals",
+   "water",
+   "once-living organic material",
+   "rocks"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is once-living organic material.",
+  "id": "PHY-MN-1037"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "special relativity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The two postulates of special relativity involve",
+  "options": [
+   "gravity and time",
+   "energy conservation only",
+   "the laws of physics being the same in all inertial frames and constancy of the speed of light",
+   "quantum mechanics"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is the laws of physics being the same in all inertial frames and constancy of the speed of light.",
+  "id": "PHY-MN-1038"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Rutherford's gold foil experiment showed that",
+  "options": [
+   "the atom has a small dense positively charged nucleus",
+   "the nucleus has no charge",
+   "electrons are in the nucleus",
+   "atoms are solid spheres"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is the atom has a small dense positively charged nucleus.",
+  "id": "PHY-MN-1039"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Fusion reactions require",
+  "options": [
+   "no energy at all",
+   "high pressure only",
+   "very low temperature",
+   "extremely high temperature"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is extremely high temperature.",
+  "id": "PHY-MN-1040"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear composition and decay",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A nucleus of atomic number 6 undergoes β⁻ decay. What is the atomic number of the daughter nucleus?",
+  "options": [
+   "7",
+   "6",
+   "4",
+   "5"
+  ],
+  "answer": "A",
+  "solution": "In β⁻ decay a neutron becomes a proton: Z' = 6 + 1 = 7.",
+  "id": "PHY-MN-1041"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photoelectric effect",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Light of photon energy 3.5 eV is incident on a metal of work function 2.3 eV. What stopping potential is needed to stop the fastest photoelectrons?",
+  "options": [
+   "2.3 V",
+   "2.4 V",
+   "1.2 V",
+   "3.5 V"
+  ],
+  "answer": "C",
+  "solution": "eV_s = hf − φ ⇒ V_s = 1.2 V.",
+  "id": "PHY-MN-1042"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "time dilation and length contraction",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A rod of proper length 100 m moves lengthwise at 0.866c relative to an observer. What length does the observer measure?",
+  "options": [
+   "25 m",
+   "50 m",
+   "200 m",
+   "86.6 m"
+  ],
+  "answer": "B",
+  "solution": "L = L₀/γ = 100/2 = 50 m.",
+  "id": "PHY-MN-1043"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "time dilation and length contraction",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A spaceship moves relative to Earth at 0.8c. A pulse of its astronaut lasts 10 s in the astronaut's frame. What interval does an Earth observer measure between pulses?",
+  "options": [
+   "6 s",
+   "16.7 s",
+   "10 s",
+   "27.8 s"
+  ],
+  "answer": "B",
+  "solution": "Δt = γΔt₀ with γ = 1.67: 16.7 s. Moving clocks run slow, so Earth observers measure a slower pulse rate.",
+  "id": "PHY-MN-1044"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Light has intensity proportional to the number of photons per second. If the light intensity is tripled with all other quantities held constant, what happens to the number of photoelectrons emitted per second (above threshold)?",
+  "options": [
+   "It becomes nine times as large",
+   "It triples",
+   "It remains unchanged",
+   "It becomes one-third of its value"
+  ],
+  "answer": "B",
+  "solution": "number of photoelectrons emitted per second (above threshold) ∝ (light intensity)^(1), so changing the light intensity by a factor 3 changes the number of photoelectrons emitted per second (above threshold) by 3^(1) = 3.",
+  "id": "PHY-MN-1045"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following has the largest photon energy?",
+  "options": [
+   "Microwave",
+   "Infrared",
+   "Red light",
+   "Blue light"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is Blue light.",
+  "id": "PHY-MN-1046"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The angular momentum of an electron in the Bohr model is quantised in units of",
+  "options": [
+   "hc",
+   "h",
+   "h/2π",
+   "2πh"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is h/2π.",
+  "id": "PHY-MN-1047"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The energy of a photon is proportional to its",
+  "options": [
+   "wavelength",
+   "amplitude",
+   "speed",
+   "frequency"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is frequency.",
+  "id": "PHY-MN-1048"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Pair production requires a photon of energy at least",
+  "options": [
+   "13.6 eV",
+   "0.51 eV",
+   "1.02 MeV",
+   "1 keV"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is 1.02 MeV.",
+  "id": "PHY-MN-1049"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "binding energy",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The mass defect of a nucleus is 0.01 u. What is its binding energy? (1 u = 931.5 MeV/c².)",
+  "options": [
+   "18.6 MeV",
+   "9.31 MeV",
+   "9320 MeV",
+   "0.00932 MeV"
+  ],
+  "answer": "B",
+  "solution": "E = Δm × 931.5 MeV = 9.31 MeV.",
+  "id": "PHY-MN-1050"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "special relativity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Length contraction occurs",
+  "options": [
+   "only for light",
+   "in all directions equally",
+   "perpendicular to the motion",
+   "along the direction of relative motion"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is along the direction of relative motion.",
+  "id": "PHY-MN-1051"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In the uncertainty relation ΔxΔp ≥ h/4π, the symbol h represents",
+  "options": [
+   "the gravitational constant",
+   "Planck's constant",
+   "the Boltzmann constant",
+   "the reduced Planck's constant"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is Planck's constant.",
+  "id": "PHY-MN-1052"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A radioactive sample decays exponentially. If the decay constant is halved with all other quantities held constant, what happens to the half-life?",
+  "options": [
+   "It remains unchanged",
+   "It is halved",
+   "It becomes four times as large",
+   "It doubles"
+  ],
+  "answer": "D",
+  "solution": "half-life ∝ (decay constant)^(-1), so changing the decay constant by a factor 1/2 changes the half-life by 1/2^(-1) = 2.",
+  "id": "PHY-MN-1053"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the absorbed dose?",
+  "options": [
+   "D = m/E",
+   "D = E/m²",
+   "D = E/m",
+   "D = Em"
+  ],
+  "answer": "C",
+  "solution": "Absorbed dose = D = E/m.",
+  "id": "PHY-MN-1054"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Radiocarbon dating uses",
+  "options": [
+   "the half-life of iodine",
+   "the melting point of carbon",
+   "the half-life of carbon-14",
+   "the half-life of uranium"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is the half-life of carbon-14.",
+  "id": "PHY-MN-1055"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A Geiger–Müller tube is used to",
+  "options": [
+   "measure mass",
+   "detect radiation",
+   "accelerate particles",
+   "produce radiation"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is detect radiation.",
+  "id": "PHY-MN-1056"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics formulas extra",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The relation between decay constant and half-life is",
+  "options": [
+   "λ = T½ ln 2",
+   "λ = ln 2/T½",
+   "λ = ln 2 T½²",
+   "λ = T½/ln 2"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is λ = ln 2/T½.",
+  "id": "PHY-MN-1057"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A laser works on the principle of",
+  "options": [
+   "spontaneous emission",
+   "field emission",
+   "stimulated emission",
+   "thermionic emission"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is stimulated emission.",
+  "id": "PHY-MN-1058"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "binding energy",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The mass defect of a nucleus is 0.03 u. What is its binding energy? (1 u = 931.5 MeV/c².)",
+  "options": [
+   "27.9 MeV",
+   "0.0279 MeV",
+   "27900 MeV",
+   "55.9 MeV"
+  ],
+  "answer": "A",
+  "solution": "E = Δm × 931.5 MeV = 27.9 MeV.",
+  "id": "PHY-MN-1059"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "mass-energy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What energy is equivalent to a mass of 1.0×10⁻⁶ kg? (c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "9.0×10¹⁰ J",
+   "1.8×10¹¹ J",
+   "2.7×10¹⁹ J",
+   "3.0×10² J"
+  ],
+  "answer": "A",
+  "solution": "E = mc² = 9.0×10¹⁰ J.",
+  "id": "PHY-MN-1060"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The stopping potential for photoelectrons increases when the",
+  "options": [
+   "exposure time increases",
+   "frequency of the light increases",
+   "collector area increases",
+   "intensity increases"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is frequency of the light increases.",
+  "id": "PHY-MN-1061"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "special relativity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A muon's longer observed lifetime in the lab provides evidence for",
+  "options": [
+   "the photoelectric effect",
+   "time dilation",
+   "length contraction",
+   "pair production"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is time dilation.",
+  "id": "PHY-MN-1062"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "An electron in an atom can emit light only if it moves to a",
+  "options": [
+   "higher energy level",
+   "lower energy level",
+   "different atom",
+   "nucleus"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is lower energy level.",
+  "id": "PHY-MN-1063"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If the intensity of light incident on a photocell is doubled (frequency above threshold), the stopping potential",
+  "options": [
+   "halves",
+   "doubles",
+   "stays the same",
+   "becomes zero"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is stays the same.",
+  "id": "PHY-MN-1064"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The activity of a sample is A = λN. If the number of undecayed nuclei is increased five-fold with all other quantities held constant, what happens to the activity?",
+  "options": [
+   "It remains unchanged",
+   "It becomes one-fifth of its value",
+   "It becomes ten times as large",
+   "It becomes five times as large"
+  ],
+  "answer": "D",
+  "solution": "activity ∝ (number of undecayed nuclei)^(1), so changing the number of undecayed nuclei by a factor 5 changes the activity by 5^(1) = 5.",
+  "id": "PHY-MN-1065"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "What are the dimensions of Planck's constant?",
+  "options": [
+   "ML²T⁻¹",
+   "ML²T⁻²",
+   "T⁻¹",
+   "L²T⁻²"
+  ],
+  "answer": "A",
+  "solution": "Dimensions of Planck's constant: ML²T⁻¹.",
+  "id": "PHY-MN-1066"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "uncertainty and Compton",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "An X-ray photon is Compton-scattered through 60° by a free electron. What is the shift in wavelength? (Compton wavelength h/mc = 2.43 pm.)",
+  "options": [
+   "1.21 pm",
+   "3.65 pm",
+   "2.1 pm",
+   "2.43 pm"
+  ],
+  "answer": "A",
+  "solution": "Δλ = (h/mc)(1 − cosθ) = 1.21 pm.",
+  "id": "PHY-MN-1067"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The penetrating power of radiation increases in the order",
+  "options": [
+   "alpha, beta, gamma",
+   "gamma, beta, alpha",
+   "alpha, gamma, beta",
+   "beta, alpha, gamma"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is alpha, beta, gamma.",
+  "id": "PHY-MN-1068"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "An alpha particle and a proton have the same kinetic energy. The proton has",
+  "options": [
+   "the shorter wavelength",
+   "the same wavelength",
+   "zero wavelength",
+   "the longer de Broglie wavelength"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is the longer de Broglie wavelength.",
+  "id": "PHY-MN-1069"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A radioactive sample has activity of 800 Bq. After two half-lives, its activity is",
+  "options": [
+   "400 Bq",
+   "100 Bq",
+   "0 Bq",
+   "200 Bq"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is 200 Bq.",
+  "id": "PHY-MN-1070"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "de Broglie wavelength",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the de Broglie wavelength of an electron moving at 2.0×10⁶ m/s? (h = 6.63 × 10⁻³⁴ J·s, m = 9.11 × 10⁻³¹ kg.)",
+  "options": [
+   "1.82×10⁻¹⁶ m",
+   "7.28×10⁻¹⁰ m",
+   "1.21×10⁻⁵⁷ m",
+   "3.64×10⁻¹⁰ m"
+  ],
+  "answer": "D",
+  "solution": "λ = h/mv = 3.64×10⁻¹⁰ m.",
+  "id": "PHY-MN-1071"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photoelectric effect",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Photons of energy 5.0 eV fall on a metal surface with a work function of 4.5 eV. What is the maximum kinetic energy of the emitted electrons?",
+  "options": [
+   "0.5 eV",
+   "5 eV",
+   "22.5 eV",
+   "4.5 eV"
+  ],
+  "answer": "A",
+  "solution": "KE_max = hf − φ = 5.0 − 4.5 = 0.5 eV.",
+  "id": "PHY-MN-1072"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the photon energy?",
+  "options": [
+   "E = hf",
+   "E = hf²",
+   "E = f/h",
+   "E = h/f"
+  ],
+  "answer": "A",
+  "solution": "Photon energy = E = hf.",
+  "id": "PHY-MN-1073"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear composition and decay",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A nucleus with mass number 23 and atomic number 11 emits an alpha particle. What is the mass number of the daughter nucleus?",
+  "options": [
+   "21",
+   "27",
+   "23",
+   "19"
+  ],
+  "answer": "D",
+  "solution": "An alpha particle carries away 4 nucleons: A' = 23 − 4 = 19 (Z' = 9).",
+  "id": "PHY-MN-1074"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "Bohr model",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "What is the energy of the electron in the n = 4 level of the hydrogen atom? (E_n = −13.6/n² eV.)",
+  "options": [
+   "−3.4 eV",
+   "−218 eV",
+   "0.85 eV",
+   "−0.85 eV"
+  ],
+  "answer": "D",
+  "solution": "E = −13.6/4² = −0.85 eV.",
+  "id": "PHY-MN-1075"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of equivalent dose?",
+  "options": [
+   "s⁻¹",
+   "J",
+   "Bq",
+   "Sv"
+  ],
+  "answer": "D",
+  "solution": "Equivalent dose has SI unit Sv.",
+  "id": "PHY-MN-1076"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Alpha particles are",
+  "options": [
+   "electrons",
+   "photons",
+   "helium nuclei",
+   "protons"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is helium nuclei.",
+  "id": "PHY-MN-1077"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photon energy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the energy, in electron-volts, of a photon of wavelength 700 nm? (h = 6.63 × 10⁻³⁴ J·s, c = 3.00 × 10⁸ m/s, 1 eV = 1.6 × 10⁻¹⁹ J.)",
+  "options": [
+   "2.84 eV",
+   "0.888 eV",
+   "1.78 eV",
+   "3.55 eV"
+  ],
+  "answer": "C",
+  "solution": "E = hc/λ = 1.78 eV.",
+  "id": "PHY-MN-1078"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photon energy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the energy of a photon of frequency 7.5×10¹⁴ Hz? (h = 6.63 × 10⁻³⁴ J·s.)",
+  "options": [
+   "4.97×10⁻¹⁶ J",
+   "1.13×10⁴⁸ J",
+   "8.84×10⁻⁴⁹ J",
+   "4.97×10⁻¹⁹ J"
+  ],
+  "answer": "D",
+  "solution": "E = hf = 6.63×10⁻³⁴ × 7.5×10¹⁴ = 4.97×10⁻¹⁹ J.",
+  "id": "PHY-MN-1079"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of activity of a radioactive source?",
+  "options": [
+   "J",
+   "Bq",
+   "Sv",
+   "Gy"
+  ],
+  "answer": "B",
+  "solution": "Activity of a radioactive source has SI unit Bq.",
+  "id": "PHY-MN-1080"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "special relativity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "As the speed of an object approaches c, its relativistic mass",
+  "options": [
+   "decreases",
+   "stays the same",
+   "increases without limit",
+   "becomes zero"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is increases without limit.",
+  "id": "PHY-MN-1081"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "radioactive decay",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A radioactive sample initially contains 1600 nuclei. How many remain undecayed after 1 half-lives?",
+  "options": [
+   "3200",
+   "800",
+   "400",
+   "1600"
+  ],
+  "answer": "B",
+  "solution": "N = N₀/2ⁿ = 1600/2 = 800.",
+  "id": "PHY-MN-1082"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "mass-energy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What energy is equivalent to a mass of 1.67×10⁻²⁷ kg? (c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "5.01×10⁻¹⁹ J",
+   "3.01×10⁻¹⁰ J",
+   "1.5×10⁻¹⁰ J",
+   "4.51×10⁻² J"
+  ],
+  "answer": "C",
+  "solution": "E = mc² = 1.5×10⁻¹⁰ J.",
+  "id": "PHY-MN-1083"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "time dilation and length contraction",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A spaceship moves relative to Earth at 0.8c. A pulse of its astronaut lasts 2 s in the astronaut's frame. What interval does an Earth observer measure between pulses?",
+  "options": [
+   "2 s",
+   "3.33 s",
+   "5.56 s",
+   "1.6 s"
+  ],
+  "answer": "B",
+  "solution": "Δt = γΔt₀ with γ = 1.67: 3.33 s. Moving clocks run slow, so Earth observers measure a slower pulse rate.",
+  "id": "PHY-MN-1084"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "time dilation and length contraction",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A spaceship moves relative to Earth at 0.8c. A pulse of its astronaut lasts 3 s in the astronaut's frame. What interval does an Earth observer measure between pulses?",
+  "options": [
+   "5 s",
+   "2.4 s",
+   "8.33 s",
+   "3 s"
+  ],
+  "answer": "A",
+  "solution": "Δt = γΔt₀ with γ = 1.67: 5 s. Moving clocks run slow, so Earth observers measure a slower pulse rate.",
+  "id": "PHY-MN-1085"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "binding energy",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A nucleus of mass number 16 has a mass defect of 0.02 u. What is its binding energy per nucleon? (1 u = 931.5 MeV/c².)",
+  "options": [
+   "0.582 MeV",
+   "1.16 MeV",
+   "18.6 MeV",
+   "298 MeV"
+  ],
+  "answer": "B",
+  "solution": "BE = 18.6 MeV; BE/A = 1.16 MeV.",
+  "id": "PHY-MN-1086"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A particle's de Broglie wavelength decreases when its",
+  "options": [
+   "charge increases",
+   "speed decreases",
+   "mass decreases at constant speed",
+   "momentum increases"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is momentum increases.",
+  "id": "PHY-MN-1087"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The energy released in a nuclear reaction comes from",
+  "options": [
+   "a decrease in rest mass",
+   "the chemical bonds",
+   "an increase in rest mass",
+   "the electrons"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is a decrease in rest mass.",
+  "id": "PHY-MN-1088"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The mass of a nucleus is",
+  "options": [
+   "independent of its nucleons",
+   "less than the sum of the masses of its separate nucleons",
+   "equal to the sum of its nucleons",
+   "greater than the sum of its nucleons"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is less than the sum of the masses of its separate nucleons.",
+  "id": "PHY-MN-1089"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear composition and decay",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "How many neutrons are there in a nucleus of Po-210 (atomic number 84)?",
+  "options": [
+   "84",
+   "126",
+   "42",
+   "210"
+  ],
+  "answer": "B",
+  "solution": "N = A − Z = 210 − 84 = 126.",
+  "id": "PHY-MN-1090"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A particle has de Broglie wavelength λ = h/p. If the momentum is doubled with all other quantities held constant, what happens to the de Broglie wavelength?",
+  "options": [
+   "It remains unchanged",
+   "It is halved",
+   "It becomes one-quarter of its value",
+   "It doubles"
+  ],
+  "answer": "B",
+  "solution": "de Broglie wavelength ∝ (momentum)^(-1), so changing the momentum by a factor 2 changes the de Broglie wavelength by 2^(-1) = 1/2.",
+  "id": "PHY-MN-1091"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "uncertainty and Compton",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "An X-ray photon is Compton-scattered through 180° by a free electron. What is the shift in wavelength? (Compton wavelength h/mc = 2.43 pm.)",
+  "options": [
+   "9.72 pm",
+   "1.62 pm",
+   "4.86 pm",
+   "7.29 pm"
+  ],
+  "answer": "C",
+  "solution": "Δλ = (h/mc)(1 − cosθ) = 4.86 pm.",
+  "id": "PHY-MN-1092"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Gamma rays are",
+  "options": [
+   "electrons",
+   "neutrons",
+   "helium nuclei",
+   "high-energy electromagnetic radiation"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is high-energy electromagnetic radiation.",
+  "id": "PHY-MN-1093"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics formulas extra",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The mass defect Δm and binding energy are related by",
+  "options": [
+   "BE = Δm/c²",
+   "BE = Δm²c",
+   "BE = Δm c",
+   "BE = Δm c²"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is BE = Δm c².",
+  "id": "PHY-MN-1094"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Light has intensity proportional to the number of photons per second. If the light intensity is quadrupled with all other quantities held constant, what happens to the number of photoelectrons emitted per second (above threshold)?",
+  "options": [
+   "It becomes eight times as large",
+   "It becomes sixteen times as large",
+   "It becomes four times as large",
+   "It doubles"
+  ],
+  "answer": "C",
+  "solution": "number of photoelectrons emitted per second (above threshold) ∝ (light intensity)^(1), so changing the light intensity by a factor 4 changes the number of photoelectrons emitted per second (above threshold) by 4^(1) = 4.",
+  "id": "PHY-MN-1095"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The activity of a sample is proportional to",
+  "options": [
+   "the mass defect",
+   "the number of undecayed nuclei",
+   "the square of the nuclei number",
+   "the half-life"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is the number of undecayed nuclei.",
+  "id": "PHY-MN-1096"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Electron diffraction experiments show that",
+  "options": [
+   "electrons are photons",
+   "light is a particle only",
+   "atoms are solid",
+   "electrons behave as waves"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is electrons behave as waves.",
+  "id": "PHY-MN-1097"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The half-life of a radioactive isotope",
+  "options": [
+   "depends on the mass of the sample",
+   "depends on the pressure",
+   "increases with temperature",
+   "is independent of the amount present"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is is independent of the amount present.",
+  "id": "PHY-MN-1098"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The lowest energy level of an atom is called the",
+  "options": [
+   "excited state",
+   "ionised state",
+   "metastable state",
+   "ground state"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is ground state.",
+  "id": "PHY-MN-1099"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A cloud chamber is used to",
+  "options": [
+   "generate neutrons",
+   "measure half-lives",
+   "produce X-rays",
+   "make the tracks of ionising particles visible"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is make the tracks of ionising particles visible.",
+  "id": "PHY-MN-1100"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The binding energy of a nucleus is",
+  "options": [
+   "the energy released when it is formed from its nucleons",
+   "the energy of its electrons",
+   "zero",
+   "the energy to add an electron"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is the energy released when it is formed from its nucleons.",
+  "id": "PHY-MN-1101"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In Bohr's model of the hydrogen atom, the electron",
+  "options": [
+   "orbits in discrete allowed orbits",
+   "spirals into the nucleus",
+   "has continuous energy",
+   "is at rest"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is orbits in discrete allowed orbits.",
+  "id": "PHY-MN-1102"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The SI unit of equivalent dose is the",
+  "options": [
+   "gray",
+   "sievert",
+   "becquerel",
+   "roentgen"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is sievert.",
+  "id": "PHY-MN-1103"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The photoelectric effect supports the",
+  "options": [
+   "polarisation of light",
+   "particle (photon) nature of light",
+   "speed of light",
+   "wave nature of light"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is particle (photon) nature of light.",
+  "id": "PHY-MN-1104"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The strong nuclear force is",
+  "options": [
+   "always zero",
+   "electrostatic",
+   "short-range and attractive",
+   "long-range and repulsive"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is short-range and attractive.",
+  "id": "PHY-MN-1105"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Beta particles are",
+  "options": [
+   "neutrons",
+   "fast electrons (or positrons)",
+   "photons",
+   "helium nuclei"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is fast electrons (or positrons).",
+  "id": "PHY-MN-1106"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "uncertainty and Compton",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "An electron's position is known to within 1.0×10⁻¹² m. What is the minimum uncertainty in its momentum? (Use Δx·Δp ≥ h/4π, h = 6.63 × 10⁻³⁴ J·s, π = 3.14.)",
+  "options": [
+   "5.28×10⁻⁴⁷ kg·m/s",
+   "6.63×10⁻²² kg·m/s",
+   "1.06×10⁻²² kg·m/s",
+   "5.28×10⁻²³ kg·m/s"
+  ],
+  "answer": "D",
+  "solution": "Δp ≥ h/(4πΔx) = 5.28×10⁻²³ kg·m/s.",
+  "id": "PHY-MN-1107"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A particle has de Broglie wavelength λ = h/p. If the momentum is quadrupled with all other quantities held constant, what happens to the de Broglie wavelength?",
+  "options": [
+   "It is halved",
+   "It becomes one-quarter of its value",
+   "It becomes one-eighth of its value",
+   "It becomes four times as large"
+  ],
+  "answer": "B",
+  "solution": "de Broglie wavelength ∝ (momentum)^(-1), so changing the momentum by a factor 4 changes the de Broglie wavelength by 4^(-1) = 1/4.",
+  "id": "PHY-MN-1108"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "What are the dimensions of activity of a radioactive source?",
+  "options": [
+   "ML²T⁻¹",
+   "L²T⁻²",
+   "ML²T⁻²",
+   "T⁻¹"
+  ],
+  "answer": "D",
+  "solution": "Dimensions of activity of a radioactive source: T⁻¹.",
+  "id": "PHY-MN-1109"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The Lyman series of hydrogen lies in the",
+  "options": [
+   "visible region",
+   "ultraviolet region",
+   "microwave region",
+   "infrared region"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is ultraviolet region.",
+  "id": "PHY-MN-1110"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A particle has de Broglie wavelength λ = h/p. If the momentum is halved with all other quantities held constant, what happens to the de Broglie wavelength?",
+  "options": [
+   "It remains unchanged",
+   "It is halved",
+   "It doubles",
+   "It becomes four times as large"
+  ],
+  "answer": "C",
+  "solution": "de Broglie wavelength ∝ (momentum)^(-1), so changing the momentum by a factor 1/2 changes the de Broglie wavelength by 1/2^(-1) = 2.",
+  "id": "PHY-MN-1111"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The stopping potential is the",
+  "options": [
+   "the contact potential",
+   "the threshold energy",
+   "reverse potential that just stops the fastest photoelectrons",
+   "forward potential for maximum current"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is reverse potential that just stops the fastest photoelectrons.",
+  "id": "PHY-MN-1112"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "Bohr model",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "What is the energy of the photon emitted when a hydrogen electron falls from n = 4 to n = 2? (E_n = −13.6/n² eV.)",
+  "options": [
+   "2.55 eV",
+   "1.13 eV",
+   "27.2 eV",
+   "3.4 eV"
+  ],
+  "answer": "A",
+  "solution": "E = 13.6(1/2² − 1/4²) = 2.55 eV.",
+  "id": "PHY-MN-1113"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Nuclear fission of uranium-235 is initiated by",
+  "options": [
+   "slow (thermal) neutrons",
+   "fast electrons",
+   "protons only",
+   "alpha particles only"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is slow (thermal) neutrons.",
+  "id": "PHY-MN-1114"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "special relativity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The relativistic factor γ equals",
+  "options": [
+   "1/√(1 − v²/c²)",
+   "1/(1 − v/c)",
+   "√(1 − v²/c²)",
+   "1 − v²/c²"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is 1/√(1 − v²/c²).",
+  "id": "PHY-MN-1115"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "X-rays",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "An X-ray tube operates at 40 kV. What is the minimum wavelength of the X-rays produced? (hc = 1240 eV·nm.)",
+  "options": [
+   "32.3 nm",
+   "31 nm",
+   "0.031 nm",
+   "0.124 nm"
+  ],
+  "answer": "C",
+  "solution": "λ_min = hc/eV = 1240/(40×10³) = 0.031 nm.",
+  "id": "PHY-MN-1116"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics formulas extra",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The length contraction relation is",
+  "options": [
+   "L = L₀√(1 − v²/c²)",
+   "L = L₀(1 − v/c)",
+   "L = L₀/√(1 − v²/c²)",
+   "L = L₀ c/v"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is L = L₀√(1 − v²/c²).",
+  "id": "PHY-MN-1117"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In gamma emission, the mass number and atomic number of the nucleus",
+  "options": [
+   "both decrease by 4",
+   "increase by 2",
+   "are unchanged",
+   "both increase by 1"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is are unchanged.",
+  "id": "PHY-MN-1118"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics formulas extra",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The activity of a radioactive source is given by",
+  "options": [
+   "A = N/λ",
+   "A = λN",
+   "A = λN²",
+   "A = λ/N"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is A = λN.",
+  "id": "PHY-MN-1119"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Light has intensity proportional to the number of photons per second. If the light intensity is reduced to one-quarter with all other quantities held constant, what happens to the number of photoelectrons emitted per second (above threshold)?",
+  "options": [
+   "It remains unchanged",
+   "It becomes one-sixteenth of its value",
+   "It becomes four times as large",
+   "It becomes one-quarter of its value"
+  ],
+  "answer": "D",
+  "solution": "number of photoelectrons emitted per second (above threshold) ∝ (light intensity)^(1), so changing the light intensity by a factor 1/4 changes the number of photoelectrons emitted per second (above threshold) by 1/4^(1) = 1/4.",
+  "id": "PHY-MN-1120"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "One becquerel is",
+  "options": [
+   "one decay per second",
+   "one decay per hour",
+   "one joule per kilogram",
+   "one coulomb per kilogram"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is one decay per second.",
+  "id": "PHY-MN-1121"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "time dilation and length contraction",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A rod of proper length 100 m moves lengthwise at 0.8c relative to an observer. What length does the observer measure?",
+  "options": [
+   "36 m",
+   "167 m",
+   "60 m",
+   "80 m"
+  ],
+  "answer": "C",
+  "solution": "L = L₀/γ = 100/1.67 = 60 m.",
+  "id": "PHY-MN-1122"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "special relativity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Time dilation means that",
+  "options": [
+   "time stops for stationary observers",
+   "moving clocks run fast",
+   "moving clocks run slow as seen by a stationary observer",
+   "all clocks run at the same rate"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is moving clocks run slow as seen by a stationary observer.",
+  "id": "PHY-MN-1123"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics formulas extra",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The kinetic energy of a photoelectron is zero when the frequency of light equals",
+  "options": [
+   "the frequency of visible light",
+   "zero",
+   "the threshold frequency",
+   "twice the threshold frequency"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is the threshold frequency.",
+  "id": "PHY-MN-1124"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The decay constant of a radioactive element is",
+  "options": [
+   "the activity",
+   "the probability of decay per nucleus per unit time",
+   "the half-life",
+   "the number of nuclei"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is the probability of decay per nucleus per unit time.",
+  "id": "PHY-MN-1125"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Increasing the intensity of light above the threshold frequency increases",
+  "options": [
+   "the number of photoelectrons per second",
+   "the maximum kinetic energy of electrons",
+   "the work function",
+   "the threshold frequency"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is the number of photoelectrons per second.",
+  "id": "PHY-MN-1126"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Isotopes of an element have the same",
+  "options": [
+   "neutron number",
+   "atomic number but different mass numbers",
+   "chemical formula only",
+   "mass number but different atomic numbers"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is atomic number but different mass numbers.",
+  "id": "PHY-MN-1127"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which radiation is not deflected by electric or magnetic fields?",
+  "options": [
+   "Gamma rays",
+   "Alpha particles",
+   "Beta particles",
+   "Protons"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is Gamma rays.",
+  "id": "PHY-MN-1128"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The de Broglie wavelength of a particle of momentum p is",
+  "options": [
+   "hp",
+   "p/h",
+   "h/p",
+   "pc"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is h/p.",
+  "id": "PHY-MN-1129"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "time dilation and length contraction",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A spaceship moves relative to Earth at 0.8c. A pulse of its astronaut lasts 5 s in the astronaut's frame. What interval does an Earth observer measure between pulses?",
+  "options": [
+   "5 s",
+   "4 s",
+   "8.33 s",
+   "3 s"
+  ],
+  "answer": "C",
+  "solution": "Δt = γΔt₀ with γ = 1.67: 8.33 s. Moving clocks run slow, so Earth observers measure a slower pulse rate.",
+  "id": "PHY-MN-1130"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "special relativity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Proper time is the time interval measured",
+  "options": [
+   "by a satellite",
+   "by any observer",
+   "by a moving observer",
+   "in the frame where the events occur at the same place"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is in the frame where the events occur at the same place.",
+  "id": "PHY-MN-1131"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "special relativity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Nothing with mass can reach the speed of light because it would require",
+  "options": [
+   "negative mass",
+   "infinite energy",
+   "no momentum",
+   "zero energy"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is infinite energy.",
+  "id": "PHY-MN-1132"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear composition and decay",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A nucleus with mass number 56 and atomic number 26 emits an alpha particle. What is the mass number of the daughter nucleus?",
+  "options": [
+   "48",
+   "54",
+   "52",
+   "60"
+  ],
+  "answer": "C",
+  "solution": "An alpha particle carries away 4 nucleons: A' = 56 − 4 = 52 (Z' = 24).",
+  "id": "PHY-MN-1133"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear composition and decay",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A nucleus of atomic number 90 undergoes β⁻ decay. What is the atomic number of the daughter nucleus?",
+  "options": [
+   "91",
+   "273",
+   "88",
+   "61"
+  ],
+  "answer": "A",
+  "solution": "In β⁻ decay a neutron becomes a proton: Z' = 90 + 1 = 91.",
+  "id": "PHY-MN-1134"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The mass defect of a nucleus is",
+  "options": [
+   "the mass of the electrons",
+   "the mass of the neutrons",
+   "the difference between the sum of nucleon masses and the nuclear mass",
+   "zero"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is the difference between the sum of nucleon masses and the nuclear mass.",
+  "id": "PHY-MN-1135"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in Sv?",
+  "options": [
+   "decay constant",
+   "equivalent dose",
+   "Planck's constant",
+   "activity of a radioactive source"
+  ],
+  "answer": "B",
+  "solution": "The SI unit of equivalent dose is Sv.",
+  "id": "PHY-MN-1136"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear composition and decay",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "How many neutrons are there in a nucleus of U-235 (atomic number 92)?",
+  "options": [
+   "92",
+   "143",
+   "51",
+   "327"
+  ],
+  "answer": "B",
+  "solution": "N = A − Z = 235 − 92 = 143.",
+  "id": "PHY-MN-1137"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "mass-energy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What energy is equivalent to a mass of 1.0×10⁻⁹ kg? (c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "2.7×10¹⁶ J",
+   "1.8×10⁸ J",
+   "3.0×10⁻¹ J",
+   "9.0×10⁷ J"
+  ],
+  "answer": "D",
+  "solution": "E = mc² = 9.0×10⁷ J.",
+  "id": "PHY-MN-1138"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "radioactive decay",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A radioisotope has a half-life of 2 years. What percentage of the original nuclei remains after 2 years?",
+  "options": [
+   "50%",
+   "100%",
+   "25%",
+   "2%"
+  ],
+  "answer": "A",
+  "solution": "1 half-lives have passed: (1/2)^1 = 50%.",
+  "id": "PHY-MN-1139"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "time dilation and length contraction",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A rod of proper length 50 m moves lengthwise at 0.866c relative to an observer. What length does the observer measure?",
+  "options": [
+   "25 m",
+   "43.3 m",
+   "100 m",
+   "12.5 m"
+  ],
+  "answer": "A",
+  "solution": "L = L₀/γ = 50/2 = 25 m.",
+  "id": "PHY-MN-1140"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "radioactive decay",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A radioactive sample has a half-life of 100 years. How long does it take for its activity to fall to 1/2 of its initial value?",
+  "options": [
+   "100 years",
+   "200 years",
+   "1 years",
+   "300 years"
+  ],
+  "answer": "A",
+  "solution": "1/2 = (1/2)^1, so t = 1 half-lives = 100 years.",
+  "id": "PHY-MN-1141"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "radioactive decay",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A radioisotope has a half-life of 12 years. What percentage of the original nuclei remains after 24 years?",
+  "options": [
+   "50%",
+   "25%",
+   "4%",
+   "75%"
+  ],
+  "answer": "B",
+  "solution": "2 half-lives have passed: (1/2)^2 = 25%.",
+  "id": "PHY-MN-1142"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics formulas extra",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The photoelectric equation in terms of threshold frequency f₀ is",
+  "options": [
+   "KE_max = hf f₀",
+   "KE_max = h(f + f₀)",
+   "KE_max = h/(f − f₀)",
+   "KE_max = h(f − f₀)"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is KE_max = h(f − f₀).",
+  "id": "PHY-MN-1143"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the equivalent dose?",
+  "options": [
+   "H = D/RBE",
+   "H = RBE × D",
+   "H = RBE/D",
+   "H = RBE + D"
+  ],
+  "answer": "B",
+  "solution": "Equivalent dose = H = RBE × D.",
+  "id": "PHY-MN-1144"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "uncertainty and Compton",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "An X-ray photon is Compton-scattered through 90° by a free electron. What is the shift in wavelength? (Compton wavelength h/mc = 2.43 pm.)",
+  "options": [
+   "0.0243 pm",
+   "4.86 pm",
+   "7.29 pm",
+   "2.43 pm"
+  ],
+  "answer": "D",
+  "solution": "Δλ = (h/mc)(1 − cosθ) = 2.43 pm.",
+  "id": "PHY-MN-1145"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "time dilation and length contraction",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A rod of proper length 20 m moves lengthwise at 0.6c relative to an observer. What length does the observer measure?",
+  "options": [
+   "12.8 m",
+   "12 m",
+   "16 m",
+   "20 m"
+  ],
+  "answer": "C",
+  "solution": "L = L₀/γ = 20/1.25 = 16 m.",
+  "id": "PHY-MN-1146"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "time dilation and length contraction",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A rod of proper length 50 m moves lengthwise at 0.8c relative to an observer. What length does the observer measure?",
+  "options": [
+   "18 m",
+   "30 m",
+   "83.3 m",
+   "40 m"
+  ],
+  "answer": "B",
+  "solution": "L = L₀/γ = 50/1.67 = 30 m.",
+  "id": "PHY-MN-1147"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "Bohr model",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "What is the energy of the photon emitted when a hydrogen electron falls from n = 6 to n = 2? (E_n = −13.6/n² eV.)",
+  "options": [
+   "3.78 eV",
+   "3.02 eV",
+   "4.53 eV",
+   "0.425 eV"
+  ],
+  "answer": "B",
+  "solution": "E = 13.6(1/2² − 1/6²) = 3.02 eV.",
+  "id": "PHY-MN-1148"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In the photoelectric effect, electrons are emitted from a metal only if the incident light has",
+  "options": [
+   "wavelength above a threshold",
+   "long exposure time",
+   "frequency above the threshold frequency",
+   "intensity above a threshold"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is frequency above the threshold frequency.",
+  "id": "PHY-MN-1149"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "mass-energy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What energy is equivalent to a mass of 9.11×10⁻³¹ kg? (c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "2.73×10⁻²² J",
+   "1.64×10⁻¹³ J",
+   "2.46×10⁻⁵ J",
+   "8.2×10⁻¹⁴ J"
+  ],
+  "answer": "D",
+  "solution": "E = mc² = 8.2×10⁻¹⁴ J.",
+  "id": "PHY-MN-1150"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photon energy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the energy, in electron-volts, of a photon of wavelength 500 nm? (h = 6.63 × 10⁻³⁴ J·s, c = 3.00 × 10⁸ m/s, 1 eV = 1.6 × 10⁻¹⁹ J.)",
+  "options": [
+   "3.98 eV",
+   "2.49 eV",
+   "4.97 eV",
+   "1.24 eV"
+  ],
+  "answer": "B",
+  "solution": "E = hc/λ = 2.49 eV.",
+  "id": "PHY-MN-1151"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A radioactive source emits radiation stopped by a thin sheet of paper and slightly deflected by a magnetic field. The radiation is most likely",
+  "options": [
+   "gamma rays",
+   "alpha particles",
+   "positrons",
+   "beta particles"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is alpha particles.",
+  "id": "PHY-MN-1152"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the work function?",
+  "options": [
+   "φ = f₀/h",
+   "φ = hf₀",
+   "φ = h/f₀",
+   "φ = hf₀²"
+  ],
+  "answer": "B",
+  "solution": "Work function = φ = hf₀.",
+  "id": "PHY-MN-1153"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The first excited state of hydrogen corresponds to",
+  "options": [
+   "n = 1",
+   "n = 3",
+   "n = ∞",
+   "n = 2"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is n = 2.",
+  "id": "PHY-MN-1154"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The threshold wavelength of a metal is 500 nm. Light of wavelength 600 nm will",
+  "options": [
+   "eject photoelectrons with high energy",
+   "eject electrons only at high intensity",
+   "not eject photoelectrons",
+   "eject positrons"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is not eject photoelectrons.",
+  "id": "PHY-MN-1155"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In a nuclear reactor, the moderator is used to",
+  "options": [
+   "cool the core",
+   "absorb neutrons",
+   "shield the radiation",
+   "slow down fast neutrons"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is slow down fast neutrons.",
+  "id": "PHY-MN-1156"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of absorbed dose?",
+  "options": [
+   "Bq",
+   "J",
+   "s⁻¹",
+   "Gy"
+  ],
+  "answer": "D",
+  "solution": "Absorbed dose has SI unit Gy.",
+  "id": "PHY-MN-1157"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In a nuclear reactor, control rods are used to",
+  "options": [
+   "slow down neutrons",
+   "absorb neutrons and regulate the chain reaction",
+   "produce electricity",
+   "cool the reactor"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is absorb neutrons and regulate the chain reaction.",
+  "id": "PHY-MN-1158"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The SI unit of radioactivity (activity) is the",
+  "options": [
+   "coulomb",
+   "becquerel",
+   "sievert",
+   "gray"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is becquerel.",
+  "id": "PHY-MN-1159"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "binding energy",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A nucleus of mass number 12 has a mass defect of 0.1 u. What is its binding energy per nucleon? (1 u = 931.5 MeV/c².)",
+  "options": [
+   "3.88 MeV",
+   "0.00833 MeV",
+   "7.76 MeV",
+   "93.2 MeV"
+  ],
+  "answer": "C",
+  "solution": "BE = 93.2 MeV; BE/A = 7.76 MeV.",
+  "id": "PHY-MN-1160"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which isotope is commonly used as fuel in nuclear power reactors?",
+  "options": [
+   "Uranium-235",
+   "Carbon-14",
+   "Cobalt-60",
+   "Iodine-131"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is Uranium-235.",
+  "id": "PHY-MN-1161"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photon energy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the energy, in electron-volts, of a photon of wavelength 600 nm? (h = 6.63 × 10⁻³⁴ J·s, c = 3.00 × 10⁸ m/s, 1 eV = 1.6 × 10⁻¹⁹ J.)",
+  "options": [
+   "3.31 eV",
+   "2.07 eV",
+   "1.04 eV",
+   "4.14 eV"
+  ],
+  "answer": "B",
+  "solution": "E = hc/λ = 2.07 eV.",
+  "id": "PHY-MN-1162"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A Geiger counter registers radiation by",
+  "options": [
+   "photoelectric emission",
+   "magnetic deflection only",
+   "ionisation of a gas",
+   "thermal expansion"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is ionisation of a gas.",
+  "id": "PHY-MN-1163"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "radioactive decay",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A radioactive sample has a half-life of 5 years. How long does it take for its activity to fall to 1/32 of its initial value?",
+  "options": [
+   "25 years",
+   "160 years",
+   "10 years",
+   "1 years"
+  ],
+  "answer": "A",
+  "solution": "1/32 = (1/2)^5, so t = 5 half-lives = 25 years.",
+  "id": "PHY-MN-1164"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Emission of a photon occurs when an electron",
+  "options": [
+   "rises to a higher level",
+   "leaves the atom with zero energy",
+   "falls from a higher to a lower energy level",
+   "stays in one level"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is falls from a higher to a lower energy level.",
+  "id": "PHY-MN-1165"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The wavelength of the longest Lyman-series line is determined by the transition",
+  "options": [
+   "n = 4 → n = 3",
+   "n = 2 → n = 1",
+   "n = 3 → n = 2",
+   "n = ∞ → n = 1"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is n = 2 → n = 1.",
+  "id": "PHY-MN-1166"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photoelectric effect",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Light of photon energy 4.0 eV is incident on a metal of work function 2.0 eV. What stopping potential is needed to stop the fastest photoelectrons?",
+  "options": [
+   "1.33 V",
+   "2 V",
+   "4 V",
+   "6 V"
+  ],
+  "answer": "B",
+  "solution": "eV_s = hf − φ ⇒ V_s = 2 V.",
+  "id": "PHY-MN-1167"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "de Broglie wavelength",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the de Broglie wavelength of an electron moving at 1.0×10⁷ m/s? (h = 6.63 × 10⁻³⁴ J·s, m = 9.11 × 10⁻³¹ kg.)",
+  "options": [
+   "6.04×10⁻⁵⁷ m",
+   "7.28×10⁻¹¹ m",
+   "3.64×10⁻¹¹ m",
+   "7.28×10⁻¹⁸ m"
+  ],
+  "answer": "B",
+  "solution": "λ = h/mv = 7.28×10⁻¹¹ m.",
+  "id": "PHY-MN-1168"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "time dilation and length contraction",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A rod of proper length 10 m moves lengthwise at 0.6c relative to an observer. What length does the observer measure?",
+  "options": [
+   "10 m",
+   "8 m",
+   "12.5 m",
+   "6.4 m"
+  ],
+  "answer": "B",
+  "solution": "L = L₀/γ = 10/1.25 = 8 m.",
+  "id": "PHY-MN-1169"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The work function of a metal is",
+  "options": [
+   "the stopping potential",
+   "the energy of the incident photon",
+   "the minimum energy needed to remove an electron from it",
+   "the maximum kinetic energy of emitted electrons"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is the minimum energy needed to remove an electron from it.",
+  "id": "PHY-MN-1170"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "After 3 half-lives the fraction of the original nuclei remaining is",
+  "options": [
+   "1/3",
+   "1/4",
+   "1/8",
+   "1/6"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is 1/8.",
+  "id": "PHY-MN-1171"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Compton scattering of an X-ray photon by an electron results in",
+  "options": [
+   "an increase in wavelength of the scattered photon",
+   "no change in wavelength",
+   "a decrease in the wavelength",
+   "complete absorption"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is an increase in wavelength of the scattered photon.",
+  "id": "PHY-MN-1172"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics formulas extra",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression gives the energy of the nth Bohr level of hydrogen?",
+  "options": [
+   "13.6n eV",
+   "−13.6n² eV",
+   "−13.6/n eV",
+   "−13.6/n² eV"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is −13.6/n² eV.",
+  "id": "PHY-MN-1173"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The significance of the RBE (relative biological effectiveness) factor in radiation dosimetry is that it",
+  "options": [
+   "quantifies the total energy released in a nuclear reaction",
+   "describes the decay rate of an isotope",
+   "compares the biological damage caused by different types of radiation for the same absorbed dose",
+   "represents the ratio of absorbed dose to exposure"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is compares the biological damage caused by different types of radiation for the same absorbed dose.",
+  "id": "PHY-MN-1174"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "special relativity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "An astronaut moves relative to Earth at a significant fraction of the speed of light. How does an Earth observer measure the astronaut's pulse rate compared with the astronaut's own measurement?",
+  "options": [
+   "Slower",
+   "The same",
+   "Faster",
+   "No pulse is measured"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is Slower.",
+  "id": "PHY-MN-1175"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In β⁻ decay the emitted particle is accompanied by",
+  "options": [
+   "an antineutrino",
+   "a proton",
+   "a neutrino",
+   "a positron"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is an antineutrino.",
+  "id": "PHY-MN-1176"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "radiation dose",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A tissue receives an absorbed dose of 5 Gy of radiation with a relative biological effectiveness (RBE) of 10. What is the equivalent dose?",
+  "options": [
+   "50 Sv",
+   "2 Sv",
+   "15 Sv",
+   "500 Sv"
+  ],
+  "answer": "A",
+  "solution": "Equivalent dose = RBE × absorbed dose = 50 Sv.",
+  "id": "PHY-MN-1177"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "time dilation and length contraction",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A rod of proper length 10 m moves lengthwise at 0.866c relative to an observer. What length does the observer measure?",
+  "options": [
+   "8.66 m",
+   "20 m",
+   "2.5 m",
+   "5 m"
+  ],
+  "answer": "D",
+  "solution": "L = L₀/γ = 10/2 = 5 m.",
+  "id": "PHY-MN-1178"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photon energy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the energy, in electron-volts, of a photon of wavelength 400 nm? (h = 6.63 × 10⁻³⁴ J·s, c = 3.00 × 10⁸ m/s, 1 eV = 1.6 × 10⁻¹⁹ J.)",
+  "options": [
+   "3.11 eV",
+   "6.22 eV",
+   "4.97 eV",
+   "1.55 eV"
+  ],
+  "answer": "A",
+  "solution": "E = hc/λ = 3.11 eV.",
+  "id": "PHY-MN-1179"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "radioactive decay",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A radioactive sample has a half-life of 12 years. How long does it take for its activity to fall to 1/16 of its initial value?",
+  "options": [
+   "180 years",
+   "3 years",
+   "192 years",
+   "48 years"
+  ],
+  "answer": "D",
+  "solution": "1/16 = (1/2)^4, so t = 4 half-lives = 48 years.",
+  "id": "PHY-MN-1180"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "time dilation and length contraction",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A rod of proper length 100 m moves lengthwise at 0.6c relative to an observer. What length does the observer measure?",
+  "options": [
+   "80 m",
+   "100 m",
+   "60 m",
+   "64 m"
+  ],
+  "answer": "A",
+  "solution": "L = L₀/γ = 100/1.25 = 80 m.",
+  "id": "PHY-MN-1181"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "radioactive decay",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A radioisotope has a half-life of 5730 years. What percentage of the original nuclei remains after 28650 years?",
+  "options": [
+   "96.9%",
+   "32%",
+   "3.12%",
+   "10%"
+  ],
+  "answer": "C",
+  "solution": "5 half-lives have passed: (1/2)^5 = 3.12%.",
+  "id": "PHY-MN-1182"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Photon energy is E = hf. If the frequency is increased five-fold with all other quantities held constant, what happens to the photon energy?",
+  "options": [
+   "It becomes five times as large",
+   "It remains unchanged",
+   "It becomes one-fifth of its value",
+   "It becomes ten times as large"
+  ],
+  "answer": "A",
+  "solution": "photon energy ∝ (frequency)^(1), so changing the frequency by a factor 5 changes the photon energy by 5^(1) = 5.",
+  "id": "PHY-MN-1183"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the activity of a radioactive source?",
+  "options": [
+   "A = λN",
+   "A = λ/N",
+   "A = λN²",
+   "A = N/λ"
+  ],
+  "answer": "A",
+  "solution": "Activity of a radioactive source = A = λN.",
+  "id": "PHY-MN-1184"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "Bohr model",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "What is the energy of the photon emitted when a hydrogen electron falls from n = 5 to n = 1? (E_n = −13.6/n² eV.)",
+  "options": [
+   "13.1 eV",
+   "0.567 eV",
+   "54.4 eV",
+   "10.9 eV"
+  ],
+  "answer": "A",
+  "solution": "E = 13.6(1/1² − 1/5²) = 13.1 eV.",
+  "id": "PHY-MN-1185"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "For a radioactive element, the time taken for 75% of the nuclei to decay is",
+  "options": [
+   "one half-life",
+   "three half-lives",
+   "four half-lives",
+   "two half-lives"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is two half-lives.",
+  "id": "PHY-MN-1186"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics formulas extra",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The de Broglie wavelength in terms of kinetic energy K of a particle of mass m is",
+  "options": [
+   "√(2mK)/h",
+   "h/√(2mK)",
+   "h√(2mK)",
+   "h/(2mK)"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is h/√(2mK).",
+  "id": "PHY-MN-1187"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "An X-ray photon collides with a stationary electron and emerges with a longer wavelength and deflected. This is",
+  "options": [
+   "the photoelectric effect",
+   "Rayleigh scattering",
+   "pair production",
+   "Compton scattering"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is Compton scattering.",
+  "id": "PHY-MN-1188"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The decay constant λ and half-life T½ are related by",
+  "options": [
+   "T½ = λ/0.693",
+   "T½ = 0.693/λ",
+   "T½ = 1/λ²",
+   "T½ = 0.693λ"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is T½ = 0.693/λ.",
+  "id": "PHY-MN-1189"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Heisenberg's uncertainty principle states that",
+  "options": [
+   "particles have no mass",
+   "energy is conserved",
+   "the position and momentum of a particle cannot both be exactly known",
+   "momentum is always zero"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is the position and momentum of a particle cannot both be exactly known.",
+  "id": "PHY-MN-1190"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The activity of a sample is A = λN. If the number of undecayed nuclei is halved with all other quantities held constant, what happens to the activity?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It doubles",
+   "It is halved",
+   "It remains unchanged"
+  ],
+  "answer": "C",
+  "solution": "activity ∝ (number of undecayed nuclei)^(1), so changing the number of undecayed nuclei by a factor 1/2 changes the activity by 1/2^(1) = 1/2.",
+  "id": "PHY-MN-1191"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "radiation dose",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A tissue receives an absorbed dose of 0.1 Gy of radiation with a relative biological effectiveness (RBE) of 5. What is the equivalent dose?",
+  "options": [
+   "5 Sv",
+   "0.5 Sv",
+   "0.02 Sv",
+   "50 Sv"
+  ],
+  "answer": "B",
+  "solution": "Equivalent dose = RBE × absorbed dose = 0.5 Sv.",
+  "id": "PHY-MN-1192"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear composition and decay",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "How many neutrons are there in a nucleus of U-238 (atomic number 92)?",
+  "options": [
+   "54",
+   "146",
+   "92",
+   "330"
+  ],
+  "answer": "B",
+  "solution": "N = A − Z = 238 − 92 = 146.",
+  "id": "PHY-MN-1193"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The SI unit of absorbed dose is the",
+  "options": [
+   "becquerel",
+   "curie",
+   "gray",
+   "sievert"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is gray.",
+  "id": "PHY-MN-1194"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photoelectric effect",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "The work function of a metal is 2.0 eV. What is its threshold frequency? (h = 6.63 × 10⁻³⁴ J·s, 1 eV = 1.6 × 10⁻¹⁹ J.)",
+  "options": [
+   "9.65×10¹⁴ Hz",
+   "2.07×10⁻¹⁵ Hz",
+   "3.02×10³³ Hz",
+   "4.83×10¹⁴ Hz"
+  ],
+  "answer": "D",
+  "solution": "f₀ = φ/h = 4.83×10¹⁴ Hz.",
+  "id": "PHY-MN-1195"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "binding energy",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A nucleus of mass number 20 has a mass defect of 0.01 u. What is its binding energy per nucleon? (1 u = 931.5 MeV/c².)",
+  "options": [
+   "186 MeV",
+   "0.466 MeV",
+   "9.31 MeV",
+   "0.233 MeV"
+  ],
+  "answer": "B",
+  "solution": "BE = 9.31 MeV; BE/A = 0.466 MeV.",
+  "id": "PHY-MN-1196"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics formulas extra",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The time dilation relation is",
+  "options": [
+   "Δt = Δt₀/√(1 − v²/c²)",
+   "Δt = Δt₀ v/c",
+   "Δt = Δt₀√(1 − v²/c²)",
+   "Δt = Δt₀(1 − v²/c²)"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is Δt = Δt₀/√(1 − v²/c²).",
+  "id": "PHY-MN-1197"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which radiation has the greatest ionising power?",
+  "options": [
+   "X-rays",
+   "Alpha particles",
+   "Beta particles",
+   "Gamma rays"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is Alpha particles.",
+  "id": "PHY-MN-1198"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The unit \"unified atomic mass unit\" is defined as",
+  "options": [
+   "the mass of an electron",
+   "1/12 of the mass of a carbon-12 atom",
+   "the mass of a neutron",
+   "the mass of a proton"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is 1/12 of the mass of a carbon-12 atom.",
+  "id": "PHY-MN-1199"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In beta-minus decay the atomic number",
+  "options": [
+   "increases by 1",
+   "decreases by 2",
+   "decreases by 1",
+   "stays the same"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is increases by 1.",
+  "id": "PHY-MN-1200"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear composition and decay",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A nucleus of atomic number 11 undergoes β⁻ decay. What is the atomic number of the daughter nucleus?",
+  "options": [
+   "10",
+   "11",
+   "12",
+   "13"
+  ],
+  "answer": "C",
+  "solution": "In β⁻ decay a neutron becomes a proton: Z' = 11 + 1 = 12.",
+  "id": "PHY-MN-1201"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics formulas extra",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Einstein's mass–energy relation is",
+  "options": [
+   "E = ½mc²",
+   "E = mc²",
+   "E = mc",
+   "E = m²c"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is E = mc².",
+  "id": "PHY-MN-1202"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "X-rays are produced when",
+  "options": [
+   "protons strike air",
+   "fast electrons strike a metal target",
+   "slow electrons strike glass",
+   "light strikes metal"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is fast electrons strike a metal target.",
+  "id": "PHY-MN-1203"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics formulas extra",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The expression for radioactive decay is",
+  "options": [
+   "N = N₀/λt",
+   "N = N₀e^(λt)",
+   "N = N₀λt",
+   "N = N₀e^(−λt)"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is N = N₀e^(−λt).",
+  "id": "PHY-MN-1204"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In alpha decay the atomic number of the nucleus",
+  "options": [
+   "decreases by 4",
+   "decreases by 2",
+   "increases by 2",
+   "stays the same"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is decreases by 2.",
+  "id": "PHY-MN-1205"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The source of energy in the Sun is",
+  "options": [
+   "nuclear fusion",
+   "radioactive decay only",
+   "chemical burning",
+   "nuclear fission"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is nuclear fusion.",
+  "id": "PHY-MN-1206"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "de Broglie wavelength",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the de Broglie wavelength of a 0.5 kg object moving at 5 m/s? (h = 6.63 × 10⁻³⁴ J·s.)",
+  "options": [
+   "1.66×10⁻³³ m",
+   "2.65×10⁻⁴⁴ m",
+   "5.3×10⁻³⁴ m",
+   "2.65×10⁻³⁴ m"
+  ],
+  "answer": "D",
+  "solution": "λ = h/mv = 2.65×10⁻³⁴ m.",
+  "id": "PHY-MN-1207"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of Planck's constant?",
+  "options": [
+   "J·s",
+   "Bq",
+   "Sv",
+   "s⁻¹"
+  ],
+  "answer": "A",
+  "solution": "Planck's constant has SI unit J·s.",
+  "id": "PHY-MN-1208"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Light has intensity proportional to the number of photons per second. If the light intensity is doubled with all other quantities held constant, what happens to the number of photoelectrons emitted per second (above threshold)?",
+  "options": [
+   "It becomes four times as large",
+   "It doubles",
+   "It remains unchanged",
+   "It is halved"
+  ],
+  "answer": "B",
+  "solution": "number of photoelectrons emitted per second (above threshold) ∝ (light intensity)^(1), so changing the light intensity by a factor 2 changes the number of photoelectrons emitted per second (above threshold) by 2^(1) = 2.",
+  "id": "PHY-MN-1209"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of decay constant?",
+  "options": [
+   "J",
+   "Gy",
+   "J·s",
+   "s⁻¹"
+  ],
+  "answer": "D",
+  "solution": "Decay constant has SI unit s⁻¹.",
+  "id": "PHY-MN-1210"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "time dilation and length contraction",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A spaceship moves relative to Earth at 0.866c. A pulse of its astronaut lasts 5 s in the astronaut's frame. What interval does an Earth observer measure between pulses?",
+  "options": [
+   "5 s",
+   "10 s",
+   "4.33 s",
+   "2.5 s"
+  ],
+  "answer": "B",
+  "solution": "Δt = γΔt₀ with γ = 2: 10 s. Moving clocks run slow, so Earth observers measure a slower pulse rate.",
+  "id": "PHY-MN-1211"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "de Broglie wavelength",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the de Broglie wavelength of a 1 kg object moving at 1 m/s? (h = 6.63 × 10⁻³⁴ J·s.)",
+  "options": [
+   "6.63×10⁻³⁴ m",
+   "1.33×10⁻³³ m",
+   "6.63×10⁻²⁴ m",
+   "6.63×10⁻⁴⁴ m"
+  ],
+  "answer": "A",
+  "solution": "λ = h/mv = 6.63×10⁻³⁴ m.",
+  "id": "PHY-MN-1212"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The type of radiation used in smoke detectors is",
+  "options": [
+   "alpha particles",
+   "X-rays",
+   "neutrons",
+   "gamma rays"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is alpha particles.",
+  "id": "PHY-MN-1213"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photoelectric effect",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "The work function of a metal is 2.5 eV. What is its threshold frequency? (h = 6.63 × 10⁻³⁴ J·s, 1 eV = 1.6 × 10⁻¹⁹ J.)",
+  "options": [
+   "2.65×10⁻⁵² Hz",
+   "3.77×10³³ Hz",
+   "6.03×10¹⁴ Hz",
+   "1.66×10⁻¹⁵ Hz"
+  ],
+  "answer": "C",
+  "solution": "f₀ = φ/h = 6.03×10¹⁴ Hz.",
+  "id": "PHY-MN-1214"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics formulas extra",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The Heisenberg uncertainty relation is",
+  "options": [
+   "Δx/Δp ≥ h",
+   "ΔxΔp ≤ h/4π",
+   "ΔxΔp = h",
+   "ΔxΔp ≥ h/4π"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is ΔxΔp ≥ h/4π.",
+  "id": "PHY-MN-1215"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "special relativity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The speed of light in vacuum is",
+  "options": [
+   "greater for moving observers",
+   "dependent on the source speed",
+   "the same for all inertial observers",
+   "smaller for moving observers"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is the same for all inertial observers.",
+  "id": "PHY-MN-1216"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Nuclear fusion is the",
+  "options": [
+   "joining of light nuclei to form a heavier nucleus",
+   "emission of beta particles",
+   "splitting of a heavy nucleus",
+   "emission of alpha particles"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is joining of light nuclei to form a heavier nucleus.",
+  "id": "PHY-MN-1217"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The activity of a sample is A = λN. If the number of undecayed nuclei is quadrupled with all other quantities held constant, what happens to the activity?",
+  "options": [
+   "It doubles",
+   "It becomes sixteen times as large",
+   "It becomes four times as large",
+   "It becomes eight times as large"
+  ],
+  "answer": "C",
+  "solution": "activity ∝ (number of undecayed nuclei)^(1), so changing the number of undecayed nuclei by a factor 4 changes the activity by 4^(1) = 4.",
+  "id": "PHY-MN-1218"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The well-defined distance an alpha particle travels in a medium before coming to rest is called its",
+  "options": [
+   "penetration depth limit",
+   "half-life period",
+   "range",
+   "mean free path length"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is range.",
+  "id": "PHY-MN-1219"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Line spectra are produced by",
+  "options": [
+   "hot liquids",
+   "excited atoms in gases",
+   "glowing filaments",
+   "hot solids"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is excited atoms in gases.",
+  "id": "PHY-MN-1220"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "time dilation and length contraction",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A spaceship moves relative to Earth at 0.6c. A pulse of its astronaut lasts 1 s in the astronaut's frame. What interval does an Earth observer measure between pulses?",
+  "options": [
+   "1 s",
+   "0.8 s",
+   "0.6 s",
+   "1.25 s"
+  ],
+  "answer": "D",
+  "solution": "Δt = γΔt₀ with γ = 1.25: 1.25 s. Moving clocks run slow, so Earth observers measure a slower pulse rate.",
+  "id": "PHY-MN-1221"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "X-rays",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "An X-ray tube operates at 100 kV. What is the minimum wavelength of the X-rays produced? (hc = 1240 eV·nm.)",
+  "options": [
+   "0.0124 nm",
+   "80.6 nm",
+   "12.4 nm",
+   "0.0496 nm"
+  ],
+  "answer": "A",
+  "solution": "λ_min = hc/eV = 1240/(100×10³) = 0.0124 nm.",
+  "id": "PHY-MN-1222"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photoelectric effect",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Photons of energy 5.0 eV fall on a metal surface with a work function of 2.5 eV. What is the maximum kinetic energy of the emitted electrons?",
+  "options": [
+   "5 eV",
+   "7.5 eV",
+   "12.5 eV",
+   "2.5 eV"
+  ],
+  "answer": "D",
+  "solution": "KE_max = hf − φ = 5.0 − 2.5 = 2.5 eV.",
+  "id": "PHY-MN-1223"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "de Broglie wavelength",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A particle has a momentum of 3.3×10⁻²⁴ kg·m/s. What is its de Broglie wavelength? (h = 6.63 × 10⁻³⁴ J·s.)",
+  "options": [
+   "2.01×10⁻¹⁰ m",
+   "4.02×10⁻¹⁰ m",
+   "2.01×10⁻⁷ m",
+   "1.0×10⁻¹⁰ m"
+  ],
+  "answer": "A",
+  "solution": "λ = h/p = 2.01×10⁻¹⁰ m.",
+  "id": "PHY-MN-1224"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The half-life of a radioactive isotope is the time in which",
+  "options": [
+   "the decay constant halves",
+   "all the nuclei decay",
+   "the activity doubles",
+   "half of the nuclei decay"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is half of the nuclei decay.",
+  "id": "PHY-MN-1225"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "radioactive decay",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A radioactive isotope has a half-life of 5730 years. What is its decay constant? (ln 2 = 0.693.)",
+  "options": [
+   "8.27×10³ per year",
+   "2.42×10⁻⁴ per year",
+   "1.75×10⁻⁴ per year",
+   "1.21×10⁻⁴ per year"
+  ],
+  "answer": "D",
+  "solution": "λ = 0.693/T½ = 1.21×10⁻⁴ per year.",
+  "id": "PHY-MN-1226"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "radioactive decay",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A radioisotope has a half-life of 8 years. What percentage of the original nuclei remains after 32 years?",
+  "options": [
+   "25%",
+   "16%",
+   "12.5%",
+   "6.25%"
+  ],
+  "answer": "D",
+  "solution": "4 half-lives have passed: (1/2)^4 = 6.25%.",
+  "id": "PHY-MN-1227"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics formulas extra",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression gives the minimum wavelength of X-rays produced by an accelerating voltage V?",
+  "options": [
+   "hc/eV",
+   "hcV/e",
+   "h/eV",
+   "eV/hc"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is hc/eV.",
+  "id": "PHY-MN-1228"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "binding energy",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The mass defect of a nucleus is 0.15 u. What is its binding energy? (1 u = 931.5 MeV/c².)",
+  "options": [
+   "279 MeV",
+   "140 MeV",
+   "0.14 MeV",
+   "140000 MeV"
+  ],
+  "answer": "B",
+  "solution": "E = Δm × 931.5 MeV = 140 MeV.",
+  "id": "PHY-MN-1229"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "Bohr model",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "What is the energy of the photon emitted when a hydrogen electron falls from n = 3 to n = 1? (E_n = −13.6/n² eV.)",
+  "options": [
+   "15.1 eV",
+   "9.07 eV",
+   "12.1 eV",
+   "27.2 eV"
+  ],
+  "answer": "C",
+  "solution": "E = 13.6(1/1² − 1/3²) = 12.1 eV.",
+  "id": "PHY-MN-1230"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "nuclear physics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A chain reaction occurs when",
+  "options": [
+   "no neutrons are released",
+   "neutrons released cause further fissions",
+   "protons are absorbed",
+   "only alpha particles are emitted"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is neutrons released cause further fissions.",
+  "id": "PHY-MN-1231"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photoelectric effect",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "The work function of a metal is 1.9 eV. What is its threshold frequency? (h = 6.63 × 10⁻³⁴ J·s, 1 eV = 1.6 × 10⁻¹⁹ J.)",
+  "options": [
+   "2.02×10⁻⁵² Hz",
+   "2.87×10³³ Hz",
+   "4.59×10¹⁴ Hz",
+   "9.17×10¹⁴ Hz"
+  ],
+  "answer": "C",
+  "solution": "f₀ = φ/h = 4.59×10¹⁴ Hz.",
+  "id": "PHY-MN-1232"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "modern physics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A particle has de Broglie wavelength λ = h/p. If the momentum is reduced to one-quarter with all other quantities held constant, what happens to the de Broglie wavelength?",
+  "options": [
+   "It doubles",
+   "It becomes four times as large",
+   "It remains unchanged",
+   "It becomes eight times as large"
+  ],
+  "answer": "B",
+  "solution": "de Broglie wavelength ∝ (momentum)^(-1), so changing the momentum by a factor 1/4 changes the de Broglie wavelength by 1/4^(-1) = 4.",
+  "id": "PHY-MN-1233"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photons and quantum",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The Balmer series of hydrogen lies in the",
+  "options": [
+   "visible region",
+   "X-ray region",
+   "infrared region",
+   "ultraviolet region"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is visible region.",
+  "id": "PHY-MN-1234"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "Bohr model",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "What is the wavelength of the photon emitted when a hydrogen electron falls from n = 4 to n = 2? (E_n = −13.6/n² eV; hc = 1240 eV·nm.)",
+  "options": [
+   "973 nm",
+   "486 nm",
+   "3160 nm",
+   "232 nm"
+  ],
+  "answer": "B",
+  "solution": "E = 2.55 eV; λ = hc/E = 1240/2.55 = 486 nm.",
+  "id": "PHY-MN-1235"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "radioactive decay",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A radioactive isotope has a half-life of 8 years. What is its decay constant? (ln 2 = 0.693.)",
+  "options": [
+   "5.54 per year",
+   "11.5 per year",
+   "0.0866 per year",
+   "0.173 per year"
+  ],
+  "answer": "C",
+  "solution": "λ = 0.693/T½ = 0.0866 per year.",
+  "id": "PHY-MN-1236"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "time dilation and length contraction",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A rod of proper length 20 m moves lengthwise at 0.866c relative to an observer. What length does the observer measure?",
+  "options": [
+   "40 m",
+   "5 m",
+   "10 m",
+   "20 m"
+  ],
+  "answer": "C",
+  "solution": "L = L₀/γ = 20/2 = 10 m.",
+  "id": "PHY-MN-1237"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "X-rays",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "An X-ray tube operates at 10 kV. What is the minimum wavelength of the X-rays produced? (hc = 1240 eV·nm.)",
+  "options": [
+   "0.124 nm",
+   "0.062 nm",
+   "124 nm",
+   "8.06 nm"
+  ],
+  "answer": "A",
+  "solution": "λ_min = hc/eV = 1240/(10×10³) = 0.124 nm.",
+  "id": "PHY-MN-1238"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "radioactive decay",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A radioactive isotope has a half-life of 5 years. What is its decay constant? (ln 2 = 0.693.)",
+  "options": [
+   "3.46 per year",
+   "7.22 per year",
+   "0.277 per year",
+   "0.139 per year"
+  ],
+  "answer": "D",
+  "solution": "λ = 0.693/T½ = 0.139 per year.",
+  "id": "PHY-MN-1239"
+ },
+ {
+  "topic": "Modern Physics & Nuclear",
+  "subtopic": "photon energy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the energy of a photon of frequency 4.0×10¹⁴ Hz? (h = 6.63 × 10⁻³⁴ J·s.)",
+  "options": [
+   "2.65×10⁻¹⁹ J",
+   "6.03×10⁴⁷ J",
+   "1.66×10⁻⁴⁸ J",
+   "1.66 J"
+  ],
+  "answer": "A",
+  "solution": "E = hf = 6.63×10⁻³⁴ × 4.0×10¹⁴ = 2.65×10⁻¹⁹ J.",
+  "id": "PHY-MN-1240"
+ }
+]

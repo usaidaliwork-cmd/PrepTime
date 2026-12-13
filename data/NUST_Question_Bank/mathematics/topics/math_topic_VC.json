@@ -1,0 +1,1442 @@
+[
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The cross product is",
+  "options": [
+   "associative",
+   "idempotent",
+   "anti-commutative",
+   "commutative"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is anti-commutative.",
+  "id": "MATH-VC-1001"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The position vector of the origin is",
+  "options": [
+   "undefined",
+   "a unit vector",
+   "$\\hat i$",
+   "the zero vector"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is the zero vector.",
+  "id": "MATH-VC-1002"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Cross product",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $\\vec a=\\hat{i}+5\\hat{j}-3\\hat{k}$ and $\\vec b=4\\hat{i}+2\\hat{j}+3\\hat{k}$, find $\\vec a\\times\\vec b$.",
+  "options": [
+   "$-21\\hat{i}+15\\hat{j}+18\\hat{k}$",
+   "$4\\hat{i}+10\\hat{j}-9\\hat{k}$",
+   "$21\\hat{i}-15\\hat{j}-18\\hat{k}$",
+   "$21\\hat{i}+15\\hat{j}-18\\hat{k}$"
+  ],
+  "answer": "C",
+  "solution": "$\\vec a\\times\\vec b=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\1&5&-3\\\\4&2&3\\end{vmatrix}=21\\hat{i}-15\\hat{j}-18\\hat{k}$.",
+  "id": "MATH-VC-1003"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Applications of vectors",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Two perpendicular forces of 5 N and 12 N act on a particle. Find the magnitude of the resultant.",
+  "options": [
+   "$11$",
+   "$\\dfrac{13}{2}$",
+   "$13$",
+   "$12$"
+  ],
+  "answer": "C",
+  "solution": "$R=\\sqrt{5^2+12^2}=13$ N.",
+  "id": "MATH-VC-1004"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector algebra",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $\\vec a=-2\\hat{i}+2\\hat{j}-3\\hat{k}$ and $\\vec b=\\hat{i}-3\\hat{j}+2\\hat{k}$, find $\\vec a-\\vec b$.",
+  "options": [
+   "$-2\\hat{i}+5\\hat{j}-5\\hat{k}$",
+   "$-\\hat{i}-\\hat{j}-\\hat{k}$",
+   "$-3\\hat{i}+4\\hat{j}-5\\hat{k}$",
+   "$-3\\hat{i}+5\\hat{j}-5\\hat{k}$"
+  ],
+  "answer": "D",
+  "solution": "Operate component-wise: $-3\\hat{i}+5\\hat{j}-5\\hat{k}$.",
+  "id": "MATH-VC-1005"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is parallel to $\\hat{i}-\\hat{j}+4\\hat{k}$?",
+  "options": [
+   "$-\\hat{i}+4\\hat{j}-5\\hat{k}$",
+   "$-\\hat{i}+\\hat{j}-4\\hat{k}$",
+   "$4\\hat{i}+2\\hat{k}$",
+   "$4\\hat{i}+4\\hat{j}-4\\hat{k}$"
+  ],
+  "answer": "B",
+  "solution": "Parallel vectors are scalar multiples: $-\\hat{i}+\\hat{j}-4\\hat{k}=-1\\vec a$.",
+  "id": "MATH-VC-1006"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is perpendicular to $4\\hat{i}+2\\hat{j}+2\\hat{k}$?",
+  "options": [
+   "$-3\\hat{i}-3\\hat{j}+2\\hat{k}$",
+   "$-\\hat{i}+5\\hat{j}-\\hat{k}$",
+   "$2\\hat{i}-3\\hat{j}-\\hat{k}$",
+   "$\\hat{i}+4\\hat{j}+2\\hat{k}$"
+  ],
+  "answer": "C",
+  "solution": "The dot product with $4\\hat{i}+2\\hat{j}+2\\hat{k}$ is $0$.",
+  "id": "MATH-VC-1007"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Unit vectors and projections",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the scalar projection of $4\\hat{i}+4\\hat{j}+7\\hat{k}$ on $\\hat{i}$.",
+  "options": [
+   "$8$",
+   "$3$",
+   "$4$",
+   "$6$"
+  ],
+  "answer": "C",
+  "solution": "Projection $=\\dfrac{\\vec a\\cdot\\vec b}{|\\vec b|}=4$.",
+  "id": "MATH-VC-1008"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The volume of the parallelepiped with edges $\\vec a,\\vec b,\\vec c$ is",
+  "options": [
+   "$\\vec a\\cdot\\vec b\\cdot\\vec c$",
+   "$|\\vec a\\times\\vec b|$",
+   "$|\\vec a\\cdot(\\vec b\\times\\vec c)|$",
+   "$|\\vec a|+|\\vec b|+|\\vec c|$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $|\\vec a\\cdot(\\vec b\\times\\vec c)|$.",
+  "id": "MATH-VC-1009"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The area of the parallelogram with adjacent sides $\\vec a,\\vec b$ is",
+  "options": [
+   "$\\vec a\\cdot\\vec b$",
+   "$|\\vec a||\\vec b|$",
+   "$\\dfrac12|\\vec a\\times\\vec b|$",
+   "$|\\vec a\\times\\vec b|$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $|\\vec a\\times\\vec b|$.",
+  "id": "MATH-VC-1010"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Applications of vectors",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Points $A(2,2)$ and $B(10,4)$ are given. Find the position vector of the midpoint of $AB$.",
+  "options": [
+   "$12\\hat{i}+6\\hat{j}$",
+   "$3\\hat{i}+6\\hat{j}$",
+   "$6\\hat{i}+3\\hat{j}$",
+   "$8\\hat{i}+2\\hat{j}$"
+  ],
+  "answer": "C",
+  "solution": "Midpoint $=\\dfrac12(\\vec a+\\vec b)=6\\hat{i}+3\\hat{j}$.",
+  "id": "MATH-VC-1011"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Triple product",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "Find the scalar triple product $[\\vec a\\ \\vec b\\ \\vec c]$ for $\\vec a=-2\\hat{i}+2\\hat{k}$, $\\vec b=\\hat{i}-\\hat{j}+3\\hat{k}$, $\\vec c=3\\hat{i}+\\hat{j}+2\\hat{k}$.",
+  "options": [
+   "$54$",
+   "$15$",
+   "$18$",
+   "$\\dfrac{1}{18}$"
+  ],
+  "answer": "C",
+  "solution": "$\\vec a\\cdot(\\vec b\\times\\vec c)=18$.",
+  "id": "MATH-VC-1012"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Applications of vectors",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Points $A(3,3)$ and $B(9,7)$ are given. Find the position vector of the midpoint of $AB$.",
+  "options": [
+   "$5\\hat{i}+6\\hat{j}$",
+   "$6\\hat{i}+4\\hat{j}$",
+   "$6\\hat{i}+5\\hat{j}$",
+   "$12\\hat{i}+10\\hat{j}$"
+  ],
+  "answer": "C",
+  "solution": "Midpoint $=\\dfrac12(\\vec a+\\vec b)=6\\hat{i}+5\\hat{j}$.",
+  "id": "MATH-VC-1013"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The area of a triangle with adjacent sides $\\vec a,\\vec b$ is",
+  "options": [
+   "$\\dfrac12\\vec a\\cdot\\vec b$",
+   "$|\\vec a\\times\\vec b|$",
+   "$\\vec a\\cdot\\vec b$",
+   "$\\dfrac12|\\vec a\\times\\vec b|$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $\\dfrac12|\\vec a\\times\\vec b|$.",
+  "id": "MATH-VC-1014"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Triple product",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "Find the scalar triple product $[\\vec a\\ \\vec b\\ \\vec c]$ for $\\vec a=-\\hat{i}$, $\\vec b=\\hat{k}$, $\\vec c=2\\hat{j}+\\hat{k}$.",
+  "options": [
+   "$6$",
+   "$2$",
+   "$1$",
+   "$3$"
+  ],
+  "answer": "B",
+  "solution": "$\\vec a\\cdot(\\vec b\\times\\vec c)=2$.",
+  "id": "MATH-VC-1015"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Magnitude of a vector",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the magnitude of $-6\\hat{i}+6\\hat{j}+7\\hat{k}$.",
+  "options": [
+   "$12$",
+   "$121$",
+   "$11$",
+   "$10$"
+  ],
+  "answer": "C",
+  "solution": "$|\\vec a|=\\sqrt{36+36+49}=11$.",
+  "id": "MATH-VC-1016"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Area using vectors",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the area of the parallelogram whose adjacent sides are $5\\hat{i}+4\\hat{j}$ and $2\\hat{j}$.",
+  "options": [
+   "$\\dfrac{1}{10}$",
+   "$-10$",
+   "$10$",
+   "$9$"
+  ],
+  "answer": "C",
+  "solution": "Area $=|\\vec a\\times\\vec b|=|5\\cdot2-4\\cdot0|=10$.",
+  "id": "MATH-VC-1017"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Applications of vectors",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A force $\\vec F=5\\hat{i}+4\\hat{j}-\\hat{k}$ N displaces a body by $\\vec d=\\hat{i}+\\hat{j}+\\hat{k}$ m. Find the work done.",
+  "options": [
+   "$16$",
+   "$8$",
+   "$-8$",
+   "$7$"
+  ],
+  "answer": "B",
+  "solution": "$W=\\vec F\\cdot\\vec d=8$ J.",
+  "id": "MATH-VC-1018"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A quantity having only magnitude is called a",
+  "options": [
+   "displacement",
+   "force",
+   "scalar",
+   "vector"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is scalar.",
+  "id": "MATH-VC-1019"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is perpendicular to $3\\hat{i}-3\\hat{j}+3\\hat{k}$?",
+  "options": [
+   "$2\\hat{i}-5\\hat{j}+\\hat{k}$",
+   "$\\hat{i}-\\hat{j}$",
+   "$2\\hat{i}-5\\hat{j}+3\\hat{k}$",
+   "$3\\hat{i}-\\hat{j}-4\\hat{k}$"
+  ],
+  "answer": "D",
+  "solution": "The dot product with $3\\hat{i}-3\\hat{j}+3\\hat{k}$ is $0$.",
+  "id": "MATH-VC-1020"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Applications of vectors",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A force $\\vec F=-3\\hat{i}-\\hat{k}$ N displaces a body by $\\vec d=5\\hat{i}+5\\hat{j}+6\\hat{k}$ m. Find the work done.",
+  "options": [
+   "$-19$",
+   "$-42$",
+   "$-24$",
+   "$-21$"
+  ],
+  "answer": "D",
+  "solution": "$W=\\vec F\\cdot\\vec d=-21$ J.",
+  "id": "MATH-VC-1021"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Cross product",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $\\vec a=-4\\hat{i}-2\\hat{j}+4\\hat{k}$ and $\\vec b=3\\hat{i}+3\\hat{j}+\\hat{k}$, find $\\vec a\\times\\vec b$.",
+  "options": [
+   "$-14\\hat{i}+16\\hat{j}-6\\hat{k}$",
+   "$14\\hat{i}-16\\hat{j}+6\\hat{k}$",
+   "$16\\hat{i}-14\\hat{j}-6\\hat{k}$",
+   "$-12\\hat{i}-6\\hat{j}+4\\hat{k}$"
+  ],
+  "answer": "A",
+  "solution": "$\\vec a\\times\\vec b=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\-4&-2&4\\\\3&3&1\\end{vmatrix}=-14\\hat{i}+16\\hat{j}-6\\hat{k}$.",
+  "id": "MATH-VC-1022"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A vector whose magnitude is zero is called a",
+  "options": [
+   "unit vector",
+   "null (zero) vector",
+   "position vector",
+   "free vector"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is null (zero) vector.",
+  "id": "MATH-VC-1023"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The scalar projection of $\\vec a$ on $\\vec b$ is",
+  "options": [
+   "$\\vec a\\cdot\\vec b$",
+   "$\\dfrac{\\vec a\\cdot\\vec b}{|\\vec a|}$",
+   "$\\dfrac{|\\vec a\\times\\vec b|}{|\\vec b|}$",
+   "$\\dfrac{\\vec a\\cdot\\vec b}{|\\vec b|}$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $\\dfrac{\\vec a\\cdot\\vec b}{|\\vec b|}$.",
+  "id": "MATH-VC-1024"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A quantity having both magnitude and direction is called a",
+  "options": [
+   "tensor of rank zero",
+   "vector",
+   "constant",
+   "scalar"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is vector.",
+  "id": "MATH-VC-1025"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The unit vector along $\\vec a$ is",
+  "options": [
+   "$\\dfrac{\\vec a}{|\\vec a|}$",
+   "$\\vec a^2$",
+   "$|\\vec a|\\vec a$",
+   "$\\dfrac{|\\vec a|}{\\vec a}$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $\\dfrac{\\vec a}{|\\vec a|}$.",
+  "id": "MATH-VC-1026"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Applications of vectors",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A force $\\vec F=-3\\hat{i}+3\\hat{j}-3\\hat{k}$ N displaces a body by $\\vec d=3\\hat{i}+3\\hat{j}+6\\hat{k}$ m. Find the work done.",
+  "options": [
+   "$36$",
+   "$-18$",
+   "$-21$",
+   "$-54$"
+  ],
+  "answer": "B",
+  "solution": "$W=\\vec F\\cdot\\vec d=-18$ J.",
+  "id": "MATH-VC-1027"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "$\\hat i\\times\\hat j$ equals",
+  "options": [
+   "$\\hat k$",
+   "$-\\hat k$",
+   "$1$",
+   "$0$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $\\hat k$.",
+  "id": "MATH-VC-1028"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The unit vectors along the $x$, $y$, $z$ axes are",
+  "options": [
+   "$1,0,0$",
+   "$\\hat i,\\hat j,\\hat k$",
+   "$\\vec x,\\vec y,\\vec z$",
+   "$\\hat a,\\hat b,\\hat c$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $\\hat i,\\hat j,\\hat k$.",
+  "id": "MATH-VC-1029"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is perpendicular to $\\hat{i}+4\\hat{j}+\\hat{k}$?",
+  "options": [
+   "$-\\hat{i}+\\hat{k}$",
+   "$-3\\hat{j}-\\hat{k}$",
+   "$-3\\hat{i}-\\hat{j}-\\hat{k}$",
+   "$\\hat{i}+5\\hat{j}+2\\hat{k}$"
+  ],
+  "answer": "A",
+  "solution": "The dot product with $\\hat{i}+4\\hat{j}+\\hat{k}$ is $0$.",
+  "id": "MATH-VC-1030"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A vector of magnitude $1$ is called a",
+  "options": [
+   "unit vector",
+   "null vector",
+   "free vector",
+   "position vector"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is unit vector.",
+  "id": "MATH-VC-1031"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is parallel to $2\\hat{i}-\\hat{j}+\\hat{k}$?",
+  "options": [
+   "$4\\hat{i}-2\\hat{j}+2\\hat{k}$",
+   "$\\hat{i}-2\\hat{j}-\\hat{k}$",
+   "$4\\hat{i}+\\hat{j}$",
+   "$-2\\hat{i}-4\\hat{j}+5\\hat{k}$"
+  ],
+  "answer": "A",
+  "solution": "Parallel vectors are scalar multiples: $4\\hat{i}-2\\hat{j}+2\\hat{k}=2\\vec a$.",
+  "id": "MATH-VC-1032"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Applications of vectors",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Points $A(0,1)$ and $B(2,7)$ are given. Find the position vector of the midpoint of $AB$.",
+  "options": [
+   "$\\hat{i}+4\\hat{j}$",
+   "$2\\hat{i}+8\\hat{j}$",
+   "$2\\hat{i}+6\\hat{j}$",
+   "$4\\hat{i}+\\hat{j}$"
+  ],
+  "answer": "A",
+  "solution": "Midpoint $=\\dfrac12(\\vec a+\\vec b)=\\hat{i}+4\\hat{j}$.",
+  "id": "MATH-VC-1033"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Angle between vectors",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find $\\cos\\theta$ where $\\theta$ is the angle between $2\\hat{i}+3\\hat{j}+6\\hat{k}$ and $2\\hat{j}$.",
+  "options": [
+   "$-\\dfrac{4}{7}$",
+   "$\\dfrac{9}{7}$",
+   "$\\dfrac{3}{7}$",
+   "$\\dfrac{24}{7}$"
+  ],
+  "answer": "C",
+  "solution": "$\\cos\\theta=\\dfrac{\\vec a\\cdot\\vec b}{|\\vec a||\\vec b|}=\\dfrac{6}{7\\cdot2}=\\dfrac{3}{7}$.",
+  "id": "MATH-VC-1034"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Applications of vectors",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Points $A(1,1)$ and $B(3,5)$ are given. Find the position vector of the midpoint of $AB$.",
+  "options": [
+   "$2\\hat{i}+4\\hat{j}$",
+   "$4\\hat{i}+6\\hat{j}$",
+   "$2\\hat{i}+3\\hat{j}$",
+   "$3\\hat{i}+2\\hat{j}$"
+  ],
+  "answer": "C",
+  "solution": "Midpoint $=\\dfrac12(\\vec a+\\vec b)=2\\hat{i}+3\\hat{j}$.",
+  "id": "MATH-VC-1035"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is perpendicular to $3\\hat{i}+\\hat{j}-2\\hat{k}$?",
+  "options": [
+   "$\\hat{i}-5\\hat{j}-\\hat{k}$",
+   "$-3\\hat{i}-\\hat{j}+3\\hat{k}$",
+   "$-4\\hat{i}-2\\hat{j}+2\\hat{k}$",
+   "$-4\\hat{i}-\\hat{j}+3\\hat{k}$"
+  ],
+  "answer": "A",
+  "solution": "The dot product with $3\\hat{i}+\\hat{j}-2\\hat{k}$ is $0$.",
+  "id": "MATH-VC-1036"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Area using vectors",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the area of the triangle whose adjacent sides are $6\\hat{i}+3\\hat{j}$ and $5\\hat{j}$.",
+  "options": [
+   "$\\dfrac{1}{15}$",
+   "$12$",
+   "$14$",
+   "$15$"
+  ],
+  "answer": "D",
+  "solution": "Area $=\\dfrac12|\\vec a\\times\\vec b|=15$.",
+  "id": "MATH-VC-1037"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The position vector of the point dividing the join of $\\vec a$ and $\\vec b$ internally in the ratio $m:n$ is",
+  "options": [
+   "$\\dfrac{\\vec a+\\vec b}{mn}$",
+   "$\\dfrac{m\\vec b+n\\vec a}{m+n}$",
+   "$\\dfrac{m\\vec a+n\\vec b}{m+n}$",
+   "$\\dfrac{m\\vec b-n\\vec a}{m-n}$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $\\dfrac{m\\vec b+n\\vec a}{m+n}$.",
+  "id": "MATH-VC-1038"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is perpendicular to $3\\hat{i}+4\\hat{j}-4\\hat{k}$?",
+  "options": [
+   "$-2\\hat{i}-2\\hat{j}-2\\hat{k}$",
+   "$-4\\hat{i}+2\\hat{j}-\\hat{k}$",
+   "$-5\\hat{i}-\\hat{j}-5\\hat{k}$",
+   "$-\\hat{i}+3\\hat{j}-2\\hat{k}$"
+  ],
+  "answer": "B",
+  "solution": "The dot product with $3\\hat{i}+4\\hat{j}-4\\hat{k}$ is $0$.",
+  "id": "MATH-VC-1039"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Cross product",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $\\vec a=5\\hat{i}+4\\hat{j}+\\hat{k}$ and $\\vec b=\\hat{i}-2\\hat{j}-2\\hat{k}$, find $\\vec a\\times\\vec b$.",
+  "options": [
+   "$-6\\hat{i}+11\\hat{j}-14\\hat{k}$",
+   "$5\\hat{i}-8\\hat{j}-2\\hat{k}$",
+   "$11\\hat{i}-6\\hat{j}-14\\hat{k}$",
+   "$-6\\hat{i}-11\\hat{j}-14\\hat{k}$"
+  ],
+  "answer": "A",
+  "solution": "$\\vec a\\times\\vec b=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\5&4&1\\\\1&-2&-2\\end{vmatrix}=-6\\hat{i}+11\\hat{j}-14\\hat{k}$.",
+  "id": "MATH-VC-1040"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Dot product",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $\\vec a=-3\\hat{i}+2\\hat{j}+2\\hat{k}$ and $\\vec b=5\\hat{i}-\\hat{j}$, find $\\vec a\\cdot\\vec b$.",
+  "options": [
+   "$-17$",
+   "$-20$",
+   "$-15$",
+   "$-\\dfrac{17}{2}$"
+  ],
+  "answer": "A",
+  "solution": "$\\vec a\\cdot\\vec b=a_1b_1+a_2b_2+a_3b_3=-17$.",
+  "id": "MATH-VC-1041"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is parallel to $-3\\hat{i}-2\\hat{j}-4\\hat{k}$?",
+  "options": [
+   "$\\hat{i}+\\hat{j}+5\\hat{k}$",
+   "$-3\\hat{i}+5\\hat{j}+3\\hat{k}$",
+   "$6\\hat{i}+4\\hat{j}+8\\hat{k}$",
+   "$-3\\hat{i}+4\\hat{j}+4\\hat{k}$"
+  ],
+  "answer": "C",
+  "solution": "Parallel vectors are scalar multiples: $6\\hat{i}+4\\hat{j}+8\\hat{k}=-2\\vec a$.",
+  "id": "MATH-VC-1042"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is perpendicular to $-\\hat{i}+\\hat{j}-3\\hat{k}$?",
+  "options": [
+   "$-2\\hat{i}+\\hat{j}+\\hat{k}$",
+   "$3\\hat{i}+2\\hat{j}+3\\hat{k}$",
+   "$\\hat{i}+3\\hat{j}-\\hat{k}$",
+   "$2\\hat{i}-5\\hat{j}+\\hat{k}$"
+  ],
+  "answer": "A",
+  "solution": "The dot product with $-\\hat{i}+\\hat{j}-3\\hat{k}$ is $0$.",
+  "id": "MATH-VC-1043"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is perpendicular to $-\\hat{i}+2\\hat{j}+2\\hat{k}$?",
+  "options": [
+   "$3\\hat{i}-3\\hat{j}-5\\hat{k}$",
+   "$4\\hat{i}+2\\hat{k}$",
+   "$4\\hat{i}+3\\hat{k}$",
+   "$\\hat{i}-\\hat{j}+2\\hat{k}$"
+  ],
+  "answer": "B",
+  "solution": "The dot product with $-\\hat{i}+2\\hat{j}+2\\hat{k}$ is $0$.",
+  "id": "MATH-VC-1044"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is perpendicular to $-\\hat{i}-\\hat{j}+3\\hat{k}$?",
+  "options": [
+   "$4\\hat{i}+2\\hat{k}$",
+   "$-\\hat{i}+5\\hat{j}+3\\hat{k}$",
+   "$4\\hat{i}-5\\hat{j}+\\hat{k}$",
+   "$-5\\hat{i}-\\hat{j}-2\\hat{k}$"
+  ],
+  "answer": "D",
+  "solution": "The dot product with $-\\hat{i}-\\hat{j}+3\\hat{k}$ is $0$.",
+  "id": "MATH-VC-1045"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The direction cosines $l,m,n$ of a vector satisfy",
+  "options": [
+   "$lmn=1$",
+   "$l^2+m^2+n^2=0$",
+   "$l+m+n=1$",
+   "$l^2+m^2+n^2=1$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $l^2+m^2+n^2=1$.",
+  "id": "MATH-VC-1046"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector algebra",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $\\vec a=-2\\hat{i}+3\\hat{j}$ and $\\vec b=3\\hat{i}-2\\hat{j}+3\\hat{k}$, find $2\\vec a+\\vec b$.",
+  "options": [
+   "$4\\hat{j}+3\\hat{k}$",
+   "$-5\\hat{i}+5\\hat{j}-3\\hat{k}$",
+   "$-6\\hat{i}-6\\hat{j}$",
+   "$-\\hat{i}+4\\hat{j}+3\\hat{k}$"
+  ],
+  "answer": "D",
+  "solution": "Operate component-wise: $-\\hat{i}+4\\hat{j}+3\\hat{k}$.",
+  "id": "MATH-VC-1047"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The work done by a force $\\vec F$ in a displacement $\\vec d$ is",
+  "options": [
+   "$|\\vec F|+|\\vec d|$",
+   "$\\vec F\\cdot\\vec d$",
+   "$\\dfrac{\\vec F}{\\vec d}$",
+   "$\\vec F\\times\\vec d$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $\\vec F\\cdot\\vec d$.",
+  "id": "MATH-VC-1048"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Applications of vectors",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Two perpendicular forces of 3 N and 4 N act on a particle. Find the magnitude of the resultant.",
+  "options": [
+   "$10$",
+   "$-5$",
+   "$15$",
+   "$5$"
+  ],
+  "answer": "D",
+  "solution": "$R=\\sqrt{3^2+4^2}=5$ N.",
+  "id": "MATH-VC-1049"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is perpendicular to $-3\\hat{i}-3\\hat{j}+3\\hat{k}$?",
+  "options": [
+   "$3\\hat{i}+\\hat{j}-2\\hat{k}$",
+   "$2\\hat{i}-2\\hat{j}-3\\hat{k}$",
+   "$-2\\hat{j}-5\\hat{k}$",
+   "$5\\hat{i}+5\\hat{k}$"
+  ],
+  "answer": "D",
+  "solution": "The dot product with $-3\\hat{i}-3\\hat{j}+3\\hat{k}$ is $0$.",
+  "id": "MATH-VC-1050"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is parallel to $2\\hat{i}-\\hat{j}-3\\hat{k}$?",
+  "options": [
+   "$-3\\hat{i}+4\\hat{j}+3\\hat{k}$",
+   "$4\\hat{i}-2\\hat{j}-6\\hat{k}$",
+   "$\\hat{i}+2\\hat{j}-2\\hat{k}$",
+   "$-2\\hat{i}+3\\hat{j}+\\hat{k}$"
+  ],
+  "answer": "B",
+  "solution": "Parallel vectors are scalar multiples: $4\\hat{i}-2\\hat{j}-6\\hat{k}=2\\vec a$.",
+  "id": "MATH-VC-1051"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is parallel to $\\hat{i}-\\hat{j}-3\\hat{k}$?",
+  "options": [
+   "$4\\hat{i}+5\\hat{j}-\\hat{k}$",
+   "$5\\hat{i}-4\\hat{j}-2\\hat{k}$",
+   "$4\\hat{i}-2\\hat{j}+3\\hat{k}$",
+   "$3\\hat{i}-3\\hat{j}-9\\hat{k}$"
+  ],
+  "answer": "D",
+  "solution": "Parallel vectors are scalar multiples: $3\\hat{i}-3\\hat{j}-9\\hat{k}=3\\vec a$.",
+  "id": "MATH-VC-1052"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Two non-zero vectors are perpendicular if their dot product is",
+  "options": [
+   "$-1$",
+   "their product of magnitudes",
+   "$0$",
+   "$1$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $0$.",
+  "id": "MATH-VC-1053"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is perpendicular to $3\\hat{i}+\\hat{j}+3\\hat{k}$?",
+  "options": [
+   "$-\\hat{i}+5\\hat{j}-4\\hat{k}$",
+   "$-5\\hat{i}-4\\hat{j}+\\hat{k}$",
+   "$-\\hat{i}+3\\hat{j}$",
+   "$4\\hat{i}+5\\hat{j}+5\\hat{k}$"
+  ],
+  "answer": "C",
+  "solution": "The dot product with $3\\hat{i}+\\hat{j}+3\\hat{k}$ is $0$.",
+  "id": "MATH-VC-1054"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is perpendicular to $3\\hat{i}-\\hat{j}+4\\hat{k}$?",
+  "options": [
+   "$4\\hat{i}-4\\hat{j}-3\\hat{k}$",
+   "$4\\hat{i}-2\\hat{j}+\\hat{k}$",
+   "$-3\\hat{i}-5\\hat{j}+\\hat{k}$",
+   "$\\hat{i}+\\hat{k}$"
+  ],
+  "answer": "C",
+  "solution": "The dot product with $3\\hat{i}-\\hat{j}+4\\hat{k}$ is $0$.",
+  "id": "MATH-VC-1055"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Vector addition is",
+  "options": [
+   "neither commutative nor associative",
+   "only associative",
+   "commutative and associative",
+   "only commutative"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is commutative and associative.",
+  "id": "MATH-VC-1056"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Lagrange's identity: $|\\vec a\\times\\vec b|^2+(\\vec a\\cdot\\vec b)^2$ equals",
+  "options": [
+   "$|\\vec a|^2+|\\vec b|^2$",
+   "$|\\vec a|^2|\\vec b|^2$",
+   "$0$",
+   "$|\\vec a||\\vec b|$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $|\\vec a|^2|\\vec b|^2$.",
+  "id": "MATH-VC-1057"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Dot product",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $\\vec a=-2\\hat{i}-\\hat{j}-\\hat{k}$ and $\\vec b=5\\hat{i}+5\\hat{j}-2\\hat{k}$, find $\\vec a\\cdot\\vec b$.",
+  "options": [
+   "$13$",
+   "$-14$",
+   "$-13$",
+   "$-12$"
+  ],
+  "answer": "C",
+  "solution": "$\\vec a\\cdot\\vec b=a_1b_1+a_2b_2+a_3b_3=-13$.",
+  "id": "MATH-VC-1058"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is perpendicular to $-4\\hat{i}-4\\hat{j}+3\\hat{k}$?",
+  "options": [
+   "$-\\hat{i}+4\\hat{j}+4\\hat{k}$",
+   "$-3\\hat{i}-\\hat{j}+3\\hat{k}$",
+   "$-3\\hat{i}+\\hat{j}-5\\hat{k}$",
+   "$4\\hat{i}+\\hat{j}+5\\hat{k}$"
+  ],
+  "answer": "A",
+  "solution": "The dot product with $-4\\hat{i}-4\\hat{j}+3\\hat{k}$ is $0$.",
+  "id": "MATH-VC-1059"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is parallel to $-4\\hat{i}+3\\hat{j}-2\\hat{k}$?",
+  "options": [
+   "$\\hat{i}-5\\hat{j}+5\\hat{k}$",
+   "$4\\hat{i}+5\\hat{j}+\\hat{k}$",
+   "$2\\hat{i}+3\\hat{k}$",
+   "$8\\hat{i}-6\\hat{j}+4\\hat{k}$"
+  ],
+  "answer": "D",
+  "solution": "Parallel vectors are scalar multiples: $8\\hat{i}-6\\hat{j}+4\\hat{k}=-2\\vec a$.",
+  "id": "MATH-VC-1060"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is perpendicular to $-2\\hat{i}+2\\hat{j}+\\hat{k}$?",
+  "options": [
+   "$2\\hat{i}-4\\hat{j}-2\\hat{k}$",
+   "$\\hat{i}-2\\hat{j}+4\\hat{k}$",
+   "$\\hat{i}+\\hat{j}+3\\hat{k}$",
+   "$-3\\hat{i}-2\\hat{j}-2\\hat{k}$"
+  ],
+  "answer": "D",
+  "solution": "The dot product with $-2\\hat{i}+2\\hat{j}+\\hat{k}$ is $0$.",
+  "id": "MATH-VC-1061"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is parallel to $-\\hat{i}+3\\hat{j}-3\\hat{k}$?",
+  "options": [
+   "$4\\hat{i}-\\hat{j}-5\\hat{k}$",
+   "$5\\hat{i}+3\\hat{j}-3\\hat{k}$",
+   "$2\\hat{i}-6\\hat{j}+6\\hat{k}$",
+   "$-4\\hat{i}-2\\hat{j}+4\\hat{k}$"
+  ],
+  "answer": "C",
+  "solution": "Parallel vectors are scalar multiples: $2\\hat{i}-6\\hat{j}+6\\hat{k}=-2\\vec a$.",
+  "id": "MATH-VC-1062"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Applications of vectors",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A force $\\vec F=\\hat{j}+4\\hat{k}$ N displaces a body by $\\vec d=4\\hat{i}+2\\hat{j}+\\hat{k}$ m. Find the work done.",
+  "options": [
+   "$4$",
+   "$6$",
+   "$18$",
+   "$\\dfrac{1}{6}$"
+  ],
+  "answer": "B",
+  "solution": "$W=\\vec F\\cdot\\vec d=6$ J.",
+  "id": "MATH-VC-1063"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is parallel to $-\\hat{i}-2\\hat{j}-2\\hat{k}$?",
+  "options": [
+   "$-4\\hat{i}+4\\hat{j}-2\\hat{k}$",
+   "$-2\\hat{i}-4\\hat{j}-4\\hat{k}$",
+   "$-3\\hat{i}+2\\hat{j}$",
+   "$-3\\hat{i}-5\\hat{j}$"
+  ],
+  "answer": "B",
+  "solution": "Parallel vectors are scalar multiples: $-2\\hat{i}-4\\hat{j}-4\\hat{k}=2\\vec a$.",
+  "id": "MATH-VC-1064"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Angle between vectors",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find $\\cos\\theta$ where $\\theta$ is the angle between $2\\hat{i}+6\\hat{j}+9\\hat{k}$ and $3\\hat{i}$.",
+  "options": [
+   "$\\dfrac{2}{11}$",
+   "$\\dfrac{24}{11}$",
+   "$\\dfrac{4}{11}$",
+   "$-\\dfrac{20}{11}$"
+  ],
+  "answer": "A",
+  "solution": "$\\cos\\theta=\\dfrac{\\vec a\\cdot\\vec b}{|\\vec a||\\vec b|}=\\dfrac{6}{11\\cdot3}=\\dfrac{2}{11}$.",
+  "id": "MATH-VC-1065"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Magnitude of a vector",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the magnitude of $-\\hat{i}-4\\hat{j}+8\\hat{k}$.",
+  "options": [
+   "$8$",
+   "$10$",
+   "$13$",
+   "$9$"
+  ],
+  "answer": "D",
+  "solution": "$|\\vec a|=\\sqrt{1+16+64}=9$.",
+  "id": "MATH-VC-1066"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is perpendicular to $-4\\hat{i}+\\hat{j}+\\hat{k}$?",
+  "options": [
+   "$2\\hat{j}-2\\hat{k}$",
+   "$5\\hat{i}+3\\hat{j}$",
+   "$-4\\hat{i}-4\\hat{k}$",
+   "$2\\hat{i}-3\\hat{j}+\\hat{k}$"
+  ],
+  "answer": "A",
+  "solution": "The dot product with $-4\\hat{i}+\\hat{j}+\\hat{k}$ is $0$.",
+  "id": "MATH-VC-1067"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is perpendicular to $3\\hat{i}+\\hat{j}-2\\hat{k}$?",
+  "options": [
+   "$4\\hat{i}-2\\hat{j}-4\\hat{k}$",
+   "$-2\\hat{i}+4\\hat{j}-\\hat{k}$",
+   "$4\\hat{i}-\\hat{j}-5\\hat{k}$",
+   "$-5\\hat{i}+\\hat{j}+4\\hat{k}$"
+  ],
+  "answer": "B",
+  "solution": "The dot product with $3\\hat{i}+\\hat{j}-2\\hat{k}$ is $0$.",
+  "id": "MATH-VC-1068"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is parallel to $-3\\hat{i}-\\hat{j}+2\\hat{k}$?",
+  "options": [
+   "$-9\\hat{i}-3\\hat{j}+6\\hat{k}$",
+   "$-\\hat{i}+3\\hat{j}+4\\hat{k}$",
+   "$-4\\hat{j}-2\\hat{k}$",
+   "$-4\\hat{i}+2\\hat{j}+4\\hat{k}$"
+  ],
+  "answer": "A",
+  "solution": "Parallel vectors are scalar multiples: $-9\\hat{i}-3\\hat{j}+6\\hat{k}=3\\vec a$.",
+  "id": "MATH-VC-1069"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Applications of vectors",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Two perpendicular forces of 6 N and 8 N act on a particle. Find the magnitude of the resultant.",
+  "options": [
+   "$13$",
+   "$30$",
+   "$10$",
+   "$7$"
+  ],
+  "answer": "C",
+  "solution": "$R=\\sqrt{6^2+8^2}=10$ N.",
+  "id": "MATH-VC-1070"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Angle between vectors",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the value of $\\lambda$ for which the vectors $\\hat{i}+2\\hat{j}+4\\hat{k}$ and $\\lambda\\hat i+1\\hat j-1\\hat k$ are perpendicular.",
+  "options": [
+   "$-1$",
+   "$6$",
+   "$-2$",
+   "$2$"
+  ],
+  "answer": "D",
+  "solution": "Perpendicular vectors satisfy $\\vec a\\cdot\\vec b=0$: $1\\lambda-2=0$ giving $\\lambda=2$.",
+  "id": "MATH-VC-1071"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The angle between $\\vec a$ and $\\vec b$ satisfies $\\cos\\theta=$",
+  "options": [
+   "$\\dfrac{|\\vec a\\times\\vec b|}{|\\vec a||\\vec b|}$",
+   "$\\dfrac{\\vec a\\cdot\\vec b}{|\\vec a||\\vec b|}$",
+   "$\\dfrac{|\\vec a||\\vec b|}{\\vec a\\cdot\\vec b}$",
+   "$\\vec a\\cdot\\vec b$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $\\dfrac{\\vec a\\cdot\\vec b}{|\\vec a||\\vec b|}$.",
+  "id": "MATH-VC-1072"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Angle between vectors",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the value of $\\lambda$ for which the vectors $4\\hat{i}+2\\hat{j}+4\\hat{k}$ and $-\\hat{j}$ are perpendicular.",
+  "options": [
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{3}{2}$",
+   "$-\\dfrac{1}{2}$",
+   "$-\\dfrac{3}{2}$"
+  ],
+  "answer": "A",
+  "solution": "Perpendicular vectors satisfy $\\vec a\\cdot\\vec b=0$: $4\\lambda-2=0$ giving $\\lambda=\\dfrac{1}{2}$.",
+  "id": "MATH-VC-1073"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is parallel to $4\\hat{i}+2\\hat{j}+4\\hat{k}$?",
+  "options": [
+   "$-4\\hat{i}-2\\hat{j}-4\\hat{k}$",
+   "$4\\hat{i}+2\\hat{j}+3\\hat{k}$",
+   "$-3\\hat{i}-5\\hat{j}+3\\hat{k}$",
+   "$-3\\hat{i}+4\\hat{j}-3\\hat{k}$"
+  ],
+  "answer": "A",
+  "solution": "Parallel vectors are scalar multiples: $-4\\hat{i}-2\\hat{j}-4\\hat{k}=-1\\vec a$.",
+  "id": "MATH-VC-1074"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is parallel to $-\\hat{i}-\\hat{j}-3\\hat{k}$?",
+  "options": [
+   "$-\\hat{i}-3\\hat{j}+2\\hat{k}$",
+   "$4\\hat{i}-\\hat{j}+5\\hat{k}$",
+   "$2\\hat{i}+2\\hat{j}+6\\hat{k}$",
+   "$3\\hat{i}-5\\hat{j}$"
+  ],
+  "answer": "C",
+  "solution": "Parallel vectors are scalar multiples: $2\\hat{i}+2\\hat{j}+6\\hat{k}=-2\\vec a$.",
+  "id": "MATH-VC-1075"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is perpendicular to $4\\hat{i}+2\\hat{j}+\\hat{k}$?",
+  "options": [
+   "$5\\hat{i}-\\hat{j}-4\\hat{k}$",
+   "$-4\\hat{i}-2\\hat{j}+\\hat{k}$",
+   "$-2\\hat{i}-4\\hat{j}-2\\hat{k}$",
+   "$-\\hat{i}+4\\hat{j}-4\\hat{k}$"
+  ],
+  "answer": "D",
+  "solution": "The dot product with $4\\hat{i}+2\\hat{j}+\\hat{k}$ is $0$.",
+  "id": "MATH-VC-1076"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$\\vec a\\cdot\\vec b$ equals",
+  "options": [
+   "$|\\vec a|+|\\vec b|$",
+   "$|\\vec a||\\vec b|\\sin\\theta$",
+   "$|\\vec a||\\vec b|$",
+   "$|\\vec a||\\vec b|\\cos\\theta$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $|\\vec a||\\vec b|\\cos\\theta$.",
+  "id": "MATH-VC-1077"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Two non-zero vectors are parallel if their cross product is",
+  "options": [
+   "a unit vector",
+   "perpendicular to nothing",
+   "their dot product",
+   "the zero vector"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is the zero vector.",
+  "id": "MATH-VC-1078"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is parallel to $-2\\hat{i}-2\\hat{j}-2\\hat{k}$?",
+  "options": [
+   "$-\\hat{i}-4\\hat{j}+3\\hat{k}$",
+   "$4\\hat{i}-\\hat{j}-3\\hat{k}$",
+   "$2\\hat{i}+2\\hat{j}+2\\hat{k}$",
+   "$-2\\hat{i}-3\\hat{j}+3\\hat{k}$"
+  ],
+  "answer": "C",
+  "solution": "Parallel vectors are scalar multiples: $2\\hat{i}+2\\hat{j}+2\\hat{k}=-1\\vec a$.",
+  "id": "MATH-VC-1079"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is perpendicular to $\\hat{i}-\\hat{j}+3\\hat{k}$?",
+  "options": [
+   "$-\\hat{i}-3\\hat{j}+3\\hat{k}$",
+   "$\\hat{i}-2\\hat{j}-\\hat{k}$",
+   "$4\\hat{i}+3\\hat{j}-\\hat{k}$",
+   "$2\\hat{i}+3\\hat{j}+3\\hat{k}$"
+  ],
+  "answer": "B",
+  "solution": "The dot product with $\\hat{i}-\\hat{j}+3\\hat{k}$ is $0$.",
+  "id": "MATH-VC-1080"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Unit vectors and projections",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the unit vector in the direction of $4\\hat{i}+4\\hat{j}+7\\hat{k}$.",
+  "options": [
+   "$9(4\\hat{i}+4\\hat{j}+7\\hat{k})$",
+   "$\\dfrac{1}{9}(4\\hat{i}+4\\hat{j}+7\\hat{k})$",
+   "$\\dfrac{1}{15}(4\\hat{i}+4\\hat{j}+7\\hat{k})$",
+   "$\\dfrac{1}{81}(4\\hat{i}+4\\hat{j}+7\\hat{k})$"
+  ],
+  "answer": "B",
+  "solution": "Divide by the magnitude $9$.",
+  "id": "MATH-VC-1081"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The dot product of two vectors is a",
+  "options": [
+   "scalar",
+   "complex number",
+   "vector",
+   "matrix"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is scalar.",
+  "id": "MATH-VC-1082"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$|\\vec a\\times\\vec b|$ equals",
+  "options": [
+   "$\\vec a\\cdot\\vec b$",
+   "$|\\vec a|+|\\vec b|$",
+   "$|\\vec a||\\vec b|\\cos\\theta$",
+   "$|\\vec a||\\vec b|\\sin\\theta$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $|\\vec a||\\vec b|\\sin\\theta$.",
+  "id": "MATH-VC-1083"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is parallel to $-4\\hat{i}-\\hat{j}-3\\hat{k}$?",
+  "options": [
+   "$3\\hat{i}+3\\hat{j}+2\\hat{k}$",
+   "$4\\hat{i}+2\\hat{j}$",
+   "$3\\hat{i}-3\\hat{j}+4\\hat{k}$",
+   "$-8\\hat{i}-2\\hat{j}-6\\hat{k}$"
+  ],
+  "answer": "D",
+  "solution": "Parallel vectors are scalar multiples: $-8\\hat{i}-2\\hat{j}-6\\hat{k}=2\\vec a$.",
+  "id": "MATH-VC-1084"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is parallel to $4\\hat{i}+3\\hat{j}-2\\hat{k}$?",
+  "options": [
+   "$-3\\hat{i}+\\hat{j}+5\\hat{k}$",
+   "$12\\hat{i}+9\\hat{j}-6\\hat{k}$",
+   "$4\\hat{i}-4\\hat{j}$",
+   "$3\\hat{j}+2\\hat{k}$"
+  ],
+  "answer": "B",
+  "solution": "Parallel vectors are scalar multiples: $12\\hat{i}+9\\hat{j}-6\\hat{k}=3\\vec a$.",
+  "id": "MATH-VC-1085"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Applications of vectors",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Points $A(3,0)$ and $B(9,4)$ are given. Find the position vector of the midpoint of $AB$.",
+  "options": [
+   "$2\\hat{i}+6\\hat{j}$",
+   "$6\\hat{i}+4\\hat{j}$",
+   "$6\\hat{i}+2\\hat{j}$",
+   "$12\\hat{i}+4\\hat{j}$"
+  ],
+  "answer": "C",
+  "solution": "Midpoint $=\\dfrac12(\\vec a+\\vec b)=6\\hat{i}+2\\hat{j}$.",
+  "id": "MATH-VC-1086"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Parallel and perpendicular vectors",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following vectors is parallel to $-2\\hat{i}+2\\hat{j}+2\\hat{k}$?",
+  "options": [
+   "$-3\\hat{i}+3\\hat{j}+\\hat{k}$",
+   "$4\\hat{i}-4\\hat{j}-4\\hat{k}$",
+   "$5\\hat{i}+3\\hat{j}-4\\hat{k}$",
+   "$2\\hat{j}-5\\hat{k}$"
+  ],
+  "answer": "B",
+  "solution": "Parallel vectors are scalar multiples: $4\\hat{i}-4\\hat{j}-4\\hat{k}=-2\\vec a$.",
+  "id": "MATH-VC-1087"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "$\\hat i\\cdot\\hat j$ equals",
+  "options": [
+   "$\\hat k$",
+   "$-1$",
+   "$0$",
+   "$1$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $0$.",
+  "id": "MATH-VC-1088"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Magnitude of a vector",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the magnitude of $\\hat{i}+4\\hat{j}-8\\hat{k}$.",
+  "options": [
+   "$81$",
+   "$13$",
+   "$10$",
+   "$9$"
+  ],
+  "answer": "D",
+  "solution": "$|\\vec a|=\\sqrt{1+16+64}=9$.",
+  "id": "MATH-VC-1089"
+ },
+ {
+  "topic": "Vectors",
+  "subtopic": "Vector formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The magnitude of $\\vec a=a_1\\hat i+a_2\\hat j+a_3\\hat k$ is",
+  "options": [
+   "$a_1^2+a_2^2+a_3^2$",
+   "$\\sqrt{a_1^2+a_2^2+a_3^2}$",
+   "$\\sqrt{a_1+a_2+a_3}$",
+   "$a_1+a_2+a_3$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $\\sqrt{a_1^2+a_2^2+a_3^2}$.",
+  "id": "MATH-VC-1090"
+ }
+]

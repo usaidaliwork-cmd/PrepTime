@@ -1,0 +1,325 @@
+[
+ {
+  "id": "MATH-NS-0001",
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "question": "In a survey of 200 students, 90 play football and 70 play basketball. If 40 play both, how many play at least one of the two sports?",
+  "options": [
+   "160",
+   "120",
+   "110",
+   "200"
+  ],
+  "answer": "B",
+  "solution": "$n(F\\cup B)=n(F)+n(B)-n(F\\cap B)=90+70-40=120$.",
+  "style": "Applied / word problem"
+ },
+ {
+  "id": "MATH-NS-0002",
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Algebraic operations",
+  "difficulty": "easy",
+  "question": "Let $A=\\{0,1,2,3,4,5\\}$ and define $a * b=(a+b)\\bmod 6$ on $A$. What is the identity element of $*$?",
+  "options": [
+   "1",
+   "6",
+   "0",
+   "5"
+  ],
+  "answer": "C",
+  "solution": "We need $e$ with $a*e=a$ for all $a$. Since $(a+0)\\bmod 6=a$, $e=0$. (6 is not in $A$.)",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-NS-0003",
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Real numbers",
+  "difficulty": "medium",
+  "question": "The real numbers are complete. How does this property support the usual coordinate model of the Cartesian plane $\\mathbb{R}\\times\\mathbb{R}$?",
+  "options": [
+   "It restricts the coordinates to rational numbers only.",
+   "It ensures every point on the plane corresponds to an ordered pair, with no 'gaps' or 'missing points' between representable points.",
+   "It allows infinitely many points only along the axes.",
+   "It gives each point a unique ordered pair but allows gaps between points."
+  ],
+  "answer": "B",
+  "solution": "Completeness means the real line has no gaps, so the plane $\\mathbb{R}\\times\\mathbb{R}$ has no missing points. Rational-only coordinates would leave gaps.",
+  "note": "Conceptual and loosely worded in the source; review wording before publishing.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-TR-0004",
+  "topic": "Trigonometry",
+  "subtopic": "Graphs of trigonometric functions",
+  "difficulty": "easy",
+  "question": "In the graphs of $\\tan x$, $\\cot x$, $\\sec x$ and $\\csc x$, what do the dashed vertical lines typically represent?",
+  "options": [
+   "Lines of symmetry",
+   "Vertical asymptotes",
+   "Horizontal asymptotes",
+   "Intercepts with the x-axis"
+  ],
+  "answer": "B",
+  "solution": "These functions are undefined where a denominator ($\\cos x$ or $\\sin x$) is zero, so the graphs approach vertical asymptotes there.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-SS-0005",
+  "topic": "Sequences & Series",
+  "subtopic": "GP nth term",
+  "difficulty": "easy",
+  "question": "If the first term of a geometric progression is 2 and its common ratio is 3, what is its 4th term?",
+  "options": [
+   "18",
+   "162",
+   "54",
+   "24"
+  ],
+  "answer": "C",
+  "solution": "$a_n=ar^{n-1}$, so $a_4=2\\cdot 3^3=54$.",
+  "style": "Numerical calculation"
+ },
+ {
+  "id": "MATH-TR-0006",
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometric functions & identities",
+  "difficulty": "medium",
+  "question": "Determine the exact value of $\\sin(75^\\circ)$.",
+  "options": [
+   "$\\dfrac{\\sqrt{6}-\\sqrt{2}}{4}$",
+   "$\\dfrac{\\sqrt{2}}{2}$",
+   "$\\dfrac{\\sqrt{3}-\\sqrt{2}}{4}$",
+   "$\\dfrac{\\sqrt{6}+\\sqrt{2}}{4}$"
+  ],
+  "answer": "D",
+  "solution": "$\\sin(45^\\circ+30^\\circ)=\\frac{\\sqrt2}{2}\\cdot\\frac{\\sqrt3}{2}+\\frac{\\sqrt2}{2}\\cdot\\frac12=\\frac{\\sqrt6+\\sqrt2}{4}$.",
+  "style": "Numerical calculation"
+ },
+ {
+  "id": "MATH-IC-0007",
+  "topic": "Integral Calculus",
+  "subtopic": "Indefinite integrals",
+  "difficulty": "easy",
+  "question": "Calculate the indefinite integral of $(x+3)(x-2)\\,dx$.",
+  "options": [
+   "$\\dfrac{x^3}{3}-\\dfrac{x^2}{2}-6x+C$",
+   "$\\dfrac{x^3}{3}+\\dfrac{x^2}{2}-6x+C$",
+   "$2x+1+C$",
+   "$\\dfrac{x^3}{3}+\\dfrac{x^2}{2}-6+C$"
+  ],
+  "answer": "B",
+  "solution": "$(x+3)(x-2)=x^2+x-6$, so $\\int(x^2+x-6)\\,dx=\\frac{x^3}{3}+\\frac{x^2}{2}-6x+C$.",
+  "style": "Numerical calculation"
+ },
+ {
+  "id": "MATH-TR-0008",
+  "topic": "Trigonometry",
+  "subtopic": "Basics",
+  "difficulty": "easy",
+  "question": "What is the literal meaning of the word 'Trigonometry'?",
+  "options": [
+   "Study of geometric shapes",
+   "Calculation of circle properties",
+   "Measurement of triangles",
+   "Measurement of sides and angles"
+  ],
+  "answer": "C",
+  "solution": "It comes from the Greek 'trigonon' (triangle) and 'metron' (measure): measurement of triangles.",
+  "note": "'Measurement of sides and angles' is a close distractor; consider replacing it.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-TR-0009",
+  "topic": "Trigonometry",
+  "subtopic": "Solution of triangles",
+  "difficulty": "medium",
+  "question": "Which of the following describes the numerators in the half-angle formulas for $\\sin(\\alpha/2)$ and $\\cos(\\alpha/2)$ of a triangle with semi-perimeter $s$?",
+  "options": [
+   "The numerators are identical but the denominators differ.",
+   "$\\sin(\\alpha/2)$ uses $(s-b)(s-c)$, while $\\cos(\\alpha/2)$ uses $s(s-a)$.",
+   "$\\sin(\\alpha/2)$ uses $(s-b)(s-c)$, while $\\cos(\\alpha/2)$ uses $s(s-b)$.",
+   "$\\sin(\\alpha/2)$ uses only $s$, while $\\cos(\\alpha/2)$ uses $(s-a)(s-c)$."
+  ],
+  "answer": "B",
+  "solution": "$\\sin\\frac{\\alpha}{2}=\\sqrt{\\frac{(s-b)(s-c)}{bc}}$ and $\\cos\\frac{\\alpha}{2}=\\sqrt{\\frac{s(s-a)}{bc}}$.",
+  "style": "Formula / identity"
+ },
+ {
+  "id": "MATH-MD-0010",
+  "topic": "Matrices & Determinants",
+  "subtopic": "Operations",
+  "difficulty": "easy",
+  "question": "What is the primary objective of applying elementary row operations to a matrix?",
+  "options": [
+   "To find the determinant of the matrix.",
+   "To calculate the inverse of the matrix.",
+   "To obtain a row-equivalent matrix in a simpler form.",
+   "To transform the matrix into a diagonal matrix."
+  ],
+  "answer": "C",
+  "solution": "Row operations produce a row-equivalent matrix (e.g. echelon form) that is simpler to work with. The determinant and inverse are possible uses, not the primary objective.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-DC-0011",
+  "topic": "Differential Calculus",
+  "subtopic": "Limits",
+  "difficulty": "medium",
+  "question": "What is the value of $\\displaystyle\\lim_{x\\to a}\\frac{x^n-a^n}{x-a}$, where $n$ is an integer and $a>0$?",
+  "options": [
+   "$a^{n-1}$",
+   "$n\\,a^{n}$",
+   "$n\\,a^{n-1}$",
+   "$n\\,x^{n-1}$"
+  ],
+  "answer": "C",
+  "solution": "This is the definition of the derivative of $x^n$ at $x=a$, which equals $na^{n-1}$.",
+  "style": "Formula / identity"
+ },
+ {
+  "id": "MATH-DC-0012",
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiation rules",
+  "difficulty": "easy",
+  "question": "What is the derivative of $(3x+1)^4$ with respect to $x$?",
+  "options": [
+   "$4(3x+1)^3$",
+   "$12(3x+1)^3$",
+   "$3(3x+1)^4$",
+   "$12(3x+1)^4$"
+  ],
+  "answer": "B",
+  "solution": "Chain rule: $4(3x+1)^3\\cdot 3=12(3x+1)^3$.",
+  "style": "Numerical calculation"
+ },
+ {
+  "id": "MATH-TR-0013",
+  "topic": "Trigonometry",
+  "subtopic": "Solution of triangles",
+  "difficulty": "easy",
+  "question": "A circle that touches one side of a triangle externally and the other two sides produced (extended) is called a/an ________.",
+  "options": [
+   "Incircle",
+   "Circumcircle",
+   "Nine-point circle",
+   "Escribed circle (excircle)"
+  ],
+  "answer": "D",
+  "solution": "A circle touching one side and the extensions of the other two is an escribed circle, or excircle.",
+  "note": "The source had 'Excircle...' and 'Escribed circle' as separate options, which are the same thing. Options rewritten so only one is correct.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-SS-0014",
+  "topic": "Sequences & Series",
+  "subtopic": "Infinite GP",
+  "difficulty": "medium",
+  "question": "Calculate the sum of the infinite series $12-6+3-1.5+\\cdots$",
+  "options": [
+   "24",
+   "4",
+   "8",
+   "The series diverges"
+  ],
+  "answer": "C",
+  "solution": "$a=12$, $r=-\\tfrac12$, $|r|<1$, so $S_\\infty=\\frac{a}{1-r}=\\frac{12}{1.5}=8$.",
+  "style": "Numerical calculation"
+ },
+ {
+  "id": "MATH-AG-0015",
+  "topic": "Analytic Geometry",
+  "subtopic": "Circles",
+  "difficulty": "easy",
+  "question": "When two tangent lines are drawn to a circle from a single external point, what is the line segment joining the two points of contact called?",
+  "options": [
+   "A normal",
+   "The chord of contact",
+   "A diameter",
+   "A secant line"
+  ],
+  "answer": "B",
+  "solution": "The segment joining the two points where the tangents touch the circle is the chord of contact.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-SS-0016",
+  "topic": "Sequences & Series",
+  "subtopic": "GP sum formulas",
+  "difficulty": "easy",
+  "question": "For a geometric series with first term $a_1$ and common ratio $r$ ($r\\neq1$), which expression gives the sum of its first $n$ terms?",
+  "options": [
+   "$\\dfrac{a_1(1-r^n)}{1+r}$",
+   "$a_1 r^n$",
+   "$\\dfrac{a_1(1+r^n)}{1-r}$",
+   "$\\dfrac{a_1(1-r^n)}{1-r}$"
+  ],
+  "answer": "D",
+  "solution": "$S_n=a_1+a_1r+\\dots+a_1r^{n-1}=\\dfrac{a_1(1-r^n)}{1-r}$.",
+  "style": "Formula / identity"
+ },
+ {
+  "id": "MATH-MD-0017",
+  "topic": "Matrices & Determinants",
+  "subtopic": "Determinants and inverse",
+  "difficulty": "easy",
+  "question": "A square matrix $M$ has determinant zero. Which of the following statements about $M$ must be true?",
+  "options": [
+   "The columns of $M$ are linearly independent.",
+   "$M$ is singular.",
+   "$M$ is invertible.",
+   "The homogeneous system $Mx=0$ has only the trivial solution."
+  ],
+  "answer": "B",
+  "solution": "$\\det M=0$ means $M$ is singular (not invertible). Its columns are dependent and $Mx=0$ has non-trivial solutions.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-NS-0018",
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "question": "Which of the following is the associative property of intersection for three sets $A$, $B$ and $C$?",
+  "options": [
+   "$A\\cup(B\\cap C)=(A\\cup B)\\cap(A\\cup C)$",
+   "$A\\cap(B\\cap C)=(A\\cap B)\\cap C$",
+   "$A\\cap B=B\\cap A$",
+   "$A\\cap(B\\cup C)=(A\\cap B)\\cup C$"
+  ],
+  "answer": "B",
+  "solution": "Associativity means regrouping does not change the result: $A\\cap(B\\cap C)=(A\\cap B)\\cap C$. Option A is distributivity, option C is commutativity.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-TR-0019",
+  "topic": "Trigonometry",
+  "subtopic": "Inverse functions",
+  "difficulty": "easy",
+  "question": "What is the domain of the inverse tangent function $y=\\tan^{-1}x$?",
+  "options": [
+   "$[-1,1]$",
+   "$[0,\\infty)$",
+   "$(-\\infty,\\infty)$",
+   "$(-\\pi/2,\\pi/2)$"
+  ],
+  "answer": "C",
+  "solution": "$\\tan x$ takes every real value on $(-\\pi/2,\\pi/2)$, so $\\tan^{-1}x$ is defined for all real $x$. $(-\\pi/2,\\pi/2)$ is its range.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-TR-0020",
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometric functions & identities",
+  "difficulty": "medium",
+  "question": "If $\\cos\\theta=-\\dfrac12$ and $\\theta$ lies in the third quadrant, what is the value of $\\tan\\theta$?",
+  "options": [
+   "$-\\sqrt{3}$",
+   "$\\dfrac{1}{\\sqrt{3}}$",
+   "$-\\dfrac{1}{\\sqrt{3}}$",
+   "$\\sqrt{3}$"
+  ],
+  "answer": "D",
+  "solution": "In QIII, $\\theta=240^\\circ$. $\\sin\\theta=-\\frac{\\sqrt3}{2}$, so $\\tan\\theta=\\frac{-\\sqrt3/2}{-1/2}=\\sqrt3$.",
+  "style": "Numerical calculation"
+ }
+]

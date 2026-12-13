@@ -1,0 +1,962 @@
+[
+ {
+  "topic": "Alternating Current",
+  "subtopic": "AC power",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An AC circuit has an rms voltage of 220 V, an rms current of 5 A, and a power factor of 0.6. What is the average power consumed?",
+  "options": [
+   "1830 W",
+   "1100 W",
+   "933 W",
+   "660 W"
+  ],
+  "answer": "D",
+  "solution": "P = V_rms I_rms cosφ = 660 W.",
+  "id": "PHY-AC-1001"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "reactance",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A capacitor of 20 µF is connected to an AC source of frequency 1000 Hz. What is its capacitive reactance? (Use π = 3.14.)",
+  "options": [
+   "0.1 Ω",
+   "8.0 Ω",
+   "0.8 Ω",
+   "79.6 Ω"
+  ],
+  "answer": "B",
+  "solution": "X_C = 1/(2πfC) = 1/(2×3.14×1000×20×10⁻⁶) = 7.96 Ω.",
+  "id": "PHY-AC-1002"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "applied AC",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A 50 Hz AC supply is applied to an ideal inductor. The current compared with the voltage",
+  "options": [
+   "lags by 180°",
+   "lags by 90°",
+   "is in phase",
+   "leads by 90°"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is lags by 90°.",
+  "id": "PHY-AC-1003"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "alternating current",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In a purely inductive AC circuit, the current",
+  "options": [
+   "leads the voltage by 90°",
+   "is in phase",
+   "leads by 180°",
+   "lags the voltage by 90°"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is lags the voltage by 90°.",
+  "id": "PHY-AC-1004"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "alternating current",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The average power consumed by an ideal capacitor in an AC circuit is",
+  "options": [
+   "V²/X",
+   "zero",
+   "maximum",
+   "VI"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is zero.",
+  "id": "PHY-AC-1005"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "alternating current",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In a purely resistive AC circuit, the voltage and current are",
+  "options": [
+   "in phase",
+   "45° out of phase",
+   "180° out of phase",
+   "90° out of phase"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is in phase.",
+  "id": "PHY-AC-1006"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "ac quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the inductive reactance?",
+  "options": [
+   "X_L = 2πL/f",
+   "X_L = πfL",
+   "X_L = 1/(2πfL)",
+   "X_L = 2πfL"
+  ],
+  "answer": "D",
+  "solution": "Inductive reactance = X_L = 2πfL.",
+  "id": "PHY-AC-1007"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "alternating current",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A step-up transformer has",
+  "options": [
+   "equal turns",
+   "more turns in the secondary than in the primary",
+   "no core",
+   "fewer turns in the secondary"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is more turns in the secondary than in the primary.",
+  "id": "PHY-AC-1008"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "AC scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A sinusoidal current has I_rms = I₀/√2. If the peak current is doubled with all other quantities held constant, what happens to the rms current?",
+  "options": [
+   "It doubles",
+   "It becomes four times as large",
+   "It remains unchanged",
+   "It is halved"
+  ],
+  "answer": "A",
+  "solution": "rms current ∝ (peak current)^(1), so changing the peak current by a factor 2 changes the rms current by 2^(1) = 2.",
+  "id": "PHY-AC-1009"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "alternating current",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A transformer works on",
+  "options": [
+   "DC only",
+   "AC only",
+   "static electricity",
+   "both AC and DC"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is AC only.",
+  "id": "PHY-AC-1010"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "AC scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "An inductor is connected to an AC source. If the frequency is reduced to one-third with all other quantities held constant, what happens to the inductive reactance?",
+  "options": [
+   "It becomes one-ninth of its value",
+   "It remains unchanged",
+   "It becomes one-third of its value",
+   "It triples"
+  ],
+  "answer": "C",
+  "solution": "inductive reactance ∝ (frequency)^(1), so changing the frequency by a factor 1/3 changes the inductive reactance by 1/3^(1) = 1/3.",
+  "id": "PHY-AC-1011"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "AC scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A sinusoidal current has I_rms = I₀/√2. If the peak current is increased ten-fold with all other quantities held constant, what happens to the rms current?",
+  "options": [
+   "It becomes five times as large",
+   "It becomes ten times as large",
+   "It remains unchanged",
+   "It becomes one-tenth of its value"
+  ],
+  "answer": "B",
+  "solution": "rms current ∝ (peak current)^(1), so changing the peak current by a factor 10 changes the rms current by 10^(1) = 10.",
+  "id": "PHY-AC-1012"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "rms and peak values",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "The mains supply has an rms voltage of 230 V. What is its peak voltage?",
+  "options": [
+   "115 V",
+   "230 V",
+   "163 V",
+   "325 V"
+  ],
+  "answer": "D",
+  "solution": "V₀ = √2 V_rms = 325 V.",
+  "id": "PHY-AC-1013"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "alternating current",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The power factor of a purely resistive AC circuit is",
+  "options": [
+   "0.5",
+   "1",
+   "infinity",
+   "0"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is 1.",
+  "id": "PHY-AC-1014"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "ac quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in A?",
+  "options": [
+   "inductive reactance",
+   "impedance",
+   "rms current",
+   "capacitive reactance"
+  ],
+  "answer": "C",
+  "solution": "The SI unit of rms current is A.",
+  "id": "PHY-AC-1015"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "alternating current",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "At resonance in a series LC circuit, the impedance is",
+  "options": [
+   "maximum",
+   "minimum",
+   "infinite",
+   "equal to X_L + X_C"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is minimum.",
+  "id": "PHY-AC-1016"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "applied AC",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A phone charger converts 220 V AC to a few volts DC. The first component used is",
+  "options": [
+   "an inductor",
+   "a step-up transformer",
+   "a capacitor",
+   "a step-down transformer"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is a step-down transformer.",
+  "id": "PHY-AC-1017"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "transformer",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An ideal transformer has 500 turns in its primary and 100 turns in its secondary. If the primary voltage is 12 V, what is the secondary voltage?",
+  "options": [
+   "12.2 V",
+   "2.4 V",
+   "1200 V",
+   "10 V"
+  ],
+  "answer": "B",
+  "solution": "Vs/Vp = Ns/Np ⇒ Vs = 2.4 V.",
+  "id": "PHY-AC-1018"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "AC formula extras",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The ratio of secondary to primary voltage in an ideal transformer is",
+  "options": [
+   "N_s N_p",
+   "N_s/N_p",
+   "N_s − N_p",
+   "N_p/N_s"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is N_s/N_p.",
+  "id": "PHY-AC-1019"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "applied AC",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "Household electricity meters are calibrated in kilowatt-hours because they record",
+  "options": [
+   "power",
+   "voltage",
+   "energy used",
+   "peak current"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is energy used.",
+  "id": "PHY-AC-1020"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "applied AC",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A capacitor is placed in series with a lamp. With a DC supply the lamp does not glow, but with an AC supply it does because",
+  "options": [
+   "AC has a higher voltage",
+   "the lamp changes its resistance",
+   "the capacitor generates its own current",
+   "AC repeatedly charges and discharges the capacitor"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is AC repeatedly charges and discharges the capacitor.",
+  "id": "PHY-AC-1021"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "rms and peak values",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "The mains supply has an rms voltage of 240 V. What is its peak voltage?",
+  "options": [
+   "339 V",
+   "240 V",
+   "120 V",
+   "480 V"
+  ],
+  "answer": "A",
+  "solution": "V₀ = √2 V_rms = 339 V.",
+  "id": "PHY-AC-1022"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "frequency from equation",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "An AC voltage is given by V = 311 sin(377 t) volts (t in seconds). What is its frequency? (Use π = 3.14.)",
+  "options": [
+   "60 Hz",
+   "30 Hz",
+   "120 Hz",
+   "377 Hz"
+  ],
+  "answer": "A",
+  "solution": "ω = 2πf ⇒ f = 377/(2×3.14) = 60 Hz.",
+  "id": "PHY-AC-1023"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "transformer",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An ideal transformer has 200 turns in its primary and 40 turns in its secondary. If the primary voltage is 240 V, what is the secondary voltage?",
+  "options": [
+   "9600 V",
+   "48 V",
+   "1200 V",
+   "200 V"
+  ],
+  "answer": "B",
+  "solution": "Vs/Vp = Ns/Np ⇒ Vs = 48 V.",
+  "id": "PHY-AC-1024"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "alternating current",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Transformer cores are laminated to reduce",
+  "options": [
+   "frequency",
+   "resistance",
+   "flux",
+   "eddy current losses"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is eddy current losses.",
+  "id": "PHY-AC-1025"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "AC scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A capacitor is connected to an AC source. If the frequency is quadrupled with all other quantities held constant, what happens to the capacitive reactance?",
+  "options": [
+   "It remains unchanged",
+   "It is halved",
+   "It becomes one-sixteenth of its value",
+   "It becomes one-quarter of its value"
+  ],
+  "answer": "D",
+  "solution": "capacitive reactance ∝ (frequency)^(-1), so changing the frequency by a factor 4 changes the capacitive reactance by 4^(-1) = 1/4.",
+  "id": "PHY-AC-1026"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "AC scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A sinusoidal current has I_rms = I₀/√2. If the peak current is reduced to one-third with all other quantities held constant, what happens to the rms current?",
+  "options": [
+   "It becomes one-third of its value",
+   "It remains unchanged",
+   "It becomes one-ninth of its value",
+   "It triples"
+  ],
+  "answer": "A",
+  "solution": "rms current ∝ (peak current)^(1), so changing the peak current by a factor 1/3 changes the rms current by 1/3^(1) = 1/3.",
+  "id": "PHY-AC-1027"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "alternating current",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A rectifier converts",
+  "options": [
+   "high voltage to low",
+   "AC to DC",
+   "low frequency to high",
+   "DC to AC"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is AC to DC.",
+  "id": "PHY-AC-1028"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "resonance",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A series LC circuit has L = 0.1 H and C = 2 µF. What is its resonant frequency? (Use π = 3.14.)",
+  "options": [
+   "178 Hz",
+   "356 Hz",
+   "0.00281 Hz",
+   "712 Hz"
+  ],
+  "answer": "B",
+  "solution": "f₀ = 1/(2π√LC) = 356 Hz.",
+  "id": "PHY-AC-1029"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "ac quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the power factor?",
+  "options": [
+   "cosφ = Z/R",
+   "cosφ = R/Z",
+   "cosφ = X/Z",
+   "cosφ = R·Z"
+  ],
+  "answer": "B",
+  "solution": "Power factor = cosφ = R/Z.",
+  "id": "PHY-AC-1030"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "frequency from equation",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "An AC voltage is given by V = 220 sin(377 t) volts (t in seconds). What is its frequency? (Use π = 3.14.)",
+  "options": [
+   "60 Hz",
+   "30 Hz",
+   "120 Hz",
+   "377 Hz"
+  ],
+  "answer": "A",
+  "solution": "ω = 2πf ⇒ f = 377/(2×3.14) = 60 Hz.",
+  "id": "PHY-AC-1031"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "reactance",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A capacitor of 150 µF is connected to an AC source of frequency 500 Hz. What is its capacitive reactance? (Use π = 3.14.)",
+  "options": [
+   "2.1 Ω",
+   "0.2 Ω",
+   "0.5 Ω",
+   "21.2 Ω"
+  ],
+  "answer": "A",
+  "solution": "X_C = 1/(2πfC) = 1/(2×3.14×500×150×10⁻⁶) = 2.12 Ω.",
+  "id": "PHY-AC-1032"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "alternating current",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Inductive reactance",
+  "options": [
+   "increases as frequency increases",
+   "decreases as frequency increases",
+   "is infinite for DC",
+   "is independent of frequency"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is increases as frequency increases.",
+  "id": "PHY-AC-1033"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "AC scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A capacitor is connected to an AC source. If the frequency is doubled with all other quantities held constant, what happens to the capacitive reactance?",
+  "options": [
+   "It doubles",
+   "It is halved",
+   "It becomes one-quarter of its value",
+   "It remains unchanged"
+  ],
+  "answer": "B",
+  "solution": "capacitive reactance ∝ (frequency)^(-1), so changing the frequency by a factor 2 changes the capacitive reactance by 2^(-1) = 1/2.",
+  "id": "PHY-AC-1034"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "AC formula extras",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The reactance of an inductor of inductance L at frequency f is",
+  "options": [
+   "1/(2πfL)",
+   "2πfL",
+   "πfL",
+   "L/2πf"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is 2πfL.",
+  "id": "PHY-AC-1035"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "ac quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the impedance?",
+  "options": [
+   "Z = R + X_L − X_C",
+   "Z = R + X_L + X_C",
+   "Z = √(R² + X_L² + X_C²)",
+   "Z = √(R² + (X_L − X_C)²)"
+  ],
+  "answer": "D",
+  "solution": "Impedance = Z = √(R² + (X_L − X_C)²).",
+  "id": "PHY-AC-1036"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "AC scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A capacitor is connected to an AC source. If the frequency is halved with all other quantities held constant, what happens to the capacitive reactance?",
+  "options": [
+   "It remains unchanged",
+   "It is halved",
+   "It becomes four times as large",
+   "It doubles"
+  ],
+  "answer": "D",
+  "solution": "capacitive reactance ∝ (frequency)^(-1), so changing the frequency by a factor 1/2 changes the capacitive reactance by 1/2^(-1) = 2.",
+  "id": "PHY-AC-1037"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "ac quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the rms current?",
+  "options": [
+   "I_rms = √2 I₀",
+   "I_rms = I₀/√2",
+   "I_rms = 2I₀",
+   "I_rms = I₀/2"
+  ],
+  "answer": "B",
+  "solution": "Rms current = I_rms = I₀/√2.",
+  "id": "PHY-AC-1038"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "series RLC impedance",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A series circuit with R = 3 Ω, X_L = 6 Ω and X_C = 2 Ω is connected to a 220 V (rms) AC supply. What is the rms current?",
+  "options": [
+   "44 A",
+   "20 A",
+   "88 A",
+   "55 A"
+  ],
+  "answer": "A",
+  "solution": "Z = 5 Ω; I = V/Z = 44 A.",
+  "id": "PHY-AC-1039"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "AC formula extras",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The reactance of a capacitor of capacitance C at frequency f is",
+  "options": [
+   "1/(2πfC)",
+   "1/(πfC)",
+   "C/2πf",
+   "2πfC"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is 1/(2πfC).",
+  "id": "PHY-AC-1040"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "rms and peak values",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "The mains supply has an rms voltage of 110 V. What is its peak voltage?",
+  "options": [
+   "77.8 V",
+   "156 V",
+   "220 V",
+   "55 V"
+  ],
+  "answer": "B",
+  "solution": "V₀ = √2 V_rms = 156 V.",
+  "id": "PHY-AC-1041"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "applied AC",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A 220 V rms mains supply is connected to a heater. The peak voltage across the heater is about",
+  "options": [
+   "311 V",
+   "155 V",
+   "440 V",
+   "220 V"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is 311 V.",
+  "id": "PHY-AC-1042"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "series RLC impedance",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A series circuit has R = 6 Ω, X_L = 10 Ω and X_C = 2 Ω. What is its impedance?",
+  "options": [
+   "13.7 Ω",
+   "14 Ω",
+   "10 Ω",
+   "18 Ω"
+  ],
+  "answer": "C",
+  "solution": "Z = √(R² + (X_L − X_C)²) = 10 Ω.",
+  "id": "PHY-AC-1043"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "applied AC",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "Power companies transmit electricity at very high voltage mainly to",
+  "options": [
+   "increase the power factor",
+   "reduce I²R losses in the lines",
+   "reduce the frequency",
+   "increase the current"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is reduce I²R losses in the lines.",
+  "id": "PHY-AC-1044"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "applied AC",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A radio is tuned to a station by varying the capacitance of an LC circuit. This works because",
+  "options": [
+   "the circuit rectifies the carrier",
+   "the inductor amplifies",
+   "the circuit resonates at one particular frequency",
+   "the capacitor stores the signal"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is the circuit resonates at one particular frequency.",
+  "id": "PHY-AC-1045"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "alternating current",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A capacitor blocks",
+  "options": [
+   "alternating current",
+   "neither",
+   "direct current",
+   "both AC and DC"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is direct current.",
+  "id": "PHY-AC-1046"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "AC formula extras",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The impedance of a series RLC circuit is",
+  "options": [
+   "√(R² + X_L² + X_C²)",
+   "√(R² + (X_L − X_C)²)",
+   "R + X_L + X_C",
+   "R + X_L − X_C"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is √(R² + (X_L − X_C)²).",
+  "id": "PHY-AC-1047"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "ac quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the capacitive reactance?",
+  "options": [
+   "X_C = 1/(2πfC)",
+   "X_C = 2πf/C",
+   "X_C = 1/(πfC)",
+   "X_C = 2πfC"
+  ],
+  "answer": "A",
+  "solution": "Capacitive reactance = X_C = 1/(2πfC).",
+  "id": "PHY-AC-1048"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "applied AC",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "An iron-cored choke coil is used instead of a rheostat to control AC because",
+  "options": [
+   "it increases the current",
+   "it reduces current with very little power loss",
+   "it converts AC to DC",
+   "it costs less"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is it reduces current with very little power loss.",
+  "id": "PHY-AC-1049"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "resonance",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A series LC circuit has L = 2 H and C = 10 µF. What is its resonant frequency? (Use π = 3.14.)",
+  "options": [
+   "35.6 Hz",
+   "224 Hz",
+   "17.8 Hz",
+   "71.2 Hz"
+  ],
+  "answer": "A",
+  "solution": "f₀ = 1/(2π√LC) = 35.6 Hz.",
+  "id": "PHY-AC-1050"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "reactance",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An inductor of 0.5 H is connected to an AC source of frequency 500 Hz. What is its inductive reactance? (Use π = 3.14.)",
+  "options": [
+   "0.00628 Ω",
+   "157 Ω",
+   "1570 Ω",
+   "785 Ω"
+  ],
+  "answer": "C",
+  "solution": "X_L = 2πfL = 2×3.14×500×0.5 = 1570 Ω.",
+  "id": "PHY-AC-1051"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "alternating current",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "At resonance in a series RLC circuit, X_L is",
+  "options": [
+   "zero",
+   "less than X_C",
+   "greater than X_C",
+   "equal to X_C"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is equal to X_C.",
+  "id": "PHY-AC-1052"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "transformer",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An ideal transformer has 1000 turns in its primary and 100 turns in its secondary. If the primary voltage is 110 V, what is the secondary voltage?",
+  "options": [
+   "11000 V",
+   "11 V",
+   "110 V",
+   "100 V"
+  ],
+  "answer": "B",
+  "solution": "Vs/Vp = Ns/Np ⇒ Vs = 11 V.",
+  "id": "PHY-AC-1053"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "AC power",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An AC circuit has an rms voltage of 220 V, an rms current of 10 A, and a power factor of 0.8. What is the average power consumed?",
+  "options": [
+   "1410 W",
+   "2750 W",
+   "2200 W",
+   "1760 W"
+  ],
+  "answer": "D",
+  "solution": "P = V_rms I_rms cosφ = 1760 W.",
+  "id": "PHY-AC-1054"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "AC scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A capacitor is connected to an AC source. If the frequency is reduced to one-third with all other quantities held constant, what happens to the capacitive reactance?",
+  "options": [
+   "It remains unchanged",
+   "It triples",
+   "It becomes nine times as large",
+   "It becomes one-third of its value"
+  ],
+  "answer": "B",
+  "solution": "capacitive reactance ∝ (frequency)^(-1), so changing the frequency by a factor 1/3 changes the capacitive reactance by 1/3^(-1) = 3.",
+  "id": "PHY-AC-1055"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "series RLC impedance",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A series circuit has R = 8 Ω, X_L = 12 Ω and X_C = 6 Ω. What is its impedance?",
+  "options": [
+   "26 Ω",
+   "20.4 Ω",
+   "10 Ω",
+   "14 Ω"
+  ],
+  "answer": "C",
+  "solution": "Z = √(R² + (X_L − X_C)²) = 10 Ω.",
+  "id": "PHY-AC-1056"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "alternating current",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "An inductor offers greater opposition to",
+  "options": [
+   "DC",
+   "high-frequency AC",
+   "low-frequency AC",
+   "steady currents"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is high-frequency AC.",
+  "id": "PHY-AC-1057"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "alternating current",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The power factor of a purely inductive circuit is",
+  "options": [
+   "1",
+   "0",
+   "0.5",
+   "infinity"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is 0.",
+  "id": "PHY-AC-1058"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "reactance",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A capacitor of 200 µF is connected to an AC source of frequency 50 Hz. What is its capacitive reactance? (Use π = 3.14.)",
+  "options": [
+   "15.9 Ω",
+   "1.6 Ω",
+   "0.1 Ω",
+   "159.2 Ω"
+  ],
+  "answer": "A",
+  "solution": "X_C = 1/(2πfC) = 1/(2×3.14×50×200×10⁻⁶) = 15.9 Ω.",
+  "id": "PHY-AC-1059"
+ },
+ {
+  "topic": "Alternating Current",
+  "subtopic": "alternating current",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The SI unit of impedance is the",
+  "options": [
+   "ohm",
+   "siemens",
+   "farad",
+   "henry"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is ohm.",
+  "id": "PHY-AC-1060"
+ }
+]

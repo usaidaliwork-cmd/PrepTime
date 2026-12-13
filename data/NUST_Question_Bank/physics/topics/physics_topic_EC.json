@@ -1,0 +1,1442 @@
+[
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "semiconductor devices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A Zener diode is used as a",
+  "options": [
+   "voltage regulator",
+   "switch only",
+   "rectifier only",
+   "amplifier"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is voltage regulator.",
+  "id": "PHY-EC-1001"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "op-amp gain",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An ideal non-inverting op-amp has a feedback resistor of 47 kΩ and a grounded input resistor of 1 kΩ. What is its voltage gain?",
+  "options": [
+   "0.0213",
+   "47",
+   "48",
+   "1.02"
+  ],
+  "answer": "C",
+  "solution": "A = 1 + R_f/R_in = 48.",
+  "id": "PHY-EC-1002"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "amplifier gain in dB",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An amplifier has a voltage gain of 1000. What is the gain in decibels?",
+  "options": [
+   "1000 dB",
+   "60 dB",
+   "30 dB",
+   "3 dB"
+  ],
+  "answer": "B",
+  "solution": "Gain(dB) = 20 log A = 60 dB.",
+  "id": "PHY-EC-1003"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "semiconductor devices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In forward bias the p-side of a junction is connected to",
+  "options": [
+   "ground only",
+   "neither terminal",
+   "the negative terminal",
+   "the positive terminal of the battery"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is the positive terminal of the battery.",
+  "id": "PHY-EC-1004"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "electronics quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the current gain of a transistor?",
+  "options": [
+   "β = I_C/I_B",
+   "β = I_E/I_B",
+   "β = I_C + I_B",
+   "β = I_B/I_C"
+  ],
+  "answer": "A",
+  "solution": "Current gain of a transistor = β = I_C/I_B.",
+  "id": "PHY-EC-1005"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "modulation",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An AM signal is modulated by an audio signal of maximum frequency 3 kHz. What is the bandwidth of the AM wave?",
+  "options": [
+   "6 kHz",
+   "1.5 kHz",
+   "9 kHz",
+   "12 kHz"
+  ],
+  "answer": "A",
+  "solution": "Bandwidth = 2 f_m = 6 kHz.",
+  "id": "PHY-EC-1006"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "electronics formulas",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The bandwidth of an AM wave with highest modulating frequency f_m is",
+  "options": [
+   "4 f_m",
+   "f_m",
+   "2 f_m",
+   "f_m/2"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is 2 f_m.",
+  "id": "PHY-EC-1007"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "semiconductor devices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Doping silicon with phosphorus (a pentavalent atom) gives",
+  "options": [
+   "an insulator",
+   "a metal",
+   "p-type semiconductor",
+   "n-type semiconductor"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is n-type semiconductor.",
+  "id": "PHY-EC-1008"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "transistor currents",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In a transistor the base current is 20 µA and the collector current is 2 mA. What is the emitter current?",
+  "options": [
+   "20.2 mA",
+   "4.04 mA",
+   "2.02 mA",
+   "0.02 mA"
+  ],
+  "answer": "C",
+  "solution": "I_E = I_B + I_C = 2.02 mA.",
+  "id": "PHY-EC-1009"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "op-amp gain",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An ideal inverting op-amp has a feedback resistor of 220 kΩ and an input resistor of 22 kΩ. What is its voltage gain?",
+  "options": [
+   "10",
+   "−10",
+   "11",
+   "−0.1"
+  ],
+  "answer": "B",
+  "solution": "A = −R_f/R_in = −10.",
+  "id": "PHY-EC-1010"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "gate input combination",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "For which input combination does a NAND gate give an output of 0?",
+  "options": [
+   "A = 0, B = 1",
+   "A = 1, B = 0",
+   "A = 0, B = 0",
+   "A = 1, B = 1"
+  ],
+  "answer": "D",
+  "solution": "NAND gate: output 0 only when A = 1, B = 1.",
+  "id": "PHY-EC-1011"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "binary numbers",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "What is the decimal value of the binary number 111000?",
+  "options": [
+   "1",
+   "7",
+   "112",
+   "56"
+  ],
+  "answer": "D",
+  "solution": "Sum the powers of two: 111000 = 56.",
+  "id": "PHY-EC-1012"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "antenna and communication",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "What is the length of a half-wave antenna for a transmitter operating at 1 MHz? (c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "600 m",
+   "37.5 m",
+   "150 m",
+   "300 m"
+  ],
+  "answer": "C",
+  "solution": "λ = c/f = 300 m; length = 150 m.",
+  "id": "PHY-EC-1013"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "op-amp gain",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An ideal non-inverting op-amp has a feedback resistor of 47 kΩ and a grounded input resistor of 10 kΩ. What is its voltage gain?",
+  "options": [
+   "4.7",
+   "0.213",
+   "5.7",
+   "1.21"
+  ],
+  "answer": "C",
+  "solution": "A = 1 + R_f/R_in = 5.7.",
+  "id": "PHY-EC-1014"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "semiconductor devices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Majority charge carriers in an n-type semiconductor are",
+  "options": [
+   "electrons",
+   "holes",
+   "neutrons",
+   "protons"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is electrons.",
+  "id": "PHY-EC-1015"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "antenna and communication",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "What is the length of a half-wave antenna for a transmitter operating at 3 MHz? (c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "100 m",
+   "50 m",
+   "12.5 m",
+   "200 m"
+  ],
+  "answer": "B",
+  "solution": "λ = c/f = 100 m; length = 50 m.",
+  "id": "PHY-EC-1016"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "antenna and communication",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "What is the length of a quarter-wave antenna for a transmitter operating at 1 MHz? (c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "37.5 m",
+   "75 m",
+   "600 m",
+   "300 m"
+  ],
+  "answer": "B",
+  "solution": "λ = c/f = 300 m; length = 75 m.",
+  "id": "PHY-EC-1017"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "antenna and communication",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "What is the length of a half-wave antenna for a transmitter operating at 30 MHz? (c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "10 m",
+   "20 m",
+   "5 m",
+   "1.25 m"
+  ],
+  "answer": "C",
+  "solution": "λ = c/f = 10 m; length = 5 m.",
+  "id": "PHY-EC-1018"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "amplifier gain in dB",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An amplifier has a voltage gain of 10000. What is the gain in decibels?",
+  "options": [
+   "40 dB",
+   "4 dB",
+   "80 dB",
+   "10000 dB"
+  ],
+  "answer": "C",
+  "solution": "Gain(dB) = 20 log A = 80 dB.",
+  "id": "PHY-EC-1019"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "transistor currents",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A transistor has a current gain β = 200. If the base current is 40 µA, what is the collector current?",
+  "options": [
+   "0.2 mA",
+   "16 mA",
+   "8 mA",
+   "8000 mA"
+  ],
+  "answer": "C",
+  "solution": "I_C = βI_B = 200 × 40 µA = 8 mA.",
+  "id": "PHY-EC-1020"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "semiconductor devices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A filter capacitor in a rectifier circuit is used to",
+  "options": [
+   "amplify",
+   "rectify the AC",
+   "increase ripple",
+   "reduce ripple"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is reduce ripple.",
+  "id": "PHY-EC-1021"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "binary numbers",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "What is the binary representation of the decimal number 26?",
+  "options": [
+   "11011",
+   "11100",
+   "11010",
+   "11001"
+  ],
+  "answer": "C",
+  "solution": "Repeated division by 2 gives 11010.",
+  "id": "PHY-EC-1022"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "electronics formulas",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The current gain β of a common-emitter transistor is",
+  "options": [
+   "I_C/I_B",
+   "I_C/I_E",
+   "I_B/I_C",
+   "I_E/I_B"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is I_C/I_B.",
+  "id": "PHY-EC-1023"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "electronics quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the modulation index?",
+  "options": [
+   "m = V_m + V_c",
+   "m = V_c/V_m",
+   "m = V_m/V_c",
+   "m = V_m V_c"
+  ],
+  "answer": "C",
+  "solution": "Modulation index = m = V_m/V_c.",
+  "id": "PHY-EC-1024"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "binary numbers",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "What is the decimal value of the binary number 101101?",
+  "options": [
+   "45",
+   "46",
+   "44",
+   "90"
+  ],
+  "answer": "A",
+  "solution": "Sum the powers of two: 101101 = 45.",
+  "id": "PHY-EC-1025"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "electronics formulas",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The relation between the collector, emitter and base currents of a transistor is",
+  "options": [
+   "I_E = I_B + I_C",
+   "I_E = I_B I_C",
+   "I_C = I_B + I_E",
+   "I_B = I_C + I_E"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is I_E = I_B + I_C.",
+  "id": "PHY-EC-1026"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "op-amp gain",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An ideal inverting op-amp has a feedback resistor of 100 kΩ and an input resistor of 2 kΩ. What is its voltage gain?",
+  "options": [
+   "50",
+   "−50",
+   "51",
+   "−0.02"
+  ],
+  "answer": "B",
+  "solution": "A = −R_f/R_in = −50.",
+  "id": "PHY-EC-1027"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "semiconductor devices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In reverse bias the depletion region of a p-n junction",
+  "options": [
+   "narrows",
+   "remains unchanged",
+   "widens",
+   "disappears"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is widens.",
+  "id": "PHY-EC-1028"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "electronics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A transistor is used as an amplifier. If the base current is quadrupled with all other quantities held constant, what happens to the collector current?",
+  "options": [
+   "It becomes four times as large",
+   "It remains unchanged",
+   "It becomes sixteen times as large",
+   "It doubles"
+  ],
+  "answer": "A",
+  "solution": "collector current ∝ (base current)^(1), so changing the base current by a factor 4 changes the collector current by 4^(1) = 4.",
+  "id": "PHY-EC-1029"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "antenna and communication",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "What is the length of a half-wave antenna for a transmitter operating at 100 MHz? (c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "0.375 m",
+   "3000000 m",
+   "3 m",
+   "1.5 m"
+  ],
+  "answer": "D",
+  "solution": "λ = c/f = 3 m; length = 1.5 m.",
+  "id": "PHY-EC-1030"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "potential divider",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Two resistors of 3 kΩ (R₁) and 2 kΩ (R₂) are connected in series across a 9 V supply. What is the potential difference across R₂?",
+  "options": [
+   "3.6 V",
+   "6 V",
+   "4.5 V",
+   "22.5 V"
+  ],
+  "answer": "A",
+  "solution": "V₂ = V R₂/(R₁+R₂) = 3.6 V.",
+  "id": "PHY-EC-1031"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "semiconductor devices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The depletion region of a p-n junction contains",
+  "options": [
+   "free holes",
+   "no charge",
+   "immobile ions",
+   "free electrons"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is immobile ions.",
+  "id": "PHY-EC-1032"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "electronics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "An ideal inverting op-amp has gain −R_f/R_in. If the feedback resistance is increased five-fold with all other quantities held constant, what happens to the voltage gain magnitude?",
+  "options": [
+   "It becomes ten times as large",
+   "It remains unchanged",
+   "It becomes five times as large",
+   "It becomes one-fifth of its value"
+  ],
+  "answer": "C",
+  "solution": "voltage gain magnitude ∝ (feedback resistance)^(1), so changing the feedback resistance by a factor 5 changes the voltage gain magnitude by 5^(1) = 5.",
+  "id": "PHY-EC-1033"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "digital electronics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Boolean expression A·B represents",
+  "options": [
+   "OR",
+   "AND",
+   "NAND",
+   "NOT"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is AND.",
+  "id": "PHY-EC-1034"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "transistor currents",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A transistor has a current gain β = 50. If the base current is 100 µA, what is the collector current?",
+  "options": [
+   "10 mA",
+   "5000 mA",
+   "5 mA",
+   "2 mA"
+  ],
+  "answer": "C",
+  "solution": "I_C = βI_B = 50 × 100 µA = 5 mA.",
+  "id": "PHY-EC-1035"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "potential divider",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Two resistors of 4 kΩ (R₁) and 1 kΩ (R₂) are connected in series across a 12 V supply. What is the potential difference across R₂?",
+  "options": [
+   "2.4 V",
+   "60 V",
+   "9.6 V",
+   "3 V"
+  ],
+  "answer": "A",
+  "solution": "V₂ = V R₂/(R₁+R₂) = 2.4 V.",
+  "id": "PHY-EC-1036"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "antenna and communication",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "What is the length of a quarter-wave antenna for a transmitter operating at 10 MHz? (c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "60 m",
+   "7.5 m",
+   "30 m",
+   "3.75 m"
+  ],
+  "answer": "B",
+  "solution": "λ = c/f = 30 m; length = 7.5 m.",
+  "id": "PHY-EC-1037"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "electronics formulas",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The voltage gain of a non-inverting op-amp is",
+  "options": [
+   "1 + R_f/R_in",
+   "1 − R_f/R_in",
+   "R_f/R_in",
+   "−R_f/R_in"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is 1 + R_f/R_in.",
+  "id": "PHY-EC-1038"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "gate input combination",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "For which input combination does an AND gate give an output of 1?",
+  "options": [
+   "A = 1, B = 1",
+   "A = 0, B = 1",
+   "A = 1, B = 0",
+   "A = 0, B = 0"
+  ],
+  "answer": "A",
+  "solution": "AND gate: output 1 only when A = 1, B = 1.",
+  "id": "PHY-EC-1039"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "communication",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "An optical fibre guides light by",
+  "options": [
+   "refraction only",
+   "diffraction",
+   "polarisation",
+   "total internal reflection"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is total internal reflection.",
+  "id": "PHY-EC-1040"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "communication",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The carrier wave is",
+  "options": [
+   "noise",
+   "the receiver",
+   "the low-frequency audio signal",
+   "a high-frequency wave that carries the signal"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is a high-frequency wave that carries the signal.",
+  "id": "PHY-EC-1041"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "transistor currents",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In a transistor the base current is 200 µA and the collector current is 10 mA. What is the emitter current?",
+  "options": [
+   "20.4 mA",
+   "10.2 mA",
+   "0.2 mA",
+   "9.8 mA"
+  ],
+  "answer": "B",
+  "solution": "I_E = I_B + I_C = 10.2 mA.",
+  "id": "PHY-EC-1042"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "transistor currents",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In a transistor the base current is 50 µA and the collector current is 5 mA. What is the emitter current?",
+  "options": [
+   "0.05 mA",
+   "50.5 mA",
+   "5.05 mA",
+   "10.1 mA"
+  ],
+  "answer": "C",
+  "solution": "I_E = I_B + I_C = 5.05 mA.",
+  "id": "PHY-EC-1043"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "antenna and communication",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "What is the length of a half-wave antenna for a transmitter operating at 300 MHz? (c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "1 m",
+   "1000000 m",
+   "0.5 m",
+   "0.125 m"
+  ],
+  "answer": "C",
+  "solution": "λ = c/f = 1 m; length = 0.5 m.",
+  "id": "PHY-EC-1044"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "rectifier frequency",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A full-wave rectifier is fed from a 60 Hz AC supply. What is the frequency of the ripple in its output?",
+  "options": [
+   "180 Hz",
+   "60 Hz",
+   "30 Hz",
+   "120 Hz"
+  ],
+  "answer": "D",
+  "solution": "Full-wave rectification gives ripple frequency 2f.",
+  "id": "PHY-EC-1045"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "modulation",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In an AM wave the carrier amplitude is 6 V and the modulating signal amplitude is 2 V. What is the modulation index?",
+  "options": [
+   "8",
+   "0.667",
+   "0.333",
+   "12"
+  ],
+  "answer": "C",
+  "solution": "m = V_m/V_c = 0.333.",
+  "id": "PHY-EC-1046"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "electronics formulas",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The Boolean expression of a NAND gate is",
+  "options": [
+   "A·B",
+   "NOT(A + B)",
+   "A + B",
+   "NOT(A·B)"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is NOT(A·B).",
+  "id": "PHY-EC-1047"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "digital electronics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which gates are called universal gates?",
+  "options": [
+   "NAND and NOR",
+   "AND and OR",
+   "NOT and AND",
+   "XOR and XNOR"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is NAND and NOR.",
+  "id": "PHY-EC-1048"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "electronics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A transistor is used as an amplifier. If the base current is reduced to one-third with all other quantities held constant, what happens to the collector current?",
+  "options": [
+   "It triples",
+   "It becomes one-ninth of its value",
+   "It remains unchanged",
+   "It becomes one-third of its value"
+  ],
+  "answer": "D",
+  "solution": "collector current ∝ (base current)^(1), so changing the base current by a factor 1/3 changes the collector current by 1/3^(1) = 1/3.",
+  "id": "PHY-EC-1049"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "semiconductor devices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Doping silicon with boron (a trivalent atom) gives",
+  "options": [
+   "n-type semiconductor",
+   "an insulator",
+   "p-type semiconductor",
+   "a superconductor"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is p-type semiconductor.",
+  "id": "PHY-EC-1050"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "electronics formulas",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The output frequency of a full-wave rectifier fed by a supply of frequency f is",
+  "options": [
+   "f",
+   "4f",
+   "2f",
+   "f/2"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is 2f.",
+  "id": "PHY-EC-1051"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "electronics formulas",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The modulation index of an AM wave is",
+  "options": [
+   "V_m V_c",
+   "V_m/V_c",
+   "V_m + V_c",
+   "V_c/V_m"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is V_m/V_c.",
+  "id": "PHY-EC-1052"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "communication",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The bandwidth of an AM wave is",
+  "options": [
+   "twice the highest modulating frequency",
+   "independent of the signal",
+   "equal to the carrier frequency",
+   "half the modulating frequency"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is twice the highest modulating frequency.",
+  "id": "PHY-EC-1053"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "op-amp gain",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An ideal inverting op-amp has a feedback resistor of 100 kΩ and an input resistor of 22 kΩ. What is its voltage gain?",
+  "options": [
+   "5.55",
+   "4.55",
+   "−0.22",
+   "−4.55"
+  ],
+  "answer": "D",
+  "solution": "A = −R_f/R_in = −4.55.",
+  "id": "PHY-EC-1054"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "antenna and communication",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "What is the length of a half-wave antenna for a transmitter operating at 10 MHz? (c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "60 m",
+   "15 m",
+   "30 m",
+   "3.75 m"
+  ],
+  "answer": "B",
+  "solution": "λ = c/f = 30 m; length = 15 m.",
+  "id": "PHY-EC-1055"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "electronics formulas",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The voltage gain of an inverting op-amp is",
+  "options": [
+   "−R_in/R_f",
+   "−R_f/R_in",
+   "1 + R_f/R_in",
+   "R_f/R_in"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is −R_f/R_in.",
+  "id": "PHY-EC-1056"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "communication",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Modulation is necessary in radio communication to",
+  "options": [
+   "make signals invisible",
+   "increase the speed of light",
+   "allow efficient transmission with practical antenna sizes",
+   "reduce the carrier's frequency"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is allow efficient transmission with practical antenna sizes.",
+  "id": "PHY-EC-1057"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "digital electronics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The XOR gate output is 1 when",
+  "options": [
+   "both inputs are 1",
+   "both inputs are 0",
+   "the inputs are the same",
+   "the inputs are different"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is the inputs are different.",
+  "id": "PHY-EC-1058"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "electronics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A transistor is used as an amplifier. If the base current is increased ten-fold with all other quantities held constant, what happens to the collector current?",
+  "options": [
+   "It becomes one-tenth of its value",
+   "It becomes five times as large",
+   "It becomes ten times as large",
+   "It remains unchanged"
+  ],
+  "answer": "C",
+  "solution": "collector current ∝ (base current)^(1), so changing the base current by a factor 10 changes the collector current by 10^(1) = 10.",
+  "id": "PHY-EC-1059"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "rectifier frequency",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A half-wave rectifier is fed from a 50 Hz AC supply. What is the frequency of the ripple in its output?",
+  "options": [
+   "200 Hz",
+   "50 Hz",
+   "25 Hz",
+   "100 Hz"
+  ],
+  "answer": "B",
+  "solution": "Half-wave rectification gives ripple frequency f.",
+  "id": "PHY-EC-1060"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "logic gates",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "What is the output of an XOR gate when the inputs are A = 0 and B = 1?",
+  "options": [
+   "Both 0 and 1",
+   "Cannot be determined",
+   "0",
+   "1"
+  ],
+  "answer": "D",
+  "solution": "XOR gate with inputs 0, 1 gives 1.",
+  "id": "PHY-EC-1061"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "amplifier gain in dB",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An amplifier has a voltage gain of 10. What is the gain in decibels?",
+  "options": [
+   "10 dB",
+   "20 dB",
+   "1 dB",
+   "40 dB"
+  ],
+  "answer": "B",
+  "solution": "Gain(dB) = 20 log A = 20 dB.",
+  "id": "PHY-EC-1062"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "antenna and communication",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "What is the length of a quarter-wave antenna for a transmitter operating at 100 MHz? (c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "6 m",
+   "3 m",
+   "0.75 m",
+   "3000000 m"
+  ],
+  "answer": "C",
+  "solution": "λ = c/f = 3 m; length = 0.75 m.",
+  "id": "PHY-EC-1063"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "semiconductor devices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The resistance of an intrinsic semiconductor with rising temperature",
+  "options": [
+   "decreases",
+   "remains constant",
+   "increases",
+   "becomes infinite"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is decreases.",
+  "id": "PHY-EC-1064"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "binary numbers",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "What is the decimal value of the binary number 101110?",
+  "options": [
+   "47",
+   "29",
+   "92",
+   "46"
+  ],
+  "answer": "D",
+  "solution": "Sum the powers of two: 101110 = 46.",
+  "id": "PHY-EC-1065"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "digital electronics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In a TTL system, a low (0) logic level is typically near",
+  "options": [
+   "5 V",
+   "3.5 V",
+   "0 V",
+   "12 V"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is 0 V.",
+  "id": "PHY-EC-1066"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "potential divider",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Two resistors of 10 kΩ (R₁) and 5 kΩ (R₂) are connected in series across a 9 V supply. What is the potential difference across R₂?",
+  "options": [
+   "4.5 V",
+   "27 V",
+   "3 V",
+   "6 V"
+  ],
+  "answer": "C",
+  "solution": "V₂ = V R₂/(R₁+R₂) = 3 V.",
+  "id": "PHY-EC-1067"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "binary numbers",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "What is the decimal value of the binary number 10011?",
+  "options": [
+   "38",
+   "19",
+   "25",
+   "20"
+  ],
+  "answer": "B",
+  "solution": "Sum the powers of two: 10011 = 19.",
+  "id": "PHY-EC-1068"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "binary numbers",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "What is the binary representation of the decimal number 8?",
+  "options": [
+   "1001",
+   "1000",
+   "111",
+   "1010"
+  ],
+  "answer": "B",
+  "solution": "Repeated division by 2 gives 1000.",
+  "id": "PHY-EC-1069"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "communication",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Demodulation is",
+  "options": [
+   "increasing bandwidth",
+   "adding noise",
+   "amplifying the carrier",
+   "recovering the original signal from the modulated wave"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is recovering the original signal from the modulated wave.",
+  "id": "PHY-EC-1070"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "semiconductor devices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A photodiode is operated in",
+  "options": [
+   "zero bias",
+   "breakdown only",
+   "reverse bias",
+   "forward bias"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is reverse bias.",
+  "id": "PHY-EC-1071"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "antenna and communication",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "What is the length of a quarter-wave antenna for a transmitter operating at 30 MHz? (c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "10 m",
+   "1.25 m",
+   "2.5 m",
+   "20 m"
+  ],
+  "answer": "C",
+  "solution": "λ = c/f = 10 m; length = 2.5 m.",
+  "id": "PHY-EC-1072"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "modulation",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An AM signal is modulated by an audio signal of maximum frequency 10 kHz. What is the bandwidth of the AM wave?",
+  "options": [
+   "20 kHz",
+   "10 kHz",
+   "5 kHz",
+   "40 kHz"
+  ],
+  "answer": "A",
+  "solution": "Bandwidth = 2 f_m = 20 kHz.",
+  "id": "PHY-EC-1073"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "modulation",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An AM signal is modulated by an audio signal of maximum frequency 15 kHz. What is the bandwidth of the AM wave?",
+  "options": [
+   "30 kHz",
+   "60 kHz",
+   "15 kHz",
+   "225 kHz"
+  ],
+  "answer": "A",
+  "solution": "Bandwidth = 2 f_m = 30 kHz.",
+  "id": "PHY-EC-1074"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "potential divider",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Two resistors of 5 kΩ (R₁) and 5 kΩ (R₂) are connected in series across a 9 V supply. What is the potential difference across R₂?",
+  "options": [
+   "4.5 V",
+   "18 V",
+   "9 V",
+   "0.45 V"
+  ],
+  "answer": "A",
+  "solution": "V₂ = V R₂/(R₁+R₂) = 4.5 V.",
+  "id": "PHY-EC-1075"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "digital electronics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A flip-flop is a",
+  "options": [
+   "logic inverter",
+   "one-bit memory element",
+   "rectifier",
+   "amplifier"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is one-bit memory element.",
+  "id": "PHY-EC-1076"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "communication",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Attenuation in a communication channel means",
+  "options": [
+   "gain",
+   "loss of signal strength",
+   "increase in noise",
+   "modulation"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is loss of signal strength.",
+  "id": "PHY-EC-1077"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "transistor currents",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In a transistor the base current is 20 µA and the collector current is 1 mA. What is the emitter current?",
+  "options": [
+   "1.02 mA",
+   "0.98 mA",
+   "0.02 mA",
+   "2.04 mA"
+  ],
+  "answer": "A",
+  "solution": "I_E = I_B + I_C = 1.02 mA.",
+  "id": "PHY-EC-1078"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "digital electronics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A NOT gate",
+  "options": [
+   "has two inputs",
+   "outputs 1 always",
+   "doubles its input",
+   "inverts its input"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is inverts its input.",
+  "id": "PHY-EC-1079"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "digital electronics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "De Morgan's theorem states that NOT(A·B) equals",
+  "options": [
+   "NOT A + NOT B",
+   "NOT A · NOT B",
+   "A · B",
+   "A + B"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is NOT A + NOT B.",
+  "id": "PHY-EC-1080"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "electronics formulas",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The length of a quarter-wave antenna is",
+  "options": [
+   "λ",
+   "λ/4",
+   "4λ",
+   "λ/2"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is λ/4.",
+  "id": "PHY-EC-1081"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "transistor currents",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In a transistor the base current is 200 µA and the collector current is 20 mA. What is the emitter current?",
+  "options": [
+   "0.2 mA",
+   "20.2 mA",
+   "202 mA",
+   "40.4 mA"
+  ],
+  "answer": "B",
+  "solution": "I_E = I_B + I_C = 20.2 mA.",
+  "id": "PHY-EC-1082"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "antenna and communication",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "What is the length of a quarter-wave antenna for a transmitter operating at 3 MHz? (c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "100 m",
+   "25 m",
+   "12.5 m",
+   "200 m"
+  ],
+  "answer": "B",
+  "solution": "λ = c/f = 100 m; length = 25 m.",
+  "id": "PHY-EC-1083"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "electronics quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the voltage gain?",
+  "options": [
+   "A = V_out − V_in",
+   "A = V_out/V_in",
+   "A = V_in/V_out",
+   "A = V_out × V_in"
+  ],
+  "answer": "B",
+  "solution": "Voltage gain = A = V_out/V_in.",
+  "id": "PHY-EC-1084"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "communication",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In amplitude modulation (AM), the",
+  "options": [
+   "frequency of the carrier is varied",
+   "phase of the carrier is varied",
+   "speed of the wave is varied",
+   "amplitude of the carrier is varied in step with the signal"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is amplitude of the carrier is varied in step with the signal.",
+  "id": "PHY-EC-1085"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "rectifier frequency",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A full-wave rectifier is fed from a 50 Hz AC supply. What is the frequency of the ripple in its output?",
+  "options": [
+   "200 Hz",
+   "25 Hz",
+   "100 Hz",
+   "150 Hz"
+  ],
+  "answer": "C",
+  "solution": "Full-wave rectification gives ripple frequency 2f.",
+  "id": "PHY-EC-1086"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "potential divider",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Two resistors of 2 kΩ (R₁) and 10 kΩ (R₂) are connected in series across a 6 V supply. What is the potential difference across R₂?",
+  "options": [
+   "5 V",
+   "1 V",
+   "7.2 V",
+   "30 V"
+  ],
+  "answer": "A",
+  "solution": "V₂ = V R₂/(R₁+R₂) = 5 V.",
+  "id": "PHY-EC-1087"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "digital electronics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A NOR gate output is 1 when",
+  "options": [
+   "inputs differ",
+   "all inputs are 1",
+   "all inputs are 0",
+   "any input is 1"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is all inputs are 0.",
+  "id": "PHY-EC-1088"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "semiconductor devices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "An ideal operational amplifier has",
+  "options": [
+   "infinite output resistance",
+   "zero gain",
+   "infinite input resistance and zero output resistance",
+   "zero input resistance"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is infinite input resistance and zero output resistance.",
+  "id": "PHY-EC-1089"
+ },
+ {
+  "topic": "Electronics & Communication",
+  "subtopic": "electronics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "An ideal inverting op-amp has gain −R_f/R_in. If the input resistance is reduced to one-third with all other quantities held constant, what happens to the voltage gain magnitude?",
+  "options": [
+   "It becomes nine times as large",
+   "It remains unchanged",
+   "It triples",
+   "It becomes six times as large"
+  ],
+  "answer": "C",
+  "solution": "voltage gain magnitude ∝ (input resistance)^(-1), so changing the input resistance by a factor 1/3 changes the voltage gain magnitude by 1/3^(-1) = 3.",
+  "id": "PHY-EC-1090"
+ }
+]

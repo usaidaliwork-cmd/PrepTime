@@ -1,0 +1,2252 @@
+[
+ {
+  "id": "ENG-SP-1001",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "tomorow",
+   "tomorrow",
+   "tomorrrow",
+   "tommorow"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'tomorrow'."
+ },
+ {
+  "id": "ENG-SP-1002",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "scisors",
+   "scizzors",
+   "sissors",
+   "scissors"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'scissors'."
+ },
+ {
+  "id": "ENG-SP-1003",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "tragidy",
+   "tragety",
+   "tradgedy",
+   "tragedy"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'tragedy'."
+ },
+ {
+  "id": "ENG-SP-1004",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Select the correct spelling:",
+  "options": [
+   "pursue",
+   "pursuw",
+   "persue",
+   "pursu"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'pursue'."
+ },
+ {
+  "id": "ENG-SP-1005",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "flourescent",
+   "fluorescent",
+   "florescent",
+   "fluorscent"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'fluorescent'."
+ },
+ {
+  "id": "ENG-SP-1006",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "poplar",
+   "populare",
+   "popular",
+   "populer"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'popular'."
+ },
+ {
+  "id": "ENG-SP-1007",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "permenent",
+   "permanint",
+   "permanent",
+   "permanant"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'permanent'."
+ },
+ {
+  "id": "ENG-SP-1008",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "medicine",
+   "medecine",
+   "medicin",
+   "medisine"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'medicine'."
+ },
+ {
+  "id": "ENG-SP-1009",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "precede",
+   "precead",
+   "preceed",
+   "presede"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'precede'."
+ },
+ {
+  "id": "ENG-SP-1010",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "surpise",
+   "surprize",
+   "surprise",
+   "suprise"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'surprise'."
+ },
+ {
+  "id": "ENG-SP-1011",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "disapear",
+   "disappear",
+   "dissapear",
+   "disapper"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'disappear'."
+ },
+ {
+  "id": "ENG-SP-1012",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "responsability",
+   "resposibility",
+   "responsibility",
+   "responsibilty"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'responsibility'."
+ },
+ {
+  "id": "ENG-SP-1013",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "laboratory",
+   "labortory",
+   "labratory",
+   "laboritory"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'laboratory'."
+ },
+ {
+  "id": "ENG-SP-1014",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "interrput",
+   "intrerupt",
+   "interupt",
+   "interrupt"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'interrupt'."
+ },
+ {
+  "id": "ENG-SP-1015",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "unanymous",
+   "unanimus",
+   "unanamous",
+   "unanimous"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'unanimous'."
+ },
+ {
+  "id": "ENG-SP-1016",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Select the correct spelling:",
+  "options": [
+   "weerd",
+   "wried",
+   "wierd",
+   "weird"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'weird'."
+ },
+ {
+  "id": "ENG-SP-1017",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "enthusiasm",
+   "enthusism",
+   "enthusiam",
+   "enthusiasim"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'enthusiasm'."
+ },
+ {
+  "id": "ENG-SP-1018",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "supersead",
+   "supercede",
+   "supersede",
+   "superseed"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'supersede'."
+ },
+ {
+  "id": "ENG-SP-1019",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "paragragh",
+   "paragrap",
+   "paragraph",
+   "paragraf"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'paragraph'."
+ },
+ {
+  "id": "ENG-SP-1020",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "critisism",
+   "criticism",
+   "critcism",
+   "criticizm"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'criticism'."
+ },
+ {
+  "id": "ENG-SP-1021",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "fascinate",
+   "fasinate",
+   "fascenate",
+   "facinate"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'fascinate'."
+ },
+ {
+  "id": "ENG-SP-1022",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "wether",
+   "wheather",
+   "weahter",
+   "weather"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'weather'."
+ },
+ {
+  "id": "ENG-SP-1023",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "deceve",
+   "deceive",
+   "decieve",
+   "deseive"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'deceive'."
+ },
+ {
+  "id": "ENG-SP-1024",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "competition",
+   "compitition",
+   "competetion",
+   "compatition"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'competition'."
+ },
+ {
+  "id": "ENG-SP-1025",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "ambiguety",
+   "ambiguity",
+   "ambigiuty",
+   "ambigity"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'ambiguity'."
+ },
+ {
+  "id": "ENG-SP-1026",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "appriciate",
+   "appreciete",
+   "apreciate",
+   "appreciate"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'appreciate'."
+ },
+ {
+  "id": "ENG-SP-1027",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "famillar",
+   "familar",
+   "familiar",
+   "familier"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'familiar'."
+ },
+ {
+  "id": "ENG-SP-1028",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "advertisement",
+   "adverticement",
+   "advertizement",
+   "advertisment"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'advertisement'."
+ },
+ {
+  "id": "ENG-SP-1029",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "hierachy",
+   "heirarchy",
+   "hierarchy",
+   "hirarchy"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'hierarchy'."
+ },
+ {
+  "id": "ENG-SP-1030",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "widht",
+   "width",
+   "widthe",
+   "withd"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'width'."
+ },
+ {
+  "id": "ENG-SP-1031",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "concience",
+   "consience",
+   "conscience",
+   "conscence"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'conscience'."
+ },
+ {
+  "id": "ENG-SP-1032",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "quarantine",
+   "quarentine",
+   "quarantene",
+   "quarantaine"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'quarantine'."
+ },
+ {
+  "id": "ENG-SP-1033",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "firey",
+   "feiry",
+   "fiery",
+   "fiary"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'fiery'."
+ },
+ {
+  "id": "ENG-SP-1034",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "cemetery",
+   "cemetry",
+   "cematery",
+   "cemetary"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'cemetery'."
+ },
+ {
+  "id": "ENG-SP-1035",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "obstacle",
+   "obsticle",
+   "obstical",
+   "obstacel"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'obstacle'."
+ },
+ {
+  "id": "ENG-SP-1036",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "unfortunately",
+   "unfortunatley",
+   "unfortunetely",
+   "unfortunatly"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'unfortunately'."
+ },
+ {
+  "id": "ENG-SP-1037",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "governmant",
+   "government",
+   "govenment",
+   "goverment"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'government'."
+ },
+ {
+  "id": "ENG-SP-1038",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "gramar",
+   "grammmar",
+   "grammer",
+   "grammar"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'grammar'."
+ },
+ {
+  "id": "ENG-SP-1039",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "parrallel",
+   "paralell",
+   "parallel",
+   "parallell"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'parallel'."
+ },
+ {
+  "id": "ENG-SP-1040",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "difference",
+   "differance",
+   "diference",
+   "diffrence"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'difference'."
+ },
+ {
+  "id": "ENG-SP-1041",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "refrence",
+   "referrence",
+   "reference",
+   "referance"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'reference'."
+ },
+ {
+  "id": "ENG-SP-1042",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "receive",
+   "receve",
+   "receeve",
+   "recieve"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'receive'."
+ },
+ {
+  "id": "ENG-SP-1043",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "jealus",
+   "jelous",
+   "jeolous",
+   "jealous"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'jealous'."
+ },
+ {
+  "id": "ENG-SP-1044",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "catastrophy",
+   "catasterphe",
+   "catastrophe",
+   "catastrofe"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'catastrophe'."
+ },
+ {
+  "id": "ENG-SP-1045",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "peculiar",
+   "peculier",
+   "pecular",
+   "peculliar"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'peculiar'."
+ },
+ {
+  "id": "ENG-SP-1046",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "imediately",
+   "immediately",
+   "immediatley",
+   "immediatly"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'immediately'."
+ },
+ {
+  "id": "ENG-SP-1047",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "happines",
+   "hapiness",
+   "happiness",
+   "happyness"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'happiness'."
+ },
+ {
+  "id": "ENG-SP-1048",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "acknowlegde",
+   "acknowledge",
+   "acknowlege",
+   "aknowledge"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'acknowledge'."
+ },
+ {
+  "id": "ENG-SP-1049",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "sufficeint",
+   "sufficent",
+   "suficient",
+   "sufficient"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'sufficient'."
+ },
+ {
+  "id": "ENG-SP-1050",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "yacht",
+   "yot",
+   "yaught",
+   "yatch"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'yacht'."
+ },
+ {
+  "id": "ENG-SP-1051",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "neccesary",
+   "neccessary",
+   "necessary",
+   "necesary"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'necessary'."
+ },
+ {
+  "id": "ENG-SP-1052",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "argument",
+   "arguemant",
+   "arguement",
+   "argumant"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'argument'."
+ },
+ {
+  "id": "ENG-SP-1053",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "particuler",
+   "particular",
+   "particlar",
+   "perticular"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'particular'."
+ },
+ {
+  "id": "ENG-SP-1054",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "environmant",
+   "enviroment",
+   "envirnoment",
+   "environment"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'environment'."
+ },
+ {
+  "id": "ENG-SP-1055",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "natuarlly",
+   "natrually",
+   "naturaly",
+   "naturally"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'naturally'."
+ },
+ {
+  "id": "ENG-SP-1056",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Select the correct spelling:",
+  "options": [
+   "until",
+   "untl",
+   "untel",
+   "untill"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'until'."
+ },
+ {
+  "id": "ENG-SP-1057",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "tendecy",
+   "tendensy",
+   "tendancy",
+   "tendency"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'tendency'."
+ },
+ {
+  "id": "ENG-SP-1058",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "calandar",
+   "calender",
+   "calendor",
+   "calendar"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'calendar'."
+ },
+ {
+  "id": "ENG-SP-1059",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "marraige",
+   "mariage",
+   "marrage",
+   "marriage"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'marriage'."
+ },
+ {
+  "id": "ENG-SP-1060",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "convienent",
+   "convinient",
+   "convenient",
+   "conveniant"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'convenient'."
+ },
+ {
+  "id": "ENG-SP-1061",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "aggressive",
+   "agressive",
+   "aggresive",
+   "agrresive"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'aggressive'."
+ },
+ {
+  "id": "ENG-SP-1062",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "consencus",
+   "consensus",
+   "consensous",
+   "concensus"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'consensus'."
+ },
+ {
+  "id": "ENG-SP-1063",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "tecnique",
+   "technique",
+   "technicue",
+   "techniqe"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'technique'."
+ },
+ {
+  "id": "ENG-SP-1064",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "beginnning",
+   "begining",
+   "beginning",
+   "beggining"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'beginning'."
+ },
+ {
+  "id": "ENG-SP-1065",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "twelfht",
+   "twelfth",
+   "twelth",
+   "twelvth"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'twelfth'."
+ },
+ {
+  "id": "ENG-SP-1066",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "equiptment",
+   "equipment",
+   "ecquipment",
+   "equipement"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'equipment'."
+ },
+ {
+  "id": "ENG-SP-1067",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "basicaly",
+   "basically",
+   "basicallly",
+   "basicly"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'basically'."
+ },
+ {
+  "id": "ENG-SP-1068",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "expirience",
+   "experence",
+   "experience",
+   "experiance"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'experience'."
+ },
+ {
+  "id": "ENG-SP-1069",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "libary",
+   "library",
+   "liberary",
+   "librery"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'library'."
+ },
+ {
+  "id": "ENG-SP-1070",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "consious",
+   "conscious",
+   "concious",
+   "conscius"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'conscious'."
+ },
+ {
+  "id": "ENG-SP-1071",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "changeible",
+   "changable",
+   "chageable",
+   "changeable"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'changeable'."
+ },
+ {
+  "id": "ENG-SP-1072",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "profession",
+   "profesion",
+   "proffession",
+   "proffesion"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'profession'."
+ },
+ {
+  "id": "ENG-SP-1073",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "successfull",
+   "successful",
+   "succesful",
+   "sucessful"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'successful'."
+ },
+ {
+  "id": "ENG-SP-1074",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "thorogh",
+   "thorough",
+   "thoroughe",
+   "thourough"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'thorough'."
+ },
+ {
+  "id": "ENG-SP-1075",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "mischievious",
+   "mischevous",
+   "mischeivous",
+   "mischievous"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'mischievous'."
+ },
+ {
+  "id": "ENG-SP-1076",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Select the correct spelling:",
+  "options": [
+   "hygeine",
+   "hygene",
+   "hygiene",
+   "higiene"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'hygiene'."
+ },
+ {
+  "id": "ENG-SP-1077",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "politican",
+   "poltician",
+   "politician",
+   "politition"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'politician'."
+ },
+ {
+  "id": "ENG-SP-1078",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "dilema",
+   "dilemma",
+   "dillemma",
+   "dilemna"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'dilemma'."
+ },
+ {
+  "id": "ENG-SP-1079",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "Februrary",
+   "February",
+   "Feburary",
+   "Febuary"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'February'."
+ },
+ {
+  "id": "ENG-SP-1080",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "mysteriuos",
+   "mysterius",
+   "mysterious",
+   "misterious"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'mysterious'."
+ },
+ {
+  "id": "ENG-SP-1081",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "previlege",
+   "privilege",
+   "privelege",
+   "priviledge"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'privilege'."
+ },
+ {
+  "id": "ENG-SP-1082",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "atmousphere",
+   "atmospere",
+   "atmosfere",
+   "atmosphere"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'atmosphere'."
+ },
+ {
+  "id": "ENG-SP-1083",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "definiton",
+   "defination",
+   "definition",
+   "defenition"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'definition'."
+ },
+ {
+  "id": "ENG-SP-1084",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "ocurrence",
+   "occurence",
+   "occurrence",
+   "occurance"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'occurrence'."
+ },
+ {
+  "id": "ENG-SP-1085",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "importent",
+   "improtant",
+   "importamt",
+   "important"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'important'."
+ },
+ {
+  "id": "ENG-SP-1086",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "guidance",
+   "gidance",
+   "guidence",
+   "guideance"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'guidance'."
+ },
+ {
+  "id": "ENG-SP-1087",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "statistics",
+   "stastistics",
+   "statisitics",
+   "statistiks"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'statistics'."
+ },
+ {
+  "id": "ENG-SP-1088",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "shepard",
+   "sheppard",
+   "sheperd",
+   "shepherd"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'shepherd'."
+ },
+ {
+  "id": "ENG-SP-1089",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "definitely",
+   "definately",
+   "defanitely",
+   "definitly"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'definitely'."
+ },
+ {
+  "id": "ENG-SP-1090",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "rehearsel",
+   "rehearsal",
+   "reharsal",
+   "rehersal"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'rehearsal'."
+ },
+ {
+  "id": "ENG-SP-1091",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "maintenance",
+   "maintenence",
+   "maintainance",
+   "maintanence"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'maintenance'."
+ },
+ {
+  "id": "ENG-SP-1092",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Select the correct spelling:",
+  "options": [
+   "adresss",
+   "adress",
+   "addres",
+   "address"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'address'."
+ },
+ {
+  "id": "ENG-SP-1093",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "sekretary",
+   "secretery",
+   "secratary",
+   "secretary"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'secretary'."
+ },
+ {
+  "id": "ENG-SP-1094",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "obedeint",
+   "obidient",
+   "obediant",
+   "obedient"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'obedient'."
+ },
+ {
+  "id": "ENG-SP-1095",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "effecient",
+   "efficient",
+   "eficient",
+   "efficeint"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'efficient'."
+ },
+ {
+  "id": "ENG-SP-1096",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "freqeuntly",
+   "frequentley",
+   "frequently",
+   "frequenly"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'frequently'."
+ },
+ {
+  "id": "ENG-SP-1097",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "schedule",
+   "scedule",
+   "shedule",
+   "schedual"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'schedule'."
+ },
+ {
+  "id": "ENG-SP-1098",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "Wensday",
+   "Wednesday",
+   "Wedensday",
+   "Wednsday"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'Wednesday'."
+ },
+ {
+  "id": "ENG-SP-1099",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "disappoint",
+   "dissapoint",
+   "disapoint",
+   "dissappoint"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'disappoint'."
+ },
+ {
+  "id": "ENG-SP-1100",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "assistance",
+   "assistanse",
+   "assistence",
+   "asistance"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'assistance'."
+ },
+ {
+  "id": "ENG-SP-1101",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "desicion",
+   "decisoin",
+   "decision",
+   "descision"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'decision'."
+ },
+ {
+  "id": "ENG-SP-1102",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "dicipline",
+   "disciplin",
+   "discipline",
+   "disipline"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'discipline'."
+ },
+ {
+  "id": "ENG-SP-1103",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "dictionery",
+   "dictionnary",
+   "dictionary",
+   "dicionary"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'dictionary'."
+ },
+ {
+  "id": "ENG-SP-1104",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "curiosty",
+   "curiosity",
+   "curosity",
+   "curiousity"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'curiosity'."
+ },
+ {
+  "id": "ENG-SP-1105",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "noticable",
+   "noticeable",
+   "noticeble",
+   "noticible"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'noticeable'."
+ },
+ {
+  "id": "ENG-SP-1106",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "usualy",
+   "usuallly",
+   "usally",
+   "usually"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'usually'."
+ },
+ {
+  "id": "ENG-SP-1107",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "similer",
+   "simmilar",
+   "similar",
+   "similiar"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'similar'."
+ },
+ {
+  "id": "ENG-SP-1108",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "ocassion",
+   "occasion",
+   "occassion",
+   "ocasion"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'occasion'."
+ },
+ {
+  "id": "ENG-SP-1109",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "boundary",
+   "boundery",
+   "boundry",
+   "bounderry"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'boundary'."
+ },
+ {
+  "id": "ENG-SP-1110",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "embarassment",
+   "embarrassment",
+   "embarrasment",
+   "embarrasement"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'embarrassment'."
+ },
+ {
+  "id": "ENG-SP-1111",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "commitment",
+   "comitment",
+   "committment",
+   "commitmant"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'commitment'."
+ },
+ {
+  "id": "ENG-SP-1112",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "especialley",
+   "especialy",
+   "expecially",
+   "especially"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'especially'."
+ },
+ {
+  "id": "ENG-SP-1113",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "probaly",
+   "propably",
+   "probly",
+   "probably"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'probably'."
+ },
+ {
+  "id": "ENG-SP-1114",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "ninty",
+   "nineity",
+   "ninetey",
+   "ninety"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'ninety'."
+ },
+ {
+  "id": "ENG-SP-1115",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "suddenley",
+   "sudenly",
+   "suddely",
+   "suddenly"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'suddenly'."
+ },
+ {
+  "id": "ENG-SP-1116",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Select the correct spelling:",
+  "options": [
+   "rythm",
+   "rhythm",
+   "rhythym",
+   "rhythem"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'rhythm'."
+ },
+ {
+  "id": "ENG-SP-1117",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "belive",
+   "beleive",
+   "beleve",
+   "believe"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'believe'."
+ },
+ {
+  "id": "ENG-SP-1118",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "sergeant",
+   "sergent",
+   "seargent",
+   "sargeant"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'sergeant'."
+ },
+ {
+  "id": "ENG-SP-1119",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "authentik",
+   "authentick",
+   "athentic",
+   "authentic"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'authentic'."
+ },
+ {
+  "id": "ENG-SP-1120",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "colleague",
+   "colleage",
+   "collague",
+   "collegue"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'colleague'."
+ },
+ {
+  "id": "ENG-SP-1121",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "sincerly",
+   "sincerelly",
+   "sincerely",
+   "sinceraly"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'sincerely'."
+ },
+ {
+  "id": "ENG-SP-1122",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "pronunciation",
+   "pronounciation",
+   "pronuncation",
+   "pronunciaton"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'pronunciation'."
+ },
+ {
+  "id": "ENG-SP-1123",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "despirate",
+   "desperete",
+   "desperate",
+   "desparate"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'desperate'."
+ },
+ {
+  "id": "ENG-SP-1124",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Select the correct spelling:",
+  "options": [
+   "vacuam",
+   "vaccum",
+   "vacuum",
+   "vacume"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'vacuum'."
+ },
+ {
+  "id": "ENG-SP-1125",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "discribe",
+   "describ",
+   "descibe",
+   "describe"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'describe'."
+ },
+ {
+  "id": "ENG-SP-1126",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "realley",
+   "really",
+   "reely",
+   "realy"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'really'."
+ },
+ {
+  "id": "ENG-SP-1127",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "ingorance",
+   "ignorrance",
+   "ignorence",
+   "ignorance"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'ignorance'."
+ },
+ {
+  "id": "ENG-SP-1128",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "knowladge",
+   "knoledge",
+   "knowlege",
+   "knowledge"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'knowledge'."
+ },
+ {
+  "id": "ENG-SP-1129",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "accessible",
+   "acessible",
+   "accesible",
+   "accessable"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'accessible'."
+ },
+ {
+  "id": "ENG-SP-1130",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "subtel",
+   "suttle",
+   "subtle",
+   "subtil"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'subtle'."
+ },
+ {
+  "id": "ENG-SP-1131",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "orignal",
+   "origional",
+   "original",
+   "oraginal"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'original'."
+ },
+ {
+  "id": "ENG-SP-1132",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "independent",
+   "indipendent",
+   "independint",
+   "independant"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'independent'."
+ },
+ {
+  "id": "ENG-SP-1133",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "quesionnaire",
+   "questionnaire",
+   "questionaire",
+   "questionnair"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'questionnaire'."
+ },
+ {
+  "id": "ENG-SP-1134",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "restarant",
+   "restaraunt",
+   "resturant",
+   "restaurant"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'restaurant'."
+ },
+ {
+  "id": "ENG-SP-1135",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "leisure",
+   "leisur",
+   "leasure",
+   "liesure"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'leisure'."
+ },
+ {
+  "id": "ENG-SP-1136",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Select the correct spelling:",
+  "options": [
+   "fourty",
+   "forthy",
+   "forty",
+   "fortey"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'forty'."
+ },
+ {
+  "id": "ENG-SP-1137",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "incredible",
+   "incredibel",
+   "increadible",
+   "incredable"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'incredible'."
+ },
+ {
+  "id": "ENG-SP-1138",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "proceed",
+   "procede",
+   "proceede",
+   "procead"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'proceed'."
+ },
+ {
+  "id": "ENG-SP-1139",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "intelligance",
+   "intellegence",
+   "inteligence",
+   "intelligence"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'intelligence'."
+ },
+ {
+  "id": "ENG-SP-1140",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Select the correct spelling:",
+  "options": [
+   "develope",
+   "develop",
+   "devolop",
+   "devellop"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'develop'."
+ },
+ {
+  "id": "ENG-SP-1141",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "strengh",
+   "strenght",
+   "strenth",
+   "strength"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'strength'."
+ },
+ {
+  "id": "ENG-SP-1142",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "aquire",
+   "acquirre",
+   "acquier",
+   "acquire"
+  ],
+  "answer": "D",
+  "solution": "The correct spelling is 'acquire'."
+ },
+ {
+  "id": "ENG-SP-1143",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "achive",
+   "acheave",
+   "achieve",
+   "acheive"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'achieve'."
+ },
+ {
+  "id": "ENG-SP-1144",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "playwright",
+   "playright",
+   "plawright",
+   "playwrite"
+  ],
+  "answer": "A",
+  "solution": "The correct spelling is 'playwright'."
+ },
+ {
+  "id": "ENG-SP-1145",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "gaurantee",
+   "guarantee",
+   "garantee",
+   "guarentee"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'guarantee'."
+ },
+ {
+  "id": "ENG-SP-1146",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "nuissance",
+   "nuisance",
+   "nusiance",
+   "nuisence"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'nuisance'."
+ },
+ {
+  "id": "ENG-SP-1147",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Identify the correctly spelled word.",
+  "options": [
+   "perserverance",
+   "perseverance",
+   "perseverence",
+   "persaverance"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'perseverance'."
+ },
+ {
+  "id": "ENG-SP-1148",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Select the correct spelling:",
+  "options": [
+   "bureacracy",
+   "burocracy",
+   "bureaucracy",
+   "beaurocracy"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'bureaucracy'."
+ },
+ {
+  "id": "ENG-SP-1149",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "easy",
+  "question": "Choose the correct spelling:",
+  "options": [
+   "colum",
+   "column",
+   "collumn",
+   "columm"
+  ],
+  "answer": "B",
+  "solution": "The correct spelling is 'column'."
+ },
+ {
+  "id": "ENG-SP-1150",
+  "topic": "Spelling",
+  "subtopic": "Spelling",
+  "difficulty": "medium",
+  "question": "Which of the following words is spelled correctly?",
+  "options": [
+   "millenniem",
+   "millenium",
+   "millennium",
+   "milennium"
+  ],
+  "answer": "C",
+  "solution": "The correct spelling is 'millennium'."
+ }
+]

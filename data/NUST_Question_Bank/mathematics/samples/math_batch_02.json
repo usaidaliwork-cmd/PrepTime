@@ -1,0 +1,322 @@
+[
+ {
+  "id": "MATH-IC-0201",
+  "topic": "Integral Calculus",
+  "subtopic": "Indefinite integrals",
+  "difficulty": "easy",
+  "question": "What is the standard integral $\\displaystyle\\int\\frac{1}{x^2+9}\\,dx$?",
+  "options": [
+   "$\\dfrac19\\arctan\\!\\left(\\dfrac x3\\right)+C$",
+   "$\\ln|x^2+9|+C$",
+   "$\\dfrac13\\arctan\\!\\left(\\dfrac x3\\right)+C$",
+   "$\\dfrac16\\arctan\\!\\left(\\dfrac x3\\right)+C$"
+  ],
+  "answer": "C",
+  "solution": "$\\int\\frac{dx}{x^2+a^2}=\\frac1a\\arctan\\frac xa+C$ with $a=3$.",
+  "style": "Formula / identity"
+ },
+ {
+  "id": "MATH-AG-0202",
+  "topic": "Analytic Geometry",
+  "subtopic": "Circles",
+  "difficulty": "medium",
+  "question": "The midpoint of a line segment $XY$ is $M(1,4)$ and one endpoint is $X(-2,0)$. If $XY$ is a diameter of a circle, what is the equation of the circle?",
+  "options": [
+   "$(x-4)^2+(y-8)^2=25$",
+   "$(x-1)^2+(y-4)^2=5$",
+   "$(x-1)^2+(y-4)^2=25$",
+   "$(x+1)^2+(y+4)^2=25$"
+  ],
+  "answer": "C",
+  "solution": "The centre is the midpoint $M(1,4)$. Radius $=MX=\\sqrt{3^2+4^2}=5$. So $(x-1)^2+(y-4)^2=25$.",
+  "style": "Numerical calculation"
+ },
+ {
+  "id": "MATH-DC-0203",
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiation rules",
+  "difficulty": "medium",
+  "question": "Find $\\dfrac{dy}{dx}$ for the equation $x^2y+y^3=10$ at the point $(1,2)$.",
+  "options": [
+   "$-\\dfrac27$",
+   "$\\dfrac4{13}$",
+   "$\\dfrac27$",
+   "$-\\dfrac4{13}$"
+  ],
+  "answer": "D",
+  "solution": "Differentiate: $2xy+x^2y'+3y^2y'=0\\Rightarrow y'=-\\frac{2xy}{x^2+3y^2}=-\\frac{4}{1+12}=-\\frac4{13}$.",
+  "style": "Numerical calculation"
+ },
+ {
+  "id": "MATH-AG-0204",
+  "topic": "Analytic Geometry",
+  "subtopic": "Circles",
+  "difficulty": "easy",
+  "question": "In a large circular reservoir, a submerged sensor cable forms a horizontal chord. A vertical support beam is lowered from the reservoir's centre to the cable's midpoint. What is the angular relationship between the beam and the cable?",
+  "options": [
+   "The support beam is parallel to the cable.",
+   "The support beam is perpendicular to the cable.",
+   "The support beam is at a $45^\\circ$ angle to the cable.",
+   "The support beam forms an acute angle with the cable."
+  ],
+  "answer": "B",
+  "solution": "The line from a circle's centre to the midpoint of a chord is perpendicular to the chord.",
+  "style": "Applied / word problem"
+ },
+ {
+  "id": "MATH-OA-0205",
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "easy",
+  "question": "A farmer cultivates $x$ acres of corn and $y$ acres of wheat and has 120 acres of land in total. Which inequality correctly represents this land constraint?",
+  "options": [
+   "$x+y>120$",
+   "$x+y\\le120$",
+   "$x+y\\ge120$",
+   "$x+y=60$"
+  ],
+  "answer": "B",
+  "solution": "The total area used cannot exceed the available land: $x+y\\le120$.",
+  "style": "Applied / word problem"
+ },
+ {
+  "id": "MATH-PR-0206",
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Probability theorems",
+  "difficulty": "easy",
+  "question": "A fair six-sided die is rolled. What is the probability of rolling a number less than 3 or a number greater than 4?",
+  "options": [
+   "$\\dfrac16$",
+   "$\\dfrac13$",
+   "$\\dfrac12$",
+   "$\\dfrac23$"
+  ],
+  "answer": "D",
+  "solution": "Favourable outcomes: $\\{1,2,5,6\\}$, so $P=\\frac46=\\frac23$.",
+  "style": "Numerical calculation"
+ },
+ {
+  "id": "MATH-OA-0207",
+  "topic": "Other (Algebra)",
+  "subtopic": "Partial fractions",
+  "difficulty": "easy",
+  "question": "For a rational function to be directly applicable for partial fraction decomposition, what must be true about the degrees of its numerator and denominator?",
+  "options": [
+   "The degree of the numerator must be greater than or equal to the degree of the denominator minus one.",
+   "The degrees of both must be even.",
+   "The degree of the numerator must be strictly less than the degree of the denominator.",
+   "The degree of the numerator must equal the degree of the denominator."
+  ],
+  "answer": "C",
+  "solution": "Partial fractions apply to proper fractions (numerator degree < denominator degree). Otherwise divide first.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-TR-0208",
+  "topic": "Trigonometry",
+  "subtopic": "Inverse functions",
+  "difficulty": "medium",
+  "question": "A student calculates $\\cot^{-1}(-1)=-\\pi/4$. What fundamental concept regarding inverse trigonometric functions has the student misunderstood?",
+  "options": [
+   "The identity $\\cot^{-1}x=\\pi/2-\\tan^{-1}x$ implies a negative value for $x=-1$.",
+   "The domain of $\\cot^{-1}x$ is restricted to positive values and zero.",
+   "The range of $\\cot^{-1}x$ is defined as $(0,\\pi)$.",
+   "Since cotangent is periodic, $\\cot^{-1}(-x)=-\\cot^{-1}(x)+k\\pi$ for some integer $k$."
+  ],
+  "answer": "C",
+  "solution": "The principal range of $\\cot^{-1}x$ is $(0,\\pi)$, so $\\cot^{-1}(-1)=\\frac{3\\pi}{4}$, not $-\\frac\\pi4$.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-PR-0209",
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Probability theorems",
+  "difficulty": "easy",
+  "question": "In a university, 50% of students are enrolled in Chemistry, 30% in Biology, and 10% in both. If a student is chosen at random, what is the probability that the student is enrolled in Chemistry or Biology (or both)?",
+  "options": [
+   "0.90",
+   "0.70",
+   "0.80",
+   "0.60"
+  ],
+  "answer": "B",
+  "solution": "$P(C\\cup B)=0.5+0.3-0.1=0.70$.",
+  "style": "Applied / word problem"
+ },
+ {
+  "id": "MATH-FG-0210",
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain & range",
+  "difficulty": "easy",
+  "question": "Given the function $f(x)=2x^2-5x+7$, what is the value of $f(-3)$?",
+  "options": [
+   "26",
+   "$-40$",
+   "40",
+   "10"
+  ],
+  "answer": "C",
+  "solution": "$f(-3)=2(9)+15+7=18+15+7=40$.",
+  "style": "Numerical calculation"
+ },
+ {
+  "id": "MATH-SS-0211",
+  "topic": "Sequences & Series",
+  "subtopic": "GP nth term",
+  "difficulty": "easy",
+  "question": "To calculate a common ratio from $r=\\dfrac{a_n}{a_{n-1}}$, what condition must the denominator $a_{n-1}$ satisfy?",
+  "options": [
+   "It must be an irrational number.",
+   "It must be a positive number.",
+   "It must be greater than one.",
+   "It must be a non-zero number."
+  ],
+  "answer": "D",
+  "solution": "Division by zero is undefined, so $a_{n-1}\\ne0$.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-MD-0212",
+  "topic": "Matrices & Determinants",
+  "subtopic": "Determinants",
+  "difficulty": "easy",
+  "question": "For a $3\\times3$ matrix $A$, which expression correctly represents the expansion of its determinant along the first row using minors?",
+  "options": [
+   "$|A|=a_{11}M_{11}+a_{22}M_{22}+a_{33}M_{33}$",
+   "$|A|=a_{11}M_{11}+a_{12}M_{12}-a_{13}M_{13}$",
+   "$|A|=a_{11}M_{11}-a_{12}M_{12}+a_{13}M_{13}$",
+   "$|A|=a_{11}M_{11}-a_{12}M_{21}+a_{13}M_{31}$"
+  ],
+  "answer": "C",
+  "solution": "Signs alternate $+,-,+$ along the first row, and minors keep the matching row/column index: $a_{11}M_{11}-a_{12}M_{12}+a_{13}M_{13}$.",
+  "style": "Formula / identity"
+ },
+ {
+  "id": "MATH-VC-0213",
+  "topic": "Vectors",
+  "subtopic": "Addition",
+  "difficulty": "easy",
+  "question": "Which property of vector addition states that for any three vectors $u$, $v$, $w$, the grouping does not affect the sum, i.e. $(u+v)+w=u+(v+w)$?",
+  "options": [
+   "Associative property",
+   "Distributive property",
+   "Commutative property",
+   "Identity property over addition"
+  ],
+  "answer": "A",
+  "solution": "Regrouping without changing the result is the associative property.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-OL-0214",
+  "topic": "Other (Logic)",
+  "subtopic": "Conditional statements",
+  "difficulty": "easy",
+  "question": "A company policy states: 'If an employee works overtime ($P$), then they will receive bonus pay ($Q$).' Under which circumstance would this policy be proven false?",
+  "options": [
+   "Employee does not work overtime and does not receive bonus pay, as it is not eligible.",
+   "Employee works overtime but does not receive bonus pay.",
+   "Employee works overtime and receives bonus pay.",
+   "Employee does not work overtime but receives bonus pay due to other reasons."
+  ],
+  "answer": "B",
+  "solution": "$P\\to Q$ is false only when $P$ is true and $Q$ is false.",
+  "style": "Applied / word problem"
+ },
+ {
+  "id": "MATH-DC-0215",
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiation rules",
+  "difficulty": "medium",
+  "question": "If $g(x)=\\dfrac{3x+2}{x-1}$, what is the value of $g'(2)$?",
+  "options": [
+   "5",
+   "$-5$",
+   "8",
+   "$-8$"
+  ],
+  "answer": "B",
+  "solution": "$g'(x)=\\frac{3(x-1)-(3x+2)}{(x-1)^2}=\\frac{-5}{(x-1)^2}$, so $g'(2)=-5$.",
+  "style": "Numerical calculation"
+ },
+ {
+  "id": "MATH-MD-0216",
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "question": "What is the identity matrix of order 2, denoted $I_2$?",
+  "options": [
+   "$\\begin{bmatrix}0&1\\\\1&0\\end{bmatrix}$",
+   "$\\begin{bmatrix}1&1\\\\1&1\\end{bmatrix}$",
+   "$\\begin{bmatrix}1&0\\\\0&0\\end{bmatrix}$",
+   "$\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}$"
+  ],
+  "answer": "D",
+  "solution": "The identity matrix has 1s on the main diagonal and 0s elsewhere.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-IC-0217",
+  "topic": "Integral Calculus",
+  "subtopic": "Differential equations",
+  "difficulty": "medium",
+  "question": "To apply separation of variables to $\\dfrac{dy}{dx}=\\dfrac{y^2+1}{e^{-x}}$, what is the correct arrangement of terms?",
+  "options": [
+   "$(y^2+1)\\,dy=e^{-x}\\,dx$",
+   "$\\dfrac{1}{y^2+1}\\,dy=e^{x}\\,dx$",
+   "$e^{x}\\,dy=(y^2+1)\\,dx$",
+   "$\\dfrac{1}{e^{x}}\\,dy=(y^2+1)\\,dx$"
+  ],
+  "answer": "B",
+  "solution": "$\\frac{y^2+1}{e^{-x}}=(y^2+1)e^{x}$, so $\\frac{dy}{y^2+1}=e^{x}\\,dx$.",
+  "style": "Formula / identity"
+ },
+ {
+  "id": "MATH-FG-0218",
+  "topic": "Functions & Graphs",
+  "subtopic": "Types of functions",
+  "difficulty": "easy",
+  "question": "If $P$ is the perimeter of a square and $A$ is its area, which expression correctly gives $P$ as a function of $A$?",
+  "options": [
+   "$P=A/4$",
+   "$P=\\sqrt A$",
+   "$P=4\\sqrt A$",
+   "$P=2\\sqrt A$"
+  ],
+  "answer": "C",
+  "solution": "Side $=\\sqrt A$, so $P=4\\sqrt A$.",
+  "style": "Formula / identity"
+ },
+ {
+  "id": "MATH-TR-0219",
+  "topic": "Trigonometry",
+  "subtopic": "Area of triangle",
+  "difficulty": "medium",
+  "question": "Find the area of a triangle whose sides are 9 cm, 40 cm and 41 cm.",
+  "options": [
+   "$360\\text{ cm}^2$",
+   "$120\\text{ cm}^2$",
+   "$240\\text{ cm}^2$",
+   "$180\\text{ cm}^2$"
+  ],
+  "answer": "D",
+  "solution": "$9^2+40^2=81+1600=1681=41^2$, so it is right-angled. Area $=\\frac12\\cdot9\\cdot40=180$. (Heron's formula gives the same.)",
+  "style": "Numerical calculation"
+ },
+ {
+  "id": "MATH-OL-0220",
+  "topic": "Other (Logic)",
+  "subtopic": "Truth tables",
+  "difficulty": "medium",
+  "question": "For the logical proposition $(P\\lor Q)\\land R$, how many rows in its truth table (with $P$, $Q$, $R$ as simple propositions) give the value 'True'?",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "6"
+  ],
+  "answer": "B",
+  "solution": "$R$ must be true, and $(P,Q)$ must not both be false: 3 of the 4 combinations. So 3 rows.",
+  "style": "Numerical calculation"
+ }
+]

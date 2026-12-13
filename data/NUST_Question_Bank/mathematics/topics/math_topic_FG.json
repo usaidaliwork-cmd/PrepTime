@@ -1,0 +1,3842 @@
+[
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Counting functions",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "How many one-to-one functions can be defined from a set with 2 elements to a set with 3 elements?",
+  "options": [
+   "$4$",
+   "$12$",
+   "$6$",
+   "$\\dfrac{1}{6}$"
+  ],
+  "answer": "C",
+  "solution": "$^{3}P_{2}=6$.",
+  "id": "MATH-FG-1001"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Asymptotes",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the vertical asymptote of $y=\\dfrac{1}{x-5}+4$.",
+  "options": [
+   "$x=-5$",
+   "$x=5$",
+   "$x=4$",
+   "$y=5$"
+  ],
+  "answer": "B",
+  "solution": "The denominator vanishes at $x=5$.",
+  "id": "MATH-FG-1002"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=2^x$ is",
+  "options": [
+   "an odd function",
+   "both even and odd",
+   "an even function",
+   "neither even nor odd"
+  ],
+  "answer": "D",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1003"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\sqrt{x-3}$.",
+  "options": [
+   "$(-\\infty,3]$",
+   "$(3,\\infty)$",
+   "$[3,\\infty)$",
+   "$\\mathbb{R}$"
+  ],
+  "answer": "C",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=[3,\\infty)$.",
+  "id": "MATH-FG-1004"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A taxi charges a fixed fare of Rs. 50 plus Rs. 25 per kilometre. A passenger paid Rs. 275. How many kilometres did he travel?",
+  "options": [
+   "$9$",
+   "$\\dfrac{1}{9}$",
+   "$12$",
+   "$27$"
+  ],
+  "answer": "A",
+  "solution": "$50+25x=275$ gives $x=9$.",
+  "id": "MATH-FG-1005"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Vertex and intercepts",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the $y$-intercept of the graph of $y=-x^{2}+6x-4$.",
+  "options": [
+   "$-4$",
+   "$-7$",
+   "$-1$",
+   "$-6$"
+  ],
+  "answer": "A",
+  "solution": "Set $x=0$: $y=-4$.",
+  "id": "MATH-FG-1006"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\sqrt{x^2-36}$.",
+  "options": [
+   "$[-6,6]$",
+   "$(-\\infty,-6]\\cup[6,\\infty)$",
+   "$(-\\infty,-6)\\cup(6,\\infty)$",
+   "$\\mathbb{R}$"
+  ],
+  "answer": "B",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=(-\\infty,-6]\\cup[6,\\infty)$.",
+  "id": "MATH-FG-1007"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=\\cos 2x+1$ is",
+  "options": [
+   "neither even nor odd",
+   "an even function",
+   "an odd function",
+   "both even and odd"
+  ],
+  "answer": "B",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1008"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Functions concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The vertical line test is used to check whether a graph represents a",
+  "options": [
+   "onto function",
+   "bijection",
+   "function",
+   "one-to-one function"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is function.",
+  "id": "MATH-FG-1009"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Composition of functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $f(x)=3x-2$ and $g(x)=2x-3$, find $f(g(-1))$.",
+  "options": [
+   "$-15$",
+   "$-\\dfrac{17}{2}$",
+   "$-17$",
+   "$-\\dfrac{1}{17}$"
+  ],
+  "answer": "C",
+  "solution": "$g(-1)=-5$, so $f(g(-1))=f(-5)=-17$.",
+  "id": "MATH-FG-1010"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A shirt priced at Rs. 2500 is discounted by 25% and then a 5% sales tax is added to the discounted price. What is the final price?",
+  "options": [
+   "$\\dfrac{4}{7875}$",
+   "$\\dfrac{7863}{4}$",
+   "$\\dfrac{7879}{4}$",
+   "$\\dfrac{7875}{4}$"
+  ],
+  "answer": "D",
+  "solution": "Final price $=2500\\times\\dfrac{3}{4}\\times\\dfrac{21}{20}=\\dfrac{7875}{4}$.",
+  "id": "MATH-FG-1011"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Transformations of graphs",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The graph of $y=(x-4)^2+3$ is obtained from $y=x^2$ by shifting it",
+  "options": [
+   "4 units to the left and 3 units up",
+   "3 units to the right and 4 units up",
+   "4 units to the right and 3 units down",
+   "4 units to the right and 3 units up"
+  ],
+  "answer": "D",
+  "solution": "$y=f(x-h)+k$ shifts the graph $h$ units right (if $h>0$) and $k$ units up (if $k>0$).",
+  "id": "MATH-FG-1012"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\dfrac{1}{x-5}$.",
+  "options": [
+   "$(5,\\infty)$",
+   "$\\mathbb{R}\\setminus\\{-5\\}$",
+   "$[5,\\infty)$",
+   "$\\mathbb{R}\\setminus\\{5\\}$"
+  ],
+  "answer": "D",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=\\mathbb{R}\\setminus\\{5\\}$.",
+  "id": "MATH-FG-1013"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Counting functions",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "How many one-to-one functions can be defined from a set with 4 elements to a set with 4 elements?",
+  "options": [
+   "$12$",
+   "$22$",
+   "$24$",
+   "$26$"
+  ],
+  "answer": "C",
+  "solution": "$^{4}P_{4}=24$.",
+  "id": "MATH-FG-1014"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Range of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the range of $f(x)=\\dfrac{1}{x}+2$.",
+  "options": [
+   "$\\mathbb{R}\\setminus\\{2\\}$",
+   "$[2,\\infty)$",
+   "$\\mathbb{R}\\setminus\\{0\\}$",
+   "$(2,\\infty)$"
+  ],
+  "answer": "A",
+  "solution": "Determine the set of values attained by $f$: range $=\\mathbb{R}\\setminus\\{2\\}$.",
+  "id": "MATH-FG-1015"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Inverse functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $f(x)=-3x+5$, find $f^{-1}(-10)$.",
+  "options": [
+   "$6$",
+   "$8$",
+   "$3$",
+   "$5$"
+  ],
+  "answer": "D",
+  "solution": "Solve $-3x+5=-10$: $x=5$.",
+  "id": "MATH-FG-1016"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Functions concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=x$ is called the",
+  "options": [
+   "modulus function",
+   "reciprocal function",
+   "identity function",
+   "constant function"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is identity function.",
+  "id": "MATH-FG-1017"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Piecewise and absolute value functions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Let $f(x)=\\begin{cases}x^2,&x<0\\\\ 2x+3,&x\\ge0\\end{cases}$. Find $f(-3)$.",
+  "options": [
+   "$8$",
+   "$6$",
+   "$9$",
+   "$12$"
+  ],
+  "answer": "C",
+  "solution": "Since $x=-3$ < $0$, use $x^2$: $f(-3)=9$.",
+  "id": "MATH-FG-1018"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The Fahrenheit temperature is given by $F=\\dfrac95C+32$. Find $C$ when $F=104$.",
+  "options": [
+   "$40$",
+   "$43$",
+   "$41$",
+   "$38$"
+  ],
+  "answer": "A",
+  "solution": "$C=\\dfrac59(F-32)=40$.",
+  "id": "MATH-FG-1019"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=\\tan x$ is",
+  "options": [
+   "both even and odd",
+   "an even function",
+   "neither even nor odd",
+   "an odd function"
+  ],
+  "answer": "D",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1020"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=\\cos x$ is",
+  "options": [
+   "an even function",
+   "neither even nor odd",
+   "an odd function",
+   "both even and odd"
+  ],
+  "answer": "A",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1021"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\dfrac{1}{x^2-49}$.",
+  "options": [
+   "$(-7,7)$",
+   "$\\mathbb{R}\\setminus\\{7\\}$",
+   "$\\mathbb{R}\\setminus\\{49\\}$",
+   "$\\mathbb{R}\\setminus\\{-7,7\\}$"
+  ],
+  "answer": "D",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=\\mathbb{R}\\setminus\\{-7,7\\}$.",
+  "id": "MATH-FG-1022"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A shirt priced at Rs. 5000 is discounted by 10% and then a 5% sales tax is added to the discounted price. What is the final price?",
+  "options": [
+   "$14175$",
+   "$4728$",
+   "$4726$",
+   "$4725$"
+  ],
+  "answer": "D",
+  "solution": "Final price $=5000\\times\\dfrac{9}{10}\\times\\dfrac{21}{20}=4725$.",
+  "id": "MATH-FG-1023"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=x^2$ is",
+  "options": [
+   "neither even nor odd",
+   "an odd function",
+   "an even function",
+   "both even and odd"
+  ],
+  "answer": "C",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1024"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Absolute value equations and inequalities",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Solve $|x-3|>5$.",
+  "options": [
+   "$x<-2\\text{ or }x>8$",
+   "$-2<x<8$",
+   "$x<-8\\text{ or }x>2$",
+   "$x>8$"
+  ],
+  "answer": "A",
+  "solution": "Either $x-3>5$ or $x-3<-5$.",
+  "id": "MATH-FG-1025"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Inverse functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the inverse of the function $f(x)=3x+8$.",
+  "options": [
+   "$f^{-1}(x)=\\dfrac{x-8}{-3}$",
+   "$f^{-1}(x)=\\dfrac{x+8}{3}$",
+   "$f^{-1}(x)=3x-8$",
+   "$f^{-1}(x)=\\dfrac{x-8}{3}$"
+  ],
+  "answer": "D",
+  "solution": "Let $y=3x+8$ and solve for $x$: $x=\\dfrac{x-8}{3}$.",
+  "id": "MATH-FG-1026"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Functions concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The range of $f(x)=e^x$ is",
+  "options": [
+   "$(-\\infty,0)$",
+   "$(0,\\infty)$",
+   "$[0,\\infty)$",
+   "$\\mathbb{R}$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $(0,\\infty)$.",
+  "id": "MATH-FG-1027"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Absolute value equations and inequalities",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Solve $|x-8|>8$.",
+  "options": [
+   "$x<0\\text{ or }x>16$",
+   "$x<-16\\text{ or }x>0$",
+   "$x<0$",
+   "$x>16$"
+  ],
+  "answer": "A",
+  "solution": "Either $x-8>8$ or $x-8<-8$.",
+  "id": "MATH-FG-1028"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Asymptotes",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the vertical asymptote of $y=\\dfrac{1}{x-5}+2$.",
+  "options": [
+   "$x=-5$",
+   "$x=2$",
+   "$x=5$",
+   "$y=5$"
+  ],
+  "answer": "C",
+  "solution": "The denominator vanishes at $x=5$.",
+  "id": "MATH-FG-1029"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\sqrt{8-x}$.",
+  "options": [
+   "$(-\\infty,8]$",
+   "$[8,\\infty)$",
+   "$(-\\infty,8)$",
+   "$\\mathbb{R}$"
+  ],
+  "answer": "A",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=(-\\infty,8]$.",
+  "id": "MATH-FG-1030"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Composition of functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $f(x)=x^{2}$ and $g(x)=x+1$, find $(f\\circ g)(1)$.",
+  "options": [
+   "$-4$",
+   "$5$",
+   "$8$",
+   "$4$"
+  ],
+  "answer": "D",
+  "solution": "$g(1)=2$, then $f(2)=4$.",
+  "id": "MATH-FG-1031"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Composition of functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $f(x)=-2x+2$ and $g(x)=-2x-2$, find $(f\\circ g)(x)$.",
+  "options": [
+   "$4x+7$",
+   "$4x+6$",
+   "$4x-6$",
+   "$4x$"
+  ],
+  "answer": "B",
+  "solution": "$f(g(x))=4x+6$.",
+  "id": "MATH-FG-1032"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=x^6-x^2$ is",
+  "options": [
+   "an odd function",
+   "both even and odd",
+   "an even function",
+   "neither even nor odd"
+  ],
+  "answer": "C",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1033"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Transformations of graphs",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The graph of $y=(x+2)^2-1$ is obtained from $y=x^2$ by shifting it",
+  "options": [
+   "2 units to the right and 1 units down",
+   "1 units to the left and 2 units down",
+   "2 units to the left and 1 units down",
+   "2 units to the left and 1 units up"
+  ],
+  "answer": "C",
+  "solution": "$y=f(x-h)+k$ shifts the graph $h$ units right (if $h>0$) and $k$ units up (if $k>0$).",
+  "id": "MATH-FG-1034"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Absolute value equations and inequalities",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Solve $|x-5|<4$.",
+  "options": [
+   "$1<x<9$",
+   "$2<x<10$",
+   "$x<9$",
+   "$x<1\\text{ or }x>9$"
+  ],
+  "answer": "A",
+  "solution": "$-4<x-5<4$ gives $1<x<9$.",
+  "id": "MATH-FG-1035"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Composition of functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $f(x)=x^{2}$ and $g(x)=x+2$, find $(f\\circ g)(3)$.",
+  "options": [
+   "$26$",
+   "$25$",
+   "$\\dfrac{1}{25}$",
+   "$75$"
+  ],
+  "answer": "B",
+  "solution": "$g(3)=5$, then $f(5)=25$.",
+  "id": "MATH-FG-1036"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Evaluating functions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $f(x)=2x^{3}+3x^{2}-x+4$, find $f(-2)$.",
+  "options": [
+   "$0$",
+   "$-1$",
+   "$2$",
+   "$\\dfrac{1}{2}$"
+  ],
+  "answer": "C",
+  "solution": "Substitute $x=-2$: $f(-2)=2$.",
+  "id": "MATH-FG-1037"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Inverse functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the inverse of the function $f(x)=2x-6$.",
+  "options": [
+   "$f^{-1}(x)=\\dfrac{2}{x-6}$",
+   "$f^{-1}(x)=\\dfrac{x+6}{2}$",
+   "$f^{-1}(x)=\\dfrac{x+6}{-2}$",
+   "$f^{-1}(x)=\\dfrac{x-6}{2}$"
+  ],
+  "answer": "B",
+  "solution": "Let $y=2x-6$ and solve for $x$: $x=\\dfrac{x+6}{2}$.",
+  "id": "MATH-FG-1038"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\ln(x-5)$.",
+  "options": [
+   "$(5,\\infty)$",
+   "$(-5,\\infty)$",
+   "$\\mathbb{R}$",
+   "$(-\\infty,5)$"
+  ],
+  "answer": "A",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=(5,\\infty)$.",
+  "id": "MATH-FG-1039"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Counting functions",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "How many functions can be defined from a set with 4 elements to a set with 2 elements?",
+  "options": [
+   "$16$",
+   "$-16$",
+   "$15$",
+   "$14$"
+  ],
+  "answer": "A",
+  "solution": "Each of the 4 elements has 2 choices: $2^{4}=16$.",
+  "id": "MATH-FG-1040"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Absolute value equations and inequalities",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Solve $|x-9|<3$.",
+  "options": [
+   "$7<x<13$",
+   "$-12<x<-6$",
+   "$6<x<12$",
+   "$x<6\\text{ or }x>12$"
+  ],
+  "answer": "C",
+  "solution": "$-3<x-9<3$ gives $6<x<12$.",
+  "id": "MATH-FG-1041"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Piecewise and absolute value functions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Let $f(x)=\\begin{cases}x^2,&x<1\\\\ 3x+2,&x\\ge1\\end{cases}$. Find $f(0)$.",
+  "options": [
+   "$-3$",
+   "$0$",
+   "$3$",
+   "$1$"
+  ],
+  "answer": "B",
+  "solution": "Since $x=0$ < $1$, use $x^2$: $f(0)=0$.",
+  "id": "MATH-FG-1042"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Composition of functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $f(x)=x^{2}$ and $g(x)=x+5$, find $(f\\circ g)(3)$.",
+  "options": [
+   "$\\dfrac{1}{64}$",
+   "$14$",
+   "$62$",
+   "$64$"
+  ],
+  "answer": "D",
+  "solution": "$g(3)=8$, then $f(8)=64$.",
+  "id": "MATH-FG-1043"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Piecewise and absolute value functions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Let $f(x)=\\begin{cases}x^2,&x<0\\\\ 2x+3,&x\\ge0\\end{cases}$. Find $f(0)$.",
+  "options": [
+   "$3$",
+   "$-3$",
+   "$5$",
+   "$6$"
+  ],
+  "answer": "A",
+  "solution": "Since $x=0$ \\ge $0$, use $2x+3$: $f(0)=3$.",
+  "id": "MATH-FG-1044"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A taxi charges a fixed fare of Rs. 60 plus Rs. 10 per kilometre. What is the fare for a 20 km trip?",
+  "options": [
+   "$263$",
+   "$257$",
+   "$260$",
+   "$200$"
+  ],
+  "answer": "C",
+  "solution": "Fare $=60+10\\times20=260$.",
+  "id": "MATH-FG-1045"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Functions formulae and identities",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$a^{\\log_a x}$ equals",
+  "options": [
+   "$\\log_a x$",
+   "$x$",
+   "$a$",
+   "$ax$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $x$.",
+  "id": "MATH-FG-1046"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Transformations of graphs",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The graph of $y=(x+4)^2-5$ is obtained from $y=x^2$ by shifting it",
+  "options": [
+   "4 units to the left and 5 units down",
+   "5 units to the left and 4 units down",
+   "4 units to the right and 5 units down",
+   "4 units to the left and 5 units up"
+  ],
+  "answer": "A",
+  "solution": "$y=f(x-h)+k$ shifts the graph $h$ units right (if $h>0$) and $k$ units up (if $k>0$).",
+  "id": "MATH-FG-1047"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A shirt priced at Rs. 2000 is discounted by 25% and then a 10% sales tax is added to the discounted price. What is the final price?",
+  "options": [
+   "$1653$",
+   "$1652$",
+   "$4950$",
+   "$1650$"
+  ],
+  "answer": "D",
+  "solution": "Final price $=2000\\times\\dfrac{3}{4}\\times\\dfrac{11}{10}=1650$.",
+  "id": "MATH-FG-1048"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Asymptotes",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the vertical asymptote of $y=\\dfrac{1}{x-2}+5$.",
+  "options": [
+   "$x=5$",
+   "$y=2$",
+   "$x=-2$",
+   "$x=2$"
+  ],
+  "answer": "D",
+  "solution": "The denominator vanishes at $x=2$.",
+  "id": "MATH-FG-1049"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\dfrac{1}{x^2-81}$.",
+  "options": [
+   "$\\mathbb{R}\\setminus\\{81\\}$",
+   "$\\mathbb{R}\\setminus\\{-9,9\\}$",
+   "$\\mathbb{R}\\setminus\\{9\\}$",
+   "$(-9,9)$"
+  ],
+  "answer": "B",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=\\mathbb{R}\\setminus\\{-9,9\\}$.",
+  "id": "MATH-FG-1050"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Piecewise and absolute value functions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Let $f(x)=\\begin{cases}x^2,&x<0\\\\ 6x+5,&x\\ge0\\end{cases}$. Find $f(3)$.",
+  "options": [
+   "$26$",
+   "$23$",
+   "$-23$",
+   "$25$"
+  ],
+  "answer": "B",
+  "solution": "Since $x=3$ \\ge $0$, use $6x+5$: $f(3)=23$.",
+  "id": "MATH-FG-1051"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Transformations of graphs",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The graph of $y=(x-6)^2-1$ is obtained from $y=x^2$ by shifting it",
+  "options": [
+   "6 units to the right and 1 units down",
+   "6 units to the right and 1 units up",
+   "6 units to the left and 1 units down",
+   "1 units to the right and 6 units down"
+  ],
+  "answer": "A",
+  "solution": "$y=f(x-h)+k$ shifts the graph $h$ units right (if $h>0$) and $k$ units up (if $k>0$).",
+  "id": "MATH-FG-1052"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Range of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the range of $f(x)=2x+2$.",
+  "options": [
+   "$[0,\\infty)$",
+   "$\\mathbb{R}\\setminus\\{2\\}$",
+   "$\\mathbb{R}$",
+   "$(-\\infty,2]$"
+  ],
+  "answer": "C",
+  "solution": "Determine the set of values attained by $f$: range $=\\mathbb{R}$.",
+  "id": "MATH-FG-1053"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A shirt priced at Rs. 4000 is discounted by 10% and then a 5% sales tax is added to the discounted price. What is the final price?",
+  "options": [
+   "$7560$",
+   "$3782$",
+   "$3783$",
+   "$3780$"
+  ],
+  "answer": "D",
+  "solution": "Final price $=4000\\times\\dfrac{9}{10}\\times\\dfrac{21}{20}=3780$.",
+  "id": "MATH-FG-1054"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Functions concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A function has an inverse if and only if it is",
+  "options": [
+   "many-to-one",
+   "one-to-one and onto (a bijection)",
+   "constant",
+   "even"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is one-to-one and onto (a bijection).",
+  "id": "MATH-FG-1055"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The Fahrenheit temperature is given by $F=\\dfrac95C+32$. Find $C$ when $F=95$.",
+  "options": [
+   "$105$",
+   "$35$",
+   "$70$",
+   "$33$"
+  ],
+  "answer": "B",
+  "solution": "$C=\\dfrac59(F-32)=35$.",
+  "id": "MATH-FG-1056"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=\\sin x+\\cos x$ is",
+  "options": [
+   "an odd function",
+   "both even and odd",
+   "an even function",
+   "neither even nor odd"
+  ],
+  "answer": "D",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1057"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Range of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the range of $f(x)=8-x^2$.",
+  "options": [
+   "$[8,\\infty)$",
+   "$(-\\infty,8)$",
+   "$\\mathbb{R}$",
+   "$(-\\infty,8]$"
+  ],
+  "answer": "D",
+  "solution": "Determine the set of values attained by $f$: range $=(-\\infty,8]$.",
+  "id": "MATH-FG-1058"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Range of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the range of $f(x)=\\dfrac{1}{x}+5$.",
+  "options": [
+   "$\\mathbb{R}\\setminus\\{5\\}$",
+   "$(5,\\infty)$",
+   "$\\mathbb{R}\\setminus\\{0\\}$",
+   "$\\mathbb{R}$"
+  ],
+  "answer": "A",
+  "solution": "Determine the set of values attained by $f$: range $=\\mathbb{R}\\setminus\\{5\\}$.",
+  "id": "MATH-FG-1059"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\sqrt{x^2-25}$.",
+  "options": [
+   "$\\mathbb{R}$",
+   "$(-\\infty,-5)\\cup(5,\\infty)$",
+   "$[-5,5]$",
+   "$(-\\infty,-5]\\cup[5,\\infty)$"
+  ],
+  "answer": "D",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=(-\\infty,-5]\\cup[5,\\infty)$.",
+  "id": "MATH-FG-1060"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Evaluating functions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $f(x)=2x^{3}+3x^{2}-x-2$, find $f(-1)$.",
+  "options": [
+   "$0$",
+   "$3$",
+   "$1$",
+   "$-3$"
+  ],
+  "answer": "A",
+  "solution": "Substitute $x=-1$: $f(-1)=0$.",
+  "id": "MATH-FG-1061"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The Fahrenheit temperature is given by $F=\\dfrac95C+32$. Find $C$ when $F=86$.",
+  "options": [
+   "$\\dfrac{934}{5}$",
+   "$\\dfrac{1}{30}$",
+   "$30$",
+   "$33$"
+  ],
+  "answer": "C",
+  "solution": "$C=\\dfrac59(F-32)=30$.",
+  "id": "MATH-FG-1062"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Functions concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The composition of functions is",
+  "options": [
+   "not associative",
+   "commutative always",
+   "undefined",
+   "associative"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is associative.",
+  "id": "MATH-FG-1063"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Transformations of graphs",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The graph of $y=(x+1)^2+3$ is obtained from $y=x^2$ by shifting it",
+  "options": [
+   "3 units to the left and 1 units up",
+   "1 units to the left and 3 units down",
+   "1 units to the left and 3 units up",
+   "1 units to the right and 3 units up"
+  ],
+  "answer": "C",
+  "solution": "$y=f(x-h)+k$ shifts the graph $h$ units right (if $h>0$) and $k$ units up (if $k>0$).",
+  "id": "MATH-FG-1064"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Counting functions",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "How many functions can be defined from a set with 3 elements to a set with 3 elements?",
+  "options": [
+   "$25$",
+   "$26$",
+   "$27$",
+   "$28$"
+  ],
+  "answer": "C",
+  "solution": "Each of the 3 elements has 3 choices: $3^{3}=27$.",
+  "id": "MATH-FG-1065"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Evaluating functions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $f(x)=x^{3}+6x^{2}-3$, find $f(1)$.",
+  "options": [
+   "$4$",
+   "$5$",
+   "$1$",
+   "$2$"
+  ],
+  "answer": "A",
+  "solution": "Substitute $x=1$: $f(1)=4$.",
+  "id": "MATH-FG-1066"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Transformations of graphs",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The graph of $y=(x-4)^2+5$ is obtained from $y=x^2$ by shifting it",
+  "options": [
+   "4 units to the right and 5 units down",
+   "5 units to the right and 4 units up",
+   "4 units to the left and 5 units up",
+   "4 units to the right and 5 units up"
+  ],
+  "answer": "D",
+  "solution": "$y=f(x-h)+k$ shifts the graph $h$ units right (if $h>0$) and $k$ units up (if $k>0$).",
+  "id": "MATH-FG-1067"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The Fahrenheit temperature is given by $F=\\dfrac95C+32$. Find $F$ when $C=100$.",
+  "options": [
+   "$209$",
+   "$212$",
+   "$106$",
+   "$215$"
+  ],
+  "answer": "B",
+  "solution": "$F=\\dfrac95(100)+32=212$.",
+  "id": "MATH-FG-1068"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Transformations of graphs",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The graph of $y=(x-1)^2+4$ is obtained from $y=x^2$ by shifting it",
+  "options": [
+   "1 units to the right and 4 units down",
+   "4 units to the right and 1 units up",
+   "1 units to the right and 4 units up",
+   "1 units to the left and 4 units up"
+  ],
+  "answer": "C",
+  "solution": "$y=f(x-h)+k$ shifts the graph $h$ units right (if $h>0$) and $k$ units up (if $k>0$).",
+  "id": "MATH-FG-1069"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A shirt priced at Rs. 1000 is discounted by 10% and then a 10% sales tax is added to the discounted price. What is the final price?",
+  "options": [
+   "$990$",
+   "$988$",
+   "$1000$",
+   "$495$"
+  ],
+  "answer": "A",
+  "solution": "Final price $=1000\\times\\dfrac{9}{10}\\times\\dfrac{11}{10}=990$.",
+  "id": "MATH-FG-1070"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The side of a square at time $t$ is $s=t+2$ cm. Find the area of the square at $t=1$.",
+  "options": [
+   "$27$",
+   "$9$",
+   "$\\dfrac{9}{2}$",
+   "$-9$"
+  ],
+  "answer": "B",
+  "solution": "$A=s^2=(1+2)^2=9$ cm$^2$.",
+  "id": "MATH-FG-1071"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\ln(x-6)$.",
+  "options": [
+   "$(-6,\\infty)$",
+   "$\\mathbb{R}$",
+   "$(-\\infty,6)$",
+   "$(6,\\infty)$"
+  ],
+  "answer": "D",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=(6,\\infty)$.",
+  "id": "MATH-FG-1072"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\ln(x-1)$.",
+  "options": [
+   "$(1,\\infty)$",
+   "$[1,\\infty)$",
+   "$\\mathbb{R}$",
+   "$(-\\infty,1)$"
+  ],
+  "answer": "A",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=(1,\\infty)$.",
+  "id": "MATH-FG-1073"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A shirt priced at Rs. 2000 is discounted by 20% and then a 10% sales tax is added to the discounted price. What is the final price?",
+  "options": [
+   "$1758$",
+   "$-1760$",
+   "$1759$",
+   "$1760$"
+  ],
+  "answer": "D",
+  "solution": "Final price $=2000\\times\\dfrac{4}{5}\\times\\dfrac{11}{10}=1760$.",
+  "id": "MATH-FG-1074"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\dfrac{1}{\\sqrt{3-x}}$.",
+  "options": [
+   "$\\mathbb{R}\\setminus\\{3\\}$",
+   "$(-\\infty,3]$",
+   "$(-\\infty,3)$",
+   "$\\mathbb{R}$"
+  ],
+  "answer": "C",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=(-\\infty,3)$.",
+  "id": "MATH-FG-1075"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Counting functions",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "How many one-to-one functions can be defined from a set with 3 elements to a set with 3 elements?",
+  "options": [
+   "$18$",
+   "$6$",
+   "$27$",
+   "$7$"
+  ],
+  "answer": "B",
+  "solution": "$^{3}P_{3}=6$.",
+  "id": "MATH-FG-1076"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Transformations of graphs",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The graph of $y=(x+2)^2-4$ is obtained from $y=x^2$ by shifting it",
+  "options": [
+   "2 units to the right and 4 units down",
+   "2 units to the left and 4 units down",
+   "2 units to the left and 4 units up",
+   "4 units to the left and 2 units down"
+  ],
+  "answer": "B",
+  "solution": "$y=f(x-h)+k$ shifts the graph $h$ units right (if $h>0$) and $k$ units up (if $k>0$).",
+  "id": "MATH-FG-1077"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Vertex and intercepts",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the $y$-intercept of the graph of $y=x^{2}-4x$.",
+  "options": [
+   "$0$",
+   "$-2$",
+   "$-1$",
+   "$3$"
+  ],
+  "answer": "A",
+  "solution": "Set $x=0$: $y=0$.",
+  "id": "MATH-FG-1078"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Range of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the range of $f(x)=7-x^2$.",
+  "options": [
+   "$(-\\infty,7]$",
+   "$[7,\\infty)$",
+   "$(-\\infty,0]$",
+   "$(-\\infty,7)$"
+  ],
+  "answer": "A",
+  "solution": "Determine the set of values attained by $f$: range $=(-\\infty,7]$.",
+  "id": "MATH-FG-1079"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Transformations of graphs",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The graph of $y=(x+1)^2-2$ is obtained from $y=x^2$ by shifting it",
+  "options": [
+   "1 units to the right and 2 units down",
+   "1 units to the left and 2 units up",
+   "2 units to the left and 1 units down",
+   "1 units to the left and 2 units down"
+  ],
+  "answer": "D",
+  "solution": "$y=f(x-h)+k$ shifts the graph $h$ units right (if $h>0$) and $k$ units up (if $k>0$).",
+  "id": "MATH-FG-1080"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Counting functions",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "How many functions can be defined from a set with 4 elements to a set with 5 elements?",
+  "options": [
+   "$1024$",
+   "$\\dfrac{625}{2}$",
+   "$625$",
+   "$-625$"
+  ],
+  "answer": "C",
+  "solution": "Each of the 4 elements has 5 choices: $5^{4}=625$.",
+  "id": "MATH-FG-1081"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Evaluating functions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $f(x)=x^{3}-5x^{2}-5$, find $f(0)$.",
+  "options": [
+   "$-\\dfrac{5}{2}$",
+   "$-3$",
+   "$-15$",
+   "$-5$"
+  ],
+  "answer": "D",
+  "solution": "Substitute $x=0$: $f(0)=-5$.",
+  "id": "MATH-FG-1082"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\sqrt{4-x}$.",
+  "options": [
+   "$(-\\infty,4]$",
+   "$\\mathbb{R}$",
+   "$[4,\\infty)$",
+   "$(-\\infty,-4]$"
+  ],
+  "answer": "A",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=(-\\infty,4]$.",
+  "id": "MATH-FG-1083"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A shirt priced at Rs. 1000 is discounted by 25% and then a 5% sales tax is added to the discounted price. What is the final price?",
+  "options": [
+   "$\\dfrac{1571}{2}$",
+   "$\\dfrac{1575}{2}$",
+   "$\\dfrac{1581}{2}$",
+   "$\\dfrac{1577}{2}$"
+  ],
+  "answer": "B",
+  "solution": "Final price $=1000\\times\\dfrac{3}{4}\\times\\dfrac{21}{20}=\\dfrac{1575}{2}$.",
+  "id": "MATH-FG-1084"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Inverse functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the inverse of the function $f(x)=3x+5$.",
+  "options": [
+   "$f^{-1}(x)=\\dfrac{x-5}{3}$",
+   "$f^{-1}(x)=\\dfrac{x+5}{3}$",
+   "$f^{-1}(x)=\\dfrac{3}{x+5}$",
+   "$f^{-1}(x)=\\dfrac{x-5}{-3}$"
+  ],
+  "answer": "A",
+  "solution": "Let $y=3x+5$ and solve for $x$: $x=\\dfrac{x-5}{3}$.",
+  "id": "MATH-FG-1085"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Transformations of graphs",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The graph of $y=(x+4)^2-6$ is obtained from $y=x^2$ by shifting it",
+  "options": [
+   "6 units to the left and 4 units down",
+   "4 units to the left and 6 units up",
+   "4 units to the left and 6 units down",
+   "4 units to the right and 6 units down"
+  ],
+  "answer": "C",
+  "solution": "$y=f(x-h)+k$ shifts the graph $h$ units right (if $h>0$) and $k$ units up (if $k>0$).",
+  "id": "MATH-FG-1086"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Transformations of graphs",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The graph of $y=(x+5)^2-4$ is obtained from $y=x^2$ by shifting it",
+  "options": [
+   "4 units to the left and 5 units down",
+   "5 units to the right and 4 units down",
+   "5 units to the left and 4 units up",
+   "5 units to the left and 4 units down"
+  ],
+  "answer": "D",
+  "solution": "$y=f(x-h)+k$ shifts the graph $h$ units right (if $h>0$) and $k$ units up (if $k>0$).",
+  "id": "MATH-FG-1087"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\sqrt{2-x}$.",
+  "options": [
+   "$(-\\infty,2]$",
+   "$\\mathbb{R}$",
+   "$[2,\\infty)$",
+   "$(-\\infty,-2]$"
+  ],
+  "answer": "A",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=(-\\infty,2]$.",
+  "id": "MATH-FG-1088"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Evaluating functions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $f(x)=-2x^{3}-3x^{2}-4x+1$, find $f(3)$.",
+  "options": [
+   "$-92$",
+   "$-93$",
+   "$-91$",
+   "$-89$"
+  ],
+  "answer": "A",
+  "solution": "Substitute $x=3$: $f(3)=-92$.",
+  "id": "MATH-FG-1089"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Functions concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A function $f$ is periodic with period $T$ if",
+  "options": [
+   "$f(x+T)=-f(x)$",
+   "$f(x)=T$",
+   "$f(x+T)=f(x)$ for all $x$",
+   "$f(T)=0$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $f(x+T)=f(x)$ for all $x$.",
+  "id": "MATH-FG-1090"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The cost of producing $x$ items is $C(x)=816+9x$ rupees. Find the cost of producing 15 items.",
+  "options": [
+   "$949$",
+   "$2853$",
+   "$951$",
+   "$948$"
+  ],
+  "answer": "C",
+  "solution": "$C(15)=816+9\\times15=951$.",
+  "id": "MATH-FG-1091"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A taxi charges a fixed fare of Rs. 30 plus Rs. 20 per kilometre. A passenger paid Rs. 170. How many kilometres did he travel?",
+  "options": [
+   "$21$",
+   "$7$",
+   "$14$",
+   "$\\dfrac{1}{7}$"
+  ],
+  "answer": "B",
+  "solution": "$30+20x=170$ gives $x=7$.",
+  "id": "MATH-FG-1092"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Absolute value equations and inequalities",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Solve $|x-7|=4$.",
+  "options": [
+   "$x=3\\text{ or }x=11$",
+   "$x=-11\\text{ or }x=3$",
+   "$x=4\\text{ or }x=12$",
+   "$x=-3\\text{ or }x=-11$"
+  ],
+  "answer": "A",
+  "solution": "$x-7=\\pm4$.",
+  "id": "MATH-FG-1093"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=x^2-5$ is",
+  "options": [
+   "an odd function",
+   "neither even nor odd",
+   "both even and odd",
+   "an even function"
+  ],
+  "answer": "D",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1094"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Evaluating functions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $f(x)=x^{3}-3x^{2}+5x-4$, find $f(-1)$.",
+  "options": [
+   "$-11$",
+   "$-14$",
+   "$-13$",
+   "$-16$"
+  ],
+  "answer": "C",
+  "solution": "Substitute $x=-1$: $f(-1)=-13$.",
+  "id": "MATH-FG-1095"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\dfrac{1}{\\sqrt{9-x}}$.",
+  "options": [
+   "$(-\\infty,9)$",
+   "$\\mathbb{R}$",
+   "$\\mathbb{R}\\setminus\\{9\\}$",
+   "$(-\\infty,9]$"
+  ],
+  "answer": "A",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=(-\\infty,9)$.",
+  "id": "MATH-FG-1096"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Range of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the range of $f(x)=\\sqrt{x}+1$.",
+  "options": [
+   "$\\mathbb{R}$",
+   "$(1,\\infty)$",
+   "$[0,\\infty)$",
+   "$[1,\\infty)$"
+  ],
+  "answer": "D",
+  "solution": "Determine the set of values attained by $f$: range $=[1,\\infty)$.",
+  "id": "MATH-FG-1097"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\dfrac{1}{x-8}$.",
+  "options": [
+   "$(8,\\infty)$",
+   "$\\mathbb{R}\\setminus\\{8\\}$",
+   "$[8,\\infty)$",
+   "$\\mathbb{R}\\setminus\\{-8\\}$"
+  ],
+  "answer": "B",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=\\mathbb{R}\\setminus\\{8\\}$.",
+  "id": "MATH-FG-1098"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\dfrac{1}{\\sqrt{5-x}}$.",
+  "options": [
+   "$\\mathbb{R}$",
+   "$(5,\\infty)$",
+   "$(-\\infty,5)$",
+   "$(-\\infty,5]$"
+  ],
+  "answer": "C",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=(-\\infty,5)$.",
+  "id": "MATH-FG-1099"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Transformations of graphs",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The graph of $y=(x-6)^2+4$ is obtained from $y=x^2$ by shifting it",
+  "options": [
+   "6 units to the right and 4 units down",
+   "6 units to the right and 4 units up",
+   "4 units to the right and 6 units up",
+   "6 units to the left and 4 units up"
+  ],
+  "answer": "B",
+  "solution": "$y=f(x-h)+k$ shifts the graph $h$ units right (if $h>0$) and $k$ units up (if $k>0$).",
+  "id": "MATH-FG-1100"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=x^2\\sin^2x$ is",
+  "options": [
+   "an even function",
+   "both even and odd",
+   "an odd function",
+   "neither even nor odd"
+  ],
+  "answer": "A",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1101"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The Fahrenheit temperature is given by $F=\\dfrac95C+32$. Find $C$ when $F=50$.",
+  "options": [
+   "$12$",
+   "$30$",
+   "$10$",
+   "$20$"
+  ],
+  "answer": "C",
+  "solution": "$C=\\dfrac59(F-32)=10$.",
+  "id": "MATH-FG-1102"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Composition of functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $f(x)=x^{2}$ and $g(x)=x+2$, find $(g\\circ f)(2)$.",
+  "options": [
+   "$6$",
+   "$5$",
+   "$8$",
+   "$7$"
+  ],
+  "answer": "A",
+  "solution": "$f(2)=4$, then $g(4)=6$.",
+  "id": "MATH-FG-1103"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Absolute value equations and inequalities",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Solve $|x-1|=6$.",
+  "options": [
+   "$x=-4\\text{ or }x=8$",
+   "$x=5\\text{ or }x=-7$",
+   "$x=-5\\text{ or }x=7$",
+   "$x=7$"
+  ],
+  "answer": "C",
+  "solution": "$x-1=\\pm6$.",
+  "id": "MATH-FG-1104"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Vertex and intercepts",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the equation of the axis of symmetry of $y=x^{2}-4x+4$.",
+  "options": [
+   "$x=2$",
+   "$x=4$",
+   "$x=-2$",
+   "$x=0$"
+  ],
+  "answer": "A",
+  "solution": "$x=-\\dfrac{b}{2a}=2$.",
+  "id": "MATH-FG-1105"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Piecewise and absolute value functions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Let $f(x)=\\begin{cases}x^2,&x<2\\\\ 3x+1,&x\\ge2\\end{cases}$. Find $f(-1)$.",
+  "options": [
+   "$1$",
+   "$3$",
+   "$4$",
+   "$-2$"
+  ],
+  "answer": "A",
+  "solution": "Since $x=-1$ < $2$, use $x^2$: $f(-1)=1$.",
+  "id": "MATH-FG-1106"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Range of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the range of $f(x)=3x+1$.",
+  "options": [
+   "$\\mathbb{R}$",
+   "$[0,\\infty)$",
+   "$\\mathbb{R}\\setminus\\{1\\}$",
+   "$(-\\infty,1]$"
+  ],
+  "answer": "A",
+  "solution": "Determine the set of values attained by $f$: range $=\\mathbb{R}$.",
+  "id": "MATH-FG-1107"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Range of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the range of $f(x)=3-x^2$.",
+  "options": [
+   "$[3,\\infty)$",
+   "$(-\\infty,3)$",
+   "$(-\\infty,3]$",
+   "$\\mathbb{R}$"
+  ],
+  "answer": "C",
+  "solution": "Determine the set of values attained by $f$: range $=(-\\infty,3]$.",
+  "id": "MATH-FG-1108"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=\\sin 3x$ is",
+  "options": [
+   "an even function",
+   "an odd function",
+   "neither even nor odd",
+   "both even and odd"
+  ],
+  "answer": "B",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1109"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Asymptotes",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the horizontal asymptote of $y=\\dfrac{1}{x-4}+5$.",
+  "options": [
+   "$y=5$",
+   "$y=4$",
+   "$y=-5$",
+   "$x=5$"
+  ],
+  "answer": "A",
+  "solution": "As $x\\to\\infty$, $\\dfrac{1}{x-4}\\to0$, so $y\\to5$.",
+  "id": "MATH-FG-1110"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The side of a square at time $t$ is $s=t+6$ cm. Find the area of the square at $t=4$.",
+  "options": [
+   "$300$",
+   "$99$",
+   "$100$",
+   "$200$"
+  ],
+  "answer": "C",
+  "solution": "$A=s^2=(4+6)^2=100$ cm$^2$.",
+  "id": "MATH-FG-1111"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Functions concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A function $f:A\\to B$ is onto if",
+  "options": [
+   "$A\\subset B$",
+   "$f$ is one-to-one",
+   "the domain equals $B$",
+   "the range equals $B$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is the range equals $B$.",
+  "id": "MATH-FG-1112"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Evaluating functions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $f(x)=2x^{3}-5x^{2}-3x-3$, find $f(1)$.",
+  "options": [
+   "$-11$",
+   "$-18$",
+   "$-9$",
+   "$-10$"
+  ],
+  "answer": "C",
+  "solution": "Substitute $x=1$: $f(1)=-9$.",
+  "id": "MATH-FG-1113"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Transformations of graphs",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The graph of $y=(x+2)^2-6$ is obtained from $y=x^2$ by shifting it",
+  "options": [
+   "6 units to the left and 2 units down",
+   "2 units to the left and 6 units up",
+   "2 units to the right and 6 units down",
+   "2 units to the left and 6 units down"
+  ],
+  "answer": "D",
+  "solution": "$y=f(x-h)+k$ shifts the graph $h$ units right (if $h>0$) and $k$ units up (if $k>0$).",
+  "id": "MATH-FG-1114"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Absolute value equations and inequalities",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Solve $|x-1|=7$.",
+  "options": [
+   "$x=-8\\text{ or }x=-6$",
+   "$x=6\\text{ or }x=-8$",
+   "$x=8$",
+   "$x=-6\\text{ or }x=8$"
+  ],
+  "answer": "D",
+  "solution": "$x-1=\\pm7$.",
+  "id": "MATH-FG-1115"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Asymptotes",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the horizontal asymptote of $y=\\dfrac{1}{x-6}+4$.",
+  "options": [
+   "$y=4$",
+   "$y=6$",
+   "$y=-4$",
+   "$x=4$"
+  ],
+  "answer": "A",
+  "solution": "As $x\\to\\infty$, $\\dfrac{1}{x-6}\\to0$, so $y\\to4$.",
+  "id": "MATH-FG-1116"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Range of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the range of $f(x)=1-x^2$.",
+  "options": [
+   "$[1,\\infty)$",
+   "$\\mathbb{R}$",
+   "$(-\\infty,1]$",
+   "$(-\\infty,1)$"
+  ],
+  "answer": "C",
+  "solution": "Determine the set of values attained by $f$: range $=(-\\infty,1]$.",
+  "id": "MATH-FG-1117"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=x|x|$ is",
+  "options": [
+   "both even and odd",
+   "neither even nor odd",
+   "an even function",
+   "an odd function"
+  ],
+  "answer": "D",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1118"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Asymptotes",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the vertical asymptote of $y=\\dfrac{1}{x-4}+6$.",
+  "options": [
+   "$y=4$",
+   "$x=-4$",
+   "$x=6$",
+   "$x=4$"
+  ],
+  "answer": "D",
+  "solution": "The denominator vanishes at $x=4$.",
+  "id": "MATH-FG-1119"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Composition of functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $f(x)=-x-5$ and $g(x)=3x+4$, find $f(g(3))$.",
+  "options": [
+   "$-\\dfrac{1}{18}$",
+   "$-18$",
+   "$-20$",
+   "$-19$"
+  ],
+  "answer": "B",
+  "solution": "$g(3)=13$, so $f(g(3))=f(13)=-18$.",
+  "id": "MATH-FG-1120"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Absolute value equations and inequalities",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Solve $|x-6|>8$.",
+  "options": [
+   "$x<-14\\text{ or }x>2$",
+   "$x<-2\\text{ or }x>14$",
+   "$x<-2$",
+   "$-2<x<14$"
+  ],
+  "answer": "B",
+  "solution": "Either $x-6>8$ or $x-6<-8$.",
+  "id": "MATH-FG-1121"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Transformations of graphs",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The graph of $y=(x+5)^2+1$ is obtained from $y=x^2$ by shifting it",
+  "options": [
+   "1 units to the left and 5 units up",
+   "5 units to the left and 1 units down",
+   "5 units to the right and 1 units up",
+   "5 units to the left and 1 units up"
+  ],
+  "answer": "D",
+  "solution": "$y=f(x-h)+k$ shifts the graph $h$ units right (if $h>0$) and $k$ units up (if $k>0$).",
+  "id": "MATH-FG-1122"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Evaluating functions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $f(x)=2x^{3}+6x^{2}-4x-4$, find $f(3)$.",
+  "options": [
+   "$89$",
+   "$\\dfrac{1}{92}$",
+   "$92$",
+   "$95$"
+  ],
+  "answer": "C",
+  "solution": "Substitute $x=3$: $f(3)=92$.",
+  "id": "MATH-FG-1123"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=x^4+3$ is",
+  "options": [
+   "neither even nor odd",
+   "both even and odd",
+   "an odd function",
+   "an even function"
+  ],
+  "answer": "D",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1124"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\sqrt{x-6}$.",
+  "options": [
+   "$[6,\\infty)$",
+   "$(-\\infty,6]$",
+   "$\\mathbb{R}$",
+   "$[-6,\\infty)$"
+  ],
+  "answer": "A",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=[6,\\infty)$.",
+  "id": "MATH-FG-1125"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\ln(x-9)$.",
+  "options": [
+   "$(9,\\infty)$",
+   "$(-\\infty,9)$",
+   "$(-9,\\infty)$",
+   "$[9,\\infty)$"
+  ],
+  "answer": "A",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=(9,\\infty)$.",
+  "id": "MATH-FG-1126"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Functions concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The graph of an even function is symmetric about the",
+  "options": [
+   "origin",
+   "line $y=x$",
+   "$x$-axis",
+   "$y$-axis"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $y$-axis.",
+  "id": "MATH-FG-1127"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Transformations of graphs",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The graph of $y=(x-2)^2+5$ is obtained from $y=x^2$ by shifting it",
+  "options": [
+   "2 units to the left and 5 units up",
+   "5 units to the right and 2 units up",
+   "2 units to the right and 5 units up",
+   "2 units to the right and 5 units down"
+  ],
+  "answer": "C",
+  "solution": "$y=f(x-h)+k$ shifts the graph $h$ units right (if $h>0$) and $k$ units up (if $k>0$).",
+  "id": "MATH-FG-1128"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The side of a square at time $t$ is $s=t+4$ cm. Find the area of the square at $t=3$.",
+  "options": [
+   "$147$",
+   "$98$",
+   "$49$",
+   "$50$"
+  ],
+  "answer": "C",
+  "solution": "$A=s^2=(3+4)^2=49$ cm$^2$.",
+  "id": "MATH-FG-1129"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Counting functions",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "How many functions can be defined from a set with 4 elements to a set with 4 elements?",
+  "options": [
+   "$256$",
+   "$512$",
+   "$-256$",
+   "$257$"
+  ],
+  "answer": "A",
+  "solution": "Each of the 4 elements has 4 choices: $4^{4}=256$.",
+  "id": "MATH-FG-1130"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Range of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the range of $f(x)=2x+1$.",
+  "options": [
+   "$\\mathbb{R}$",
+   "$(-\\infty,1]$",
+   "$[0,\\infty)$",
+   "$[1,\\infty)$"
+  ],
+  "answer": "A",
+  "solution": "Determine the set of values attained by $f$: range $=\\mathbb{R}$.",
+  "id": "MATH-FG-1131"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Evaluating functions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $f(x)=2x^{3}+4x^{2}+5x-4$, find $f(2)$.",
+  "options": [
+   "$39$",
+   "$40$",
+   "$38$",
+   "$37$"
+  ],
+  "answer": "C",
+  "solution": "Substitute $x=2$: $f(2)=38$.",
+  "id": "MATH-FG-1132"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Range of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the range of $f(x)=\\dfrac{1}{x}+9$.",
+  "options": [
+   "$\\mathbb{R}\\setminus\\{0\\}$",
+   "$\\mathbb{R}\\setminus\\{9\\}$",
+   "$(9,\\infty)$",
+   "$\\mathbb{R}$"
+  ],
+  "answer": "B",
+  "solution": "Determine the set of values attained by $f$: range $=\\mathbb{R}\\setminus\\{9\\}$.",
+  "id": "MATH-FG-1133"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=x+1$ is",
+  "options": [
+   "an even function",
+   "neither even nor odd",
+   "an odd function",
+   "both even and odd"
+  ],
+  "answer": "B",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1134"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=x^3+1$ is",
+  "options": [
+   "an odd function",
+   "neither even nor odd",
+   "both even and odd",
+   "an even function"
+  ],
+  "answer": "B",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1135"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Absolute value equations and inequalities",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Solve $|x-2|>9$.",
+  "options": [
+   "$x<-11\\text{ or }x>7$",
+   "$x<-7$",
+   "$x<-7\\text{ or }x>11$",
+   "$x>11$"
+  ],
+  "answer": "C",
+  "solution": "Either $x-2>9$ or $x-2<-9$.",
+  "id": "MATH-FG-1136"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Functions concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The domain of $f(x)=\\sqrt{x}$ is",
+  "options": [
+   "$[0,\\infty)$",
+   "$\\mathbb{R}$",
+   "$(0,\\infty)$",
+   "$(-\\infty,0]$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $[0,\\infty)$.",
+  "id": "MATH-FG-1137"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Asymptotes",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the horizontal asymptote of $y=\\dfrac{1}{x-3}+5$.",
+  "options": [
+   "$y=5$",
+   "$x=5$",
+   "$y=-5$",
+   "$y=3$"
+  ],
+  "answer": "A",
+  "solution": "As $x\\to\\infty$, $\\dfrac{1}{x-3}\\to0$, so $y\\to5$.",
+  "id": "MATH-FG-1138"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\sqrt{x^2-81}$.",
+  "options": [
+   "$(-\\infty,-9]\\cup[9,\\infty)$",
+   "$(-\\infty,-9)\\cup(9,\\infty)$",
+   "$\\mathbb{R}$",
+   "$[9,\\infty)$"
+  ],
+  "answer": "A",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=(-\\infty,-9]\\cup[9,\\infty)$.",
+  "id": "MATH-FG-1139"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Composition of functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $f(x)=-2x-5$ and $g(x)=2x+1$, find $f(g(-3))$.",
+  "options": [
+   "$5$",
+   "$-5$",
+   "$7$",
+   "$8$"
+  ],
+  "answer": "A",
+  "solution": "$g(-3)=-5$, so $f(g(-3))=f(-5)=5$.",
+  "id": "MATH-FG-1140"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\sqrt{1-x}$.",
+  "options": [
+   "$(-\\infty,1)$",
+   "$(-\\infty,-1]$",
+   "$(-\\infty,1]$",
+   "$\\mathbb{R}$"
+  ],
+  "answer": "C",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=(-\\infty,1]$.",
+  "id": "MATH-FG-1141"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Transformations of graphs",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The graph of $y=(x+1)^2+5$ is obtained from $y=x^2$ by shifting it",
+  "options": [
+   "5 units to the left and 1 units up",
+   "1 units to the left and 5 units up",
+   "1 units to the right and 5 units up",
+   "1 units to the left and 5 units down"
+  ],
+  "answer": "B",
+  "solution": "$y=f(x-h)+k$ shifts the graph $h$ units right (if $h>0$) and $k$ units up (if $k>0$).",
+  "id": "MATH-FG-1142"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Piecewise and absolute value functions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Let $f(x)=\\begin{cases}x^2,&x<1\\\\ 6x+5,&x\\ge1\\end{cases}$. Find $f(0)$.",
+  "options": [
+   "$1$",
+   "$-1$",
+   "$0$",
+   "$-2$"
+  ],
+  "answer": "C",
+  "solution": "Since $x=0$ < $1$, use $x^2$: $f(0)=0$.",
+  "id": "MATH-FG-1143"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\sqrt{x-9}$.",
+  "options": [
+   "$(-\\infty,9]$",
+   "$[9,\\infty)$",
+   "$[-9,\\infty)$",
+   "$\\mathbb{R}$"
+  ],
+  "answer": "B",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=[9,\\infty)$.",
+  "id": "MATH-FG-1144"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Piecewise and absolute value functions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Let $f(x)=\\begin{cases}x^2,&x<-1\\\\ 3x+4,&x\\ge-1\\end{cases}$. Find $f(-1)$.",
+  "options": [
+   "$-2$",
+   "$-1$",
+   "$1$",
+   "$0$"
+  ],
+  "answer": "C",
+  "solution": "Since $x=-1$ \\ge $-1$, use $3x+4$: $f(-1)=1$.",
+  "id": "MATH-FG-1145"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Composition of functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $f(x)=x^{2}$ and $g(x)=x+3$, find $(g\\circ f)(2)$.",
+  "options": [
+   "$\\dfrac{1}{7}$",
+   "$8$",
+   "$9$",
+   "$7$"
+  ],
+  "answer": "D",
+  "solution": "$f(2)=4$, then $g(4)=7$.",
+  "id": "MATH-FG-1146"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=x^2-x$ is",
+  "options": [
+   "both even and odd",
+   "an even function",
+   "neither even nor odd",
+   "an odd function"
+  ],
+  "answer": "C",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1147"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Transformations of graphs",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The graph of $y=(x-3)^2-5$ is obtained from $y=x^2$ by shifting it",
+  "options": [
+   "3 units to the left and 5 units down",
+   "3 units to the right and 5 units down",
+   "3 units to the right and 5 units up",
+   "5 units to the right and 3 units down"
+  ],
+  "answer": "B",
+  "solution": "$y=f(x-h)+k$ shifts the graph $h$ units right (if $h>0$) and $k$ units up (if $k>0$).",
+  "id": "MATH-FG-1148"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Counting functions",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "How many one-to-one functions can be defined from a set with 2 elements to a set with 2 elements?",
+  "options": [
+   "$6$",
+   "$2$",
+   "$3$",
+   "$1$"
+  ],
+  "answer": "B",
+  "solution": "$^{2}P_{2}=2$.",
+  "id": "MATH-FG-1149"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A taxi charges a fixed fare of Rs. 30 plus Rs. 10 per kilometre. A passenger paid Rs. 90. How many kilometres did he travel?",
+  "options": [
+   "$6$",
+   "$-6$",
+   "$8$",
+   "$\\dfrac{1}{6}$"
+  ],
+  "answer": "A",
+  "solution": "$30+10x=90$ gives $x=6$.",
+  "id": "MATH-FG-1150"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Counting functions",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "How many functions can be defined from a set with 2 elements to a set with 5 elements?",
+  "options": [
+   "$28$",
+   "$25$",
+   "$-25$",
+   "$27$"
+  ],
+  "answer": "B",
+  "solution": "Each of the 2 elements has 5 choices: $5^{2}=25$.",
+  "id": "MATH-FG-1151"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Asymptotes",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the horizontal asymptote of $y=\\dfrac{1}{x-1}+5$.",
+  "options": [
+   "$y=5$",
+   "$y=-5$",
+   "$x=5$",
+   "$y=1$"
+  ],
+  "answer": "A",
+  "solution": "As $x\\to\\infty$, $\\dfrac{1}{x-1}\\to0$, so $y\\to5$.",
+  "id": "MATH-FG-1152"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\dfrac{1}{\\sqrt{8-x}}$.",
+  "options": [
+   "$(-\\infty,8]$",
+   "$\\mathbb{R}\\setminus\\{8\\}$",
+   "$(8,\\infty)$",
+   "$(-\\infty,8)$"
+  ],
+  "answer": "D",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=(-\\infty,8)$.",
+  "id": "MATH-FG-1153"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Absolute value equations and inequalities",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Solve $|x-4|=5$.",
+  "options": [
+   "$x=-1\\text{ or }x=9$",
+   "$x=9$",
+   "$x=-9\\text{ or }x=-1$",
+   "$x=1\\text{ or }x=-9$"
+  ],
+  "answer": "A",
+  "solution": "$x-4=\\pm5$.",
+  "id": "MATH-FG-1154"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Inverse functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the inverse of the function $f(x)=3x-5$.",
+  "options": [
+   "$f^{-1}(x)=\\dfrac{x+5}{3}$",
+   "$f^{-1}(x)=\\dfrac{x-5}{3}$",
+   "$f^{-1}(x)=\\dfrac{3}{x-5}$",
+   "$f^{-1}(x)=\\dfrac{x+5}{-3}$"
+  ],
+  "answer": "A",
+  "solution": "Let $y=3x-5$ and solve for $x$: $x=\\dfrac{x+5}{3}$.",
+  "id": "MATH-FG-1155"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Counting functions",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "How many one-to-one functions can be defined from a set with 2 elements to a set with 5 elements?",
+  "options": [
+   "$20$",
+   "$21$",
+   "$19$",
+   "$17$"
+  ],
+  "answer": "A",
+  "solution": "$^{5}P_{2}=20$.",
+  "id": "MATH-FG-1156"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Range of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the range of $f(x)=|x|-8$.",
+  "options": [
+   "$[8,\\infty)$",
+   "$(-8,\\infty)$",
+   "$(-\\infty,-8]$",
+   "$[-8,\\infty)$"
+  ],
+  "answer": "D",
+  "solution": "Determine the set of values attained by $f$: range $=[-8,\\infty)$.",
+  "id": "MATH-FG-1157"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Piecewise and absolute value functions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Let $f(x)=\\begin{cases}x^2,&x<-1\\\\ 3x+1,&x\\ge-1\\end{cases}$. Find $f(-4)$.",
+  "options": [
+   "$48$",
+   "$16$",
+   "$17$",
+   "$-11$"
+  ],
+  "answer": "B",
+  "solution": "Since $x=-4$ < $-1$, use $x^2$: $f(-4)=16$.",
+  "id": "MATH-FG-1158"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\sqrt{x^2-1}$.",
+  "options": [
+   "$(-\\infty,-1]\\cup[1,\\infty)$",
+   "$[1,\\infty)$",
+   "$\\mathbb{R}$",
+   "$[-1,1]$"
+  ],
+  "answer": "A",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=(-\\infty,-1]\\cup[1,\\infty)$.",
+  "id": "MATH-FG-1159"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Evaluating functions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $f(x)=2x^{3}+x^{2}+2x-4$, find $f(-2)$.",
+  "options": [
+   "$-18$",
+   "$-10$",
+   "$-40$",
+   "$-20$"
+  ],
+  "answer": "D",
+  "solution": "Substitute $x=-2$: $f(-2)=-20$.",
+  "id": "MATH-FG-1160"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Absolute value equations and inequalities",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Solve $|x-2|=6$.",
+  "options": [
+   "$x=-4\\text{ or }x=8$",
+   "$x=8$",
+   "$x=4\\text{ or }x=-8$",
+   "$x=-8\\text{ or }x=-4$"
+  ],
+  "answer": "A",
+  "solution": "$x-2=\\pm6$.",
+  "id": "MATH-FG-1161"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Range of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the range of $f(x)=x^2+1$.",
+  "options": [
+   "$[1,\\infty)$",
+   "$[0,\\infty)$",
+   "$(1,\\infty)$",
+   "$\\mathbb{R}$"
+  ],
+  "answer": "A",
+  "solution": "Determine the set of values attained by $f$: range $=[1,\\infty)$.",
+  "id": "MATH-FG-1162"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=x^3+x$ is",
+  "options": [
+   "both even and odd",
+   "an odd function",
+   "neither even nor odd",
+   "an even function"
+  ],
+  "answer": "B",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1163"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Transformations of graphs",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The graph of $y=(x+6)^2+3$ is obtained from $y=x^2$ by shifting it",
+  "options": [
+   "6 units to the right and 3 units up",
+   "6 units to the left and 3 units down",
+   "6 units to the left and 3 units up",
+   "3 units to the left and 6 units up"
+  ],
+  "answer": "C",
+  "solution": "$y=f(x-h)+k$ shifts the graph $h$ units right (if $h>0$) and $k$ units up (if $k>0$).",
+  "id": "MATH-FG-1164"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Functions concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The greatest integer function $\\lfloor x\\rfloor$ is also called the",
+  "options": [
+   "identity function",
+   "modulus function",
+   "signum function",
+   "step function"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is step function.",
+  "id": "MATH-FG-1165"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Piecewise and absolute value functions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Let $f(x)=\\begin{cases}x^2,&x<-1\\\\ 3x+2,&x\\ge-1\\end{cases}$. Find $f(0)$.",
+  "options": [
+   "$-1$",
+   "$2$",
+   "$\\dfrac{1}{2}$",
+   "$3$"
+  ],
+  "answer": "B",
+  "solution": "Since $x=0$ \\ge $-1$, use $3x+2$: $f(0)=2$.",
+  "id": "MATH-FG-1166"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=|x|$ is",
+  "options": [
+   "both even and odd",
+   "neither even nor odd",
+   "an even function",
+   "an odd function"
+  ],
+  "answer": "C",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1167"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Absolute value equations and inequalities",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Solve $|x-3|<9$.",
+  "options": [
+   "$x<12$",
+   "$-12<x<6$",
+   "$-6<x<12$",
+   "$-5<x<13$"
+  ],
+  "answer": "C",
+  "solution": "$-9<x-3<9$ gives $-6<x<12$.",
+  "id": "MATH-FG-1168"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Range of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the range of $f(x)=5-x^2$.",
+  "options": [
+   "$(-\\infty,5)$",
+   "$\\mathbb{R}$",
+   "$(-\\infty,5]$",
+   "$[5,\\infty)$"
+  ],
+  "answer": "C",
+  "solution": "Determine the set of values attained by $f$: range $=(-\\infty,5]$.",
+  "id": "MATH-FG-1169"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The Fahrenheit temperature is given by $F=\\dfrac95C+32$. Find $F$ when $C=15$.",
+  "options": [
+   "$58$",
+   "$62$",
+   "$59$",
+   "$-59$"
+  ],
+  "answer": "C",
+  "solution": "$F=\\dfrac95(15)+32=59$.",
+  "id": "MATH-FG-1170"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The cost of producing $x$ items is $C(x)=433+4x$ rupees. Find the cost of producing 21 items.",
+  "options": [
+   "$517$",
+   "$84$",
+   "$1551$",
+   "$\\dfrac{517}{2}$"
+  ],
+  "answer": "A",
+  "solution": "$C(21)=433+4\\times21=517$.",
+  "id": "MATH-FG-1171"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\dfrac{1}{x^2-25}$.",
+  "options": [
+   "$\\mathbb{R}\\setminus\\{-5,5\\}$",
+   "$\\mathbb{R}$",
+   "$\\mathbb{R}\\setminus\\{5\\}$",
+   "$(-5,5)$"
+  ],
+  "answer": "A",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=\\mathbb{R}\\setminus\\{-5,5\\}$.",
+  "id": "MATH-FG-1172"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\sqrt{x^2-64}$.",
+  "options": [
+   "$[8,\\infty)$",
+   "$[-8,8]$",
+   "$(-\\infty,-8]\\cup[8,\\infty)$",
+   "$(-\\infty,-8)\\cup(8,\\infty)$"
+  ],
+  "answer": "C",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=(-\\infty,-8]\\cup[8,\\infty)$.",
+  "id": "MATH-FG-1173"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Piecewise and absolute value functions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Let $f(x)=\\begin{cases}x^2,&x<-2\\\\ 2x+5,&x\\ge-2\\end{cases}$. Find $f(-3)$.",
+  "options": [
+   "$-1$",
+   "$6$",
+   "$9$",
+   "$10$"
+  ],
+  "answer": "C",
+  "solution": "Since $x=-3$ < $-2$, use $x^2$: $f(-3)=9$.",
+  "id": "MATH-FG-1174"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Functions formulae and identities",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$\\log_a(x^n)$ equals",
+  "options": [
+   "$n\\log_a x$",
+   "$\\log_a x+n$",
+   "$x\\log_a n$",
+   "$(\\log_a x)^n$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $n\\log_a x$.",
+  "id": "MATH-FG-1175"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The cost of producing $x$ items is $C(x)=609+6x$ rupees. Find the cost of producing 14 items.",
+  "options": [
+   "$-693$",
+   "$690$",
+   "$693$",
+   "$696$"
+  ],
+  "answer": "C",
+  "solution": "$C(14)=609+6\\times14=693$.",
+  "id": "MATH-FG-1176"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Composition of functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $f(x)=-2x-4$ and $g(x)=x-3$, find $(g\\circ f)(x)$.",
+  "options": [
+   "$-2x+2$",
+   "$-x-7$",
+   "$-2x-7$",
+   "$-2x-6$"
+  ],
+  "answer": "C",
+  "solution": "$g(f(x))=-2x-7$.",
+  "id": "MATH-FG-1177"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Functions concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The graph of an odd function is symmetric about the",
+  "options": [
+   "line $y=x$",
+   "origin",
+   "$y$-axis",
+   "$x$-axis"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is origin.",
+  "id": "MATH-FG-1178"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Absolute value equations and inequalities",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Solve $|x-1|<2$.",
+  "options": [
+   "$x<-1\\text{ or }x>3$",
+   "$-3<x<1$",
+   "$-1<x<3$",
+   "$0<x<4$"
+  ],
+  "answer": "C",
+  "solution": "$-2<x-1<2$ gives $-1<x<3$.",
+  "id": "MATH-FG-1179"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=\\sec x$ is",
+  "options": [
+   "neither even nor odd",
+   "an even function",
+   "both even and odd",
+   "an odd function"
+  ],
+  "answer": "B",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1180"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Vertex and intercepts",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the equation of the axis of symmetry of $y=2x^{2}+16x+26$.",
+  "options": [
+   "$x=-4$",
+   "$x=4$",
+   "$x=-8$",
+   "$x=6$"
+  ],
+  "answer": "A",
+  "solution": "$x=-\\dfrac{b}{2a}=-4$.",
+  "id": "MATH-FG-1181"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Range of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the range of $f(x)=|x|-9$.",
+  "options": [
+   "$(-9,\\infty)$",
+   "$\\mathbb{R}$",
+   "$[-9,\\infty)$",
+   "$[9,\\infty)$"
+  ],
+  "answer": "C",
+  "solution": "Determine the set of values attained by $f$: range $=[-9,\\infty)$.",
+  "id": "MATH-FG-1182"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\dfrac{1}{\\sqrt{7-x}}$.",
+  "options": [
+   "$\\mathbb{R}\\setminus\\{7\\}$",
+   "$(7,\\infty)$",
+   "$(-\\infty,7)$",
+   "$\\mathbb{R}$"
+  ],
+  "answer": "C",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=(-\\infty,7)$.",
+  "id": "MATH-FG-1183"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The side of a square at time $t$ is $s=t+2$ cm. Find the area of the square at $t=3$.",
+  "options": [
+   "$25$",
+   "$23$",
+   "$22$",
+   "$28$"
+  ],
+  "answer": "A",
+  "solution": "$A=s^2=(3+2)^2=25$ cm$^2$.",
+  "id": "MATH-FG-1184"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=x\\cos x$ is",
+  "options": [
+   "neither even nor odd",
+   "both even and odd",
+   "an odd function",
+   "an even function"
+  ],
+  "answer": "C",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1185"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Functions concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A function that is both one-to-one and onto is called a",
+  "options": [
+   "bijection",
+   "constant function",
+   "injection only",
+   "relation"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is bijection.",
+  "id": "MATH-FG-1186"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Composition of functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $f(x)=3x-4$ and $g(x)=-2x-4$, find $(f\\circ g)(x)$.",
+  "options": [
+   "$-6x+4$",
+   "$-6x-15$",
+   "$-6x-16$",
+   "$x-16$"
+  ],
+  "answer": "C",
+  "solution": "$f(g(x))=-6x-16$.",
+  "id": "MATH-FG-1187"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Vertex and intercepts",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the $y$-intercept of the graph of $y=x^{2}-2x+4$.",
+  "options": [
+   "$12$",
+   "$4$",
+   "$2$",
+   "$1$"
+  ],
+  "answer": "B",
+  "solution": "Set $x=0$: $y=4$.",
+  "id": "MATH-FG-1188"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=x^4+x^3$ is",
+  "options": [
+   "neither even nor odd",
+   "an odd function",
+   "an even function",
+   "both even and odd"
+  ],
+  "answer": "A",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1189"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=x^3$ is",
+  "options": [
+   "neither even nor odd",
+   "an even function",
+   "an odd function",
+   "both even and odd"
+  ],
+  "answer": "C",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1190"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\sqrt{9-x}$.",
+  "options": [
+   "$\\mathbb{R}$",
+   "$(-\\infty,9]$",
+   "$[9,\\infty)$",
+   "$(-\\infty,-9]$"
+  ],
+  "answer": "B",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=(-\\infty,9]$.",
+  "id": "MATH-FG-1191"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Asymptotes",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the vertical asymptote of $y=\\dfrac{1}{x-2}+1$.",
+  "options": [
+   "$x=1$",
+   "$x=-2$",
+   "$y=2$",
+   "$x=2$"
+  ],
+  "answer": "D",
+  "solution": "The denominator vanishes at $x=2$.",
+  "id": "MATH-FG-1192"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=\\sin x$ is",
+  "options": [
+   "both even and odd",
+   "an even function",
+   "an odd function",
+   "neither even nor odd"
+  ],
+  "answer": "C",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1193"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Functions concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The graph of $f^{-1}$ is the reflection of the graph of $f$ in the line",
+  "options": [
+   "$y=0$",
+   "$y=x$",
+   "$y=-x$",
+   "$x=0$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $y=x$.",
+  "id": "MATH-FG-1194"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Piecewise and absolute value functions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Let $f(x)=\\begin{cases}x^2,&x<-1\\\\ 4x+3,&x\\ge-1\\end{cases}$. Find $f(0)$.",
+  "options": [
+   "$3$",
+   "$9$",
+   "$1$",
+   "$\\dfrac{3}{2}$"
+  ],
+  "answer": "A",
+  "solution": "Since $x=0$ \\ge $-1$, use $4x+3$: $f(0)=3$.",
+  "id": "MATH-FG-1195"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Range of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the range of $f(x)=|x|-5$.",
+  "options": [
+   "$(-\\infty,-5]$",
+   "$\\mathbb{R}$",
+   "$[-5,\\infty)$",
+   "$(-5,\\infty)$"
+  ],
+  "answer": "C",
+  "solution": "Determine the set of values attained by $f$: range $=[-5,\\infty)$.",
+  "id": "MATH-FG-1196"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Range of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the range of $f(x)=2-x^2$.",
+  "options": [
+   "$(-\\infty,2]$",
+   "$(-\\infty,2)$",
+   "$[2,\\infty)$",
+   "$(-\\infty,0]$"
+  ],
+  "answer": "A",
+  "solution": "Determine the set of values attained by $f$: range $=(-\\infty,2]$.",
+  "id": "MATH-FG-1197"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=e^x$ is",
+  "options": [
+   "both even and odd",
+   "an odd function",
+   "neither even nor odd",
+   "an even function"
+  ],
+  "answer": "C",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1198"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Functions concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The graph of the function $y=|x|$ is",
+  "options": [
+   "a circle",
+   "a parabola",
+   "a straight line",
+   "V-shaped with vertex at the origin"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is V-shaped with vertex at the origin.",
+  "id": "MATH-FG-1199"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Transformations of graphs",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The graph of $y=(x-1)^2-3$ is obtained from $y=x^2$ by shifting it",
+  "options": [
+   "1 units to the right and 3 units up",
+   "3 units to the right and 1 units down",
+   "1 units to the left and 3 units down",
+   "1 units to the right and 3 units down"
+  ],
+  "answer": "D",
+  "solution": "$y=f(x-h)+k$ shifts the graph $h$ units right (if $h>0$) and $k$ units up (if $k>0$).",
+  "id": "MATH-FG-1200"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Counting functions",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "How many functions can be defined from a set with 3 elements to a set with 4 elements?",
+  "options": [
+   "$-64$",
+   "$61$",
+   "$192$",
+   "$64$"
+  ],
+  "answer": "D",
+  "solution": "Each of the 3 elements has 4 choices: $4^{3}=64$.",
+  "id": "MATH-FG-1201"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Transformations of graphs",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The graph of $y=(x-1)^2-4$ is obtained from $y=x^2$ by shifting it",
+  "options": [
+   "4 units to the right and 1 units down",
+   "1 units to the right and 4 units up",
+   "1 units to the right and 4 units down",
+   "1 units to the left and 4 units down"
+  ],
+  "answer": "C",
+  "solution": "$y=f(x-h)+k$ shifts the graph $h$ units right (if $h>0$) and $k$ units up (if $k>0$).",
+  "id": "MATH-FG-1202"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Range of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the range of $f(x)=|x|-7$.",
+  "options": [
+   "$[7,\\infty)$",
+   "$[-7,\\infty)$",
+   "$(-7,\\infty)$",
+   "$(-\\infty,-7]$"
+  ],
+  "answer": "B",
+  "solution": "Determine the set of values attained by $f$: range $=[-7,\\infty)$.",
+  "id": "MATH-FG-1203"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Range of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the range of $f(x)=9-x^2$.",
+  "options": [
+   "$(-\\infty,9)$",
+   "$[9,\\infty)$",
+   "$(-\\infty,9]$",
+   "$(-\\infty,0]$"
+  ],
+  "answer": "C",
+  "solution": "Determine the set of values attained by $f$: range $=(-\\infty,9]$.",
+  "id": "MATH-FG-1204"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Absolute value equations and inequalities",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Solve $|x-9|>9$.",
+  "options": [
+   "$x<-18\\text{ or }x>0$",
+   "$x>18$",
+   "$x<0$",
+   "$x<0\\text{ or }x>18$"
+  ],
+  "answer": "D",
+  "solution": "Either $x-9>9$ or $x-9<-9$.",
+  "id": "MATH-FG-1205"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Functions concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The graph of $y=\\log_a x$ always passes through the point",
+  "options": [
+   "$(1,0)$",
+   "$(0,1)$",
+   "$(0,0)$",
+   "$(a,a)$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $(1,0)$.",
+  "id": "MATH-FG-1206"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Range of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the range of $f(x)=3x+9$.",
+  "options": [
+   "$(-\\infty,9]$",
+   "$\\mathbb{R}$",
+   "$[0,\\infty)$",
+   "$[9,\\infty)$"
+  ],
+  "answer": "B",
+  "solution": "Determine the set of values attained by $f$: range $=\\mathbb{R}$.",
+  "id": "MATH-FG-1207"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The cost of producing $x$ items is $C(x)=656+5x$ rupees. Find the cost of producing 18 items.",
+  "options": [
+   "$-746$",
+   "$743$",
+   "$744$",
+   "$746$"
+  ],
+  "answer": "D",
+  "solution": "$C(18)=656+5\\times18=746$.",
+  "id": "MATH-FG-1208"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Composition of functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $f(x)=-x$ and $g(x)=x+4$, find $(g\\circ f)(x)$.",
+  "options": [
+   "$-x-4$",
+   "$-x+4$",
+   "$4$",
+   "$-x+5$"
+  ],
+  "answer": "B",
+  "solution": "$g(f(x))=-x+4$.",
+  "id": "MATH-FG-1209"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Functions concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The domain of $f(x)=\\ln x$ is",
+  "options": [
+   "$[0,\\infty)$",
+   "$\\mathbb{R}$",
+   "$(-\\infty,0)$",
+   "$(0,\\infty)$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $(0,\\infty)$.",
+  "id": "MATH-FG-1210"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Evaluating functions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $f(x)=x^{3}-3x^{2}-x-2$, find $f(-1)$.",
+  "options": [
+   "$-3$",
+   "$-15$",
+   "$-5$",
+   "$-7$"
+  ],
+  "answer": "C",
+  "solution": "Substitute $x=-1$: $f(-1)=-5$.",
+  "id": "MATH-FG-1211"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The cost of producing $x$ items is $C(x)=880+8x$ rupees. Find the cost of producing 16 items.",
+  "options": [
+   "$504$",
+   "$1008$",
+   "$-1008$",
+   "$\\dfrac{1}{1008}$"
+  ],
+  "answer": "B",
+  "solution": "$C(16)=880+8\\times16=1008$.",
+  "id": "MATH-FG-1212"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Evaluating functions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $f(x)=2x^{3}+4x^{2}+2x+5$, find $f(2)$.",
+  "options": [
+   "$-41$",
+   "$\\dfrac{41}{2}$",
+   "$41$",
+   "$123$"
+  ],
+  "answer": "C",
+  "solution": "Substitute $x=2$: $f(2)=41$.",
+  "id": "MATH-FG-1213"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Range of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the range of $f(x)=6-x^2$.",
+  "options": [
+   "$\\mathbb{R}$",
+   "$(-\\infty,6)$",
+   "$(-\\infty,6]$",
+   "$(-\\infty,0]$"
+  ],
+  "answer": "C",
+  "solution": "Determine the set of values attained by $f$: range $=(-\\infty,6]$.",
+  "id": "MATH-FG-1214"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Asymptotes",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the horizontal asymptote of $y=\\dfrac{1}{x-4}+7$.",
+  "options": [
+   "$y=7$",
+   "$y=-7$",
+   "$y=4$",
+   "$x=7$"
+  ],
+  "answer": "A",
+  "solution": "As $x\\to\\infty$, $\\dfrac{1}{x-4}\\to0$, so $y\\to7$.",
+  "id": "MATH-FG-1215"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Functions concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The range of $f(x)=\\sin x$ is",
+  "options": [
+   "$[0,1]$",
+   "$(-1,1)$",
+   "$[-1,1]$",
+   "$\\mathbb{R}$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $[-1,1]$.",
+  "id": "MATH-FG-1216"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Evaluating functions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $f(x)=x^{3}-4x^{2}+3x-1$, find $f(1)$.",
+  "options": [
+   "$-1$",
+   "$0$",
+   "$2$",
+   "$1$"
+  ],
+  "answer": "A",
+  "solution": "Substitute $x=1$: $f(1)=-1$.",
+  "id": "MATH-FG-1217"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Functions concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "An exponential function $y=a^x$ with $a>1$ is",
+  "options": [
+   "periodic",
+   "decreasing",
+   "increasing",
+   "constant"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is increasing.",
+  "id": "MATH-FG-1218"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Inverse functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $f(x)=\\dfrac{x+2}{x+1}$, then $f(3)$ equals",
+  "options": [
+   "$\\dfrac{5}{4}$",
+   "$\\dfrac{13}{4}$",
+   "$\\dfrac{5}{8}$",
+   "$-\\dfrac{5}{4}$"
+  ],
+  "answer": "A",
+  "solution": "Substitute: $\\dfrac{3+2}{3+1}=\\dfrac{5}{4}$.",
+  "id": "MATH-FG-1219"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Piecewise and absolute value functions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Let $f(x)=\\begin{cases}x^2,&x<-2\\\\ 6x+1,&x\\ge-2\\end{cases}$. Find $f(-2)$.",
+  "options": [
+   "$-10$",
+   "$-22$",
+   "$-11$",
+   "$-8$"
+  ],
+  "answer": "C",
+  "solution": "Since $x=-2$ \\ge $-2$, use $6x+1$: $f(-2)=-11$.",
+  "id": "MATH-FG-1220"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The side of a square at time $t$ is $s=t+9$ cm. Find the area of the square at $t=1$.",
+  "options": [
+   "$200$",
+   "$50$",
+   "$10$",
+   "$100$"
+  ],
+  "answer": "D",
+  "solution": "$A=s^2=(1+9)^2=100$ cm$^2$.",
+  "id": "MATH-FG-1221"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Transformations of graphs",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The graph of $y=(x-1)^2+6$ is obtained from $y=x^2$ by shifting it",
+  "options": [
+   "6 units to the right and 1 units up",
+   "1 units to the left and 6 units up",
+   "1 units to the right and 6 units up",
+   "1 units to the right and 6 units down"
+  ],
+  "answer": "C",
+  "solution": "$y=f(x-h)+k$ shifts the graph $h$ units right (if $h>0$) and $k$ units up (if $k>0$).",
+  "id": "MATH-FG-1222"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=\\dfrac1x$ is",
+  "options": [
+   "an even function",
+   "an odd function",
+   "both even and odd",
+   "neither even nor odd"
+  ],
+  "answer": "B",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1223"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A taxi charges a fixed fare of Rs. 60 plus Rs. 12 per kilometre. What is the fare for a 17 km trip?",
+  "options": [
+   "$792$",
+   "$262$",
+   "$264$",
+   "$132$"
+  ],
+  "answer": "C",
+  "solution": "Fare $=60+12\\times17=264$.",
+  "id": "MATH-FG-1224"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Functions concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A relation in which every element of the domain has exactly one image is called a",
+  "options": [
+   "sequence only",
+   "one-to-many relation",
+   "function",
+   "inequality"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is function.",
+  "id": "MATH-FG-1225"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Asymptotes",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the horizontal asymptote of $y=\\dfrac{1}{x-7}+5$.",
+  "options": [
+   "$y=7$",
+   "$x=5$",
+   "$y=5$",
+   "$y=-5$"
+  ],
+  "answer": "C",
+  "solution": "As $x\\to\\infty$, $\\dfrac{1}{x-7}\\to0$, so $y\\to5$.",
+  "id": "MATH-FG-1226"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the domain of $f(x)=\\dfrac{1}{\\sqrt{6-x}}$.",
+  "options": [
+   "$(-\\infty,6)$",
+   "$\\mathbb{R}$",
+   "$\\mathbb{R}\\setminus\\{6\\}$",
+   "$(-\\infty,6]$"
+  ],
+  "answer": "A",
+  "solution": "The expression is defined exactly when the quantity under the root / in the denominator / inside the logarithm is admissible: domain $=(-\\infty,6)$.",
+  "id": "MATH-FG-1227"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Transformations of graphs",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The graph of $y=(x+4)^2+6$ is obtained from $y=x^2$ by shifting it",
+  "options": [
+   "4 units to the left and 6 units up",
+   "6 units to the left and 4 units up",
+   "4 units to the left and 6 units down",
+   "4 units to the right and 6 units up"
+  ],
+  "answer": "A",
+  "solution": "$y=f(x-h)+k$ shifts the graph $h$ units right (if $h>0$) and $k$ units up (if $k>0$).",
+  "id": "MATH-FG-1228"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Composition of functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $f(x)=2x-2$ and $g(x)=-2x-4$, find $f(g(3))$.",
+  "options": [
+   "$-20$",
+   "$-\\dfrac{1}{22}$",
+   "$-21$",
+   "$-22$"
+  ],
+  "answer": "D",
+  "solution": "$g(3)=-10$, so $f(g(3))=f(-10)=-22$.",
+  "id": "MATH-FG-1229"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A taxi charges a fixed fare of Rs. 60 plus Rs. 20 per kilometre. A passenger paid Rs. 340. How many kilometres did he travel?",
+  "options": [
+   "$42$",
+   "$7$",
+   "$15$",
+   "$14$"
+  ],
+  "answer": "D",
+  "solution": "$60+20x=340$ gives $x=14$.",
+  "id": "MATH-FG-1230"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Inverse functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the inverse of the function $f(x)=2x+2$.",
+  "options": [
+   "$f^{-1}(x)=\\dfrac{x+2}{2}$",
+   "$f^{-1}(x)=\\dfrac{x-2}{2}$",
+   "$f^{-1}(x)=\\dfrac{x-2}{-2}$",
+   "$f^{-1}(x)=\\dfrac{2}{x+2}$"
+  ],
+  "answer": "B",
+  "solution": "Let $y=2x+2$ and solve for $x$: $x=\\dfrac{x-2}{2}$.",
+  "id": "MATH-FG-1231"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Transformations of graphs",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The graph of $y=(x-2)^2-1$ is obtained from $y=x^2$ by shifting it",
+  "options": [
+   "2 units to the left and 1 units down",
+   "2 units to the right and 1 units down",
+   "2 units to the right and 1 units up",
+   "1 units to the right and 2 units down"
+  ],
+  "answer": "B",
+  "solution": "$y=f(x-h)+k$ shifts the graph $h$ units right (if $h>0$) and $k$ units up (if $k>0$).",
+  "id": "MATH-FG-1232"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Counting functions",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "How many functions can be defined from a set with 3 elements to a set with 2 elements?",
+  "options": [
+   "$10$",
+   "$6$",
+   "$16$",
+   "$8$"
+  ],
+  "answer": "D",
+  "solution": "Each of the 3 elements has 2 choices: $2^{3}=8$.",
+  "id": "MATH-FG-1233"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Vertex and intercepts",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the $y$-intercept of the graph of $y=3x^{2}-24x+45$.",
+  "options": [
+   "$45$",
+   "$42$",
+   "$-45$",
+   "$\\dfrac{1}{45}$"
+  ],
+  "answer": "A",
+  "solution": "Set $x=0$: $y=45$.",
+  "id": "MATH-FG-1234"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Even and odd functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=x^2+x$ is",
+  "options": [
+   "an odd function",
+   "neither even nor odd",
+   "an even function",
+   "both even and odd"
+  ],
+  "answer": "B",
+  "solution": "Compute $f(-x)$ and compare it with $f(x)$ and $-f(x)$.",
+  "id": "MATH-FG-1235"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Range of a function",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Find the range of $f(x)=\\sqrt{x}+5$.",
+  "options": [
+   "$[0,\\infty)$",
+   "$(5,\\infty)$",
+   "$(-\\infty,5]$",
+   "$[5,\\infty)$"
+  ],
+  "answer": "D",
+  "solution": "Determine the set of values attained by $f$: range $=[5,\\infty)$.",
+  "id": "MATH-FG-1236"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Applications of functions",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A taxi charges a fixed fare of Rs. 50 plus Rs. 15 per kilometre. What is the fare for a 19 km trip?",
+  "options": [
+   "$337$",
+   "$333$",
+   "$335$",
+   "$334$"
+  ],
+  "answer": "C",
+  "solution": "Fare $=50+15\\times19=335$.",
+  "id": "MATH-FG-1237"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Evaluating functions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $f(x)=2x^{3}+5x^{2}+4x-6$, find $f(-3)$.",
+  "options": [
+   "$-29$",
+   "$-27$",
+   "$-\\dfrac{1}{27}$",
+   "$-\\dfrac{27}{2}$"
+  ],
+  "answer": "B",
+  "solution": "Substitute $x=-3$: $f(-3)=-27$.",
+  "id": "MATH-FG-1238"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Functions formulae and identities",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$\\log_a\\left(\\dfrac xy\\right)$ equals",
+  "options": [
+   "$\\log_a(x-y)$",
+   "$\\log_a x-\\log_a y$",
+   "$\\dfrac{\\log_a x}{\\log_a y}$",
+   "$\\log_a x+\\log_a y$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $\\log_a x-\\log_a y$.",
+  "id": "MATH-FG-1239"
+ },
+ {
+  "topic": "Functions & Graphs",
+  "subtopic": "Transformations of graphs",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The graph of $y=(x-3)^2-4$ is obtained from $y=x^2$ by shifting it",
+  "options": [
+   "3 units to the left and 4 units down",
+   "3 units to the right and 4 units down",
+   "3 units to the right and 4 units up",
+   "4 units to the right and 3 units down"
+  ],
+  "answer": "B",
+  "solution": "$y=f(x-h)+k$ shifts the graph $h$ units right (if $h>0$) and $k$ units up (if $k>0$).",
+  "id": "MATH-FG-1240"
+ }
+]

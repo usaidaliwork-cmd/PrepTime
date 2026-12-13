@@ -1,0 +1,1922 @@
+[
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A capacitor of capacitance C is charged to potential V. If the capacitance is increased ten-fold with all other quantities held constant, what happens to the stored energy?",
+  "options": [
+   "It becomes ten times as large",
+   "It becomes five times as large",
+   "It remains unchanged",
+   "It becomes one-tenth of its value"
+  ],
+  "answer": "A",
+  "solution": "stored energy ∝ (capacitance)^(1), so changing the capacitance by a factor 10 changes the stored energy by 10^(1) = 10.",
+  "id": "PHY-ES-1001"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "Which expression gives the potential of a point charge q at distance r?",
+  "options": [
+   "kqr",
+   "kq²/r",
+   "kq/r",
+   "kq/r²"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is kq/r.",
+  "id": "PHY-ES-1002"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "Coulomb's law",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Two point charges of 1 µC and 8 µC are placed 5 cm apart in vacuum. What is the magnitude of the force between them? (k = 9.0 × 10⁹ N·m²/C².)",
+  "options": [
+   "1.44 N",
+   "28.8 N",
+   "0.00288 N",
+   "115 N"
+  ],
+  "answer": "B",
+  "solution": "F = kq₁q₂/r² = 9×10⁹×1×10⁻⁶×8×10⁻⁶/(5×10⁻²)² = 28.8 N.",
+  "id": "PHY-ES-1003"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "One volt is equal to",
+  "options": [
+   "1 C/J",
+   "1 J·C",
+   "1 J/C",
+   "1 N/C"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is 1 J/C.",
+  "id": "PHY-ES-1004"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electric field",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A positive test charge of 8.0 × 10⁻⁶ C experiences an electric force of 0.1 N. What is the magnitude of the electric field?",
+  "options": [
+   "8.0×10⁻⁷ N/C",
+   "1.25×10⁵ N/C",
+   "1.25×10⁴ N/C",
+   "8.0×10⁻⁵ N/C"
+  ],
+  "answer": "C",
+  "solution": "E = F/q = 0.1/8×10⁻⁶ = 1.25×10⁴ N/C.",
+  "id": "PHY-ES-1005"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electric field",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "What is the magnitude of the electric field at a distance of 0.5 m from a point charge of 1 µC? (k = 9.0 × 10⁹ N·m²/C².)",
+  "options": [
+   "9.0×10³ N/C",
+   "2.25×10³ N/C",
+   "3.6×10⁴ N/C",
+   "1.8×10⁴ N/C"
+  ],
+  "answer": "C",
+  "solution": "E = kq/r² = 3.6×10⁴ N/C.",
+  "id": "PHY-ES-1006"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The SI unit of electric potential is the",
+  "options": [
+   "farad",
+   "coulomb",
+   "tesla",
+   "volt"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is volt.",
+  "id": "PHY-ES-1007"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electric field",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A positive test charge of 6.0 × 10⁻⁶ C experiences an electric force of 0.08 N. What is the magnitude of the electric field?",
+  "options": [
+   "1.33×10⁴ N/C",
+   "1.33×10⁵ N/C",
+   "4.8×10⁻⁷ N/C",
+   "7.5×10⁻⁵ N/C"
+  ],
+  "answer": "A",
+  "solution": "E = F/q = 0.08/6×10⁻⁶ = 1.33×10⁴ N/C.",
+  "id": "PHY-ES-1008"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "Gauss's law",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the net electric flux through a closed surface enclosing a charge of 8 µC? (ε₀ = 8.85 × 10⁻¹² C²/N·m².)",
+  "options": [
+   "9.04×10⁵ N·m²/C",
+   "7.2×10⁴ N·m²/C",
+   "1.11×10⁻⁶ N·m²/C",
+   "1.14×10⁷ N·m²/C"
+  ],
+  "answer": "A",
+  "solution": "Φ = Q/ε₀ = 9.04×10⁵ N·m²/C.",
+  "id": "PHY-ES-1009"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A parallel-plate capacitor has C = ε₀A/d. If the plate area is quadrupled with all other quantities held constant, what happens to the capacitance?",
+  "options": [
+   "It becomes sixteen times as large",
+   "It becomes one-quarter of its value",
+   "It becomes four times as large",
+   "It remains unchanged"
+  ],
+  "answer": "C",
+  "solution": "capacitance ∝ (plate area)^(1), so changing the plate area by a factor 4 changes the capacitance by 4^(1) = 4.",
+  "id": "PHY-ES-1010"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatic quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in F?",
+  "options": [
+   "electric charge",
+   "permittivity of free space",
+   "electric potential",
+   "capacitance"
+  ],
+  "answer": "D",
+  "solution": "The SI unit of capacitance is F.",
+  "id": "PHY-ES-1011"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electric potential",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "How much work is needed to move a 1 µC charge through a potential difference of 50 V?",
+  "options": [
+   "5.0×10¹ J",
+   "5.0×10⁷ J",
+   "5.0×10⁻⁸ J",
+   "5.0×10⁻⁵ J"
+  ],
+  "answer": "D",
+  "solution": "W = qΔV = 1×10⁻⁶×50 = 5.0×10⁻⁵ J.",
+  "id": "PHY-ES-1012"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A point charge produces an electric potential. If the distance from the charge is halved with all other quantities held constant, what happens to the potential?",
+  "options": [
+   "It remains unchanged",
+   "It is halved",
+   "It becomes four times as large",
+   "It doubles"
+  ],
+  "answer": "D",
+  "solution": "potential ∝ (distance from the charge)^(-1), so changing the distance from the charge by a factor 1/2 changes the potential by 1/2^(-1) = 2.",
+  "id": "PHY-ES-1013"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "net force from two charges",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A charge q₃ = −6 µC is at the origin. Charge q₁ = +6 µC is on the y-axis at 3 cm and charge q₂ = +8 µC is on the x-axis at 5 cm. What is the magnitude of the net electrostatic force on q₃? (k = 9.0 × 10⁹ N·m²/C².)",
+  "options": [
+   "399 N",
+   "62200 N",
+   "187 N",
+   "266 N"
+  ],
+  "answer": "A",
+  "solution": "F₁ = 360 N (along +y), F₂ = 173 N (along +x); F = √(F₁² + F₂²) = 399 N.",
+  "id": "PHY-ES-1014"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A point charge produces an electric potential. If the distance from the charge is reduced to one-quarter with all other quantities held constant, what happens to the potential?",
+  "options": [
+   "It becomes sixteen times as large",
+   "It doubles",
+   "It becomes one-quarter of its value",
+   "It becomes four times as large"
+  ],
+  "answer": "D",
+  "solution": "potential ∝ (distance from the charge)^(-1), so changing the distance from the charge by a factor 1/4 changes the potential by 1/4^(-1) = 4.",
+  "id": "PHY-ES-1015"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "applied electrostatics",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A photocopier drum is charged and then toner particles stick to it. This works because",
+  "options": [
+   "the drum is magnetic",
+   "like charges attract",
+   "toner is radioactive",
+   "oppositely charged bodies attract"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is oppositely charged bodies attract.",
+  "id": "PHY-ES-1016"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "Gauss's law",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the net electric flux through a closed surface enclosing a charge of 3 µC? (ε₀ = 8.85 × 10⁻¹² C²/N·m².)",
+  "options": [
+   "3.39×10⁵ N·m²/C",
+   "2.65×10⁻¹⁷ N·m²/C",
+   "2.95×10⁻⁶ N·m²/C",
+   "4.26×10⁶ N·m²/C"
+  ],
+  "answer": "A",
+  "solution": "Φ = Q/ε₀ = 3.39×10⁵ N·m²/C.",
+  "id": "PHY-ES-1017"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "charge quantization",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "How much charge do 1.0×10¹⁰ excess electrons carry? (e = 1.6 × 10⁻¹⁹ C.)",
+  "options": [
+   "1.6×10⁻⁶ C",
+   "1.6×10⁻¹² C",
+   "1.6×10⁻⁹ C",
+   "1.6×10⁻²⁹ C"
+  ],
+  "answer": "C",
+  "solution": "Q = ne = 1.6×10⁻⁹ C.",
+  "id": "PHY-ES-1018"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "charge quantization",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "How much charge do 2.0×10¹⁰ excess electrons carry? (e = 1.6 × 10⁻¹⁹ C.)",
+  "options": [
+   "3.2×10⁻⁹ C",
+   "3.2×10⁻⁶ C",
+   "8.0×10⁻³⁰ C",
+   "1.25×10²⁹ C"
+  ],
+  "answer": "A",
+  "solution": "Q = ne = 3.2×10⁻⁹ C.",
+  "id": "PHY-ES-1019"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Two point charges interact via Coulomb's law. If the distance is halved with all other quantities held constant, what happens to the force between them?",
+  "options": [
+   "It becomes eight times as large",
+   "It becomes four times as large",
+   "It remains unchanged",
+   "It becomes one-quarter of its value"
+  ],
+  "answer": "B",
+  "solution": "force between them ∝ (distance)^(-2), so changing the distance by a factor 1/2 changes the force between them by 1/2^(-2) = 4.",
+  "id": "PHY-ES-1020"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The electric flux is maximum when the surface is",
+  "options": [
+   "at 45° to the field",
+   "perpendicular to the field",
+   "zero in area",
+   "parallel to the field"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is perpendicular to the field.",
+  "id": "PHY-ES-1021"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "applied electrostatics",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A tall building is protected by a pointed lightning conductor. The main reason for the pointed tip is",
+  "options": [
+   "it reduces the building's weight",
+   "it attracts magnetic fields",
+   "charge leaks easily from sharp points (action of points)",
+   "pointed metal is a better insulator"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is charge leaks easily from sharp points (action of points).",
+  "id": "PHY-ES-1022"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A point charge produces an electric potential. If the distance from the charge is tripled with all other quantities held constant, what happens to the potential?",
+  "options": [
+   "It triples",
+   "It becomes one-third of its value",
+   "It remains unchanged",
+   "It becomes one-ninth of its value"
+  ],
+  "answer": "B",
+  "solution": "potential ∝ (distance from the charge)^(-1), so changing the distance from the charge by a factor 3 changes the potential by 3^(-1) = 1/3.",
+  "id": "PHY-ES-1023"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "Gauss's law",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the net electric flux through a closed surface enclosing a charge of 10 µC? (ε₀ = 8.85 × 10⁻¹² C²/N·m².)",
+  "options": [
+   "8.85×10⁻¹⁷ N·m²/C",
+   "8.85×10⁻⁷ N·m²/C",
+   "1.13×10⁶ N·m²/C",
+   "9.0×10⁴ N·m²/C"
+  ],
+  "answer": "C",
+  "solution": "Φ = Q/ε₀ = 1.13×10⁶ N·m²/C.",
+  "id": "PHY-ES-1024"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatic quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of electric potential?",
+  "options": [
+   "V",
+   "C",
+   "J",
+   "N/C"
+  ],
+  "answer": "A",
+  "solution": "Electric potential has SI unit V.",
+  "id": "PHY-ES-1025"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electron in a field",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "An electron is accelerated from rest through a potential difference of 1000 V. What kinetic energy does it gain? (e = 1.6 × 10⁻¹⁹ C.)",
+  "options": [
+   "1.6×10⁻²² J",
+   "8.0×10⁻¹⁷ J",
+   "1.6×10⁻¹⁶ J",
+   "3.2×10⁻¹⁶ J"
+  ],
+  "answer": "C",
+  "solution": "KE = eV = 1.6×10⁻¹⁹×1000 = 1.6×10⁻¹⁶ J.",
+  "id": "PHY-ES-1026"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electron in a field",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "An electron is accelerated from rest through a potential difference of 100 V. What kinetic energy does it gain? (e = 1.6 × 10⁻¹⁹ C.)",
+  "options": [
+   "8.0×10⁻¹⁸ J",
+   "1.6×10⁻¹⁷ J",
+   "3.2×10⁻¹⁷ J",
+   "6.25×10²⁰ J"
+  ],
+  "answer": "B",
+  "solution": "KE = eV = 1.6×10⁻¹⁹×100 = 1.6×10⁻¹⁷ J.",
+  "id": "PHY-ES-1027"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electric field",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A charge of 2 µC is placed in a uniform electric field of 2000 N/C. What is the force on it?",
+  "options": [
+   "4.0 N",
+   "4.0×10⁻⁶ N",
+   "4.0×10⁻³ N",
+   "1.0×10⁹ N"
+  ],
+  "answer": "C",
+  "solution": "F = qE = 2×10⁻⁶×2000 = 4.0×10⁻³ N.",
+  "id": "PHY-ES-1028"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A capacitor of capacitance C is charged to potential V. If the potential difference is reduced to one-third with all other quantities held constant, what happens to the stored energy?",
+  "options": [
+   "It triples",
+   "It becomes nine times as large",
+   "It becomes one-ninth of its value",
+   "It becomes one-third of its value"
+  ],
+  "answer": "C",
+  "solution": "stored energy ∝ (potential difference)^(2), so changing the potential difference by a factor 1/3 changes the stored energy by 1/3^(2) = 1/9.",
+  "id": "PHY-ES-1029"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Electrostatic force is",
+  "options": [
+   "a non-conservative force",
+   "a conservative force",
+   "a contact force only",
+   "always attractive"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is a conservative force.",
+  "id": "PHY-ES-1030"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equivalent capacitance of capacitors in series is",
+  "options": [
+   "less than the smallest capacitance",
+   "the sum",
+   "greater than the largest",
+   "the product"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is less than the smallest capacitance.",
+  "id": "PHY-ES-1031"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatic quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "What are the dimensions of electric charge?",
+  "options": [
+   "MLT⁻³A⁻¹",
+   "AT",
+   "M⁻¹L⁻²T⁴A²",
+   "M⁻¹L⁻³T⁴A²"
+  ],
+  "answer": "B",
+  "solution": "Dimensions of electric charge: AT.",
+  "id": "PHY-ES-1032"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The electric potential energy of two like charges, as they are brought closer,",
+  "options": [
+   "decreases",
+   "increases",
+   "becomes zero",
+   "stays the same"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is increases.",
+  "id": "PHY-ES-1033"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electric field",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "What is the magnitude of the electric field at a distance of 0.1 m from a point charge of 1 µC? (k = 9.0 × 10⁹ N·m²/C².)",
+  "options": [
+   "9.0×10⁴ N/C",
+   "2.25×10⁵ N/C",
+   "3.6×10⁶ N/C",
+   "9.0×10⁵ N/C"
+  ],
+  "answer": "D",
+  "solution": "E = kq/r² = 9.0×10⁵ N/C.",
+  "id": "PHY-ES-1034"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "net force from two charges",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A charge q₃ = −2 µC is at the origin. Charge q₁ = +4 µC is on the y-axis at 4 cm and charge q₂ = +4 µC is on the x-axis at 8 cm. What is the magnitude of the net electrostatic force on q₃? (k = 9.0 × 10⁹ N·m²/C².)",
+  "options": [
+   "45 N",
+   "28.1 N",
+   "46.4 N",
+   "33.7 N"
+  ],
+  "answer": "C",
+  "solution": "F₁ = 45 N (along +y), F₂ = 11.2 N (along +x); F = √(F₁² + F₂²) = 46.4 N.",
+  "id": "PHY-ES-1035"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "applied electrostatics",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A balloon rubbed on hair sticks to a wall. This is best explained by",
+  "options": [
+   "gravity",
+   "magnetism",
+   "induced charges on the wall surface",
+   "the nuclear force"
+  ],
+  "answer": "C",
+  "solution": "The charged balloon polarises the neutral wall, attracting it.",
+  "id": "PHY-ES-1036"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The time constant of an RC circuit is",
+  "options": [
+   "1/RC",
+   "R/C",
+   "C/R",
+   "RC"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is RC.",
+  "id": "PHY-ES-1037"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A parallel-plate capacitor has C = ε₀A/d. If the plate area is halved with all other quantities held constant, what happens to the capacitance?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It doubles",
+   "It remains unchanged",
+   "It is halved"
+  ],
+  "answer": "D",
+  "solution": "capacitance ∝ (plate area)^(1), so changing the plate area by a factor 1/2 changes the capacitance by 1/2^(1) = 1/2.",
+  "id": "PHY-ES-1038"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Introducing a dielectric between capacitor plates",
+  "options": [
+   "makes it zero",
+   "does not change it",
+   "increases the capacitance",
+   "decreases the capacitance"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is increases the capacitance.",
+  "id": "PHY-ES-1039"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Coulomb's force between two point charges is",
+  "options": [
+   "inversely proportional to the distance",
+   "proportional to the product of the charges and inversely proportional to the square of the distance",
+   "independent of the charges",
+   "proportional to the distance"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is proportional to the product of the charges and inversely proportional to the square of the distance.",
+  "id": "PHY-ES-1040"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatic quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of capacitance?",
+  "options": [
+   "N·m²/C",
+   "V",
+   "N/C",
+   "F"
+  ],
+  "answer": "D",
+  "solution": "Capacitance has SI unit F.",
+  "id": "PHY-ES-1041"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Charge is said to be quantised because",
+  "options": [
+   "it is conserved",
+   "it exists in integral multiples of the electron charge",
+   "it can be positive or negative",
+   "it moves in conductors"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is it exists in integral multiples of the electron charge.",
+  "id": "PHY-ES-1042"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The unit of permittivity ε₀ is",
+  "options": [
+   "C²/N·m²",
+   "F·m",
+   "N·m²/C²",
+   "C/N"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is C²/N·m².",
+  "id": "PHY-ES-1043"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Capacitors in parallel have",
+  "options": [
+   "zero net capacitance",
+   "the same energy in each",
+   "the same charge on each",
+   "the same voltage across each"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is the same voltage across each.",
+  "id": "PHY-ES-1044"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A uniform field E exists between plates. If the electric field is reduced to one-third with all other quantities held constant, what happens to the force on a given charge?",
+  "options": [
+   "It becomes one-third of its value",
+   "It remains unchanged",
+   "It triples",
+   "It becomes one-ninth of its value"
+  ],
+  "answer": "A",
+  "solution": "force on a given charge ∝ (electric field)^(1), so changing the electric field by a factor 1/3 changes the force on a given charge by 1/3^(1) = 1/3.",
+  "id": "PHY-ES-1045"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The electric field between two oppositely charged parallel plates is",
+  "options": [
+   "zero",
+   "uniform",
+   "non-uniform",
+   "decreasing with distance"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is uniform.",
+  "id": "PHY-ES-1046"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Capacitors in series have",
+  "options": [
+   "the sum of capacitances",
+   "no charge",
+   "the same charge on each",
+   "the same voltage across each"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is the same charge on each.",
+  "id": "PHY-ES-1047"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "applied electrostatics",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A camera flash stores energy in a capacitor. Doubling the voltage across the capacitor makes the stored energy",
+  "options": [
+   "four times larger",
+   "twice as large",
+   "unchanged",
+   "half as large"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is four times larger.",
+  "id": "PHY-ES-1048"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "capacitor",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An air capacitor of 1 µF is completely filled with a dielectric of dielectric constant 4. What is the new capacitance?",
+  "options": [
+   "4 µF",
+   "16 µF",
+   "0.25 µF",
+   "1 µF"
+  ],
+  "answer": "A",
+  "solution": "C' = KC = 4 µF.",
+  "id": "PHY-ES-1049"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "Which expression relates field and potential difference between parallel plates?",
+  "options": [
+   "E = V²/d",
+   "E = V/d",
+   "E = Vd",
+   "E = d/V"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is E = V/d.",
+  "id": "PHY-ES-1050"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The farad is the unit of",
+  "options": [
+   "resistance",
+   "charge",
+   "inductance",
+   "capacitance"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is capacitance.",
+  "id": "PHY-ES-1051"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "capacitor",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An air capacitor of 2 µF is completely filled with a dielectric of dielectric constant 3. What is the new capacitance?",
+  "options": [
+   "5 µF",
+   "6 µF",
+   "0.667 µF",
+   "18 µF"
+  ],
+  "answer": "B",
+  "solution": "C' = KC = 6 µF.",
+  "id": "PHY-ES-1052"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "capacitor",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Capacitors of 2 µF and 3 µF are connected in series. What is the equivalent capacitance?",
+  "options": [
+   "2.5 µF",
+   "5 µF",
+   "1.2 µF",
+   "1 µF"
+  ],
+  "answer": "C",
+  "solution": "1/C = 1/C₁ + 1/C₂ ⇒ C = 1.2 µF.",
+  "id": "PHY-ES-1053"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Equipotential surfaces are always",
+  "options": [
+   "spherical",
+   "perpendicular to field lines",
+   "parallel to field lines",
+   "zero in potential"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is perpendicular to field lines.",
+  "id": "PHY-ES-1054"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A capacitor of capacitance C is charged to potential V. If the potential difference is halved with all other quantities held constant, what happens to the stored energy?",
+  "options": [
+   "It becomes one-eighth of its value",
+   "It becomes one-quarter of its value",
+   "It is halved",
+   "It becomes four times as large"
+  ],
+  "answer": "B",
+  "solution": "stored energy ∝ (potential difference)^(2), so changing the potential difference by a factor 1/2 changes the stored energy by 1/2^(2) = 1/4.",
+  "id": "PHY-ES-1055"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A point charge produces an electric field. If the distance from the charge is halved with all other quantities held constant, what happens to the electric field strength?",
+  "options": [
+   "It doubles",
+   "It becomes one-quarter of its value",
+   "It becomes four times as large",
+   "It becomes eight times as large"
+  ],
+  "answer": "C",
+  "solution": "electric field strength ∝ (distance from the charge)^(-2), so changing the distance from the charge by a factor 1/2 changes the electric field strength by 1/2^(-2) = 4.",
+  "id": "PHY-ES-1056"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A parallel-plate capacitor has C = ε₀A/d. If the plate separation is tripled with all other quantities held constant, what happens to the capacitance?",
+  "options": [
+   "It becomes one-third of its value",
+   "It becomes one-ninth of its value",
+   "It remains unchanged",
+   "It triples"
+  ],
+  "answer": "A",
+  "solution": "capacitance ∝ (plate separation)^(-1), so changing the plate separation by a factor 3 changes the capacitance by 3^(-1) = 1/3.",
+  "id": "PHY-ES-1057"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The force between two like charges is",
+  "options": [
+   "perpendicular to the line joining them",
+   "repulsive",
+   "attractive",
+   "zero"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is repulsive.",
+  "id": "PHY-ES-1058"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatic quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of energy stored in a capacitor?",
+  "options": [
+   "V",
+   "N·m²/C",
+   "F",
+   "J"
+  ],
+  "answer": "D",
+  "solution": "Energy stored in a capacitor has SI unit J.",
+  "id": "PHY-ES-1059"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electric potential",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the electric potential at a distance of 0.5 m from a point charge of 5 µC? (k = 9.0 × 10⁹ N·m²/C².)",
+  "options": [
+   "90000 V",
+   "60000 V",
+   "180000 V",
+   "45000 V"
+  ],
+  "answer": "A",
+  "solution": "V = kq/r = 90000 V.",
+  "id": "PHY-ES-1060"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A uniform field E exists between plates. If the electric field is quadrupled with all other quantities held constant, what happens to the force on a given charge?",
+  "options": [
+   "It becomes four times as large",
+   "It becomes sixteen times as large",
+   "It remains unchanged",
+   "It becomes one-quarter of its value"
+  ],
+  "answer": "A",
+  "solution": "force on a given charge ∝ (electric field)^(1), so changing the electric field by a factor 4 changes the force on a given charge by 4^(1) = 4.",
+  "id": "PHY-ES-1061"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A coulomb is the charge flowing per second in a current of",
+  "options": [
+   "1 mA",
+   "10 A",
+   "1 A",
+   "1 Ω"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is 1 A.",
+  "id": "PHY-ES-1062"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electric potential",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the electric potential at a distance of 0.2 m from a point charge of 2 µC? (k = 9.0 × 10⁹ N·m²/C².)",
+  "options": [
+   "45000 V",
+   "180000 V",
+   "90000 V",
+   "450000 V"
+  ],
+  "answer": "C",
+  "solution": "V = kq/r = 90000 V.",
+  "id": "PHY-ES-1063"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electric potential",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the electric potential at a distance of 2 m from a point charge of 2 µC? (k = 9.0 × 10⁹ N·m²/C².)",
+  "options": [
+   "9000 V",
+   "18000 V",
+   "90000 V",
+   "4500 V"
+  ],
+  "answer": "A",
+  "solution": "V = kq/r = 9000 V.",
+  "id": "PHY-ES-1064"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatic quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in C?",
+  "options": [
+   "electric flux",
+   "electric field strength",
+   "electric charge",
+   "energy stored in a capacitor"
+  ],
+  "answer": "C",
+  "solution": "The SI unit of electric charge is C.",
+  "id": "PHY-ES-1065"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The electric dipole moment is",
+  "options": [
+   "charge² × separation",
+   "charge × area",
+   "charge × separation",
+   "charge / separation"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is charge × separation.",
+  "id": "PHY-ES-1066"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "applied numeric electrostatics",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A van de Graaff generator's metal dome of radius 0.3 m is charged to +3.0×10⁻⁶ C. The potential at its surface is (k = 9.0×10⁹ N·m²/C²)",
+  "options": [
+   "9.0×10⁴ V",
+   "2.7×10⁴ V",
+   "9.0×10³ V",
+   "9.0×10⁵ V"
+  ],
+  "answer": "A",
+  "solution": "V = kQ/R = 9×10⁹×3×10⁻⁶/0.3 = 9×10⁴ V.",
+  "id": "PHY-ES-1067"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electron in a field",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "An electron is accelerated from rest through a potential difference of 500 V. What kinetic energy does it gain? (e = 1.6 × 10⁻¹⁹ C.)",
+  "options": [
+   "1.6×10⁻¹⁶ J",
+   "8.0×10⁻¹⁷ J",
+   "3.13×10²¹ J",
+   "3.2×10⁻²² J"
+  ],
+  "answer": "B",
+  "solution": "KE = eV = 1.6×10⁻¹⁹×500 = 8.0×10⁻¹⁷ J.",
+  "id": "PHY-ES-1068"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A point charge produces an electric potential. If the distance from the charge is quadrupled with all other quantities held constant, what happens to the potential?",
+  "options": [
+   "It becomes one-sixteenth of its value",
+   "It remains unchanged",
+   "It becomes one-quarter of its value",
+   "It is halved"
+  ],
+  "answer": "C",
+  "solution": "potential ∝ (distance from the charge)^(-1), so changing the distance from the charge by a factor 4 changes the potential by 4^(-1) = 1/4.",
+  "id": "PHY-ES-1069"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "applied electrostatics",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A charged comb attracts small bits of paper because",
+  "options": [
+   "the paper is permanently charged",
+   "the comb induces opposite charges on the near side of the paper",
+   "gravity increases near the comb",
+   "paper is magnetic"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is the comb induces opposite charges on the near side of the paper.",
+  "id": "PHY-ES-1070"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "net force from two charges",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A charge q₃ = −6 µC is at the origin. Charge q₁ = +5 µC is on the y-axis at 6 cm and charge q₂ = +4 µC is on the x-axis at 5 cm. What is the magnitude of the net electrostatic force on q₃? (k = 9.0 × 10⁹ N·m²/C².)",
+  "options": [
+   "11.4 N",
+   "86.4 N",
+   "114 N",
+   "6480 N"
+  ],
+  "answer": "C",
+  "solution": "F₁ = 75 N (along +y), F₂ = 86.4 N (along +x); F = √(F₁² + F₂²) = 114 N.",
+  "id": "PHY-ES-1071"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which expression represents Gauss's law?",
+  "options": [
+   "Φ = Q/ε₀",
+   "Φ = ε₀/Q",
+   "Φ = E·A",
+   "Φ = Qε₀"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is Φ = Q/ε₀.",
+  "id": "PHY-ES-1072"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "applied electrostatics",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A charged capacitor is connected across a battery and its plate separation is halved. The stored charge",
+  "options": [
+   "becomes zero",
+   "remains the same",
+   "halves",
+   "doubles"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is doubles.",
+  "id": "PHY-ES-1073"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "Which expression gives the capacitance of a parallel-plate capacitor?",
+  "options": [
+   "ε₀d/A",
+   "ε₀Ad",
+   "A/ε₀d",
+   "ε₀A/d"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is ε₀A/d.",
+  "id": "PHY-ES-1074"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A point charge produces an electric field. If the distance from the charge is tripled with all other quantities held constant, what happens to the electric field strength?",
+  "options": [
+   "It becomes one-ninth of its value",
+   "It becomes one-third of its value",
+   "It becomes nine times as large",
+   "It remains unchanged"
+  ],
+  "answer": "A",
+  "solution": "electric field strength ∝ (distance from the charge)^(-2), so changing the distance from the charge by a factor 3 changes the electric field strength by 3^(-2) = 1/9.",
+  "id": "PHY-ES-1075"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Electric field lines start on",
+  "options": [
+   "positive charges only",
+   "negative charges only",
+   "positive charges and end on negative charges",
+   "neutral points"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is positive charges and end on negative charges.",
+  "id": "PHY-ES-1076"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "Coulomb's law",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Two point charges of 6 µC and 10 µC are placed 2 cm apart in vacuum. What is the magnitude of the force between them? (k = 9.0 × 10⁹ N·m²/C².)",
+  "options": [
+   "27 N",
+   "2700 N",
+   "337 N",
+   "1350 N"
+  ],
+  "answer": "D",
+  "solution": "F = kq₁q₂/r² = 9×10⁹×6×10⁻⁶×10×10⁻⁶/(2×10⁻²)² = 1350 N.",
+  "id": "PHY-ES-1077"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A point charge produces an electric potential. If the distance from the charge is doubled with all other quantities held constant, what happens to the potential?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It doubles",
+   "It remains unchanged",
+   "It is halved"
+  ],
+  "answer": "D",
+  "solution": "potential ∝ (distance from the charge)^(-1), so changing the distance from the charge by a factor 2 changes the potential by 2^(-1) = 1/2.",
+  "id": "PHY-ES-1078"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A parallel-plate capacitor has C = ε₀A/d. If the plate separation is reduced to one-quarter with all other quantities held constant, what happens to the capacitance?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It becomes four times as large",
+   "It remains unchanged",
+   "It becomes eight times as large"
+  ],
+  "answer": "B",
+  "solution": "capacitance ∝ (plate separation)^(-1), so changing the plate separation by a factor 1/4 changes the capacitance by 1/4^(-1) = 4.",
+  "id": "PHY-ES-1079"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatic quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the electric field strength?",
+  "options": [
+   "E = F/q",
+   "E = Fq",
+   "E = q/F",
+   "E = F/q²"
+  ],
+  "answer": "A",
+  "solution": "Electric field strength = E = F/q.",
+  "id": "PHY-ES-1080"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "Coulomb's law",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Two point charges of 1 µC and 2 µC are placed 10 cm apart in vacuum. What is the magnitude of the force between them? (k = 9.0 × 10⁹ N·m²/C².)",
+  "options": [
+   "7.2 N",
+   "1.8 N",
+   "0.18 N",
+   "0.45 N"
+  ],
+  "answer": "B",
+  "solution": "F = kq₁q₂/r² = 9×10⁹×1×10⁻⁶×2×10⁻⁶/(10×10⁻²)² = 1.8 N.",
+  "id": "PHY-ES-1081"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A charged body attracts a neutral body because of",
+  "options": [
+   "induced charges",
+   "nuclear force",
+   "magnetism",
+   "gravity"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is induced charges.",
+  "id": "PHY-ES-1082"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "net force from two charges",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A charge q₃ = −6 µC is at the origin. Charge q₁ = +4 µC is on the y-axis at 6 cm and charge q₂ = +3 µC is on the x-axis at 5 cm. What is the magnitude of the net electrostatic force on q₃? (k = 9.0 × 10⁹ N·m²/C².)",
+  "options": [
+   "125 N",
+   "3890 N",
+   "62.4 N",
+   "88.3 N"
+  ],
+  "answer": "D",
+  "solution": "F₁ = 60 N (along +y), F₂ = 64.8 N (along +x); F = √(F₁² + F₂²) = 88.3 N.",
+  "id": "PHY-ES-1083"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "Which expression gives the electric field of a point charge q at distance r?",
+  "options": [
+   "kq/r",
+   "kq/r²",
+   "kqr",
+   "kq²/r²"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is kq/r².",
+  "id": "PHY-ES-1084"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Work done in moving a charge along an equipotential surface is",
+  "options": [
+   "negative",
+   "positive",
+   "maximum",
+   "zero"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is zero.",
+  "id": "PHY-ES-1085"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The equivalent capacitance of C₁ and C₂ in series is",
+  "options": [
+   "C₁ + C₂",
+   "(C₁ + C₂)/C₁C₂",
+   "C₁ − C₂",
+   "C₁C₂/(C₁ + C₂)"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is C₁C₂/(C₁ + C₂).",
+  "id": "PHY-ES-1086"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A parallel-plate capacitor has C = ε₀A/d. If the plate area is reduced to one-third with all other quantities held constant, what happens to the capacitance?",
+  "options": [
+   "It remains unchanged",
+   "It triples",
+   "It becomes one-ninth of its value",
+   "It becomes one-third of its value"
+  ],
+  "answer": "D",
+  "solution": "capacitance ∝ (plate area)^(1), so changing the plate area by a factor 1/3 changes the capacitance by 1/3^(1) = 1/3.",
+  "id": "PHY-ES-1087"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "capacitor",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A parallel-plate capacitor has plates of area 0.01 m² separated by 0.001 m in air. What is its capacitance? (ε₀ = 8.85 × 10⁻¹² C²/N·m².)",
+  "options": [
+   "8.85×10⁻¹² F",
+   "8.85×10⁻¹⁰ F",
+   "8.85×10⁻¹¹ F",
+   "8.85×10⁻¹⁷ F"
+  ],
+  "answer": "C",
+  "solution": "C = ε₀A/d = 8.85×10⁻¹¹ F.",
+  "id": "PHY-ES-1088"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A lightning conductor works on the principle of",
+  "options": [
+   "action of points",
+   "electromagnetic induction",
+   "polarisation",
+   "dielectric breakdown"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is action of points.",
+  "id": "PHY-ES-1089"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Two point charges interact via Coulomb's law. If the distance is reduced to one-third with all other quantities held constant, what happens to the force between them?",
+  "options": [
+   "It becomes one-third of its value",
+   "It remains unchanged",
+   "It triples",
+   "It becomes nine times as large"
+  ],
+  "answer": "D",
+  "solution": "force between them ∝ (distance)^(-2), so changing the distance by a factor 1/3 changes the force between them by 1/3^(-2) = 9.",
+  "id": "PHY-ES-1090"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The electric field of a point charge varies with distance as",
+  "options": [
+   "1/r²",
+   "r",
+   "r²",
+   "1/r"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is 1/r².",
+  "id": "PHY-ES-1091"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatic quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the energy stored in a capacitor?",
+  "options": [
+   "U = ½C²V",
+   "U = ½CV²",
+   "U = CV²",
+   "U = ½CV"
+  ],
+  "answer": "B",
+  "solution": "Energy stored in a capacitor = U = ½CV².",
+  "id": "PHY-ES-1092"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatic quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the electric potential?",
+  "options": [
+   "V = Wq",
+   "V = W/q",
+   "V = W/q²",
+   "V = q/W"
+  ],
+  "answer": "B",
+  "solution": "Electric potential = V = W/q.",
+  "id": "PHY-ES-1093"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatic quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in N·m²/C?",
+  "options": [
+   "electric field strength",
+   "energy stored in a capacitor",
+   "electric flux",
+   "electric potential"
+  ],
+  "answer": "C",
+  "solution": "The SI unit of electric flux is N·m²/C.",
+  "id": "PHY-ES-1094"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatic quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the capacitance?",
+  "options": [
+   "C = V/Q",
+   "C = QV",
+   "C = Q/V²",
+   "C = Q/V"
+  ],
+  "answer": "D",
+  "solution": "Capacitance = C = Q/V.",
+  "id": "PHY-ES-1095"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A point charge produces an electric potential. If the distance from the charge is reduced to one-third with all other quantities held constant, what happens to the potential?",
+  "options": [
+   "It triples",
+   "It becomes six times as large",
+   "It remains unchanged",
+   "It becomes nine times as large"
+  ],
+  "answer": "A",
+  "solution": "potential ∝ (distance from the charge)^(-1), so changing the distance from the charge by a factor 1/3 changes the potential by 1/3^(-1) = 3.",
+  "id": "PHY-ES-1096"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "applied electrostatics",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "Two charges repel each other with a force F. If the distance between them is tripled, the force becomes",
+  "options": [
+   "F/9",
+   "3F",
+   "9F",
+   "F/3"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is F/9.",
+  "id": "PHY-ES-1097"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatic quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of electric flux?",
+  "options": [
+   "F",
+   "V",
+   "C²/(N·m²)",
+   "N·m²/C"
+  ],
+  "answer": "D",
+  "solution": "Electric flux has SI unit N·m²/C.",
+  "id": "PHY-ES-1098"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "capacitor",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A parallel-plate capacitor has plates of area 0.1 m² separated by 0.005 m in air. What is its capacitance? (ε₀ = 8.85 × 10⁻¹² C²/N·m².)",
+  "options": [
+   "2.26×10¹² F",
+   "4.42×10⁻¹³ F",
+   "1.77×10⁻⁹ F",
+   "1.77×10⁻¹⁰ F"
+  ],
+  "answer": "D",
+  "solution": "C = ε₀A/d = 1.77×10⁻¹⁰ F.",
+  "id": "PHY-ES-1099"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Electric field lines never",
+  "options": [
+   "cross each other",
+   "end on negative charges",
+   "start on positive charges",
+   "emerge normal to a charged conductor"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is cross each other.",
+  "id": "PHY-ES-1100"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "net force from two charges",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A charge q₃ = −2 µC is at the origin. Charge q₁ = +6 µC is on the y-axis at 6 cm and charge q₂ = +8 µC is on the x-axis at 4 cm. What is the magnitude of the net electrostatic force on q₃? (k = 9.0 × 10⁹ N·m²/C².)",
+  "options": [
+   "120 N",
+   "60 N",
+   "94.9 N",
+   "90 N"
+  ],
+  "answer": "C",
+  "solution": "F₁ = 30 N (along +y), F₂ = 90 N (along +x); F = √(F₁² + F₂²) = 94.9 N.",
+  "id": "PHY-ES-1101"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Two point charges interact via Coulomb's law. If the distance is tripled with all other quantities held constant, what happens to the force between them?",
+  "options": [
+   "It becomes one-ninth of its value",
+   "It triples",
+   "It remains unchanged",
+   "It becomes one-third of its value"
+  ],
+  "answer": "A",
+  "solution": "force between them ∝ (distance)^(-2), so changing the distance by a factor 3 changes the force between them by 3^(-2) = 1/9.",
+  "id": "PHY-ES-1102"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatic quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "What are the dimensions of electric potential?",
+  "options": [
+   "AT",
+   "ML²T⁻²",
+   "ML²T⁻³A⁻¹",
+   "M⁻¹L⁻²T⁴A²"
+  ],
+  "answer": "C",
+  "solution": "Dimensions of electric potential: ML²T⁻³A⁻¹.",
+  "id": "PHY-ES-1103"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Excess charge on an isolated conductor resides",
+  "options": [
+   "uniformly in the volume",
+   "on its outer surface",
+   "on the inner surface of a cavity",
+   "at the centre"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is on its outer surface.",
+  "id": "PHY-ES-1104"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A parallel-plate capacitor has C = ε₀A/d. If the plate separation is reduced to one-third with all other quantities held constant, what happens to the capacitance?",
+  "options": [
+   "It remains unchanged",
+   "It becomes one-third of its value",
+   "It becomes nine times as large",
+   "It triples"
+  ],
+  "answer": "D",
+  "solution": "capacitance ∝ (plate separation)^(-1), so changing the plate separation by a factor 1/3 changes the capacitance by 1/3^(-1) = 3.",
+  "id": "PHY-ES-1105"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A uniform field E exists between plates. If the electric field is halved with all other quantities held constant, what happens to the force on a given charge?",
+  "options": [
+   "It doubles",
+   "It becomes one-quarter of its value",
+   "It remains unchanged",
+   "It is halved"
+  ],
+  "answer": "D",
+  "solution": "force on a given charge ∝ (electric field)^(1), so changing the electric field by a factor 1/2 changes the force on a given charge by 1/2^(1) = 1/2.",
+  "id": "PHY-ES-1106"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The magnitude of the charge on an electron is about",
+  "options": [
+   "1.6 × 10⁻¹⁶ C",
+   "1.6 × 10⁻¹⁹ C",
+   "9.1 × 10⁻³¹ C",
+   "6.02 × 10²³ C"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is 1.6 × 10⁻¹⁹ C.",
+  "id": "PHY-ES-1107"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "net force from two charges",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A charge q₃ = −2 µC is at the origin. Charge q₁ = +5 µC is on the y-axis at 6 cm and charge q₂ = +3 µC is on the x-axis at 5 cm. What is the magnitude of the net electrostatic force on q₃? (k = 9.0 × 10⁹ N·m²/C².)",
+  "options": [
+   "540 N",
+   "23.3 N",
+   "25 N",
+   "33 N"
+  ],
+  "answer": "D",
+  "solution": "F₁ = 25 N (along +y), F₂ = 21.6 N (along +x); F = √(F₁² + F₂²) = 33 N.",
+  "id": "PHY-ES-1108"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Two point charges interact via Coulomb's law. If the distance is doubled with all other quantities held constant, what happens to the force between them?",
+  "options": [
+   "It doubles",
+   "It is halved",
+   "It becomes one-quarter of its value",
+   "It becomes four times as large"
+  ],
+  "answer": "C",
+  "solution": "force between them ∝ (distance)^(-2), so changing the distance by a factor 2 changes the force between them by 2^(-2) = 1/4.",
+  "id": "PHY-ES-1109"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatic quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in J?",
+  "options": [
+   "electric flux",
+   "electric potential",
+   "energy stored in a capacitor",
+   "permittivity of free space"
+  ],
+  "answer": "C",
+  "solution": "The SI unit of energy stored in a capacitor is J.",
+  "id": "PHY-ES-1110"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The electric field just outside a charged conductor is",
+  "options": [
+   "perpendicular to its surface",
+   "parallel to its surface",
+   "at 45° to its surface",
+   "zero"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is perpendicular to its surface.",
+  "id": "PHY-ES-1111"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The potential energy of a dipole of moment p in field E at angle θ is",
+  "options": [
+   "pE",
+   "−pE cosθ",
+   "−pE sinθ",
+   "pE sinθ"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is −pE cosθ.",
+  "id": "PHY-ES-1112"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatic quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the electric flux?",
+  "options": [
+   "Φ = A/E",
+   "Φ = EA cosθ",
+   "Φ = E/A",
+   "Φ = E cosθ / A"
+  ],
+  "answer": "B",
+  "solution": "Electric flux = Φ = EA cosθ.",
+  "id": "PHY-ES-1113"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "An electron in an electric field moves",
+  "options": [
+   "along the field direction",
+   "in a circle",
+   "perpendicular to the field",
+   "opposite to the field direction"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is opposite to the field direction.",
+  "id": "PHY-ES-1114"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A capacitor of capacitance C is charged to potential V. If the capacitance is increased five-fold with all other quantities held constant, what happens to the stored energy?",
+  "options": [
+   "It remains unchanged",
+   "It becomes five times as large",
+   "It becomes one-fifth of its value",
+   "It becomes ten times as large"
+  ],
+  "answer": "B",
+  "solution": "stored energy ∝ (capacitance)^(1), so changing the capacitance by a factor 5 changes the stored energy by 5^(1) = 5.",
+  "id": "PHY-ES-1115"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "Which expression gives the force between two point charges in vacuum?",
+  "options": [
+   "kq₁q₂/r",
+   "k(q₁ + q₂)/r²",
+   "kq₁q₂r²",
+   "kq₁q₂/r²"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is kq₁q₂/r².",
+  "id": "PHY-ES-1116"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A capacitor stores energy in",
+  "options": [
+   "its plates as kinetic energy",
+   "its electric field",
+   "its dielectric only as heat",
+   "its magnetic field"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is its electric field.",
+  "id": "PHY-ES-1117"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "Coulomb's law",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Two point charges of 10 µC and 10 µC are placed 30 cm apart in vacuum. What is the magnitude of the force between them? (k = 9.0 × 10⁹ N·m²/C².)",
+  "options": [
+   "10 N",
+   "3 N",
+   "300 N",
+   "0.001 N"
+  ],
+  "answer": "A",
+  "solution": "F = kq₁q₂/r² = 9×10⁹×10×10⁻⁶×10×10⁻⁶/(30×10⁻²)² = 10 N.",
+  "id": "PHY-ES-1118"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A Faraday cage shields its interior from external electric fields because",
+  "options": [
+   "it is magnetic",
+   "charges flow inwards",
+   "the field inside a conductor is zero",
+   "it is earthed only"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is the field inside a conductor is zero.",
+  "id": "PHY-ES-1119"
+ },
+ {
+  "topic": "Electrostatics",
+  "subtopic": "electrostatics formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "Which expression gives the energy stored in a capacitor?",
+  "options": [
+   "½CV",
+   "½C²V",
+   "CV²",
+   "½CV²"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is ½CV².",
+  "id": "PHY-ES-1120"
+ }
+]

@@ -1,0 +1,3842 @@
+[
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A point moves so that it is equidistant from $A(-3,0)$ and $B(4,-4)$. Find the equation of its locus.",
+  "options": [
+   "$14x-8y+23=0$",
+   "$14x+8y-23=0$",
+   "$-8x-14y-23=0$",
+   "$14x-8y-23=0$"
+  ],
+  "answer": "D",
+  "solution": "The locus is the perpendicular bisector of $AB$; equating $PA^2=PB^2$ gives $14x-8y-23=0$.",
+  "id": "MATH-AG-1001"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the distance between $(0,-4)$ and $(6,4)$.",
+  "options": [
+   "$10$",
+   "$48$",
+   "$11$",
+   "$14$"
+  ],
+  "answer": "A",
+  "solution": "$d=\\sqrt{(6)^2+(8)^2}=\\sqrt{100}=10$.",
+  "id": "MATH-AG-1002"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $x^2=8y$ represents",
+  "options": [
+   "a hyperbola",
+   "a circle",
+   "a parabola",
+   "an ellipse"
+  ],
+  "answer": "C",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1003"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $5x+2y-7=0$ and $2x-5y-2=0$ are",
+  "options": [
+   "coincident",
+   "neither parallel nor perpendicular",
+   "perpendicular",
+   "parallel"
+  ],
+  "answer": "C",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1004"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $5x+3y-5=0$ and $3x-5y+5=0$ are",
+  "options": [
+   "parallel",
+   "coincident",
+   "neither parallel nor perpendicular",
+   "perpendicular"
+  ],
+  "answer": "D",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1005"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A point moves so that its distance from the origin is always 8. Its locus is",
+  "options": [
+   "$x^2+y^2=8$",
+   "$x^2-y^2=64$",
+   "$x^2+y^2=64$",
+   "$x+y=8$"
+  ],
+  "answer": "C",
+  "solution": "$\\sqrt{x^2+y^2}=8$ gives $x^2+y^2=64$.",
+  "id": "MATH-AG-1006"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $5x^2-7y^2=35$ represents",
+  "options": [
+   "a circle",
+   "an ellipse",
+   "a parabola",
+   "a hyperbola"
+  ],
+  "answer": "D",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1007"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $x^2=16y$ represents",
+  "options": [
+   "a circle",
+   "an ellipse",
+   "a parabola",
+   "a hyperbola"
+  ],
+  "answer": "C",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1008"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Section formula",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the point dividing the line segment from $(6,-7)$ to $(-5,7)$ internally in the ratio $1:5$.",
+  "options": [
+   "$(\\dfrac{25}{6},-\\dfrac{14}{3})$",
+   "$(-\\dfrac{19}{6},\\dfrac{14}{3})$",
+   "$(\\dfrac{35}{4},-\\dfrac{21}{2})$",
+   "$(5,-\\dfrac{28}{5})$"
+  ],
+  "answer": "A",
+  "solution": "$P=\\left(\\dfrac{1x_2+5x_1}{6},\\dfrac{1y_2+5y_1}{6}\\right)=(\\dfrac{25}{6},-\\dfrac{14}{3})$.",
+  "id": "MATH-AG-1009"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $2x+2y-4=0$ and $3x+4y+8=0$ are",
+  "options": [
+   "coincident",
+   "perpendicular",
+   "neither parallel nor perpendicular",
+   "parallel"
+  ],
+  "answer": "C",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1010"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Circles",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the equation of the circle with centre $(3,-5)$ and radius $7$.",
+  "options": [
+   "$x^2+y^2+6x-10y-15=0$",
+   "$x^2+y^2-6x+10y+83=0$",
+   "$x^2+y^2-6x+10y+15=0$",
+   "$x^2+y^2-6x+10y-15=0$"
+  ],
+  "answer": "D",
+  "solution": "$(x-3)^2+(y--5)^2=49$; expanding gives $x^2+y^2-6x+10y-15=0$.",
+  "id": "MATH-AG-1011"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $x-y-1=0$ and $-x-y+6=0$ are",
+  "options": [
+   "neither parallel nor perpendicular",
+   "coincident",
+   "parallel",
+   "perpendicular"
+  ],
+  "answer": "D",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1012"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $\\dfrac{x^2}{25}+\\dfrac{y^2}{16}=1$ represents",
+  "options": [
+   "a parabola",
+   "an ellipse",
+   "a hyperbola",
+   "a circle"
+  ],
+  "answer": "B",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1013"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $\\dfrac{x^2}{81}+\\dfrac{y^2}{16}=1$ represents",
+  "options": [
+   "a circle",
+   "a hyperbola",
+   "a parabola",
+   "an ellipse"
+  ],
+  "answer": "D",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1014"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "Find the perimeter of the right triangle with vertices $(1,4)$, $(9,4)$ and $(9,19)$.",
+  "options": [
+   "$80$",
+   "$40$",
+   "$39$",
+   "$41$"
+  ],
+  "answer": "B",
+  "solution": "The sides are $8$, $15$ and $\\sqrt{64+225}=17$; perimeter $=40$.",
+  "id": "MATH-AG-1015"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Section formula",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the point dividing the line segment from $(6,6)$ to $(3,-2)$ internally in the ratio $1:5$.",
+  "options": [
+   "$(\\dfrac{11}{2},\\dfrac{14}{3})$",
+   "$(\\dfrac{33}{5},\\dfrac{28}{5})$",
+   "$(\\dfrac{9}{2},2)$",
+   "$(\\dfrac{7}{2},-\\dfrac{2}{3})$"
+  ],
+  "answer": "A",
+  "solution": "$P=\\left(\\dfrac{1x_2+5x_1}{6},\\dfrac{1y_2+5y_1}{6}\\right)=(\\dfrac{11}{2},\\dfrac{14}{3})$.",
+  "id": "MATH-AG-1016"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $x^2=12y$ represents",
+  "options": [
+   "a circle",
+   "an ellipse",
+   "a hyperbola",
+   "a parabola"
+  ],
+  "answer": "D",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1017"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Equation of a line",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the slope of the line through $(-1,1)$ and $(0,0)$.",
+  "options": [
+   "$-2$",
+   "$-4$",
+   "$-\\dfrac{1}{2}$",
+   "$-1$"
+  ],
+  "answer": "D",
+  "solution": "$m=\\dfrac{y_2-y_1}{x_2-x_1}=-1$.",
+  "id": "MATH-AG-1018"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the distance between $(-6,-4)$ and $(-13,20)$.",
+  "options": [
+   "$26$",
+   "$625$",
+   "$25$",
+   "$31$"
+  ],
+  "answer": "C",
+  "solution": "$d=\\sqrt{(-7)^2+(24)^2}=\\sqrt{625}=25$.",
+  "id": "MATH-AG-1019"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Section formula",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the point dividing the line segment from $(1,2)$ to $(6,4)$ internally in the ratio $3:4$.",
+  "options": [
+   "$(\\dfrac{11}{6},\\dfrac{5}{3})$",
+   "$(\\dfrac{27}{7},\\dfrac{22}{7})$",
+   "$(\\dfrac{22}{7},\\dfrac{20}{7})$",
+   "$(\\dfrac{7}{2},3)$"
+  ],
+  "answer": "C",
+  "solution": "$P=\\left(\\dfrac{3x_2+4x_1}{7},\\dfrac{3y_2+4y_1}{7}\\right)=(\\dfrac{22}{7},\\dfrac{20}{7})$.",
+  "id": "MATH-AG-1020"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Find the midpoint of the segment joining $(1,-8)$ and $(5,-8)$.",
+  "options": [
+   "$(6,-16)$",
+   "$(-2,0)$",
+   "$(3,-8)$",
+   "$(2,0)$"
+  ],
+  "answer": "C",
+  "solution": "Midpoint $=\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)=(3,-8)$.",
+  "id": "MATH-AG-1021"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $2x-y+4=0$ and $3x+y-8=0$ are",
+  "options": [
+   "parallel",
+   "neither parallel nor perpendicular",
+   "coincident",
+   "perpendicular"
+  ],
+  "answer": "B",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1022"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A point lies on the $x$-axis if its",
+  "options": [
+   "coordinates are both $1$",
+   "$y$-coordinate is $0$",
+   "$x$-coordinate is $0$",
+   "coordinates are equal"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $y$-coordinate is $0$.",
+  "id": "MATH-AG-1023"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $4x+3y+7=0$ and $5x+5y-9=0$ are",
+  "options": [
+   "coincident",
+   "parallel",
+   "neither parallel nor perpendicular",
+   "perpendicular"
+  ],
+  "answer": "C",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1024"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A point moves so that it is equidistant from $A(4,3)$ and $B(1,-4)$. Find the equation of its locus.",
+  "options": [
+   "$3x-7y-4=0$",
+   "$7x-3y-4=0$",
+   "$3x+7y-4=0$",
+   "$3x+7y-3=0$"
+  ],
+  "answer": "C",
+  "solution": "The locus is the perpendicular bisector of $AB$; equating $PA^2=PB^2$ gives $3x+7y-4=0$.",
+  "id": "MATH-AG-1025"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $3x-4y-2=0$ and $4x-2y-6=0$ are",
+  "options": [
+   "parallel",
+   "perpendicular",
+   "neither parallel nor perpendicular",
+   "coincident"
+  ],
+  "answer": "C",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1026"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "Find the perimeter of the right triangle with vertices $(3,-2)$, $(11,-2)$ and $(11,13)$.",
+  "options": [
+   "$\\dfrac{1}{40}$",
+   "$-40$",
+   "$40$",
+   "$42$"
+  ],
+  "answer": "C",
+  "solution": "The sides are $8$, $15$ and $\\sqrt{64+225}=17$; perimeter $=40$.",
+  "id": "MATH-AG-1027"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Angle between lines",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find $\\tan\\theta$ for the acute angle $\\theta$ between lines with slopes $1$ and $\\dfrac{1}{2}$.",
+  "options": [
+   "$3$",
+   "$\\dfrac{4}{3}$",
+   "$\\dfrac{1}{3}$",
+   "$1$"
+  ],
+  "answer": "C",
+  "solution": "$\\tan\\theta=\\left|\\dfrac{m_1-m_2}{1+m_1m_2}\\right|=\\dfrac{1}{3}$.",
+  "id": "MATH-AG-1028"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Circles",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "The end points of a diameter of a circle are $(-3,-4)$ and $(3,-4)$. Find its centre.",
+  "options": [
+   "$(0,-3)$",
+   "$(3,0)$",
+   "$(0,-8)$",
+   "$(0,-4)$"
+  ],
+  "answer": "D",
+  "solution": "The centre is the midpoint: $(0,-4)$.",
+  "id": "MATH-AG-1029"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $5x+3y-9=0$ and $3x-5y-6=0$ are",
+  "options": [
+   "perpendicular",
+   "coincident",
+   "parallel",
+   "neither parallel nor perpendicular"
+  ],
+  "answer": "A",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1030"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $2x+3y-9=0$ and $3x+5y+4=0$ are",
+  "options": [
+   "neither parallel nor perpendicular",
+   "parallel",
+   "coincident",
+   "perpendicular"
+  ],
+  "answer": "A",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1031"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Equation of a line",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the $x$-intercept of the line $y=\\dfrac{1}{2}x+2$.",
+  "options": [
+   "$-\\dfrac{1}{4}$",
+   "$2$",
+   "$-4$",
+   "$-2$"
+  ],
+  "answer": "C",
+  "solution": "Set $y=0$: $x=-\\dfrac{2}{\\dfrac{1}{2}}=-4$.",
+  "id": "MATH-AG-1032"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $\\dfrac{x^2}{81}-\\dfrac{y^2}{16}=1$ represents",
+  "options": [
+   "a parabola",
+   "an ellipse",
+   "a hyperbola",
+   "a circle"
+  ],
+  "answer": "C",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1033"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Circles",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the equation of the circle with centre $(1,-5)$ and radius $2$.",
+  "options": [
+   "$x^2+y^2+2x-10y+22=0$",
+   "$x^2+y^2-2x+10y+24=0$",
+   "$x^2+y^2-2x+10y+22=0$",
+   "$x^2+y^2-2x+10y-22=0$"
+  ],
+  "answer": "C",
+  "solution": "$(x-1)^2+(y--5)^2=4$; expanding gives $x^2+y^2-2x+10y+22=0$.",
+  "id": "MATH-AG-1034"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "Find the perimeter of the right triangle with vertices $(-2,-3)$, $(6,-3)$ and $(6,12)$.",
+  "options": [
+   "$43$",
+   "$20$",
+   "$41$",
+   "$40$"
+  ],
+  "answer": "D",
+  "solution": "The sides are $8$, $15$ and $\\sqrt{64+225}=17$; perimeter $=40$.",
+  "id": "MATH-AG-1035"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Equation of a line",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the slope of the line through $(1,-4)$ and $(3,-5)$.",
+  "options": [
+   "$-\\dfrac{1}{4}$",
+   "$\\dfrac{1}{2}$",
+   "$-\\dfrac{1}{2}$",
+   "$\\dfrac{5}{2}$"
+  ],
+  "answer": "C",
+  "solution": "$m=\\dfrac{y_2-y_1}{x_2-x_1}=-\\dfrac{1}{2}$.",
+  "id": "MATH-AG-1036"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $5x-4y+5=0$ and $-4x-5y+7=0$ are",
+  "options": [
+   "parallel",
+   "coincident",
+   "perpendicular",
+   "neither parallel nor perpendicular"
+  ],
+  "answer": "C",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1037"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $x+3y-2=0$ and $2x+6y-5=0$ are",
+  "options": [
+   "parallel",
+   "neither parallel nor perpendicular",
+   "coincident",
+   "perpendicular"
+  ],
+  "answer": "A",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1038"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $y^2=12x$ represents",
+  "options": [
+   "an ellipse",
+   "a parabola",
+   "a hyperbola",
+   "a circle"
+  ],
+  "answer": "B",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1039"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $\\dfrac{x^2}{64}-\\dfrac{y^2}{49}=1$ represents",
+  "options": [
+   "a circle",
+   "an ellipse",
+   "a parabola",
+   "a hyperbola"
+  ],
+  "answer": "D",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1040"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $4x+3y-7=0$ and $5x+5y-2=0$ are",
+  "options": [
+   "neither parallel nor perpendicular",
+   "perpendicular",
+   "coincident",
+   "parallel"
+  ],
+  "answer": "A",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1041"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance from a point to a line",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the distance of the point $(1,3)$ from the line $5x-12y-3=0$.",
+  "options": [
+   "$34$",
+   "$\\dfrac{34}{13}$",
+   "$2$",
+   "$\\dfrac{38}{13}$"
+  ],
+  "answer": "B",
+  "solution": "$d=\\dfrac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}=\\dfrac{34}{13}=\\dfrac{34}{13}$.",
+  "id": "MATH-AG-1042"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Find the midpoint of the segment joining $(5,-5)$ and $(2,8)$.",
+  "options": [
+   "$(-\\dfrac{3}{2},\\dfrac{13}{2})$",
+   "$(7,3)$",
+   "$(\\dfrac{7}{2},-\\dfrac{13}{2})$",
+   "$(\\dfrac{7}{2},\\dfrac{3}{2})$"
+  ],
+  "answer": "D",
+  "solution": "Midpoint $=\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)=(\\dfrac{7}{2},\\dfrac{3}{2})$.",
+  "id": "MATH-AG-1043"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $5x+2y+7=0$ and $10x+4y+8=0$ are",
+  "options": [
+   "neither parallel nor perpendicular",
+   "parallel",
+   "coincident",
+   "perpendicular"
+  ],
+  "answer": "B",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1044"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $\\dfrac{x^2}{49}+\\dfrac{y^2}{64}=1$ represents",
+  "options": [
+   "an ellipse",
+   "a parabola",
+   "a hyperbola",
+   "a circle"
+  ],
+  "answer": "A",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1045"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Centroid and area of triangle",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the area of the triangle with vertices $(-3,2)$, $(2,-3)$ and $(-1,-1)$.",
+  "options": [
+   "$6$",
+   "$\\dfrac{5}{4}$",
+   "$\\dfrac{7}{2}$",
+   "$\\dfrac{5}{2}$"
+  ],
+  "answer": "D",
+  "solution": "Area $=\\dfrac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|=\\dfrac{5}{2}=\\dfrac{5}{2}$.",
+  "id": "MATH-AG-1046"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The standard equation of a parabola opening to the right with vertex at the origin is",
+  "options": [
+   "$y=4ax$",
+   "$x^2=4ay$",
+   "$y^2=-4ax$",
+   "$y^2=4ax$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $y^2=4ax$.",
+  "id": "MATH-AG-1047"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $y^2=36x$ represents",
+  "options": [
+   "a hyperbola",
+   "an ellipse",
+   "a circle",
+   "a parabola"
+  ],
+  "answer": "D",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1048"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $y^2=8x$ represents",
+  "options": [
+   "an ellipse",
+   "a circle",
+   "a parabola",
+   "a hyperbola"
+  ],
+  "answer": "C",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1049"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A point moves so that its distance from the origin is always 5. Its locus is",
+  "options": [
+   "$x^2+y^2=5$",
+   "$x^2+y^2=25$",
+   "$x^2-y^2=25$",
+   "$x+y=5$"
+  ],
+  "answer": "B",
+  "solution": "$\\sqrt{x^2+y^2}=5$ gives $x^2+y^2=25$.",
+  "id": "MATH-AG-1050"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $2x-4y+5=0$ and $-4x-2y-9=0$ are",
+  "options": [
+   "parallel",
+   "perpendicular",
+   "coincident",
+   "neither parallel nor perpendicular"
+  ],
+  "answer": "B",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1051"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The intercept form of a straight line is",
+  "options": [
+   "$\\dfrac xa+\\dfrac yb=1$",
+   "$\\dfrac xa-\\dfrac yb=0$",
+   "$ax+by=0$",
+   "$\\dfrac ax+\\dfrac by=1$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $\\dfrac xa+\\dfrac yb=1$.",
+  "id": "MATH-AG-1052"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Parallel and perpendicular lines",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the equation of the line through $(-2,4)$ parallel to $x+2y+4=0$.",
+  "options": [
+   "$x+2y-6=0$",
+   "$2x-y+8=0$",
+   "$x-2y+10=0$",
+   "$x+2y+6=0$"
+  ],
+  "answer": "A",
+  "solution": "A parallel line has the same $x,y$ coefficients: $x+2y-6=0$; substituting the point gives the constant.",
+  "id": "MATH-AG-1053"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A point moves so that it is equidistant from $A(3,5)$ and $B(-3,2)$. Find the equation of its locus.",
+  "options": [
+   "$2x-4y-7=0$",
+   "$4x+2y-6=0$",
+   "$4x+2y+7=0$",
+   "$4x+2y-7=0$"
+  ],
+  "answer": "D",
+  "solution": "The locus is the perpendicular bisector of $AB$; equating $PA^2=PB^2$ gives $4x+2y-7=0$.",
+  "id": "MATH-AG-1054"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $3x-2y-5=0$ and $-2x-3y-9=0$ are",
+  "options": [
+   "perpendicular",
+   "parallel",
+   "coincident",
+   "neither parallel nor perpendicular"
+  ],
+  "answer": "A",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1055"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Angle between lines",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find $\\tan\\theta$ for the acute angle $\\theta$ between lines with slopes $\\dfrac{1}{2}$ and $1$.",
+  "options": [
+   "$\\dfrac{1}{2}$",
+   "$3$",
+   "$\\dfrac{4}{3}$",
+   "$\\dfrac{1}{3}$"
+  ],
+  "answer": "D",
+  "solution": "$\\tan\\theta=\\left|\\dfrac{m_1-m_2}{1+m_1m_2}\\right|=\\dfrac{1}{3}$.",
+  "id": "MATH-AG-1056"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation of the $x$-axis is",
+  "options": [
+   "$y=0$",
+   "$x=0$",
+   "$x=y$",
+   "$x+y=0$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $y=0$.",
+  "id": "MATH-AG-1057"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation of a line with slope $m$ and $y$-intercept $c$ is",
+  "options": [
+   "$y=mx+c$",
+   "$x=my+c$",
+   "$y=m+cx$",
+   "$y=cx+m$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $y=mx+c$.",
+  "id": "MATH-AG-1058"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $3x^2-5y^2=15$ represents",
+  "options": [
+   "a parabola",
+   "a circle",
+   "a hyperbola",
+   "an ellipse"
+  ],
+  "answer": "C",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1059"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Section formula",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the point dividing the line segment from $(6,-1)$ to $(6,5)$ internally in the ratio $1:2$.",
+  "options": [
+   "$(6,2)$",
+   "$(9,\\dfrac{3}{2})$",
+   "$(6,1)$",
+   "$(6,-7)$"
+  ],
+  "answer": "C",
+  "solution": "$P=\\left(\\dfrac{1x_2+2x_1}{3},\\dfrac{1y_2+2y_1}{3}\\right)=(6,1)$.",
+  "id": "MATH-AG-1060"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Parabola",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the length of the latus rectum of the parabola $x^2=-12y$.",
+  "options": [
+   "$24$",
+   "$6$",
+   "$\\dfrac{1}{12}$",
+   "$12$"
+  ],
+  "answer": "D",
+  "solution": "Latus rectum $=|4a|=12$.",
+  "id": "MATH-AG-1061"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A point moves so that it is equidistant from $A(5,5)$ and $B(-2,2)$. Find the equation of its locus.",
+  "options": [
+   "$7x-3y-21=0$",
+   "$7x+3y-21=0$",
+   "$3x-7y-21=0$",
+   "$7x+3y-20=0$"
+  ],
+  "answer": "B",
+  "solution": "The locus is the perpendicular bisector of $AB$; equating $PA^2=PB^2$ gives $7x+3y-21=0$.",
+  "id": "MATH-AG-1062"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Find the midpoint of the segment joining $(-5,-3)$ and $(-1,7)$.",
+  "options": [
+   "$(-2,-5)$",
+   "$(-6,4)$",
+   "$(2,5)$",
+   "$(-3,2)$"
+  ],
+  "answer": "D",
+  "solution": "Midpoint $=\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)=(-3,2)$.",
+  "id": "MATH-AG-1063"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Section formula",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the point dividing the line segment from $(-3,3)$ to $(1,-6)$ internally in the ratio $2:5$.",
+  "options": [
+   "$(-\\dfrac{13}{7},\\dfrac{3}{7})$",
+   "$(-\\dfrac{17}{3},9)$",
+   "$(-\\dfrac{1}{7},-\\dfrac{24}{7})$",
+   "$(-\\dfrac{13}{10},\\dfrac{3}{10})$"
+  ],
+  "answer": "A",
+  "solution": "$P=\\left(\\dfrac{2x_2+5x_1}{7},\\dfrac{2y_2+5y_1}{7}\\right)=(-\\dfrac{13}{7},\\dfrac{3}{7})$.",
+  "id": "MATH-AG-1064"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Parallel and perpendicular lines",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the equation of the line through $(-3,4)$ parallel to $3x+3y-3=0$.",
+  "options": [
+   "$3x+3y-3=0$",
+   "$3x+3y+3=0$",
+   "$3x-3y+21=0$",
+   "$3x+3y-2=0$"
+  ],
+  "answer": "A",
+  "solution": "A parallel line has the same $x,y$ coefficients: $3x+3y-3=0$; substituting the point gives the constant.",
+  "id": "MATH-AG-1065"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A ladder of length 5 m rests against a vertical wall with its foot 3 m from the wall. How high up the wall does it reach?",
+  "options": [
+   "$\\dfrac{1}{4}$",
+   "$12$",
+   "$4$",
+   "$5$"
+  ],
+  "answer": "C",
+  "solution": "By Pythagoras, height $=\\sqrt{5^2-3^2}=4$ m.",
+  "id": "MATH-AG-1066"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The eccentricity of a hyperbola satisfies",
+  "options": [
+   "$e>1$",
+   "$0<e<1$",
+   "$e=1$",
+   "$e=0$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $e>1$.",
+  "id": "MATH-AG-1067"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Circles",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the centre of the circle $x^2+y^2-6x+8y=0$.",
+  "options": [
+   "$(3,-4)$",
+   "$(-3,4)$",
+   "$(-4,3)$",
+   "$(-3,-4)$"
+  ],
+  "answer": "A",
+  "solution": "Compare with $x^2+y^2+2gx+2fy+c=0$: centre $=(-g,-f)=(3,-4)$.",
+  "id": "MATH-AG-1068"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "Find the perimeter of the right triangle with vertices $(-3,1)$, $(2,1)$ and $(2,13)$.",
+  "options": [
+   "$30$",
+   "$\\dfrac{1}{30}$",
+   "$29$",
+   "$90$"
+  ],
+  "answer": "A",
+  "solution": "The sides are $5$, $12$ and $\\sqrt{25+144}=13$; perimeter $=30$.",
+  "id": "MATH-AG-1069"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The slope of a line parallel to the $x$-axis is",
+  "options": [
+   "$\\infty$ only",
+   "$1$",
+   "$0$",
+   "undefined"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $0$.",
+  "id": "MATH-AG-1070"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $xy=5$ represents",
+  "options": [
+   "an ellipse",
+   "a circle",
+   "a (rectangular) hyperbola",
+   "a parabola"
+  ],
+  "answer": "C",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1071"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Equation of a line",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the equation of the line through $(-2,2)$ and $(0,1)$.",
+  "options": [
+   "$y=-2x+1$",
+   "$y=\\dfrac{1}{2}x+1$",
+   "$y=-\\dfrac{1}{2}x+1$",
+   "$y=-\\dfrac{1}{2}x+2$"
+  ],
+  "answer": "C",
+  "solution": "Slope $m=-\\dfrac{1}{2}$; using $y-y_1=m(x-x_1)$ gives $y=-\\dfrac{1}{2}x+1$.",
+  "id": "MATH-AG-1072"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Section formula",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the point dividing the line segment from $(1,5)$ to $(-7,-4)$ internally in the ratio $1:2$.",
+  "options": [
+   "$(-\\dfrac{13}{3},-1)$",
+   "$(-3,\\dfrac{1}{2})$",
+   "$(-\\dfrac{5}{2},3)$",
+   "$(-\\dfrac{5}{3},2)$"
+  ],
+  "answer": "D",
+  "solution": "$P=\\left(\\dfrac{1x_2+2x_1}{3},\\dfrac{1y_2+2y_1}{3}\\right)=(-\\dfrac{5}{3},2)$.",
+  "id": "MATH-AG-1073"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $5x-y-7=0$ and $6x+y+6=0$ are",
+  "options": [
+   "coincident",
+   "parallel",
+   "neither parallel nor perpendicular",
+   "perpendicular"
+  ],
+  "answer": "C",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1074"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $\\dfrac{x^2}{9}-\\dfrac{y^2}{49}=1$ represents",
+  "options": [
+   "a parabola",
+   "a circle",
+   "an ellipse",
+   "a hyperbola"
+  ],
+  "answer": "D",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1075"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Parabola",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the equation of the directrix of the parabola $y^2=-28x$.",
+  "options": [
+   "$x=-7$",
+   "$y=7$",
+   "$x=7$",
+   "$x=14$"
+  ],
+  "answer": "C",
+  "solution": "With $4a=-28$ the directrix is $x=7$.",
+  "id": "MATH-AG-1076"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Equation of a line",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the slope of the line through $(-3,-3)$ and $(-1,0)$.",
+  "options": [
+   "$3$",
+   "$\\dfrac{2}{3}$",
+   "$\\dfrac{3}{2}$",
+   "$\\dfrac{9}{2}$"
+  ],
+  "answer": "C",
+  "solution": "$m=\\dfrac{y_2-y_1}{x_2-x_1}=\\dfrac{3}{2}$.",
+  "id": "MATH-AG-1077"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Parallel and perpendicular lines",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the equation of the line through $(4,0)$ parallel to $4x-2y-5=0$.",
+  "options": [
+   "$4x-2y-15=0$",
+   "$4x-2y+16=0$",
+   "$-2x-4y+8=0$",
+   "$4x-2y-16=0$"
+  ],
+  "answer": "D",
+  "solution": "A parallel line has the same $x,y$ coefficients: $4x-2y-16=0$; substituting the point gives the constant.",
+  "id": "MATH-AG-1078"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $\\dfrac{x^2}{81}-\\dfrac{y^2}{36}=1$ represents",
+  "options": [
+   "an ellipse",
+   "a parabola",
+   "a hyperbola",
+   "a circle"
+  ],
+  "answer": "C",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1079"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $5x-4y+4=0$ and $6x-2y+3=0$ are",
+  "options": [
+   "parallel",
+   "neither parallel nor perpendicular",
+   "coincident",
+   "perpendicular"
+  ],
+  "answer": "B",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1080"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Circles",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the radius of the circle $x^2+y^2+6x+10y+30=0$.",
+  "options": [
+   "$2$",
+   "$\\dfrac{1}{2}$",
+   "$-2$",
+   "$1$"
+  ],
+  "answer": "A",
+  "solution": "$r=\\sqrt{g^2+f^2-c}=\\sqrt{9+25-(30)}=2$.",
+  "id": "MATH-AG-1081"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance from a point to a line",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the distance of the point $(1,0)$ from the line $-7x-24y-6=0$.",
+  "options": [
+   "$\\dfrac{13}{25}$",
+   "$13$",
+   "$\\dfrac{13}{625}$",
+   "$\\dfrac{13}{31}$"
+  ],
+  "answer": "A",
+  "solution": "$d=\\dfrac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}=\\dfrac{13}{25}=\\dfrac{13}{25}$.",
+  "id": "MATH-AG-1082"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Ellipse and hyperbola",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the eccentricity of the hyperbola $\\dfrac{x^2}{49}-\\dfrac{y^2}{576}=1$.",
+  "options": [
+   "$\\dfrac{25}{7}$",
+   "$\\dfrac{25}{24}$",
+   "$\\dfrac{24}{7}$",
+   "$\\dfrac{32}{7}$"
+  ],
+  "answer": "A",
+  "solution": "$e=\\dfrac ca=\\dfrac{25}{7}$.",
+  "id": "MATH-AG-1083"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "For the parabola $y^2=4ax$, the focus is",
+  "options": [
+   "$(-a,0)$",
+   "$(a,0)$",
+   "$(0,a)$",
+   "$(4a,0)$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $(a,0)$.",
+  "id": "MATH-AG-1084"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Section formula",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the point dividing the line segment from $(-1,1)$ to $(-5,-6)$ internally in the ratio $2:4$.",
+  "options": [
+   "$(-3,-\\dfrac{5}{2})$",
+   "$(-\\dfrac{7}{3},-\\dfrac{4}{3})$",
+   "$(3,8)$",
+   "$(-\\dfrac{7}{4},-1)$"
+  ],
+  "answer": "B",
+  "solution": "$P=\\left(\\dfrac{2x_2+4x_1}{6},\\dfrac{2y_2+4y_1}{6}\\right)=(-\\dfrac{7}{3},-\\dfrac{4}{3})$.",
+  "id": "MATH-AG-1085"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Section formula",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the point dividing the line segment from $(3,1)$ to $(-2,0)$ internally in the ratio $3:2$.",
+  "options": [
+   "$(-12,-2)$",
+   "$(\\dfrac{1}{2},\\dfrac{1}{2})$",
+   "$(0,\\dfrac{1}{3})$",
+   "$(0,\\dfrac{2}{5})$"
+  ],
+  "answer": "D",
+  "solution": "$P=\\left(\\dfrac{3x_2+2x_1}{5},\\dfrac{3y_2+2y_1}{5}\\right)=(0,\\dfrac{2}{5})$.",
+  "id": "MATH-AG-1086"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $x-y-5=0$ and $-x-y-5=0$ are",
+  "options": [
+   "coincident",
+   "perpendicular",
+   "neither parallel nor perpendicular",
+   "parallel"
+  ],
+  "answer": "B",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1087"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The eccentricity of an ellipse satisfies",
+  "options": [
+   "$0<e<1$",
+   "$e=1$",
+   "$e=0$ always",
+   "$e>1$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $0<e<1$.",
+  "id": "MATH-AG-1088"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Find the midpoint of the segment joining $(7,-8)$ and $(3,-3)$.",
+  "options": [
+   "$(5,-\\dfrac{5}{2})$",
+   "$(5,-\\dfrac{11}{2})$",
+   "$(2,-\\dfrac{5}{2})$",
+   "$(-2,\\dfrac{5}{2})$"
+  ],
+  "answer": "B",
+  "solution": "Midpoint $=\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)=(5,-\\dfrac{11}{2})$.",
+  "id": "MATH-AG-1089"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Find the midpoint of the segment joining $(-9,3)$ and $(1,9)$.",
+  "options": [
+   "$(-4,6)$",
+   "$(-4,-3)$",
+   "$(-8,12)$",
+   "$(5,3)$"
+  ],
+  "answer": "A",
+  "solution": "Midpoint $=\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)=(-4,6)$.",
+  "id": "MATH-AG-1090"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Angle between lines",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find $\\tan\\theta$ for the acute angle $\\theta$ between lines with slopes $-2$ and $-3$.",
+  "options": [
+   "$\\dfrac{1}{7}$",
+   "$1$",
+   "$7$",
+   "$\\dfrac{8}{7}$"
+  ],
+  "answer": "A",
+  "solution": "$\\tan\\theta=\\left|\\dfrac{m_1-m_2}{1+m_1m_2}\\right|=\\dfrac{1}{7}$.",
+  "id": "MATH-AG-1091"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Section formula",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the point dividing the line segment from $(-5,-2)$ to $(-5,-6)$ internally in the ratio $1:4$.",
+  "options": [
+   "$(-5,-4)$",
+   "$(-5,-\\dfrac{14}{5})$",
+   "$(-5,-\\dfrac{26}{5})$",
+   "$(-\\dfrac{25}{4},-\\dfrac{7}{2})$"
+  ],
+  "answer": "B",
+  "solution": "$P=\\left(\\dfrac{1x_2+4x_1}{5},\\dfrac{1y_2+4y_1}{5}\\right)=(-5,-\\dfrac{14}{5})$.",
+  "id": "MATH-AG-1092"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Collinearity",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If the points $(4,-4)$, $(-4,12)$ and $(-2,k)$ are collinear, find $k$.",
+  "options": [
+   "$16$",
+   "$8$",
+   "$11$",
+   "$4$"
+  ],
+  "answer": "B",
+  "solution": "Equal slopes give $k=8$.",
+  "id": "MATH-AG-1093"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the distance between $(-1,4)$ and $(-5,-3)$.",
+  "options": [
+   "$\\sqrt{65}$",
+   "$\\sqrt{33}$",
+   "$\\sqrt{11}$",
+   "$8$"
+  ],
+  "answer": "A",
+  "solution": "$d=\\sqrt{16+49}=\\sqrt{65}=\\sqrt{65}$.",
+  "id": "MATH-AG-1094"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the distance between $(-2,2)$ and $(7,-7)$.",
+  "options": [
+   "$\\sqrt{161}$",
+   "$3\\sqrt{2}$",
+   "$9\\sqrt{2}$",
+   "$2\\sqrt{41}$"
+  ],
+  "answer": "C",
+  "solution": "$d=\\sqrt{81+81}=\\sqrt{162}=9\\sqrt{2}$.",
+  "id": "MATH-AG-1095"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $3x+y+4=0$ and $4x+3y-6=0$ are",
+  "options": [
+   "perpendicular",
+   "parallel",
+   "coincident",
+   "neither parallel nor perpendicular"
+  ],
+  "answer": "D",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1096"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "Find the perimeter of the right triangle with vertices $(-3,-3)$, $(0,-3)$ and $(0,1)$.",
+  "options": [
+   "$-12$",
+   "$12$",
+   "$14$",
+   "$10$"
+  ],
+  "answer": "B",
+  "solution": "The sides are $3$, $4$ and $\\sqrt{9+16}=5$; perimeter $=12$.",
+  "id": "MATH-AG-1097"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The general equation of a circle is",
+  "options": [
+   "$x^2+y^2=2gx+2fy$ with $c=1$",
+   "$x^2+y^2+2gx+2fy+c=0$",
+   "$x^2-y^2+2gx+2fy+c=0$",
+   "$xy+gx+fy+c=0$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $x^2+y^2+2gx+2fy+c=0$.",
+  "id": "MATH-AG-1098"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "Find the perimeter of the right triangle with vertices $(4,-4)$, $(12,-4)$ and $(12,11)$.",
+  "options": [
+   "$40$",
+   "$-40$",
+   "$41$",
+   "$80$"
+  ],
+  "answer": "A",
+  "solution": "The sides are $8$, $15$ and $\\sqrt{64+225}=17$; perimeter $=40$.",
+  "id": "MATH-AG-1099"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Ellipse and hyperbola",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the eccentricity of the ellipse $\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$.",
+  "options": [
+   "$\\dfrac{4}{3}$",
+   "$\\dfrac{3}{5}$",
+   "$\\dfrac{5}{4}$",
+   "$\\dfrac{4}{5}$"
+  ],
+  "answer": "D",
+  "solution": "$e=\\dfrac ca=\\dfrac{4}{5}$.",
+  "id": "MATH-AG-1100"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $8x^2-6y^2=48$ represents",
+  "options": [
+   "a circle",
+   "a hyperbola",
+   "an ellipse",
+   "a parabola"
+  ],
+  "answer": "B",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1101"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $4x^2-7y^2=28$ represents",
+  "options": [
+   "an ellipse",
+   "a hyperbola",
+   "a parabola",
+   "a circle"
+  ],
+  "answer": "B",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1102"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Section formula",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the point dividing the line segment from $(-2,5)$ to $(-8,6)$ internally in the ratio $3:4$.",
+  "options": [
+   "$(-\\dfrac{38}{7},\\dfrac{39}{7})$",
+   "$(-\\dfrac{32}{7},\\dfrac{38}{7})$",
+   "$(16,2)$",
+   "$(-5,\\dfrac{11}{2})$"
+  ],
+  "answer": "B",
+  "solution": "$P=\\left(\\dfrac{3x_2+4x_1}{7},\\dfrac{3y_2+4y_1}{7}\\right)=(-\\dfrac{32}{7},\\dfrac{38}{7})$.",
+  "id": "MATH-AG-1103"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Ellipse and hyperbola",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the length of the major axis of the ellipse $\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$.",
+  "options": [
+   "$5$",
+   "$10$",
+   "$6$",
+   "$8$"
+  ],
+  "answer": "B",
+  "solution": "Major axis $=2a=10$.",
+  "id": "MATH-AG-1104"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The locus of a point equidistant from a fixed point is",
+  "options": [
+   "a straight line",
+   "an ellipse",
+   "a circle",
+   "a parabola"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is a circle.",
+  "id": "MATH-AG-1105"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The distance from $(x_0,y_0)$ to the line $ax+by+c=0$ is",
+  "options": [
+   "$|ax_0+by_0+c|\\sqrt{a^2+b^2}$",
+   "$\\dfrac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}$",
+   "$\\dfrac{ax_0+by_0+c}{a^2+b^2}$",
+   "$\\dfrac{|ax_0+by_0|}{\\sqrt{a^2+b^2}}$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $\\dfrac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}$.",
+  "id": "MATH-AG-1106"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $4x-4y-4=0$ and $-4x-4y+9=0$ are",
+  "options": [
+   "parallel",
+   "neither parallel nor perpendicular",
+   "coincident",
+   "perpendicular"
+  ],
+  "answer": "D",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1107"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A ladder of length 13 m rests against a vertical wall with its foot 5 m from the wall. How high up the wall does it reach?",
+  "options": [
+   "$14$",
+   "$12$",
+   "$\\dfrac{1}{12}$",
+   "$15$"
+  ],
+  "answer": "B",
+  "solution": "By Pythagoras, height $=\\sqrt{13^2-5^2}=12$ m.",
+  "id": "MATH-AG-1108"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Parallel and perpendicular lines",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the equation of the line through $(3,-2)$ parallel to $x+2y+8=0$.",
+  "options": [
+   "$x+2y+2=0$",
+   "$x+2y+1=0$",
+   "$x-2y-7=0$",
+   "$x+2y-1=0$"
+  ],
+  "answer": "B",
+  "solution": "A parallel line has the same $x,y$ coefficients: $x+2y+1=0$; substituting the point gives the constant.",
+  "id": "MATH-AG-1109"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The tangent of the angle between lines of slopes $m_1,m_2$ is",
+  "options": [
+   "$\\left|\\dfrac{m_1+m_2}{1-m_1m_2}\\right|$",
+   "$\\left|\\dfrac{m_1m_2}{m_1+m_2}\\right|$",
+   "$|m_1-m_2|$",
+   "$\\left|\\dfrac{m_1-m_2}{1+m_1m_2}\\right|$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $\\left|\\dfrac{m_1-m_2}{1+m_1m_2}\\right|$.",
+  "id": "MATH-AG-1110"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A point moves so that it is equidistant from $A(-1,-1)$ and $B(-5,4)$. Find the equation of its locus.",
+  "options": [
+   "$8x-10y-39=0$",
+   "$8x-10y+39=0$",
+   "$8x-10y+40=0$",
+   "$-10x-8y+39=0$"
+  ],
+  "answer": "B",
+  "solution": "The locus is the perpendicular bisector of $AB$; equating $PA^2=PB^2$ gives $8x-10y+39=0$.",
+  "id": "MATH-AG-1111"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Ellipse and hyperbola",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the length of the transverse axis of the hyperbola $\\dfrac{x^2}{49}-\\dfrac{y^2}{576}=1$.",
+  "options": [
+   "$14$",
+   "$48$",
+   "$50$",
+   "$7$"
+  ],
+  "answer": "A",
+  "solution": "Transverse axis $=2a=14$.",
+  "id": "MATH-AG-1112"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance from a point to a line",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the distance of the point $(-5,5)$ from the line $-8x-15y+11=0$.",
+  "options": [
+   "$24$",
+   "$\\dfrac{24}{17}$",
+   "$\\dfrac{126}{17}$",
+   "$\\dfrac{24}{289}$"
+  ],
+  "answer": "B",
+  "solution": "$d=\\dfrac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}=\\dfrac{24}{17}=\\dfrac{24}{17}$.",
+  "id": "MATH-AG-1113"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $2x-y-3=0$ and $-x-2y-1=0$ are",
+  "options": [
+   "neither parallel nor perpendicular",
+   "parallel",
+   "perpendicular",
+   "coincident"
+  ],
+  "answer": "C",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1114"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Section formula",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the point dividing the line segment from $(-6,-1)$ to $(4,-4)$ internally in the ratio $3:2$.",
+  "options": [
+   "$(-1,-\\dfrac{5}{2})$",
+   "$(0,-\\dfrac{14}{5})$",
+   "$(-2,-\\dfrac{11}{5})$",
+   "$(0,-\\dfrac{7}{3})$"
+  ],
+  "answer": "B",
+  "solution": "$P=\\left(\\dfrac{3x_2+2x_1}{5},\\dfrac{3y_2+2y_1}{5}\\right)=(0,-\\dfrac{14}{5})$.",
+  "id": "MATH-AG-1115"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Circles",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "The end points of a diameter of a circle are $(3,-5)$ and $(9,-5)$. Find its radius.",
+  "options": [
+   "$-3$",
+   "$\\dfrac{3}{2}$",
+   "$\\dfrac{1}{3}$",
+   "$3$"
+  ],
+  "answer": "D",
+  "solution": "Radius is half the diameter length: $\\dfrac12\\sqrt{36}=3$.",
+  "id": "MATH-AG-1116"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Centroid and area of triangle",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the centroid of the triangle with vertices $(5,1)$, $(0,5)$ and $(2,2)$.",
+  "options": [
+   "$(\\dfrac{7}{2},4)$",
+   "$(\\dfrac{5}{2},3)$",
+   "$(\\dfrac{8}{3},\\dfrac{7}{3})$",
+   "$(\\dfrac{7}{3},\\dfrac{8}{3})$"
+  ],
+  "answer": "D",
+  "solution": "Centroid $=\\left(\\dfrac{x_1+x_2+x_3}{3},\\dfrac{y_1+y_2+y_3}{3}\\right)=(\\dfrac{7}{3},\\dfrac{8}{3})$.",
+  "id": "MATH-AG-1117"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Parabola",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the length of the latus rectum of the parabola $x^2=-16y$.",
+  "options": [
+   "$48$",
+   "$8$",
+   "$19$",
+   "$16$"
+  ],
+  "answer": "D",
+  "solution": "Latus rectum $=|4a|=16$.",
+  "id": "MATH-AG-1118"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $7x^2+16y^2=112$ represents",
+  "options": [
+   "a parabola",
+   "an ellipse",
+   "a hyperbola",
+   "a circle"
+  ],
+  "answer": "B",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1119"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A tangent to a circle is perpendicular to the",
+  "options": [
+   "radius at the point of contact",
+   "$x$-axis",
+   "chord of contact",
+   "diameter through the centre always"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is radius at the point of contact.",
+  "id": "MATH-AG-1120"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Section formula",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the point dividing the line segment from $(6,1)$ to $(8,-1)$ internally in the ratio $5:3$.",
+  "options": [
+   "$(7,0)$",
+   "$(\\dfrac{29}{4},-\\dfrac{1}{4})$",
+   "$(11,-4)$",
+   "$(\\dfrac{27}{4},\\dfrac{1}{4})$"
+  ],
+  "answer": "B",
+  "solution": "$P=\\left(\\dfrac{5x_2+3x_1}{8},\\dfrac{5y_2+3y_1}{8}\\right)=(\\dfrac{29}{4},-\\dfrac{1}{4})$.",
+  "id": "MATH-AG-1121"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "Find the perimeter of the right triangle with vertices $(-2,4)$, $(6,4)$ and $(6,19)$.",
+  "options": [
+   "$39$",
+   "$80$",
+   "$40$",
+   "$42$"
+  ],
+  "answer": "C",
+  "solution": "The sides are $8$, $15$ and $\\sqrt{64+225}=17$; perimeter $=40$.",
+  "id": "MATH-AG-1122"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Section formula",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the point dividing the line segment from $(0,-6)$ to $(-3,0)$ internally in the ratio $4:5$.",
+  "options": [
+   "$(-\\dfrac{5}{3},-\\dfrac{8}{3})$",
+   "$(-\\dfrac{3}{2},-3)$",
+   "$(12,-30)$",
+   "$(-\\dfrac{4}{3},-\\dfrac{10}{3})$"
+  ],
+  "answer": "D",
+  "solution": "$P=\\left(\\dfrac{4x_2+5x_1}{9},\\dfrac{4y_2+5y_1}{9}\\right)=(-\\dfrac{4}{3},-\\dfrac{10}{3})$.",
+  "id": "MATH-AG-1123"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $5x+3y+5=0$ and $10x+6y-6=0$ are",
+  "options": [
+   "neither parallel nor perpendicular",
+   "parallel",
+   "perpendicular",
+   "coincident"
+  ],
+  "answer": "B",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1124"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Parallel and perpendicular lines",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the equation of the line through $(-2,-1)$ parallel to $-2x+2y-4=0$.",
+  "options": [
+   "$-2x+2y-1=0$",
+   "$-2x+2y+2=0$",
+   "$-2x+2y-2=0$",
+   "$-2x-2y-6=0$"
+  ],
+  "answer": "C",
+  "solution": "A parallel line has the same $x,y$ coefficients: $-2x+2y-2=0$; substituting the point gives the constant.",
+  "id": "MATH-AG-1125"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Section formula",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the point dividing the line segment from $(8,-3)$ to $(7,2)$ internally in the ratio $1:5$.",
+  "options": [
+   "$(\\dfrac{43}{6},\\dfrac{7}{6})$",
+   "$(\\dfrac{47}{6},-\\dfrac{13}{6})$",
+   "$(\\dfrac{15}{2},-\\dfrac{1}{2})$",
+   "$(\\dfrac{47}{5},-\\dfrac{13}{5})$"
+  ],
+  "answer": "B",
+  "solution": "$P=\\left(\\dfrac{1x_2+5x_1}{6},\\dfrac{1y_2+5y_1}{6}\\right)=(\\dfrac{47}{6},-\\dfrac{13}{6})$.",
+  "id": "MATH-AG-1126"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $y^2=28x$ represents",
+  "options": [
+   "a circle",
+   "a hyperbola",
+   "a parabola",
+   "an ellipse"
+  ],
+  "answer": "C",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1127"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Find the midpoint of the segment joining $(-9,-6)$ and $(5,3)$.",
+  "options": [
+   "$(-2,-\\dfrac{9}{2})$",
+   "$(-2,-\\dfrac{3}{2})$",
+   "$(-7,-\\dfrac{9}{2})$",
+   "$(7,\\dfrac{9}{2})$"
+  ],
+  "answer": "B",
+  "solution": "Midpoint $=\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)=(-2,-\\dfrac{3}{2})$.",
+  "id": "MATH-AG-1128"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The eccentricity of a circle is",
+  "options": [
+   "$0$",
+   "undefined",
+   "$\\infty$",
+   "$1$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $0$.",
+  "id": "MATH-AG-1129"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $x^2+y^2=36$ represents",
+  "options": [
+   "a parabola",
+   "a hyperbola",
+   "an ellipse",
+   "a circle"
+  ],
+  "answer": "D",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1130"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $5x+y+8=0$ and $6x+3y-9=0$ are",
+  "options": [
+   "perpendicular",
+   "parallel",
+   "neither parallel nor perpendicular",
+   "coincident"
+  ],
+  "answer": "C",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1131"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The radius of the circle $x^2+y^2+2gx+2fy+c=0$ is",
+  "options": [
+   "$\\sqrt{c-g^2-f^2}$",
+   "$\\sqrt{g^2+f^2-c}$",
+   "$\\sqrt{g^2+f^2+c}$",
+   "$g^2+f^2-c$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $\\sqrt{g^2+f^2-c}$.",
+  "id": "MATH-AG-1132"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Ellipse and hyperbola",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the foci of the ellipse $\\dfrac{x^2}{289}+\\dfrac{y^2}{64}=1$.",
+  "options": [
+   "$(0,15)\\text{ and }(0,-15)$",
+   "$(17,0)\\text{ and }(-17,0)$",
+   "$(15,0)\\text{ and }(-15,0)$",
+   "$(8,0)\\text{ and }(-8,0)$"
+  ],
+  "answer": "C",
+  "solution": "$c^2=a^2-b^2=225$, so $c=15$ and the foci are $(\\pm15,0)$.",
+  "id": "MATH-AG-1133"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Find the midpoint of the segment joining $(6,8)$ and $(-2,-1)$.",
+  "options": [
+   "$(2,\\dfrac{7}{2})$",
+   "$(2,\\dfrac{9}{2})$",
+   "$(-4,-\\dfrac{9}{2})$",
+   "$(4,\\dfrac{9}{2})$"
+  ],
+  "answer": "A",
+  "solution": "Midpoint $=\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)=(2,\\dfrac{7}{2})$.",
+  "id": "MATH-AG-1134"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Angle between lines",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find $\\tan\\theta$ for the acute angle $\\theta$ between lines with slopes $-1$ and $-2$.",
+  "options": [
+   "$\\dfrac{4}{3}$",
+   "$\\dfrac{1}{3}$",
+   "$3$",
+   "$1$"
+  ],
+  "answer": "B",
+  "solution": "$\\tan\\theta=\\left|\\dfrac{m_1-m_2}{1+m_1m_2}\\right|=\\dfrac{1}{3}$.",
+  "id": "MATH-AG-1135"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $x^2=28y$ represents",
+  "options": [
+   "a hyperbola",
+   "a parabola",
+   "a circle",
+   "an ellipse"
+  ],
+  "answer": "B",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1136"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $3x+y-4=0$ and $x-3y-3=0$ are",
+  "options": [
+   "perpendicular",
+   "coincident",
+   "parallel",
+   "neither parallel nor perpendicular"
+  ],
+  "answer": "A",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1137"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Find the midpoint of the segment joining $(6,4)$ and $(4,4)$.",
+  "options": [
+   "$(5,4)$",
+   "$(10,8)$",
+   "$(-1,0)$",
+   "$(5,0)$"
+  ],
+  "answer": "A",
+  "solution": "Midpoint $=\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)=(5,4)$.",
+  "id": "MATH-AG-1138"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $7x^2-5y^2=35$ represents",
+  "options": [
+   "a parabola",
+   "a hyperbola",
+   "an ellipse",
+   "a circle"
+  ],
+  "answer": "B",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1139"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance from a point to a line",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the distance of the point $(0,0)$ from the line $-8x-15y-2=0$.",
+  "options": [
+   "$2$",
+   "$\\dfrac{2}{289}$",
+   "$\\dfrac{2}{17}$",
+   "$\\dfrac{2}{23}$"
+  ],
+  "answer": "C",
+  "solution": "$d=\\dfrac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}=\\dfrac{2}{17}=\\dfrac{2}{17}$.",
+  "id": "MATH-AG-1140"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $2x-4y=0$ and $3x-2y+7=0$ are",
+  "options": [
+   "perpendicular",
+   "coincident",
+   "parallel",
+   "neither parallel nor perpendicular"
+  ],
+  "answer": "D",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1141"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Circles",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the equation of the circle with centre $(1,2)$ and radius $5$.",
+  "options": [
+   "$x^2+y^2-2x-4y=0$",
+   "$x^2+y^2+2x+4y-20=0$",
+   "$x^2+y^2-2x-4y-20=0$",
+   "$x^2+y^2-2x-4y+30=0$"
+  ],
+  "answer": "C",
+  "solution": "$(x-1)^2+(y-2)^2=25$; expanding gives $x^2+y^2-2x-4y-20=0$.",
+  "id": "MATH-AG-1142"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $x+3y=0$ and $3x-y-4=0$ are",
+  "options": [
+   "coincident",
+   "parallel",
+   "neither parallel nor perpendicular",
+   "perpendicular"
+  ],
+  "answer": "D",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1143"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Centroid and area of triangle",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the area of the triangle with vertices $(-1,0)$, $(5,-4)$ and $(2,-6)$.",
+  "options": [
+   "$25$",
+   "$24$",
+   "$12$",
+   "$6$"
+  ],
+  "answer": "C",
+  "solution": "Area $=\\dfrac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|=\\dfrac{24}{2}=12$.",
+  "id": "MATH-AG-1144"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $3x-4y-1=0$ and $4x-2y-3=0$ are",
+  "options": [
+   "neither parallel nor perpendicular",
+   "parallel",
+   "perpendicular",
+   "coincident"
+  ],
+  "answer": "A",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1145"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Centroid and area of triangle",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the area of the triangle with vertices $(2,3)$, $(3,4)$ and $(-5,-3)$.",
+  "options": [
+   "$2$",
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{3}{2}$",
+   "$\\dfrac{1}{4}$"
+  ],
+  "answer": "B",
+  "solution": "Area $=\\dfrac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|=\\dfrac{1}{2}=\\dfrac{1}{2}$.",
+  "id": "MATH-AG-1146"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Circles",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the radius of the circle $x^2+y^2+10x-6y-2=0$.",
+  "options": [
+   "$4$",
+   "$18$",
+   "$3$",
+   "$6$"
+  ],
+  "answer": "D",
+  "solution": "$r=\\sqrt{g^2+f^2-c}=\\sqrt{25+9-(-2)}=6$.",
+  "id": "MATH-AG-1147"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Ellipse and hyperbola",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the eccentricity of the hyperbola $\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1$.",
+  "options": [
+   "$\\dfrac{5}{4}$",
+   "$\\dfrac{5}{3}$",
+   "$\\dfrac{3}{5}$",
+   "$\\dfrac{4}{3}$"
+  ],
+  "answer": "B",
+  "solution": "$e=\\dfrac ca=\\dfrac{5}{3}$.",
+  "id": "MATH-AG-1148"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Find the midpoint of the segment joining $(-2,-8)$ and $(6,-8)$.",
+  "options": [
+   "$(-4,0)$",
+   "$(4,-16)$",
+   "$(4,0)$",
+   "$(2,-8)$"
+  ],
+  "answer": "D",
+  "solution": "Midpoint $=\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)=(2,-8)$.",
+  "id": "MATH-AG-1149"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The locus of a point equidistant from a fixed point (focus) and a fixed line (directrix) is",
+  "options": [
+   "a hyperbola",
+   "an ellipse",
+   "a circle",
+   "a parabola"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is a parabola.",
+  "id": "MATH-AG-1150"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $x^2+y^2=4$ represents",
+  "options": [
+   "a circle",
+   "an ellipse",
+   "a parabola",
+   "a hyperbola"
+  ],
+  "answer": "A",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1151"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $2x+2y-9=0$ and $3x+4y-2=0$ are",
+  "options": [
+   "perpendicular",
+   "coincident",
+   "parallel",
+   "neither parallel nor perpendicular"
+  ],
+  "answer": "D",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1152"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the distance between $(5,1)$ and $(0,13)$.",
+  "options": [
+   "$7$",
+   "$169$",
+   "$14$",
+   "$13$"
+  ],
+  "answer": "D",
+  "solution": "$d=\\sqrt{(-5)^2+(12)^2}=\\sqrt{169}=13$.",
+  "id": "MATH-AG-1153"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $\\dfrac{x^2}{64}-\\dfrac{y^2}{25}=1$ represents",
+  "options": [
+   "a hyperbola",
+   "a circle",
+   "a parabola",
+   "an ellipse"
+  ],
+  "answer": "A",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1154"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Section formula",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the point dividing the line segment from $(5,2)$ to $(2,-6)$ internally in the ratio $4:2$.",
+  "options": [
+   "$(3,-\\dfrac{10}{3})$",
+   "$(\\dfrac{9}{4},-\\dfrac{5}{2})$",
+   "$(-1,-14)$",
+   "$(\\dfrac{7}{2},-2)$"
+  ],
+  "answer": "A",
+  "solution": "$P=\\left(\\dfrac{4x_2+2x_1}{6},\\dfrac{4y_2+2y_1}{6}\\right)=(3,-\\dfrac{10}{3})$.",
+  "id": "MATH-AG-1155"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Collinearity",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If the points $(4,3)$, $(-4,-5)$ and $(0,k)$ are collinear, find $k$.",
+  "options": [
+   "$2$",
+   "$-2$",
+   "$-1$",
+   "$-4$"
+  ],
+  "answer": "C",
+  "solution": "Equal slopes give $k=-1$.",
+  "id": "MATH-AG-1156"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $4x-2y-5=0$ and $8x-4y+1=0$ are",
+  "options": [
+   "perpendicular",
+   "coincident",
+   "parallel",
+   "neither parallel nor perpendicular"
+  ],
+  "answer": "C",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1157"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $9x^2+11y^2=99$ represents",
+  "options": [
+   "a parabola",
+   "a hyperbola",
+   "an ellipse",
+   "a circle"
+  ],
+  "answer": "C",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1158"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The standard equation of an ellipse with centre at the origin and major axis along the $x$-axis is",
+  "options": [
+   "$\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$",
+   "$y^2=4ax$",
+   "$\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\ (a>b)$",
+   "$x^2+y^2=a^2$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\ (a>b)$.",
+  "id": "MATH-AG-1159"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $5x-4y+2=0$ and $6x-2y+5=0$ are",
+  "options": [
+   "neither parallel nor perpendicular",
+   "coincident",
+   "perpendicular",
+   "parallel"
+  ],
+  "answer": "A",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1160"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $3x-2y+7=0$ and $4x+7=0$ are",
+  "options": [
+   "perpendicular",
+   "coincident",
+   "neither parallel nor perpendicular",
+   "parallel"
+  ],
+  "answer": "C",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1161"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A point moves so that its distance from the origin is always 6. Its locus is",
+  "options": [
+   "$x+y=6$",
+   "$x^2+y^2=6$",
+   "$x^2-y^2=36$",
+   "$x^2+y^2=36$"
+  ],
+  "answer": "D",
+  "solution": "$\\sqrt{x^2+y^2}=6$ gives $x^2+y^2=36$.",
+  "id": "MATH-AG-1162"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Section formula",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the point dividing the line segment from $(-8,-3)$ to $(8,-3)$ internally in the ratio $1:4$.",
+  "options": [
+   "$(0,-3)$",
+   "$(-\\dfrac{24}{5},-3)$",
+   "$(-6,-\\dfrac{15}{4})$",
+   "$(-\\dfrac{40}{3},-3)$"
+  ],
+  "answer": "B",
+  "solution": "$P=\\left(\\dfrac{1x_2+4x_1}{5},\\dfrac{1y_2+4y_1}{5}\\right)=(-\\dfrac{24}{5},-3)$.",
+  "id": "MATH-AG-1163"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $3x+y-8=0$ and $4x+3y+3=0$ are",
+  "options": [
+   "parallel",
+   "coincident",
+   "neither parallel nor perpendicular",
+   "perpendicular"
+  ],
+  "answer": "C",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1164"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Find the midpoint of the segment joining $(0,-7)$ and $(-6,-2)$.",
+  "options": [
+   "$(-3,\\dfrac{5}{2})$",
+   "$(-6,-9)$",
+   "$(-3,-\\dfrac{5}{2})$",
+   "$(-3,-\\dfrac{9}{2})$"
+  ],
+  "answer": "D",
+  "solution": "Midpoint $=\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)=(-3,-\\dfrac{9}{2})$.",
+  "id": "MATH-AG-1165"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $5x-4y+7=0$ and $-4x-5y-4=0$ are",
+  "options": [
+   "perpendicular",
+   "neither parallel nor perpendicular",
+   "parallel",
+   "coincident"
+  ],
+  "answer": "A",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1166"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $xy=2$ represents",
+  "options": [
+   "a parabola",
+   "a circle",
+   "an ellipse",
+   "a (rectangular) hyperbola"
+  ],
+  "answer": "D",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1167"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A ladder of length 17 m rests against a vertical wall with its foot 8 m from the wall. How high up the wall does it reach?",
+  "options": [
+   "$\\dfrac{15}{2}$",
+   "$45$",
+   "$15$",
+   "$16$"
+  ],
+  "answer": "C",
+  "solution": "By Pythagoras, height $=\\sqrt{17^2-8^2}=15$ m.",
+  "id": "MATH-AG-1168"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $x^2=24y$ represents",
+  "options": [
+   "a circle",
+   "an ellipse",
+   "a hyperbola",
+   "a parabola"
+  ],
+  "answer": "D",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1169"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation of the $y$-axis is",
+  "options": [
+   "$x=y$",
+   "$x=0$",
+   "$x+y=0$",
+   "$y=0$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $x=0$.",
+  "id": "MATH-AG-1170"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Two lines with slopes $m_1$ and $m_2$ are perpendicular if",
+  "options": [
+   "$m_1=m_2$",
+   "$m_1m_2=-1$",
+   "$m_1+m_2=0$",
+   "$m_1m_2=1$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $m_1m_2=-1$.",
+  "id": "MATH-AG-1171"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $9x^2+14y^2=126$ represents",
+  "options": [
+   "a parabola",
+   "an ellipse",
+   "a circle",
+   "a hyperbola"
+  ],
+  "answer": "B",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1172"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Find the midpoint of the segment joining $(-1,-7)$ and $(-1,-4)$.",
+  "options": [
+   "$(0,\\dfrac{3}{2})$",
+   "$(-1,-\\dfrac{11}{2})$",
+   "$(-1,-\\dfrac{3}{2})$",
+   "$(0,-\\dfrac{3}{2})$"
+  ],
+  "answer": "B",
+  "solution": "Midpoint $=\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)=(-1,-\\dfrac{11}{2})$.",
+  "id": "MATH-AG-1173"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $\\dfrac{x^2}{16}+\\dfrac{y^2}{49}=1$ represents",
+  "options": [
+   "an ellipse",
+   "a circle",
+   "a parabola",
+   "a hyperbola"
+  ],
+  "answer": "A",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1174"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Parabola",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the focus of the parabola $y^2=20x$.",
+  "options": [
+   "$(10,0)$",
+   "$(5,0)$",
+   "$(-5,0)$",
+   "$(0,5)$"
+  ],
+  "answer": "B",
+  "solution": "Compare with $y^2=4ax$: $a=5$, so the focus is $(5,0)$.",
+  "id": "MATH-AG-1175"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Two non-vertical lines are parallel if",
+  "options": [
+   "their intercepts are equal",
+   "the product of slopes is $-1$",
+   "their slopes are negative reciprocals",
+   "their slopes are equal"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is their slopes are equal.",
+  "id": "MATH-AG-1176"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Section formula",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the point dividing the line segment from $(3,-1)$ to $(-1,-6)$ internally in the ratio $5:3$.",
+  "options": [
+   "$(\\dfrac{3}{2},-\\dfrac{23}{8})$",
+   "$(1,-\\dfrac{7}{2})$",
+   "$(\\dfrac{4}{15},-\\dfrac{11}{5})$",
+   "$(\\dfrac{1}{2},-\\dfrac{33}{8})$"
+  ],
+  "answer": "D",
+  "solution": "$P=\\left(\\dfrac{5x_2+3x_1}{8},\\dfrac{5y_2+3y_1}{8}\\right)=(\\dfrac{1}{2},-\\dfrac{33}{8})$.",
+  "id": "MATH-AG-1177"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The standard equation of a hyperbola with centre at the origin and transverse axis along the $x$-axis is",
+  "options": [
+   "$y^2=4ax$",
+   "$xy=a$",
+   "$\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$",
+   "$\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$.",
+  "id": "MATH-AG-1178"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $\\dfrac{x^2}{64}+\\dfrac{y^2}{4}=1$ represents",
+  "options": [
+   "an ellipse",
+   "a hyperbola",
+   "a parabola",
+   "a circle"
+  ],
+  "answer": "A",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1179"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $2x+2y+5=0$ and $4x+4y-5=0$ are",
+  "options": [
+   "parallel",
+   "coincident",
+   "neither parallel nor perpendicular",
+   "perpendicular"
+  ],
+  "answer": "A",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1180"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Circles",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "The end points of a diameter of a circle are $(-4,1)$ and $(2,9)$. Find its centre.",
+  "options": [
+   "$(3,4)$",
+   "$(-1,5)$",
+   "$(-2,10)$",
+   "$(-1,6)$"
+  ],
+  "answer": "B",
+  "solution": "The centre is the midpoint: $(-1,5)$.",
+  "id": "MATH-AG-1181"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $\\dfrac{x^2}{16}+\\dfrac{y^2}{9}=1$ represents",
+  "options": [
+   "a circle",
+   "a parabola",
+   "an ellipse",
+   "a hyperbola"
+  ],
+  "answer": "C",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1182"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $5x+y-1=0$ and $x-5y+6=0$ are",
+  "options": [
+   "neither parallel nor perpendicular",
+   "perpendicular",
+   "parallel",
+   "coincident"
+  ],
+  "answer": "B",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1183"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Ellipse and hyperbola",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the foci of the ellipse $\\dfrac{x^2}{169}+\\dfrac{y^2}{25}=1$.",
+  "options": [
+   "$(0,12)\\text{ and }(0,-12)$",
+   "$(5,0)\\text{ and }(-5,0)$",
+   "$(13,0)\\text{ and }(-13,0)$",
+   "$(12,0)\\text{ and }(-12,0)$"
+  ],
+  "answer": "D",
+  "solution": "$c^2=a^2-b^2=144$, so $c=12$ and the foci are $(\\pm12,0)$.",
+  "id": "MATH-AG-1184"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The eccentricity of a parabola is",
+  "options": [
+   "less than $1$",
+   "$0$",
+   "$1$",
+   "greater than $1$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $1$.",
+  "id": "MATH-AG-1185"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Find the midpoint of the segment joining $(-7,-7)$ and $(-4,5)$.",
+  "options": [
+   "$(-\\dfrac{3}{2},-6)$",
+   "$(-\\dfrac{11}{2},-1)$",
+   "$(\\dfrac{3}{2},6)$",
+   "$(-11,-2)$"
+  ],
+  "answer": "B",
+  "solution": "Midpoint $=\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)=(-\\dfrac{11}{2},-1)$.",
+  "id": "MATH-AG-1186"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $8x^2-4y^2=32$ represents",
+  "options": [
+   "a parabola",
+   "an ellipse",
+   "a circle",
+   "a hyperbola"
+  ],
+  "answer": "D",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1187"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Parabola",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the equation of the directrix of the parabola $x^2=32y$.",
+  "options": [
+   "$y=-16$",
+   "$y=-8$",
+   "$y=8$",
+   "$x=-8$"
+  ],
+  "answer": "B",
+  "solution": "With $4a=32$ the directrix is $y=-8$.",
+  "id": "MATH-AG-1188"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The slope of a line parallel to the $y$-axis is",
+  "options": [
+   "$0$",
+   "$1$",
+   "$-1$",
+   "undefined"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is undefined.",
+  "id": "MATH-AG-1189"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $5x+y-7=0$ and $6x+3y-9=0$ are",
+  "options": [
+   "perpendicular",
+   "neither parallel nor perpendicular",
+   "parallel",
+   "coincident"
+  ],
+  "answer": "B",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1190"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Section formula",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the point dividing the line segment from $(0,3)$ to $(0,8)$ internally in the ratio $2:5$.",
+  "options": [
+   "$(0,-\\dfrac{1}{3})$",
+   "$(0,\\dfrac{46}{7})$",
+   "$(0,\\dfrac{31}{7})$",
+   "$(0,\\dfrac{31}{10})$"
+  ],
+  "answer": "C",
+  "solution": "$P=\\left(\\dfrac{2x_2+5x_1}{7},\\dfrac{2y_2+5y_1}{7}\\right)=(0,\\dfrac{31}{7})$.",
+  "id": "MATH-AG-1191"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the distance between $(-4,-7)$ and $(0,-5)$.",
+  "options": [
+   "$\\sqrt{6}$",
+   "$2\\sqrt{3}$",
+   "$\\sqrt{19}$",
+   "$2\\sqrt{5}$"
+  ],
+  "answer": "D",
+  "solution": "$d=\\sqrt{16+4}=\\sqrt{20}=2\\sqrt{5}$.",
+  "id": "MATH-AG-1192"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Parabola",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the equation of the directrix of the parabola $y^2=-4x$.",
+  "options": [
+   "$y=1$",
+   "$x=2$",
+   "$x=1$",
+   "$x=-1$"
+  ],
+  "answer": "C",
+  "solution": "With $4a=-4$ the directrix is $x=1$.",
+  "id": "MATH-AG-1193"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "Find the perimeter of the right triangle with vertices $(3,-3)$, $(8,-3)$ and $(8,9)$.",
+  "options": [
+   "$30$",
+   "$-30$",
+   "$90$",
+   "$27$"
+  ],
+  "answer": "A",
+  "solution": "The sides are $5$, $12$ and $\\sqrt{25+144}=13$; perimeter $=30$.",
+  "id": "MATH-AG-1194"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A point moves so that its distance from the origin is always 2. Its locus is",
+  "options": [
+   "$x^2+y^2=2$",
+   "$x^2+y^2=4$",
+   "$x^2-y^2=4$",
+   "$x+y=2$"
+  ],
+  "answer": "B",
+  "solution": "$\\sqrt{x^2+y^2}=2$ gives $x^2+y^2=4$.",
+  "id": "MATH-AG-1195"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Find the midpoint of the segment joining $(2,6)$ and $(0,-2)$.",
+  "options": [
+   "$(1,2)$",
+   "$(2,4)$",
+   "$(1,4)$",
+   "$(-1,-4)$"
+  ],
+  "answer": "A",
+  "solution": "Midpoint $=\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)=(1,2)$.",
+  "id": "MATH-AG-1196"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The centroid of a triangle with vertices $(x_i,y_i)$ is",
+  "options": [
+   "$\\left(\\dfrac{x_1+x_2+x_3}{2},\\dfrac{y_1+y_2+y_3}{2}\\right)$",
+   "$\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)$",
+   "$\\left(\\dfrac{x_1+x_2+x_3}{3},\\dfrac{y_1+y_2+y_3}{3}\\right)$",
+   "$(x_1x_2x_3,y_1y_2y_3)$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $\\left(\\dfrac{x_1+x_2+x_3}{3},\\dfrac{y_1+y_2+y_3}{3}\\right)$.",
+  "id": "MATH-AG-1197"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $2x-2y-4=0$ and $3x+4=0$ are",
+  "options": [
+   "neither parallel nor perpendicular",
+   "perpendicular",
+   "coincident",
+   "parallel"
+  ],
+  "answer": "A",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1198"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "Find the perimeter of the right triangle with vertices $(2,-1)$, $(10,-1)$ and $(10,14)$.",
+  "options": [
+   "$40$",
+   "$-40$",
+   "$\\dfrac{1}{40}$",
+   "$42$"
+  ],
+  "answer": "A",
+  "solution": "The sides are $8$, $15$ and $\\sqrt{64+225}=17$; perimeter $=40$.",
+  "id": "MATH-AG-1199"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $\\dfrac{x^2}{64}+\\dfrac{y^2}{81}=1$ represents",
+  "options": [
+   "a circle",
+   "a parabola",
+   "a hyperbola",
+   "an ellipse"
+  ],
+  "answer": "D",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1200"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Find the midpoint of the segment joining $(0,-1)$ and $(0,-3)$.",
+  "options": [
+   "$(0,-4)$",
+   "$(0,-2)$",
+   "$(0,1)$",
+   "$(0,-1)$"
+  ],
+  "answer": "B",
+  "solution": "Midpoint $=\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)=(0,-2)$.",
+  "id": "MATH-AG-1201"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Find the midpoint of the segment joining $(-2,3)$ and $(8,-9)$.",
+  "options": [
+   "$(6,-6)$",
+   "$(3,6)$",
+   "$(5,-6)$",
+   "$(3,-3)$"
+  ],
+  "answer": "D",
+  "solution": "Midpoint $=\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)=(3,-3)$.",
+  "id": "MATH-AG-1202"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Circles",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "The end points of a diameter of a circle are $(2,-5)$ and $(2,5)$. Find its centre.",
+  "options": [
+   "$(4,0)$",
+   "$(2,1)$",
+   "$(2,0)$",
+   "$(0,5)$"
+  ],
+  "answer": "C",
+  "solution": "The centre is the midpoint: $(2,0)$.",
+  "id": "MATH-AG-1203"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The locus of a point equidistant from two fixed points is",
+  "options": [
+   "the segment joining them",
+   "a circle",
+   "a parabola",
+   "the perpendicular bisector of the segment joining them"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is the perpendicular bisector of the segment joining them.",
+  "id": "MATH-AG-1204"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A point moves so that its distance from the origin is always 3. Its locus is",
+  "options": [
+   "$x^2+y^2=3$",
+   "$x+y=3$",
+   "$x^2+y^2=9$",
+   "$x^2-y^2=9$"
+  ],
+  "answer": "C",
+  "solution": "$\\sqrt{x^2+y^2}=3$ gives $x^2+y^2=9$.",
+  "id": "MATH-AG-1205"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $7x^2+13y^2=91$ represents",
+  "options": [
+   "a parabola",
+   "an ellipse",
+   "a circle",
+   "a hyperbola"
+  ],
+  "answer": "B",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1206"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Circles",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the equation of the circle with centre $(-1,-5)$ and radius $8$.",
+  "options": [
+   "$x^2+y^2+2x+10y+38=0$",
+   "$x^2+y^2+2x+10y+18=0$",
+   "$x^2+y^2+2x+10y-38=0$",
+   "$x^2+y^2-2x-10y-38=0$"
+  ],
+  "answer": "C",
+  "solution": "$(x--1)^2+(y--5)^2=64$; expanding gives $x^2+y^2+2x+10y-38=0$.",
+  "id": "MATH-AG-1207"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $2x^2-5y^2=10$ represents",
+  "options": [
+   "a circle",
+   "a hyperbola",
+   "a parabola",
+   "an ellipse"
+  ],
+  "answer": "B",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1208"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Section formula",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the point dividing the line segment from $(-4,-3)$ to $(-8,6)$ internally in the ratio $1:4$.",
+  "options": [
+   "$(-\\dfrac{8}{3},-6)$",
+   "$(-6,-\\dfrac{3}{2})$",
+   "$(-\\dfrac{24}{5},-\\dfrac{6}{5})$",
+   "$(-6,\\dfrac{3}{2})$"
+  ],
+  "answer": "C",
+  "solution": "$P=\\left(\\dfrac{1x_2+4x_1}{5},\\dfrac{1y_2+4y_1}{5}\\right)=(-\\dfrac{24}{5},-\\dfrac{6}{5})$.",
+  "id": "MATH-AG-1209"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "Find the perimeter of the right triangle with vertices $(-4,3)$, $(4,3)$ and $(4,18)$.",
+  "options": [
+   "$39$",
+   "$40$",
+   "$\\dfrac{1}{40}$",
+   "$80$"
+  ],
+  "answer": "B",
+  "solution": "The sides are $8$, $15$ and $\\sqrt{64+225}=17$; perimeter $=40$.",
+  "id": "MATH-AG-1210"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Circles",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the equation of the circle with centre $(4,5)$ and radius $6$.",
+  "options": [
+   "$x^2+y^2-8x-10y-5=0$",
+   "$x^2+y^2+8x+10y+5=0$",
+   "$x^2+y^2-8x-10y+5=0$",
+   "$x^2+y^2-8x-10y+77=0$"
+  ],
+  "answer": "C",
+  "solution": "$(x-4)^2+(y-5)^2=36$; expanding gives $x^2+y^2-8x-10y+5=0$.",
+  "id": "MATH-AG-1211"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The distance between $(x_1,y_1)$ and $(x_2,y_2)$ is",
+  "options": [
+   "$\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$",
+   "$\\sqrt{x_2^2-x_1^2+y_2^2-y_1^2}$",
+   "$\\sqrt{(x_2+x_1)^2+(y_2+y_1)^2}$",
+   "$(x_2-x_1)+(y_2-y_1)$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.",
+  "id": "MATH-AG-1212"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $xy=6$ represents",
+  "options": [
+   "an ellipse",
+   "a parabola",
+   "a (rectangular) hyperbola",
+   "a circle"
+  ],
+  "answer": "C",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1213"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "For the ellipse $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$ ($a>b$), the eccentricity is",
+  "options": [
+   "$\\dfrac{b}{a}$",
+   "$\\sqrt{1+\\dfrac{b^2}{a^2}}$",
+   "$\\sqrt{\\dfrac{a^2}{b^2}-1}$",
+   "$\\sqrt{1-\\dfrac{b^2}{a^2}}$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $\\sqrt{1-\\dfrac{b^2}{a^2}}$.",
+  "id": "MATH-AG-1214"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Collinearity",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If the points $(1,2)$, $(6,7)$ and $(-2,k)$ are collinear, find $k$.",
+  "options": [
+   "$-2$",
+   "$-1$",
+   "$2$",
+   "$-4$"
+  ],
+  "answer": "B",
+  "solution": "Equal slopes give $k=-1$.",
+  "id": "MATH-AG-1215"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "Find the perimeter of the right triangle with vertices $(-1,-4)$, $(7,-4)$ and $(7,11)$.",
+  "options": [
+   "$40$",
+   "$80$",
+   "$-40$",
+   "$42$"
+  ],
+  "answer": "A",
+  "solution": "The sides are $8$, $15$ and $\\sqrt{64+225}=17$; perimeter $=40$.",
+  "id": "MATH-AG-1216"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The point $(-3,4)$ lies in the",
+  "options": [
+   "fourth quadrant",
+   "second quadrant",
+   "third quadrant",
+   "first quadrant"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is second quadrant.",
+  "id": "MATH-AG-1217"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Centroid and area of triangle",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the area of the triangle with vertices $(-5,-4)$, $(0,-6)$ and $(-2,3)$.",
+  "options": [
+   "$\\dfrac{41}{2}$",
+   "$42$",
+   "$\\dfrac{43}{2}$",
+   "$41$"
+  ],
+  "answer": "A",
+  "solution": "Area $=\\dfrac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|=\\dfrac{41}{2}=\\dfrac{41}{2}$.",
+  "id": "MATH-AG-1218"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Equation of a line",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the slope of the line through $(3,3)$ and $(5,6)$.",
+  "options": [
+   "$\\dfrac{5}{2}$",
+   "$\\dfrac{9}{2}$",
+   "$-\\dfrac{3}{2}$",
+   "$\\dfrac{3}{2}$"
+  ],
+  "answer": "D",
+  "solution": "$m=\\dfrac{y_2-y_1}{x_2-x_1}=\\dfrac{3}{2}$.",
+  "id": "MATH-AG-1219"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Centroid and area of triangle",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the area of the triangle with vertices $(-3,-6)$, $(-5,6)$ and $(2,4)$.",
+  "options": [
+   "$40$",
+   "$80$",
+   "$41$",
+   "$81$"
+  ],
+  "answer": "A",
+  "solution": "Area $=\\dfrac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|=\\dfrac{80}{2}=40$.",
+  "id": "MATH-AG-1220"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Find the midpoint of the segment joining $(3,1)$ and $(0,-4)$.",
+  "options": [
+   "$(3,-3)$",
+   "$(\\dfrac{3}{2},\\dfrac{5}{2})$",
+   "$(\\dfrac{3}{2},-\\dfrac{3}{2})$",
+   "$(-\\dfrac{3}{2},-\\dfrac{5}{2})$"
+  ],
+  "answer": "C",
+  "solution": "Midpoint $=\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)=(\\dfrac{3}{2},-\\dfrac{3}{2})$.",
+  "id": "MATH-AG-1221"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $6x^2+11y^2=66$ represents",
+  "options": [
+   "a hyperbola",
+   "a parabola",
+   "a circle",
+   "an ellipse"
+  ],
+  "answer": "D",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1222"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A point moves so that it is equidistant from $A(-2,-1)$ and $B(-1,3)$. Find the equation of its locus.",
+  "options": [
+   "$2x-8y-5=0$",
+   "$2x+8y-4=0$",
+   "$2x+8y-5=0$",
+   "$8x-2y-5=0$"
+  ],
+  "answer": "C",
+  "solution": "The locus is the perpendicular bisector of $AB$; equating $PA^2=PB^2$ gives $2x+8y-5=0$.",
+  "id": "MATH-AG-1223"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $5x-y-2=0$ and $10x-2y+1=0$ are",
+  "options": [
+   "perpendicular",
+   "neither parallel nor perpendicular",
+   "parallel",
+   "coincident"
+  ],
+  "answer": "C",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1224"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A point moves so that it is equidistant from $A(-4,3)$ and $B(-2,-2)$. Find the equation of its locus.",
+  "options": [
+   "$4x-10y-17=0$",
+   "$4x-10y+18=0$",
+   "$4x+10y+17=0$",
+   "$4x-10y+17=0$"
+  ],
+  "answer": "D",
+  "solution": "The locus is the perpendicular bisector of $AB$; equating $PA^2=PB^2$ gives $4x-10y+17=0$.",
+  "id": "MATH-AG-1225"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A point moves so that it is equidistant from $A(-1,-1)$ and $B(2,2)$. Find the equation of its locus.",
+  "options": [
+   "$x+y-1=0$",
+   "$x+y=0$",
+   "$x-y-1=0$",
+   "$x+y+1=0$"
+  ],
+  "answer": "A",
+  "solution": "The locus is the perpendicular bisector of $AB$; equating $PA^2=PB^2$ gives $x+y-1=0$.",
+  "id": "MATH-AG-1226"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Collinearity",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If the points $(2,2)$, $(-1,5)$ and $(6,k)$ are collinear, find $k$.",
+  "options": [
+   "$-3$",
+   "$0$",
+   "$-2$",
+   "$1$"
+  ],
+  "answer": "C",
+  "solution": "Equal slopes give $k=-2$.",
+  "id": "MATH-AG-1227"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $8x^2+11y^2=88$ represents",
+  "options": [
+   "a hyperbola",
+   "an ellipse",
+   "a parabola",
+   "a circle"
+  ],
+  "answer": "B",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1228"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $5x+3y+4=0$ and $3x-5y=0$ are",
+  "options": [
+   "neither parallel nor perpendicular",
+   "parallel",
+   "coincident",
+   "perpendicular"
+  ],
+  "answer": "D",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1229"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The midpoint of $(x_1,y_1)$ and $(x_2,y_2)$ is",
+  "options": [
+   "$\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)$",
+   "$\\left(\\dfrac{x_1y_1}{2},\\dfrac{x_2y_2}{2}\\right)$",
+   "$\\left(\\dfrac{x_1-x_2}{2},\\dfrac{y_1-y_2}{2}\\right)$",
+   "$(x_1+x_2,y_1+y_2)$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)$.",
+  "id": "MATH-AG-1230"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Identifying conics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $x^2=36y$ represents",
+  "options": [
+   "a parabola",
+   "a hyperbola",
+   "an ellipse",
+   "a circle"
+  ],
+  "answer": "A",
+  "solution": "Compare with the standard forms of the conic sections.",
+  "id": "MATH-AG-1231"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the distance between $(-1,-4)$ and $(-4,4)$.",
+  "options": [
+   "$6\\sqrt{2}$",
+   "$\\sqrt{55}$",
+   "$\\sqrt{73}$",
+   "$5\\sqrt{3}$"
+  ],
+  "answer": "C",
+  "solution": "$d=\\sqrt{9+64}=\\sqrt{73}=\\sqrt{73}$.",
+  "id": "MATH-AG-1232"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Locus and applications",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A point moves so that its distance from the origin is always 7. Its locus is",
+  "options": [
+   "$x+y=7$",
+   "$x^2+y^2=49$",
+   "$x^2-y^2=49$",
+   "$x^2+y^2=7$"
+  ],
+  "answer": "B",
+  "solution": "$\\sqrt{x^2+y^2}=7$ gives $x^2+y^2=49$.",
+  "id": "MATH-AG-1233"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Coordinate geometry concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $x^2+y^2=r^2$ represents a circle with",
+  "options": [
+   "centre at the origin and radius $r$",
+   "centre $(r,r)$ and radius $0$",
+   "centre $(r,0)$ and radius $r$",
+   "centre at the origin and radius $r^2$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is centre at the origin and radius $r$.",
+  "id": "MATH-AG-1234"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Find the midpoint of the segment joining $(6,9)$ and $(-4,-8)$.",
+  "options": [
+   "$(1,\\dfrac{17}{2})$",
+   "$(5,\\dfrac{17}{2})$",
+   "$(1,\\dfrac{1}{2})$",
+   "$(2,1)$"
+  ],
+  "answer": "C",
+  "solution": "Midpoint $=\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)=(1,\\dfrac{1}{2})$.",
+  "id": "MATH-AG-1235"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance from a point to a line",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the distance of the point $(1,5)$ from the line $7x+24y+6=0$.",
+  "options": [
+   "$\\dfrac{133}{625}$",
+   "$\\dfrac{107}{25}$",
+   "$\\dfrac{133}{31}$",
+   "$\\dfrac{133}{25}$"
+  ],
+  "answer": "D",
+  "solution": "$d=\\dfrac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}=\\dfrac{133}{25}=\\dfrac{133}{25}$.",
+  "id": "MATH-AG-1236"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Parallel and perpendicular lines",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the equation of the line through $(4,-2)$ parallel to $5x+2y=0$.",
+  "options": [
+   "$5x+2y-16=0$",
+   "$5x-2y-24=0$",
+   "$2x-5y-18=0$",
+   "$5x+2y-15=0$"
+  ],
+  "answer": "A",
+  "solution": "A parallel line has the same $x,y$ coefficients: $5x+2y-16=0$; substituting the point gives the constant.",
+  "id": "MATH-AG-1237"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Distance and midpoint",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Find the midpoint of the segment joining $(-4,7)$ and $(-3,7)$.",
+  "options": [
+   "$(-\\dfrac{7}{2},0)$",
+   "$(-7,14)$",
+   "$(-\\dfrac{7}{2},7)$",
+   "$(\\dfrac{1}{2},0)$"
+  ],
+  "answer": "C",
+  "solution": "Midpoint $=\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)=(-\\dfrac{7}{2},7)$.",
+  "id": "MATH-AG-1238"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Relation between lines",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The lines $5x-2y+4=0$ and $-2x-5y-8=0$ are",
+  "options": [
+   "neither parallel nor perpendicular",
+   "perpendicular",
+   "coincident",
+   "parallel"
+  ],
+  "answer": "B",
+  "solution": "Compare the slopes $-a/b$ of the two lines.",
+  "id": "MATH-AG-1239"
+ },
+ {
+  "topic": "Analytic Geometry",
+  "subtopic": "Equation of a line",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the slope of the line through $(-4,5)$ and $(-3,7)$.",
+  "options": [
+   "$2$",
+   "$3$",
+   "$\\dfrac{1}{2}$",
+   "$0$"
+  ],
+  "answer": "A",
+  "solution": "$m=\\dfrac{y_2-y_1}{x_2-x_1}=2$.",
+  "id": "MATH-AG-1240"
+ }
+]

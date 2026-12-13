@@ -1,0 +1,2882 @@
+[
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{6}^{8}f(x)dx=9$, find $\\displaystyle\\int_{8}^{6}f(x)dx$.",
+  "options": [
+   "$-12$",
+   "$-27$",
+   "$-8$",
+   "$-9$"
+  ],
+  "answer": "D",
+  "solution": "Reversing the limits changes the sign: $-9$.",
+  "id": "MATH-IC-1001"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Indefinite integrals",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int(-9x^{2}-4x+3)\\,dx$.",
+  "options": [
+   "$-2x^{2}+3x+C$",
+   "$-3x^{3}-2x^{2}+3x+C$",
+   "$-6x^{3}-2x^{2}+3x+C$",
+   "$3x^{3}-2x^{2}+3x+C$"
+  ],
+  "answer": "B",
+  "solution": "Integrate term by term using $\\int x^n\\,dx=\\dfrac{x^{n+1}}{n+1}$: $-3x^{3}-2x^{2}+3x+C$.",
+  "id": "MATH-IC-1002"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Definite integrals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int_1^{4}\\dfrac{dx}{x}$.",
+  "options": [
+   "$4$",
+   "$\\dfrac{1}{4}$",
+   "$\\ln 5$",
+   "$\\ln 4$"
+  ],
+  "answer": "D",
+  "solution": "$[\\ln x]_1^{4}=\\ln 4-\\ln1=\\ln 4$.",
+  "id": "MATH-IC-1003"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{4}^{8}f(x)dx=4$, find $\\displaystyle\\int_{8}^{4}f(x)dx$.",
+  "options": [
+   "$-6$",
+   "$-12$",
+   "$-1$",
+   "$-4$"
+  ],
+  "answer": "D",
+  "solution": "Reversing the limits changes the sign: $-4$.",
+  "id": "MATH-IC-1004"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integrals of standard functions",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\int \\cos 7x\\,dx$.",
+  "options": [
+   "$-7\\sin 7x+C$",
+   "$\\dfrac{1}{7}\\sin 7x+C$",
+   "$-\\dfrac{1}{7}\\sin 7x+C$",
+   "$\\dfrac{1}{7}\\cos 7x+C$"
+  ],
+  "answer": "B",
+  "solution": "Use the standard integral with the chain-rule factor $\\dfrac1{7}$: $\\dfrac{1}{7}\\sin 7x+C$.",
+  "id": "MATH-IC-1005"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integrals of standard functions",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\int \\cos 2x\\,dx$.",
+  "options": [
+   "$\\dfrac{1}{2}\\sin 2x+C$",
+   "$2\\sin 2x+C$",
+   "$\\dfrac{1}{2}\\cos 2x+C$",
+   "$-\\dfrac{1}{2}\\sin 2x+C$"
+  ],
+  "answer": "A",
+  "solution": "Use the standard integral with the chain-rule factor $\\dfrac1{2}$: $\\dfrac{1}{2}\\sin 2x+C$.",
+  "id": "MATH-IC-1006"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integral calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The method of integration that reverses the product rule is",
+  "options": [
+   "partial fractions",
+   "integration by parts",
+   "substitution",
+   "trigonometric identity"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is integration by parts.",
+  "id": "MATH-IC-1007"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integrals of standard functions",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\int \\sec^2 6x\\,dx$.",
+  "options": [
+   "$\\tan 6x+C$",
+   "$6\\tan 6x+C$",
+   "$\\dfrac{1}{6}\\tan 6x+C$",
+   "$-\\dfrac{1}{6}\\cot 6x+C$"
+  ],
+  "answer": "C",
+  "solution": "Use the standard integral with the chain-rule factor $\\dfrac1{6}$: $\\dfrac{1}{6}\\tan 6x+C$.",
+  "id": "MATH-IC-1008"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Definite integrals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int_{0}^{2}(3x^{3}-2x^{2}-2x-2)\\,dx$.",
+  "options": [
+   "$12$",
+   "$-\\dfrac{1}{3}$",
+   "$-\\dfrac{4}{3}$",
+   "$\\dfrac{4}{3}$"
+  ],
+  "answer": "C",
+  "solution": "Antiderivative $\\dfrac{3}{4}x^{4}-\\dfrac{2}{3}x^{3}-x^{2}-2x$; evaluate between the limits: $-\\dfrac{4}{3}-0=-\\dfrac{4}{3}$.",
+  "id": "MATH-IC-1009"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=3x^{3}-4x^{2}+2x+1$?",
+  "options": [
+   "$\\dfrac{3}{4}x^{4}-\\dfrac{4}{3}x^{3}+x^{2}+x$",
+   "$\\dfrac{3}{4}x^{4}-\\dfrac{4}{3}x^{3}-x^{2}+x$",
+   "$\\dfrac{3}{4}x^{4}-\\dfrac{4}{3}x^{3}+x^{2}+2x$",
+   "$\\dfrac{3}{4}x^{4}-\\dfrac{4}{3}x^{3}+x$"
+  ],
+  "answer": "A",
+  "solution": "Differentiating $\\dfrac{3}{4}x^{4}-\\dfrac{4}{3}x^{3}+x^{2}+x$ gives $3x^{3}-4x^{2}+2x+1$.",
+  "id": "MATH-IC-1010"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Definite integrals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int_{0}^{2}(2x^{2}+5x+1)\\,dx$.",
+  "options": [
+   "$-\\dfrac{52}{3}$",
+   "$\\dfrac{55}{3}$",
+   "$\\dfrac{52}{3}$",
+   "$18$"
+  ],
+  "answer": "C",
+  "solution": "Antiderivative $\\dfrac{2}{3}x^{3}+\\dfrac{5}{2}x^{2}+x$; evaluate between the limits: $\\dfrac{52}{3}-0=\\dfrac{52}{3}$.",
+  "id": "MATH-IC-1011"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A particle moves with velocity $v=8t$ m/s. Find the distance travelled in the first 5 seconds.",
+  "options": [
+   "$300$",
+   "$100$",
+   "$\\dfrac{1}{100}$",
+   "$102$"
+  ],
+  "answer": "B",
+  "solution": "$s=\\int_0^{5}8t\\,dt=100$ m.",
+  "id": "MATH-IC-1012"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{6}^{7}f(x)dx=5$ and $\\displaystyle\\int_{7}^{8}f(x)dx=3$, find $\\displaystyle\\int_{6}^{8}f(x)dx$.",
+  "options": [
+   "$15$",
+   "$7$",
+   "$\\dfrac{1}{8}$",
+   "$8$"
+  ],
+  "answer": "D",
+  "solution": "By additivity of intervals: $5+3=8$.",
+  "id": "MATH-IC-1013"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Definite integrals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int_{2}^{3}(x-4)\\,dx$.",
+  "options": [
+   "$-\\dfrac{3}{2}$",
+   "$-\\dfrac{27}{2}$",
+   "$1$",
+   "$-\\dfrac{1}{2}$"
+  ],
+  "answer": "A",
+  "solution": "Antiderivative $\\dfrac{1}{2}x^{2}-4x$; evaluate between the limits: $-\\dfrac{15}{2}--6=-\\dfrac{3}{2}$.",
+  "id": "MATH-IC-1014"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The marginal cost of producing $x$ items is $MC=8x+17$ rupees. Find the total variable cost of producing the first 6 items.",
+  "options": [
+   "$123$",
+   "$738$",
+   "$-246$",
+   "$246$"
+  ],
+  "answer": "D",
+  "solution": "$\\int_0^{6}(8x+17)dx=246$.",
+  "id": "MATH-IC-1015"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integral calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "An even function integrated over $[-a,a]$ gives",
+  "options": [
+   "$2\\displaystyle\\int_0^af(x)\\,dx$",
+   "$a f(a)$",
+   "$0$",
+   "$\\displaystyle\\int_0^af(x)dx$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $2\\displaystyle\\int_0^af(x)\\,dx$.",
+  "id": "MATH-IC-1016"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integrals of standard functions",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\int \\dfrac{1}{5x+1}\\,dx$.",
+  "options": [
+   "$\\ln|5x+1|+C$",
+   "$-\\dfrac{1}{5(5x+1)^2}+C$",
+   "$\\dfrac{1}{5}\\ln|5x+1|+C$",
+   "$\\dfrac{1}{5}\\ln|x|+C$"
+  ],
+  "answer": "C",
+  "solution": "Use the standard integral with the chain-rule factor $\\dfrac1{5}$: $\\dfrac{1}{5}\\ln|5x+1|+C$.",
+  "id": "MATH-IC-1017"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Find the area bounded by $y=x^{3}$, the $x$-axis and the line $x=5$.",
+  "options": [
+   "$\\dfrac{625}{4}$",
+   "$125$",
+   "$\\dfrac{4}{625}$",
+   "$-\\dfrac{625}{4}$"
+  ],
+  "answer": "A",
+  "solution": "$A=\\displaystyle\\int_0^{5}x^{3}dx=\\dfrac{625}{4}$ square units.",
+  "id": "MATH-IC-1018"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{4}^{8}f(x)dx=9$ and $\\displaystyle\\int_{4}^{8}g(x)dx=4$, find $\\displaystyle\\int_{4}^{8}[f(x)-g(x)]dx$.",
+  "options": [
+   "$\\dfrac{1}{5}$",
+   "$5$",
+   "$7$",
+   "$2$"
+  ],
+  "answer": "B",
+  "solution": "Integrals are linear: $9-4=5$.",
+  "id": "MATH-IC-1019"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{2}^{6}f(x)dx=4$, find $\\displaystyle\\int_{2}^{6}4f(x)dx$.",
+  "options": [
+   "$-16$",
+   "$16$",
+   "$19$",
+   "$14$"
+  ],
+  "answer": "B",
+  "solution": "Constants come out of the integral: $4\\cdot4=16$.",
+  "id": "MATH-IC-1020"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=-x^{2}+4x-1$?",
+  "options": [
+   "$-\\dfrac{1}{3}x^{3}+2x^{2}+x$",
+   "$-\\dfrac{1}{3}x^{3}-x+2$",
+   "$-\\dfrac{1}{3}x^{3}+2x^{2}-x$",
+   "$\\dfrac{1}{3}x^{3}+2x^{2}-x$"
+  ],
+  "answer": "C",
+  "solution": "Differentiating $-\\dfrac{1}{3}x^{3}+2x^{2}-x$ gives $-x^{2}+4x-1$.",
+  "id": "MATH-IC-1021"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A particle starts from rest with constant acceleration 4 m/s$^2$. Find its velocity after 5 seconds.",
+  "options": [
+   "$10$",
+   "$20$",
+   "$-20$",
+   "$17$"
+  ],
+  "answer": "B",
+  "solution": "$v=\\int a\\,dt=at=20$ m/s.",
+  "id": "MATH-IC-1022"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=x^{3}+5x^{2}+x+1$?",
+  "options": [
+   "$\\dfrac{1}{4}x^{4}+\\dfrac{5}{3}x^{3}+\\dfrac{1}{2}x^{2}+\\dfrac{1}{2}x$",
+   "$\\dfrac{1}{4}x^{4}+\\dfrac{5}{3}x^{3}+\\dfrac{1}{4}x^{2}+x$",
+   "$\\dfrac{1}{4}x^{4}+\\dfrac{5}{3}x^{3}+\\dfrac{1}{2}x^{2}+x$",
+   "$\\dfrac{5}{3}x^{3}+\\dfrac{1}{2}x^{2}+x$"
+  ],
+  "answer": "C",
+  "solution": "Differentiating $\\dfrac{1}{4}x^{4}+\\dfrac{5}{3}x^{3}+\\dfrac{1}{2}x^{2}+x$ gives $x^{3}+5x^{2}+x+1$.",
+  "id": "MATH-IC-1023"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=2x^{2}+5x$?",
+  "options": [
+   "$\\dfrac{2}{3}x^{3}+\\dfrac{5}{2}x^{2}$",
+   "$\\dfrac{2}{3}x^{3}-\\dfrac{5}{2}x^{2}$",
+   "$\\dfrac{5}{2}x^{2}+\\dfrac{2}{3}$",
+   "$\\dfrac{5}{2}x^{2}+\\dfrac{2}{3}x$"
+  ],
+  "answer": "A",
+  "solution": "Differentiating $\\dfrac{2}{3}x^{3}+\\dfrac{5}{2}x^{2}$ gives $2x^{2}+5x$.",
+  "id": "MATH-IC-1024"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integrals of standard functions",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\int \\dfrac{1}{7x+7}\\,dx$.",
+  "options": [
+   "$-\\dfrac{1}{7(7x+7)^2}+C$",
+   "$\\ln|7x+7|+C$",
+   "$\\dfrac{1}{7}\\ln|7x+7|+C$",
+   "$\\dfrac{1}{7}\\ln|x|+C$"
+  ],
+  "answer": "C",
+  "solution": "Use the standard integral with the chain-rule factor $\\dfrac1{7}$: $\\dfrac{1}{7}\\ln|7x+7|+C$.",
+  "id": "MATH-IC-1025"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{3}^{8}f(x)dx=4$, find $\\displaystyle\\int_{8}^{3}f(x)dx$.",
+  "options": [
+   "$-12$",
+   "$-8$",
+   "$-6$",
+   "$-4$"
+  ],
+  "answer": "D",
+  "solution": "Reversing the limits changes the sign: $-4$.",
+  "id": "MATH-IC-1026"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=-x^{3}-2x^{2}-x-4$?",
+  "options": [
+   "$-\\dfrac{1}{4}x^{4}-\\dfrac{2}{3}x^{3}-\\dfrac{1}{2}x^{2}-8x$",
+   "$-\\dfrac{1}{4}x^{4}-\\dfrac{2}{3}x^{3}-\\dfrac{1}{2}x^{2}$",
+   "$-\\dfrac{1}{4}x^{4}-\\dfrac{2}{3}x^{3}-\\dfrac{1}{2}x^{2}-4x$",
+   "$-\\dfrac{2}{3}x^{4}-\\dfrac{1}{2}x^{3}-4x^{2}$"
+  ],
+  "answer": "C",
+  "solution": "Differentiating $-\\dfrac{1}{4}x^{4}-\\dfrac{2}{3}x^{3}-\\dfrac{1}{2}x^{2}-4x$ gives $-x^{3}-2x^{2}-x-4$.",
+  "id": "MATH-IC-1027"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=3x^{2}+4x+5$?",
+  "options": [
+   "$x^{3}+2x^{2}+5x$",
+   "$x^{3}+2x^{2}+10x$",
+   "$2x^{2}+5x$",
+   "$x^{3}+2x^{2}+\\dfrac{5}{2}x$"
+  ],
+  "answer": "A",
+  "solution": "Differentiating $x^{3}+2x^{2}+5x$ gives $3x^{2}+4x+5$.",
+  "id": "MATH-IC-1028"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integrals of standard functions",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\int \\dfrac{1}{5x+9}\\,dx$.",
+  "options": [
+   "$5\\ln|5x+9|+C$",
+   "$-\\dfrac{1}{5(5x+9)^2}+C$",
+   "$\\dfrac{1}{5}\\ln|5x+9|+C$",
+   "$\\ln|5x+9|+C$"
+  ],
+  "answer": "C",
+  "solution": "Use the standard integral with the chain-rule factor $\\dfrac1{5}$: $\\dfrac{1}{5}\\ln|5x+9|+C$.",
+  "id": "MATH-IC-1029"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{3}^{8}f(x)dx=3$ and $\\displaystyle\\int_{3}^{8}g(x)dx=5$, find $\\displaystyle\\int_{3}^{8}[f(x)-g(x)]dx$.",
+  "options": [
+   "$-\\dfrac{1}{2}$",
+   "$-3$",
+   "$-4$",
+   "$-2$"
+  ],
+  "answer": "D",
+  "solution": "Integrals are linear: $3-5=-2$.",
+  "id": "MATH-IC-1030"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integrals of standard functions",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\int \\dfrac{1}{2x+6}\\,dx$.",
+  "options": [
+   "$\\dfrac{1}{2}\\ln|x|+C$",
+   "$2\\ln|2x+6|+C$",
+   "$\\dfrac{1}{2}\\ln|2x+6|+C$",
+   "$-\\dfrac{1}{2(2x+6)^2}+C$"
+  ],
+  "answer": "C",
+  "solution": "Use the standard integral with the chain-rule factor $\\dfrac1{2}$: $\\dfrac{1}{2}\\ln|2x+6|+C$.",
+  "id": "MATH-IC-1031"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Find the area under the line $y=2x$ from $x=0$ to $x=2$.",
+  "options": [
+   "$\\dfrac{1}{4}$",
+   "$-4$",
+   "$8$",
+   "$4$"
+  ],
+  "answer": "D",
+  "solution": "This is a triangle: $\\dfrac12\\cdot2\\cdot4=4$; integration gives $\\dfrac{2 x^2}{2}$ at $x=2$.",
+  "id": "MATH-IC-1032"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Definite integrals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int_{0}^{1}(2x^{3}+x+3)\\,dx$.",
+  "options": [
+   "$3$",
+   "$4$",
+   "$5$",
+   "$-4$"
+  ],
+  "answer": "B",
+  "solution": "Antiderivative $\\dfrac{1}{2}x^{4}+\\dfrac{1}{2}x^{2}+3x$; evaluate between the limits: $4-0=4$.",
+  "id": "MATH-IC-1033"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Indefinite integrals",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int(-2x^{2}-4x-2)\\,dx$.",
+  "options": [
+   "$-2x^{2}-2x-\\dfrac{2}{3}+C$",
+   "$-\\dfrac{2}{3}x^{3}-4x^{2}-2x+C$",
+   "$-\\dfrac{2}{3}x^{3}-2x^{2}-2x+C$",
+   "$-2x^{3}-2x^{2}+C$"
+  ],
+  "answer": "C",
+  "solution": "Integrate term by term using $\\int x^n\\,dx=\\dfrac{x^{n+1}}{n+1}$: $-\\dfrac{2}{3}x^{3}-2x^{2}-2x+C$.",
+  "id": "MATH-IC-1034"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Find the area under the line $y=3x$ from $x=0$ to $x=6$.",
+  "options": [
+   "$54$",
+   "$53$",
+   "$162$",
+   "$108$"
+  ],
+  "answer": "A",
+  "solution": "This is a triangle: $\\dfrac12\\cdot6\\cdot18=54$; integration gives $\\dfrac{3 x^2}{2}$ at $x=6$.",
+  "id": "MATH-IC-1035"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Definite integrals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int_1^{2}\\dfrac{dx}{x}$.",
+  "options": [
+   "$2$",
+   "$\\ln 2$",
+   "$\\ln 3$",
+   "$\\dfrac{1}{2}$"
+  ],
+  "answer": "B",
+  "solution": "$[\\ln x]_1^{2}=\\ln 2-\\ln1=\\ln 2$.",
+  "id": "MATH-IC-1036"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integration formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$\\displaystyle\\int\\dfrac{1}{\\sqrt{1-x^2}}\\,dx$ equals",
+  "options": [
+   "$\\sin^{-1}x+C$",
+   "$\\ln\\sqrt{1-x^2}+C$",
+   "$\\tan^{-1}x+C$",
+   "$\\cos^{-1}x+C$ with a plus sign only"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $\\sin^{-1}x+C$.",
+  "id": "MATH-IC-1037"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A particle moves with velocity $v=8t$ m/s. Find the distance travelled in the first 2 seconds.",
+  "options": [
+   "$17$",
+   "$16$",
+   "$13$",
+   "$19$"
+  ],
+  "answer": "B",
+  "solution": "$s=\\int_0^{2}8t\\,dt=16$ m.",
+  "id": "MATH-IC-1038"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Indefinite integrals",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int(12x^{3}-12x^{2}+10x+3)\\,dx$.",
+  "options": [
+   "$3x^{4}-4x^{3}+5x^{2}+5x+C$",
+   "$3x^{4}-4x^{3}+5x^{2}-3x+C$",
+   "$3x^{4}+3x^{3}+5x^{2}-4x+C$",
+   "$3x^{4}-4x^{3}+5x^{2}+3x+C$"
+  ],
+  "answer": "D",
+  "solution": "Integrate term by term using $\\int x^n\\,dx=\\dfrac{x^{n+1}}{n+1}$: $3x^{4}-4x^{3}+5x^{2}+3x+C$.",
+  "id": "MATH-IC-1039"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integrals of standard functions",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\int \\sec^2 7x\\,dx$.",
+  "options": [
+   "$\\tan 7x+C$",
+   "$7\\tan 7x+C$",
+   "$-\\dfrac{1}{7}\\cot 7x+C$",
+   "$\\dfrac{1}{7}\\tan 7x+C$"
+  ],
+  "answer": "D",
+  "solution": "Use the standard integral with the chain-rule factor $\\dfrac1{7}$: $\\dfrac{1}{7}\\tan 7x+C$.",
+  "id": "MATH-IC-1040"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{0}^{6}f(x)dx=9$, find $\\displaystyle\\int_{6}^{0}f(x)dx$.",
+  "options": [
+   "$-12$",
+   "$-18$",
+   "$-\\dfrac{9}{2}$",
+   "$-9$"
+  ],
+  "answer": "D",
+  "solution": "Reversing the limits changes the sign: $-9$.",
+  "id": "MATH-IC-1041"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A particle starts from rest with constant acceleration 3 m/s$^2$. Find its velocity after 5 seconds.",
+  "options": [
+   "$12$",
+   "$18$",
+   "$15$",
+   "$17$"
+  ],
+  "answer": "C",
+  "solution": "$v=\\int a\\,dt=at=15$ m/s.",
+  "id": "MATH-IC-1042"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{2}^{8}f(x)dx=5$ and $\\displaystyle\\int_{2}^{8}g(x)dx=8$, find $\\displaystyle\\int_{2}^{8}[f(x)-g(x)]dx$.",
+  "options": [
+   "$-\\dfrac{3}{2}$",
+   "$-3$",
+   "$13$",
+   "$-6$"
+  ],
+  "answer": "B",
+  "solution": "Integrals are linear: $5-8=-3$.",
+  "id": "MATH-IC-1043"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{1}^{8}f(x)dx=9$, find $\\displaystyle\\int_{8}^{1}f(x)dx$.",
+  "options": [
+   "$-9$",
+   "$-\\dfrac{1}{9}$",
+   "$-12$",
+   "$-\\dfrac{9}{2}$"
+  ],
+  "answer": "A",
+  "solution": "Reversing the limits changes the sign: $-9$.",
+  "id": "MATH-IC-1044"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integral calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The constant $C$ in an indefinite integral is called the",
+  "options": [
+   "limit of integration",
+   "remainder",
+   "constant of integration",
+   "slope"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is constant of integration.",
+  "id": "MATH-IC-1045"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integration by substitution",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int(3x+1)^{5}\\,dx$.",
+  "options": [
+   "$\\dfrac{(3x+1)^{5}}{15}+C$",
+   "$18(3x+1)^{6}+C$",
+   "$\\dfrac{(3x+1)^{6}}{18}+C$",
+   "$(3x+1)^{6}+C$"
+  ],
+  "answer": "C",
+  "solution": "Let $u=3x+1$, $du=3\\,dx$: $\\dfrac{1}{3}\\cdot\\dfrac{u^{6}}{6}=\\dfrac{(3x+1)^{6}}{18}+C$.",
+  "id": "MATH-IC-1046"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Indefinite integrals",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int(x^{4}-4x^{2}+5x+1)\\,dx$.",
+  "options": [
+   "$\\dfrac{1}{5}x^{5}-\\dfrac{4}{3}x^{3}+\\dfrac{5}{2}x^{2}+x+C$",
+   "$-\\dfrac{4}{3}x^{3}+\\dfrac{5}{2}x^{2}+x+C$",
+   "$\\dfrac{1}{5}x^{5}-\\dfrac{4}{3}x^{3}+x+C$",
+   "$\\dfrac{1}{5}x^{5}-\\dfrac{4}{3}x^{3}+\\dfrac{7}{2}x^{2}+x+C$"
+  ],
+  "answer": "A",
+  "solution": "Integrate term by term using $\\int x^n\\,dx=\\dfrac{x^{n+1}}{n+1}$: $\\dfrac{1}{5}x^{5}-\\dfrac{4}{3}x^{3}+\\dfrac{5}{2}x^{2}+x+C$.",
+  "id": "MATH-IC-1047"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integral calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Interchanging the limits of a definite integral",
+  "options": [
+   "leaves it unchanged",
+   "makes it zero",
+   "changes its sign",
+   "doubles its value"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is changes its sign.",
+  "id": "MATH-IC-1048"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integral calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The process of finding a function whose derivative is given is called",
+  "options": [
+   "limit evaluation",
+   "differentiation",
+   "integration (antidifferentiation)",
+   "interpolation"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is integration (antidifferentiation).",
+  "id": "MATH-IC-1049"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=3x^{2}+5x-4$?",
+  "options": [
+   "$\\dfrac{5}{2}x^{3}-4x^{2}$",
+   "$x^{3}+\\dfrac{5}{2}x^{2}-4x$",
+   "$x^{3}+\\dfrac{7}{2}x^{2}-4x$",
+   "$x^{3}+\\dfrac{5}{2}x^{2}-8x$"
+  ],
+  "answer": "B",
+  "solution": "Differentiating $x^{3}+\\dfrac{5}{2}x^{2}-4x$ gives $3x^{2}+5x-4$.",
+  "id": "MATH-IC-1050"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=-x^{3}+5x^{2}-2x+3$?",
+  "options": [
+   "$\\dfrac{1}{4}x^{4}+\\dfrac{5}{3}x^{3}-x^{2}+3x$",
+   "$\\dfrac{5}{3}x^{4}-x^{3}+3x^{2}$",
+   "$-\\dfrac{1}{4}x^{4}-x^{3}+\\dfrac{5}{3}x^{2}+3x$",
+   "$-\\dfrac{1}{4}x^{4}+\\dfrac{5}{3}x^{3}-x^{2}+3x$"
+  ],
+  "answer": "D",
+  "solution": "Differentiating $-\\dfrac{1}{4}x^{4}+\\dfrac{5}{3}x^{3}-x^{2}+3x$ gives $-x^{3}+5x^{2}-2x+3$.",
+  "id": "MATH-IC-1051"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=3x^{3}-x^{2}+3x+4$?",
+  "options": [
+   "$\\dfrac{3}{4}x^{4}+\\dfrac{1}{3}x^{3}+\\dfrac{3}{2}x^{2}+4x$",
+   "$\\dfrac{7}{4}x^{4}-\\dfrac{1}{3}x^{3}+\\dfrac{3}{2}x^{2}+4x$",
+   "$\\dfrac{3}{4}x^{4}-\\dfrac{1}{3}x^{3}+\\dfrac{3}{2}x^{2}+4x$",
+   "$\\dfrac{3}{4}x^{4}+\\dfrac{3}{2}x^{2}+4x$"
+  ],
+  "answer": "C",
+  "solution": "Differentiating $\\dfrac{3}{4}x^{4}-\\dfrac{1}{3}x^{3}+\\dfrac{3}{2}x^{2}+4x$ gives $3x^{3}-x^{2}+3x+4$.",
+  "id": "MATH-IC-1052"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A particle starts from rest with constant acceleration 5 m/s$^2$. Find its velocity after 4 seconds.",
+  "options": [
+   "$10$",
+   "$20$",
+   "$21$",
+   "$23$"
+  ],
+  "answer": "B",
+  "solution": "$v=\\int a\\,dt=at=20$ m/s.",
+  "id": "MATH-IC-1053"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Definite integrals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int_0^{2}x\\,dx$.",
+  "options": [
+   "$2$",
+   "$\\dfrac{1}{2}$",
+   "$-1$",
+   "$-2$"
+  ],
+  "answer": "A",
+  "solution": "$\\left[\\dfrac{x^{2}}{2}\\right]_0^{2}=2$.",
+  "id": "MATH-IC-1054"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Definite integrals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int_0^{\\pi/2}\\cos x\\,dx$.",
+  "options": [
+   "$1$",
+   "$-1$",
+   "$0$",
+   "$2$"
+  ],
+  "answer": "A",
+  "solution": "$[\\sin x]_0^{\\pi/2}=1$.",
+  "id": "MATH-IC-1055"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Definite integrals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int_{2}^{4}(3x)\\,dx$.",
+  "options": [
+   "$18$",
+   "$19$",
+   "$6$",
+   "$-18$"
+  ],
+  "answer": "A",
+  "solution": "Antiderivative $\\dfrac{3}{2}x^{2}$; evaluate between the limits: $24-6=18$.",
+  "id": "MATH-IC-1056"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Find the area under the line $y=2x$ from $x=0$ to $x=3$.",
+  "options": [
+   "$27$",
+   "$11$",
+   "$12$",
+   "$9$"
+  ],
+  "answer": "D",
+  "solution": "This is a triangle: $\\dfrac12\\cdot3\\cdot6=9$; integration gives $\\dfrac{2 x^2}{2}$ at $x=3$.",
+  "id": "MATH-IC-1057"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Definite integrals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int_0^1 12e^{4x}\\,dx$.",
+  "options": [
+   "$12(e^{4}-1)$",
+   "$4(e^{4}-1)$",
+   "$3(e^{4}-1)$",
+   "$3(1-e^{4})$"
+  ],
+  "answer": "C",
+  "solution": "$\\int_0^1 12e^{4x}dx=\\left[3e^{4x}\\right]_0^1=3(e^{4}-1)$.",
+  "id": "MATH-IC-1058"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{3}^{8}f(x)dx=2$ and $\\displaystyle\\int_{3}^{8}g(x)dx=5$, find $\\displaystyle\\int_{3}^{8}[f(x)-g(x)]dx$.",
+  "options": [
+   "$0$",
+   "$-5$",
+   "$-3$",
+   "$-1$"
+  ],
+  "answer": "C",
+  "solution": "Integrals are linear: $2-5=-3$.",
+  "id": "MATH-IC-1059"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A particle starts from rest with constant acceleration 8 m/s$^2$. Find its velocity after 4 seconds.",
+  "options": [
+   "$31$",
+   "$-32$",
+   "$32$",
+   "$96$"
+  ],
+  "answer": "C",
+  "solution": "$v=\\int a\\,dt=at=32$ m/s.",
+  "id": "MATH-IC-1060"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Definite integrals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int_{0}^{2}(x+3)\\,dx$.",
+  "options": [
+   "$9$",
+   "$8$",
+   "$-8$",
+   "$2$"
+  ],
+  "answer": "B",
+  "solution": "Antiderivative $\\dfrac{1}{2}x^{2}+3x$; evaluate between the limits: $8-0=8$.",
+  "id": "MATH-IC-1061"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integral calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $f(x)\\ge0$ on $[a,b]$, then $\\displaystyle\\int_a^bf(x)dx$ is",
+  "options": [
+   "always zero",
+   "non-negative",
+   "undefined",
+   "negative"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is non-negative.",
+  "id": "MATH-IC-1062"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Indefinite integrals",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int(5x^{4}-16x^{3}-18x^{2}+2x-2)\\,dx$.",
+  "options": [
+   "$20x^{3}-48x^{2}-36x+2$",
+   "$x^{5}-4x^{4}-6x^{3}+3x^{2}-2x+C$",
+   "$x^{5}-4x^{4}-6x^{3}+x^{2}-2x+C$",
+   "$-4x^{5}-6x^{4}+x^{3}-2x^{2}+C$"
+  ],
+  "answer": "C",
+  "solution": "Integrate term by term using $\\int x^n\\,dx=\\dfrac{x^{n+1}}{n+1}$: $x^{5}-4x^{4}-6x^{3}+x^{2}-2x+C$.",
+  "id": "MATH-IC-1063"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=x^{2}+5x+2$?",
+  "options": [
+   "$\\dfrac{1}{3}x^{3}+\\dfrac{5}{2}x^{2}+2x$",
+   "$\\dfrac{1}{3}x^{3}+\\dfrac{5}{2}x^{2}+x$",
+   "$\\dfrac{2}{3}x^{3}+\\dfrac{5}{2}x^{2}+2x$",
+   "$\\dfrac{1}{3}x^{3}+5x^{2}+2x$"
+  ],
+  "answer": "A",
+  "solution": "Differentiating $\\dfrac{1}{3}x^{3}+\\dfrac{5}{2}x^{2}+2x$ gives $x^{2}+5x+2$.",
+  "id": "MATH-IC-1064"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=2x^{2}+3x-5$?",
+  "options": [
+   "$\\dfrac{3}{2}x^{3}-5x^{2}$",
+   "$\\dfrac{2}{3}x^{3}+\\dfrac{3}{2}x^{2}-5x$",
+   "$\\dfrac{2}{3}x^{3}+\\dfrac{3}{2}x^{2}-\\dfrac{5}{2}x$",
+   "$\\dfrac{2}{3}x^{3}+\\dfrac{5}{2}x^{2}-5x$"
+  ],
+  "answer": "B",
+  "solution": "Differentiating $\\dfrac{2}{3}x^{3}+\\dfrac{3}{2}x^{2}-5x$ gives $2x^{2}+3x-5$.",
+  "id": "MATH-IC-1065"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{1}^{4}f(x)dx=2$ and $\\displaystyle\\int_{4}^{6}f(x)dx=4$, find $\\displaystyle\\int_{1}^{6}f(x)dx$.",
+  "options": [
+   "$3$",
+   "$6$",
+   "$-6$",
+   "$\\dfrac{1}{6}$"
+  ],
+  "answer": "B",
+  "solution": "By additivity of intervals: $2+4=6$.",
+  "id": "MATH-IC-1066"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{5}^{8}f(x)dx=9$, find $\\displaystyle\\int_{8}^{5}f(x)dx$.",
+  "options": [
+   "$9$",
+   "$-9$",
+   "$-12$",
+   "$-\\dfrac{1}{9}$"
+  ],
+  "answer": "B",
+  "solution": "Reversing the limits changes the sign: $-9$.",
+  "id": "MATH-IC-1067"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Find the area under the line $y=1x$ from $x=0$ to $x=5$.",
+  "options": [
+   "$\\dfrac{25}{2}$",
+   "$\\dfrac{2}{25}$",
+   "$25$",
+   "$\\dfrac{25}{4}$"
+  ],
+  "answer": "A",
+  "solution": "This is a triangle: $\\dfrac12\\cdot5\\cdot5=\\dfrac{25}{2}$; integration gives $\\dfrac{1 x^2}{2}$ at $x=5$.",
+  "id": "MATH-IC-1068"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integrals of standard functions",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\int e^{5x}\\,dx$.",
+  "options": [
+   "$e^{5x}+C$",
+   "$\\dfrac{1}{5}e^{5x}+C$",
+   "$\\dfrac{1}{5}e^{x}+C$",
+   "$5e^{5x}+C$"
+  ],
+  "answer": "B",
+  "solution": "Use the standard integral with the chain-rule factor $\\dfrac1{5}$: $\\dfrac{1}{5}e^{5x}+C$.",
+  "id": "MATH-IC-1069"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{2}^{6}f(x)dx=7$ and $\\displaystyle\\int_{6}^{8}f(x)dx=3$, find $\\displaystyle\\int_{2}^{8}f(x)dx$.",
+  "options": [
+   "$8$",
+   "$10$",
+   "$20$",
+   "$30$"
+  ],
+  "answer": "B",
+  "solution": "By additivity of intervals: $7+3=10$.",
+  "id": "MATH-IC-1070"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integral calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The method of integration that reverses the chain rule is",
+  "options": [
+   "integration by parts",
+   "partial fractions",
+   "completing the square",
+   "substitution"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is substitution.",
+  "id": "MATH-IC-1071"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integration formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$\\displaystyle\\int a^x\\,dx$ equals",
+  "options": [
+   "$\\dfrac{a^x}{\\ln a}+C$",
+   "$xa^{x-1}+C$",
+   "$a^x\\ln a+C$",
+   "$a^x+C$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $\\dfrac{a^x}{\\ln a}+C$.",
+  "id": "MATH-IC-1072"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=2x^{2}-5x+2$?",
+  "options": [
+   "$\\dfrac{2}{3}x^{3}-\\dfrac{5}{2}x^{2}+2x$",
+   "$\\dfrac{2}{3}x^{3}-\\dfrac{5}{2}x^{2}+2$",
+   "$2x^{3}-\\dfrac{5}{2}x^{2}+\\dfrac{2}{3}x$",
+   "$\\dfrac{2}{3}x^{3}-\\dfrac{5}{2}x^{2}+4x$"
+  ],
+  "answer": "A",
+  "solution": "Differentiating $\\dfrac{2}{3}x^{3}-\\dfrac{5}{2}x^{2}+2x$ gives $2x^{2}-5x+2$.",
+  "id": "MATH-IC-1073"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The marginal cost of producing $x$ items is $MC=10x+12$ rupees. Find the total variable cost of producing the first 6 items.",
+  "options": [
+   "$249$",
+   "$126$",
+   "$252$",
+   "$756$"
+  ],
+  "answer": "C",
+  "solution": "$\\int_0^{6}(10x+12)dx=252$.",
+  "id": "MATH-IC-1074"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{0}^{3}f(x)dx=2$ and $\\displaystyle\\int_{3}^{8}f(x)dx=3$, find $\\displaystyle\\int_{0}^{8}f(x)dx$.",
+  "options": [
+   "$5$",
+   "$10$",
+   "$-5$",
+   "$8$"
+  ],
+  "answer": "A",
+  "solution": "By additivity of intervals: $2+3=5$.",
+  "id": "MATH-IC-1075"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{0}^{7}f(x)dx=6$, find $\\displaystyle\\int_{7}^{0}f(x)dx$.",
+  "options": [
+   "$-9$",
+   "$-18$",
+   "$-6$",
+   "$-5$"
+  ],
+  "answer": "C",
+  "solution": "Reversing the limits changes the sign: $-6$.",
+  "id": "MATH-IC-1076"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=3x^{3}+x-5$?",
+  "options": [
+   "$-\\dfrac{3}{4}x^{4}+\\dfrac{1}{2}x^{2}-5x$",
+   "$\\dfrac{3}{4}x^{4}+\\dfrac{1}{2}x^{2}-7x$",
+   "$\\dfrac{3}{4}x^{4}+\\dfrac{1}{2}x^{2}-5x$",
+   "$\\dfrac{1}{2}x^{3}-5x^{2}$"
+  ],
+  "answer": "C",
+  "solution": "Differentiating $\\dfrac{3}{4}x^{4}+\\dfrac{1}{2}x^{2}-5x$ gives $3x^{3}+x-5$.",
+  "id": "MATH-IC-1077"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integral calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "$\\displaystyle\\int_a^af(x)\\,dx$ equals",
+  "options": [
+   "$1$",
+   "$a$",
+   "$0$",
+   "$f(a)$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $0$.",
+  "id": "MATH-IC-1078"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=-x^{3}+4x^{2}+4$?",
+  "options": [
+   "$-\\dfrac{1}{4}x^{4}+\\dfrac{8}{3}x^{3}+4x$",
+   "$-\\dfrac{1}{4}x^{4}+\\dfrac{4}{3}x^{3}+4x$",
+   "$-\\dfrac{1}{4}x^{4}+\\dfrac{4}{3}x^{3}+8x$",
+   "$-\\dfrac{1}{4}x^{4}+\\dfrac{4}{3}x^{3}+x^{2}+4x$"
+  ],
+  "answer": "B",
+  "solution": "Differentiating $-\\dfrac{1}{4}x^{4}+\\dfrac{4}{3}x^{3}+4x$ gives $-x^{3}+4x^{2}+4$.",
+  "id": "MATH-IC-1079"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{3}^{7}f(x)dx=3$, find $\\displaystyle\\int_{3}^{7}8f(x)dx$.",
+  "options": [
+   "$72$",
+   "$24$",
+   "$22$",
+   "$27$"
+  ],
+  "answer": "B",
+  "solution": "Constants come out of the integral: $8\\cdot3=24$.",
+  "id": "MATH-IC-1080"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integration by substitution",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int(5x+7)^{2}\\,dx$.",
+  "options": [
+   "$\\dfrac{(5x+7)^{3}}{15}+C$",
+   "$\\dfrac{(5x+7)^{3}}{3}+C$",
+   "$15(5x+7)^{3}+C$",
+   "$\\dfrac{(5x+7)^{2}}{10}+C$"
+  ],
+  "answer": "A",
+  "solution": "Let $u=5x+7$, $du=5\\,dx$: $\\dfrac{1}{5}\\cdot\\dfrac{u^{3}}{3}=\\dfrac{(5x+7)^{3}}{15}+C$.",
+  "id": "MATH-IC-1081"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=3x^{2}-3x+4$?",
+  "options": [
+   "$-\\dfrac{3}{2}x^{3}+4x^{2}$",
+   "$\\dfrac{1}{2}x^{3}-\\dfrac{3}{2}x^{2}+4x$",
+   "$x^{3}-3x^{2}+4x$",
+   "$x^{3}-\\dfrac{3}{2}x^{2}+4x$"
+  ],
+  "answer": "D",
+  "solution": "Differentiating $x^{3}-\\dfrac{3}{2}x^{2}+4x$ gives $3x^{2}-3x+4$.",
+  "id": "MATH-IC-1082"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Indefinite integrals",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int(5x^{4}-24x^{3}-3x^{2}-10x+6)\\,dx$.",
+  "options": [
+   "$x^{5}-x^{3}-5x^{2}+6x+C$",
+   "$x^{5}+6x^{4}-x^{3}-5x^{2}+6x+C$",
+   "$20x^{3}-72x^{2}-6x-10$",
+   "$x^{5}-6x^{4}-x^{3}-5x^{2}+6x+C$"
+  ],
+  "answer": "D",
+  "solution": "Integrate term by term using $\\int x^n\\,dx=\\dfrac{x^{n+1}}{n+1}$: $x^{5}-6x^{4}-x^{3}-5x^{2}+6x+C$.",
+  "id": "MATH-IC-1083"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integrals of standard functions",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\int \\sin 7x\\,dx$.",
+  "options": [
+   "$\\dfrac{1}{7}\\cos 7x+C$",
+   "$-\\dfrac{1}{7}\\cos 7x+C$",
+   "$\\dfrac{1}{7}\\sin 7x+C$",
+   "$-7\\cos 7x+C$"
+  ],
+  "answer": "B",
+  "solution": "Use the standard integral with the chain-rule factor $\\dfrac1{7}$: $-\\dfrac{1}{7}\\cos 7x+C$.",
+  "id": "MATH-IC-1084"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integration by substitution",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int(4x+7)^{4}\\,dx$.",
+  "options": [
+   "$\\dfrac{(4x+7)^{5}}{5}+C$",
+   "$\\dfrac{(4x+7)^{4}}{16}+C$",
+   "$\\dfrac{(4x+7)^{5}}{20}+C$",
+   "$(4x+7)^{5}+C$"
+  ],
+  "answer": "C",
+  "solution": "Let $u=4x+7$, $du=4\\,dx$: $\\dfrac{1}{4}\\cdot\\dfrac{u^{5}}{5}=\\dfrac{(4x+7)^{5}}{20}+C$.",
+  "id": "MATH-IC-1085"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{2}^{8}f(x)dx=5$, find $\\displaystyle\\int_{8}^{2}f(x)dx$.",
+  "options": [
+   "$-5$",
+   "$-7$",
+   "$5$",
+   "$-3$"
+  ],
+  "answer": "A",
+  "solution": "Reversing the limits changes the sign: $-5$.",
+  "id": "MATH-IC-1086"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integrals of standard functions",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\int e^{2x}\\,dx$.",
+  "options": [
+   "$2e^{2x}+C$",
+   "$\\dfrac{1}{2}e^{2x}+C$",
+   "$e^{2x}+C$",
+   "$\\dfrac{1}{2}e^{x}+C$"
+  ],
+  "answer": "B",
+  "solution": "Use the standard integral with the chain-rule factor $\\dfrac1{2}$: $\\dfrac{1}{2}e^{2x}+C$.",
+  "id": "MATH-IC-1087"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=x^{3}+3x^{2}+2x+3$?",
+  "options": [
+   "$\\dfrac{1}{4}x^{4}+x^{3}+x^{2}+3x$",
+   "$\\dfrac{1}{4}x^{4}+x^{3}+x^{2}+3x+2$",
+   "$\\dfrac{1}{4}x^{4}+x^{3}-x^{2}+3x$",
+   "$\\dfrac{1}{4}x^{4}+x^{3}+\\dfrac{1}{2}x^{2}+3x$"
+  ],
+  "answer": "A",
+  "solution": "Differentiating $\\dfrac{1}{4}x^{4}+x^{3}+x^{2}+3x$ gives $x^{3}+3x^{2}+2x+3$.",
+  "id": "MATH-IC-1088"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Find the area under the line $y=4x$ from $x=0$ to $x=6$.",
+  "options": [
+   "$-72$",
+   "$74$",
+   "$72$",
+   "$24$"
+  ],
+  "answer": "C",
+  "solution": "This is a triangle: $\\dfrac12\\cdot6\\cdot24=72$; integration gives $\\dfrac{4 x^2}{2}$ at $x=6$.",
+  "id": "MATH-IC-1089"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=-x^{3}-3x-5$?",
+  "options": [
+   "$-\\dfrac{1}{4}x^{4}-\\dfrac{3}{2}x^{2}-5x$",
+   "$-\\dfrac{1}{4}x^{4}-x^{3}-\\dfrac{3}{2}x^{2}-5x$",
+   "$-\\dfrac{3}{2}x^{2}-5x$",
+   "$-\\dfrac{1}{4}x^{4}-\\dfrac{3}{2}x^{2}$"
+  ],
+  "answer": "A",
+  "solution": "Differentiating $-\\dfrac{1}{4}x^{4}-\\dfrac{3}{2}x^{2}-5x$ gives $-x^{3}-3x-5$.",
+  "id": "MATH-IC-1090"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Definite integrals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int_{3}^{4}(4x^{3}+1)\\,dx$.",
+  "options": [
+   "$-176$",
+   "$176$",
+   "$148$",
+   "$344$"
+  ],
+  "answer": "B",
+  "solution": "Antiderivative $x^{4}+x$; evaluate between the limits: $260-84=176$.",
+  "id": "MATH-IC-1091"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Definite integrals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int_0^{4}x^{2}\\,dx$.",
+  "options": [
+   "$\\dfrac{67}{3}$",
+   "$-\\dfrac{64}{3}$",
+   "$\\dfrac{64}{3}$",
+   "$64$"
+  ],
+  "answer": "C",
+  "solution": "$\\left[\\dfrac{x^{3}}{3}\\right]_0^{4}=\\dfrac{64}{3}$.",
+  "id": "MATH-IC-1092"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integration by substitution",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int(3x+2)^{4}\\,dx$.",
+  "options": [
+   "$15(3x+2)^{5}+C$",
+   "$\\dfrac{(3x+2)^{5}}{5}+C$",
+   "$(3x+2)^{5}+C$",
+   "$\\dfrac{(3x+2)^{5}}{15}+C$"
+  ],
+  "answer": "D",
+  "solution": "Let $u=3x+2$, $du=3\\,dx$: $\\dfrac{1}{3}\\cdot\\dfrac{u^{5}}{5}=\\dfrac{(3x+2)^{5}}{15}+C$.",
+  "id": "MATH-IC-1093"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=-x^{3}+4x^{2}+3x+5$?",
+  "options": [
+   "$\\dfrac{4}{3}x^{3}+\\dfrac{3}{2}x^{2}+5x$",
+   "$-\\dfrac{1}{4}x^{4}+\\dfrac{4}{3}x^{3}+\\dfrac{3}{2}x^{2}+5x$",
+   "$-\\dfrac{1}{4}x^{4}+\\dfrac{10}{3}x^{3}+\\dfrac{3}{2}x^{2}+5x$",
+   "$-\\dfrac{1}{4}x^{4}-\\dfrac{4}{3}x^{3}+\\dfrac{3}{2}x^{2}+5x$"
+  ],
+  "answer": "B",
+  "solution": "Differentiating $-\\dfrac{1}{4}x^{4}+\\dfrac{4}{3}x^{3}+\\dfrac{3}{2}x^{2}+5x$ gives $-x^{3}+4x^{2}+3x+5$.",
+  "id": "MATH-IC-1094"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=3x^{3}-x^{2}+3x-5$?",
+  "options": [
+   "$-\\dfrac{1}{3}x^{4}+\\dfrac{3}{2}x^{3}-5x^{2}$",
+   "$\\dfrac{3}{4}x^{4}+\\dfrac{3}{2}x^{2}-5x-\\dfrac{1}{3}$",
+   "$\\dfrac{3}{4}x^{4}-\\dfrac{1}{3}x^{3}-5x+\\dfrac{3}{2}$",
+   "$\\dfrac{3}{4}x^{4}-\\dfrac{1}{3}x^{3}+\\dfrac{3}{2}x^{2}-5x$"
+  ],
+  "answer": "D",
+  "solution": "Differentiating $\\dfrac{3}{4}x^{4}-\\dfrac{1}{3}x^{3}+\\dfrac{3}{2}x^{2}-5x$ gives $3x^{3}-x^{2}+3x-5$.",
+  "id": "MATH-IC-1095"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integrals of standard functions",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\int \\sec^2 2x\\,dx$.",
+  "options": [
+   "$\\dfrac{1}{2}\\sec 2x+C$",
+   "$2\\tan 2x+C$",
+   "$\\tan 2x+C$",
+   "$\\dfrac{1}{2}\\tan 2x+C$"
+  ],
+  "answer": "D",
+  "solution": "Use the standard integral with the chain-rule factor $\\dfrac1{2}$: $\\dfrac{1}{2}\\tan 2x+C$.",
+  "id": "MATH-IC-1096"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=3x^{3}-3x^{2}+2x+5$?",
+  "options": [
+   "$\\dfrac{3}{4}x^{4}-\\dfrac{1}{2}x^{3}+x^{2}+5x$",
+   "$\\dfrac{3}{4}x^{4}+x^{2}+5x$",
+   "$\\dfrac{3}{4}x^{4}-x^{3}-x^{2}+5x$",
+   "$\\dfrac{3}{4}x^{4}-x^{3}+x^{2}+5x$"
+  ],
+  "answer": "D",
+  "solution": "Differentiating $\\dfrac{3}{4}x^{4}-x^{3}+x^{2}+5x$ gives $3x^{3}-3x^{2}+2x+5$.",
+  "id": "MATH-IC-1097"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A particle starts from rest with constant acceleration 2 m/s$^2$. Find its velocity after 3 seconds.",
+  "options": [
+   "$9$",
+   "$4$",
+   "$8$",
+   "$6$"
+  ],
+  "answer": "D",
+  "solution": "$v=\\int a\\,dt=at=6$ m/s.",
+  "id": "MATH-IC-1098"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=2x^{2}+5x-2$?",
+  "options": [
+   "$\\dfrac{2}{3}x^{3}-2x+\\dfrac{5}{2}$",
+   "$\\dfrac{2}{3}x^{3}+\\dfrac{5}{2}x^{2}-2x$",
+   "$\\dfrac{2}{3}x^{3}+\\dfrac{3}{2}x^{2}-2x$",
+   "$\\dfrac{5}{2}x^{2}-2x+\\dfrac{2}{3}$"
+  ],
+  "answer": "B",
+  "solution": "Differentiating $\\dfrac{2}{3}x^{3}+\\dfrac{5}{2}x^{2}-2x$ gives $2x^{2}+5x-2$.",
+  "id": "MATH-IC-1099"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integration by substitution",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int(4x+1)^{2}\\,dx$.",
+  "options": [
+   "$\\dfrac{(4x+1)^{2}}{8}+C$",
+   "$\\dfrac{(4x+1)^{3}}{12}+C$",
+   "$(4x+1)^{3}+C$",
+   "$12(4x+1)^{3}+C$"
+  ],
+  "answer": "B",
+  "solution": "Let $u=4x+1$, $du=4\\,dx$: $\\dfrac{1}{4}\\cdot\\dfrac{u^{3}}{3}=\\dfrac{(4x+1)^{3}}{12}+C$.",
+  "id": "MATH-IC-1100"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The marginal cost of producing $x$ items is $MC=6x+9$ rupees. Find the total variable cost of producing the first 6 items.",
+  "options": [
+   "$162$",
+   "$-162$",
+   "$\\dfrac{1}{162}$",
+   "$165$"
+  ],
+  "answer": "A",
+  "solution": "$\\int_0^{6}(6x+9)dx=162$.",
+  "id": "MATH-IC-1101"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The marginal cost of producing $x$ items is $MC=6x+18$ rupees. Find the total variable cost of producing the first 2 items.",
+  "options": [
+   "$\\dfrac{1}{48}$",
+   "$48$",
+   "$50$",
+   "$144$"
+  ],
+  "answer": "B",
+  "solution": "$\\int_0^{2}(6x+18)dx=48$.",
+  "id": "MATH-IC-1102"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=3x^{3}-2x^{2}-4x-2$?",
+  "options": [
+   "$\\dfrac{3}{8}x^{4}-\\dfrac{2}{3}x^{3}-2x^{2}-2x$",
+   "$-\\dfrac{2}{3}x^{4}-2x^{3}-2x^{2}$",
+   "$\\dfrac{3}{4}x^{4}-\\dfrac{1}{3}x^{3}-2x^{2}-2x$",
+   "$\\dfrac{3}{4}x^{4}-\\dfrac{2}{3}x^{3}-2x^{2}-2x$"
+  ],
+  "answer": "D",
+  "solution": "Differentiating $\\dfrac{3}{4}x^{4}-\\dfrac{2}{3}x^{3}-2x^{2}-2x$ gives $3x^{3}-2x^{2}-4x-2$.",
+  "id": "MATH-IC-1103"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integration by substitution",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int(4x+4)^{3}\\,dx$.",
+  "options": [
+   "$16(4x+4)^{4}+C$",
+   "$\\dfrac{(4x+4)^{4}}{16}+C$",
+   "$\\dfrac{(4x+4)^{4}}{4}+C$",
+   "$(4x+4)^{4}+C$"
+  ],
+  "answer": "B",
+  "solution": "Let $u=4x+4$, $du=4\\,dx$: $\\dfrac{1}{4}\\cdot\\dfrac{u^{4}}{4}=\\dfrac{(4x+4)^{4}}{16}+C$.",
+  "id": "MATH-IC-1104"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integral calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "To integrate a rational function with factorable denominator, we usually use",
+  "options": [
+   "partial fractions",
+   "the quotient rule",
+   "integration by parts only",
+   "substitution $u=x$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is partial fractions.",
+  "id": "MATH-IC-1105"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A particle moves with velocity $v=2t$ m/s. Find the distance travelled in the first 3 seconds.",
+  "options": [
+   "$9$",
+   "$-9$",
+   "$\\dfrac{9}{2}$",
+   "$27$"
+  ],
+  "answer": "A",
+  "solution": "$s=\\int_0^{3}2t\\,dt=9$ m.",
+  "id": "MATH-IC-1106"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A particle moves with velocity $v=4t$ m/s. Find the distance travelled in the first 3 seconds.",
+  "options": [
+   "$18$",
+   "$-18$",
+   "$15$",
+   "$9$"
+  ],
+  "answer": "A",
+  "solution": "$s=\\int_0^{3}4t\\,dt=18$ m.",
+  "id": "MATH-IC-1107"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{1}^{3}f(x)dx=3$ and $\\displaystyle\\int_{1}^{3}g(x)dx=7$, find $\\displaystyle\\int_{1}^{3}[f(x)-g(x)]dx$.",
+  "options": [
+   "$-1$",
+   "$-4$",
+   "$-7$",
+   "$-2$"
+  ],
+  "answer": "B",
+  "solution": "Integrals are linear: $3-7=-4$.",
+  "id": "MATH-IC-1108"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{0}^{6}f(x)dx=7$ and $\\displaystyle\\int_{6}^{7}f(x)dx=2$, find $\\displaystyle\\int_{0}^{7}f(x)dx$.",
+  "options": [
+   "$\\dfrac{9}{2}$",
+   "$9$",
+   "$6$",
+   "$7$"
+  ],
+  "answer": "B",
+  "solution": "By additivity of intervals: $7+2=9$.",
+  "id": "MATH-IC-1109"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=x^{3}-5x^{2}+5x+5$?",
+  "options": [
+   "$\\dfrac{1}{4}x^{4}-\\dfrac{5}{3}x^{3}+\\dfrac{5}{2}x^{2}+10x$",
+   "$\\dfrac{1}{4}x^{4}+\\dfrac{5}{2}x^{3}-\\dfrac{5}{3}x^{2}+5x$",
+   "$-\\dfrac{5}{3}x^{4}+\\dfrac{5}{2}x^{3}+5x^{2}$",
+   "$\\dfrac{1}{4}x^{4}-\\dfrac{5}{3}x^{3}+\\dfrac{5}{2}x^{2}+5x$"
+  ],
+  "answer": "D",
+  "solution": "Differentiating $\\dfrac{1}{4}x^{4}-\\dfrac{5}{3}x^{3}+\\dfrac{5}{2}x^{2}+5x$ gives $x^{3}-5x^{2}+5x+5$.",
+  "id": "MATH-IC-1110"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integration by substitution",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int(5x+7)^{3}\\,dx$.",
+  "options": [
+   "$20(5x+7)^{4}+C$",
+   "$\\dfrac{(5x+7)^{3}}{15}+C$",
+   "$(5x+7)^{4}+C$",
+   "$\\dfrac{(5x+7)^{4}}{20}+C$"
+  ],
+  "answer": "D",
+  "solution": "Let $u=5x+7$, $du=5\\,dx$: $\\dfrac{1}{5}\\cdot\\dfrac{u^{4}}{4}=\\dfrac{(5x+7)^{4}}{20}+C$.",
+  "id": "MATH-IC-1111"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=3x^{2}+4x-1$?",
+  "options": [
+   "$x^{3}+2x^{2}-x+2$",
+   "$x^{3}+2x^{2}-x$",
+   "$x^{3}-x^{2}+2x$",
+   "$x^{3}+4x^{2}-x$"
+  ],
+  "answer": "B",
+  "solution": "Differentiating $x^{3}+2x^{2}-x$ gives $3x^{2}+4x-1$.",
+  "id": "MATH-IC-1112"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=2x^{2}-3x-3$?",
+  "options": [
+   "$-\\dfrac{3}{2}x^{2}-3x$",
+   "$\\dfrac{2}{3}x^{3}-\\dfrac{3}{2}x^{2}-3x$",
+   "$\\dfrac{2}{3}x^{3}-\\dfrac{3}{2}x^{2}$",
+   "$-3x^{3}-\\dfrac{3}{2}x^{2}+\\dfrac{2}{3}x$"
+  ],
+  "answer": "B",
+  "solution": "Differentiating $\\dfrac{2}{3}x^{3}-\\dfrac{3}{2}x^{2}-3x$ gives $2x^{2}-3x-3$.",
+  "id": "MATH-IC-1113"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integrals of standard functions",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\int \\sin 5x\\,dx$.",
+  "options": [
+   "$-5\\cos 5x+C$",
+   "$-\\dfrac{1}{5}\\cos 5x+C$",
+   "$\\dfrac{1}{5}\\cos 5x+C$",
+   "$\\dfrac{1}{5}\\sin 5x+C$"
+  ],
+  "answer": "B",
+  "solution": "Use the standard integral with the chain-rule factor $\\dfrac1{5}$: $-\\dfrac{1}{5}\\cos 5x+C$.",
+  "id": "MATH-IC-1114"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The marginal cost of producing $x$ items is $MC=12x+14$ rupees. Find the total variable cost of producing the first 5 items.",
+  "options": [
+   "$660$",
+   "$219$",
+   "$220$",
+   "$440$"
+  ],
+  "answer": "C",
+  "solution": "$\\int_0^{5}(12x+14)dx=220$.",
+  "id": "MATH-IC-1115"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{0}^{8}f(x)dx=2$, find $\\displaystyle\\int_{8}^{0}f(x)dx$.",
+  "options": [
+   "$-6$",
+   "$-5$",
+   "$-2$",
+   "$-1$"
+  ],
+  "answer": "C",
+  "solution": "Reversing the limits changes the sign: $-2$.",
+  "id": "MATH-IC-1116"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integration formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$\\displaystyle\\int\\tan x\\,dx$ equals",
+  "options": [
+   "$\\ln|\\sin x|+C$",
+   "$\\ln|\\cos x|+C$",
+   "$\\sec^2x+C$",
+   "$-\\ln|\\cos x|+C$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $-\\ln|\\cos x|+C$.",
+  "id": "MATH-IC-1117"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{4}^{6}f(x)dx=5$, find $\\displaystyle\\int_{4}^{6}6f(x)dx$.",
+  "options": [
+   "$30$",
+   "$-30$",
+   "$32$",
+   "$90$"
+  ],
+  "answer": "A",
+  "solution": "Constants come out of the integral: $6\\cdot5=30$.",
+  "id": "MATH-IC-1118"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A particle starts from rest with constant acceleration 6 m/s$^2$. Find its velocity after 5 seconds.",
+  "options": [
+   "$30$",
+   "$32$",
+   "$150$",
+   "$60$"
+  ],
+  "answer": "A",
+  "solution": "$v=\\int a\\,dt=at=30$ m/s.",
+  "id": "MATH-IC-1119"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Indefinite integrals",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int(25x^{4}-6x^{2}+10x+6)\\,dx$.",
+  "options": [
+   "$-2x^{4}+5x^{3}+6x^{2}+C$",
+   "$5x^{5}-2x^{3}+5x^{2}+6x+C$",
+   "$5x^{5}-2x^{3}+10x^{2}+6x+C$",
+   "$100x^{3}-12x+10$"
+  ],
+  "answer": "B",
+  "solution": "Integrate term by term using $\\int x^n\\,dx=\\dfrac{x^{n+1}}{n+1}$: $5x^{5}-2x^{3}+5x^{2}+6x+C$.",
+  "id": "MATH-IC-1120"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integrals of standard functions",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\int \\dfrac{1}{4x+5}\\,dx$.",
+  "options": [
+   "$4\\ln|4x+5|+C$",
+   "$\\dfrac{1}{4}\\ln|x|+C$",
+   "$\\dfrac{1}{4}\\ln|4x+5|+C$",
+   "$\\ln|4x+5|+C$"
+  ],
+  "answer": "C",
+  "solution": "Use the standard integral with the chain-rule factor $\\dfrac1{4}$: $\\dfrac{1}{4}\\ln|4x+5|+C$.",
+  "id": "MATH-IC-1121"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{1}^{7}f(x)dx=8$ and $\\displaystyle\\int_{1}^{7}g(x)dx=3$, find $\\displaystyle\\int_{1}^{7}[f(x)-g(x)]dx$.",
+  "options": [
+   "$4$",
+   "$-5$",
+   "$11$",
+   "$5$"
+  ],
+  "answer": "D",
+  "solution": "Integrals are linear: $8-3=5$.",
+  "id": "MATH-IC-1122"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{4}^{7}f(x)dx=8$, find $\\displaystyle\\int_{4}^{7}8f(x)dx$.",
+  "options": [
+   "$-64$",
+   "$67$",
+   "$192$",
+   "$64$"
+  ],
+  "answer": "D",
+  "solution": "Constants come out of the integral: $8\\cdot8=64$.",
+  "id": "MATH-IC-1123"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Definite integrals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int_{0}^{3}(4x-4)\\,dx$.",
+  "options": [
+   "$-6$",
+   "$7$",
+   "$12$",
+   "$6$"
+  ],
+  "answer": "D",
+  "solution": "Antiderivative $2x^{2}-4x$; evaluate between the limits: $6-0=6$.",
+  "id": "MATH-IC-1124"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integration formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$\\displaystyle\\int[f(x)+g(x)]dx$ equals",
+  "options": [
+   "$f+g$",
+   "$\\displaystyle\\int f\\,dx\\cdot\\int g\\,dx$",
+   "$\\displaystyle\\int fg\\,dx$",
+   "$\\displaystyle\\int f\\,dx+\\int g\\,dx$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $\\displaystyle\\int f\\,dx+\\int g\\,dx$.",
+  "id": "MATH-IC-1125"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Definite integrals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int_0^{4}x\\,dx$.",
+  "options": [
+   "$4$",
+   "$\\dfrac{1}{8}$",
+   "$8$",
+   "$24$"
+  ],
+  "answer": "C",
+  "solution": "$\\left[\\dfrac{x^{2}}{2}\\right]_0^{4}=8$.",
+  "id": "MATH-IC-1126"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{1}^{7}f(x)dx=3$, find $\\displaystyle\\int_{7}^{1}f(x)dx$.",
+  "options": [
+   "$-9$",
+   "$-\\dfrac{1}{3}$",
+   "$-4$",
+   "$-3$"
+  ],
+  "answer": "D",
+  "solution": "Reversing the limits changes the sign: $-3$.",
+  "id": "MATH-IC-1127"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integral calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The definite integral $\\displaystyle\\int_a^b f(x)\\,dx$ represents geometrically",
+  "options": [
+   "the slope of the curve at $a$",
+   "the length of the curve",
+   "the value $f(b)$ only",
+   "the area under the curve between $x=a$ and $x=b$ (with sign)"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is the area under the curve between $x=a$ and $x=b$ (with sign).",
+  "id": "MATH-IC-1128"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Indefinite integrals",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int(-3x^{3}-4x^{2}-2x-1)\\,dx$.",
+  "options": [
+   "$-\\dfrac{3}{4}x^{4}-\\dfrac{4}{3}x^{3}-x^{2}-x+C$",
+   "$\\dfrac{1}{4}x^{4}-\\dfrac{4}{3}x^{3}-x^{2}-x+C$",
+   "$-9x^{2}-8x-2$",
+   "$-\\dfrac{3}{4}x^{4}-x^{3}-x^{2}-\\dfrac{4}{3}x+C$"
+  ],
+  "answer": "A",
+  "solution": "Integrate term by term using $\\int x^n\\,dx=\\dfrac{x^{n+1}}{n+1}$: $-\\dfrac{3}{4}x^{4}-\\dfrac{4}{3}x^{3}-x^{2}-x+C$.",
+  "id": "MATH-IC-1129"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A particle moves with velocity $v=8t$ m/s. Find the distance travelled in the first 3 seconds.",
+  "options": [
+   "$33$",
+   "$72$",
+   "$36$",
+   "$38$"
+  ],
+  "answer": "C",
+  "solution": "$s=\\int_0^{3}8t\\,dt=36$ m.",
+  "id": "MATH-IC-1130"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integrals of standard functions",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\int \\sec^2 4x\\,dx$.",
+  "options": [
+   "$\\dfrac{1}{4}\\sec 4x+C$",
+   "$\\dfrac{1}{4}\\tan 4x+C$",
+   "$\\tan 4x+C$",
+   "$-\\dfrac{1}{4}\\cot 4x+C$"
+  ],
+  "answer": "B",
+  "solution": "Use the standard integral with the chain-rule factor $\\dfrac1{4}$: $\\dfrac{1}{4}\\tan 4x+C$.",
+  "id": "MATH-IC-1131"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Indefinite integrals",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int(5x^{3}-4)\\,dx$.",
+  "options": [
+   "$15x^{2}$",
+   "$\\dfrac{5}{4}x^{4}-4x+C$",
+   "$\\dfrac{5}{4}x^{4}-x^{3}-4x+C$",
+   "$\\dfrac{5}{4}x^{4}+4x+C$"
+  ],
+  "answer": "B",
+  "solution": "Integrate term by term using $\\int x^n\\,dx=\\dfrac{x^{n+1}}{n+1}$: $\\dfrac{5}{4}x^{4}-4x+C$.",
+  "id": "MATH-IC-1132"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Find the area bounded by $y=x^{3}$, the $x$-axis and the line $x=2$.",
+  "options": [
+   "$-4$",
+   "$1$",
+   "$7$",
+   "$4$"
+  ],
+  "answer": "D",
+  "solution": "$A=\\displaystyle\\int_0^{2}x^{3}dx=4$ square units.",
+  "id": "MATH-IC-1133"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integral calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The integral of a constant $k$ with respect to $x$ is",
+  "options": [
+   "$\\dfrac{k}{x}+C$",
+   "$0$",
+   "$k+C$",
+   "$kx+C$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $kx+C$.",
+  "id": "MATH-IC-1134"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=2x^{2}+4x+4$?",
+  "options": [
+   "$\\dfrac{2}{3}x^{3}+2x^{2}+4x+1$",
+   "$\\dfrac{2}{3}x^{3}+2x^{2}+6x$",
+   "$-\\dfrac{2}{3}x^{3}+2x^{2}+4x$",
+   "$\\dfrac{2}{3}x^{3}+2x^{2}+4x$"
+  ],
+  "answer": "D",
+  "solution": "Differentiating $\\dfrac{2}{3}x^{3}+2x^{2}+4x$ gives $2x^{2}+4x+4$.",
+  "id": "MATH-IC-1135"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{0}^{4}f(x)dx=4$ and $\\displaystyle\\int_{4}^{6}f(x)dx=3$, find $\\displaystyle\\int_{0}^{6}f(x)dx$.",
+  "options": [
+   "$\\dfrac{1}{7}$",
+   "$21$",
+   "$5$",
+   "$7$"
+  ],
+  "answer": "D",
+  "solution": "By additivity of intervals: $4+3=7$.",
+  "id": "MATH-IC-1136"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=x^{2}+4x-5$?",
+  "options": [
+   "$\\dfrac{1}{3}x^{3}+4x^{2}-5x$",
+   "$2x^{3}+\\dfrac{1}{3}x^{2}-5x$",
+   "$2x^{3}-5x^{2}$",
+   "$\\dfrac{1}{3}x^{3}+2x^{2}-5x$"
+  ],
+  "answer": "D",
+  "solution": "Differentiating $\\dfrac{1}{3}x^{3}+2x^{2}-5x$ gives $x^{2}+4x-5$.",
+  "id": "MATH-IC-1137"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integration formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$\\displaystyle\\int\\csc^2x\\,dx$ equals",
+  "options": [
+   "$\\cot x+C$",
+   "$-\\cot x+C$",
+   "$-\\csc x+C$",
+   "$\\tan x+C$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $-\\cot x+C$.",
+  "id": "MATH-IC-1138"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Find the area bounded by $y=x^{2}$, the $x$-axis and the line $x=4$.",
+  "options": [
+   "$\\dfrac{67}{3}$",
+   "$\\dfrac{64}{3}$",
+   "$\\dfrac{73}{3}$",
+   "$\\dfrac{32}{3}$"
+  ],
+  "answer": "B",
+  "solution": "$A=\\displaystyle\\int_0^{4}x^{2}dx=\\dfrac{64}{3}$ square units.",
+  "id": "MATH-IC-1139"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integration formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$\\displaystyle\\int\\sin x\\,dx$ equals",
+  "options": [
+   "$-\\sin x+C$",
+   "$\\sin x+C$",
+   "$-\\cos x+C$",
+   "$\\cos x+C$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $-\\cos x+C$.",
+  "id": "MATH-IC-1140"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{0}^{5}f(x)dx=3$, find $\\displaystyle\\int_{5}^{0}f(x)dx$.",
+  "options": [
+   "$-3$",
+   "$3$",
+   "$-4$",
+   "$-2$"
+  ],
+  "answer": "A",
+  "solution": "Reversing the limits changes the sign: $-3$.",
+  "id": "MATH-IC-1141"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{0}^{6}f(x)dx=6$ and $\\displaystyle\\int_{0}^{6}g(x)dx=3$, find $\\displaystyle\\int_{0}^{6}[f(x)-g(x)]dx$.",
+  "options": [
+   "$3$",
+   "$0$",
+   "$\\dfrac{1}{3}$",
+   "$5$"
+  ],
+  "answer": "A",
+  "solution": "Integrals are linear: $6-3=3$.",
+  "id": "MATH-IC-1142"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Find the area bounded by $y=x^{3}$, the $x$-axis and the line $x=1$.",
+  "options": [
+   "$\\dfrac{13}{4}$",
+   "$-\\dfrac{7}{4}$",
+   "$-\\dfrac{1}{4}$",
+   "$\\dfrac{1}{4}$"
+  ],
+  "answer": "D",
+  "solution": "$A=\\displaystyle\\int_0^{1}x^{3}dx=\\dfrac{1}{4}$ square units.",
+  "id": "MATH-IC-1143"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Find the area under the line $y=2x$ from $x=0$ to $x=6$.",
+  "options": [
+   "$36$",
+   "$\\dfrac{1}{36}$",
+   "$37$",
+   "$72$"
+  ],
+  "answer": "A",
+  "solution": "This is a triangle: $\\dfrac12\\cdot6\\cdot12=36$; integration gives $\\dfrac{2 x^2}{2}$ at $x=6$.",
+  "id": "MATH-IC-1144"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integration formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$\\displaystyle\\int e^x\\,dx$ equals",
+  "options": [
+   "$e^{x+1}+C$",
+   "$e^x+C$",
+   "$xe^{x-1}+C$",
+   "$\\dfrac{e^x}{x}+C$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $e^x+C$.",
+  "id": "MATH-IC-1145"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=-x^{3}+3x^{2}-3x+5$?",
+  "options": [
+   "$-\\dfrac{1}{4}x^{4}+x^{3}-\\dfrac{3}{2}x^{2}+5x$",
+   "$-\\dfrac{1}{4}x^{4}+x^{3}-\\dfrac{3}{2}x^{2}+10x$",
+   "$-\\dfrac{1}{4}x^{4}+x^{3}-\\dfrac{3}{2}x^{2}-5x$",
+   "$\\dfrac{1}{4}x^{4}+x^{3}-\\dfrac{3}{2}x^{2}+5x$"
+  ],
+  "answer": "A",
+  "solution": "Differentiating $-\\dfrac{1}{4}x^{4}+x^{3}-\\dfrac{3}{2}x^{2}+5x$ gives $-x^{3}+3x^{2}-3x+5$.",
+  "id": "MATH-IC-1146"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Find the area under the line $y=1x$ from $x=0$ to $x=4$.",
+  "options": [
+   "$11$",
+   "$6$",
+   "$8$",
+   "$9$"
+  ],
+  "answer": "C",
+  "solution": "This is a triangle: $\\dfrac12\\cdot4\\cdot4=8$; integration gives $\\dfrac{1 x^2}{2}$ at $x=4$.",
+  "id": "MATH-IC-1147"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Definite integrals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int_{1}^{3}(4x+5)\\,dx$.",
+  "options": [
+   "$40$",
+   "$26$",
+   "$-26$",
+   "$33$"
+  ],
+  "answer": "B",
+  "solution": "Antiderivative $2x^{2}+5x$; evaluate between the limits: $33-7=26$.",
+  "id": "MATH-IC-1148"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{1}^{7}f(x)dx=8$, find $\\displaystyle\\int_{7}^{1}f(x)dx$.",
+  "options": [
+   "$-10$",
+   "$-8$",
+   "$8$",
+   "$-6$"
+  ],
+  "answer": "B",
+  "solution": "Reversing the limits changes the sign: $-8$.",
+  "id": "MATH-IC-1149"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=x^{2}+x+5$?",
+  "options": [
+   "$\\dfrac{1}{3}x^{3}+x^{2}+5x$",
+   "$\\dfrac{1}{2}x^{3}+\\dfrac{1}{3}x^{2}+5x$",
+   "$\\dfrac{1}{2}x^{2}+5x+\\dfrac{1}{3}$",
+   "$\\dfrac{1}{3}x^{3}+\\dfrac{1}{2}x^{2}+5x$"
+  ],
+  "answer": "D",
+  "solution": "Differentiating $\\dfrac{1}{3}x^{3}+\\dfrac{1}{2}x^{2}+5x$ gives $x^{2}+x+5$.",
+  "id": "MATH-IC-1150"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{1}^{7}f(x)dx=7$, find $\\displaystyle\\int_{7}^{1}f(x)dx$.",
+  "options": [
+   "$-4$",
+   "$-7$",
+   "$7$",
+   "$-5$"
+  ],
+  "answer": "B",
+  "solution": "Reversing the limits changes the sign: $-7$.",
+  "id": "MATH-IC-1151"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integration formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$\\displaystyle\\int\\dfrac{1}{1+x^2}\\,dx$ equals",
+  "options": [
+   "$\\sin^{-1}x+C$",
+   "$\\ln(1+x^2)+C$",
+   "$\\dfrac{1}{2x}+C$",
+   "$\\tan^{-1}x+C$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $\\tan^{-1}x+C$.",
+  "id": "MATH-IC-1152"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Definite integrals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int_{0}^{3}(4x-1)\\,dx$.",
+  "options": [
+   "$12$",
+   "$16$",
+   "$-15$",
+   "$15$"
+  ],
+  "answer": "D",
+  "solution": "Antiderivative $2x^{2}-x$; evaluate between the limits: $15-0=15$.",
+  "id": "MATH-IC-1153"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Find the area under the line $y=4x$ from $x=0$ to $x=2$.",
+  "options": [
+   "$-8$",
+   "$5$",
+   "$11$",
+   "$8$"
+  ],
+  "answer": "D",
+  "solution": "This is a triangle: $\\dfrac12\\cdot2\\cdot8=8$; integration gives $\\dfrac{4 x^2}{2}$ at $x=2$.",
+  "id": "MATH-IC-1154"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Definite integrals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int_{2}^{3}(3x^{2}-x-4)\\,dx$.",
+  "options": [
+   "$\\dfrac{17}{2}$",
+   "$14$",
+   "$\\dfrac{27}{2}$",
+   "$\\dfrac{25}{2}$"
+  ],
+  "answer": "D",
+  "solution": "Antiderivative $x^{3}-\\dfrac{1}{2}x^{2}-4x$; evaluate between the limits: $\\dfrac{21}{2}--2=\\dfrac{25}{2}$.",
+  "id": "MATH-IC-1155"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integrals of standard functions",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\int \\dfrac{1}{2x+2}\\,dx$.",
+  "options": [
+   "$\\dfrac{1}{2}\\ln|x|+C$",
+   "$2\\ln|2x+2|+C$",
+   "$\\dfrac{1}{2}\\ln|2x+2|+C$",
+   "$\\ln|2x+2|+C$"
+  ],
+  "answer": "C",
+  "solution": "Use the standard integral with the chain-rule factor $\\dfrac1{2}$: $\\dfrac{1}{2}\\ln|2x+2|+C$.",
+  "id": "MATH-IC-1156"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integration by substitution",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int(5x+5)^{5}\\,dx$.",
+  "options": [
+   "$\\dfrac{(5x+5)^{5}}{25}+C$",
+   "$\\dfrac{(5x+5)^{6}}{6}+C$",
+   "$(5x+5)^{6}+C$",
+   "$\\dfrac{(5x+5)^{6}}{30}+C$"
+  ],
+  "answer": "D",
+  "solution": "Let $u=5x+5$, $du=5\\,dx$: $\\dfrac{1}{5}\\cdot\\dfrac{u^{6}}{6}=\\dfrac{(5x+5)^{6}}{30}+C$.",
+  "id": "MATH-IC-1157"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integration by substitution",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int(5x+1)^{2}\\,dx$.",
+  "options": [
+   "$(5x+1)^{3}+C$",
+   "$\\dfrac{(5x+1)^{3}}{15}+C$",
+   "$\\dfrac{(5x+1)^{3}}{3}+C$",
+   "$\\dfrac{(5x+1)^{2}}{10}+C$"
+  ],
+  "answer": "B",
+  "solution": "Let $u=5x+1$, $du=5\\,dx$: $\\dfrac{1}{5}\\cdot\\dfrac{u^{3}}{3}=\\dfrac{(5x+1)^{3}}{15}+C$.",
+  "id": "MATH-IC-1158"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Find the area under the line $y=2x$ from $x=0$ to $x=5$.",
+  "options": [
+   "$23$",
+   "$10$",
+   "$25$",
+   "$22$"
+  ],
+  "answer": "C",
+  "solution": "This is a triangle: $\\dfrac12\\cdot5\\cdot10=25$; integration gives $\\dfrac{2 x^2}{2}$ at $x=5$.",
+  "id": "MATH-IC-1159"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Indefinite integrals",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int(-2x^{4}+5x^{3}-2x^{2}+5x-5)\\,dx$.",
+  "options": [
+   "$-8x^{3}+15x^{2}-4x+5$",
+   "$-\\dfrac{2}{5}x^{5}+\\dfrac{5}{4}x^{4}-\\dfrac{2}{3}x^{3}+\\dfrac{5}{2}x^{2}-5x+C$",
+   "$-\\dfrac{2}{5}x^{5}+\\dfrac{5}{4}x^{4}+\\dfrac{2}{3}x^{3}+\\dfrac{5}{2}x^{2}-5x+C$",
+   "$-\\dfrac{2}{5}x^{5}+\\dfrac{5}{4}x^{4}-\\dfrac{2}{3}x^{3}+\\dfrac{3}{2}x^{2}-5x+C$"
+  ],
+  "answer": "B",
+  "solution": "Integrate term by term using $\\int x^n\\,dx=\\dfrac{x^{n+1}}{n+1}$: $-\\dfrac{2}{5}x^{5}+\\dfrac{5}{4}x^{4}-\\dfrac{2}{3}x^{3}+\\dfrac{5}{2}x^{2}-5x+C$.",
+  "id": "MATH-IC-1160"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integrals of standard functions",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\int \\sec^2 5x\\,dx$.",
+  "options": [
+   "$\\dfrac{1}{5}\\tan 5x+C$",
+   "$\\dfrac{1}{5}\\sec 5x+C$",
+   "$5\\tan 5x+C$",
+   "$-\\dfrac{1}{5}\\cot 5x+C$"
+  ],
+  "answer": "A",
+  "solution": "Use the standard integral with the chain-rule factor $\\dfrac1{5}$: $\\dfrac{1}{5}\\tan 5x+C$.",
+  "id": "MATH-IC-1161"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=x^{3}-5x-4$?",
+  "options": [
+   "$-\\dfrac{5}{2}x^{3}-4x^{2}$",
+   "$\\dfrac{1}{4}x^{4}-\\dfrac{5}{2}x^{2}-4x-1$",
+   "$\\dfrac{1}{4}x^{4}-\\dfrac{5}{2}x^{2}-4x$",
+   "$\\dfrac{1}{4}x^{4}-\\dfrac{5}{2}x^{2}-2x$"
+  ],
+  "answer": "C",
+  "solution": "Differentiating $\\dfrac{1}{4}x^{4}-\\dfrac{5}{2}x^{2}-4x$ gives $x^{3}-5x-4$.",
+  "id": "MATH-IC-1162"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Definite integrals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int_{1}^{2}(4x^{3}+x^{2}+5x+3)\\,dx$.",
+  "options": [
+   "$\\dfrac{173}{6}$",
+   "$36$",
+   "$-\\dfrac{167}{6}$",
+   "$\\dfrac{167}{6}$"
+  ],
+  "answer": "D",
+  "solution": "Antiderivative $x^{4}+\\dfrac{1}{3}x^{3}+\\dfrac{5}{2}x^{2}+3x$; evaluate between the limits: $\\dfrac{104}{3}-\\dfrac{41}{6}=\\dfrac{167}{6}$.",
+  "id": "MATH-IC-1163"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{6}^{7}f(x)dx=9$ and $\\displaystyle\\int_{7}^{8}f(x)dx=3$, find $\\displaystyle\\int_{6}^{8}f(x)dx$.",
+  "options": [
+   "$9$",
+   "$10$",
+   "$\\dfrac{1}{12}$",
+   "$12$"
+  ],
+  "answer": "D",
+  "solution": "By additivity of intervals: $9+3=12$.",
+  "id": "MATH-IC-1164"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=-x^{3}-4x^{2}+2x+4$?",
+  "options": [
+   "$-\\dfrac{1}{4}x^{4}-\\dfrac{4}{3}x^{3}+4x^{2}+x$",
+   "$-\\dfrac{4}{3}x^{4}+x^{3}+4x^{2}$",
+   "$-\\dfrac{1}{4}x^{4}-\\dfrac{4}{3}x^{3}+x^{2}+4x$",
+   "$-\\dfrac{4}{3}x^{3}+x^{2}+4x$"
+  ],
+  "answer": "C",
+  "solution": "Differentiating $-\\dfrac{1}{4}x^{4}-\\dfrac{4}{3}x^{3}+x^{2}+4x$ gives $-x^{3}-4x^{2}+2x+4$.",
+  "id": "MATH-IC-1165"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=3x^{2}-x-5$?",
+  "options": [
+   "$-\\dfrac{1}{2}x^{3}-5x^{2}$",
+   "$x^{3}-\\dfrac{1}{2}x^{2}-5x$",
+   "$-x^{3}-\\dfrac{1}{2}x^{2}-5x$",
+   "$-\\dfrac{1}{2}x^{3}+x^{2}-5x$"
+  ],
+  "answer": "B",
+  "solution": "Differentiating $x^{3}-\\dfrac{1}{2}x^{2}-5x$ gives $3x^{2}-x-5$.",
+  "id": "MATH-IC-1166"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Definite integrals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int_0^{\\pi/6}\\sin 6x\\,dx$.",
+  "options": [
+   "$-\\dfrac{1}{3}$",
+   "$\\dfrac{1}{6}$",
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{12}$"
+  ],
+  "answer": "C",
+  "solution": "$\\left[-\\dfrac{\\cos 6x}{6}\\right]_0^{\\pi/6}=\\dfrac{1+1}{6}=\\dfrac{1}{3}$.",
+  "id": "MATH-IC-1167"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Definite integrals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int_1^{6}\\dfrac{dx}{x}$.",
+  "options": [
+   "$6$",
+   "$\\ln 7$",
+   "$\\dfrac{1}{6}$",
+   "$\\ln 6$"
+  ],
+  "answer": "D",
+  "solution": "$[\\ln x]_1^{6}=\\ln 6-\\ln1=\\ln 6$.",
+  "id": "MATH-IC-1168"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Area under a curve",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Find the area bounded by $y=x^{2}$, the $x$-axis and the line $x=2$.",
+  "options": [
+   "$\\dfrac{8}{3}$",
+   "$\\dfrac{2}{3}$",
+   "$\\dfrac{14}{3}$",
+   "$4$"
+  ],
+  "answer": "A",
+  "solution": "$A=\\displaystyle\\int_0^{2}x^{2}dx=\\dfrac{8}{3}$ square units.",
+  "id": "MATH-IC-1169"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integrals of standard functions",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\int \\sin 4x\\,dx$.",
+  "options": [
+   "$-\\dfrac{1}{4}\\cos 4x+C$",
+   "$-4\\cos 4x+C$",
+   "$\\dfrac{1}{4}\\cos 4x+C$",
+   "$4\\cos 4x+C$"
+  ],
+  "answer": "A",
+  "solution": "Use the standard integral with the chain-rule factor $\\dfrac1{4}$: $-\\dfrac{1}{4}\\cos 4x+C$.",
+  "id": "MATH-IC-1170"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Definite integrals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int_{1}^{3}(3x+3)\\,dx$.",
+  "options": [
+   "$-18$",
+   "$27$",
+   "$18$",
+   "$19$"
+  ],
+  "answer": "C",
+  "solution": "Antiderivative $\\dfrac{3}{2}x^{2}+3x$; evaluate between the limits: $\\dfrac{45}{2}-\\dfrac{9}{2}=18$.",
+  "id": "MATH-IC-1171"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integral calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The Fundamental Theorem of Calculus connects",
+  "options": [
+   "sequences and series",
+   "differentiation and integration",
+   "vectors and matrices",
+   "limits and continuity"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is differentiation and integration.",
+  "id": "MATH-IC-1172"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integral calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Distance travelled by a particle with velocity $v(t)$ from $t_1$ to $t_2$ (with $v\\ge0$) is",
+  "options": [
+   "$v(t_2)-v(t_1)$",
+   "$\\displaystyle\\int_{t_1}^{t_2}v(t)\\,dt$",
+   "$v(t_1)t_2$",
+   "$\\dfrac{dv}{dt}$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $\\displaystyle\\int_{t_1}^{t_2}v(t)\\,dt$.",
+  "id": "MATH-IC-1173"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Indefinite integrals",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int(20x^{4}-4x^{3}+3x^{2}+6x)\\,dx$.",
+  "options": [
+   "$4x^{5}-x^{4}+x^{3}+3x^{2}+C$",
+   "$4x^{5}-x^{4}+3x^{2}+C$",
+   "$-4x^{5}-x^{4}+x^{3}+3x^{2}+C$",
+   "$80x^{3}-12x^{2}+6x+6$"
+  ],
+  "answer": "A",
+  "solution": "Integrate term by term using $\\int x^n\\,dx=\\dfrac{x^{n+1}}{n+1}$: $4x^{5}-x^{4}+x^{3}+3x^{2}+C$.",
+  "id": "MATH-IC-1174"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integrals of standard functions",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\int \\dfrac{1}{4x+6}\\,dx$.",
+  "options": [
+   "$-\\dfrac{1}{4(4x+6)^2}+C$",
+   "$\\dfrac{1}{4}\\ln|4x+6|+C$",
+   "$\\ln|4x+6|+C$",
+   "$\\dfrac{1}{4}\\ln|x|+C$"
+  ],
+  "answer": "B",
+  "solution": "Use the standard integral with the chain-rule factor $\\dfrac1{4}$: $\\dfrac{1}{4}\\ln|4x+6|+C$.",
+  "id": "MATH-IC-1175"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=3x^{2}-x+2$?",
+  "options": [
+   "$-\\dfrac{1}{2}x^{2}+2x$",
+   "$x^{3}-\\dfrac{1}{2}x^{2}+2x-2$",
+   "$x^{3}+\\dfrac{1}{2}x^{2}+2x$",
+   "$x^{3}-\\dfrac{1}{2}x^{2}+2x$"
+  ],
+  "answer": "D",
+  "solution": "Differentiating $x^{3}-\\dfrac{1}{2}x^{2}+2x$ gives $3x^{2}-x+2$.",
+  "id": "MATH-IC-1176"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integrals of standard functions",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\int e^{7x}\\,dx$.",
+  "options": [
+   "$e^{7x}+C$",
+   "$\\dfrac{e^{7x}}{8}+C$",
+   "$\\dfrac{1}{7}e^{7x}+C$",
+   "$\\dfrac{1}{7}e^{x}+C$"
+  ],
+  "answer": "C",
+  "solution": "Use the standard integral with the chain-rule factor $\\dfrac1{7}$: $\\dfrac{1}{7}e^{7x}+C$.",
+  "id": "MATH-IC-1177"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Properties of definite integrals",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "If $\\displaystyle\\int_{1}^{8}f(x)dx=7$ and $\\displaystyle\\int_{1}^{8}g(x)dx=7$, find $\\displaystyle\\int_{1}^{8}[f(x)-g(x)]dx$.",
+  "options": [
+   "$0$",
+   "$2$",
+   "$3$",
+   "$14$"
+  ],
+  "answer": "A",
+  "solution": "Integrals are linear: $7-7=0$.",
+  "id": "MATH-IC-1178"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Antiderivatives",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an antiderivative of $f(x)=x^{2}-3x+4$?",
+  "options": [
+   "$\\dfrac{1}{3}x^{3}-\\dfrac{3}{2}x^{2}+4x$",
+   "$\\dfrac{1}{3}x^{3}+4x$",
+   "$\\dfrac{1}{3}x^{3}-\\dfrac{3}{4}x^{2}+4x$",
+   "$\\dfrac{1}{3}x^{3}-\\dfrac{3}{2}x^{2}+4x+2$"
+  ],
+  "answer": "A",
+  "solution": "Differentiating $\\dfrac{1}{3}x^{3}-\\dfrac{3}{2}x^{2}+4x$ gives $x^{2}-3x+4$.",
+  "id": "MATH-IC-1179"
+ },
+ {
+  "topic": "Integral Calculus",
+  "subtopic": "Integration by substitution",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\displaystyle\\int(5x+1)^{4}\\,dx$.",
+  "options": [
+   "$(5x+1)^{5}+C$",
+   "$\\dfrac{(5x+1)^{5}}{5}+C$",
+   "$\\dfrac{(5x+1)^{4}}{20}+C$",
+   "$\\dfrac{(5x+1)^{5}}{25}+C$"
+  ],
+  "answer": "D",
+  "solution": "Let $u=5x+1$, $du=5\\,dx$: $\\dfrac{1}{5}\\cdot\\dfrac{u^{5}}{5}=\\dfrac{(5x+1)^{5}}{25}+C$.",
+  "id": "MATH-IC-1180"
+ }
+]

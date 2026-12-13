@@ -1,0 +1,1922 @@
+[
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "At the highest point of a vertical throw, the kinetic energy of the ball is",
+  "options": [
+   "maximum",
+   "equal to its potential energy",
+   "zero",
+   "negative"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is zero.",
+  "id": "PHY-WE-1001"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "electricity cost",
+  "difficulty": "easy",
+  "style": "Applied / scenario",
+  "question": "An appliance rated 60 W is used for 5 hours. If electrical energy costs Rs 50 per kWh, what is the cost of operating it?",
+  "options": [
+   "15000 Rs",
+   "3 Rs",
+   "1.5 Rs",
+   "15 Rs"
+  ],
+  "answer": "D",
+  "solution": "Energy = 0.3 kWh; cost = 0.3 × 50 = Rs 15.",
+  "id": "PHY-WE-1002"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of elastic potential energy?",
+  "options": [
+   "J",
+   "no unit",
+   "N",
+   "W"
+  ],
+  "answer": "A",
+  "solution": "Elastic potential energy has SI unit J.",
+  "id": "PHY-WE-1003"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "potential energy",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "What is the gravitational potential energy gained by a 10 kg object raised through a height of 50 m? (Use g = 9.8 m/s².)",
+  "options": [
+   "51 J",
+   "4900 J",
+   "2450 J",
+   "9800 J"
+  ],
+  "answer": "B",
+  "solution": "PE = mgh = 10×9.8×50 = 4900 J.",
+  "id": "PHY-WE-1004"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "An ideal spring obeys Hooke's law. If the extension is quadrupled with all other quantities held constant, what happens to the elastic potential energy?",
+  "options": [
+   "It remains unchanged",
+   "It becomes four times as large",
+   "It becomes sixteen times as large",
+   "It becomes one-sixteenth of its value"
+  ],
+  "answer": "C",
+  "solution": "elastic potential energy ∝ (extension)^(2), so changing the extension by a factor 4 changes the elastic potential energy by 4^(2) = 16.",
+  "id": "PHY-WE-1005"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy formula",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "Which expression gives the speed of a body after falling a height h from rest?",
+  "options": [
+   "2gh",
+   "√(2gh)",
+   "gh",
+   "√(gh)"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is √(2gh).",
+  "id": "PHY-WE-1006"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Gravitational potential energy depends on",
+  "options": [
+   "the path taken",
+   "the chosen reference level",
+   "the time taken",
+   "the speed"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is the chosen reference level.",
+  "id": "PHY-WE-1007"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A body of mass m moves with speed v. If the mass is reduced to one-quarter with all other quantities held constant, what happens to the kinetic energy?",
+  "options": [
+   "It remains unchanged",
+   "It is halved",
+   "It becomes one-eighth of its value",
+   "It becomes one-quarter of its value"
+  ],
+  "answer": "D",
+  "solution": "kinetic energy ∝ (mass)^(1), so changing the mass by a factor 1/4 changes the kinetic energy by 1/4^(1) = 1/4.",
+  "id": "PHY-WE-1008"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy formula",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "Which expression gives the kinetic energy of a body of mass m moving at speed v?",
+  "options": [
+   "½mv²",
+   "mv²",
+   "mv",
+   "½mv"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is ½mv².",
+  "id": "PHY-WE-1009"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The efficiency of any real machine is",
+  "options": [
+   "always 50%",
+   "greater than 100%",
+   "exactly 100%",
+   "less than 100%"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is less than 100%.",
+  "id": "PHY-WE-1010"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy conservation",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A small block slides from rest down a smooth curved track from a height of 20 m. What is its speed at the bottom? (Use g = 9.8 m/s².)",
+  "options": [
+   "14 m/s",
+   "9.9 m/s",
+   "19.8 m/s",
+   "392 m/s"
+  ],
+  "answer": "C",
+  "solution": "mgh = ½mv² ⇒ v = √(2gh) = 19.8 m/s.",
+  "id": "PHY-WE-1011"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "power of pump",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A pump lifts 500 kg of water through a height of 5 m in 100 s. What is the minimum power required? (Use g = 9.8 m/s².)",
+  "options": [
+   "245 W",
+   "24500 W",
+   "122 W",
+   "490 W"
+  ],
+  "answer": "A",
+  "solution": "P = mgh/t = 245 W.",
+  "id": "PHY-WE-1012"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A body of mass m moves with speed v. If the mass is halved with all other quantities held constant, what happens to the kinetic energy?",
+  "options": [
+   "It doubles",
+   "It is halved",
+   "It remains unchanged",
+   "It becomes one-quarter of its value"
+  ],
+  "answer": "B",
+  "solution": "kinetic energy ∝ (mass)^(1), so changing the mass by a factor 1/2 changes the kinetic energy by 1/2^(1) = 1/2.",
+  "id": "PHY-WE-1013"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "spring energy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 1 kg block on a smooth horizontal surface is pushed against a spring (k = 50 N/m) compressing it by 0.2 m and then released. What is the block's speed as it leaves the spring?",
+  "options": [
+   "1.41 m/s",
+   "10 m/s",
+   "0.0283 m/s",
+   "2.83 m/s"
+  ],
+  "answer": "A",
+  "solution": "½kx² = ½mv² ⇒ v = x√(k/m) = 1.41 m/s.",
+  "id": "PHY-WE-1014"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "power",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A crane lifts a 500 kg load through 5 m in 10 s at a uniform speed. What is the power delivered to the load? (Use g = 9.8 m/s².)",
+  "options": [
+   "2450 W",
+   "4900 W",
+   "9800 W",
+   "24500 W"
+  ],
+  "answer": "A",
+  "solution": "P = mgh/t = 2450 W.",
+  "id": "PHY-WE-1015"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "One watt is equal to",
+  "options": [
+   "1 J/s",
+   "1 N/m",
+   "1 J·s",
+   "1 kg·m/s"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is 1 J/s.",
+  "id": "PHY-WE-1016"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "electricity cost",
+  "difficulty": "easy",
+  "style": "Applied / scenario",
+  "question": "An appliance rated 1500 W is used for 10 hours. If electrical energy costs Rs 40 per kWh, what is the cost of operating it?",
+  "options": [
+   "600 Rs",
+   "60 Rs",
+   "600000 Rs",
+   "15 Rs"
+  ],
+  "answer": "A",
+  "solution": "Energy = 15 kWh; cost = 15 × 40 = Rs 600.",
+  "id": "PHY-WE-1017"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "pendulum",
+  "difficulty": "hard",
+  "style": "Applied / scenario",
+  "question": "A simple pendulum of length 1 m is released from rest when its string makes 60° with the vertical. What is the speed of the bob at the lowest point? (Use g = 9.8 m/s².)",
+  "options": [
+   "4.43 m/s",
+   "9.8 m/s",
+   "3.13 m/s",
+   "2.21 m/s"
+  ],
+  "answer": "C",
+  "solution": "Height fallen h = L(1 − cos60°) = L/2; v = √(2gh) = √(gL) = 3.13 m/s.",
+  "id": "PHY-WE-1018"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In the absence of friction and air resistance, the total mechanical energy of a falling body",
+  "options": [
+   "remains constant",
+   "becomes zero",
+   "increases",
+   "decreases"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is remains constant.",
+  "id": "PHY-WE-1019"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "electricity cost",
+  "difficulty": "easy",
+  "style": "Applied / scenario",
+  "question": "An appliance rated 1500 W is used for 20 hours. If electrical energy costs Rs 40 per kWh, what is the cost of operating it?",
+  "options": [
+   "60 Rs",
+   "30 Rs",
+   "12000 Rs",
+   "1200 Rs"
+  ],
+  "answer": "D",
+  "solution": "Energy = 30 kWh; cost = 30 × 40 = Rs 1200.",
+  "id": "PHY-WE-1020"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A body is dropped from rest. If the height is reduced to one-quarter with all other quantities held constant, what happens to the speed on reaching the ground?",
+  "options": [
+   "It is halved",
+   "It doubles",
+   "It becomes one-eighth of its value",
+   "It becomes one-quarter of its value"
+  ],
+  "answer": "A",
+  "solution": "speed on reaching the ground ∝ (height)^(1/2), so changing the height by a factor 1/4 changes the speed on reaching the ground by 1/4^(1/2) = 1/2.",
+  "id": "PHY-WE-1021"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy formula",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "Which expression gives the work done by a constant force F acting at an angle θ to displacement d?",
+  "options": [
+   "F cosθ / d",
+   "Fd sinθ",
+   "Fd cosθ",
+   "Fd tanθ"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is Fd cosθ.",
+  "id": "PHY-WE-1022"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy conservation",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A small block slides from rest down a smooth curved track from a height of 45 m. What is its speed at the bottom? (Use g = 9.8 m/s².)",
+  "options": [
+   "882 m/s",
+   "21 m/s",
+   "29.7 m/s",
+   "441 m/s"
+  ],
+  "answer": "C",
+  "solution": "mgh = ½mv² ⇒ v = √(2gh) = 29.7 m/s.",
+  "id": "PHY-WE-1023"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A force of 10 N acts at 30° to the direction of motion of a body while the body moves 20 m. How much work is done by the force?",
+  "options": [
+   "0.5 J",
+   "100 J",
+   "173 J",
+   "346 J"
+  ],
+  "answer": "C",
+  "solution": "W = Fd cosθ = 173 J.",
+  "id": "PHY-WE-1024"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in J?",
+  "options": [
+   "force",
+   "momentum",
+   "efficiency",
+   "elastic potential energy"
+  ],
+  "answer": "D",
+  "solution": "The SI unit of elastic potential energy is J.",
+  "id": "PHY-WE-1025"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "efficiency",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A motor with an efficiency of 90% consumes 800 W of electrical power. What is its useful output power?",
+  "options": [
+   "720 W",
+   "80 W",
+   "8.89 W",
+   "1520 W"
+  ],
+  "answer": "A",
+  "solution": "Output = efficiency × input = 720 W.",
+  "id": "PHY-WE-1026"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A conservative force",
+  "options": [
+   "does work independent of the path",
+   "depends on the path",
+   "always dissipates energy",
+   "acts only on charged bodies"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is does work independent of the path.",
+  "id": "PHY-WE-1027"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy conservation",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A ball is thrown vertically upward at 20 m/s. Using energy conservation, find the maximum height it reaches. (Use g = 9.8 m/s².)",
+  "options": [
+   "10.2 m",
+   "40.8 m",
+   "1960 m",
+   "20.4 m"
+  ],
+  "answer": "D",
+  "solution": "½mv² = mgH ⇒ H = v²/2g = 20.4 m.",
+  "id": "PHY-WE-1028"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "efficiency",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A machine takes in 100 W of power and delivers 90 W of useful power. What is its efficiency?",
+  "options": [
+   "10%",
+   "111%",
+   "45%",
+   "90%"
+  ],
+  "answer": "D",
+  "solution": "Efficiency = output/input × 100 = 90%.",
+  "id": "PHY-WE-1029"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "power of pump",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A pump lifts 100 kg of water through a height of 5 m in 20 s. What is the minimum power required? (Use g = 9.8 m/s².)",
+  "options": [
+   "3920 W",
+   "245 W",
+   "25 W",
+   "4900 W"
+  ],
+  "answer": "B",
+  "solution": "P = mgh/t = 245 W.",
+  "id": "PHY-WE-1030"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of these is a form of stored energy?",
+  "options": [
+   "Elastic potential energy",
+   "Sound",
+   "Work",
+   "Heat flow"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is Elastic potential energy.",
+  "id": "PHY-WE-1031"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "spring energy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A spring of force constant 200 N/m is compressed by 0.05 m. How much elastic potential energy is stored in it?",
+  "options": [
+   "0.125 J",
+   "0.5 J",
+   "5 J",
+   "0.25 J"
+  ],
+  "answer": "D",
+  "solution": "U = ½kx² = ½×200×0.05² = 0.25 J.",
+  "id": "PHY-WE-1032"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work-energy theorem",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 5 kg body moving at 30 m/s is brought to rest over a distance of 2 m by a constant force. What is the magnitude of this force?",
+  "options": [
+   "75 N",
+   "562 N",
+   "1120 N",
+   "2250 N"
+  ],
+  "answer": "C",
+  "solution": "Work-energy theorem: F×d = ½mv² ⇒ F = 1120 N.",
+  "id": "PHY-WE-1033"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a renewable source of energy?",
+  "options": [
+   "Petroleum",
+   "Wind",
+   "Coal",
+   "Natural gas"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is Wind.",
+  "id": "PHY-WE-1034"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The energy stored in a stretched spring is",
+  "options": [
+   "½kx²",
+   "kx",
+   "½kx",
+   "kx²"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is ½kx².",
+  "id": "PHY-WE-1035"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A force of 20 N acts on a body that moves 10 m at right angles to the force. How much work does the force do?",
+  "options": [
+   "0 J",
+   "100 J",
+   "20 J",
+   "200 J"
+  ],
+  "answer": "A",
+  "solution": "W = Fd cos90° = 0.",
+  "id": "PHY-WE-1036"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy conservation",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A ball is thrown vertically upward at 8 m/s. Using energy conservation, find the maximum height it reaches. (Use g = 9.8 m/s².)",
+  "options": [
+   "3.27 m",
+   "314 m",
+   "0.816 m",
+   "1.63 m"
+  ],
+  "answer": "A",
+  "solution": "½mv² = mgH ⇒ H = v²/2g = 3.27 m.",
+  "id": "PHY-WE-1037"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A body is dropped from rest. If the height is reduced to one-ninth with all other quantities held constant, what happens to the speed on reaching the ground?",
+  "options": [
+   "It becomes one-third of its value",
+   "It becomes one-ninth of its value",
+   "It triples",
+   "It remains unchanged"
+  ],
+  "answer": "A",
+  "solution": "speed on reaching the ground ∝ (height)^(1/2), so changing the height by a factor 1/9 changes the speed on reaching the ground by 1/9^(1/2) = 1/3.",
+  "id": "PHY-WE-1038"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "potential energy",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "What is the gravitational potential energy gained by a 20 kg object raised through a height of 20 m? (Use g = 9.8 m/s².)",
+  "options": [
+   "196 J",
+   "7840 J",
+   "3920 J",
+   "1960 J"
+  ],
+  "answer": "C",
+  "solution": "PE = mgh = 20×9.8×20 = 3920 J.",
+  "id": "PHY-WE-1039"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the kinetic energy?",
+  "options": [
+   "KE = ½mv²",
+   "KE = ½mv",
+   "KE = mv²",
+   "KE = ½m²v"
+  ],
+  "answer": "A",
+  "solution": "Kinetic energy = KE = ½mv².",
+  "id": "PHY-WE-1040"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy formula",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "Which expression gives the gravitational potential energy near the Earth's surface?",
+  "options": [
+   "mh/g",
+   "mg/h",
+   "mgh",
+   "½mgh"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is mgh.",
+  "id": "PHY-WE-1041"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A body is lifted in a gravitational field. If the mass is tripled with all other quantities held constant, what happens to the gravitational potential energy?",
+  "options": [
+   "It triples",
+   "It remains unchanged",
+   "It becomes one-third of its value",
+   "It becomes nine times as large"
+  ],
+  "answer": "A",
+  "solution": "gravitational potential energy ∝ (mass)^(1), so changing the mass by a factor 3 changes the gravitational potential energy by 3^(1) = 3.",
+  "id": "PHY-WE-1042"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Power rating of an electrical appliance indicates",
+  "options": [
+   "its resistance only",
+   "the total energy it can store",
+   "the rate at which it converts electrical energy",
+   "its voltage only"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is the rate at which it converts electrical energy.",
+  "id": "PHY-WE-1043"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of gravitational potential energy?",
+  "options": [
+   "kg·m/s",
+   "N",
+   "J",
+   "W"
+  ],
+  "answer": "C",
+  "solution": "Gravitational potential energy has SI unit J.",
+  "id": "PHY-WE-1044"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "pendulum",
+  "difficulty": "hard",
+  "style": "Applied / scenario",
+  "question": "A simple pendulum of length 2.5 m is released from rest when its string makes 60° with the vertical. What is the speed of the bob at the lowest point? (Use g = 9.8 m/s².)",
+  "options": [
+   "3.5 m/s",
+   "24.5 m/s",
+   "4.95 m/s",
+   "1.98 m/s"
+  ],
+  "answer": "C",
+  "solution": "Height fallen h = L(1 − cos60°) = L/2; v = √(2gh) = √(gL) = 4.95 m/s.",
+  "id": "PHY-WE-1045"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A body of mass m moves with speed v. If the mass is doubled with all other quantities held constant, what happens to the kinetic energy?",
+  "options": [
+   "It remains unchanged",
+   "It becomes four times as large",
+   "It is halved",
+   "It doubles"
+  ],
+  "answer": "D",
+  "solution": "kinetic energy ∝ (mass)^(1), so changing the mass by a factor 2 changes the kinetic energy by 2^(1) = 2.",
+  "id": "PHY-WE-1046"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "kinetic energy",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A car of mass 1200 kg is moving at a constant velocity of 108 km/h. What is its kinetic energy?",
+  "options": [
+   "7.0×10⁶ J",
+   "5.4×10⁵ J",
+   "1.08×10⁶ J",
+   "1.8×10⁴ J"
+  ],
+  "answer": "B",
+  "solution": "v = 108 km/h = 30 m/s; KE = ½mv² = 540000 J.",
+  "id": "PHY-WE-1047"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A force of 100 N acts on a body that moves 10 m at right angles to the force. How much work does the force do?",
+  "options": [
+   "0 J",
+   "1000 J",
+   "100 J",
+   "500 J"
+  ],
+  "answer": "A",
+  "solution": "W = Fd cos90° = 0.",
+  "id": "PHY-WE-1048"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work from F-x graph",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A force increases uniformly from 0 to 40 N over the first 2 m of displacement and then stays at 40 N for the next 2 m. What is the total work done?",
+  "options": [
+   "40 J",
+   "80 J",
+   "160 J",
+   "120 J"
+  ],
+  "answer": "D",
+  "solution": "Area = ½×2×40 + 40×2 = 120 J.",
+  "id": "PHY-WE-1049"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "One joule is equal to",
+  "options": [
+   "1 kg·m/s",
+   "1 W/s",
+   "1 N/m",
+   "1 N·m"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is 1 N·m.",
+  "id": "PHY-WE-1050"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "What are the dimensions of work?",
+  "options": [
+   "ML²T⁻²",
+   "ML²T⁻³",
+   "MLT⁻¹",
+   "dimensionless"
+  ],
+  "answer": "A",
+  "solution": "Dimensions of work: ML²T⁻².",
+  "id": "PHY-WE-1051"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Hooke's law states that the restoring force of a spring is",
+  "options": [
+   "independent of the extension",
+   "proportional to its extension",
+   "proportional to the square of the extension",
+   "inversely proportional to the extension"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is proportional to its extension.",
+  "id": "PHY-WE-1052"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A force of 50 N acts at 60° to the direction of motion of a body while the body moves 20 m. How much work is done by the force?",
+  "options": [
+   "1000 J",
+   "500 J",
+   "866 J",
+   "2.5 J"
+  ],
+  "answer": "B",
+  "solution": "W = Fd cosθ = 500 J.",
+  "id": "PHY-WE-1053"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "What are the dimensions of elastic potential energy?",
+  "options": [
+   "MLT⁻¹",
+   "MLT⁻²",
+   "ML²T⁻²",
+   "dimensionless"
+  ],
+  "answer": "C",
+  "solution": "Dimensions of elastic potential energy: ML²T⁻².",
+  "id": "PHY-WE-1054"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A body is lifted in a gravitational field. If the mass is halved with all other quantities held constant, what happens to the gravitational potential energy?",
+  "options": [
+   "It doubles",
+   "It becomes one-quarter of its value",
+   "It remains unchanged",
+   "It is halved"
+  ],
+  "answer": "D",
+  "solution": "gravitational potential energy ∝ (mass)^(1), so changing the mass by a factor 1/2 changes the gravitational potential energy by 1/2^(1) = 1/2.",
+  "id": "PHY-WE-1055"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "power",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A crane lifts a 50 kg load through 5 m in 10 s at a uniform speed. What is the power delivered to the load? (Use g = 9.8 m/s².)",
+  "options": [
+   "980 W",
+   "123 W",
+   "245 W",
+   "2450 W"
+  ],
+  "answer": "C",
+  "solution": "P = mgh/t = 245 W.",
+  "id": "PHY-WE-1056"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In a hydroelectric power station the energy conversion is",
+  "options": [
+   "nuclear → mechanical",
+   "chemical → electrical",
+   "solar → electrical",
+   "gravitational PE → KE → electrical energy"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is gravitational PE → KE → electrical energy.",
+  "id": "PHY-WE-1057"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A machine delivers constant power. If the time is quadrupled with all other quantities held constant, what happens to the work done?",
+  "options": [
+   "It becomes eight times as large",
+   "It remains unchanged",
+   "It becomes four times as large",
+   "It becomes one-quarter of its value"
+  ],
+  "answer": "C",
+  "solution": "work done ∝ (time)^(1), so changing the time by a factor 4 changes the work done by 4^(1) = 4.",
+  "id": "PHY-WE-1058"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "potential energy",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "What is the gravitational potential energy gained by a 10 kg object raised through a height of 3 m? (Use g = 9.8 m/s².)",
+  "options": [
+   "30 J",
+   "3.06 J",
+   "588 J",
+   "294 J"
+  ],
+  "answer": "D",
+  "solution": "PE = mgh = 10×9.8×3 = 294 J.",
+  "id": "PHY-WE-1059"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is NOT a conservative force?",
+  "options": [
+   "Gravity",
+   "Electrostatic force",
+   "Spring force",
+   "Friction"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is Friction.",
+  "id": "PHY-WE-1060"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy formula",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The work–energy theorem is expressed as",
+  "options": [
+   "W_net = mv − mu",
+   "W_net = Fv",
+   "W_net = mgh",
+   "W_net = ½mv² − ½mu²"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is W_net = ½mv² − ½mu².",
+  "id": "PHY-WE-1061"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the gravitational potential energy?",
+  "options": [
+   "PE = mh/g",
+   "PE = ½mgh",
+   "PE = mg/h",
+   "PE = mgh"
+  ],
+  "answer": "D",
+  "solution": "Gravitational potential energy = PE = mgh.",
+  "id": "PHY-WE-1062"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "One kilowatt-hour is equal to",
+  "options": [
+   "3600 J",
+   "3.6 × 10³ J",
+   "1000 J",
+   "3.6 × 10⁶ J"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is 3.6 × 10⁶ J.",
+  "id": "PHY-WE-1063"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "electricity cost",
+  "difficulty": "easy",
+  "style": "Applied / scenario",
+  "question": "An appliance rated 1500 W is used for 10 hours. If electrical energy costs Rs 25 per kWh, what is the cost of operating it?",
+  "options": [
+   "375000 Rs",
+   "15 Rs",
+   "37.5 Rs",
+   "375 Rs"
+  ],
+  "answer": "D",
+  "solution": "Energy = 15 kWh; cost = 15 × 25 = Rs 375.",
+  "id": "PHY-WE-1064"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work from F-x graph",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A force increases uniformly from 0 to 50 N over the first 6 m of displacement and then stays at 50 N for the next 3 m. What is the total work done?",
+  "options": [
+   "150 J",
+   "450 J",
+   "225 J",
+   "300 J"
+  ],
+  "answer": "D",
+  "solution": "Area = ½×6×50 + 50×3 = 300 J.",
+  "id": "PHY-WE-1065"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "electricity cost",
+  "difficulty": "easy",
+  "style": "Applied / scenario",
+  "question": "An appliance rated 60 W is used for 20 hours. If electrical energy costs Rs 10 per kWh, what is the cost of operating it?",
+  "options": [
+   "12000 Rs",
+   "120 Rs",
+   "12 Rs",
+   "0.6 Rs"
+  ],
+  "answer": "C",
+  "solution": "Energy = 1.2 kWh; cost = 1.2 × 10 = Rs 12.",
+  "id": "PHY-WE-1066"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A body of mass m moves with speed v. If the speed is halved with all other quantities held constant, what happens to the kinetic energy?",
+  "options": [
+   "It is halved",
+   "It becomes one-quarter of its value",
+   "It remains unchanged",
+   "It becomes four times as large"
+  ],
+  "answer": "B",
+  "solution": "kinetic energy ∝ (speed)^(2), so changing the speed by a factor 1/2 changes the kinetic energy by 1/2^(2) = 1/4.",
+  "id": "PHY-WE-1067"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "kinetic energy",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A car of mass 5 kg is moving at a constant velocity of 90 km/h. What is its kinetic energy?",
+  "options": [
+   "62.5 J",
+   "3120 J",
+   "781 J",
+   "1560 J"
+  ],
+  "answer": "D",
+  "solution": "v = 90 km/h = 25 m/s; KE = ½mv² = 1560 J.",
+  "id": "PHY-WE-1068"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The total work done by a conservative force over a closed path is",
+  "options": [
+   "equal to its maximum value",
+   "zero",
+   "negative",
+   "positive"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is zero.",
+  "id": "PHY-WE-1069"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "power",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A machine does 1200 J of work in 5 s. What is its power output?",
+  "options": [
+   "6000 W",
+   "240 W",
+   "0.00417 W",
+   "480 W"
+  ],
+  "answer": "B",
+  "solution": "P = W/t = 240 W.",
+  "id": "PHY-WE-1070"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "hp conversion",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "How many watts are equivalent to 1 horsepower? (1 hp = 746 W)",
+  "options": [
+   "0.00134 W",
+   "764 W",
+   "746 W",
+   "1000 W"
+  ],
+  "answer": "C",
+  "solution": "1 × 746 = 746 W.",
+  "id": "PHY-WE-1071"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "spring energy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 4 kg block on a smooth horizontal surface is pushed against a spring (k = 500 N/m) compressing it by 0.2 m and then released. What is the block's speed as it leaves the spring?",
+  "options": [
+   "2.24 m/s",
+   "4.47 m/s",
+   "1.12 m/s",
+   "400 m/s"
+  ],
+  "answer": "A",
+  "solution": "½kx² = ½mv² ⇒ v = x√(k/m) = 2.24 m/s.",
+  "id": "PHY-WE-1072"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Kinetic energy of a body can never be",
+  "options": [
+   "large",
+   "negative",
+   "zero",
+   "constant"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is negative.",
+  "id": "PHY-WE-1073"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In an inelastic collision, the lost kinetic energy is converted mainly to",
+  "options": [
+   "heat and deformation",
+   "potential energy",
+   "momentum",
+   "mass"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is heat and deformation.",
+  "id": "PHY-WE-1074"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "When a body falls freely, its potential energy is converted into",
+  "options": [
+   "heat only",
+   "chemical energy",
+   "sound only",
+   "kinetic energy"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is kinetic energy.",
+  "id": "PHY-WE-1075"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A body is lifted in a gravitational field. If the mass is increased five-fold with all other quantities held constant, what happens to the gravitational potential energy?",
+  "options": [
+   "It becomes ten times as large",
+   "It becomes one-fifth of its value",
+   "It remains unchanged",
+   "It becomes five times as large"
+  ],
+  "answer": "D",
+  "solution": "gravitational potential energy ∝ (mass)^(1), so changing the mass by a factor 5 changes the gravitational potential energy by 5^(1) = 5.",
+  "id": "PHY-WE-1076"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The kilowatt-hour is a unit of",
+  "options": [
+   "power",
+   "momentum",
+   "energy",
+   "force"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is energy.",
+  "id": "PHY-WE-1077"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "spring energy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A spring of force constant 50 N/m is compressed by 0.02 m. How much elastic potential energy is stored in it?",
+  "options": [
+   "1 J",
+   "0.5 J",
+   "0.01 J",
+   "0.02 J"
+  ],
+  "answer": "C",
+  "solution": "U = ½kx² = ½×50×0.02² = 0.01 J.",
+  "id": "PHY-WE-1078"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "kinetic energy",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A car of mass 1000 kg is moving at a constant velocity of 108 km/h. What is its kinetic energy?",
+  "options": [
+   "4.5×10⁵ J",
+   "1.5×10⁴ J",
+   "2.25×10⁵ J",
+   "9.0×10⁵ J"
+  ],
+  "answer": "A",
+  "solution": "v = 108 km/h = 30 m/s; KE = ½mv² = 450000 J.",
+  "id": "PHY-WE-1079"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A body of fixed mass has momentum p. If the momentum is quadrupled with all other quantities held constant, what happens to the kinetic energy?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It becomes sixteen times as large",
+   "It becomes eight times as large",
+   "It becomes one-sixteenth of its value"
+  ],
+  "answer": "B",
+  "solution": "kinetic energy ∝ (momentum)^(2), so changing the momentum by a factor 4 changes the kinetic energy by 4^(2) = 16.",
+  "id": "PHY-WE-1080"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "What are the dimensions of efficiency?",
+  "options": [
+   "MLT⁻²",
+   "MLT⁻¹",
+   "dimensionless",
+   "ML²T⁻³"
+  ],
+  "answer": "C",
+  "solution": "Dimensions of efficiency: dimensionless.",
+  "id": "PHY-WE-1081"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "An ideal spring obeys Hooke's law. If the spring constant is reduced to one-quarter with all other quantities held constant, what happens to the elastic potential energy?",
+  "options": [
+   "It is halved",
+   "It becomes one-quarter of its value",
+   "It becomes four times as large",
+   "It becomes one-sixteenth of its value"
+  ],
+  "answer": "B",
+  "solution": "elastic potential energy ∝ (spring constant)^(1), so changing the spring constant by a factor 1/4 changes the elastic potential energy by 1/4^(1) = 1/4.",
+  "id": "PHY-WE-1082"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "pendulum",
+  "difficulty": "hard",
+  "style": "Applied / scenario",
+  "question": "A simple pendulum of length 2 m is released from rest when its string makes 60° with the vertical. What is the speed of the bob at the lowest point? (Use g = 9.8 m/s².)",
+  "options": [
+   "2.21 m/s",
+   "6.26 m/s",
+   "4.43 m/s",
+   "19.6 m/s"
+  ],
+  "answer": "C",
+  "solution": "Height fallen h = L(1 − cos60°) = L/2; v = √(2gh) = √(gL) = 4.43 m/s.",
+  "id": "PHY-WE-1083"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work from F-x graph",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A force increases uniformly from 0 to 40 N over the first 6 m of displacement and then stays at 40 N for the next 3 m. What is the total work done?",
+  "options": [
+   "120 J",
+   "360 J",
+   "180 J",
+   "240 J"
+  ],
+  "answer": "D",
+  "solution": "Area = ½×6×40 + 40×3 = 240 J.",
+  "id": "PHY-WE-1084"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The SI unit of work and energy is the",
+  "options": [
+   "newton",
+   "pascal",
+   "watt",
+   "joule"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is joule.",
+  "id": "PHY-WE-1085"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "On a force–displacement graph, the net work done by the force is found by",
+  "options": [
+   "adding only the areas above the axis",
+   "the slope of the curve",
+   "the maximum force times total time",
+   "the signed sum of the areas between the curve and the displacement axis"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is the signed sum of the areas between the curve and the displacement axis.",
+  "id": "PHY-WE-1086"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in J?",
+  "options": [
+   "power",
+   "force",
+   "gravitational potential energy",
+   "momentum"
+  ],
+  "answer": "C",
+  "solution": "The SI unit of gravitational potential energy is J.",
+  "id": "PHY-WE-1087"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "efficiency",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A motor with an efficiency of 25% consumes 800 W of electrical power. What is its useful output power?",
+  "options": [
+   "32 W",
+   "600 W",
+   "200 W",
+   "3200 W"
+  ],
+  "answer": "C",
+  "solution": "Output = efficiency × input = 200 W.",
+  "id": "PHY-WE-1088"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "power of pump",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A pump lifts 1000 kg of water through a height of 10 m in 10 s. What is the minimum power required? (Use g = 9.8 m/s².)",
+  "options": [
+   "9800 W",
+   "1000 W",
+   "98000 W",
+   "19600 W"
+  ],
+  "answer": "A",
+  "solution": "P = mgh/t = 9800 W.",
+  "id": "PHY-WE-1089"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "power",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A crane lifts a 100 kg load through 10 m in 10 s at a uniform speed. What is the power delivered to the load? (Use g = 9.8 m/s².)",
+  "options": [
+   "490 W",
+   "980 W",
+   "100 W",
+   "1960 W"
+  ],
+  "answer": "B",
+  "solution": "P = mgh/t = 980 W.",
+  "id": "PHY-WE-1090"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A machine delivers constant power. If the time is doubled with all other quantities held constant, what happens to the work done?",
+  "options": [
+   "It doubles",
+   "It is halved",
+   "It becomes four times as large",
+   "It remains unchanged"
+  ],
+  "answer": "A",
+  "solution": "work done ∝ (time)^(1), so changing the time by a factor 2 changes the work done by 2^(1) = 2.",
+  "id": "PHY-WE-1091"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A machine delivers constant power. If the time is halved with all other quantities held constant, what happens to the work done?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It remains unchanged",
+   "It doubles",
+   "It is halved"
+  ],
+  "answer": "D",
+  "solution": "work done ∝ (time)^(1), so changing the time by a factor 1/2 changes the work done by 1/2^(1) = 1/2.",
+  "id": "PHY-WE-1092"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work-energy theorem",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "How much net work must be done to bring a 5 kg body moving at 2 m/s to rest?",
+  "options": [
+   "10 J",
+   "5 J",
+   "15 J",
+   "20 J"
+  ],
+  "answer": "A",
+  "solution": "W = ΔKE = ½mv² = 10 J.",
+  "id": "PHY-WE-1093"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Energy cannot be created or destroyed but can only be",
+  "options": [
+   "created in nuclear reactions",
+   "transformed from one form to another",
+   "multiplied",
+   "destroyed in friction"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is transformed from one form to another.",
+  "id": "PHY-WE-1094"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "At the bottom of a pendulum swing, the bob has",
+  "options": [
+   "maximum kinetic energy",
+   "zero speed",
+   "maximum potential energy",
+   "zero kinetic energy"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is maximum kinetic energy.",
+  "id": "PHY-WE-1095"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A body of mass m moves with speed v. If the speed is reduced to one-quarter with all other quantities held constant, what happens to the kinetic energy?",
+  "options": [
+   "It becomes one-sixteenth of its value",
+   "It becomes one-quarter of its value",
+   "It becomes four times as large",
+   "It becomes one-eighth of its value"
+  ],
+  "answer": "A",
+  "solution": "kinetic energy ∝ (speed)^(2), so changing the speed by a factor 1/4 changes the kinetic energy by 1/4^(2) = 1/16.",
+  "id": "PHY-WE-1096"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the efficiency?",
+  "options": [
+   "output energy / input energy",
+   "output − input",
+   "input energy / output energy",
+   "output × input"
+  ],
+  "answer": "A",
+  "solution": "Efficiency = output energy / input energy.",
+  "id": "PHY-WE-1097"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Power is defined as",
+  "options": [
+   "force per unit time",
+   "work done per unit force",
+   "energy per unit mass",
+   "the rate of doing work"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is the rate of doing work.",
+  "id": "PHY-WE-1098"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A ball of mass m is at a height h1 above a table that stands h2 above the floor. Its gravitational potential energy relative to the floor is determined by the height",
+  "options": [
+   "h2 only",
+   "h1 − h2",
+   "h1 only",
+   "h1 + h2"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is h1 + h2.",
+  "id": "PHY-WE-1099"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "kinetic energy",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "What is the kinetic energy of a 800 kg body moving at 5 m/s?",
+  "options": [
+   "20000 J",
+   "10000 J",
+   "5000 J",
+   "4000 J"
+  ],
+  "answer": "B",
+  "solution": "KE = ½mv² = ½×800×5² = 10000 J.",
+  "id": "PHY-WE-1100"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "hp conversion",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "How many watts are equivalent to 20 horsepower? (1 hp = 746 W)",
+  "options": [
+   "14900 W",
+   "20000 W",
+   "149 W",
+   "15300 W"
+  ],
+  "answer": "A",
+  "solution": "20 × 746 = 14920 W.",
+  "id": "PHY-WE-1101"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In a solar cell, light energy is converted directly to",
+  "options": [
+   "sound energy",
+   "heat energy",
+   "chemical energy",
+   "electrical energy"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is electrical energy.",
+  "id": "PHY-WE-1102"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of work?",
+  "options": [
+   "N",
+   "J",
+   "kg·m/s",
+   "W"
+  ],
+  "answer": "B",
+  "solution": "Work has SI unit J.",
+  "id": "PHY-WE-1103"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy formula",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "Which expression gives the elastic potential energy of a spring?",
+  "options": [
+   "kx²",
+   "kx",
+   "½kx",
+   "½kx²"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is ½kx².",
+  "id": "PHY-WE-1104"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in J?",
+  "options": [
+   "kinetic energy",
+   "efficiency",
+   "momentum",
+   "power"
+  ],
+  "answer": "A",
+  "solution": "The SI unit of kinetic energy is J.",
+  "id": "PHY-WE-1105"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A body of mass m moves with speed v. If the speed is quadrupled with all other quantities held constant, what happens to the kinetic energy?",
+  "options": [
+   "It becomes four times as large",
+   "It becomes one-sixteenth of its value",
+   "It becomes sixteen times as large",
+   "It becomes eight times as large"
+  ],
+  "answer": "C",
+  "solution": "kinetic energy ∝ (speed)^(2), so changing the speed by a factor 4 changes the kinetic energy by 4^(2) = 16.",
+  "id": "PHY-WE-1106"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "power of pump",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A pump lifts 500 kg of water through a height of 10 m in 50 s. What is the minimum power required? (Use g = 9.8 m/s².)",
+  "options": [
+   "980 W",
+   "49000 W",
+   "100 W",
+   "1960 W"
+  ],
+  "answer": "A",
+  "solution": "P = mgh/t = 980 W.",
+  "id": "PHY-WE-1107"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work-energy theorem",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "How much net work must be done to bring a 2 kg body moving at 20 m/s to rest?",
+  "options": [
+   "40 J",
+   "800 J",
+   "200 J",
+   "400 J"
+  ],
+  "answer": "D",
+  "solution": "W = ΔKE = ½mv² = 400 J.",
+  "id": "PHY-WE-1108"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "power",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A car's engine exerts a driving force of 200 N while the car moves at a steady 20 m/s. What is the power developed by the engine?",
+  "options": [
+   "8000 W",
+   "2000 W",
+   "220 W",
+   "4000 W"
+  ],
+  "answer": "D",
+  "solution": "P = Fv = 4000 W.",
+  "id": "PHY-WE-1109"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the elastic potential energy?",
+  "options": [
+   "U = kx²",
+   "U = ½k²x",
+   "U = ½kx²",
+   "U = ½kx"
+  ],
+  "answer": "C",
+  "solution": "Elastic potential energy = U = ½kx².",
+  "id": "PHY-WE-1110"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "potential energy",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "What is the gravitational potential energy gained by a 5 kg object raised through a height of 50 m? (Use g = 9.8 m/s².)",
+  "options": [
+   "2450 J",
+   "4900 J",
+   "25.5 J",
+   "250 J"
+  ],
+  "answer": "A",
+  "solution": "PE = mgh = 5×9.8×50 = 2450 J.",
+  "id": "PHY-WE-1111"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "efficiency",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A machine of efficiency 90% delivers 180 W of useful power. What is the input power?",
+  "options": [
+   "90 W",
+   "270 W",
+   "200 W",
+   "18 W"
+  ],
+  "answer": "C",
+  "solution": "Input = output/efficiency = 200 W.",
+  "id": "PHY-WE-1112"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work-energy theorem",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "How much net work must be done to bring a 10 kg body moving at 10 m/s to rest?",
+  "options": [
+   "500 J",
+   "1000 J",
+   "250 J",
+   "100 J"
+  ],
+  "answer": "A",
+  "solution": "W = ΔKE = ½mv² = 500 J.",
+  "id": "PHY-WE-1113"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy formula",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "Which expression gives the power in terms of force and velocity?",
+  "options": [
+   "P = Fv",
+   "P = F + v",
+   "P = F²v",
+   "P = F/v"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is P = Fv.",
+  "id": "PHY-WE-1114"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The electron-volt (eV) is a unit of",
+  "options": [
+   "momentum",
+   "energy",
+   "potential",
+   "charge"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is energy.",
+  "id": "PHY-WE-1115"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work and energy",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In a car battery being charged, electrical energy is converted to",
+  "options": [
+   "kinetic energy",
+   "chemical energy",
+   "light energy",
+   "sound energy"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is chemical energy.",
+  "id": "PHY-WE-1116"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "spring energy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 4 kg block on a smooth horizontal surface is pushed against a spring (k = 50 N/m) compressing it by 0.3 m and then released. What is the block's speed as it leaves the spring?",
+  "options": [
+   "60 m/s",
+   "2.12 m/s",
+   "3.75 m/s",
+   "1.06 m/s"
+  ],
+  "answer": "D",
+  "solution": "½kx² = ½mv² ⇒ v = x√(k/m) = 1.06 m/s.",
+  "id": "PHY-WE-1117"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A body of fixed mass has momentum p. If the momentum is halved with all other quantities held constant, what happens to the kinetic energy?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It is halved",
+   "It becomes one-eighth of its value",
+   "It becomes four times as large"
+  ],
+  "answer": "A",
+  "solution": "kinetic energy ∝ (momentum)^(2), so changing the momentum by a factor 1/2 changes the kinetic energy by 1/2^(2) = 1/4.",
+  "id": "PHY-WE-1118"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "work from F-x graph",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A force increases uniformly from 0 to 40 N over the first 5 m of displacement and then stays at 40 N for the next 2 m. What is the total work done?",
+  "options": [
+   "140 J",
+   "180 J",
+   "80 J",
+   "200 J"
+  ],
+  "answer": "B",
+  "solution": "Area = ½×5×40 + 40×2 = 180 J.",
+  "id": "PHY-WE-1119"
+ },
+ {
+  "topic": "Work, Energy & Power",
+  "subtopic": "energy scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A machine delivers constant power. If the time is reduced to one-quarter with all other quantities held constant, what happens to the work done?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It becomes four times as large",
+   "It becomes one-eighth of its value",
+   "It remains unchanged"
+  ],
+  "answer": "A",
+  "solution": "work done ∝ (time)^(1), so changing the time by a factor 1/4 changes the work done by 1/4^(1) = 1/4.",
+  "id": "PHY-WE-1120"
+ }
+]

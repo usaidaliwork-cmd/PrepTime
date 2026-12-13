@@ -1,0 +1,268 @@
+# PROJECT.md: NUST Entry Test Practice Website
+
+Read this whole file before writing any code. It is the source of truth for this project. Keep it up to date: when a decision changes, update this file in the same commit.
+
+## 1. What we are building
+
+A website where students preparing for the NUST Entry Test (Engineering) can:
+- create an account and log in
+- take full-length, timed mock tests and shorter topic-wise practice tests
+- have every attempt saved to their account
+- get detailed feedback: score, section and topic breakdown, weak topics, time analysis, and a full review with solutions
+- track their progress over time
+
+Priorities, in order: **security, correctness, speed, ease of future customization, good looks**.
+
+Most users are in Pakistan, on mid-range Android phones with mobile data. The site must be mobile-first and fast on 4G.
+
+Payments are NOT part of this build, but the design must make them easy to add later (see section 10).
+
+## 2. Tech stack (use exactly this unless I approve a change)
+
+- **Next.js** (latest stable, App Router) with **TypeScript** (strict mode)
+- **Tailwind CSS** for styling, with all colors, fonts and spacing defined in one theme config
+- **Supabase**: Postgres database, Auth, Row Level Security, Storage for images
+  - Project region: **Mumbai (ap-south-1)**, or the nearest available region to Pakistan
+- **KaTeX** for rendering LaTeX in Mathematics questions (loaded only on pages that show math)
+- **Zod** for validating all input on the server
+- **Vercel** for hosting (free plan while in development)
+- **Playwright** for end-to-end tests, **Vitest** for unit tests
+- Git from day one, committing after every working step
+
+Do not add other large libraries without asking me first.
+
+**Setup decisions (Phase 1):**
+- Next.js 16 (App Router, `cacheComponents` on), React 19, Tailwind CSS 4. Tailwind 4 has no `tailwind.config.js`: the single theme config is the `@theme` block in `src/app/globals.css`.
+- Source code lives under `src/` (`src/app`, `src/components`, `src/features/*`, `src/lib`).
+- Supabase via `@supabase/supabase-js` + `@supabase/ssr`; the Supabase CLI is a dev dependency (for migrations).
+- Environment variables are validated with Zod in `src/lib/env.ts`.
+
+## 3. The question bank (already exists)
+
+Location: `data/NUST_Question_Bank/` (I will copy it into the project).
+
+| Subject | Questions | File |
+|---|---|---|
+| Mathematics | 3,000 | `mathematics/math_bank_3000.json` |
+| Physics | 1,800 | `physics/physics_bank_1800.json` |
+| English | 1,200 | `english/english_bank_1200.json` |
+
+Each file is a JSON array. Each question looks like this:
+
+```json
+{
+  "id": "MATH-TR-1001",
+  "topic": "Trigonometry",
+  "subtopic": "Arc length and sector area",
+  "difficulty": "easy | medium | hard",
+  "style": "Applied / word problem",   // present in Math and Physics only
+  "question": "text",
+  "options": ["...", "...", "...", "..."],
+  "answer": "A | B | C | D",
+  "solution": "text"
+}
+```
+
+Facts about the data:
+- IDs are unique. Every question has exactly 4 distinct options and a valid answer.
+- Mathematics uses `$...$` LaTeX in question, options and solution. Physics and English are plain text.
+- Some question stems repeat (e.g. "Choose the correct spelling:") with different options. These are NOT duplicates; keep them all.
+- Difficulty is uneven: only about 5% are "hard". Test generation must handle this gracefully.
+- A few topic labels may be wrong (e.g. some Physics questions with subtopic "geometry scaling" are filed under "Vectors & Measurements"). The admin panel must let me fix a question's topic easily.
+- `*_weightage.json` files show topic weightage from real sample papers. Use them as the default topic distribution when generating full-length mocks.
+- `topics/` and `samples/` folders are subsets of the main banks; import only the three main bank files.
+- `website/index.html` is an old prototype that embeds all answers in the page. Do NOT reuse that approach. You may look at it for UI ideas only.
+- Chemistry, IQ and other tests (e.g. ECAT) will be added later in the same JSON format, so nothing may assume only these three subjects exist.
+
+## 4. Database design
+
+Create these tables with SQL migrations (in `supabase/migrations/`). Adjust names if needed, but keep the ideas.
+
+- `profiles`: id (= auth user id), full_name, role (`student` | `admin`), created_at
+- `exams`: e.g. "NUST NET Engineering", "ECAT"; slug, name, is_active
+- `subjects`: name, slug, exam links
+- `topics`: subject_id, name, parent_topic_id (for subtopics)
+- `questions`: id (keep the original ID like `MATH-TR-1001` as a unique external_id), subject_id, topic_id, subtopic, difficulty, style, question_text, options (jsonb array of 4), has_latex, version, is_active, created_at, updated_at
+- `question_keys`: question_id, correct_option, solution. **This table is never readable by students directly.**
+- `test_templates`: name, exam_id, type (`full_mock` | `subject` | `topic` | `custom`), duration_minutes, sections (jsonb: subject, number of questions, topic distribution, difficulty mix), marking_scheme (jsonb: marks per correct answer, negative marking per wrong answer, marks for unanswered), is_published, is_free, required_product (nullable, for future payments)
+- `attempts`: id, user_id, template_id, started_at, ends_at (set by the server), submitted_at, status (`in_progress` | `submitted` | `expired`), score, max_score, result_summary (jsonb, calculated once at grading)
+- `attempt_questions`: attempt_id, question_id, position, shuffled_option_order. The questions for an attempt are fixed when it starts.
+- `responses`: attempt_id, question_id, selected_option (nullable), is_marked_for_review, time_spent_seconds, updated_at. Unique on (attempt_id, question_id).
+- `user_topic_stats`: user_id, topic_id, subtopic, attempted, correct, total_time_seconds, history (jsonb: accuracy per attempt, for trends), updated_at. Updated when an attempt is graded.
+- `settings`: key, value (jsonb). Used for site-wide settings and feature flags (e.g. `leaderboard_enabled`, `payments_enabled`).
+- `products`, `entitlements`: product slug, name; user_id, product, valid_from, valid_until. Created now, used later for payments. For now every user can access free tests.
+- `admin_audit_log`: admin_id, action, target, details, created_at
+
+Add sensible indexes (e.g. on questions by subject, topic and difficulty; attempts by user; responses by attempt).
+
+## 5. Security requirements (non-negotiable)
+
+1. **Row Level Security ON for every table**, with explicit policies:
+   - Students can read only their own profile, attempts, attempt_questions and responses.
+   - Students can never read `question_keys`, and can read `questions` only through the test flow (not the whole bank).
+   - Only admins can write questions, templates and settings.
+   - Write a test that proves student A cannot read or change student B's data.
+2. **The Supabase `service_role` key is used only on the server** and never appears in client code or in the repo. All secrets live in environment variables; commit a `.env.example` with placeholder values only.
+3. **Correct answers and solutions are never sent to the browser during a test.** They are only shown on the review page after the attempt is submitted or expired.
+4. **The server is the source of truth for time.** `ends_at` is set on the server when an attempt starts. Any answer saved after `ends_at` (plus a small grace period, e.g. 10 seconds) is rejected. A scheduled job (or check on next request) marks overdue attempts as expired and grades them.
+5. **Grading happens only on the server** (a Postgres function with `security definer` or a server action using the service role), never in the browser.
+6. Validate every input on the server with Zod. Check on every request that the user owns the attempt they are touching.
+7. Rate-limit login, sign-up, password reset and answer-saving endpoints.
+8. Security headers: Content-Security-Policy, HSTS, X-Frame-Options/frame-ancestors, Referrer-Policy.
+9. Sanitize any HTML or rich text. Render LaTeX through KaTeX safely (no raw HTML injection).
+10. Email verification required before taking tests. Password reset by expiring email link. Google sign-in as an option.
+11. Admin accounts: role checked on the server for every admin route and action; hiding buttons is not enough. Log every admin change in `admin_audit_log`.
+12. Students can delete their account and data from their settings page.
+
+## 6. The test engine
+
+**Starting a test**
+- The server picks questions according to the template (subject counts, topic distribution from weightage, difficulty mix), avoiding questions the student has seen recently where possible.
+- Question order and option order are shuffled per attempt, and stored in `attempt_questions` so a refresh shows the same test.
+- Return all questions for the attempt in one request (without answers), so moving between questions is instant.
+
+**During the test**
+- A visible countdown timer, calculated from the server's `ends_at` (correct for the device clock being wrong).
+- A question palette showing answered, unanswered, marked-for-review and current question.
+- Section tabs for full mocks (Math, Physics, English, etc.).
+- "Mark for review" and "clear answer".
+- **Autosave**: each answer change updates the screen instantly and is saved in the background. If saving fails (bad internet), keep it in a local queue and retry, and show a small "saved / saving / offline" indicator.
+- If the student closes the tab or loses connection, they can resume where they left off until `ends_at`.
+- Warn before submitting if questions are unanswered. Auto-submit when time runs out.
+- Track time spent per question.
+
+**Exam screen layout: match the real computer-based NUST test (CBNET)**
+
+The test-taking screen for full mocks must closely copy the layout and controls of the official CBNET sample, so students practise on a familiar interface. A reference screenshot is in `docs/cbnet-reference.png`; match it closely in structure, proportions, colors and behavior. Topic practice tests use the same screen.
+
+Do NOT copy NUST's name, logo, crest or test codes as if this were the official site. The header shows our own test name. Put a small line under the test area: "Practice simulation, not affiliated with NUST."
+
+Layout, top to bottom, inside a thin blue double border on a white page:
+
+1. **Header strip** (white, one line):
+   - Left: current section/subject name in green (e.g. "Mathematics").
+   - Center: test name in bold red (e.g. "NET Engineering Full Mock").
+   - Right: our own short test code in red (e.g. "MOCK-05").
+2. **Main area**: two columns.
+   - **Left (wide) question panel**:
+     - Light blue bar: "Question No : **1 of 25**" on the left (numbering is per section, number in blue) and "Marks: **1**" on the right, with a small blue icon button that expands/collapses the question box.
+     - Label "Question" (serif font), then a bordered white box with the question text in a monospace font. Long text scrolls inside the box. Math still renders with KaTeX; images appear inside the box.
+   - **Right (narrow) panel**: titled "Photograph", a box with a thin red border showing the student's profile picture, or a placeholder reading "Your Image here".
+3. **Answer bar** (light blue, full width): "**Answer** (Please select your correct option)", with the bracketed part in blue.
+4. **Four options**, each one row: a radio button on the left, then a bordered white box (monospace text) holding the option. Clicking the radio button or anywhere on the box selects it. No A/B/C/D letters shown, matching the reference.
+5. **Bottom bar**:
+   - Left: a timer block. Top line "Start Time: 10:37 AM" (time in blue). Below it, a solid green box with a large white number of minutes and "min", "Remaining" underneath, and an analog clock icon beside it. In the last 5 minutes the green box turns red. It shows minutes only, like the original, but the tooltip shows minutes and seconds.
+   - Right: a row of square icon buttons with labels, in this order: **Save, Next, Prev, Review, Next Section, Prev Section, First, Last, Help**. Blue buttons when active, grey when disabled (e.g. Prev on the first question).
+   - Center, below: link "Click here to **FINISH** Your Test" (FINISH in bold, larger).
+
+Behavior:
+- **Save** saves the selected answer for the current question and moves to the next one. Answers are ALSO autosaved in the background as soon as an option is clicked (section 6 autosave rules still apply); show a small "Saved" note after saving.
+- **Next / Prev / First / Last** move within the current section. **Next Section / Prev Section** jump between subjects.
+- **Review** opens a screen listing every question of every section as numbered boxes colored by status (answered, not answered, not visited, marked for review), with a legend; clicking a box opens that question. Add a "Mark for review" checkbox near the Marks label.
+- **Help** opens a short instructions panel explaining each button.
+- **FINISH** shows a confirmation with counts of answered and unanswered questions per section before submitting.
+- Keyboard shortcuts on desktop: 1–4 select an option, Right/Left arrows for Next/Prev.
+
+Mobile (screens narrower than 768px): keep the same look, colors and labels, but stack it: header, question, options, then the timer pinned at the top, and the buttons in a fixed bottom bar showing Prev, Save & Next, Review and a "More" menu for the rest. Hide the photograph panel on mobile.
+
+**Grading and results** (calculated once on submit, stored in `result_summary`)
+- Total score using the template's marking scheme (including negative marking if set)
+- Correct / wrong / unanswered counts
+- Section-wise and topic-wise accuracy, expandable to **subtopic level** (e.g. Trigonometry → "Arc length and sector area": 1/3 correct). Show correct / wrong / unanswered counts and average time for each topic and subtopic.
+- Weakest and strongest topics and subtopics (ignore any with fewer than 3 questions in that attempt, so one question doesn't decide "weak")
+- Time analysis: average time per question, slowest questions, questions answered too fast and wrong
+- Percentile compared with other students who took the same template (once there are enough attempts)
+
+**Review page**
+- Every question with the student's answer, the correct answer and the solution, with filters: all, wrong, unanswered, marked, by topic.
+
+## 7. Pages
+
+Public:
+- Home page: what the site offers, call to sign up
+- Login, sign up, forgot password, verify email
+- About, Privacy Policy, Terms
+
+Student (logged in):
+- Dashboard: recent attempts, progress chart, weak topics, a "start a test" call to action
+- Test list: full mocks, subject tests, topic practice (choose subject, topics, number of questions, difficulty)
+- Test-taking screen (section 6)
+- Result page and review page
+- History: all past attempts
+- **Topic progress page**: one page listing every subject → topic → subtopic, built from ALL of the student's attempts (mocks and practice). For each topic and subtopic show:
+  - accuracy (%) and number of questions attempted
+  - a trend: improving, steady or getting worse, comparing the most recent attempts with earlier ones, plus a small sparkline of accuracy over time
+  - average time per question compared with the time the real test allows (180 min / 200 questions = 54 seconds)
+  - a status label: Strong (80%+), Okay (60–79%), Weak (below 60%), Not enough data (fewer than 5 questions)
+  - a "Practice this topic" button that starts a 10–20 question practice test on that topic, favoring questions the student has not seen or got wrong before
+  - sorting (weakest first by default) and filtering by subject
+  - Keep this page fast: maintain a `user_topic_stats` table (user, topic, subtopic, attempted, correct, total time, last updated) that is updated once when an attempt is graded, instead of recalculating from every response on each page view. Students can read only their own rows (RLS).
+- Settings: name, password, delete account
+
+Admin:
+- Question list with search and filters (subject, topic, difficulty, ID, text)
+- Add / edit / deactivate questions with live LaTeX preview; editing creates a new version so old attempts are unchanged
+- Bulk import from JSON and CSV (same format as section 3), with a dry-run report before saving
+- Topic management (rename, merge, move questions between topics)
+- Test template builder (sections, counts, topic distribution, difficulty mix, timing, marking scheme, free or paid)
+- Settings and feature flags
+- Basic stats: users, attempts per day, hardest questions (lowest accuracy), questions with suspicious stats (e.g. almost everyone gets it wrong, which may mean a wrong answer key)
+
+## 8. Speed requirements
+
+- Mobile-first layout. Target Lighthouse performance score of 90+ on mobile.
+- Supabase and any server functions in the Mumbai region (or nearest).
+- Static or cached rendering for public pages.
+- Load all of an attempt's questions in one request; save answers in the background.
+- Load KaTeX only where math is shown.
+- Compress images (WebP, Next.js `<Image>`).
+- Results are calculated once at submission and stored, not recalculated on every view.
+- Test on throttled "Slow 4G" in Chrome DevTools before marking a phase done.
+
+## 9. Customization requirements
+
+- Test formats, timings, marking schemes, topic weightage and feature flags live in the database and are editable from the admin panel. Nothing about the NUST format is hard-coded.
+- **Default full-mock format (NET-Engineering, current pattern):** create this as the seeded "NET Engineering Full Mock" template, editable from the admin panel:
+
+  | Section (in this order) | MCQs | Weightage |
+  |---|---|---|
+  | Mathematics | 100 | 50% |
+  | Physics | 60 | 30% |
+  | English | 40 | 20% |
+  | **Total** | **200** | 100% |
+
+  - Duration: 180 minutes for the whole test (one shared timer, students may move freely between sections)
+  - Marking: +1 per correct answer, 0 for wrong, 0 for unanswered (no negative marking). Show the score out of 200 and as a percentage.
+  - The 50/30/20 weightage is from NUST's official "Subjects Included in NET with Weightings" page. The MCQ count, duration and no-negative-marking come from prep sources, not the official page, so keep all of them editable.
+  - This stream no longer has Chemistry, Computer Science or Intelligence sections. The CBNET reference screenshot shows an older Chemistry section; copy its layout, not its subjects.
+  - Also seed shorter templates: a "Half Mock" (50 / 30 / 20 MCQs, 90 minutes) and per-subject tests (e.g. Mathematics 100 MCQs in 90 minutes, Physics 60 in 54 minutes, English 40 in 36 minutes).
+- All styling comes from one theme config; build reusable components (Button, Card, QuestionView, Timer, Palette, ProgressChart).
+- Organize code by feature: `features/auth`, `features/tests`, `features/results`, `features/admin`, and later `features/payments`. Keep business logic (selection, grading, analytics) in plain TypeScript or SQL functions separate from UI, with unit tests.
+- Question text, options and solutions must support a future Urdu version (store text so a `language` field can be added without restructuring).
+
+## 10. Future payments (do not build now)
+
+- Access to a test is checked through one function, e.g. `canAccessTemplate(user, template)`, which today returns true for free tests. Later it will check `entitlements`.
+- Later, payment gateway webhooks (e.g. JazzCash, Easypaisa, Safepay or another provider) will create `entitlements` rows. Access will never be granted from a browser redirect alone.
+
+## 11. Build phases
+
+Do ONE phase at a time. At the end of each phase: run the tests, run the app, tell me exactly how to check it myself, update this file if anything changed, commit, and **stop and wait for my approval** before the next phase.
+
+1. **Setup**: Next.js + TypeScript + Tailwind + Supabase project wiring, theme config, folder structure, `.env.example`, Git, basic layout and home page.
+2. **Database + security**: all migrations, RLS policies, the security test from section 5.
+3. **Import**: a script (`scripts/import-questions.ts`) that imports the three JSON banks into `questions` and `question_keys`, maps topics, sets `has_latex`, is safe to re-run (upsert by external ID), and prints a report (counts per subject, topic and difficulty, any problems).
+4. **Auth**: sign up, email verification, login, Google sign-in, password reset, logout, profile, delete account, route protection, admin role.
+5. **Test engine**: templates, start attempt, test screen, autosave with offline queue, timer, palette, submit, auto-expire, server-side grading.
+6. **Results**: result page (with topic and subtopic breakdown), review page, history, topic progress page with "Practice this topic", dashboard with progress chart and weak topics.
+7. **Admin panel**: everything in section 7 (Admin).
+8. **Polish and hardening**: mobile UI review, loading and error states, empty states, Lighthouse 90+, security headers, rate limits, Playwright tests for the main flows (sign up → take test → submit → see results; student A cannot see student B's data; answers are not in the network responses during a test).
+9. **Deploy**: Vercel + Supabase production setup, custom domain, backups, error tracking (Sentry), launch checklist.
+
+## 12. How to work with me
+
+- I am not an experienced developer. Explain what you are doing in plain language, briefly, and tell me exactly what I need to do myself (e.g. create a Supabase project, paste a key into `.env.local`).
+- Never ask me to paste secret keys or passwords into the chat; tell me which file to put them in.
+- Prefer simple, readable code over clever code.
+- If something in this file is unclear or seems wrong, ask before building.
+- Before finishing phase 8, do a full security review of the project against section 5 and report what you found and fixed.

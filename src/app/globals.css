@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+/*
+ * THEME CONFIG: the single place for colors, fonts, radii and shadows.
+ * Every value here becomes a Tailwind utility, e.g. --color-brand-600 -> bg-brand-600.
+ * Change a value here and the whole site follows.
+ */
+@theme {
+  /* Brand (deep green, calm and trustworthy) */
+  --color-brand-50: #ecfdf5;
+  --color-brand-100: #d1fae5;
+  --color-brand-200: #a7f3d0;
+  --color-brand-500: #10b981;
+  --color-brand-600: #059669;
+  --color-brand-700: #047857;
+  --color-brand-800: #065f46;
+  --color-brand-900: #064e3b;
+
+  /* Accent (amber, for highlights and calls to action) */
+  --color-accent-400: #fbbf24;
+  --color-accent-500: #f59e0b;
+
+  /* Neutrals and surfaces */
+  --color-ink: #0f172a;
+  --color-muted: #475569;
+  --color-subtle: #94a3b8;
+  --color-line: #e2e8f0;
+  --color-surface: #ffffff;
+  --color-canvas: #f8fafc;
+
+  /* Feedback */
+  --color-success: #16a34a;
+  --color-warning: #d97706;
+  --color-danger: #dc2626;
+
+  /* Exam screen (CBNET-style simulation), used from Phase 5 */
+  --color-exam-border: #2b5797;
+  --color-exam-bar: #bfdcf5;
+  --color-exam-panel: #eef6fd;
+  --color-exam-blue: #0033cc;
+  --color-exam-green: #008000;
+  --color-exam-red: #cc0000;
+  --color-exam-timer: #009933;
+  --color-exam-button: #3b82f6;
+  --color-exam-button-disabled: #9ca3af;
+
+  /* Fonts (loaded in app/layout.tsx with next/font) */
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, "Courier New", monospace;
+  --font-serif: "Times New Roman", Times, serif;
+
+  /* Shape */
+  --radius-card: 1rem;
+  --radius-control: 0.625rem;
+  --shadow-card: 0 1px 2px rgb(15 23 42 / 0.06), 0 4px 16px rgb(15 23 42 / 0.06);
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand-600);
+  outline-offset: 2px;
+}

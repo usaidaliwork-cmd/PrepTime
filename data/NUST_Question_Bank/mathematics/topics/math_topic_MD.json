@@ -1,0 +1,3362 @@
+[
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}0&4\\\\-4&0\\end{pmatrix}$ is",
+  "options": [
+   "a skew-symmetric matrix",
+   "an identity matrix",
+   "a symmetric matrix",
+   "a diagonal matrix"
+  ],
+  "answer": "A",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1001"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Linear systems",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Solve for $x$ using Cramer's rule: $x+y=6$, $4x-2y=-6$.",
+  "options": [
+   "$1$",
+   "$-2$",
+   "$6$",
+   "$-1$"
+  ],
+  "answer": "A",
+  "solution": "$D=-6$, giving $x=1$, $y=5$.",
+  "id": "MATH-MD-1002"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Linear systems",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Solve for $x$ using Cramer's rule: $5x+2y=-12$, $4x-1y=-20$.",
+  "options": [
+   "$-8$",
+   "$-5$",
+   "$-3$",
+   "$-4$"
+  ],
+  "answer": "D",
+  "solution": "$D=-13$, giving $x=-4$, $y=4$.",
+  "id": "MATH-MD-1003"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Transpose and trace",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the trace of $\\begin{pmatrix}-4&-4&-4\\\\3&-4&1\\\\4&3&1\\end{pmatrix}$.",
+  "options": [
+   "$-10$",
+   "$-7$",
+   "$7$",
+   "$-\\dfrac{1}{7}$"
+  ],
+  "answer": "B",
+  "solution": "Trace is the sum of the diagonal entries: $-7$.",
+  "id": "MATH-MD-1004"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Properties of determinants",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $A$ is invertible with $|A|=4$, find $|A^{-1}|$.",
+  "options": [
+   "$\\dfrac{1}{4}$",
+   "$-\\dfrac{3}{4}$",
+   "$\\dfrac{13}{4}$",
+   "$\\dfrac{1}{2}$"
+  ],
+  "answer": "A",
+  "solution": "$|A^{-1}|=\\dfrac{1}{|A|}=\\dfrac{1}{4}$.",
+  "id": "MATH-MD-1005"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrices and determinants concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A homogeneous system $AX=0$ always has",
+  "options": [
+   "exactly two solutions",
+   "at least the trivial solution",
+   "only non-trivial solutions",
+   "no solution"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is at least the trivial solution.",
+  "id": "MATH-MD-1006"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Transpose and trace",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the transpose of $A=\\begin{pmatrix}-4&5\\\\5&4\\end{pmatrix}$.",
+  "options": [
+   "$\\begin{pmatrix}-4&5\\\\5&4\\end{pmatrix}$",
+   "$\\begin{pmatrix}-4&7\\\\5&4\\end{pmatrix}$",
+   "$\\begin{pmatrix}5&4\\\\-4&5\\end{pmatrix}$",
+   "$\\begin{pmatrix}-4&-5\\\\5&4\\end{pmatrix}$"
+  ],
+  "answer": "A",
+  "solution": "Interchange rows and columns.",
+  "id": "MATH-MD-1007"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the products $AB$ and $BA$ exist when $A$ is $2\\times3$ and $B$ is $3\\times1$?",
+  "options": [
+   "neither exists",
+   "only $BA$ exists",
+   "both exist",
+   "only $AB$ exists"
+  ],
+  "answer": "D",
+  "solution": "$AB$ exists when columns of $A$ equal rows of $B$; similarly for $BA$.",
+  "id": "MATH-MD-1008"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Applications of matrices",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 3 pens and 1 notebooks cost Rs. 16, while 1 pens and 2 notebooks cost Rs. 12. Find the cost of a pen.",
+  "options": [
+   "$2$",
+   "$4$",
+   "$7$",
+   "$12$"
+  ],
+  "answer": "B",
+  "solution": "Solve $3x+1y=16$, $1x+2y=12$ (e.g. by Cramer's rule): $x=4$, $y=4$.",
+  "id": "MATH-MD-1009"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the products $AB$ and $BA$ exist when $A$ is $5\\times1$ and $B$ is $1\\times3$?",
+  "options": [
+   "only $AB$ exists",
+   "neither exists",
+   "only $BA$ exists",
+   "both exist"
+  ],
+  "answer": "A",
+  "solution": "$AB$ exists when columns of $A$ equal rows of $B$; similarly for $BA$.",
+  "id": "MATH-MD-1010"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Properties of determinants",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $A$ is a $3\\times3$ matrix with $|A|=-3$, find $|3A|$.",
+  "options": [
+   "$-79$",
+   "$-81$",
+   "$-84$",
+   "$-\\dfrac{1}{81}$"
+  ],
+  "answer": "B",
+  "solution": "$|kA|=k^n|A|=(3)^{3}(-3)=-81$.",
+  "id": "MATH-MD-1011"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}2&0&0\\\\0&3&0\\\\0&0&6\\end{pmatrix}$ is",
+  "options": [
+   "a skew-symmetric matrix",
+   "an identity matrix",
+   "a diagonal matrix",
+   "a null (zero) matrix"
+  ],
+  "answer": "C",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1012"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $A$ is a $3\\times5$ matrix and $B$ is a $5\\times1$ matrix, the order of $AB$ is",
+  "options": [
+   "$3\\times1$",
+   "$3\\times5$",
+   "$1\\times3$",
+   "$5\\times5$"
+  ],
+  "answer": "A",
+  "solution": "The product of $m\\times n$ and $n\\times p$ matrices has order $m\\times p$.",
+  "id": "MATH-MD-1013"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Applications of matrices",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 3 pens and 4 notebooks cost Rs. 63, while 1 pens and 4 notebooks cost Rs. 45. Find the cost of a notebook.",
+  "options": [
+   "$11$",
+   "$12$",
+   "$7$",
+   "$9$"
+  ],
+  "answer": "D",
+  "solution": "Solve $3x+4y=63$, $1x+4y=45$ (e.g. by Cramer's rule): $x=9$, $y=9$.",
+  "id": "MATH-MD-1014"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Linear systems",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Solve for $x$ using Cramer's rule: $4x+4y=24$, $4x-4y=-8$.",
+  "options": [
+   "$2$",
+   "$-2$",
+   "$3$",
+   "$1$"
+  ],
+  "answer": "A",
+  "solution": "$D=-32$, giving $x=2$, $y=4$.",
+  "id": "MATH-MD-1015"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Linear systems",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Solve for $y$ using Cramer's rule: $5x+y=2$, $4x-4y=16$.",
+  "options": [
+   "$-5$",
+   "$-3$",
+   "$-1$",
+   "$-4$"
+  ],
+  "answer": "B",
+  "solution": "$D=-24$, giving $x=1$, $y=-3$.",
+  "id": "MATH-MD-1016"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}3&0\\\\0&2\\end{pmatrix}$ is",
+  "options": [
+   "a skew-symmetric matrix",
+   "a null (zero) matrix",
+   "a diagonal matrix",
+   "an identity matrix"
+  ],
+  "answer": "C",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1017"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Applications of matrices",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 3 pens and 1 notebooks cost Rs. 32, while 4 pens and 4 notebooks cost Rs. 64. Find the cost of a pen.",
+  "options": [
+   "$11$",
+   "$8$",
+   "$24$",
+   "$5$"
+  ],
+  "answer": "B",
+  "solution": "Solve $3x+1y=32$, $4x+4y=64$ (e.g. by Cramer's rule): $x=8$, $y=8$.",
+  "id": "MATH-MD-1018"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the products $AB$ and $BA$ exist when $A$ is $3\\times4$ and $B$ is $4\\times2$?",
+  "options": [
+   "only $AB$ exists",
+   "both exist",
+   "neither exists",
+   "only $BA$ exists"
+  ],
+  "answer": "A",
+  "solution": "$AB$ exists when columns of $A$ equal rows of $B$; similarly for $BA$.",
+  "id": "MATH-MD-1019"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the products $AB$ and $BA$ exist when $A$ is $2\\times1$ and $B$ is $1\\times4$?",
+  "options": [
+   "only $AB$ exists",
+   "both exist",
+   "only $BA$ exists",
+   "neither exists"
+  ],
+  "answer": "A",
+  "solution": "$AB$ exists when columns of $A$ equal rows of $B$; similarly for $BA$.",
+  "id": "MATH-MD-1020"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix multiplication",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}0&1\\\\2&4\\end{pmatrix}$ and $B=\\begin{pmatrix}1&1\\\\-1&2\\end{pmatrix}$, find $AB$.",
+  "options": [
+   "$\\begin{pmatrix}-1&2\\\\-2&10\\end{pmatrix}$",
+   "$\\begin{pmatrix}2&5\\\\4&7\\end{pmatrix}$",
+   "$\\begin{pmatrix}0&1\\\\-2&8\\end{pmatrix}$",
+   "$\\begin{pmatrix}-2&10\\\\-1&2\\end{pmatrix}$"
+  ],
+  "answer": "A",
+  "solution": "Row-by-column multiplication gives $AB=\\begin{pmatrix}-1&2\\\\-2&10\\end{pmatrix}$.",
+  "id": "MATH-MD-1021"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Determinants",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\begin{vmatrix}-8&2\\\\-7&5\\end{vmatrix}$.",
+  "options": [
+   "$-26$",
+   "$-28$",
+   "$-52$",
+   "$-24$"
+  ],
+  "answer": "A",
+  "solution": "$ad-bc=(-8)(5)-(2)(-7)=-26$.",
+  "id": "MATH-MD-1022"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Applications of matrices",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 2 pens and 2 notebooks cost Rs. 24, while 1 pens and 4 notebooks cost Rs. 24. Find the cost of a pen.",
+  "options": [
+   "$7$",
+   "$24$",
+   "$8$",
+   "$9$"
+  ],
+  "answer": "C",
+  "solution": "Solve $2x+2y=24$, $1x+4y=24$ (e.g. by Cramer's rule): $x=8$, $y=4$.",
+  "id": "MATH-MD-1023"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Singular matrices",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "For what value of $k$ is the matrix $\\begin{pmatrix}1&2\\\\3&k\\end{pmatrix}$ singular?",
+  "options": [
+   "$3$",
+   "$6$",
+   "$\\dfrac{1}{6}$",
+   "$8$"
+  ],
+  "answer": "B",
+  "solution": "A matrix is singular when $|A|=0$: $1k-6=0$, so $k=6$.",
+  "id": "MATH-MD-1024"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Applications of matrices",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 1 pens and 1 notebooks cost Rs. 7, while 2 pens and 3 notebooks cost Rs. 16. Find the cost of a notebook.",
+  "options": [
+   "$2$",
+   "$1$",
+   "$\\dfrac{1}{2}$",
+   "$4$"
+  ],
+  "answer": "A",
+  "solution": "Solve $1x+1y=7$, $2x+3y=16$ (e.g. by Cramer's rule): $x=5$, $y=2$.",
+  "id": "MATH-MD-1025"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Properties of determinants",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $|A|=3$ and $|B|=4$ for $2\\times2$ matrices, find $|AB|$.",
+  "options": [
+   "$13$",
+   "$12$",
+   "$15$",
+   "$36$"
+  ],
+  "answer": "B",
+  "solution": "$|AB|=|A||B|=12$.",
+  "id": "MATH-MD-1026"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Properties of determinants",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $A$ is a $2\\times2$ matrix with $|A|=-3$, find $|-2A|$.",
+  "options": [
+   "$-10$",
+   "$-6$",
+   "$-12$",
+   "$-36$"
+  ],
+  "answer": "C",
+  "solution": "$|kA|=k^n|A|=(-2)^{2}(-3)=-12$.",
+  "id": "MATH-MD-1027"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix multiplication",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}2&4&0\\\\0&-2&2\\end{pmatrix}$ and $B=\\begin{pmatrix}-1&-2\\\\-3&2\\\\3&2\\end{pmatrix}$, find the entry in row 2, column 1 of $AB$.",
+  "options": [
+   "$6$",
+   "$\\dfrac{1}{12}$",
+   "$12$",
+   "$36$"
+  ],
+  "answer": "C",
+  "solution": "Multiply row 2 of $A$ by column 1 of $B$ to get $12$.",
+  "id": "MATH-MD-1028"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Transpose and trace",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the trace of $\\begin{pmatrix}0&-1&3\\\\4&1&1\\\\2&-3&-1\\end{pmatrix}$.",
+  "options": [
+   "$2$",
+   "$-2$",
+   "$3$",
+   "$0$"
+  ],
+  "answer": "D",
+  "solution": "Trace is the sum of the diagonal entries: $0$.",
+  "id": "MATH-MD-1029"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix multiplication",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}-2&4\\\\0&-2\\end{pmatrix}$ and $B=\\begin{pmatrix}-1&3\\\\-2&3\\end{pmatrix}$, find $AB$.",
+  "options": [
+   "$\\begin{pmatrix}4&-6\\\\-6&6\\end{pmatrix}$",
+   "$\\begin{pmatrix}2&12\\\\0&-6\\end{pmatrix}$",
+   "$\\begin{pmatrix}-6&6\\\\4&-6\\end{pmatrix}$",
+   "$\\begin{pmatrix}-6&6\\\\4&-4\\end{pmatrix}$"
+  ],
+  "answer": "C",
+  "solution": "Row-by-column multiplication gives $AB=\\begin{pmatrix}-6&6\\\\4&-6\\end{pmatrix}$.",
+  "id": "MATH-MD-1030"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix multiplication",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}-2&-1&-3\\\\1&1&2\\end{pmatrix}$ and $B=\\begin{pmatrix}-3&-1\\\\-3&-2\\\\4&3\\end{pmatrix}$, find the entry in row 2, column 2 of $AB$.",
+  "options": [
+   "$2$",
+   "$4$",
+   "$3$",
+   "$1$"
+  ],
+  "answer": "C",
+  "solution": "Multiply row 2 of $A$ by column 2 of $B$ to get $3$.",
+  "id": "MATH-MD-1031"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix multiplication",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}-3&-3&2\\\\-1&-1&-1\\end{pmatrix}$ and $B=\\begin{pmatrix}1&1\\\\3&3\\\\-1&-2\\end{pmatrix}$, find the entry in row 1, column 2 of $AB$.",
+  "options": [
+   "$-16$",
+   "$-3$",
+   "$-15$",
+   "$-32$"
+  ],
+  "answer": "A",
+  "solution": "Multiply row 1 of $A$ by column 2 of $B$ to get $-16$.",
+  "id": "MATH-MD-1032"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Inverse of a matrix",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the inverse of $A=\\begin{pmatrix}-2&0\\\\3&1\\end{pmatrix}$.",
+  "options": [
+   "$-\\dfrac{1}{2}\\begin{pmatrix}1&0\\\\-3&-2\\end{pmatrix}$",
+   "$-\\dfrac{1}{2}\\begin{pmatrix}-2&0\\\\3&1\\end{pmatrix}$",
+   "$\\dfrac{1}{2}\\begin{pmatrix}1&0\\\\-3&-2\\end{pmatrix}$",
+   "$-\\dfrac{1}{2}\\begin{pmatrix}1&-3\\\\0&-2\\end{pmatrix}$"
+  ],
+  "answer": "A",
+  "solution": "$|A|=-2$ and $\\text{adj}A=\\begin{pmatrix}1&0\\\\-3&-2\\end{pmatrix}$, so $A^{-1}=\\dfrac{1}{|A|}\\text{adj}A$.",
+  "id": "MATH-MD-1033"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the products $AB$ and $BA$ exist when $A$ is $3\\times2$ and $B$ is $2\\times5$?",
+  "options": [
+   "only $AB$ exists",
+   "only $BA$ exists",
+   "neither exists",
+   "both exist"
+  ],
+  "answer": "A",
+  "solution": "$AB$ exists when columns of $A$ equal rows of $B$; similarly for $BA$.",
+  "id": "MATH-MD-1034"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Linear systems",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Solve for $y$ using Cramer's rule: $2x+4y=-16$, $x-1y=1$.",
+  "options": [
+   "$-3$",
+   "$-4$",
+   "$-\\dfrac{1}{3}$",
+   "$-1$"
+  ],
+  "answer": "A",
+  "solution": "$D=-6$, giving $x=-2$, $y=-3$.",
+  "id": "MATH-MD-1035"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $A$ is a $5\\times1$ matrix and $B$ is a $1\\times4$ matrix, the order of $AB$ is",
+  "options": [
+   "$1\\times1$",
+   "$4\\times5$",
+   "$5\\times1$",
+   "$5\\times4$"
+  ],
+  "answer": "D",
+  "solution": "The product of $m\\times n$ and $n\\times p$ matrices has order $m\\times p$.",
+  "id": "MATH-MD-1036"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Properties of determinants",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $A$ is invertible with $|A|=-2$, find $|A^{-1}|$.",
+  "options": [
+   "$-\\dfrac{7}{2}$",
+   "$-\\dfrac{1}{2}$",
+   "$-\\dfrac{5}{2}$",
+   "$-\\dfrac{1}{4}$"
+  ],
+  "answer": "B",
+  "solution": "$|A^{-1}|=\\dfrac{1}{|A|}=-\\dfrac{1}{2}$.",
+  "id": "MATH-MD-1037"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Transpose and trace",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the trace of $\\begin{pmatrix}-3&-2\\\\-2&-2\\end{pmatrix}$.",
+  "options": [
+   "$-\\dfrac{1}{5}$",
+   "$-6$",
+   "$-10$",
+   "$-5$"
+  ],
+  "answer": "D",
+  "solution": "Trace is the sum of the diagonal entries: $-5$.",
+  "id": "MATH-MD-1038"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Linear systems",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Solve for $x$ using Cramer's rule: $x+3y=8$, $2x-5y=5$.",
+  "options": [
+   "$2$",
+   "$3$",
+   "$\\dfrac{5}{2}$",
+   "$5$"
+  ],
+  "answer": "D",
+  "solution": "$D=-11$, giving $x=5$, $y=1$.",
+  "id": "MATH-MD-1039"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the products $AB$ and $BA$ exist when $A$ is $2\\times5$ and $B$ is $5\\times4$?",
+  "options": [
+   "neither exists",
+   "both exist",
+   "only $AB$ exists",
+   "only $BA$ exists"
+  ],
+  "answer": "C",
+  "solution": "$AB$ exists when columns of $A$ equal rows of $B$; similarly for $BA$.",
+  "id": "MATH-MD-1040"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix operations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}0&4\\\\0&5\\end{pmatrix}$ and $B=\\begin{pmatrix}5&0\\\\3&2\\end{pmatrix}$, find $A+B$.",
+  "options": [
+   "$\\begin{pmatrix}5&4\\\\-3&7\\end{pmatrix}$",
+   "$\\begin{pmatrix}6&4\\\\3&7\\end{pmatrix}$",
+   "$\\begin{pmatrix}3&7\\\\5&4\\end{pmatrix}$",
+   "$\\begin{pmatrix}5&4\\\\3&7\\end{pmatrix}$"
+  ],
+  "answer": "D",
+  "solution": "Operate entry by entry: $A+B=\\begin{pmatrix}5&4\\\\3&7\\end{pmatrix}$.",
+  "id": "MATH-MD-1041"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Inverse of a matrix",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the inverse of $A=\\begin{pmatrix}1&0\\\\4&-2\\end{pmatrix}$.",
+  "options": [
+   "$-\\dfrac{1}{2}\\begin{pmatrix}1&0\\\\4&-2\\end{pmatrix}$",
+   "$-\\dfrac{1}{2}\\begin{pmatrix}-2&0\\\\-4&1\\end{pmatrix}$",
+   "$-\\dfrac{1}{2}\\begin{pmatrix}-2&-4\\\\0&1\\end{pmatrix}$",
+   "$-\\begin{pmatrix}-2&0\\\\-4&1\\end{pmatrix}$"
+  ],
+  "answer": "B",
+  "solution": "$|A|=-2$ and $\\text{adj}A=\\begin{pmatrix}-2&0\\\\-4&1\\end{pmatrix}$, so $A^{-1}=\\dfrac{1}{|A|}\\text{adj}A$.",
+  "id": "MATH-MD-1042"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}0&6&3\\\\-6&0&7\\\\-3&-7&0\\end{pmatrix}$ is",
+  "options": [
+   "an identity matrix",
+   "a diagonal matrix",
+   "a skew-symmetric matrix",
+   "a symmetric matrix"
+  ],
+  "answer": "C",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1043"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $A$ is a $5\\times3$ matrix and $B$ is a $3\\times2$ matrix, the order of $AB$ is",
+  "options": [
+   "$2\\times5$",
+   "$5\\times3$",
+   "$3\\times3$",
+   "$5\\times2$"
+  ],
+  "answer": "D",
+  "solution": "The product of $m\\times n$ and $n\\times p$ matrices has order $m\\times p$.",
+  "id": "MATH-MD-1044"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}2&3&3\\\\0&2&3\\\\0&0&3\\end{pmatrix}$ is",
+  "options": [
+   "a diagonal matrix",
+   "an upper triangular matrix",
+   "a symmetric matrix",
+   "a skew-symmetric matrix"
+  ],
+  "answer": "B",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1045"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Properties of determinants",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $|A|=-3$ and $|B|=3$ for $2\\times2$ matrices, find $|AB|$.",
+  "options": [
+   "$-\\dfrac{1}{9}$",
+   "$0$",
+   "$-11$",
+   "$-9$"
+  ],
+  "answer": "D",
+  "solution": "$|AB|=|A||B|=-9$.",
+  "id": "MATH-MD-1046"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Properties of determinants",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $|A|=-2$, find $|A^T|$.",
+  "options": [
+   "$-4$",
+   "$-3$",
+   "$2$",
+   "$-2$"
+  ],
+  "answer": "D",
+  "solution": "$|A^T|=|A|=-2$.",
+  "id": "MATH-MD-1047"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Linear systems",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Solve for $y$ using Cramer's rule: $x+3y=16$, $2x-4y=-8$.",
+  "options": [
+   "$4$",
+   "$6$",
+   "$1$",
+   "$2$"
+  ],
+  "answer": "A",
+  "solution": "$D=-10$, giving $x=4$, $y=4$.",
+  "id": "MATH-MD-1048"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}0&7\\\\-7&0\\end{pmatrix}$ is",
+  "options": [
+   "a skew-symmetric matrix",
+   "an identity matrix",
+   "a diagonal matrix",
+   "a symmetric matrix"
+  ],
+  "answer": "A",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1049"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Singular matrices",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "For what value of $k$ is the matrix $\\begin{pmatrix}2&3\\\\1&k\\end{pmatrix}$ singular?",
+  "options": [
+   "$-\\dfrac{3}{2}$",
+   "$\\dfrac{5}{2}$",
+   "$-\\dfrac{1}{2}$",
+   "$\\dfrac{3}{2}$"
+  ],
+  "answer": "D",
+  "solution": "A matrix is singular when $|A|=0$: $2k-3=0$, so $k=\\dfrac{3}{2}$.",
+  "id": "MATH-MD-1050"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $A$ is a $4\\times2$ matrix and $B$ is a $2\\times3$ matrix, the order of $AB$ is",
+  "options": [
+   "$3\\times4$",
+   "$4\\times2$",
+   "$4\\times3$",
+   "$2\\times2$"
+  ],
+  "answer": "C",
+  "solution": "The product of $m\\times n$ and $n\\times p$ matrices has order $m\\times p$.",
+  "id": "MATH-MD-1051"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}2&1&1\\\\0&2&1\\\\0&0&1\\end{pmatrix}$ is",
+  "options": [
+   "a diagonal matrix",
+   "a symmetric matrix",
+   "an upper triangular matrix",
+   "a skew-symmetric matrix"
+  ],
+  "answer": "C",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1052"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrices and determinants concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In general, matrix multiplication is",
+  "options": [
+   "not commutative",
+   "commutative",
+   "always symmetric",
+   "undefined"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is not commutative.",
+  "id": "MATH-MD-1053"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrices and determinants concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A matrix $A$ satisfying $A^2=A$ is called",
+  "options": [
+   "orthogonal",
+   "nilpotent",
+   "involutory",
+   "idempotent"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is idempotent.",
+  "id": "MATH-MD-1054"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Applications of matrices",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 3 pens and 3 notebooks cost Rs. 39, while 1 pens and 3 notebooks cost Rs. 27. Find the cost of a pen.",
+  "options": [
+   "$7$",
+   "$3$",
+   "$8$",
+   "$6$"
+  ],
+  "answer": "D",
+  "solution": "Solve $3x+3y=39$, $1x+3y=27$ (e.g. by Cramer's rule): $x=6$, $y=7$.",
+  "id": "MATH-MD-1055"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Singular matrices",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "For what value of $k$ is the matrix $\\begin{pmatrix}4&6\\\\5&k\\end{pmatrix}$ singular?",
+  "options": [
+   "$\\dfrac{13}{2}$",
+   "$\\dfrac{2}{15}$",
+   "$-\\dfrac{15}{2}$",
+   "$\\dfrac{15}{2}$"
+  ],
+  "answer": "D",
+  "solution": "A matrix is singular when $|A|=0$: $4k-30=0$, so $k=\\dfrac{15}{2}$.",
+  "id": "MATH-MD-1056"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Applications of matrices",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 1 pens and 3 notebooks cost Rs. 16, while 2 pens and 3 notebooks cost Rs. 23. Find the cost of a notebook.",
+  "options": [
+   "$3$",
+   "$\\dfrac{1}{3}$",
+   "$4$",
+   "$6$"
+  ],
+  "answer": "A",
+  "solution": "Solve $1x+3y=16$, $2x+3y=23$ (e.g. by Cramer's rule): $x=7$, $y=3$.",
+  "id": "MATH-MD-1057"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}2&0\\\\0&1\\end{pmatrix}$ is",
+  "options": [
+   "a diagonal matrix",
+   "a null (zero) matrix",
+   "a skew-symmetric matrix",
+   "an identity matrix"
+  ],
+  "answer": "A",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1058"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrices and determinants formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "For an $n\\times n$ matrix $A$, $A\\,\\text{adj}A$ equals",
+  "options": [
+   "$I$",
+   "$|A|$",
+   "$0$",
+   "$|A|\\,I$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $|A|\\,I$.",
+  "id": "MATH-MD-1059"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Properties of determinants",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $|A|=5$ and $|B|=4$ for $2\\times2$ matrices, find $|AB|$.",
+  "options": [
+   "$\\dfrac{1}{20}$",
+   "$23$",
+   "$20$",
+   "$10$"
+  ],
+  "answer": "C",
+  "solution": "$|AB|=|A||B|=20$.",
+  "id": "MATH-MD-1060"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix multiplication",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}3&-1\\\\4&-2\\end{pmatrix}$ and $B=\\begin{pmatrix}4&1\\\\3&-2\\end{pmatrix}$, find $AB$.",
+  "options": [
+   "$\\begin{pmatrix}16&-6\\\\1&1\\end{pmatrix}$",
+   "$\\begin{pmatrix}10&8\\\\9&5\\end{pmatrix}$",
+   "$\\begin{pmatrix}9&5\\\\10&8\\end{pmatrix}$",
+   "$\\begin{pmatrix}9&5\\\\-10&8\\end{pmatrix}$"
+  ],
+  "answer": "C",
+  "solution": "Row-by-column multiplication gives $AB=\\begin{pmatrix}9&5\\\\10&8\\end{pmatrix}$.",
+  "id": "MATH-MD-1061"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Determinants",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\begin{vmatrix}5&4&-1\\\\1&4&-4\\\\2&5&2\\end{vmatrix}$.",
+  "options": [
+   "$105$",
+   "$309$",
+   "$103$",
+   "$\\dfrac{103}{2}$"
+  ],
+  "answer": "C",
+  "solution": "Expand along the first row: the determinant is $103$.",
+  "id": "MATH-MD-1062"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}7&0&0\\\\0&7&0\\\\0&0&7\\end{pmatrix}$ is",
+  "options": [
+   "an identity matrix",
+   "a skew-symmetric matrix",
+   "a scalar matrix",
+   "a null (zero) matrix"
+  ],
+  "answer": "C",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1063"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Transpose and trace",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the transpose of $A=\\begin{pmatrix}3&4&-4\\\\-2&-1&3\\\\-3&0&5\\end{pmatrix}$.",
+  "options": [
+   "$\\begin{pmatrix}3&-2&-3\\\\4&-1&0\\\\-4&3&5\\end{pmatrix}$",
+   "$\\begin{pmatrix}3&0&-3\\\\4&-1&0\\\\-4&3&5\\end{pmatrix}$",
+   "$\\begin{pmatrix}3&-2&-3\\\\4&-1&0\\\\-4&4&5\\end{pmatrix}$",
+   "$\\begin{pmatrix}3&2&-3\\\\4&-1&0\\\\-4&3&5\\end{pmatrix}$"
+  ],
+  "answer": "A",
+  "solution": "Interchange rows and columns.",
+  "id": "MATH-MD-1064"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Singular matrices",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "For what value of $k$ is the matrix $\\begin{pmatrix}1&3\\\\4&k\\end{pmatrix}$ singular?",
+  "options": [
+   "$10$",
+   "$12$",
+   "$6$",
+   "$15$"
+  ],
+  "answer": "B",
+  "solution": "A matrix is singular when $|A|=0$: $1k-12=0$, so $k=12$.",
+  "id": "MATH-MD-1065"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Applications of matrices",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 3 pens and 2 notebooks cost Rs. 12, while 2 pens and 2 notebooks cost Rs. 10. Find the cost of a pen.",
+  "options": [
+   "$-1$",
+   "$5$",
+   "$2$",
+   "$\\dfrac{1}{2}$"
+  ],
+  "answer": "C",
+  "solution": "Solve $3x+2y=12$, $2x+2y=10$ (e.g. by Cramer's rule): $x=2$, $y=3$.",
+  "id": "MATH-MD-1066"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrices and determinants concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A square matrix with all off-diagonal entries zero is called a",
+  "options": [
+   "null matrix",
+   "diagonal matrix",
+   "scalar matrix always",
+   "symmetric matrix only"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is diagonal matrix.",
+  "id": "MATH-MD-1067"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix multiplication",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}0&4\\\\3&-2\\end{pmatrix}$ and $B=\\begin{pmatrix}-3&-2\\\\1&4\\end{pmatrix}$, find $AB$.",
+  "options": [
+   "$\\begin{pmatrix}-6&-8\\\\12&-4\\end{pmatrix}$",
+   "$\\begin{pmatrix}4&16\\\\-11&-14\\end{pmatrix}$",
+   "$\\begin{pmatrix}4&16\\\\-11&-13\\end{pmatrix}$",
+   "$\\begin{pmatrix}4&17\\\\-11&-14\\end{pmatrix}$"
+  ],
+  "answer": "B",
+  "solution": "Row-by-column multiplication gives $AB=\\begin{pmatrix}4&16\\\\-11&-14\\end{pmatrix}$.",
+  "id": "MATH-MD-1068"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Properties of determinants",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $A$ is invertible with $|A|=2$, find $|A^{-1}|$.",
+  "options": [
+   "$\\dfrac{1}{2}$",
+   "$1$",
+   "$2$",
+   "$\\dfrac{5}{2}$"
+  ],
+  "answer": "A",
+  "solution": "$|A^{-1}|=\\dfrac{1}{|A|}=\\dfrac{1}{2}$.",
+  "id": "MATH-MD-1069"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $A$ is a $4\\times1$ matrix and $B$ is a $1\\times3$ matrix, the order of $AB$ is",
+  "options": [
+   "$4\\times3$",
+   "$4\\times1$",
+   "$1\\times1$",
+   "$3\\times4$"
+  ],
+  "answer": "A",
+  "solution": "The product of $m\\times n$ and $n\\times p$ matrices has order $m\\times p$.",
+  "id": "MATH-MD-1070"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix operations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}0&1&-1\\\\2&3&-3\\\\2&0&-4\\end{pmatrix}$ and $B=\\begin{pmatrix}-3&0&-1\\\\5&5&2\\\\-4&2&-3\\end{pmatrix}$, find $2A+B$.",
+  "options": [
+   "$\\begin{pmatrix}-3&2&-3\\\\9&11&-4\\\\0&2&-11\\end{pmatrix}$",
+   "$\\begin{pmatrix}-3&9&0\\\\2&11&2\\\\-3&-4&-11\\end{pmatrix}$",
+   "$\\begin{pmatrix}-3&-2&-3\\\\9&11&-4\\\\0&2&-11\\end{pmatrix}$",
+   "$\\begin{pmatrix}3&2&-3\\\\9&11&-4\\\\0&2&-11\\end{pmatrix}$"
+  ],
+  "answer": "A",
+  "solution": "Operate entry by entry: $2A+B=\\begin{pmatrix}-3&2&-3\\\\9&11&-4\\\\0&2&-11\\end{pmatrix}$.",
+  "id": "MATH-MD-1071"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrices and determinants concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A system $AX=B$ has a unique solution if",
+  "options": [
+   "$|A|\\neq0$",
+   "$|A|=0$",
+   "$B=0$",
+   "$A$ is symmetric"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $|A|\\neq0$.",
+  "id": "MATH-MD-1072"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrices and determinants concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The determinant of the identity matrix $I_n$ is",
+  "options": [
+   "$1$",
+   "$0$",
+   "$-1$",
+   "$n$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $1$.",
+  "id": "MATH-MD-1073"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $A$ is a $4\\times3$ matrix and $B$ is a $3\\times1$ matrix, the order of $AB$ is",
+  "options": [
+   "$4\\times1$",
+   "$1\\times4$",
+   "$4\\times3$",
+   "$3\\times3$"
+  ],
+  "answer": "A",
+  "solution": "The product of $m\\times n$ and $n\\times p$ matrices has order $m\\times p$.",
+  "id": "MATH-MD-1074"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrices and determinants concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The determinant of an odd-order skew-symmetric matrix is",
+  "options": [
+   "zero",
+   "one",
+   "negative",
+   "undefined"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is zero.",
+  "id": "MATH-MD-1075"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $A$ is a $5\\times3$ matrix and $B$ is a $3\\times4$ matrix, the order of $AB$ is",
+  "options": [
+   "$4\\times5$",
+   "$5\\times4$",
+   "$5\\times3$",
+   "$3\\times3$"
+  ],
+  "answer": "B",
+  "solution": "The product of $m\\times n$ and $n\\times p$ matrices has order $m\\times p$.",
+  "id": "MATH-MD-1076"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Determinants",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\begin{vmatrix}-1&-2&4\\\\5&-3&2\\\\2&1&-1\\end{vmatrix}$.",
+  "options": [
+   "$25$",
+   "$22$",
+   "$50$",
+   "$23$"
+  ],
+  "answer": "A",
+  "solution": "Expand along the first row: the determinant is $25$.",
+  "id": "MATH-MD-1077"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}1&3\\\\0&1\\end{pmatrix}$ is",
+  "options": [
+   "a skew-symmetric matrix",
+   "an upper triangular matrix",
+   "a diagonal matrix",
+   "a symmetric matrix"
+  ],
+  "answer": "B",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1078"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Applications of matrices",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 1 pens and 3 notebooks cost Rs. 23, while 2 pens and 3 notebooks cost Rs. 25. Find the cost of a notebook.",
+  "options": [
+   "$4$",
+   "$\\dfrac{7}{2}$",
+   "$7$",
+   "$6$"
+  ],
+  "answer": "C",
+  "solution": "Solve $1x+3y=23$, $2x+3y=25$ (e.g. by Cramer's rule): $x=2$, $y=7$.",
+  "id": "MATH-MD-1079"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the products $AB$ and $BA$ exist when $A$ is $2\\times1$ and $B$ is $1\\times5$?",
+  "options": [
+   "both exist",
+   "neither exists",
+   "only $AB$ exists",
+   "only $BA$ exists"
+  ],
+  "answer": "C",
+  "solution": "$AB$ exists when columns of $A$ equal rows of $B$; similarly for $BA$.",
+  "id": "MATH-MD-1080"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $A$ is a $1\\times4$ matrix and $B$ is a $4\\times2$ matrix, the order of $AB$ is",
+  "options": [
+   "$1\\times2$",
+   "$4\\times4$",
+   "$2\\times1$",
+   "$1\\times4$"
+  ],
+  "answer": "A",
+  "solution": "The product of $m\\times n$ and $n\\times p$ matrices has order $m\\times p$.",
+  "id": "MATH-MD-1081"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Applications of matrices",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 3 pens and 2 notebooks cost Rs. 18, while 1 pens and 3 notebooks cost Rs. 13. Find the cost of a pen.",
+  "options": [
+   "$2$",
+   "$4$",
+   "$6$",
+   "$8$"
+  ],
+  "answer": "B",
+  "solution": "Solve $3x+2y=18$, $1x+3y=13$ (e.g. by Cramer's rule): $x=4$, $y=3$.",
+  "id": "MATH-MD-1082"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Linear systems",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Solve for $y$ using Cramer's rule: $x+4y=16$, $2x-4y=-28$.",
+  "options": [
+   "$5$",
+   "$-5$",
+   "$1$",
+   "$6$"
+  ],
+  "answer": "A",
+  "solution": "$D=-12$, giving $x=-4$, $y=5$.",
+  "id": "MATH-MD-1083"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}4&6\\\\6&2\\end{pmatrix}$ is",
+  "options": [
+   "a skew-symmetric matrix",
+   "a diagonal matrix",
+   "an identity matrix",
+   "a symmetric matrix"
+  ],
+  "answer": "D",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1084"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the products $AB$ and $BA$ exist when $A$ is $4\\times1$ and $B$ is $1\\times5$?",
+  "options": [
+   "only $AB$ exists",
+   "only $BA$ exists",
+   "neither exists",
+   "both exist"
+  ],
+  "answer": "A",
+  "solution": "$AB$ exists when columns of $A$ equal rows of $B$; similarly for $BA$.",
+  "id": "MATH-MD-1085"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Singular matrices",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "For what value of $k$ is the matrix $\\begin{pmatrix}2&1\\\\4&k\\end{pmatrix}$ singular?",
+  "options": [
+   "$2$",
+   "$0$",
+   "$4$",
+   "$6$"
+  ],
+  "answer": "A",
+  "solution": "A matrix is singular when $|A|=0$: $2k-4=0$, so $k=2$.",
+  "id": "MATH-MD-1086"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}0&6\\\\-6&0\\end{pmatrix}$ is",
+  "options": [
+   "a skew-symmetric matrix",
+   "a symmetric matrix",
+   "a diagonal matrix",
+   "an identity matrix"
+  ],
+  "answer": "A",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1087"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Determinants",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\begin{vmatrix}0&-1&2\\\\0&-1&1\\\\3&2&-1\\end{vmatrix}$.",
+  "options": [
+   "$3$",
+   "$9$",
+   "$\\dfrac{3}{2}$",
+   "$4$"
+  ],
+  "answer": "A",
+  "solution": "Expand along the first row: the determinant is $3$.",
+  "id": "MATH-MD-1088"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Inverse of a matrix",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the inverse of $A=\\begin{pmatrix}0&2\\\\2&0\\end{pmatrix}$.",
+  "options": [
+   "$-\\dfrac{1}{3}\\begin{pmatrix}0&-2\\\\-2&0\\end{pmatrix}$",
+   "$-\\dfrac{1}{4}\\begin{pmatrix}0&-2\\\\-2&0\\end{pmatrix}$",
+   "$\\dfrac{1}{4}\\begin{pmatrix}0&-2\\\\-2&0\\end{pmatrix}$",
+   "$-\\dfrac{1}{4}\\begin{pmatrix}0&2\\\\2&0\\end{pmatrix}$"
+  ],
+  "answer": "B",
+  "solution": "$|A|=-4$ and $\\text{adj}A=\\begin{pmatrix}0&-2\\\\-2&0\\end{pmatrix}$, so $A^{-1}=\\dfrac{1}{|A|}\\text{adj}A$.",
+  "id": "MATH-MD-1089"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the products $AB$ and $BA$ exist when $A$ is $5\\times4$ and $B$ is $4\\times3$?",
+  "options": [
+   "only $BA$ exists",
+   "neither exists",
+   "only $AB$ exists",
+   "both exist"
+  ],
+  "answer": "C",
+  "solution": "$AB$ exists when columns of $A$ equal rows of $B$; similarly for $BA$.",
+  "id": "MATH-MD-1090"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $A$ is a $5\\times3$ matrix and $B$ is a $3\\times1$ matrix, the order of $AB$ is",
+  "options": [
+   "$1\\times5$",
+   "$5\\times1$",
+   "$5\\times3$",
+   "$3\\times3$"
+  ],
+  "answer": "B",
+  "solution": "The product of $m\\times n$ and $n\\times p$ matrices has order $m\\times p$.",
+  "id": "MATH-MD-1091"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Linear systems",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Solve for $x$ using Cramer's rule: $x+4y=24$, $2x-3y=-7$.",
+  "options": [
+   "$6$",
+   "$8$",
+   "$4$",
+   "$9$"
+  ],
+  "answer": "C",
+  "solution": "$D=-11$, giving $x=4$, $y=5$.",
+  "id": "MATH-MD-1092"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Applications of matrices",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 2 pens and 3 notebooks cost Rs. 15, while 1 pens and 2 notebooks cost Rs. 9. Find the cost of a notebook.",
+  "options": [
+   "$9$",
+   "$3$",
+   "$\\dfrac{1}{3}$",
+   "$2$"
+  ],
+  "answer": "B",
+  "solution": "Solve $2x+3y=15$, $1x+2y=9$ (e.g. by Cramer's rule): $x=3$, $y=3$.",
+  "id": "MATH-MD-1093"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrices and determinants concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A homogeneous system $AX=0$ has non-trivial solutions if",
+  "options": [
+   "$A=I$",
+   "$A$ is diagonal",
+   "$|A|\\neq0$",
+   "$|A|=0$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $|A|=0$.",
+  "id": "MATH-MD-1094"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix operations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}-1&4&3\\\\5&5&4\\\\4&3&5\\end{pmatrix}$ and $B=\\begin{pmatrix}5&3&5\\\\3&-2&0\\\\4&0&5\\end{pmatrix}$, find $A-B$.",
+  "options": [
+   "$\\begin{pmatrix}-6&1&-2\\\\2&7&4\\\\0&3&0\\end{pmatrix}$",
+   "$\\begin{pmatrix}-6&1&-2\\\\2&7&4\\\\0&4&0\\end{pmatrix}$",
+   "$\\begin{pmatrix}-6&1&-2\\\\-2&7&4\\\\0&3&0\\end{pmatrix}$",
+   "$\\begin{pmatrix}2&7&4\\\\-6&1&-2\\\\0&3&0\\end{pmatrix}$"
+  ],
+  "answer": "A",
+  "solution": "Operate entry by entry: $A-B=\\begin{pmatrix}-6&1&-2\\\\2&7&4\\\\0&3&0\\end{pmatrix}$.",
+  "id": "MATH-MD-1095"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrices and determinants concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A matrix $A$ is skew-symmetric if",
+  "options": [
+   "$A=I$",
+   "$A^T=-A$",
+   "$A^T=A$",
+   "$A^2=0$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $A^T=-A$.",
+  "id": "MATH-MD-1096"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}5&6&7\\\\0&5&6\\\\0&0&7\\end{pmatrix}$ is",
+  "options": [
+   "a diagonal matrix",
+   "an upper triangular matrix",
+   "a skew-symmetric matrix",
+   "a symmetric matrix"
+  ],
+  "answer": "B",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1097"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Inverse of a matrix",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the inverse of $A=\\begin{pmatrix}-2&-1\\\\1&-2\\end{pmatrix}$.",
+  "options": [
+   "$\\dfrac{1}{6}\\begin{pmatrix}-2&1\\\\-1&-2\\end{pmatrix}$",
+   "$\\dfrac{1}{5}\\begin{pmatrix}-2&1\\\\-1&-2\\end{pmatrix}$",
+   "$\\dfrac{1}{5}\\begin{pmatrix}-2&-1\\\\1&-2\\end{pmatrix}$",
+   "$-\\dfrac{1}{5}\\begin{pmatrix}-2&1\\\\-1&-2\\end{pmatrix}$"
+  ],
+  "answer": "B",
+  "solution": "$|A|=5$ and $\\text{adj}A=\\begin{pmatrix}-2&1\\\\-1&-2\\end{pmatrix}$, so $A^{-1}=\\dfrac{1}{|A|}\\text{adj}A$.",
+  "id": "MATH-MD-1098"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}7&0\\\\0&7\\end{pmatrix}$ is",
+  "options": [
+   "a scalar matrix",
+   "a skew-symmetric matrix",
+   "an identity matrix",
+   "a null (zero) matrix"
+  ],
+  "answer": "A",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1099"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Determinants",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\begin{vmatrix}-8&-3\\\\4&-8\\end{vmatrix}$.",
+  "options": [
+   "$76$",
+   "$228$",
+   "$79$",
+   "$73$"
+  ],
+  "answer": "A",
+  "solution": "$ad-bc=(-8)(-8)-(-3)(4)=76$.",
+  "id": "MATH-MD-1100"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Applications of matrices",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 4 pens and 1 notebooks cost Rs. 37, while 4 pens and 3 notebooks cost Rs. 47. Find the cost of a notebook.",
+  "options": [
+   "$4$",
+   "$5$",
+   "$7$",
+   "$\\dfrac{1}{5}$"
+  ],
+  "answer": "B",
+  "solution": "Solve $4x+1y=37$, $4x+3y=47$ (e.g. by Cramer's rule): $x=8$, $y=5$.",
+  "id": "MATH-MD-1101"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Determinants",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\begin{vmatrix}2&-7\\\\-2&-3\\end{vmatrix}$.",
+  "options": [
+   "$-20$",
+   "$-21$",
+   "$-22$",
+   "$-60$"
+  ],
+  "answer": "A",
+  "solution": "$ad-bc=(2)(-3)-(-7)(-2)=-20$.",
+  "id": "MATH-MD-1102"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrices and determinants concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A matrix $A$ is symmetric if",
+  "options": [
+   "$A^T=-A$",
+   "$A^T=A$",
+   "$A^{-1}=A$",
+   "$A^2=A$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $A^T=A$.",
+  "id": "MATH-MD-1103"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrices and determinants concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A matrix with the same number of rows and columns is called a",
+  "options": [
+   "square matrix",
+   "row matrix",
+   "null matrix",
+   "column matrix"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is square matrix.",
+  "id": "MATH-MD-1104"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Transpose and trace",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the transpose of $A=\\begin{pmatrix}4&1&4\\\\-3&-4&-2\\\\-2&2&1\\end{pmatrix}$.",
+  "options": [
+   "$\\begin{pmatrix}4&-3&-2\\\\-1&-4&2\\\\4&-2&1\\end{pmatrix}$",
+   "$\\begin{pmatrix}4&-3&-2\\\\1&-4&2\\\\4&-2&1\\end{pmatrix}$",
+   "$\\begin{pmatrix}4&-3&-2\\\\1&4&2\\\\4&-2&1\\end{pmatrix}$",
+   "$\\begin{pmatrix}1&-4&2\\\\4&-3&-2\\\\4&-2&1\\end{pmatrix}$"
+  ],
+  "answer": "B",
+  "solution": "Interchange rows and columns.",
+  "id": "MATH-MD-1105"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrices and determinants formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$(A^T)^T$ equals",
+  "options": [
+   "$A$",
+   "$|A|$",
+   "$-A$",
+   "$A^T$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $A$.",
+  "id": "MATH-MD-1106"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Properties of determinants",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $A$ is invertible with $|A|=3$, find $|A^{-1}|$.",
+  "options": [
+   "$\\dfrac{1}{3}$",
+   "$-\\dfrac{8}{3}$",
+   "$\\dfrac{7}{3}$",
+   "$\\dfrac{1}{6}$"
+  ],
+  "answer": "A",
+  "solution": "$|A^{-1}|=\\dfrac{1}{|A|}=\\dfrac{1}{3}$.",
+  "id": "MATH-MD-1107"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Applications of matrices",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 4 pens and 2 notebooks cost Rs. 20, while 2 pens and 2 notebooks cost Rs. 12. Find the cost of a notebook.",
+  "options": [
+   "$1$",
+   "$\\dfrac{1}{2}$",
+   "$2$",
+   "$0$"
+  ],
+  "answer": "C",
+  "solution": "Solve $4x+2y=20$, $2x+2y=12$ (e.g. by Cramer's rule): $x=4$, $y=2$.",
+  "id": "MATH-MD-1108"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}7&1\\\\0&5\\end{pmatrix}$ is",
+  "options": [
+   "a skew-symmetric matrix",
+   "a diagonal matrix",
+   "an upper triangular matrix",
+   "a symmetric matrix"
+  ],
+  "answer": "C",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1109"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}4&0&0\\\\0&4&0\\\\0&0&4\\end{pmatrix}$ is",
+  "options": [
+   "a skew-symmetric matrix",
+   "an identity matrix",
+   "a scalar matrix",
+   "a null (zero) matrix"
+  ],
+  "answer": "C",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1110"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix operations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}-3&2\\\\-3&-4\\end{pmatrix}$ and $B=\\begin{pmatrix}-1&-1\\\\5&2\\end{pmatrix}$, find $A+B$.",
+  "options": [
+   "$\\begin{pmatrix}-4&1\\\\2&-2\\end{pmatrix}$",
+   "$\\begin{pmatrix}-4&1\\\\-2&-2\\end{pmatrix}$",
+   "$\\begin{pmatrix}-5&1\\\\2&-2\\end{pmatrix}$",
+   "$\\begin{pmatrix}-4&1\\\\3&-2\\end{pmatrix}$"
+  ],
+  "answer": "A",
+  "solution": "Operate entry by entry: $A+B=\\begin{pmatrix}-4&1\\\\2&-2\\end{pmatrix}$.",
+  "id": "MATH-MD-1111"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix multiplication",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}1&1\\\\-1&-2\\end{pmatrix}$ and $B=\\begin{pmatrix}-3&2\\\\-1&3\\end{pmatrix}$, find $AB$.",
+  "options": [
+   "$\\begin{pmatrix}-4&5\\\\5&-6\\end{pmatrix}$",
+   "$\\begin{pmatrix}-5&-7\\\\-4&-7\\end{pmatrix}$",
+   "$\\begin{pmatrix}-3&2\\\\1&-6\\end{pmatrix}$",
+   "$\\begin{pmatrix}-4&5\\\\5&-8\\end{pmatrix}$"
+  ],
+  "answer": "D",
+  "solution": "Row-by-column multiplication gives $AB=\\begin{pmatrix}-4&5\\\\5&-8\\end{pmatrix}$.",
+  "id": "MATH-MD-1112"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}0&7&5\\\\-7&0&3\\\\-5&-3&0\\end{pmatrix}$ is",
+  "options": [
+   "a diagonal matrix",
+   "an identity matrix",
+   "a symmetric matrix",
+   "a skew-symmetric matrix"
+  ],
+  "answer": "D",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1113"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}3&1\\\\1&7\\end{pmatrix}$ is",
+  "options": [
+   "a skew-symmetric matrix",
+   "an identity matrix",
+   "a symmetric matrix",
+   "a diagonal matrix"
+  ],
+  "answer": "C",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1114"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Applications of matrices",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 2 pens and 4 notebooks cost Rs. 42, while 4 pens and 2 notebooks cost Rs. 30. Find the cost of a pen.",
+  "options": [
+   "$3$",
+   "$6$",
+   "$9$",
+   "$-3$"
+  ],
+  "answer": "A",
+  "solution": "Solve $2x+4y=42$, $4x+2y=30$ (e.g. by Cramer's rule): $x=3$, $y=9$.",
+  "id": "MATH-MD-1115"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Properties of determinants",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $A$ is a $2\\times2$ matrix with $|A|=-3$, find $|\\text{adj}A|$.",
+  "options": [
+   "$0$",
+   "$-3$",
+   "$-2$",
+   "$-1$"
+  ],
+  "answer": "B",
+  "solution": "$|\\text{adj}A|=|A|^{n-1}=-3$.",
+  "id": "MATH-MD-1116"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the products $AB$ and $BA$ exist when $A$ is $3\\times5$ and $B$ is $5\\times2$?",
+  "options": [
+   "neither exists",
+   "only $AB$ exists",
+   "only $BA$ exists",
+   "both exist"
+  ],
+  "answer": "B",
+  "solution": "$AB$ exists when columns of $A$ equal rows of $B$; similarly for $BA$.",
+  "id": "MATH-MD-1117"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrices and determinants concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The determinant of a triangular matrix equals",
+  "options": [
+   "one",
+   "zero",
+   "the product of its diagonal entries",
+   "the sum of its diagonal entries"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is the product of its diagonal entries.",
+  "id": "MATH-MD-1118"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}2&0&0\\\\0&7&0\\\\0&0&6\\end{pmatrix}$ is",
+  "options": [
+   "a null (zero) matrix",
+   "an identity matrix",
+   "a diagonal matrix",
+   "a skew-symmetric matrix"
+  ],
+  "answer": "C",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1119"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Singular matrices",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "For what value of $k$ is the matrix $\\begin{pmatrix}5&6\\\\1&k\\end{pmatrix}$ singular?",
+  "options": [
+   "$\\dfrac{18}{5}$",
+   "$\\dfrac{6}{5}$",
+   "$\\dfrac{16}{5}$",
+   "$\\dfrac{12}{5}$"
+  ],
+  "answer": "B",
+  "solution": "A matrix is singular when $|A|=0$: $5k-6=0$, so $k=\\dfrac{6}{5}$.",
+  "id": "MATH-MD-1120"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}3&2&1\\\\2&3&1\\\\1&1&2\\end{pmatrix}$ is",
+  "options": [
+   "a symmetric matrix",
+   "a diagonal matrix",
+   "a skew-symmetric matrix",
+   "an identity matrix"
+  ],
+  "answer": "A",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1121"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Inverse of a matrix",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the inverse of $A=\\begin{pmatrix}3&2\\\\1&0\\end{pmatrix}$.",
+  "options": [
+   "$-\\dfrac{1}{2}\\begin{pmatrix}0&2\\\\1&3\\end{pmatrix}$",
+   "$-\\dfrac{1}{2}\\begin{pmatrix}0&-1\\\\-2&3\\end{pmatrix}$",
+   "$-\\dfrac{1}{2}\\begin{pmatrix}0&-2\\\\-1&3\\end{pmatrix}$",
+   "$\\dfrac{1}{2}\\begin{pmatrix}0&-2\\\\-1&3\\end{pmatrix}$"
+  ],
+  "answer": "C",
+  "solution": "$|A|=-2$ and $\\text{adj}A=\\begin{pmatrix}0&-2\\\\-1&3\\end{pmatrix}$, so $A^{-1}=\\dfrac{1}{|A|}\\text{adj}A$.",
+  "id": "MATH-MD-1122"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}1&5&4\\\\0&1&5\\\\0&0&4\\end{pmatrix}$ is",
+  "options": [
+   "a symmetric matrix",
+   "a diagonal matrix",
+   "an upper triangular matrix",
+   "a skew-symmetric matrix"
+  ],
+  "answer": "C",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1123"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}3&1\\\\0&7\\end{pmatrix}$ is",
+  "options": [
+   "an upper triangular matrix",
+   "a skew-symmetric matrix",
+   "a diagonal matrix",
+   "a symmetric matrix"
+  ],
+  "answer": "A",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1124"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}4&0\\\\0&6\\end{pmatrix}$ is",
+  "options": [
+   "an identity matrix",
+   "a skew-symmetric matrix",
+   "a null (zero) matrix",
+   "a diagonal matrix"
+  ],
+  "answer": "D",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1125"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $A$ is a $2\\times3$ matrix and $B$ is a $3\\times1$ matrix, the order of $AB$ is",
+  "options": [
+   "$2\\times3$",
+   "$3\\times3$",
+   "$2\\times1$",
+   "$1\\times2$"
+  ],
+  "answer": "C",
+  "solution": "The product of $m\\times n$ and $n\\times p$ matrices has order $m\\times p$.",
+  "id": "MATH-MD-1126"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Linear systems",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Solve for $y$ using Cramer's rule: $4x+4y=-8$, $4x-4y=-16$.",
+  "options": [
+   "$\\dfrac{1}{2}$",
+   "$1$",
+   "$3$",
+   "$-2$"
+  ],
+  "answer": "B",
+  "solution": "$D=-32$, giving $x=-3$, $y=1$.",
+  "id": "MATH-MD-1127"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}0&2\\\\-2&0\\end{pmatrix}$ is",
+  "options": [
+   "a diagonal matrix",
+   "an identity matrix",
+   "a symmetric matrix",
+   "a skew-symmetric matrix"
+  ],
+  "answer": "D",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1128"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}1&0&0\\\\0&1&0\\\\0&0&1\\end{pmatrix}$ is",
+  "options": [
+   "a skew-symmetric matrix",
+   "a null (zero) matrix",
+   "a nilpotent matrix",
+   "an identity matrix"
+  ],
+  "answer": "D",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1129"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Determinants",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\begin{vmatrix}-1&-2&-3\\\\0&2&-1\\\\-2&-2&4\\end{vmatrix}$.",
+  "options": [
+   "$-22$",
+   "$-19$",
+   "$-24$",
+   "$-25$"
+  ],
+  "answer": "A",
+  "solution": "Expand along the first row: the determinant is $-22$.",
+  "id": "MATH-MD-1130"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $A$ is a $3\\times5$ matrix and $B$ is a $5\\times4$ matrix, the order of $AB$ is",
+  "options": [
+   "$4\\times3$",
+   "$3\\times4$",
+   "$3\\times5$",
+   "$5\\times5$"
+  ],
+  "answer": "B",
+  "solution": "The product of $m\\times n$ and $n\\times p$ matrices has order $m\\times p$.",
+  "id": "MATH-MD-1131"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Determinants",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\begin{vmatrix}-2&5&0\\\\3&2&0\\\\-3&0&-4\\end{vmatrix}$.",
+  "options": [
+   "$75$",
+   "$77$",
+   "$73$",
+   "$76$"
+  ],
+  "answer": "D",
+  "solution": "Expand along the first row: the determinant is $76$.",
+  "id": "MATH-MD-1132"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix multiplication",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}3&-2\\\\3&1\\end{pmatrix}$ and $B=\\begin{pmatrix}3&1\\\\2&4\\end{pmatrix}$, find $AB$.",
+  "options": [
+   "$\\begin{pmatrix}9&-2\\\\6&4\\end{pmatrix}$",
+   "$\\begin{pmatrix}5&-5\\\\-11&7\\end{pmatrix}$",
+   "$\\begin{pmatrix}5&11\\\\-5&7\\end{pmatrix}$",
+   "$\\begin{pmatrix}5&-5\\\\11&7\\end{pmatrix}$"
+  ],
+  "answer": "D",
+  "solution": "Row-by-column multiplication gives $AB=\\begin{pmatrix}5&-5\\\\11&7\\end{pmatrix}$.",
+  "id": "MATH-MD-1133"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $A$ is a $5\\times2$ matrix and $B$ is a $2\\times1$ matrix, the order of $AB$ is",
+  "options": [
+   "$5\\times2$",
+   "$2\\times2$",
+   "$5\\times1$",
+   "$1\\times5$"
+  ],
+  "answer": "C",
+  "solution": "The product of $m\\times n$ and $n\\times p$ matrices has order $m\\times p$.",
+  "id": "MATH-MD-1134"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix multiplication",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}1&4&1\\\\1&-1&1\\end{pmatrix}$ and $B=\\begin{pmatrix}1&2\\\\-1&1\\\\3&4\\end{pmatrix}$, find the entry in row 2, column 1 of $AB$.",
+  "options": [
+   "$6$",
+   "$15$",
+   "$5$",
+   "$2$"
+  ],
+  "answer": "C",
+  "solution": "Multiply row 2 of $A$ by column 1 of $B$ to get $5$.",
+  "id": "MATH-MD-1135"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $A$ is a $4\\times1$ matrix and $B$ is a $1\\times2$ matrix, the order of $AB$ is",
+  "options": [
+   "$1\\times1$",
+   "$4\\times2$",
+   "$4\\times1$",
+   "$2\\times4$"
+  ],
+  "answer": "B",
+  "solution": "The product of $m\\times n$ and $n\\times p$ matrices has order $m\\times p$.",
+  "id": "MATH-MD-1136"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $A$ is a $3\\times2$ matrix and $B$ is a $2\\times1$ matrix, the order of $AB$ is",
+  "options": [
+   "$2\\times2$",
+   "$1\\times3$",
+   "$3\\times2$",
+   "$3\\times1$"
+  ],
+  "answer": "D",
+  "solution": "The product of $m\\times n$ and $n\\times p$ matrices has order $m\\times p$.",
+  "id": "MATH-MD-1137"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Applications of matrices",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 3 pens and 3 notebooks cost Rs. 30, while 2 pens and 3 notebooks cost Rs. 22. Find the cost of a notebook.",
+  "options": [
+   "$1$",
+   "$3$",
+   "$2$",
+   "$\\dfrac{1}{2}$"
+  ],
+  "answer": "C",
+  "solution": "Solve $3x+3y=30$, $2x+3y=22$ (e.g. by Cramer's rule): $x=8$, $y=2$.",
+  "id": "MATH-MD-1138"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Determinants",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\begin{vmatrix}-2&3&4\\\\-4&1&5\\\\0&0&-2\\end{vmatrix}$.",
+  "options": [
+   "$-20$",
+   "$-\\dfrac{1}{20}$",
+   "$-18$",
+   "$-22$"
+  ],
+  "answer": "A",
+  "solution": "Expand along the first row: the determinant is $-20$.",
+  "id": "MATH-MD-1139"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Determinants",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\begin{vmatrix}1&-2&0\\\\0&0&1\\\\2&0&5\\end{vmatrix}$.",
+  "options": [
+   "$-4$",
+   "$4$",
+   "$-5$",
+   "$-3$"
+  ],
+  "answer": "A",
+  "solution": "Expand along the first row: the determinant is $-4$.",
+  "id": "MATH-MD-1140"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Inverse of a matrix",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the inverse of $A=\\begin{pmatrix}5&4\\\\5&3\\end{pmatrix}$.",
+  "options": [
+   "$-\\dfrac{1}{5}\\begin{pmatrix}3&-4\\\\-5&5\\end{pmatrix}$",
+   "$-\\dfrac{1}{5}\\begin{pmatrix}3&4\\\\5&5\\end{pmatrix}$",
+   "$-\\dfrac{1}{5}\\begin{pmatrix}5&4\\\\5&3\\end{pmatrix}$",
+   "$\\dfrac{1}{5}\\begin{pmatrix}3&-4\\\\-5&5\\end{pmatrix}$"
+  ],
+  "answer": "A",
+  "solution": "$|A|=-5$ and $\\text{adj}A=\\begin{pmatrix}3&-4\\\\-5&5\\end{pmatrix}$, so $A^{-1}=\\dfrac{1}{|A|}\\text{adj}A$.",
+  "id": "MATH-MD-1141"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrices and determinants concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix product $AB$ is defined when",
+  "options": [
+   "$A$ and $B$ have the same order",
+   "both are square",
+   "the number of columns of $A$ equals the number of rows of $B$",
+   "the number of rows of $A$ equals the number of rows of $B$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is the number of columns of $A$ equals the number of rows of $B$.",
+  "id": "MATH-MD-1142"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $A$ is a $1\\times3$ matrix and $B$ is a $3\\times5$ matrix, the order of $AB$ is",
+  "options": [
+   "$3\\times3$",
+   "$1\\times3$",
+   "$5\\times1$",
+   "$1\\times5$"
+  ],
+  "answer": "D",
+  "solution": "The product of $m\\times n$ and $n\\times p$ matrices has order $m\\times p$.",
+  "id": "MATH-MD-1143"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the products $AB$ and $BA$ exist when $A$ is $2\\times4$ and $B$ is $4\\times5$?",
+  "options": [
+   "neither exists",
+   "only $AB$ exists",
+   "both exist",
+   "only $BA$ exists"
+  ],
+  "answer": "B",
+  "solution": "$AB$ exists when columns of $A$ equal rows of $B$; similarly for $BA$.",
+  "id": "MATH-MD-1144"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrices and determinants concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The diagonal entries of a skew-symmetric matrix are",
+  "options": [
+   "all positive",
+   "all equal",
+   "all zero",
+   "all one"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is all zero.",
+  "id": "MATH-MD-1145"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Singular matrices",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "For what value of $k$ is the matrix $\\begin{pmatrix}2&2\\\\3&k\\end{pmatrix}$ singular?",
+  "options": [
+   "$-3$",
+   "$\\dfrac{3}{2}$",
+   "$3$",
+   "$2$"
+  ],
+  "answer": "C",
+  "solution": "A matrix is singular when $|A|=0$: $2k-6=0$, so $k=3$.",
+  "id": "MATH-MD-1146"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}6&0\\\\0&6\\end{pmatrix}$ is",
+  "options": [
+   "an identity matrix",
+   "a scalar matrix",
+   "a skew-symmetric matrix",
+   "a null (zero) matrix"
+  ],
+  "answer": "B",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1147"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Linear systems",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Solve for $y$ using Cramer's rule: $5x+4y=19$, $x-1y=2$.",
+  "options": [
+   "$-1$",
+   "$-2$",
+   "$1$",
+   "$0$"
+  ],
+  "answer": "C",
+  "solution": "$D=-9$, giving $x=3$, $y=1$.",
+  "id": "MATH-MD-1148"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Determinants",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\begin{vmatrix}-3&-8\\\\0&0\\end{vmatrix}$.",
+  "options": [
+   "$1$",
+   "$-2$",
+   "$-3$",
+   "$0$"
+  ],
+  "answer": "D",
+  "solution": "$ad-bc=(-3)(0)-(-8)(0)=0$.",
+  "id": "MATH-MD-1149"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix multiplication",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}3&-1\\\\-1&0\\end{pmatrix}$ and $B=\\begin{pmatrix}-3&0\\\\0&3\\end{pmatrix}$, find $AB$.",
+  "options": [
+   "$\\begin{pmatrix}3&0\\\\-9&-3\\end{pmatrix}$",
+   "$\\begin{pmatrix}-9&0\\\\0&0\\end{pmatrix}$",
+   "$\\begin{pmatrix}-9&-3\\\\3&0\\end{pmatrix}$",
+   "$\\begin{pmatrix}-9&3\\\\-3&0\\end{pmatrix}$"
+  ],
+  "answer": "C",
+  "solution": "Row-by-column multiplication gives $AB=\\begin{pmatrix}-9&-3\\\\3&0\\end{pmatrix}$.",
+  "id": "MATH-MD-1150"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Transpose and trace",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the trace of $\\begin{pmatrix}3&1\\\\3&1\\end{pmatrix}$.",
+  "options": [
+   "$-4$",
+   "$4$",
+   "$6$",
+   "$5$"
+  ],
+  "answer": "B",
+  "solution": "Trace is the sum of the diagonal entries: $4$.",
+  "id": "MATH-MD-1151"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Determinants",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\begin{vmatrix}-7&7\\\\2&9\\end{vmatrix}$.",
+  "options": [
+   "$-77$",
+   "$-49$",
+   "$-\\dfrac{1}{77}$",
+   "$-154$"
+  ],
+  "answer": "A",
+  "solution": "$ad-bc=(-7)(9)-(7)(2)=-77$.",
+  "id": "MATH-MD-1152"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix multiplication",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}0&4\\\\3&3\\end{pmatrix}$ and $B=\\begin{pmatrix}-2&-2\\\\-1&0\\end{pmatrix}$, find $AB$.",
+  "options": [
+   "$\\begin{pmatrix}-3&0\\\\-9&-6\\end{pmatrix}$",
+   "$\\begin{pmatrix}0&-8\\\\-3&0\\end{pmatrix}$",
+   "$\\begin{pmatrix}-4&0\\\\-9&-6\\end{pmatrix}$",
+   "$\\begin{pmatrix}-9&-6\\\\-4&0\\end{pmatrix}$"
+  ],
+  "answer": "C",
+  "solution": "Row-by-column multiplication gives $AB=\\begin{pmatrix}-4&0\\\\-9&-6\\end{pmatrix}$.",
+  "id": "MATH-MD-1153"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Linear systems",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Solve for $y$ using Cramer's rule: $2x+3y=4$, $2x-2y=-6$.",
+  "options": [
+   "$1$",
+   "$6$",
+   "$2$",
+   "$4$"
+  ],
+  "answer": "C",
+  "solution": "$D=-10$, giving $x=-1$, $y=2$.",
+  "id": "MATH-MD-1154"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Applications of matrices",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 3 pens and 2 notebooks cost Rs. 26, while 3 pens and 1 notebooks cost Rs. 22. Find the cost of a notebook.",
+  "options": [
+   "$5$",
+   "$4$",
+   "$8$",
+   "$2$"
+  ],
+  "answer": "B",
+  "solution": "Solve $3x+2y=26$, $3x+1y=22$ (e.g. by Cramer's rule): $x=6$, $y=4$.",
+  "id": "MATH-MD-1155"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Applications of matrices",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 1 pens and 1 notebooks cost Rs. 12, while 2 pens and 4 notebooks cost Rs. 42. Find the cost of a pen.",
+  "options": [
+   "$0$",
+   "$6$",
+   "$4$",
+   "$3$"
+  ],
+  "answer": "D",
+  "solution": "Solve $1x+1y=12$, $2x+4y=42$ (e.g. by Cramer's rule): $x=3$, $y=9$.",
+  "id": "MATH-MD-1156"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrices and determinants formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The inverse of an invertible matrix $A$ is",
+  "options": [
+   "$|A|\\,\\text{adj}A$",
+   "$A^T$",
+   "$\\dfrac{\\text{adj}A}{|A|^2}$",
+   "$\\dfrac{1}{|A|}\\,\\text{adj}A$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $\\dfrac{1}{|A|}\\,\\text{adj}A$.",
+  "id": "MATH-MD-1157"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Applications of matrices",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 3 pens and 3 notebooks cost Rs. 42, while 3 pens and 4 notebooks cost Rs. 48. Find the cost of a notebook.",
+  "options": [
+   "$12$",
+   "$6$",
+   "$5$",
+   "$-6$"
+  ],
+  "answer": "B",
+  "solution": "Solve $3x+3y=42$, $3x+4y=48$ (e.g. by Cramer's rule): $x=8$, $y=6$.",
+  "id": "MATH-MD-1158"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the products $AB$ and $BA$ exist when $A$ is $2\\times4$ and $B$ is $4\\times3$?",
+  "options": [
+   "neither exists",
+   "only $AB$ exists",
+   "both exist",
+   "only $BA$ exists"
+  ],
+  "answer": "B",
+  "solution": "$AB$ exists when columns of $A$ equal rows of $B$; similarly for $BA$.",
+  "id": "MATH-MD-1159"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix operations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}3&1&0\\\\0&-2&1\\\\4&1&-3\\end{pmatrix}$ and $B=\\begin{pmatrix}2&-1&1\\\\-3&1&-1\\\\-3&1&4\\end{pmatrix}$, find $2A+B$.",
+  "options": [
+   "$\\begin{pmatrix}8&1&1\\\\-3&-3&1\\\\5&3&-2\\end{pmatrix}$",
+   "$\\begin{pmatrix}8&-3&5\\\\1&-3&3\\\\1&1&-2\\end{pmatrix}$",
+   "$\\begin{pmatrix}8&1&1\\\\-2&-3&1\\\\5&3&-2\\end{pmatrix}$",
+   "$\\begin{pmatrix}8&1&1\\\\-4&-3&1\\\\5&3&-2\\end{pmatrix}$"
+  ],
+  "answer": "A",
+  "solution": "Operate entry by entry: $2A+B=\\begin{pmatrix}8&1&1\\\\-3&-3&1\\\\5&3&-2\\end{pmatrix}$.",
+  "id": "MATH-MD-1160"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix multiplication",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}-1&-2&-1\\\\2&-1&3\\end{pmatrix}$ and $B=\\begin{pmatrix}3&2\\\\1&0\\\\0&-1\\end{pmatrix}$, find the entry in row 1, column 1 of $AB$.",
+  "options": [
+   "$-15$",
+   "$-\\dfrac{5}{2}$",
+   "$-5$",
+   "$-10$"
+  ],
+  "answer": "C",
+  "solution": "Multiply row 1 of $A$ by column 1 of $B$ to get $-5$.",
+  "id": "MATH-MD-1161"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Determinants",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\begin{vmatrix}-6&3\\\\0&4\\end{vmatrix}$.",
+  "options": [
+   "$-24$",
+   "$-22$",
+   "$24$",
+   "$-21$"
+  ],
+  "answer": "A",
+  "solution": "$ad-bc=(-6)(4)-(3)(0)=-24$.",
+  "id": "MATH-MD-1162"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}3&3&6\\\\0&3&3\\\\0&0&6\\end{pmatrix}$ is",
+  "options": [
+   "a diagonal matrix",
+   "an upper triangular matrix",
+   "a skew-symmetric matrix",
+   "a symmetric matrix"
+  ],
+  "answer": "B",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1163"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix multiplication",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}-1&-3&3\\\\-1&-1&4\\end{pmatrix}$ and $B=\\begin{pmatrix}2&-3\\\\4&2\\\\1&-1\\end{pmatrix}$, find the entry in row 1, column 1 of $AB$.",
+  "options": [
+   "$-12$",
+   "$11$",
+   "$-10$",
+   "$-11$"
+  ],
+  "answer": "D",
+  "solution": "Multiply row 1 of $A$ by column 1 of $B$ to get $-11$.",
+  "id": "MATH-MD-1164"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the products $AB$ and $BA$ exist when $A$ is $3\\times2$ and $B$ is $2\\times1$?",
+  "options": [
+   "only $BA$ exists",
+   "both exist",
+   "only $AB$ exists",
+   "neither exists"
+  ],
+  "answer": "C",
+  "solution": "$AB$ exists when columns of $A$ equal rows of $B$; similarly for $BA$.",
+  "id": "MATH-MD-1165"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}0&1&5\\\\-1&0&4\\\\-5&-4&0\\end{pmatrix}$ is",
+  "options": [
+   "a symmetric matrix",
+   "an identity matrix",
+   "a skew-symmetric matrix",
+   "a diagonal matrix"
+  ],
+  "answer": "C",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1166"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Determinants",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\begin{vmatrix}4&5\\\\0&4\\end{vmatrix}$.",
+  "options": [
+   "$48$",
+   "$17$",
+   "$19$",
+   "$16$"
+  ],
+  "answer": "D",
+  "solution": "$ad-bc=(4)(4)-(5)(0)=16$.",
+  "id": "MATH-MD-1167"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Inverse of a matrix",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the inverse of $A=\\begin{pmatrix}2&-2\\\\-2&1\\end{pmatrix}$.",
+  "options": [
+   "$\\dfrac{1}{2}\\begin{pmatrix}1&2\\\\2&2\\end{pmatrix}$",
+   "$-\\dfrac{1}{2}\\begin{pmatrix}1&-2\\\\-2&2\\end{pmatrix}$",
+   "$-\\dfrac{1}{2}\\begin{pmatrix}1&2\\\\2&2\\end{pmatrix}$",
+   "$-\\dfrac{1}{2}\\begin{pmatrix}2&-2\\\\-2&1\\end{pmatrix}$"
+  ],
+  "answer": "C",
+  "solution": "$|A|=-2$ and $\\text{adj}A=\\begin{pmatrix}1&2\\\\2&2\\end{pmatrix}$, so $A^{-1}=\\dfrac{1}{|A|}\\text{adj}A$.",
+  "id": "MATH-MD-1168"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}4&0\\\\0&4\\end{pmatrix}$ is",
+  "options": [
+   "a null (zero) matrix",
+   "an identity matrix",
+   "a skew-symmetric matrix",
+   "a scalar matrix"
+  ],
+  "answer": "D",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1169"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrices and determinants concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A square matrix with $|A|=0$ is called",
+  "options": [
+   "a symmetric matrix",
+   "a singular matrix",
+   "an orthogonal matrix",
+   "an identity matrix"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is a singular matrix.",
+  "id": "MATH-MD-1170"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}1&3\\\\0&7\\end{pmatrix}$ is",
+  "options": [
+   "an upper triangular matrix",
+   "a diagonal matrix",
+   "a symmetric matrix",
+   "a skew-symmetric matrix"
+  ],
+  "answer": "A",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1171"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Inverse of a matrix",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the inverse of $A=\\begin{pmatrix}0&-1\\\\4&5\\end{pmatrix}$.",
+  "options": [
+   "$\\dfrac{1}{4}\\begin{pmatrix}5&1\\\\-4&0\\end{pmatrix}$",
+   "$\\dfrac{1}{4}\\begin{pmatrix}5&-1\\\\4&0\\end{pmatrix}$",
+   "$-\\dfrac{1}{4}\\begin{pmatrix}5&1\\\\-4&0\\end{pmatrix}$",
+   "$\\dfrac{1}{5}\\begin{pmatrix}5&1\\\\-4&0\\end{pmatrix}$"
+  ],
+  "answer": "A",
+  "solution": "$|A|=4$ and $\\text{adj}A=\\begin{pmatrix}5&1\\\\-4&0\\end{pmatrix}$, so $A^{-1}=\\dfrac{1}{|A|}\\text{adj}A$.",
+  "id": "MATH-MD-1172"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix operations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}5&0\\\\3&4\\end{pmatrix}$ and $B=\\begin{pmatrix}-2&-2\\\\-2&3\\end{pmatrix}$, find $A-B$.",
+  "options": [
+   "$\\begin{pmatrix}7&2\\\\5&1\\end{pmatrix}$",
+   "$\\begin{pmatrix}-7&2\\\\5&1\\end{pmatrix}$",
+   "$\\begin{pmatrix}7&5\\\\2&1\\end{pmatrix}$",
+   "$\\begin{pmatrix}7&2\\\\5&-1\\end{pmatrix}$"
+  ],
+  "answer": "A",
+  "solution": "Operate entry by entry: $A-B=\\begin{pmatrix}7&2\\\\5&1\\end{pmatrix}$.",
+  "id": "MATH-MD-1173"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrices and determinants concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A matrix $A$ with $A^2=0$ is called",
+  "options": [
+   "identity",
+   "idempotent",
+   "involutory",
+   "nilpotent"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is nilpotent.",
+  "id": "MATH-MD-1174"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the products $AB$ and $BA$ exist when $A$ is $2\\times5$ and $B$ is $5\\times1$?",
+  "options": [
+   "both exist",
+   "only $BA$ exists",
+   "only $AB$ exists",
+   "neither exists"
+  ],
+  "answer": "C",
+  "solution": "$AB$ exists when columns of $A$ equal rows of $B$; similarly for $BA$.",
+  "id": "MATH-MD-1175"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix operations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}4&-4\\\\-3&-1\\end{pmatrix}$ and $B=\\begin{pmatrix}0&-2\\\\1&-1\\end{pmatrix}$, find $A+B$.",
+  "options": [
+   "$\\begin{pmatrix}-2&-2\\\\4&-6\\end{pmatrix}$",
+   "$\\begin{pmatrix}4&6\\\\-2&-2\\end{pmatrix}$",
+   "$\\begin{pmatrix}4&-6\\\\-2&-2\\end{pmatrix}$",
+   "$\\begin{pmatrix}4&-6\\\\-2&-1\\end{pmatrix}$"
+  ],
+  "answer": "C",
+  "solution": "Operate entry by entry: $A+B=\\begin{pmatrix}4&-6\\\\-2&-2\\end{pmatrix}$.",
+  "id": "MATH-MD-1176"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Inverse of a matrix",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the inverse of $A=\\begin{pmatrix}5&1\\\\-1&0\\end{pmatrix}$.",
+  "options": [
+   "$\\begin{pmatrix}0&-1\\\\1&5\\end{pmatrix}$",
+   "$\\begin{pmatrix}0&1\\\\-1&5\\end{pmatrix}$",
+   "$\\begin{pmatrix}5&1\\\\-1&0\\end{pmatrix}$",
+   "$-\\begin{pmatrix}0&-1\\\\1&5\\end{pmatrix}$"
+  ],
+  "answer": "A",
+  "solution": "$|A|=1$ and $\\text{adj}A=\\begin{pmatrix}0&-1\\\\1&5\\end{pmatrix}$, so $A^{-1}=\\dfrac{1}{|A|}\\text{adj}A$.",
+  "id": "MATH-MD-1177"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrices and determinants concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A matrix $A$ satisfying $A^2=I$ is called",
+  "options": [
+   "nilpotent",
+   "singular",
+   "idempotent",
+   "involutory"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is involutory.",
+  "id": "MATH-MD-1178"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $A$ is a $2\\times3$ matrix and $B$ is a $3\\times4$ matrix, the order of $AB$ is",
+  "options": [
+   "$2\\times4$",
+   "$3\\times3$",
+   "$4\\times2$",
+   "$2\\times3$"
+  ],
+  "answer": "A",
+  "solution": "The product of $m\\times n$ and $n\\times p$ matrices has order $m\\times p$.",
+  "id": "MATH-MD-1179"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Inverse of a matrix",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the inverse of $A=\\begin{pmatrix}-4&3\\\\1&-1\\end{pmatrix}$.",
+  "options": [
+   "$-\\begin{pmatrix}-1&-3\\\\-1&-4\\end{pmatrix}$",
+   "$\\begin{pmatrix}-4&3\\\\1&-1\\end{pmatrix}$",
+   "$\\begin{pmatrix}-1&-1\\\\-3&-4\\end{pmatrix}$",
+   "$\\begin{pmatrix}-1&-3\\\\-1&-4\\end{pmatrix}$"
+  ],
+  "answer": "D",
+  "solution": "$|A|=1$ and $\\text{adj}A=\\begin{pmatrix}-1&-3\\\\-1&-4\\end{pmatrix}$, so $A^{-1}=\\dfrac{1}{|A|}\\text{adj}A$.",
+  "id": "MATH-MD-1180"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Applications of matrices",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 2 pens and 2 notebooks cost Rs. 20, while 4 pens and 3 notebooks cost Rs. 38. Find the cost of a pen.",
+  "options": [
+   "$-8$",
+   "$8$",
+   "$7$",
+   "$\\dfrac{1}{8}$"
+  ],
+  "answer": "B",
+  "solution": "Solve $2x+2y=20$, $4x+3y=38$ (e.g. by Cramer's rule): $x=8$, $y=2$.",
+  "id": "MATH-MD-1181"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}5&5\\\\5&4\\end{pmatrix}$ is",
+  "options": [
+   "an identity matrix",
+   "a symmetric matrix",
+   "a diagonal matrix",
+   "a skew-symmetric matrix"
+  ],
+  "answer": "B",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1182"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}3&0\\\\0&1\\end{pmatrix}$ is",
+  "options": [
+   "a skew-symmetric matrix",
+   "a diagonal matrix",
+   "an identity matrix",
+   "a null (zero) matrix"
+  ],
+  "answer": "B",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1183"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}7&1&7\\\\0&7&1\\\\0&0&7\\end{pmatrix}$ is",
+  "options": [
+   "an upper triangular matrix",
+   "a symmetric matrix",
+   "a diagonal matrix",
+   "a skew-symmetric matrix"
+  ],
+  "answer": "A",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1184"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}2&0&0\\\\0&2&0\\\\0&0&2\\end{pmatrix}$ is",
+  "options": [
+   "an identity matrix",
+   "a scalar matrix",
+   "a skew-symmetric matrix",
+   "a null (zero) matrix"
+  ],
+  "answer": "B",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1185"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}7&4\\\\4&3\\end{pmatrix}$ is",
+  "options": [
+   "a diagonal matrix",
+   "a symmetric matrix",
+   "an identity matrix",
+   "a skew-symmetric matrix"
+  ],
+  "answer": "B",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1186"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix operations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}5&-3&-4\\\\-2&4&-4\\\\-4&2&0\\end{pmatrix}$ and $B=\\begin{pmatrix}2&-2&-1\\\\1&2&1\\\\5&-4&4\\end{pmatrix}$, find $A-B$.",
+  "options": [
+   "$\\begin{pmatrix}-3&2&-5\\\\3&-1&-3\\\\-9&6&-4\\end{pmatrix}$",
+   "$\\begin{pmatrix}3&-1&-3\\\\-3&2&-5\\\\-9&6&-4\\end{pmatrix}$",
+   "$\\begin{pmatrix}3&-3&-9\\\\-1&2&6\\\\-3&-5&-4\\end{pmatrix}$",
+   "$\\begin{pmatrix}3&-1&-3\\\\-3&2&-5\\\\-9&6&-3\\end{pmatrix}$"
+  ],
+  "answer": "B",
+  "solution": "Operate entry by entry: $A-B=\\begin{pmatrix}3&-1&-3\\\\-3&2&-5\\\\-9&6&-4\\end{pmatrix}$.",
+  "id": "MATH-MD-1187"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Singular matrices",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "For what value of $k$ is the matrix $\\begin{pmatrix}4&1\\\\4&k\\end{pmatrix}$ singular?",
+  "options": [
+   "$1$",
+   "$0$",
+   "$2$",
+   "$3$"
+  ],
+  "answer": "A",
+  "solution": "A matrix is singular when $|A|=0$: $4k-4=0$, so $k=1$.",
+  "id": "MATH-MD-1188"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrices and determinants concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Matrix multiplication is",
+  "options": [
+   "not associative",
+   "associative",
+   "commutative always",
+   "undefined for square matrices"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is associative.",
+  "id": "MATH-MD-1189"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Determinants",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\begin{vmatrix}-9&8\\\\-9&-8\\end{vmatrix}$.",
+  "options": [
+   "$144$",
+   "$142$",
+   "$141$",
+   "$143$"
+  ],
+  "answer": "A",
+  "solution": "$ad-bc=(-9)(-8)-(8)(-9)=144$.",
+  "id": "MATH-MD-1190"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrices and determinants concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The identity matrix $I$ satisfies",
+  "options": [
+   "$AI=I$",
+   "$AI=0$",
+   "$AI=A^T$",
+   "$AI=IA=A$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $AI=IA=A$.",
+  "id": "MATH-MD-1191"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Inverse of a matrix",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the inverse of $A=\\begin{pmatrix}1&-2\\\\0&5\\end{pmatrix}$.",
+  "options": [
+   "$\\dfrac{1}{5}\\begin{pmatrix}5&-2\\\\0&1\\end{pmatrix}$",
+   "$\\dfrac{1}{5}\\begin{pmatrix}5&0\\\\2&1\\end{pmatrix}$",
+   "$\\dfrac{1}{5}\\begin{pmatrix}5&2\\\\0&1\\end{pmatrix}$",
+   "$\\dfrac{1}{5}\\begin{pmatrix}1&-2\\\\0&5\\end{pmatrix}$"
+  ],
+  "answer": "C",
+  "solution": "$|A|=5$ and $\\text{adj}A=\\begin{pmatrix}5&2\\\\0&1\\end{pmatrix}$, so $A^{-1}=\\dfrac{1}{|A|}\\text{adj}A$.",
+  "id": "MATH-MD-1192"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Determinants",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\begin{vmatrix}2&3&4\\\\4&-1&3\\\\-3&-1&-2\\end{vmatrix}$.",
+  "options": [
+   "$-\\dfrac{1}{21}$",
+   "$-21$",
+   "$21$",
+   "$-23$"
+  ],
+  "answer": "B",
+  "solution": "Expand along the first row: the determinant is $-21$.",
+  "id": "MATH-MD-1193"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrices and determinants concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A square matrix $A$ is invertible if and only if",
+  "options": [
+   "$|A|\\neq0$",
+   "$A$ is symmetric",
+   "$|A|=0$",
+   "$A=A^T$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $|A|\\neq0$.",
+  "id": "MATH-MD-1194"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Applications of matrices",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 1 pens and 1 notebooks cost Rs. 12, while 1 pens and 2 notebooks cost Rs. 17. Find the cost of a notebook.",
+  "options": [
+   "$4$",
+   "$2$",
+   "$\\dfrac{1}{5}$",
+   "$5$"
+  ],
+  "answer": "D",
+  "solution": "Solve $1x+1y=12$, $1x+2y=17$ (e.g. by Cramer's rule): $x=7$, $y=5$.",
+  "id": "MATH-MD-1195"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}5&0&0\\\\0&5&0\\\\0&0&5\\end{pmatrix}$ is",
+  "options": [
+   "an identity matrix",
+   "a scalar matrix",
+   "a null (zero) matrix",
+   "a skew-symmetric matrix"
+  ],
+  "answer": "B",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1196"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The matrix $\\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}$ is",
+  "options": [
+   "a nilpotent matrix",
+   "an identity matrix",
+   "a null (zero) matrix",
+   "a skew-symmetric matrix"
+  ],
+  "answer": "B",
+  "solution": "Compare its entries with the definition.",
+  "id": "MATH-MD-1197"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Inverse of a matrix",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the inverse of $A=\\begin{pmatrix}-1&-3\\\\1&2\\end{pmatrix}$.",
+  "options": [
+   "$\\begin{pmatrix}2&3\\\\-1&-1\\end{pmatrix}$",
+   "$-\\begin{pmatrix}2&3\\\\-1&-1\\end{pmatrix}$",
+   "$\\begin{pmatrix}-1&-3\\\\1&2\\end{pmatrix}$",
+   "$\\begin{pmatrix}2&-3\\\\1&-1\\end{pmatrix}$"
+  ],
+  "answer": "A",
+  "solution": "$|A|=1$ and $\\text{adj}A=\\begin{pmatrix}2&3\\\\-1&-1\\end{pmatrix}$, so $A^{-1}=\\dfrac{1}{|A|}\\text{adj}A$.",
+  "id": "MATH-MD-1198"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix multiplication",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}-1&0\\\\-3&-3\\end{pmatrix}$ and $B=\\begin{pmatrix}2&-1\\\\0&2\\end{pmatrix}$, find $AB$.",
+  "options": [
+   "$\\begin{pmatrix}-2&1\\\\-6&-3\\end{pmatrix}$",
+   "$\\begin{pmatrix}1&3\\\\-6&-6\\end{pmatrix}$",
+   "$\\begin{pmatrix}-6&-3\\\\-2&1\\end{pmatrix}$",
+   "$\\begin{pmatrix}-2&1\\\\-6&-1\\end{pmatrix}$"
+  ],
+  "answer": "A",
+  "solution": "Row-by-column multiplication gives $AB=\\begin{pmatrix}-2&1\\\\-6&-3\\end{pmatrix}$.",
+  "id": "MATH-MD-1199"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix multiplication",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}3&3\\\\3&1\\end{pmatrix}$ and $B=\\begin{pmatrix}-1&-1\\\\-3&2\\end{pmatrix}$, find $AB$.",
+  "options": [
+   "$\\begin{pmatrix}-12&3\\\\-5&-1\\end{pmatrix}$",
+   "$\\begin{pmatrix}-6&-4\\\\-3&-7\\end{pmatrix}$",
+   "$\\begin{pmatrix}-12&-3\\\\-6&-1\\end{pmatrix}$",
+   "$\\begin{pmatrix}-12&3\\\\-6&-1\\end{pmatrix}$"
+  ],
+  "answer": "D",
+  "solution": "Row-by-column multiplication gives $AB=\\begin{pmatrix}-12&3\\\\-6&-1\\end{pmatrix}$.",
+  "id": "MATH-MD-1200"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrix operations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $A=\\begin{pmatrix}-4&-3\\\\-1&5\\end{pmatrix}$ and $B=\\begin{pmatrix}5&1\\\\3&4\\end{pmatrix}$, find $A+B$.",
+  "options": [
+   "$\\begin{pmatrix}1&-2\\\\2&-9\\end{pmatrix}$",
+   "$\\begin{pmatrix}1&-2\\\\2&9\\end{pmatrix}$",
+   "$\\begin{pmatrix}1&-1\\\\2&9\\end{pmatrix}$",
+   "$\\begin{pmatrix}2&9\\\\1&-2\\end{pmatrix}$"
+  ],
+  "answer": "B",
+  "solution": "Operate entry by entry: $A+B=\\begin{pmatrix}1&-2\\\\2&9\\end{pmatrix}$.",
+  "id": "MATH-MD-1201"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $A$ is a $1\\times2$ matrix and $B$ is a $2\\times5$ matrix, the order of $AB$ is",
+  "options": [
+   "$2\\times2$",
+   "$1\\times2$",
+   "$1\\times5$",
+   "$5\\times1$"
+  ],
+  "answer": "C",
+  "solution": "The product of $m\\times n$ and $n\\times p$ matrices has order $m\\times p$.",
+  "id": "MATH-MD-1202"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the products $AB$ and $BA$ exist when $A$ is $5\\times1$ and $B$ is $1\\times4$?",
+  "options": [
+   "only $BA$ exists",
+   "both exist",
+   "only $AB$ exists",
+   "neither exists"
+  ],
+  "answer": "C",
+  "solution": "$AB$ exists when columns of $A$ equal rows of $B$; similarly for $BA$.",
+  "id": "MATH-MD-1203"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Singular matrices",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "For what value of $k$ is the matrix $\\begin{pmatrix}4&2\\\\1&k\\end{pmatrix}$ singular?",
+  "options": [
+   "$\\dfrac{5}{2}$",
+   "$\\dfrac{1}{2}$",
+   "$-\\dfrac{5}{2}$",
+   "$2$"
+  ],
+  "answer": "B",
+  "solution": "A matrix is singular when $|A|=0$: $4k-2=0$, so $k=\\dfrac{1}{2}$.",
+  "id": "MATH-MD-1204"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Applications of matrices",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 4 pens and 4 notebooks cost Rs. 68, while 3 pens and 2 notebooks cost Rs. 42. Find the cost of a notebook.",
+  "options": [
+   "$7$",
+   "$12$",
+   "$9$",
+   "$18$"
+  ],
+  "answer": "C",
+  "solution": "Solve $4x+4y=68$, $3x+2y=42$ (e.g. by Cramer's rule): $x=8$, $y=9$.",
+  "id": "MATH-MD-1205"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Properties of determinants",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $|A|=3$, find $|A^T|$.",
+  "options": [
+   "$5$",
+   "$3$",
+   "$\\dfrac{3}{2}$",
+   "$\\dfrac{1}{3}$"
+  ],
+  "answer": "B",
+  "solution": "$|A^T|=|A|=3$.",
+  "id": "MATH-MD-1206"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Matrices and determinants formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "For an $n\\times n$ matrix, $|kA|$ equals",
+  "options": [
+   "$k^n|A|$",
+   "$k|A|$",
+   "$|A|^k$",
+   "$k^2|A|$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $k^n|A|$.",
+  "id": "MATH-MD-1207"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Order and types of matrices",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the products $AB$ and $BA$ exist when $A$ is $4\\times3$ and $B$ is $3\\times2$?",
+  "options": [
+   "only $AB$ exists",
+   "both exist",
+   "only $BA$ exists",
+   "neither exists"
+  ],
+  "answer": "A",
+  "solution": "$AB$ exists when columns of $A$ equal rows of $B$; similarly for $BA$.",
+  "id": "MATH-MD-1208"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Determinants",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Evaluate $\\begin{vmatrix}3&0&-1\\\\-1&5&3\\\\-1&2&3\\end{vmatrix}$.",
+  "options": [
+   "$21$",
+   "$72$",
+   "$24$",
+   "$12$"
+  ],
+  "answer": "C",
+  "solution": "Expand along the first row: the determinant is $24$.",
+  "id": "MATH-MD-1209"
+ },
+ {
+  "topic": "Matrices & Determinants",
+  "subtopic": "Linear systems",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Solve for $y$ using Cramer's rule: $3x+5y=7$, $x-2y=6$.",
+  "options": [
+   "$-1$",
+   "$-2$",
+   "$2$",
+   "$-3$"
+  ],
+  "answer": "A",
+  "solution": "$D=-11$, giving $x=4$, $y=-1$.",
+  "id": "MATH-MD-1210"
+ }
+]

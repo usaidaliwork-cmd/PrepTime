@@ -1,0 +1,2252 @@
+[
+ {
+  "id": "ENG-GR-1001",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "She insisted ______ paying the bill.",
+  "options": [
+   "at",
+   "in",
+   "for",
+   "on"
+  ],
+  "answer": "D",
+  "solution": "The correct phrase is \"insist on\"."
+ },
+ {
+  "id": "ENG-GR-1002",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "I am fond ______ classical music.",
+  "options": [
+   "with",
+   "to",
+   "for",
+   "of"
+  ],
+  "answer": "D",
+  "solution": "The correct phrase is \"fond of\"."
+ },
+ {
+  "id": "ENG-GR-1003",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "I saw ______ one-eyed man near the gate.",
+  "options": [
+   "an",
+   "no article",
+   "the",
+   "a"
+  ],
+  "answer": "D",
+  "solution": "\"One\" begins with a consonant sound (w), so use \"a\"."
+ },
+ {
+  "id": "ENG-GR-1004",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "The girl ______ bag was stolen reported it.",
+  "options": [
+   "whose",
+   "which",
+   "whom",
+   "who"
+  ],
+  "answer": "A",
+  "solution": "\"Whose\" shows possession."
+ },
+ {
+  "id": "ENG-GR-1005",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "I wish I ______ more time.",
+  "options": [
+   "has",
+   "would have",
+   "had",
+   "have"
+  ],
+  "answer": "C",
+  "solution": "\"Wish\" about the present uses the past tense."
+ },
+ {
+  "id": "ENG-GR-1006",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "The cat jumped ______ the table.",
+  "options": [
+   "at",
+   "in",
+   "onto",
+   "into"
+  ],
+  "answer": "C",
+  "solution": "\"Onto\" shows movement to a surface."
+ },
+ {
+  "id": "ENG-GR-1007",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "I will wait here ______ you return.",
+  "options": [
+   "until",
+   "unless",
+   "though",
+   "since"
+  ],
+  "answer": "A",
+  "solution": "\"Until\" shows time up to a point."
+ },
+ {
+  "id": "ENG-GR-1008",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "My brother and ______ are going to the match.",
+  "options": [
+   "me",
+   "mine",
+   "I",
+   "myself"
+  ],
+  "answer": "C",
+  "solution": "The subject pronoun \"I\" is needed."
+ },
+ {
+  "id": "ENG-GR-1009",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "This is the ______ of the two books.",
+  "options": [
+   "more good",
+   "better",
+   "best",
+   "good"
+  ],
+  "answer": "B",
+  "solution": "Comparing two things uses the comparative."
+ },
+ {
+  "id": "ENG-GR-1010",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Which sentence is grammatically correct?",
+  "options": [
+   "The teacher, along with her students, have gone on a trip.",
+   "The teacher, along with her students, is going on a trip.",
+   "The teacher, along with her students, are going on a trip.",
+   "The teacher along with her students were going on a trip."
+  ],
+  "answer": "B",
+  "solution": "\"Along with\" does not change the number of the subject."
+ },
+ {
+  "id": "ENG-GR-1011",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "So loud was the music ______ we could not talk.",
+  "options": [
+   "which",
+   "than",
+   "that",
+   "as"
+  ],
+  "answer": "C",
+  "solution": "\"So ... that\" shows result."
+ },
+ {
+  "id": "ENG-GR-1012",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "She ______ to Lahore twice this year.",
+  "options": [
+   "has been",
+   "had been",
+   "was",
+   "is"
+  ],
+  "answer": "A",
+  "solution": "\"This year\" (unfinished time) takes the present perfect."
+ },
+ {
+  "id": "ENG-GR-1013",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "She is kind, generous, and ______.",
+  "options": [
+   "helping",
+   "helpful",
+   "helps",
+   "help"
+  ],
+  "answer": "B",
+  "solution": "Adjectives in a list must be parallel."
+ },
+ {
+  "id": "ENG-GR-1014",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "She runs as ______ as her sister.",
+  "options": [
+   "fast",
+   "more fast",
+   "fastest",
+   "faster"
+  ],
+  "answer": "A",
+  "solution": "\"As ... as\" uses the base adjective or adverb."
+ },
+ {
+  "id": "ENG-GR-1015",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Water ______ at 100 degrees Celsius.",
+  "options": [
+   "boils",
+   "is boiling",
+   "has boiled",
+   "boiled"
+  ],
+  "answer": "A",
+  "solution": "A scientific fact uses the present simple."
+ },
+ {
+  "id": "ENG-GR-1016",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "He decided ______ the job.",
+  "options": [
+   "quitting",
+   "quit",
+   "to quit",
+   "to quitting"
+  ],
+  "answer": "C",
+  "solution": "\"Decide\" is followed by an infinitive."
+ },
+ {
+  "id": "ENG-GR-1017",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "He said, \"I saw her yesterday.\" He said that he ______ her the day before.",
+  "options": [
+   "had seen",
+   "has seen",
+   "sees",
+   "saw"
+  ],
+  "answer": "A",
+  "solution": "The past tense shifts to the past perfect."
+ },
+ {
+  "id": "ENG-GR-1018",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "He ______ have missed the bus; he is not here.",
+  "options": [
+   "should",
+   "must",
+   "would",
+   "will"
+  ],
+  "answer": "B",
+  "solution": "\"Must have\" expresses a logical deduction."
+ },
+ {
+  "id": "ENG-GR-1019",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Which sentence is correct?",
+  "options": [
+   "She has been teaching here for ten years.",
+   "She is teaching here since ten years.",
+   "She was teaching here for ten years.",
+   "She teaches here since ten years."
+  ],
+  "answer": "A",
+  "solution": "\"For\" + a period needs the present perfect continuous."
+ },
+ {
+  "id": "ENG-GR-1020",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "The window ______ by the boys yesterday.",
+  "options": [
+   "has broken",
+   "were broken",
+   "was broken",
+   "broke"
+  ],
+  "answer": "C",
+  "solution": "The singular subject needs the passive \"was broken\"."
+ },
+ {
+  "id": "ENG-GR-1021",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Physics ______ the study of matter and energy.",
+  "options": [
+   "were",
+   "have been",
+   "is",
+   "are"
+  ],
+  "answer": "C",
+  "solution": "Names of subjects ending in -s take a singular verb."
+ },
+ {
+  "id": "ENG-GR-1022",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "By next year, he ______ his degree.",
+  "options": [
+   "has completed",
+   "will complete",
+   "will have completed",
+   "completed"
+  ],
+  "answer": "C",
+  "solution": "An action finished before a future time uses the future perfect."
+ },
+ {
+  "id": "ENG-GR-1023",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "I ______ him since last Monday.",
+  "options": [
+   "have not seen",
+   "am not seeing",
+   "do not see",
+   "did not see"
+  ],
+  "answer": "A",
+  "solution": "\"Since\" with a past point needs the present perfect."
+ },
+ {
+  "id": "ENG-GR-1024",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "He said, \"I have finished my work.\" He said that he ______ his work.",
+  "options": [
+   "finished",
+   "had finished",
+   "will finish",
+   "has finished"
+  ],
+  "answer": "B",
+  "solution": "Present perfect shifts to past perfect in reported speech."
+ },
+ {
+  "id": "ENG-GR-1025",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "The meeting was postponed ______ heavy rain.",
+  "options": [
+   "although",
+   "because",
+   "despite",
+   "because of"
+  ],
+  "answer": "D",
+  "solution": "\"Because of\" is followed by a noun phrase."
+ },
+ {
+  "id": "ENG-GR-1026",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "They avoided ______ the topic.",
+  "options": [
+   "to discussing",
+   "discuss",
+   "to discuss",
+   "discussing"
+  ],
+  "answer": "D",
+  "solution": "\"Avoid\" is followed by a gerund."
+ },
+ {
+  "id": "ENG-GR-1027",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "She is ______ than her sister.",
+  "options": [
+   "most tall",
+   "more tall",
+   "tallest",
+   "taller"
+  ],
+  "answer": "D",
+  "solution": "Short adjectives add -er for the comparative."
+ },
+ {
+  "id": "ENG-GR-1028",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "I prefer tea ______ coffee.",
+  "options": [
+   "to",
+   "from",
+   "than",
+   "over"
+  ],
+  "answer": "A",
+  "solution": "\"Prefer\" is followed by \"to\"."
+ },
+ {
+  "id": "ENG-GR-1029",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Which sentence uses the correct form of the verb?",
+  "options": [
+   "I have already ate lunch.",
+   "I already eaten lunch.",
+   "I have already eaten lunch.",
+   "I already have eat lunch."
+  ],
+  "answer": "C",
+  "solution": "The present perfect uses the past participle \"eaten\"."
+ },
+ {
+  "id": "ENG-GR-1030",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Ten kilometres ______ a long distance to walk.",
+  "options": [
+   "are",
+   "have been",
+   "is",
+   "were"
+  ],
+  "answer": "C",
+  "solution": "A distance is treated as a single unit."
+ },
+ {
+  "id": "ENG-GR-1031",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "The new policy is simple, effective, and ______.",
+  "options": [
+   "affording",
+   "affordably",
+   "affordable",
+   "afford"
+  ],
+  "answer": "C",
+  "solution": "Adjectives in a list must be parallel."
+ },
+ {
+  "id": "ENG-GR-1032",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Look! The baby ______.",
+  "options": [
+   "slept",
+   "is sleeping",
+   "sleeps",
+   "has slept"
+  ],
+  "answer": "B",
+  "solution": "\"Look!\" signals an action happening now, so use the present continuous."
+ },
+ {
+  "id": "ENG-GR-1033",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "I ______ my homework when the power went out.",
+  "options": [
+   "did",
+   "do",
+   "have done",
+   "was doing"
+  ],
+  "answer": "D",
+  "solution": "An action in progress that was interrupted takes the past continuous."
+ },
+ {
+  "id": "ENG-GR-1034",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "The dog wagged ______ tail.",
+  "options": [
+   "its'",
+   "their",
+   "its",
+   "it's"
+  ],
+  "answer": "C",
+  "solution": "\"Its\" is the possessive; \"it's\" means \"it is\"."
+ },
+ {
+  "id": "ENG-GR-1035",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "He asked, \"Where do you live?\" He asked me where I ______.",
+  "options": [
+   "live",
+   "lived",
+   "am living",
+   "do live"
+  ],
+  "answer": "B",
+  "solution": "In reported questions the tense shifts back and word order is normal."
+ },
+ {
+  "id": "ENG-GR-1036",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "One of my friends ______ visiting tomorrow.",
+  "options": [
+   "are",
+   "is",
+   "were",
+   "have been"
+  ],
+  "answer": "B",
+  "solution": "\"One\" is the subject, so the verb is singular."
+ },
+ {
+  "id": "ENG-GR-1037",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Which sentence is correct?",
+  "options": [
+   "The children is playing in the garden.",
+   "The children are playing in the garden.",
+   "The children plays in the garden.",
+   "The childrens are playing in the garden."
+  ],
+  "answer": "B",
+  "solution": "\"Children\" is plural and takes \"are\"."
+ },
+ {
+  "id": "ENG-GR-1038",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "The book ______ cover is torn belongs to me.",
+  "options": [
+   "which",
+   "whom",
+   "whose",
+   "who"
+  ],
+  "answer": "C",
+  "solution": "\"Whose\" shows possession."
+ },
+ {
+  "id": "ENG-GR-1039",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "He enjoys playing cricket and ______ football.",
+  "options": [
+   "watch",
+   "watching",
+   "watched",
+   "to watch"
+  ],
+  "answer": "B",
+  "solution": "The two gerunds must be parallel."
+ },
+ {
+  "id": "ENG-GR-1040",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Mathematics ______ my favourite subject.",
+  "options": [
+   "were",
+   "have been",
+   "are",
+   "is"
+  ],
+  "answer": "D",
+  "solution": "Names of subjects ending in -s take a singular verb."
+ },
+ {
+  "id": "ENG-GR-1041",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "He managed ______ the exam without any help.",
+  "options": [
+   "to pass",
+   "to passing",
+   "pass",
+   "passing"
+  ],
+  "answer": "A",
+  "solution": "\"Manage\" is followed by an infinitive."
+ },
+ {
+  "id": "ENG-GR-1042",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "If it rains tomorrow, we ______ the picnic.",
+  "options": [
+   "cancelled",
+   "will cancel",
+   "would have cancelled",
+   "would cancel"
+  ],
+  "answer": "B",
+  "solution": "First conditional: if + present simple, will + verb."
+ },
+ {
+  "id": "ENG-GR-1043",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "The prize was given to ______ who worked hardest.",
+  "options": [
+   "whoever",
+   "who ever",
+   "whom",
+   "whomever"
+  ],
+  "answer": "A",
+  "solution": "\"Whoever\" is the subject of \"worked\"."
+ },
+ {
+  "id": "ENG-GR-1044",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "The police ______ arrested the suspect.",
+  "options": [
+   "is",
+   "have",
+   "was",
+   "has"
+  ],
+  "answer": "B",
+  "solution": "\"The police\" is plural."
+ },
+ {
+  "id": "ENG-GR-1045",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Either the teacher or the students ______ responsible.",
+  "options": [
+   "is",
+   "was",
+   "are",
+   "has been"
+  ],
+  "answer": "C",
+  "solution": "The verb agrees with the nearer subject, \"students\"."
+ },
+ {
+  "id": "ENG-GR-1046",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "She has been working here ______ 2018.",
+  "options": [
+   "for",
+   "since",
+   "during",
+   "from"
+  ],
+  "answer": "B",
+  "solution": "\"Since\" is used with a point in time."
+ },
+ {
+  "id": "ENG-GR-1047",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "She is married ______ a doctor.",
+  "options": [
+   "by",
+   "with",
+   "from",
+   "to"
+  ],
+  "answer": "D",
+  "solution": "The correct phrase is \"married to\"."
+ },
+ {
+  "id": "ENG-GR-1048",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "She said, \"I will call you tomorrow.\" She said that she would call me ______.",
+  "options": [
+   "the next day",
+   "today",
+   "tomorrow",
+   "yesterday"
+  ],
+  "answer": "A",
+  "solution": "\"Tomorrow\" becomes \"the next day\" in reported speech."
+ },
+ {
+  "id": "ENG-GR-1049",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "She was tired; ______, she went to bed early.",
+  "options": [
+   "however",
+   "despite",
+   "although",
+   "therefore"
+  ],
+  "answer": "D",
+  "solution": "The second clause is a result of the first."
+ },
+ {
+  "id": "ENG-GR-1050",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "To read widely, to think deeply, and ______ are good habits.",
+  "options": [
+   "write clearly",
+   "writing clearly",
+   "written clearly",
+   "to write clearly"
+  ],
+  "answer": "D",
+  "solution": "The infinitive forms must be parallel."
+ },
+ {
+  "id": "ENG-GR-1051",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "He is too weak ______ the heavy box.",
+  "options": [
+   "lifting",
+   "for lifting",
+   "to lift",
+   "lift"
+  ],
+  "answer": "C",
+  "solution": "\"Too ... to\" is followed by an infinitive."
+ },
+ {
+  "id": "ENG-GR-1052",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "He is ______ intelligent than his brother.",
+  "options": [
+   "most",
+   "more",
+   "very",
+   "much"
+  ],
+  "answer": "B",
+  "solution": "\"More ... than\" compares two things."
+ },
+ {
+  "id": "ENG-GR-1053",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "He plays ______ guitar very well.",
+  "options": [
+   "an",
+   "no article",
+   "the",
+   "a"
+  ],
+  "answer": "C",
+  "solution": "Musical instruments take \"the\"."
+ },
+ {
+  "id": "ENG-GR-1054",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "She ______ speak three languages when she was ten.",
+  "options": [
+   "must",
+   "should",
+   "can",
+   "could"
+  ],
+  "answer": "D",
+  "solution": "\"Could\" expresses past ability."
+ },
+ {
+  "id": "ENG-GR-1055",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Choose the correct sentence.",
+  "options": [
+   "She does not know what to do.",
+   "She not does know what to do.",
+   "She do not know what to do.",
+   "She does not knows what to do."
+  ],
+  "answer": "A",
+  "solution": "\"Does\" is followed by the base form of the verb."
+ },
+ {
+  "id": "ENG-GR-1056",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Everyone ______ to bring an identity card.",
+  "options": [
+   "has",
+   "were",
+   "have",
+   "are"
+  ],
+  "answer": "A",
+  "solution": "\"Everyone\" is singular."
+ },
+ {
+  "id": "ENG-GR-1057",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "If she had studied harder, she ______ the exam.",
+  "options": [
+   "would pass",
+   "had passed",
+   "will pass",
+   "would have passed"
+  ],
+  "answer": "D",
+  "solution": "Third conditional: had + past participle, would have + past participle."
+ },
+ {
+  "id": "ENG-GR-1058",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "She suggested ______ to the museum.",
+  "options": [
+   "going",
+   "to go",
+   "go",
+   "to going"
+  ],
+  "answer": "A",
+  "solution": "\"Suggest\" is followed by a gerund."
+ },
+ {
+  "id": "ENG-GR-1059",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "The students ______ I teach are very bright.",
+  "options": [
+   "whom",
+   "who",
+   "which",
+   "whose"
+  ],
+  "answer": "A",
+  "solution": "\"Whom\" is the object of \"teach\"."
+ },
+ {
+  "id": "ENG-GR-1060",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "I could not attend the meeting ______ I was ill.",
+  "options": [
+   "until",
+   "although",
+   "since",
+   "unless"
+  ],
+  "answer": "C",
+  "solution": "\"Since\" gives a reason here."
+ },
+ {
+  "id": "ENG-GR-1061",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "She and ______ went to the market.",
+  "options": [
+   "I",
+   "me",
+   "myself",
+   "mine"
+  ],
+  "answer": "A",
+  "solution": "The subject pronoun \"I\" is needed."
+ },
+ {
+  "id": "ENG-GR-1062",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "The results ______ next week.",
+  "options": [
+   "will be announced",
+   "announced",
+   "are announcing",
+   "will announce"
+  ],
+  "answer": "A",
+  "solution": "Future passive: will be + past participle."
+ },
+ {
+  "id": "ENG-GR-1063",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Of all the students, Ali is the ______.",
+  "options": [
+   "diligenter",
+   "more diligent",
+   "much diligent",
+   "most diligent"
+  ],
+  "answer": "D",
+  "solution": "Comparing more than two uses the superlative."
+ },
+ {
+  "id": "ENG-GR-1064",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "The speech was long, boring, and ______.",
+  "options": [
+   "delivered badly",
+   "bad delivery",
+   "badly delivering",
+   "badly delivered"
+  ],
+  "answer": "D",
+  "solution": "Adjective-like phrases must be parallel."
+ },
+ {
+  "id": "ENG-GR-1065",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Not only did she sing, ______ she also danced.",
+  "options": [
+   "but",
+   "then",
+   "so",
+   "and yet"
+  ],
+  "answer": "A",
+  "solution": "\"Not only ... but also\" is the usual pair."
+ },
+ {
+  "id": "ENG-GR-1066",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "The thief was accused ______ stealing the necklace.",
+  "options": [
+   "for",
+   "on",
+   "of",
+   "with"
+  ],
+  "answer": "C",
+  "solution": "We accuse someone \"of\" a crime."
+ },
+ {
+  "id": "ENG-GR-1067",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "You ______ have told me earlier; now it is too late.",
+  "options": [
+   "should",
+   "will",
+   "must",
+   "can"
+  ],
+  "answer": "A",
+  "solution": "\"Should have\" expresses regret about the past."
+ },
+ {
+  "id": "ENG-GR-1068",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "The train ______ before we reached the station.",
+  "options": [
+   "had left",
+   "was leaving",
+   "leaves",
+   "has left"
+  ],
+  "answer": "A",
+  "solution": "The earlier past action takes the past perfect."
+ },
+ {
+  "id": "ENG-GR-1069",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Rarely ______ such talent.",
+  "options": [
+   "see we",
+   "do we see",
+   "we do see",
+   "we see"
+  ],
+  "answer": "B",
+  "solution": "After \"rarely\" at the start, the auxiliary comes before the subject."
+ },
+ {
+  "id": "ENG-GR-1070",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "He is ______ European who lives in Karachi.",
+  "options": [
+   "an",
+   "no article",
+   "the",
+   "a"
+  ],
+  "answer": "D",
+  "solution": "\"European\" begins with a \"y\" sound, so use \"a\"."
+ },
+ {
+  "id": "ENG-GR-1071",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Under no circumstances ______ the door.",
+  "options": [
+   "you should open",
+   "should you open",
+   "you open",
+   "open you"
+  ],
+  "answer": "B",
+  "solution": "A negative adverbial at the start causes inversion."
+ },
+ {
+  "id": "ENG-GR-1072",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Which sentence has correct punctuation?",
+  "options": [
+   "My sister, who lives in Dubai is a doctor.",
+   "My sister who lives in Dubai, is a doctor.",
+   "My sister, who lives in Dubai, is a doctor.",
+   "My sister who, lives in Dubai is a doctor."
+  ],
+  "answer": "C",
+  "solution": "A non-defining clause is enclosed by commas."
+ },
+ {
+  "id": "ENG-GR-1073",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Which sentence uses the apostrophe correctly?",
+  "options": [
+   "The childrens' toys were scattered everywhere.",
+   "The children toys' were scattered everywhere.",
+   "The children's toys were scattered everywhere.",
+   "The childrens toys were scattered everywhere."
+  ],
+  "answer": "C",
+  "solution": "Plural nouns not ending in -s take 's."
+ },
+ {
+  "id": "ENG-GR-1074",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "The boys as well as their teacher ______ present.",
+  "options": [
+   "has been",
+   "is",
+   "was",
+   "were"
+  ],
+  "answer": "D",
+  "solution": "\"As well as\" does not change the plural subject \"boys\"."
+ },
+ {
+  "id": "ENG-GR-1075",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "He said that he ______ the report the previous day.",
+  "options": [
+   "will finish",
+   "finishes",
+   "has finished",
+   "had finished"
+  ],
+  "answer": "D",
+  "solution": "In reported speech a past action shifts to the past perfect."
+ },
+ {
+  "id": "ENG-GR-1076",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "He blamed ______ for the failure.",
+  "options": [
+   "himself",
+   "his",
+   "he",
+   "him"
+  ],
+  "answer": "A",
+  "solution": "The reflexive pronoun refers back to the subject."
+ },
+ {
+  "id": "ENG-GR-1077",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "______ you study, you will not pass.",
+  "options": [
+   "If",
+   "Unless",
+   "Because",
+   "Although"
+  ],
+  "answer": "B",
+  "solution": "\"Unless\" means \"if not\"."
+ },
+ {
+  "id": "ENG-GR-1078",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "He was tired because he ______ all night.",
+  "options": [
+   "was worked",
+   "has been working",
+   "had been working",
+   "works"
+  ],
+  "answer": "C",
+  "solution": "The reason for a past state uses the past perfect continuous."
+ },
+ {
+  "id": "ENG-GR-1079",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "This is the man ______ helped me yesterday.",
+  "options": [
+   "which",
+   "whose",
+   "whom",
+   "who"
+  ],
+  "answer": "D",
+  "solution": "\"Who\" is used as the subject for a person."
+ },
+ {
+  "id": "ENG-GR-1080",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "The furniture in this room ______ very old.",
+  "options": [
+   "were",
+   "are",
+   "is",
+   "have been"
+  ],
+  "answer": "C",
+  "solution": "\"Furniture\" is uncountable, so it takes a singular verb."
+ },
+ {
+  "id": "ENG-GR-1081",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "If I ______ you, I would apologise.",
+  "options": [
+   "will be",
+   "were",
+   "have been",
+   "am"
+  ],
+  "answer": "B",
+  "solution": "Second conditional uses \"were\" for all subjects."
+ },
+ {
+  "id": "ENG-GR-1082",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "You ______ wear a seat belt; it is the law.",
+  "options": [
+   "could",
+   "must",
+   "would",
+   "might"
+  ],
+  "answer": "B",
+  "solution": "\"Must\" expresses a legal obligation."
+ },
+ {
+  "id": "ENG-GR-1083",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "No sooner had she left ______ it began to rain.",
+  "options": [
+   "when",
+   "than",
+   "that",
+   "then"
+  ],
+  "answer": "B",
+  "solution": "\"No sooner\" is followed by \"than\"."
+ },
+ {
+  "id": "ENG-GR-1084",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Neither of the answers ______ correct.",
+  "options": [
+   "have been",
+   "is",
+   "are",
+   "were"
+  ],
+  "answer": "B",
+  "solution": "\"Neither\" is singular, so it takes a singular verb."
+ },
+ {
+  "id": "ENG-GR-1085",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "______ Sun rises in the east.",
+  "options": [
+   "No article",
+   "An",
+   "The",
+   "A"
+  ],
+  "answer": "C",
+  "solution": "The Sun is unique, so it takes \"the\"."
+ },
+ {
+  "id": "ENG-GR-1086",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Each of the players must wear ______ jersey.",
+  "options": [
+   "them",
+   "they",
+   "his or her",
+   "their own"
+  ],
+  "answer": "C",
+  "solution": "\"Each\" takes a singular pronoun."
+ },
+ {
+  "id": "ENG-GR-1087",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "\"Open the door,\" said the teacher. The teacher told us ______ the door.",
+  "options": [
+   "we open",
+   "to open",
+   "opening",
+   "open"
+  ],
+  "answer": "B",
+  "solution": "A command in reported speech uses \"to\" + verb."
+ },
+ {
+  "id": "ENG-GR-1088",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "The bridge ______ in 1998.",
+  "options": [
+   "is building",
+   "has built",
+   "was built",
+   "built"
+  ],
+  "answer": "C",
+  "solution": "The bridge receives the action, so use the passive."
+ },
+ {
+  "id": "ENG-GR-1089",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Please give me ______ of the two pens.",
+  "options": [
+   "any",
+   "all",
+   "every",
+   "either"
+  ],
+  "answer": "D",
+  "solution": "\"Either\" refers to one of two."
+ },
+ {
+  "id": "ENG-GR-1090",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "The harder you work, ______ you will score.",
+  "options": [
+   "best",
+   "better",
+   "the best",
+   "the better"
+  ],
+  "answer": "D",
+  "solution": "\"The ... the\" comparison needs \"the\" + comparative."
+ },
+ {
+  "id": "ENG-GR-1091",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "The news ______ shocking.",
+  "options": [
+   "are",
+   "were",
+   "have been",
+   "was"
+  ],
+  "answer": "D",
+  "solution": "\"News\" is an uncountable noun and takes a singular verb."
+ },
+ {
+  "id": "ENG-GR-1092",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Only after the exam ______ the result.",
+  "options": [
+   "he did learn",
+   "learned he",
+   "did he learn",
+   "he learned"
+  ],
+  "answer": "C",
+  "solution": "After \"only after\" the auxiliary comes before the subject."
+ },
+ {
+  "id": "ENG-GR-1093",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "She ______ breakfast when the guests arrived.",
+  "options": [
+   "was having",
+   "has",
+   "had had",
+   "is having"
+  ],
+  "answer": "A",
+  "solution": "An action in progress when another occurred takes the past continuous."
+ },
+ {
+  "id": "ENG-GR-1094",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "By the time we reached the cinema, the film ______.",
+  "options": [
+   "has started",
+   "was starting",
+   "starts",
+   "had started"
+  ],
+  "answer": "D",
+  "solution": "The earlier of two past actions takes the past perfect."
+ },
+ {
+  "id": "ENG-GR-1095",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "______ honesty is the best policy.",
+  "options": [
+   "An",
+   "A",
+   "The",
+   "no article"
+  ],
+  "answer": "D",
+  "solution": "A general abstract noun takes no article."
+ },
+ {
+  "id": "ENG-GR-1096",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "She stopped ______ when the teacher entered.",
+  "options": [
+   "talk",
+   "to talk",
+   "talking",
+   "to talking"
+  ],
+  "answer": "C",
+  "solution": "\"Stopped talking\" means she ceased the action."
+ },
+ {
+  "id": "ENG-GR-1097",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "English ______ all over the world.",
+  "options": [
+   "has spoken",
+   "is speaking",
+   "is spoken",
+   "speaks"
+  ],
+  "answer": "C",
+  "solution": "The subject receives the action, so use the passive."
+ },
+ {
+  "id": "ENG-GR-1098",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "______ you help me with this exercise, please?",
+  "options": [
+   "Ought",
+   "Must",
+   "Need",
+   "Could"
+  ],
+  "answer": "D",
+  "solution": "\"Could you\" is a polite request."
+ },
+ {
+  "id": "ENG-GR-1099",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "He insisted that she ______ present at the meeting.",
+  "options": [
+   "be",
+   "being",
+   "is",
+   "was"
+  ],
+  "answer": "A",
+  "solution": "After \"insist that\", the subjunctive uses the base form."
+ },
+ {
+  "id": "ENG-GR-1100",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "He apologised ______ being late.",
+  "options": [
+   "to",
+   "of",
+   "about",
+   "for"
+  ],
+  "answer": "D",
+  "solution": "We apologise \"for\" something."
+ },
+ {
+  "id": "ENG-GR-1101",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "I am used to ______ up early.",
+  "options": [
+   "got",
+   "get",
+   "getting",
+   "to get"
+  ],
+  "answer": "C",
+  "solution": "\"Be used to\" is followed by a gerund."
+ },
+ {
+  "id": "ENG-GR-1102",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Not until the bell rang ______ the class.",
+  "options": [
+   "did the students leave",
+   "the students left",
+   "the students did leave",
+   "left the students"
+  ],
+  "answer": "A",
+  "solution": "After \"not until\" the auxiliary comes before the subject."
+ },
+ {
+  "id": "ENG-GR-1103",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "\"Don't touch that wire,\" he said. He told me ______ that wire.",
+  "options": [
+   "to not touching",
+   "not touching",
+   "do not touch",
+   "not to touch"
+  ],
+  "answer": "D",
+  "solution": "A negative command uses \"not to\" + verb."
+ },
+ {
+  "id": "ENG-GR-1104",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "She asked, \"Are you coming?\" She asked me ______.",
+  "options": [
+   "that I was coming",
+   "was I coming",
+   "if I was coming",
+   "if was I coming"
+  ],
+  "answer": "C",
+  "solution": "A reported yes/no question uses \"if\" with normal word order."
+ },
+ {
+  "id": "ENG-GR-1105",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "He is not only intelligent but also ______.",
+  "options": [
+   "hardworking",
+   "works hard",
+   "with hard work",
+   "hardworked"
+  ],
+  "answer": "A",
+  "solution": "\"Not only ... but also\" joins parallel forms."
+ },
+ {
+  "id": "ENG-GR-1106",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "She is good ______ mathematics.",
+  "options": [
+   "at",
+   "in",
+   "on",
+   "for"
+  ],
+  "answer": "A",
+  "solution": "The correct preposition after \"good\" is \"at\"."
+ },
+ {
+  "id": "ENG-GR-1107",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "You ______ not smoke in a hospital.",
+  "options": [
+   "can",
+   "must",
+   "might",
+   "will"
+  ],
+  "answer": "B",
+  "solution": "\"Must not\" expresses prohibition."
+ },
+ {
+  "id": "ENG-GR-1108",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "The number of applicants ______ increased this year.",
+  "options": [
+   "has",
+   "have",
+   "are",
+   "were"
+  ],
+  "answer": "A",
+  "solution": "\"The number of\" is singular, so it takes \"has\"."
+ },
+ {
+  "id": "ENG-GR-1109",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Each of the boys ______ his own bag.",
+  "options": [
+   "carries",
+   "carry",
+   "are carrying",
+   "have carried"
+  ],
+  "answer": "A",
+  "solution": "\"Each\" takes a singular verb."
+ },
+ {
+  "id": "ENG-GR-1110",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Never before ______ so happy.",
+  "options": [
+   "she felt",
+   "had she felt",
+   "felt she",
+   "she had felt"
+  ],
+  "answer": "B",
+  "solution": "After \"never before\" the auxiliary comes before the subject."
+ },
+ {
+  "id": "ENG-GR-1111",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "She enjoys ______ novels.",
+  "options": [
+   "reading",
+   "to reading",
+   "read",
+   "to read"
+  ],
+  "answer": "A",
+  "solution": "\"Enjoy\" is followed by a gerund."
+ },
+ {
+  "id": "ENG-GR-1112",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Neither the manager nor the employees ______ present.",
+  "options": [
+   "was",
+   "were",
+   "has been",
+   "is"
+  ],
+  "answer": "B",
+  "solution": "The verb agrees with the nearer subject, \"employees\"."
+ },
+ {
+  "id": "ENG-GR-1113",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "She likes swimming, hiking, and ______.",
+  "options": [
+   "cycle",
+   "cycling",
+   "to cycling",
+   "to cycle"
+  ],
+  "answer": "B",
+  "solution": "Items in a list must have the same form."
+ },
+ {
+  "id": "ENG-GR-1114",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "It is no use ______ over spilt milk.",
+  "options": [
+   "crying",
+   "to cry",
+   "cried",
+   "cry"
+  ],
+  "answer": "A",
+  "solution": "\"It is no use\" is followed by a gerund."
+ },
+ {
+  "id": "ENG-GR-1115",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "He worked hard; ______, he failed.",
+  "options": [
+   "therefore",
+   "consequently",
+   "nevertheless",
+   "moreover"
+  ],
+  "answer": "C",
+  "solution": "The sentence shows contrast, so use \"nevertheless\"."
+ },
+ {
+  "id": "ENG-GR-1116",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "He is senior ______ me by two years.",
+  "options": [
+   "to",
+   "over",
+   "than",
+   "from"
+  ],
+  "answer": "A",
+  "solution": "\"Senior\" is followed by \"to\"."
+ },
+ {
+  "id": "ENG-GR-1117",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "This is the ______ film I have ever seen.",
+  "options": [
+   "much interesting",
+   "more interesting",
+   "most interesting",
+   "interestinger"
+  ],
+  "answer": "C",
+  "solution": "The superlative is used with \"ever\"."
+ },
+ {
+  "id": "ENG-GR-1118",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "He congratulated me ______ my success.",
+  "options": [
+   "about",
+   "on",
+   "for",
+   "at"
+  ],
+  "answer": "B",
+  "solution": "We congratulate someone \"on\" something."
+ },
+ {
+  "id": "ENG-GR-1119",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "We ______ the airport at noon.",
+  "options": [
+   "reached",
+   "reached in",
+   "reached to",
+   "reached at"
+  ],
+  "answer": "A",
+  "solution": "\"Reach\" is not followed by a preposition."
+ },
+ {
+  "id": "ENG-GR-1120",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Which sentence is correct?",
+  "options": [
+   "Having finished the exam, the hall was left.",
+   "Having finished the exam, leaving was easy.",
+   "Having finished the exam, the students left the hall.",
+   "Having finished the exam, the bell rang."
+  ],
+  "answer": "C",
+  "solution": "The participle phrase must describe the subject \"students\"."
+ },
+ {
+  "id": "ENG-GR-1121",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Choose the correct sentence.",
+  "options": [
+   "He not did go to school yesterday.",
+   "He did not go to school yesterday.",
+   "He does not went to school yesterday.",
+   "He did not went to school yesterday."
+  ],
+  "answer": "B",
+  "solution": "\"Did not\" is followed by the base form."
+ },
+ {
+  "id": "ENG-GR-1122",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "I would have helped you if you ______ me.",
+  "options": [
+   "have asked",
+   "had asked",
+   "asked",
+   "would ask"
+  ],
+  "answer": "B",
+  "solution": "Third conditional: if + past perfect."
+ },
+ {
+  "id": "ENG-GR-1123",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "She ______ in this city since 2015.",
+  "options": [
+   "lived",
+   "lives",
+   "is living",
+   "has lived"
+  ],
+  "answer": "D",
+  "solution": "\"Since\" with a starting point needs the present perfect tense."
+ },
+ {
+  "id": "ENG-GR-1124",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "He is afraid ______ the dark.",
+  "options": [
+   "with",
+   "of",
+   "at",
+   "from"
+  ],
+  "answer": "B",
+  "solution": "The correct preposition after \"afraid\" is \"of\"."
+ },
+ {
+  "id": "ENG-GR-1125",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "She is jealous ______ her sister's success.",
+  "options": [
+   "from",
+   "at",
+   "about",
+   "of"
+  ],
+  "answer": "D",
+  "solution": "The correct phrase is \"jealous of\"."
+ },
+ {
+  "id": "ENG-GR-1126",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "She spoke ______ at the meeting.",
+  "options": [
+   "confide",
+   "confident",
+   "confidence",
+   "confidently"
+  ],
+  "answer": "D",
+  "solution": "An adverb is needed to modify the verb."
+ },
+ {
+  "id": "ENG-GR-1127",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "I look forward to ______ you.",
+  "options": [
+   "meeting",
+   "to meet",
+   "have met",
+   "meet"
+  ],
+  "answer": "A",
+  "solution": "\"Look forward to\" is followed by a gerund."
+ },
+ {
+  "id": "ENG-GR-1128",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Between you and ______, the plan is risky.",
+  "options": [
+   "mine",
+   "I",
+   "myself",
+   "me"
+  ],
+  "answer": "D",
+  "solution": "A preposition is followed by the object pronoun."
+ },
+ {
+  "id": "ENG-GR-1129",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Which sentence clearly says that the speaker saw an accident while driving to work?",
+  "options": [
+   "Driving to work, the accident happened to me.",
+   "While driving to work, I saw an accident.",
+   "Driving to work, an accident was seen by me.",
+   "An accident, driving to work, was seen."
+  ],
+  "answer": "B",
+  "solution": "Only the first sentence attaches the modifier to \"I\"."
+ },
+ {
+  "id": "ENG-GR-1130",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "______ he was ill, he attended the class.",
+  "options": [
+   "Unless",
+   "Although",
+   "Because",
+   "Despite"
+  ],
+  "answer": "B",
+  "solution": "\"Although\" introduces a clause of contrast."
+ },
+ {
+  "id": "ENG-GR-1131",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "She wants to become ______ engineer.",
+  "options": [
+   "the",
+   "no article",
+   "a",
+   "an"
+  ],
+  "answer": "D",
+  "solution": "\"Engineer\" begins with a vowel sound."
+ },
+ {
+  "id": "ENG-GR-1132",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "The thief ______ by the police last night.",
+  "options": [
+   "was arrested",
+   "has arrested",
+   "arrested",
+   "is arrested"
+  ],
+  "answer": "A",
+  "solution": "Past passive: was + past participle."
+ },
+ {
+  "id": "ENG-GR-1133",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Little ______ he know about the danger ahead.",
+  "options": [
+   "did",
+   "has",
+   "does",
+   "do"
+  ],
+  "answer": "A",
+  "solution": "After \"little\" at the start, the auxiliary comes before the subject."
+ },
+ {
+  "id": "ENG-GR-1134",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "There ______ many reasons for this decision.",
+  "options": [
+   "has",
+   "does",
+   "are",
+   "is"
+  ],
+  "answer": "C",
+  "solution": "The plural noun \"reasons\" needs the plural verb \"are\"."
+ },
+ {
+  "id": "ENG-GR-1135",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "______ you leave now, you will miss the bus.",
+  "options": [
+   "Whereas",
+   "If",
+   "Though",
+   "Unless"
+  ],
+  "answer": "B",
+  "solution": "\"If\" begins the condition."
+ },
+ {
+  "id": "ENG-GR-1136",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "She was late; ______, we started without her.",
+  "options": [
+   "but",
+   "so",
+   "despite",
+   "although"
+  ],
+  "answer": "B",
+  "solution": "\"So\" shows the result."
+ },
+ {
+  "id": "ENG-GR-1137",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "______ the heavy rain, the match continued.",
+  "options": [
+   "Unless",
+   "Despite",
+   "Although",
+   "Because"
+  ],
+  "answer": "B",
+  "solution": "\"Despite\" is followed by a noun phrase."
+ },
+ {
+  "id": "ENG-GR-1138",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "You can swim, ______?",
+  "options": [
+   "isn't it",
+   "can't you",
+   "aren't you",
+   "don't you"
+  ],
+  "answer": "B",
+  "solution": "The tag uses the same auxiliary, in negative form."
+ },
+ {
+  "id": "ENG-GR-1139",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "If you heat ice, it ______.",
+  "options": [
+   "melted",
+   "would melt",
+   "melts",
+   "will melt"
+  ],
+  "answer": "C",
+  "solution": "Zero conditional: a general truth uses present simple in both clauses."
+ },
+ {
+  "id": "ENG-GR-1140",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "She is ______ honest girl.",
+  "options": [
+   "the",
+   "a",
+   "no article",
+   "an"
+  ],
+  "answer": "D",
+  "solution": "\"Honest\" begins with a vowel sound, so use \"an\"."
+ },
+ {
+  "id": "ENG-GR-1141",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Choose the correct sentence.",
+  "options": [
+   "Many people has lost their jobs.",
+   "Many people have lost their jobs.",
+   "Many people have lose their jobs.",
+   "Many peoples have lost their jobs."
+  ],
+  "answer": "B",
+  "solution": "\"People\" is plural and takes \"have\"."
+ },
+ {
+  "id": "ENG-GR-1142",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Which sentence is grammatically correct?",
+  "options": [
+   "I live here since 2010.",
+   "I lived here since 2010.",
+   "I am living here since 2010.",
+   "I have lived here since 2010."
+  ],
+  "answer": "D",
+  "solution": "\"Since\" needs the present perfect."
+ },
+ {
+  "id": "ENG-GR-1143",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "A number of students ______ absent today.",
+  "options": [
+   "is",
+   "has been",
+   "was",
+   "are"
+  ],
+  "answer": "D",
+  "solution": "\"A number of\" is followed by a plural verb."
+ },
+ {
+  "id": "ENG-GR-1144",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Which sentence has no dangling modifier?",
+  "options": [
+   "Walking down the street, hitting him was a car.",
+   "Walking down the street, a car hit him.",
+   "Walking down the street, he was hit by a car.",
+   "Walking down the street, the car hit him."
+  ],
+  "answer": "C",
+  "solution": "The modifier must describe the subject that follows it."
+ },
+ {
+  "id": "ENG-GR-1145",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Hardly had he entered the room ______ the phone rang.",
+  "options": [
+   "until",
+   "while",
+   "than",
+   "when"
+  ],
+  "answer": "D",
+  "solution": "\"Hardly\" is followed by \"when\"."
+ },
+ {
+  "id": "ENG-GR-1146",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "The manager asked us to arrive early, work hard, and ______.",
+  "options": [
+   "stayed focused",
+   "staying focused",
+   "to staying focused",
+   "stay focused"
+  ],
+  "answer": "D",
+  "solution": "The infinitive verbs must be parallel."
+ },
+ {
+  "id": "ENG-GR-1147",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "Neither Ali nor his brothers ______ at home.",
+  "options": [
+   "are",
+   "has been",
+   "is",
+   "was"
+  ],
+  "answer": "A",
+  "solution": "The verb agrees with the nearer subject, \"brothers\"."
+ },
+ {
+  "id": "ENG-GR-1148",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "I have ______ umbrella in my bag.",
+  "options": [
+   "the",
+   "a",
+   "an",
+   "some"
+  ],
+  "answer": "C",
+  "solution": "\"Umbrella\" begins with a vowel sound."
+ },
+ {
+  "id": "ENG-GR-1149",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "He rarely complains, ______?",
+  "options": [
+   "does he",
+   "is he",
+   "doesn't he",
+   "isn't he"
+  ],
+  "answer": "A",
+  "solution": "\"Rarely\" is negative, so the tag is positive."
+ },
+ {
+  "id": "ENG-GR-1150",
+  "topic": "Grammar & Sentence Structure",
+  "subtopic": "Grammar",
+  "difficulty": "medium",
+  "question": "The road ______ at the moment.",
+  "options": [
+   "has repaired",
+   "is being repaired",
+   "is repaired",
+   "was repairing"
+  ],
+  "answer": "B",
+  "solution": "Passive present continuous: is being + past participle."
+ }
+]

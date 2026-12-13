@@ -1,0 +1,52 @@
+{
+ "subject": "English",
+ "samples": {
+  "total": 40,
+  "vocabulary_meaning_synonym": 11,
+  "antonyms": 8,
+  "analogies": 6,
+  "spelling": 5,
+  "grammar_sentence_structure": 5,
+  "reading_comprehension": 5
+ },
+ "allocation_1200": {
+  "Vocabulary: Meaning & Synonyms": 330,
+  "Antonyms": 240,
+  "Analogies": 180,
+  "Spelling": 150,
+  "Grammar & Sentence Structure": 150,
+  "Reading Comprehension": 150
+ },
+ "final_bank": {
+  "total": 1200,
+  "topic_counts": {
+   "Vocabulary: Meaning & Synonyms": 330,
+   "Antonyms": 240,
+   "Spelling": 150,
+   "Analogies": 180,
+   "Grammar & Sentence Structure": 150,
+   "Reading Comprehension": 150
+  },
+  "subtopic_counts": {
+   "Meaning": 110,
+   "Synonym": 110,
+   "Meaning in context": 110,
+   "Antonym": 240,
+   "Spelling": 150,
+   "Analogy": 180,
+   "Grammar": 150,
+   "Passage-based": 150
+  },
+  "difficulty": {
+   "medium": 886,
+   "easy": 278,
+   "hard": 36
+  },
+  "answers": {
+   "D": 298,
+   "C": 298,
+   "A": 302,
+   "B": 302
+  }
+ }
+}

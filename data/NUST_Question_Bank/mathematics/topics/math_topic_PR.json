@@ -1,0 +1,1442 @@
+[
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Counting and probability concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The probability of an impossible event is",
+  "options": [
+   "$\\dfrac12$",
+   "$0$",
+   "$1$",
+   "undefined"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $0$.",
+  "id": "MATH-PR-1001"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Arrangements",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In how many ways can the letters of the word TABLE be arranged?",
+  "options": [
+   "$121$",
+   "$122$",
+   "$119$",
+   "$120$"
+  ],
+  "answer": "D",
+  "solution": "$\\dfrac{5!}{1}=120$.",
+  "id": "MATH-PR-1002"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutations and combinations",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $^{11}C_{4}$.",
+  "options": [
+   "$660$",
+   "$329$",
+   "$330$",
+   "$331$"
+  ],
+  "answer": "C",
+  "solution": "$^nC_r=\\dfrac{n!}{r!(n-r)!}=330$.",
+  "id": "MATH-PR-1003"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Probability",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Two independent events $A$ and $B$ have $P(A)=\\dfrac{3}{10}$ and $P(B)=\\dfrac{1}{5}$. Find $P(A\\cap B)$.",
+  "options": [
+   "$\\dfrac{103}{50}$",
+   "$\\dfrac{3}{50}$",
+   "$-\\dfrac{47}{50}$",
+   "$\\dfrac{3}{100}$"
+  ],
+  "answer": "B",
+  "solution": "For independent events, $P(A\\cap B)=P(A)P(B)=\\dfrac{3}{50}$.",
+  "id": "MATH-PR-1004"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Counting and probability concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Two events that cannot occur simultaneously are called",
+  "options": [
+   "mutually exclusive",
+   "equally likely",
+   "exhaustive",
+   "independent"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is mutually exclusive.",
+  "id": "MATH-PR-1005"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Selections",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the number of diagonals of a polygon with 5 sides.",
+  "options": [
+   "$5$",
+   "$7$",
+   "$10$",
+   "$2$"
+  ],
+  "answer": "A",
+  "solution": "Diagonals $=\\binom n2-n=\\dfrac{n(n-3)}{2}=5$.",
+  "id": "MATH-PR-1006"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Selections",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In how many ways can a team of 2 players be chosen from 10 players?",
+  "options": [
+   "$47$",
+   "$43$",
+   "$45$",
+   "$\\dfrac{1}{45}$"
+  ],
+  "answer": "C",
+  "solution": "$\\binom{10}{2}=45$.",
+  "id": "MATH-PR-1007"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a combination problem?",
+  "options": [
+   "arranging 5 different books on a shelf",
+   "awarding gold, silver and bronze medals among 6 athletes",
+   "forming a 3-digit number from distinct digits",
+   "forming a team of 11 players from a squad"
+  ],
+  "answer": "D",
+  "solution": "Order does not matter in combinations.",
+  "id": "MATH-PR-1008"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Arrangements",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "How many 3-digit numbers can be formed from the digits $1$ to $6$ without repetition?",
+  "options": [
+   "$240$",
+   "$120$",
+   "$60$",
+   "$-120$"
+  ],
+  "answer": "B",
+  "solution": "$^{6}P_{3}=120$.",
+  "id": "MATH-PR-1009"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Arrangements",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In how many ways can the letters of the word PAKISTAN be arranged?",
+  "options": [
+   "$20163$",
+   "$60480$",
+   "$20162$",
+   "$20160$"
+  ],
+  "answer": "D",
+  "solution": "$\\dfrac{8!}{2!}=20160$.",
+  "id": "MATH-PR-1010"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Counting and probability concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The number of circular arrangements of $n$ distinct objects is",
+  "options": [
+   "$(n-1)!$",
+   "$n^2$",
+   "$\\dfrac{n!}{2}$",
+   "$n!$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $(n-1)!$.",
+  "id": "MATH-PR-1011"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a combination problem?",
+  "options": [
+   "forming a 3-digit number from distinct digits",
+   "selecting 6 questions to answer from a paper",
+   "seating 4 people in a row",
+   "choosing a president, vice-president and treasurer from a club"
+  ],
+  "answer": "B",
+  "solution": "Order does not matter in combinations.",
+  "id": "MATH-PR-1012"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a permutation problem?",
+  "options": [
+   "arranging 3 different books on a shelf",
+   "selecting 4 cards from a deck",
+   "choosing 5 students from a class for a committee",
+   "forming a team of 10 players from a squad"
+  ],
+  "answer": "A",
+  "solution": "Order matters in permutations.",
+  "id": "MATH-PR-1013"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a combination problem?",
+  "options": [
+   "awarding gold, silver and bronze medals among 6 athletes",
+   "choosing a president, vice-president and treasurer from a club",
+   "arranging the letters of a word",
+   "forming a team of 9 players from a squad"
+  ],
+  "answer": "D",
+  "solution": "Order does not matter in combinations.",
+  "id": "MATH-PR-1014"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Counting and probability concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The sample space of tossing two coins has",
+  "options": [
+   "8 outcomes",
+   "4 outcomes",
+   "2 outcomes",
+   "3 outcomes"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is 4 outcomes.",
+  "id": "MATH-PR-1015"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a permutation problem?",
+  "options": [
+   "choosing 3 toppings from a menu",
+   "awarding gold, silver and bronze medals among 7 athletes",
+   "choosing 5 students from a class for a committee",
+   "selecting 6 questions to answer from a paper"
+  ],
+  "answer": "B",
+  "solution": "Order matters in permutations.",
+  "id": "MATH-PR-1016"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a combination problem?",
+  "options": [
+   "arranging 4 different books on a shelf",
+   "forming a team of 5 players from a squad",
+   "arranging the letters of a word",
+   "seating 5 people in a row"
+  ],
+  "answer": "B",
+  "solution": "Order does not matter in combinations.",
+  "id": "MATH-PR-1017"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a permutation problem?",
+  "options": [
+   "seating 4 people in a row",
+   "choosing 3 fruits from a basket",
+   "selecting 4 questions to answer from a paper",
+   "choosing 3 students from a class for a committee"
+  ],
+  "answer": "A",
+  "solution": "Order matters in permutations.",
+  "id": "MATH-PR-1018"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutations and combinations",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $^{12}P_{4}$.",
+  "options": [
+   "$11878$",
+   "$\\dfrac{1}{11880}$",
+   "$5940$",
+   "$11880$"
+  ],
+  "answer": "D",
+  "solution": "$^nP_r=\\dfrac{n!}{(n-r)!}=11880$.",
+  "id": "MATH-PR-1019"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a permutation problem?",
+  "options": [
+   "forming a team of 10 players from a squad",
+   "selecting 8 questions to answer from a paper",
+   "arranging 4 different books on a shelf",
+   "choosing 2 fruits from a basket"
+  ],
+  "answer": "C",
+  "solution": "Order matters in permutations.",
+  "id": "MATH-PR-1020"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a permutation problem?",
+  "options": [
+   "selecting 5 cards from a deck",
+   "choosing a president, vice-president and treasurer from a club",
+   "choosing 3 toppings from a menu",
+   "choosing 5 students from a class for a committee"
+  ],
+  "answer": "B",
+  "solution": "Order matters in permutations.",
+  "id": "MATH-PR-1021"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Probability",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "If the probability that an event occurs is $\\dfrac{3}{5}$, find the probability that it does not occur.",
+  "options": [
+   "$\\dfrac{2}{5}$",
+   "$\\dfrac{4}{5}$",
+   "$-\\dfrac{3}{5}$",
+   "$-\\dfrac{2}{5}$"
+  ],
+  "answer": "A",
+  "solution": "$P(\\bar A)=1-P(A)=\\dfrac{2}{5}$.",
+  "id": "MATH-PR-1022"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Arrangements",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In how many ways can 6 people be seated around a circular table?",
+  "options": [
+   "$118$",
+   "$240$",
+   "$120$",
+   "$720$"
+  ],
+  "answer": "C",
+  "solution": "Circular arrangements: $(n-1)!=120$.",
+  "id": "MATH-PR-1023"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Selections",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In how many ways can a team of 2 players be chosen from 11 players?",
+  "options": [
+   "$52$",
+   "$55$",
+   "$-55$",
+   "$58$"
+  ],
+  "answer": "B",
+  "solution": "$\\binom{11}{2}=55$.",
+  "id": "MATH-PR-1024"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a combination problem?",
+  "options": [
+   "choosing a president, vice-president and treasurer from a club",
+   "forming a 3-digit number from distinct digits",
+   "selecting 4 questions to answer from a paper",
+   "arranging the letters of a word"
+  ],
+  "answer": "C",
+  "solution": "Order does not matter in combinations.",
+  "id": "MATH-PR-1025"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Probability",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A bag contains 8 red and 3 blue balls. One ball is drawn at random. Find the probability that it is red.",
+  "options": [
+   "$\\dfrac{8}{11}$",
+   "$\\dfrac{4}{11}$",
+   "$\\dfrac{30}{11}$",
+   "$\\dfrac{3}{11}$"
+  ],
+  "answer": "A",
+  "solution": "$P=\\dfrac{8}{11}=\\dfrac{8}{11}$.",
+  "id": "MATH-PR-1026"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Selections",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In how many ways can a team of 4 players be chosen from 10 players?",
+  "options": [
+   "$420$",
+   "$210$",
+   "$208$",
+   "$630$"
+  ],
+  "answer": "B",
+  "solution": "$\\binom{10}{4}=210$.",
+  "id": "MATH-PR-1027"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Counting and probability concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A permutation is an arrangement in which",
+  "options": [
+   "order does not matter",
+   "only two items are chosen",
+   "repetition is compulsory",
+   "order matters"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is order matters.",
+  "id": "MATH-PR-1028"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Counting and probability formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The number of ways to arrange $n$ objects of which $p$ are alike of one kind is",
+  "options": [
+   "$n!\\,p!$",
+   "$\\dfrac{n!}{(n-p)!}$",
+   "$\\dfrac{n!}{p!}$",
+   "$\\dfrac{p!}{n!}$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $\\dfrac{n!}{p!}$.",
+  "id": "MATH-PR-1029"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Probability rules",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $P(A)=\\dfrac{3}{10}$, $P(B)=\\dfrac{3}{10}$ and $P(A\\cap B)=\\dfrac{3}{10}$, find $P(A\\cup B)$.",
+  "options": [
+   "$\\dfrac{3}{10}$",
+   "$\\dfrac{3}{5}$",
+   "$\\dfrac{7}{10}$",
+   "$\\dfrac{9}{10}$"
+  ],
+  "answer": "A",
+  "solution": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)=\\dfrac{3}{10}$.",
+  "id": "MATH-PR-1030"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a permutation problem?",
+  "options": [
+   "forming a team of 5 players from a squad",
+   "selecting 8 questions to answer from a paper",
+   "seating 7 people in a row",
+   "selecting 4 cards from a deck"
+  ],
+  "answer": "C",
+  "solution": "Order matters in permutations.",
+  "id": "MATH-PR-1031"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a combination problem?",
+  "options": [
+   "choosing a president, vice-president and treasurer from a club",
+   "arranging 3 different books on a shelf",
+   "awarding gold, silver and bronze medals among 9 athletes",
+   "choosing 2 toppings from a menu"
+  ],
+  "answer": "D",
+  "solution": "Order does not matter in combinations.",
+  "id": "MATH-PR-1032"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a combination problem?",
+  "options": [
+   "seating 7 people in a row",
+   "selecting 7 questions to answer from a paper",
+   "choosing a president, vice-president and treasurer from a club",
+   "arranging 3 different books on a shelf"
+  ],
+  "answer": "B",
+  "solution": "Order does not matter in combinations.",
+  "id": "MATH-PR-1033"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Selections",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the number of diagonals of a polygon with 9 sides.",
+  "options": [
+   "$81$",
+   "$27$",
+   "$\\dfrac{1}{27}$",
+   "$28$"
+  ],
+  "answer": "B",
+  "solution": "Diagonals $=\\binom n2-n=\\dfrac{n(n-3)}{2}=27$.",
+  "id": "MATH-PR-1034"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a combination problem?",
+  "options": [
+   "arranging the letters of a word",
+   "seating 4 people in a row",
+   "choosing 3 toppings from a menu",
+   "arranging 6 different books on a shelf"
+  ],
+  "answer": "C",
+  "solution": "Order does not matter in combinations.",
+  "id": "MATH-PR-1035"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a combination problem?",
+  "options": [
+   "seating 5 people in a row",
+   "awarding gold, silver and bronze medals among 9 athletes",
+   "arranging the letters of a word",
+   "selecting 2 cards from a deck"
+  ],
+  "answer": "D",
+  "solution": "Order does not matter in combinations.",
+  "id": "MATH-PR-1036"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Probability rules",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $P(A)=\\dfrac{1}{2}$, $P(B)=\\dfrac{2}{5}$ and $P(A\\cap B)=\\dfrac{3}{10}$, find $P(A\\cup B)$.",
+  "options": [
+   "$\\dfrac{3}{5}$",
+   "$\\dfrac{6}{5}$",
+   "$\\dfrac{9}{10}$",
+   "$\\dfrac{1}{5}$"
+  ],
+  "answer": "A",
+  "solution": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)=\\dfrac{3}{5}$.",
+  "id": "MATH-PR-1037"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Probability",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A card is drawn from a well-shuffled pack of 52 cards. Find the probability that it is a red card.",
+  "options": [
+   "$\\dfrac{5}{2}$",
+   "$\\dfrac{1}{2}$",
+   "$1$",
+   "$-\\dfrac{5}{2}$"
+  ],
+  "answer": "B",
+  "solution": "$P=\\dfrac{26}{52}=\\dfrac{1}{2}$.",
+  "id": "MATH-PR-1038"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Probability",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "If the probability that an event occurs is $\\dfrac{9}{10}$, find the probability that it does not occur.",
+  "options": [
+   "$\\dfrac{1}{20}$",
+   "$\\dfrac{21}{10}$",
+   "$\\dfrac{1}{10}$",
+   "$-\\dfrac{9}{10}$"
+  ],
+  "answer": "C",
+  "solution": "$P(\\bar A)=1-P(A)=\\dfrac{1}{10}$.",
+  "id": "MATH-PR-1039"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a permutation problem?",
+  "options": [
+   "selecting 3 questions to answer from a paper",
+   "forming a 3-digit number from distinct digits",
+   "choosing 5 students from a class for a committee",
+   "selecting 5 cards from a deck"
+  ],
+  "answer": "B",
+  "solution": "Order matters in permutations.",
+  "id": "MATH-PR-1040"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Selections",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "There are 9 people at a party and each shakes hands with every other person once. How many handshakes occur?",
+  "options": [
+   "$36$",
+   "$33$",
+   "$39$",
+   "$38$"
+  ],
+  "answer": "A",
+  "solution": "$\\binom{9}{2}=36$.",
+  "id": "MATH-PR-1041"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Counting and probability concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The probability of any event lies between",
+  "options": [
+   "$0$ and $100$",
+   "$1$ and $2$",
+   "$-1$ and $1$",
+   "$0$ and $1$ inclusive"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $0$ and $1$ inclusive.",
+  "id": "MATH-PR-1042"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Arrangements",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In how many ways can the letters of the word ISLAMABAD be arranged?",
+  "options": [
+   "$60479$",
+   "$-60480$",
+   "$60480$",
+   "$60482$"
+  ],
+  "answer": "C",
+  "solution": "$\\dfrac{9!}{3!}=60480$.",
+  "id": "MATH-PR-1043"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Arrangements",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In how many ways can 7 different books be arranged on a shelf?",
+  "options": [
+   "$5040$",
+   "$\\dfrac{1}{5040}$",
+   "$5038$",
+   "$-5040$"
+  ],
+  "answer": "A",
+  "solution": "$7!=5040$.",
+  "id": "MATH-PR-1044"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a permutation problem?",
+  "options": [
+   "forming a 4-digit number from distinct digits",
+   "selecting 2 cards from a deck",
+   "choosing 3 toppings from a menu",
+   "choosing 3 fruits from a basket"
+  ],
+  "answer": "A",
+  "solution": "Order matters in permutations.",
+  "id": "MATH-PR-1045"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Selections",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A committee of 2 men and 3 women is to be formed from 7 men and 4 women. In how many ways can this be done?",
+  "options": [
+   "$87$",
+   "$84$",
+   "$83$",
+   "$168$"
+  ],
+  "answer": "B",
+  "solution": "$\\binom{7}{2}\\binom{4}{3}=84$.",
+  "id": "MATH-PR-1046"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Probability rules",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $P(A)=\\dfrac{1}{2}$, $P(B)=\\dfrac{3}{10}$ and $P(A\\cap B)=\\dfrac{3}{10}$, find $P(A\\cup B)$.",
+  "options": [
+   "$\\dfrac{11}{10}$",
+   "$\\dfrac{3}{20}$",
+   "$\\dfrac{4}{5}$",
+   "$\\dfrac{1}{2}$"
+  ],
+  "answer": "D",
+  "solution": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)=\\dfrac{1}{2}$.",
+  "id": "MATH-PR-1047"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a combination problem?",
+  "options": [
+   "awarding gold, silver and bronze medals among 8 athletes",
+   "choosing 4 students from a class for a committee",
+   "forming a 4-digit number from distinct digits",
+   "choosing a president, vice-president and treasurer from a club"
+  ],
+  "answer": "B",
+  "solution": "Order does not matter in combinations.",
+  "id": "MATH-PR-1048"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Selections",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A committee of 3 men and 2 women is to be formed from 8 men and 4 women. In how many ways can this be done?",
+  "options": [
+   "$-336$",
+   "$333$",
+   "$334$",
+   "$336$"
+  ],
+  "answer": "D",
+  "solution": "$\\binom{8}{3}\\binom{4}{2}=336$.",
+  "id": "MATH-PR-1049"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Counting and probability concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The value of $0!$ is",
+  "options": [
+   "undefined",
+   "$1$",
+   "$-1$",
+   "$0$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $1$.",
+  "id": "MATH-PR-1050"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Arrangements",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "How many 3-digit numbers can be formed from the digits $1$ to $4$ without repetition?",
+  "options": [
+   "$12$",
+   "$24$",
+   "$25$",
+   "$-24$"
+  ],
+  "answer": "B",
+  "solution": "$^{4}P_{3}=24$.",
+  "id": "MATH-PR-1051"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Arrangements",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In how many ways can 7 people be seated around a circular table?",
+  "options": [
+   "$5040$",
+   "$720$",
+   "$719$",
+   "$-720$"
+  ],
+  "answer": "B",
+  "solution": "Circular arrangements: $(n-1)!=720$.",
+  "id": "MATH-PR-1052"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a permutation problem?",
+  "options": [
+   "choosing 2 toppings from a menu",
+   "selecting 6 questions to answer from a paper",
+   "choosing 3 students from a class for a committee",
+   "seating 6 people in a row"
+  ],
+  "answer": "D",
+  "solution": "Order matters in permutations.",
+  "id": "MATH-PR-1053"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Selections",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "There are 11 people at a party and each shakes hands with every other person once. How many handshakes occur?",
+  "options": [
+   "$55$",
+   "$-55$",
+   "$53$",
+   "$54$"
+  ],
+  "answer": "A",
+  "solution": "$\\binom{11}{2}=55$.",
+  "id": "MATH-PR-1054"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Arrangements",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In how many ways can 5 different books be arranged on a shelf?",
+  "options": [
+   "$119$",
+   "$120$",
+   "$\\dfrac{1}{120}$",
+   "$118$"
+  ],
+  "answer": "B",
+  "solution": "$5!=120$.",
+  "id": "MATH-PR-1055"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Selections",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "There are 7 people at a party and each shakes hands with every other person once. How many handshakes occur?",
+  "options": [
+   "$63$",
+   "$-21$",
+   "$21$",
+   "$20$"
+  ],
+  "answer": "C",
+  "solution": "$\\binom{7}{2}=21$.",
+  "id": "MATH-PR-1056"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutations and combinations",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\dfrac{7!}{5!}$.",
+  "options": [
+   "$42$",
+   "$45$",
+   "$39$",
+   "$43$"
+  ],
+  "answer": "A",
+  "solution": "$\\dfrac{n!}{(n-2)!}=n(n-1)=42$.",
+  "id": "MATH-PR-1057"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Arrangements",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In how many ways can 5 people be seated around a circular table?",
+  "options": [
+   "$22$",
+   "$24$",
+   "$12$",
+   "$120$"
+  ],
+  "answer": "B",
+  "solution": "Circular arrangements: $(n-1)!=24$.",
+  "id": "MATH-PR-1058"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Selections",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the number of diagonals of a polygon with 6 sides.",
+  "options": [
+   "$15$",
+   "$9$",
+   "$11$",
+   "$18$"
+  ],
+  "answer": "B",
+  "solution": "Diagonals $=\\binom n2-n=\\dfrac{n(n-3)}{2}=9$.",
+  "id": "MATH-PR-1059"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Counting and probability concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The number of ways to arrange $n$ distinct objects in a line is",
+  "options": [
+   "$n!$",
+   "$n^2$",
+   "$(n-1)!$",
+   "$2n$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $n!$.",
+  "id": "MATH-PR-1060"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a combination problem?",
+  "options": [
+   "choosing a president, vice-president and treasurer from a club",
+   "choosing 5 students from a class for a committee",
+   "forming a 4-digit number from distinct digits",
+   "arranging the letters of a word"
+  ],
+  "answer": "B",
+  "solution": "Order does not matter in combinations.",
+  "id": "MATH-PR-1061"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a combination problem?",
+  "options": [
+   "forming a 3-digit number from distinct digits",
+   "choosing 4 fruits from a basket",
+   "seating 7 people in a row",
+   "choosing a president, vice-president and treasurer from a club"
+  ],
+  "answer": "B",
+  "solution": "Order does not matter in combinations.",
+  "id": "MATH-PR-1062"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a permutation problem?",
+  "options": [
+   "selecting 5 questions to answer from a paper",
+   "forming a team of 10 players from a squad",
+   "selecting 3 cards from a deck",
+   "arranging 5 different books on a shelf"
+  ],
+  "answer": "D",
+  "solution": "Order matters in permutations.",
+  "id": "MATH-PR-1063"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Arrangements",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "How many 2-digit codes can be formed using the digits $1$ to $5$ if repetition is allowed?",
+  "options": [
+   "$26$",
+   "$25$",
+   "$-25$",
+   "$27$"
+  ],
+  "answer": "B",
+  "solution": "Each place has $5$ choices: $5^{2}=25$.",
+  "id": "MATH-PR-1064"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutations and combinations",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\dfrac{6!}{4!}$.",
+  "options": [
+   "$\\dfrac{1}{30}$",
+   "$15$",
+   "$30$",
+   "$90$"
+  ],
+  "answer": "C",
+  "solution": "$\\dfrac{n!}{(n-2)!}=n(n-1)=30$.",
+  "id": "MATH-PR-1065"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a combination problem?",
+  "options": [
+   "forming a 3-digit number from distinct digits",
+   "arranging 6 different books on a shelf",
+   "choosing a president, vice-president and treasurer from a club",
+   "selecting 8 questions to answer from a paper"
+  ],
+  "answer": "D",
+  "solution": "Order does not matter in combinations.",
+  "id": "MATH-PR-1066"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Probability rules",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $P(A)=\\dfrac{3}{5}$, $P(B)=\\dfrac{3}{5}$ and $P(A\\cap B)=\\dfrac{2}{5}$, find $P(A\\cup B)$.",
+  "options": [
+   "$\\dfrac{6}{5}$",
+   "$\\dfrac{4}{5}$",
+   "$\\dfrac{9}{25}$",
+   "$\\dfrac{1}{5}$"
+  ],
+  "answer": "B",
+  "solution": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)=\\dfrac{4}{5}$.",
+  "id": "MATH-PR-1067"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a combination problem?",
+  "options": [
+   "arranging 4 different books on a shelf",
+   "choosing 2 fruits from a basket",
+   "seating 6 people in a row",
+   "arranging the letters of a word"
+  ],
+  "answer": "B",
+  "solution": "Order does not matter in combinations.",
+  "id": "MATH-PR-1068"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Selections",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the number of diagonals of a polygon with 7 sides.",
+  "options": [
+   "$\\dfrac{1}{14}$",
+   "$16$",
+   "$42$",
+   "$14$"
+  ],
+  "answer": "D",
+  "solution": "Diagonals $=\\binom n2-n=\\dfrac{n(n-3)}{2}=14$.",
+  "id": "MATH-PR-1069"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Counting and probability concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The sum of the probabilities of all outcomes in a sample space is",
+  "options": [
+   "$\\dfrac12$",
+   "$1$",
+   "$n$",
+   "$0$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $1$.",
+  "id": "MATH-PR-1070"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Selections",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A committee of 1 men and 1 women is to be formed from 7 men and 5 women. In how many ways can this be done?",
+  "options": [
+   "$34$",
+   "$35$",
+   "$\\dfrac{35}{2}$",
+   "$\\dfrac{1}{35}$"
+  ],
+  "answer": "B",
+  "solution": "$\\binom{7}{1}\\binom{5}{1}=35$.",
+  "id": "MATH-PR-1071"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Counting and probability concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A combination is a selection in which",
+  "options": [
+   "items must be repeated",
+   "order does not matter",
+   "all items are used",
+   "order matters"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is order does not matter.",
+  "id": "MATH-PR-1072"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Probability rules",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $P(A)=\\dfrac{2}{5}$, $P(B)=\\dfrac{2}{5}$ and $P(A\\cap B)=\\dfrac{1}{10}$, find $P(A\\cup B)$.",
+  "options": [
+   "$\\dfrac{7}{10}$",
+   "$\\dfrac{4}{5}$",
+   "$\\dfrac{3}{10}$",
+   "$\\dfrac{4}{25}$"
+  ],
+  "answer": "A",
+  "solution": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)=\\dfrac{7}{10}$.",
+  "id": "MATH-PR-1073"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Counting and probability concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The probability of a certain event is",
+  "options": [
+   "$\\dfrac12$",
+   "$1$",
+   "$\\infty$",
+   "$0$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $1$.",
+  "id": "MATH-PR-1074"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Probability",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Two independent events $A$ and $B$ have $P(A)=\\dfrac{1}{5}$ and $P(B)=\\dfrac{3}{10}$. Find $P(A\\cap B)$.",
+  "options": [
+   "$\\dfrac{3}{50}$",
+   "$-\\dfrac{47}{50}$",
+   "$-\\dfrac{97}{50}$",
+   "$-\\dfrac{3}{50}$"
+  ],
+  "answer": "A",
+  "solution": "For independent events, $P(A\\cap B)=P(A)P(B)=\\dfrac{3}{50}$.",
+  "id": "MATH-PR-1075"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a combination problem?",
+  "options": [
+   "seating 4 people in a row",
+   "arranging 5 different books on a shelf",
+   "choosing 4 toppings from a menu",
+   "arranging the letters of a word"
+  ],
+  "answer": "C",
+  "solution": "Order does not matter in combinations.",
+  "id": "MATH-PR-1076"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Counting and probability concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A standard deck of cards has how many face cards?",
+  "options": [
+   "13",
+   "12",
+   "16",
+   "4"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is 12.",
+  "id": "MATH-PR-1077"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Counting and probability concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Two events are independent if",
+  "options": [
+   "$P(A\\cap B)=0$",
+   "$P(A\\cap B)=P(A)P(B)$",
+   "$P(A\\cup B)=P(A)+P(B)$ always",
+   "$P(A)=P(B)$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $P(A\\cap B)=P(A)P(B)$.",
+  "id": "MATH-PR-1078"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Counting and probability concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The fundamental principle of counting says that if one task can be done in $m$ ways and another in $n$ ways, both can be done in",
+  "options": [
+   "$m\\times n$ ways",
+   "$m^n$ ways",
+   "$m+n$ ways",
+   "$n^m$ ways"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $m\\times n$ ways.",
+  "id": "MATH-PR-1079"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Counting and probability formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$^nP_r$ equals",
+  "options": [
+   "$\\dfrac{n!}{r!(n-r)!}$",
+   "$\\dfrac{n!}{(n-r)!}$",
+   "$n^r$",
+   "$\\dfrac{n!}{r!}$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $\\dfrac{n!}{(n-r)!}$.",
+  "id": "MATH-PR-1080"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a permutation problem?",
+  "options": [
+   "arranging the letters of a word",
+   "choosing 2 toppings from a menu",
+   "selecting 3 questions to answer from a paper",
+   "choosing 3 students from a class for a committee"
+  ],
+  "answer": "A",
+  "solution": "Order matters in permutations.",
+  "id": "MATH-PR-1081"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Selections",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A committee of 2 men and 1 women is to be formed from 5 men and 6 women. In how many ways can this be done?",
+  "options": [
+   "$60$",
+   "$165$",
+   "$63$",
+   "$58$"
+  ],
+  "answer": "A",
+  "solution": "$\\binom{5}{2}\\binom{6}{1}=60$.",
+  "id": "MATH-PR-1082"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a combination problem?",
+  "options": [
+   "arranging 6 different books on a shelf",
+   "awarding gold, silver and bronze medals among 8 athletes",
+   "forming a team of 8 players from a squad",
+   "choosing a president, vice-president and treasurer from a club"
+  ],
+  "answer": "C",
+  "solution": "Order does not matter in combinations.",
+  "id": "MATH-PR-1083"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a permutation problem?",
+  "options": [
+   "selecting 8 questions to answer from a paper",
+   "choosing 2 fruits from a basket",
+   "awarding gold, silver and bronze medals among 8 athletes",
+   "forming a team of 8 players from a squad"
+  ],
+  "answer": "C",
+  "solution": "Order matters in permutations.",
+  "id": "MATH-PR-1084"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Counting and probability concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The sample space of rolling two dice has",
+  "options": [
+   "36 outcomes",
+   "12 outcomes",
+   "24 outcomes",
+   "6 outcomes"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is 36 outcomes.",
+  "id": "MATH-PR-1085"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Selections",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the number of diagonals of a polygon with 10 sides.",
+  "options": [
+   "$35$",
+   "$33$",
+   "$37$",
+   "$32$"
+  ],
+  "answer": "A",
+  "solution": "Diagonals $=\\binom n2-n=\\dfrac{n(n-3)}{2}=35$.",
+  "id": "MATH-PR-1086"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a combination problem?",
+  "options": [
+   "forming a 3-digit number from distinct digits",
+   "selecting 4 cards from a deck",
+   "arranging 6 different books on a shelf",
+   "awarding gold, silver and bronze medals among 9 athletes"
+  ],
+  "answer": "B",
+  "solution": "Order does not matter in combinations.",
+  "id": "MATH-PR-1087"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutation or combination",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a combination problem?",
+  "options": [
+   "choosing 3 fruits from a basket",
+   "seating 7 people in a row",
+   "arranging the letters of a word",
+   "arranging 6 different books on a shelf"
+  ],
+  "answer": "A",
+  "solution": "Order does not matter in combinations.",
+  "id": "MATH-PR-1088"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Permutations and combinations",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $^{10}C_{4}$.",
+  "options": [
+   "$209$",
+   "$210$",
+   "$-210$",
+   "$630$"
+  ],
+  "answer": "B",
+  "solution": "$^nC_r=\\dfrac{n!}{r!(n-r)!}=210$.",
+  "id": "MATH-PR-1089"
+ },
+ {
+  "topic": "Permutations, Combinations & Probability",
+  "subtopic": "Arrangements",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In how many ways can 4 people be seated around a circular table?",
+  "options": [
+   "$12$",
+   "$18$",
+   "$6$",
+   "$8$"
+  ],
+  "answer": "C",
+  "solution": "Circular arrangements: $(n-1)!=6$.",
+  "id": "MATH-PR-1090"
+ }
+]

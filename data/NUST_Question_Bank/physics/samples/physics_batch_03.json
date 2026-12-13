@@ -1,0 +1,282 @@
+[
+ {
+  "id": "PHY-S3-01",
+  "topic": "CIR",
+  "style": "Applied",
+  "question": "Merry-go-round rotating at constant angular speed; Child A near centre, Child B at edge. True statement?",
+  "options": [
+   "Same linear speed",
+   "Same angular speed",
+   "A has greater angular speed (closer to axis)",
+   "B has smaller angular displacement than A in same time"
+  ],
+  "answer": "B",
+  "solution": "Rigid body: all points share ω and Δθ; v = ωr differs."
+ },
+ {
+  "id": "PHY-S3-02",
+  "topic": "MOD",
+  "style": "Formula",
+  "question": "de Broglie wavelength λ in terms of momentum p?",
+  "options": [
+   "λ = p/h",
+   "λ = h/p",
+   "λ = h·p",
+   "λ = p·c"
+  ],
+  "answer": "B",
+  "solution": "λ = h/p."
+ },
+ {
+  "id": "PHY-S3-03",
+  "topic": "EMI",
+  "style": "Concept",
+  "question": "How is self-inductance of a coil defined?",
+  "options": [
+   "Product of induced emf and current",
+   "Ratio of induced emf to current",
+   "Ratio of induced emf to rate of change of current",
+   "Difference of emf and rate of change of current"
+  ],
+  "answer": "C",
+  "solution": "|ε| = L dI/dt ⇒ L = ε/(dI/dt)."
+ },
+ {
+  "id": "PHY-S3-04",
+  "topic": "MAG",
+  "style": "Formula",
+  "question": "Coil N turns, area A, current I, field B; plane of coil makes angle α with B. Torque?",
+  "options": [
+   "τ = NIBA sin α",
+   "τ = NIBA cos α",
+   "τ = NIBA / sin α",
+   "τ = NIAB"
+  ],
+  "answer": "B",
+  "solution": "Torque = NIAB sinθ with θ the angle between normal and B; plane angle α gives θ = 90°−α, so τ = NIAB cos α."
+ },
+ {
+  "id": "PHY-S3-05",
+  "topic": "CUR",
+  "style": "Numerical",
+  "question": "Cable 0.02 Ω carries 20 A. Power saved if replaced by superconductor?",
+  "options": [
+   "8 W",
+   "0 W",
+   "400 W",
+   "0.04 W"
+  ],
+  "answer": "A",
+  "solution": "P = I²R = 400×0.02 = 8 W."
+ },
+ {
+  "id": "PHY-S3-06",
+  "topic": "THE",
+  "style": "Concept",
+  "question": "Which pair must stay constant for Boyle's law on an ideal gas?",
+  "options": [
+   "Number of moles and temperature",
+   "Pressure",
+   "Volume and moles",
+   "Temperature"
+  ],
+  "answer": "A",
+  "solution": "PV = const at fixed n and T."
+ },
+ {
+  "id": "PHY-S3-07",
+  "topic": "VEC",
+  "style": "Numerical",
+  "question": "U = 10.0 m along +x, V = 6.0 m along +y. |R| of U+V?",
+  "options": [
+   "16.0 m",
+   "4.0 m",
+   "11.66 m",
+   "10.0 m"
+  ],
+  "answer": "C",
+  "solution": "√(10²+6²)=√136 ≈ 11.66 m."
+ },
+ {
+  "id": "PHY-S3-08",
+  "topic": "AC",
+  "style": "Numerical",
+  "question": "AC with RMS 25 A; peak increased by 10%. New RMS?",
+  "options": [
+   "25 A",
+   "27.5 A",
+   "22.5 A",
+   "35.35 A"
+  ],
+  "answer": "B",
+  "solution": "I_rms = I0/√2 ∝ I0, so 25×1.1 = 27.5 A."
+ },
+ {
+  "id": "PHY-S3-09",
+  "topic": "ELS",
+  "style": "Numerical",
+  "question": "q1=+3 µC at (0,4 cm), q2=+4 µC at (3 cm,0), q3=−5 µC at origin. |net force on q3|? (k=9×10⁹)",
+  "options": [
+   "84.4 N",
+   "150 N",
+   "200 N",
+   "217 N"
+  ],
+  "answer": "D",
+  "solution": "F1=k q1q3/r²=84.4 N (+y); F2=200 N (+x); net = √(84.4²+200²) ≈ 217 N."
+ },
+ {
+  "id": "PHY-S3-10",
+  "topic": "OPT",
+  "style": "Concept",
+  "question": "Polarizing sunglasses mainly block which polarization of glare from a wet road?",
+  "options": [
+   "Every polarization equally",
+   "Vertically polarized",
+   "Horizontally polarized",
+   "Only circularly polarized"
+  ],
+  "answer": "C",
+  "solution": "Reflected glare is mostly horizontally polarized; lenses pass vertical."
+ },
+ {
+  "id": "PHY-S3-11",
+  "topic": "KIN",
+  "style": "Concept",
+  "question": "Which situation has zero velocity but non-zero acceleration?",
+  "options": [
+   "Car at constant speed in circle",
+   "Object at rest on flat surface",
+   "Ball thrown up, at the top",
+   "Satellite orbiting at constant speed"
+  ],
+  "answer": "C",
+  "solution": "At the top v = 0 but a = g."
+ },
+ {
+  "id": "PHY-S3-12",
+  "topic": "WAV",
+  "style": "Concept",
+  "question": "Speaker A at 440 Hz. Which frequency for B gives distinct beats?",
+  "options": [
+   "441 Hz",
+   "440 Hz",
+   "880 Hz",
+   "220 Hz"
+  ],
+  "answer": "A",
+  "solution": "Beats need a small frequency difference (1 Hz here)."
+ },
+ {
+  "id": "PHY-S3-13",
+  "topic": "ELS",
+  "style": "Concept",
+  "question": "Two oppositely charged closely spaced parallel metal plates: where is charge concentrated?",
+  "options": [
+   "Uniformly through volume",
+   "Only on edges",
+   "On the inner surfaces",
+   "Equally on inner and outer surfaces"
+  ],
+  "answer": "C",
+  "solution": "Mutual attraction pulls charge to the facing (inner) surfaces."
+ },
+ {
+  "id": "PHY-S3-14",
+  "topic": "EMI",
+  "style": "Applied",
+  "question": "Inductor with stored energy, disconnected from DC source and connected to a small bulb. Observation?",
+  "options": [
+   "Bulb won't light; inductors store energy only when current changes",
+   "Bulb flashes brightly for a moment as stored magnetic energy converts to light and heat",
+   "Bulb glows steadily; inductor is constant voltage source",
+   "Bulb lights faintly then slowly fades"
+  ],
+  "answer": "B",
+  "solution": "Stored energy ½LI² is released through the bulb; current decays. Marked B (arguable vs D; depends on stored current)."
+ },
+ {
+  "id": "PHY-S3-15",
+  "topic": "WEN",
+  "style": "Numerical",
+  "question": "Car 1200 kg at 72 km/h. Kinetic energy?",
+  "options": [
+   "2.4×10⁵ J",
+   "2.4×10⁴ J",
+   "2.4×10⁶ J",
+   "1.2×10⁵ J"
+  ],
+  "answer": "A",
+  "solution": "v = 20 m/s; KE = ½×1200×400 = 2.4×10⁵ J."
+ },
+ {
+  "id": "PHY-S3-16",
+  "topic": "MAG",
+  "style": "Concept",
+  "question": "In EM diagrams, a dot (•) denotes current…",
+  "options": [
+   "Parallel to plane of paper",
+   "Flowing out of the plane of paper",
+   "Flowing in a loop",
+   "Flowing into the plane of paper"
+  ],
+  "answer": "B",
+  "solution": "Dot = arrow tip toward viewer (out of page); cross = into page."
+ },
+ {
+  "id": "PHY-S3-17",
+  "topic": "OPT",
+  "style": "Numerical",
+  "question": "Green light of wavelength 500 nm. Frequency? (c=3.00×10⁸ m/s)",
+  "options": [
+   "6.0×10¹⁴ Hz",
+   "1.5×10⁻¹⁵ Hz",
+   "6.0×10¹¹ Hz",
+   "1.5×10¹⁴ Hz"
+  ],
+  "answer": "A",
+  "solution": "f = c/λ = 3×10⁸/500×10⁻⁹ = 6.0×10¹⁴ Hz."
+ },
+ {
+  "id": "PHY-S3-18",
+  "topic": "VEC",
+  "style": "Numerical",
+  "question": "r = (6i + 6j) m. Magnitude in simplest radical form?",
+  "options": [
+   "6√2 m",
+   "√72 m",
+   "12 m",
+   "2√6 m"
+  ],
+  "answer": "A",
+  "solution": "√(36+36)=√72 = 6√2 m (√72 is equal but not simplified)."
+ },
+ {
+  "id": "PHY-S3-19",
+  "topic": "DYN",
+  "style": "Numerical",
+  "question": "2.0 kg at 8.0 m/s right hits 3.0 kg at 2.0 m/s left, stick together. Common velocity? KE conserved?",
+  "options": [
+   "2.0 m/s right, Yes",
+   "2.0 m/s right, No",
+   "3.0 m/s left, Yes",
+   "4.4 m/s right, No"
+  ],
+  "answer": "B",
+  "solution": "p = 16−6 = 10; v = 10/5 = 2 m/s right. KE: 70 J → 10 J, so not conserved."
+ },
+ {
+  "id": "PHY-S3-20",
+  "topic": "DYN",
+  "style": "Numerical",
+  "question": "Vertical spring: natural length 20.0 cm, k = 150 N/m, 3.0 kg hung (g=9.8). New equilibrium length?",
+  "options": [
+   "0.196 cm",
+   "19.6 cm",
+   "39.6 cm",
+   "21.96 cm"
+  ],
+  "answer": "C",
+  "solution": "x = mg/k = 29.4/150 = 0.196 m = 19.6 cm; length = 39.6 cm."
+ }
+]

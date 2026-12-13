@@ -1,0 +1,3842 @@
+[
+ {
+  "topic": "Current Electricity",
+  "subtopic": "charge and electrons",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "How many electrons pass a point in a wire in 2 s when the current is 2 A? (e = 1.6 × 10⁻¹⁹ C.)",
+  "options": [
+   "6.4×10⁻¹⁹",
+   "2.5×10²²",
+   "2.5×10¹⁶",
+   "2.5×10¹⁹"
+  ],
+  "answer": "D",
+  "solution": "N = It/e = 2.5×10¹⁹.",
+  "id": "PHY-CE-1001"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "circuits extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The bulb lights up instantly when the switch is closed because",
+  "options": [
+   "electrons travel at the speed of light",
+   "the electric field travels along the wire at nearly the speed of light",
+   "the battery pushes all electrons at once",
+   "the bulb stores charge"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is the electric field travels along the wire at nearly the speed of light.",
+  "id": "PHY-CE-1002"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "series and parallel resistors",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Resistors of 3 Ω and 4 Ω are connected in series. What is their equivalent resistance?",
+  "options": [
+   "3.5 Ω",
+   "7 Ω",
+   "1 Ω",
+   "1.71 Ω"
+  ],
+  "answer": "B",
+  "solution": "R = R₁ + R₂ = 7 Ω.",
+  "id": "PHY-CE-1003"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "circuits extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The terminal voltage of a battery connected to a load, compared with its emf, is",
+  "options": [
+   "smaller",
+   "equal",
+   "always zero",
+   "larger"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is smaller.",
+  "id": "PHY-CE-1004"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "heating effect",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A heater coil of resistance 50 Ω carries a current of 2 A for 120 s. How much heat is produced?",
+  "options": [
+   "480 J",
+   "24000 J",
+   "12000 J",
+   "1.67 J"
+  ],
+  "answer": "B",
+  "solution": "H = I²Rt = 24000 J.",
+  "id": "PHY-CE-1005"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "Ohm's law",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A current of 0.6 A flows through a 100 Ω resistor. What is the potential difference across it?",
+  "options": [
+   "101 V",
+   "60 V",
+   "120 V",
+   "167 V"
+  ],
+  "answer": "B",
+  "solution": "V = IR = 60 V.",
+  "id": "PHY-CE-1006"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "circuits extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Why do birds sit safely on a single high-voltage power line?",
+  "options": [
+   "There is no significant potential difference between their feet",
+   "Their feathers are perfect insulators",
+   "The current avoids small animals",
+   "The wire is insulated"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is There is no significant potential difference between their feet.",
+  "id": "PHY-CE-1007"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "circuits extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The electrical resistance of a wire of length L and area A is R₁. A wire of the same material with length 2L and area A/2 has resistance",
+  "options": [
+   "R₁/2",
+   "4R₁",
+   "R₁/4",
+   "2R₁"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is 4R₁.",
+  "id": "PHY-CE-1008"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "electrical power",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A heater designed to operate at 800 W from a 240 V outlet is connected to a 120 V outlet. Assuming its resistance remains constant, what power does it dissipate?",
+  "options": [
+   "400 W",
+   "100 W",
+   "3200 W",
+   "200 W"
+  ],
+  "answer": "D",
+  "solution": "P = V²/R, so P' = P(V'/V)² = 800×(1/2)² = 200 W.",
+  "id": "PHY-CE-1009"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "Which expression gives the resistance of a uniform wire?",
+  "options": [
+   "LA/ρ",
+   "ρ/LA",
+   "ρA/L",
+   "ρL/A"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is ρL/A.",
+  "id": "PHY-CE-1010"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In a series circuit the",
+  "options": [
+   "total power is zero",
+   "same voltage is across all components",
+   "same current flows through all components",
+   "resistance decreases"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is same current flows through all components.",
+  "id": "PHY-CE-1011"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "galvanometer conversion",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A galvanometer of resistance 50 Ω gives full-scale deflection for 1 mA. What series resistance converts it into a voltmeter reading up to 10 V?",
+  "options": [
+   "500 Ω",
+   "500000 Ω",
+   "9950 Ω",
+   "19900 Ω"
+  ],
+  "answer": "C",
+  "solution": "R = V/I_g − G = 9950 Ω.",
+  "id": "PHY-CE-1012"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in V?",
+  "options": [
+   "electrical power",
+   "resistivity",
+   "electromotive force",
+   "current density"
+  ],
+  "answer": "C",
+  "solution": "The SI unit of electromotive force is V.",
+  "id": "PHY-CE-1013"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "circuits extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The potential difference across a source is largest when it is",
+  "options": [
+   "connected to a very small resistance",
+   "connected to an ammeter only",
+   "short circuited",
+   "open circuit"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is open circuit.",
+  "id": "PHY-CE-1014"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A resistor dissipates power P = I²R. If the resistance is reduced to one-third with all other quantities held constant, what happens to the power dissipated?",
+  "options": [
+   "It becomes one-ninth of its value",
+   "It triples",
+   "It remains unchanged",
+   "It becomes one-third of its value"
+  ],
+  "answer": "D",
+  "solution": "power dissipated ∝ (resistance)^(1), so changing the resistance by a factor 1/3 changes the power dissipated by 1/3^(1) = 1/3.",
+  "id": "PHY-CE-1015"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the potential difference?",
+  "options": [
+   "V = Q/W",
+   "V = W/Q²",
+   "V = WQ",
+   "V = W/Q"
+  ],
+  "answer": "D",
+  "solution": "Potential difference = V = W/Q.",
+  "id": "PHY-CE-1016"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The heating effect of current is described by",
+  "options": [
+   "Ohm's law",
+   "Lenz's law",
+   "Faraday's law",
+   "Joule's law"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is Joule's law.",
+  "id": "PHY-CE-1017"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "cells in series and parallel",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "4 identical cells, each of internal resistance 0.2 Ω, are connected in parallel. What is the total internal resistance?",
+  "options": [
+   "0.8 Ω",
+   "0.75 Ω",
+   "0.05 Ω",
+   "0.2 Ω"
+  ],
+  "answer": "C",
+  "solution": "r_total = r/n = 0.05 Ω.",
+  "id": "PHY-CE-1018"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Kirchhoff's loop rule is based on conservation of",
+  "options": [
+   "momentum",
+   "charge",
+   "energy",
+   "mass"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is energy.",
+  "id": "PHY-CE-1019"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "energy cost",
+  "difficulty": "easy",
+  "style": "Applied / scenario",
+  "question": "How much electrical energy is used by 8 lamps of 40 W each running for 4 hours?",
+  "options": [
+   "0.16 kWh",
+   "0.128 kWh",
+   "1280 kWh",
+   "1.28 kWh"
+  ],
+  "answer": "D",
+  "solution": "E = Pt = 8×40 W × 4 h = 1.28 kWh.",
+  "id": "PHY-CE-1020"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "emf and internal resistance",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A battery of emf 6 V and internal resistance 0.2 Ω is connected to a 4 Ω resistor. What current flows?",
+  "options": [
+   "25.2 A",
+   "30 A",
+   "1.5 A",
+   "1.43 A"
+  ],
+  "answer": "D",
+  "solution": "I = E/(R + r) = 1.43 A.",
+  "id": "PHY-CE-1021"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equivalent resistance of resistors in parallel is",
+  "options": [
+   "less than the smallest resistance",
+   "equal to the sum",
+   "equal to the largest",
+   "equal to the product"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is less than the smallest resistance.",
+  "id": "PHY-CE-1022"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The resistance of a semiconductor with rise in temperature",
+  "options": [
+   "remains constant",
+   "becomes infinite",
+   "decreases",
+   "increases"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is decreases.",
+  "id": "PHY-CE-1023"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "series and parallel resistors",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 6 Ω resistor is connected in series with a parallel combination of 6 Ω and 6 Ω. What is the total resistance?",
+  "options": [
+   "9 Ω",
+   "2 Ω",
+   "4 Ω",
+   "18 Ω"
+  ],
+  "answer": "A",
+  "solution": "R = 6 + (6×6)/(6+6) = 9 Ω.",
+  "id": "PHY-CE-1024"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "electrical power",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A device draws 10 A from a 6 V supply. What power does it consume?",
+  "options": [
+   "60 W",
+   "0.6 W",
+   "16 W",
+   "600 W"
+  ],
+  "answer": "A",
+  "solution": "P = VI = 60 W.",
+  "id": "PHY-CE-1025"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current in branches",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Resistors of 12 Ω and 20 Ω are connected in parallel across a 60 V battery. What total current is drawn from the battery?",
+  "options": [
+   "5 A",
+   "3 A",
+   "1.88 A",
+   "8 A"
+  ],
+  "answer": "D",
+  "solution": "I = V/R₁ + V/R₂ = 5 + 3 = 8 A.",
+  "id": "PHY-CE-1026"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Joule heating obeys H = I²Rt. If the current is quadrupled with all other quantities held constant, what happens to the heat produced?",
+  "options": [
+   "It remains unchanged",
+   "It becomes four times as large",
+   "It becomes sixteen times as large",
+   "It becomes eight times as large"
+  ],
+  "answer": "C",
+  "solution": "heat produced ∝ (current)^(2), so changing the current by a factor 4 changes the heat produced by 4^(2) = 16.",
+  "id": "PHY-CE-1027"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "electrical power",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 20 Ω resistor is connected across a 110 V supply. What power does it dissipate?",
+  "options": [
+   "5.5 W",
+   "1210 W",
+   "605 W",
+   "2200 W"
+  ],
+  "answer": "C",
+  "solution": "P = V²/R = 605 W.",
+  "id": "PHY-CE-1028"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "energy cost",
+  "difficulty": "easy",
+  "style": "Applied / scenario",
+  "question": "How much electrical energy is used by 4 lamps of 1500 W each running for 4 hours?",
+  "options": [
+   "240 kWh",
+   "24000 kWh",
+   "24 kWh",
+   "2.4 kWh"
+  ],
+  "answer": "C",
+  "solution": "E = Pt = 4×1500 W × 4 h = 24 kWh.",
+  "id": "PHY-CE-1029"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "measuring instruments",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A galvanometer is converted into an ammeter by connecting",
+  "options": [
+   "a high resistance in series",
+   "a low resistance in parallel",
+   "a high resistance in parallel",
+   "a low resistance in series"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is a low resistance in parallel.",
+  "id": "PHY-CE-1030"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A heater obeys P = V²/R. If the applied voltage is reduced to one-third with all other quantities held constant, what happens to the power dissipated?",
+  "options": [
+   "It triples",
+   "It becomes one-third of its value",
+   "It becomes nine times as large",
+   "It becomes one-ninth of its value"
+  ],
+  "answer": "D",
+  "solution": "power dissipated ∝ (applied voltage)^(2), so changing the applied voltage by a factor 1/3 changes the power dissipated by 1/3^(2) = 1/9.",
+  "id": "PHY-CE-1031"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "heating effect",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "An immersion heater rated 1500 W is used to heat 1 kg of water through 20 K. Assuming all the heat goes into the water (c = 4200 J/kg·K), how long does it take?",
+  "options": [
+   "56 s",
+   "0.0179 s",
+   "0.0133 s",
+   "112 s"
+  ],
+  "answer": "A",
+  "solution": "Pt = mcΔT ⇒ t = 56 s.",
+  "id": "PHY-CE-1032"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "heating effect",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A heater coil of resistance 20 Ω carries a current of 2 A for 120 s. How much heat is produced?",
+  "options": [
+   "480 J",
+   "4800 J",
+   "9600 J",
+   "0.667 J"
+  ],
+  "answer": "C",
+  "solution": "H = I²Rt = 9600 J.",
+  "id": "PHY-CE-1033"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "energy cost",
+  "difficulty": "easy",
+  "style": "Applied / scenario",
+  "question": "How much electrical energy is used by 5 lamps of 40 W each running for 30 hours?",
+  "options": [
+   "6 kWh",
+   "0.6 kWh",
+   "60 kWh",
+   "6000 kWh"
+  ],
+  "answer": "A",
+  "solution": "E = Pt = 5×40 W × 30 h = 6 kWh.",
+  "id": "PHY-CE-1034"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "heating effect",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A heater coil of resistance 10 Ω carries a current of 2 A for 10 s. How much heat is produced?",
+  "options": [
+   "4 J",
+   "40 J",
+   "400 J",
+   "200 J"
+  ],
+  "answer": "C",
+  "solution": "H = I²Rt = 400 J.",
+  "id": "PHY-CE-1035"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Free electrons drift in a conductor, with I = nAev. If the current is increased ten-fold with all other quantities held constant, what happens to the drift speed?",
+  "options": [
+   "It becomes five times as large",
+   "It remains unchanged",
+   "It becomes ten times as large",
+   "It becomes one-tenth of its value"
+  ],
+  "answer": "C",
+  "solution": "drift speed ∝ (current)^(1), so changing the current by a factor 10 changes the drift speed by 10^(1) = 10.",
+  "id": "PHY-CE-1036"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of potential difference?",
+  "options": [
+   "Ω",
+   "V",
+   "A",
+   "W"
+  ],
+  "answer": "B",
+  "solution": "Potential difference has SI unit V.",
+  "id": "PHY-CE-1037"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the electrical power?",
+  "options": [
+   "P = I/V",
+   "P = VI",
+   "P = V²I",
+   "P = V/I"
+  ],
+  "answer": "B",
+  "solution": "Electrical power = P = VI.",
+  "id": "PHY-CE-1038"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Identical cells connected in parallel give",
+  "options": [
+   "a smaller emf",
+   "zero emf",
+   "a larger emf",
+   "the emf of a single cell with lower internal resistance"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is the emf of a single cell with lower internal resistance.",
+  "id": "PHY-CE-1039"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The relationship between emf E, terminal potential difference V, current I and internal resistance r is",
+  "options": [
+   "E = V + Ir",
+   "E = V − Ir",
+   "I = E/(V − r)",
+   "V = E + Ir"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is E = V + Ir.",
+  "id": "PHY-CE-1040"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "circuits extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "When two identical bulbs are connected in parallel instead of series to the same battery, the total power drawn is",
+  "options": [
+   "unchanged",
+   "twice as great",
+   "half as great",
+   "four times greater"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is four times greater.",
+  "id": "PHY-CE-1041"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "emf and internal resistance",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A battery of emf 9 V and internal resistance 0.1 Ω delivers current to a 20 Ω resistor. What is its terminal potential difference?",
+  "options": [
+   "896 V",
+   "2.24 V",
+   "17.9 V",
+   "8.96 V"
+  ],
+  "answer": "D",
+  "solution": "I = 0.448 A; V = E − Ir = 8.96 V.",
+  "id": "PHY-CE-1042"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "measuring instruments",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A galvanometer is converted into a voltmeter by connecting",
+  "options": [
+   "a low resistance in parallel",
+   "a high resistance in series",
+   "a low resistance in series",
+   "a high resistance in parallel"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is a high resistance in series.",
+  "id": "PHY-CE-1043"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "circuits extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The unit of electrical energy used on electricity bills is the",
+  "options": [
+   "kilowatt",
+   "kilowatt-hour",
+   "volt",
+   "joule per second"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is kilowatt-hour.",
+  "id": "PHY-CE-1044"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in A/m²?",
+  "options": [
+   "resistance",
+   "current density",
+   "electric current",
+   "electromotive force"
+  ],
+  "answer": "B",
+  "solution": "The SI unit of current density is A/m².",
+  "id": "PHY-CE-1045"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "heating effect",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "An immersion heater rated 2000 W is used to heat 2 kg of water through 60 K. Assuming all the heat goes into the water (c = 4200 J/kg·K), how long does it take?",
+  "options": [
+   "126 s",
+   "504 s",
+   "0.00397 s",
+   "252 s"
+  ],
+  "answer": "D",
+  "solution": "Pt = mcΔT ⇒ t = 252 s.",
+  "id": "PHY-CE-1046"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "heating effect",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A heater coil of resistance 5 Ω carries a current of 2 A for 60 s. How much heat is produced?",
+  "options": [
+   "0.333 J",
+   "1200 J",
+   "600 J",
+   "240 J"
+  ],
+  "answer": "B",
+  "solution": "H = I²Rt = 1200 J.",
+  "id": "PHY-CE-1047"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "series and parallel resistors",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 5 Ω resistor is connected in series with a parallel combination of 15 Ω and 3 Ω. What is the total resistance?",
+  "options": [
+   "7.5 Ω",
+   "1.67 Ω",
+   "23 Ω",
+   "2.61 Ω"
+  ],
+  "answer": "A",
+  "solution": "R = 5 + (15×3)/(15+3) = 7.5 Ω.",
+  "id": "PHY-CE-1048"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "cells in series and parallel",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "3 identical cells, each of emf 1.5 V and internal resistance 0.5 Ω, are connected in series. What is the total emf?",
+  "options": [
+   "4.5 V",
+   "0.5 V",
+   "5 V",
+   "1.5 V"
+  ],
+  "answer": "A",
+  "solution": "E_total = nE = 4.5 V.",
+  "id": "PHY-CE-1049"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "Wheatstone bridge",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A Wheatstone bridge is balanced with P = 100 Ω and Q = 100 Ω in the ratio arms and a known resistance S = 40 Ω. If P/Q = X/S, what is the unknown resistance X?",
+  "options": [
+   "40 Ω",
+   "250 Ω",
+   "13.3 Ω",
+   "80 Ω"
+  ],
+  "answer": "A",
+  "solution": "X = S·P/Q = 40 Ω.",
+  "id": "PHY-CE-1050"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Joule heating obeys H = I²Rt. If the current is reduced to one-quarter with all other quantities held constant, what happens to the heat produced?",
+  "options": [
+   "It becomes one-sixteenth of its value",
+   "It becomes one-eighth of its value",
+   "It becomes four times as large",
+   "It becomes sixteen times as large"
+  ],
+  "answer": "A",
+  "solution": "heat produced ∝ (current)^(2), so changing the current by a factor 1/4 changes the heat produced by 1/4^(2) = 1/16.",
+  "id": "PHY-CE-1051"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A charged capacitor discharging through a resistor decays",
+  "options": [
+   "sinusoidally",
+   "linearly",
+   "exponentially",
+   "not at all"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is exponentially.",
+  "id": "PHY-CE-1052"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The drift velocity of electrons in terms of current I, number density n, area A and charge e is",
+  "options": [
+   "IA/ne",
+   "InAe",
+   "nAe/I",
+   "I/(nAe)"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is I/(nAe).",
+  "id": "PHY-CE-1053"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "energy cost",
+  "difficulty": "easy",
+  "style": "Applied / scenario",
+  "question": "How much electrical energy is used by 3 lamps of 100 W each running for 4 hours?",
+  "options": [
+   "1200 kWh",
+   "12 kWh",
+   "1.2 kWh",
+   "0.12 kWh"
+  ],
+  "answer": "C",
+  "solution": "E = Pt = 3×100 W × 4 h = 1.2 kWh.",
+  "id": "PHY-CE-1054"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "series and parallel resistors",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Resistors of 12 Ω and 4 Ω are connected in series. What is their equivalent resistance?",
+  "options": [
+   "8 Ω",
+   "48 Ω",
+   "16 Ω",
+   "3 Ω"
+  ],
+  "answer": "C",
+  "solution": "R = R₁ + R₂ = 16 Ω.",
+  "id": "PHY-CE-1055"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "galvanometer conversion",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A galvanometer of resistance 50 Ω gives full-scale deflection for 2 mA. What series resistance converts it into a voltmeter reading up to 5 V?",
+  "options": [
+   "2450 Ω",
+   "2550 Ω",
+   "250 Ω",
+   "125000 Ω"
+  ],
+  "answer": "A",
+  "solution": "R = V/I_g − G = 2450 Ω.",
+  "id": "PHY-CE-1056"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in S?",
+  "options": [
+   "resistivity",
+   "conductance",
+   "resistance",
+   "electric charge"
+  ],
+  "answer": "B",
+  "solution": "The SI unit of conductance is S.",
+  "id": "PHY-CE-1057"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "Wheatstone bridge",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A Wheatstone bridge is balanced with P = 20 Ω and Q = 20 Ω in the ratio arms and a known resistance S = 40 Ω. If P/Q = X/S, what is the unknown resistance X?",
+  "options": [
+   "80 Ω",
+   "10 Ω",
+   "40 Ω",
+   "0.4 Ω"
+  ],
+  "answer": "C",
+  "solution": "X = S·P/Q = 40 Ω.",
+  "id": "PHY-CE-1058"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "charge and electrons",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A steady current of 2 A flows for 10 s. How much charge passes?",
+  "options": [
+   "40 C",
+   "20 C",
+   "10 C",
+   "5 C"
+  ],
+  "answer": "B",
+  "solution": "Q = It = 20 C.",
+  "id": "PHY-CE-1059"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The resistance of a metallic wire at temperature T is R₀(1 + αΔT). If the resistance doubles then",
+  "options": [
+   "αΔT = 0",
+   "α ΔT = 1",
+   "ΔT = 2",
+   "αΔT = 2"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is α ΔT = 1.",
+  "id": "PHY-CE-1060"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The SI unit of resistance is the",
+  "options": [
+   "volt",
+   "siemens",
+   "ampere",
+   "ohm"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is ohm.",
+  "id": "PHY-CE-1061"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "resistivity",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A wire of length L and area A has a resistance of 8 Ω. What is the resistance of a wire of the same material with length 2L and cross-sectional area 0.5A?",
+  "options": [
+   "16 Ω",
+   "4 Ω",
+   "2 Ω",
+   "32 Ω"
+  ],
+  "answer": "D",
+  "solution": "R ∝ L/A: R' = R × 2 / 0.5 = 32 Ω.",
+  "id": "PHY-CE-1062"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A resistor dissipates power P = I²R. If the resistance is increased five-fold with all other quantities held constant, what happens to the power dissipated?",
+  "options": [
+   "It becomes one-fifth of its value",
+   "It becomes ten times as large",
+   "It becomes five times as large",
+   "It remains unchanged"
+  ],
+  "answer": "C",
+  "solution": "power dissipated ∝ (resistance)^(1), so changing the resistance by a factor 5 changes the power dissipated by 5^(1) = 5.",
+  "id": "PHY-CE-1063"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "resistivity",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A wire of length L and area A has a resistance of 8 Ω. What is the resistance of a wire of the same material with length 2L and cross-sectional area 2A?",
+  "options": [
+   "32 Ω",
+   "8 Ω",
+   "0.08 Ω",
+   "16 Ω"
+  ],
+  "answer": "B",
+  "solution": "R ∝ L/A: R' = R × 2 / 2 = 8 Ω.",
+  "id": "PHY-CE-1064"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "galvanometer conversion",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A galvanometer of resistance 50 Ω gives full-scale deflection for 5 mA. What series resistance converts it into a voltmeter reading up to 3 V?",
+  "options": [
+   "150 Ω",
+   "600 Ω",
+   "30000 Ω",
+   "550 Ω"
+  ],
+  "answer": "D",
+  "solution": "R = V/I_g − G = 550 Ω.",
+  "id": "PHY-CE-1065"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current in branches",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Resistors of 4 Ω and 20 Ω are connected in parallel across a 12 V battery. What total current is drawn from the battery?",
+  "options": [
+   "3.6 A",
+   "0.15 A",
+   "0.5 A",
+   "0.6 A"
+  ],
+  "answer": "A",
+  "solution": "I = V/R₁ + V/R₂ = 3 + 0.6 = 3.6 A.",
+  "id": "PHY-CE-1066"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The SI unit of resistivity is",
+  "options": [
+   "ohm per metre",
+   "siemens",
+   "ohm-metre",
+   "ohm"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is ohm-metre.",
+  "id": "PHY-CE-1067"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "junction rule",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "At a junction a current of 5 A enters and splits into two branches. One branch carries 1.5 A. What current flows in the other branch?",
+  "options": [
+   "1.5 A",
+   "7.5 A",
+   "3.5 A",
+   "6.5 A"
+  ],
+  "answer": "C",
+  "solution": "By Kirchhoff's junction rule I₂ = 5 − 1.5 = 3.5 A.",
+  "id": "PHY-CE-1068"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The conductance of a conductor is",
+  "options": [
+   "the reciprocal of its resistance",
+   "resistance times current",
+   "equal to its resistance",
+   "voltage per ohm squared"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is the reciprocal of its resistance.",
+  "id": "PHY-CE-1069"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "emf and internal resistance",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A cell of emf 3 V and internal resistance 1 Ω is short-circuited. What is the short-circuit current?",
+  "options": [
+   "4 A",
+   "0.333 A",
+   "3 A",
+   "0.143 A"
+  ],
+  "answer": "C",
+  "solution": "I = E/r = 3 A.",
+  "id": "PHY-CE-1070"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "resistivity",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A wire of resistance 5 Ω is stretched uniformly to 2 times its original length (volume constant). What is its new resistance?",
+  "options": [
+   "2.5 Ω",
+   "40 Ω",
+   "1.25 Ω",
+   "20 Ω"
+  ],
+  "answer": "D",
+  "solution": "When length ×2, area ÷2, so R becomes ×2² = 4 times: 20 Ω.",
+  "id": "PHY-CE-1071"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "emf and internal resistance",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A battery delivers a current of 3 A and its terminal potential difference is 4 V. If its internal resistance is 1 Ω, what is its emf?",
+  "options": [
+   "1 V",
+   "4 V",
+   "12 V",
+   "7 V"
+  ],
+  "answer": "D",
+  "solution": "E = V + Ir = 4 + 3×1 = 7 V.",
+  "id": "PHY-CE-1072"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the electrical energy?",
+  "options": [
+   "E = Pt",
+   "E = t/P",
+   "E = P²t",
+   "E = P/t"
+  ],
+  "answer": "A",
+  "solution": "Electrical energy = E = Pt.",
+  "id": "PHY-CE-1073"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "circuits extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A cell is connected across a resistor equal to its internal resistance. The terminal voltage is",
+  "options": [
+   "half of the emf",
+   "twice the emf",
+   "equal to the emf",
+   "zero"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is half of the emf.",
+  "id": "PHY-CE-1074"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of conductance?",
+  "options": [
+   "Ω",
+   "C",
+   "S",
+   "W"
+  ],
+  "answer": "C",
+  "solution": "Conductance has SI unit S.",
+  "id": "PHY-CE-1075"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Household appliances are connected in parallel so that",
+  "options": [
+   "they are all switched together",
+   "the resistance is maximum",
+   "the current is the same in each",
+   "each gets full supply voltage and works independently"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is each gets full supply voltage and works independently.",
+  "id": "PHY-CE-1076"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "circuits extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A fuse of 5 A rating is placed in a circuit. The fuse blows when",
+  "options": [
+   "voltage is 5 V",
+   "the circuit is open",
+   "resistance is 5 Ω",
+   "current exceeds 5 A for sufficient time"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is current exceeds 5 A for sufficient time.",
+  "id": "PHY-CE-1077"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "heating effect",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A heater coil of resistance 5 Ω carries a current of 5 A for 60 s. How much heat is produced?",
+  "options": [
+   "3750 J",
+   "2.08 J",
+   "7500 J",
+   "1500 J"
+  ],
+  "answer": "C",
+  "solution": "H = I²Rt = 7500 J.",
+  "id": "PHY-CE-1078"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "temperature coefficient",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A copper-like wire has a resistance of 50 Ω at 0 °C and a temperature coefficient of resistance of 0.005 K⁻¹. What is its resistance at 200 °C?",
+  "options": [
+   "50.2 Ω",
+   "250 Ω",
+   "300 Ω",
+   "100 Ω"
+  ],
+  "answer": "D",
+  "solution": "R = R₀(1 + αΔT) = 50(1 + 0.005×200) = 100 Ω.",
+  "id": "PHY-CE-1079"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The resistance of a wire is inversely proportional to its",
+  "options": [
+   "cross-sectional area",
+   "length",
+   "temperature coefficient",
+   "resistivity"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is cross-sectional area.",
+  "id": "PHY-CE-1080"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "resistivity",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A wire of resistance 10 Ω is stretched uniformly to 4 times its original length (volume constant). What is its new resistance?",
+  "options": [
+   "640 Ω",
+   "0.625 Ω",
+   "160 Ω",
+   "2.5 Ω"
+  ],
+  "answer": "C",
+  "solution": "When length ×4, area ÷4, so R becomes ×4² = 16 times: 160 Ω.",
+  "id": "PHY-CE-1081"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the conductance?",
+  "options": [
+   "G = R",
+   "G = 1/R",
+   "G = 1/R²",
+   "G = V/R"
+  ],
+  "answer": "B",
+  "solution": "Conductance = G = 1/R.",
+  "id": "PHY-CE-1082"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "measuring instruments",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A potentiometer is preferred over a voltmeter for measuring emf because it",
+  "options": [
+   "draws no current from the source at balance",
+   "is cheaper",
+   "gives a faster reading",
+   "has low resistance"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is draws no current from the source at balance.",
+  "id": "PHY-CE-1083"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A conductor obeys Ohm's law. If the resistance is halved with all other quantities held constant, what happens to the current?",
+  "options": [
+   "It is halved",
+   "It becomes four times as large",
+   "It remains unchanged",
+   "It doubles"
+  ],
+  "answer": "D",
+  "solution": "current ∝ (resistance)^(-1), so changing the resistance by a factor 1/2 changes the current by 1/2^(-1) = 2.",
+  "id": "PHY-CE-1084"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in V?",
+  "options": [
+   "electrical power",
+   "potential difference",
+   "resistivity",
+   "resistance"
+  ],
+  "answer": "B",
+  "solution": "The SI unit of potential difference is V.",
+  "id": "PHY-CE-1085"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "measuring instruments",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "An ammeter is connected in a circuit",
+  "options": [
+   "in series",
+   "in series with the voltmeter only",
+   "across the battery only",
+   "in parallel"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is in series.",
+  "id": "PHY-CE-1086"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "Which of the following expressions gives the heat produced in a resistor?",
+  "options": [
+   "IR²t",
+   "I²R/t",
+   "IRt²",
+   "I²Rt"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is I²Rt.",
+  "id": "PHY-CE-1087"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The electrical resistance R of a wire is directly proportional to length L and inversely proportional to area A. If the length is doubled and the area halved, the resistance becomes",
+  "options": [
+   "R₁/2",
+   "R₁/4",
+   "2 R₁",
+   "4 R₁"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is 4 R₁.",
+  "id": "PHY-CE-1088"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The resistance of a metallic conductor with rise in temperature",
+  "options": [
+   "remains constant",
+   "becomes zero",
+   "decreases",
+   "increases"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is increases.",
+  "id": "PHY-CE-1089"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "series and parallel resistors",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Resistors of 4 Ω and 3 Ω are connected in parallel. What is their equivalent resistance?",
+  "options": [
+   "3.5 Ω",
+   "7 Ω",
+   "1 Ω",
+   "1.71 Ω"
+  ],
+  "answer": "D",
+  "solution": "1/R = 1/4 + 1/3 ⇒ R = 1.71 Ω.",
+  "id": "PHY-CE-1090"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "drift velocity",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A copper wire of cross-sectional area 2 mm² carries a current of 2 A. What is the drift speed of the free electrons? (n = 8.5 × 10²⁸ m⁻³, e = 1.6 × 10⁻¹⁹ C.)",
+  "options": [
+   "1.47×10⁻¹⁰ m/s",
+   "7.35×10⁻⁵ m/s",
+   "7.35×10⁻² m/s",
+   "7.35×10⁻⁸ m/s"
+  ],
+  "answer": "B",
+  "solution": "v = I/(nAe) = 7.35×10⁻⁵ m/s.",
+  "id": "PHY-CE-1091"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "Ohm's law",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A potential difference of 12 V drives a current of 3 A through a conductor. What is its resistance?",
+  "options": [
+   "15 Ω",
+   "4 Ω",
+   "36 Ω",
+   "8 Ω"
+  ],
+  "answer": "B",
+  "solution": "R = V/I = 4 Ω.",
+  "id": "PHY-CE-1092"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "measuring instruments",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A voltmeter is connected",
+  "options": [
+   "in series with the battery",
+   "in series with the component",
+   "in parallel with the component",
+   "in series with a shunt"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is in parallel with the component.",
+  "id": "PHY-CE-1093"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current in branches",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Resistors of 12 Ω and 4 Ω are connected in parallel across a 36 V battery. What total current is drawn from the battery?",
+  "options": [
+   "12 A",
+   "2.25 A",
+   "3 A",
+   "9 A"
+  ],
+  "answer": "A",
+  "solution": "I = V/R₁ + V/R₂ = 3 + 9 = 12 A.",
+  "id": "PHY-CE-1094"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Electric current in a metal is carried by",
+  "options": [
+   "positive ions",
+   "neutrons",
+   "free electrons",
+   "protons"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is free electrons.",
+  "id": "PHY-CE-1095"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The resistance of a wire is directly proportional to its",
+  "options": [
+   "length",
+   "cross-sectional area",
+   "conductivity",
+   "radius"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is length.",
+  "id": "PHY-CE-1096"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "cells in series and parallel",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "4 identical cells, each of emf 3 V and internal resistance 2 Ω, are connected in series. What is the total emf?",
+  "options": [
+   "12 V",
+   "3 V",
+   "0.75 V",
+   "14 V"
+  ],
+  "answer": "A",
+  "solution": "E_total = nE = 12 V.",
+  "id": "PHY-CE-1097"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "RC time constant",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A 10 kΩ resistor is connected in series with a 1 µF capacitor. What is the time constant of the circuit?",
+  "options": [
+   "10 s",
+   "0.0025 s",
+   "0.1 s",
+   "0.01 s"
+  ],
+  "answer": "D",
+  "solution": "τ = RC = 10×10³ × 1×10⁻⁶ = 0.01 s.",
+  "id": "PHY-CE-1098"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "What are the dimensions of electrical power?",
+  "options": [
+   "A",
+   "M⁻¹L⁻²T³A²",
+   "ML²T⁻³",
+   "ML²T⁻³A⁻²"
+  ],
+  "answer": "C",
+  "solution": "Dimensions of electrical power: ML²T⁻³.",
+  "id": "PHY-CE-1099"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "circuits extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "When more appliances are switched on in a house (parallel), the total current drawn from the mains",
+  "options": [
+   "decreases",
+   "stays the same",
+   "becomes zero",
+   "increases"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is increases.",
+  "id": "PHY-CE-1100"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A heater obeys P = V²/R. If the applied voltage is halved with all other quantities held constant, what happens to the power dissipated?",
+  "options": [
+   "It is halved",
+   "It becomes one-sixteenth of its value",
+   "It doubles",
+   "It becomes one-quarter of its value"
+  ],
+  "answer": "D",
+  "solution": "power dissipated ∝ (applied voltage)^(2), so changing the applied voltage by a factor 1/2 changes the power dissipated by 1/2^(2) = 1/4.",
+  "id": "PHY-CE-1101"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "resistivity",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A wire of resistance 5 Ω is stretched uniformly to 3 times its original length (volume constant). What is its new resistance?",
+  "options": [
+   "15 Ω",
+   "45 Ω",
+   "135 Ω",
+   "1.67 Ω"
+  ],
+  "answer": "B",
+  "solution": "When length ×3, area ÷3, so R becomes ×3² = 9 times: 45 Ω.",
+  "id": "PHY-CE-1102"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "charge and electrons",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A steady current of 10 A flows for 60 s. How much charge passes?",
+  "options": [
+   "600 C",
+   "6 C",
+   "1200 C",
+   "0.167 C"
+  ],
+  "answer": "A",
+  "solution": "Q = It = 600 C.",
+  "id": "PHY-CE-1103"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In a parallel circuit the",
+  "options": [
+   "resistance adds up",
+   "same potential difference is across each branch",
+   "total current is zero",
+   "same current flows in each branch"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is same potential difference is across each branch.",
+  "id": "PHY-CE-1104"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "emf and internal resistance",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A battery of emf 9 V and internal resistance 0.1 Ω delivers current to a 2 Ω resistor. What is its terminal potential difference?",
+  "options": [
+   "17.1 V",
+   "9.43 V",
+   "9 V",
+   "8.57 V"
+  ],
+  "answer": "D",
+  "solution": "I = 4.29 A; V = E − Ir = 8.57 V.",
+  "id": "PHY-CE-1105"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A conductor obeys Ohm's law. If the resistance is reduced to one-third with all other quantities held constant, what happens to the current?",
+  "options": [
+   "It becomes one-third of its value",
+   "It triples",
+   "It remains unchanged",
+   "It becomes six times as large"
+  ],
+  "answer": "B",
+  "solution": "current ∝ (resistance)^(-1), so changing the resistance by a factor 1/3 changes the current by 1/3^(-1) = 3.",
+  "id": "PHY-CE-1106"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A uniform wire obeys R = ρL/A. If the length is halved with all other quantities held constant, what happens to the resistance?",
+  "options": [
+   "It is halved",
+   "It becomes one-quarter of its value",
+   "It doubles",
+   "It remains unchanged"
+  ],
+  "answer": "A",
+  "solution": "resistance ∝ (length)^(1), so changing the length by a factor 1/2 changes the resistance by 1/2^(1) = 1/2.",
+  "id": "PHY-CE-1107"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "series and parallel resistors",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 20 Ω resistor is connected in series with a parallel combination of 2 Ω and 4 Ω. What is the total resistance?",
+  "options": [
+   "1.25 Ω",
+   "3.38 Ω",
+   "26 Ω",
+   "21.3 Ω"
+  ],
+  "answer": "D",
+  "solution": "R = 20 + (2×4)/(2+4) = 21.3 Ω.",
+  "id": "PHY-CE-1108"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "emf and internal resistance",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A battery of emf 6 V and internal resistance 0.2 Ω is connected to a 10 Ω resistor. What current flows?",
+  "options": [
+   "30 A",
+   "0.588 A",
+   "61.2 A",
+   "0.612 A"
+  ],
+  "answer": "B",
+  "solution": "I = E/(R + r) = 0.588 A.",
+  "id": "PHY-CE-1109"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "RC time constant",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A 5 kΩ resistor is connected in series with a 10 µF capacitor. What is the time constant of the circuit?",
+  "options": [
+   "0.05 s",
+   "50 s",
+   "0.1 s",
+   "0.2 s"
+  ],
+  "answer": "A",
+  "solution": "τ = RC = 5×10³ × 10×10⁻⁶ = 0.05 s.",
+  "id": "PHY-CE-1110"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "emf and internal resistance",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A battery of emf 3 V and internal resistance 1 Ω is connected to a 2 Ω resistor. What current flows?",
+  "options": [
+   "1.5 A",
+   "9 A",
+   "3 A",
+   "1 A"
+  ],
+  "answer": "D",
+  "solution": "I = E/(R + r) = 1 A.",
+  "id": "PHY-CE-1111"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "heating effect",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "An immersion heater rated 1500 W is used to heat 1 kg of water through 60 K. Assuming all the heat goes into the water (c = 4200 J/kg·K), how long does it take?",
+  "options": [
+   "168 s",
+   "0.04 s",
+   "0.00595 s",
+   "84 s"
+  ],
+  "answer": "A",
+  "solution": "Pt = mcΔT ⇒ t = 168 s.",
+  "id": "PHY-CE-1112"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "Ohm's law",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A 220 Ω resistor is connected to a 24 V battery. What current flows through it?",
+  "options": [
+   "0.218 A",
+   "244 A",
+   "0.109 A",
+   "9.17 A"
+  ],
+  "answer": "C",
+  "solution": "I = V/R = 24/220 = 0.109 A.",
+  "id": "PHY-CE-1113"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A uniform wire obeys R = ρL/A. If the length is increased ten-fold with all other quantities held constant, what happens to the resistance?",
+  "options": [
+   "It becomes five times as large",
+   "It becomes one-tenth of its value",
+   "It remains unchanged",
+   "It becomes ten times as large"
+  ],
+  "answer": "D",
+  "solution": "resistance ∝ (length)^(1), so changing the length by a factor 10 changes the resistance by 10^(1) = 10.",
+  "id": "PHY-CE-1114"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "circuits extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which statement about a short circuit is correct?",
+  "options": [
+   "The resistance becomes infinite",
+   "No current flows",
+   "Very large current flows because the resistance is almost zero",
+   "The voltage becomes infinite"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is Very large current flows because the resistance is almost zero.",
+  "id": "PHY-CE-1115"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A heater obeys P = V²/R. If the resistance is halved with all other quantities held constant, what happens to the power dissipated?",
+  "options": [
+   "It remains unchanged",
+   "It doubles",
+   "It becomes four times as large",
+   "It is halved"
+  ],
+  "answer": "B",
+  "solution": "power dissipated ∝ (resistance)^(-1), so changing the resistance by a factor 1/2 changes the power dissipated by 1/2^(-1) = 2.",
+  "id": "PHY-CE-1116"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A thermistor is a device whose",
+  "options": [
+   "capacitance varies",
+   "emf varies",
+   "resistance varies strongly with temperature",
+   "resistance is constant"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is resistance varies strongly with temperature.",
+  "id": "PHY-CE-1117"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "RC time constant",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A 100 kΩ resistor is connected in series with a 100 µF capacitor. What is the time constant of the circuit?",
+  "options": [
+   "10 s",
+   "10000 s",
+   "40 s",
+   "0.01 s"
+  ],
+  "answer": "A",
+  "solution": "τ = RC = 100×10³ × 100×10⁻⁶ = 10 s.",
+  "id": "PHY-CE-1118"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A uniform wire obeys R = ρL/A. If the diameter is reduced to one-third with all other quantities held constant, what happens to the resistance?",
+  "options": [
+   "It becomes nine times as large",
+   "It becomes one-third of its value",
+   "It remains unchanged",
+   "It triples"
+  ],
+  "answer": "A",
+  "solution": "resistance ∝ (diameter)^(-2), so changing the diameter by a factor 1/3 changes the resistance by 1/3^(-2) = 9.",
+  "id": "PHY-CE-1119"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "charge and electrons",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A steady current of 5 A flows for 120 s. How much charge passes?",
+  "options": [
+   "24 C",
+   "300 C",
+   "600 C",
+   "1200 C"
+  ],
+  "answer": "C",
+  "solution": "Q = It = 600 C.",
+  "id": "PHY-CE-1120"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "circuits extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Kirchhoff's loop rule says that around any closed loop, the sum of emfs equals",
+  "options": [
+   "the sum of potential drops across resistors",
+   "zero current",
+   "the total power",
+   "the total charge"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is the sum of potential drops across resistors.",
+  "id": "PHY-CE-1121"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "series and parallel resistors",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Resistors of 4 Ω and 4 Ω are connected in series. What is their equivalent resistance?",
+  "options": [
+   "16 Ω",
+   "4 Ω",
+   "2 Ω",
+   "8 Ω"
+  ],
+  "answer": "D",
+  "solution": "R = R₁ + R₂ = 8 Ω.",
+  "id": "PHY-CE-1122"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "energy cost",
+  "difficulty": "easy",
+  "style": "Applied / scenario",
+  "question": "How much electrical energy is used by 8 lamps of 1000 W each running for 30 hours?",
+  "options": [
+   "2400 kWh",
+   "240000 kWh",
+   "30 kWh",
+   "240 kWh"
+  ],
+  "answer": "D",
+  "solution": "E = Pt = 8×1000 W × 30 h = 240 kWh.",
+  "id": "PHY-CE-1123"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "measuring instruments",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Ideal ammeter and voltmeter are designed to",
+  "options": [
+   "draw large currents",
+   "increase the circuit resistance",
+   "deliver maximum current to the galvanometer",
+   "have negligible impact on the original operating conditions of the circuit"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is have negligible impact on the original operating conditions of the circuit.",
+  "id": "PHY-CE-1124"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "heating effect",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "An immersion heater rated 1500 W is used to heat 0.5 kg of water through 20 K. Assuming all the heat goes into the water (c = 4200 J/kg·K), how long does it take?",
+  "options": [
+   "0.00667 s",
+   "0.0357 s",
+   "28 s",
+   "56 s"
+  ],
+  "answer": "C",
+  "solution": "Pt = mcΔT ⇒ t = 28 s.",
+  "id": "PHY-CE-1125"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "heating effect",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A heater coil of resistance 10 Ω carries a current of 2 A for 60 s. How much heat is produced?",
+  "options": [
+   "2400 J",
+   "0.667 J",
+   "240 J",
+   "1200 J"
+  ],
+  "answer": "A",
+  "solution": "H = I²Rt = 2400 J.",
+  "id": "PHY-CE-1126"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "Wheatstone bridge",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A Wheatstone bridge is balanced with P = 50 Ω and Q = 10 Ω in the ratio arms and a known resistance S = 20 Ω. If P/Q = X/S, what is the unknown resistance X?",
+  "options": [
+   "100 Ω",
+   "25 Ω",
+   "4 Ω",
+   "200 Ω"
+  ],
+  "answer": "A",
+  "solution": "X = S·P/Q = 100 Ω.",
+  "id": "PHY-CE-1127"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current in branches",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Resistors of 12 Ω and 6 Ω are connected in parallel across a 36 V battery. What total current is drawn from the battery?",
+  "options": [
+   "2 A",
+   "9 A",
+   "3 A",
+   "0.5 A"
+  ],
+  "answer": "B",
+  "solution": "I = V/R₁ + V/R₂ = 3 + 6 = 9 A.",
+  "id": "PHY-CE-1128"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "junction rule",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "At a circuit junction an incoming current of 8 A splits into two outgoing branches. One branch carries 2 A and the other contains a 10 Ω resistor. What is the potential difference across the 10 Ω resistor?",
+  "options": [
+   "60 V",
+   "0.6 V",
+   "80 V",
+   "100 V"
+  ],
+  "answer": "A",
+  "solution": "I₂ = 8 − 2 = 6 A; V = IR = 60 V.",
+  "id": "PHY-CE-1129"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "resistivity",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A wire of length L and area A has a resistance of 6 Ω. What is the resistance of a wire of the same material with length 3L and cross-sectional area 0.5A?",
+  "options": [
+   "18 Ω",
+   "36 Ω",
+   "3 Ω",
+   "9 Ω"
+  ],
+  "answer": "B",
+  "solution": "R ∝ L/A: R' = R × 3 / 0.5 = 36 Ω.",
+  "id": "PHY-CE-1130"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A heater obeys P = V²/R. If the resistance is reduced to one-quarter with all other quantities held constant, what happens to the power dissipated?",
+  "options": [
+   "It remains unchanged",
+   "It becomes four times as large",
+   "It becomes sixteen times as large",
+   "It doubles"
+  ],
+  "answer": "B",
+  "solution": "power dissipated ∝ (resistance)^(-1), so changing the resistance by a factor 1/4 changes the power dissipated by 1/4^(-1) = 4.",
+  "id": "PHY-CE-1131"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "drift velocity",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A copper wire of cross-sectional area 2 mm² carries a current of 1 A. What is the drift speed of the free electrons? (n = 8.5 × 10²⁸ m⁻³, e = 1.6 × 10⁻¹⁹ C.)",
+  "options": [
+   "3.68×10⁻⁵ m/s",
+   "2.72×10⁴ m/s",
+   "7.35×10⁻¹¹ m/s",
+   "3.68×10⁻⁸ m/s"
+  ],
+  "answer": "A",
+  "solution": "v = I/(nAe) = 3.68×10⁻⁵ m/s.",
+  "id": "PHY-CE-1132"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The equivalent resistance of two resistors R₁ and R₂ in parallel is",
+  "options": [
+   "R₁ − R₂",
+   "(R₁ + R₂)/R₁R₂",
+   "R₁ + R₂",
+   "R₁R₂/(R₁ + R₂)"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is R₁R₂/(R₁ + R₂).",
+  "id": "PHY-CE-1133"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "What are the dimensions of potential difference?",
+  "options": [
+   "L⁻²A",
+   "ML²T⁻³A⁻¹",
+   "ML²T⁻³",
+   "ML²T⁻³A⁻²"
+  ],
+  "answer": "B",
+  "solution": "Dimensions of potential difference: ML²T⁻³A⁻¹.",
+  "id": "PHY-CE-1134"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the resistivity?",
+  "options": [
+   "ρ = R/AL",
+   "ρ = RL/A",
+   "ρ = RA/L",
+   "ρ = L/RA"
+  ],
+  "answer": "C",
+  "solution": "Resistivity = ρ = RA/L.",
+  "id": "PHY-CE-1135"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A wire is stretched to double its length at constant volume. Its resistance becomes",
+  "options": [
+   "unchanged",
+   "four times",
+   "half",
+   "twice"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is four times.",
+  "id": "PHY-CE-1136"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The resistivity of a material depends on",
+  "options": [
+   "its length",
+   "the nature of the material and temperature",
+   "its cross-sectional area",
+   "the applied voltage"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is the nature of the material and temperature.",
+  "id": "PHY-CE-1137"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "Which expression gives the power dissipated in a resistor R with voltage V?",
+  "options": [
+   "V/R²",
+   "VR²",
+   "R/V²",
+   "V²/R"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is V²/R.",
+  "id": "PHY-CE-1138"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "emf and internal resistance",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A battery of emf 3 V and internal resistance 1 Ω is connected to a 10 Ω resistor. What current flows?",
+  "options": [
+   "0.3 A",
+   "33 A",
+   "0.333 A",
+   "0.273 A"
+  ],
+  "answer": "D",
+  "solution": "I = E/(R + r) = 0.273 A.",
+  "id": "PHY-CE-1139"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "When a battery is short-circuited, the current is",
+  "options": [
+   "zero",
+   "E·r",
+   "infinite",
+   "E/r"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is E/r.",
+  "id": "PHY-CE-1140"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current in branches",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Resistors of 4 Ω and 4 Ω are connected in parallel across a 6 V battery. What total current is drawn from the battery?",
+  "options": [
+   "1.5 A",
+   "0.75 A",
+   "0.375 A",
+   "3 A"
+  ],
+  "answer": "D",
+  "solution": "I = V/R₁ + V/R₂ = 1.5 + 1.5 = 3 A.",
+  "id": "PHY-CE-1141"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "measuring instruments",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The resistance of a good ammeter is",
+  "options": [
+   "infinite",
+   "equal to the load",
+   "very large",
+   "very small"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is very small.",
+  "id": "PHY-CE-1142"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "measuring instruments",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The resistance of a good voltmeter is",
+  "options": [
+   "zero",
+   "equal to the load",
+   "very large",
+   "very small"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is very large.",
+  "id": "PHY-CE-1143"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current in branches",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Resistors of 6 Ω and 12 Ω are connected in parallel across a 24 V battery. What total current is drawn from the battery?",
+  "options": [
+   "1.33 A",
+   "2 A",
+   "6 A",
+   "0.333 A"
+  ],
+  "answer": "C",
+  "solution": "I = V/R₁ + V/R₂ = 4 + 2 = 6 A.",
+  "id": "PHY-CE-1144"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the resistance?",
+  "options": [
+   "R = I/V",
+   "R = V/I²",
+   "R = VI",
+   "R = V/I"
+  ],
+  "answer": "D",
+  "solution": "Resistance = R = V/I.",
+  "id": "PHY-CE-1145"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "junction rule",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "At a junction a current of 12 A enters and splits into two branches. One branch carries 3 A. What current flows in the other branch?",
+  "options": [
+   "36 A",
+   "9 A",
+   "3 A",
+   "15 A"
+  ],
+  "answer": "B",
+  "solution": "By Kirchhoff's junction rule I₂ = 12 − 3 = 9 A.",
+  "id": "PHY-CE-1146"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A conductor obeys Ohm's law. If the applied voltage is halved with all other quantities held constant, what happens to the current?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It doubles",
+   "It is halved",
+   "It remains unchanged"
+  ],
+  "answer": "C",
+  "solution": "current ∝ (applied voltage)^(1), so changing the applied voltage by a factor 1/2 changes the current by 1/2^(1) = 1/2.",
+  "id": "PHY-CE-1147"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of resistance?",
+  "options": [
+   "W",
+   "kWh",
+   "Ω",
+   "V"
+  ],
+  "answer": "C",
+  "solution": "Resistance has SI unit Ω.",
+  "id": "PHY-CE-1148"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "circuits extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If a bulb's filament shortens slightly after a break and is reconnected, its brightness",
+  "options": [
+   "decreases",
+   "drops to zero",
+   "increases",
+   "stays the same"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is increases.",
+  "id": "PHY-CE-1149"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "What are the dimensions of conductance?",
+  "options": [
+   "ML²T⁻²",
+   "A",
+   "L⁻²A",
+   "M⁻¹L⁻²T³A²"
+  ],
+  "answer": "D",
+  "solution": "Dimensions of conductance: M⁻¹L⁻²T³A².",
+  "id": "PHY-CE-1150"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the current density?",
+  "options": [
+   "J = A/I",
+   "J = I/A²",
+   "J = IA",
+   "J = I/A"
+  ],
+  "answer": "D",
+  "solution": "Current density = J = I/A.",
+  "id": "PHY-CE-1151"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "Ohm's law",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A potential difference of 60 V drives a current of 12 A through a conductor. What is its resistance?",
+  "options": [
+   "5 Ω",
+   "720 Ω",
+   "72 Ω",
+   "10 Ω"
+  ],
+  "answer": "A",
+  "solution": "R = V/I = 5 Ω.",
+  "id": "PHY-CE-1152"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "circuits extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Cutting a uniform wire in half and connecting the halves in parallel gives a resistance equal to",
+  "options": [
+   "one-quarter of the original",
+   "double the original",
+   "half of the original",
+   "the original"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is one-quarter of the original.",
+  "id": "PHY-CE-1153"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "resistivity",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the resistance of a tungsten wire of length 10 m and cross-sectional area 0.5 mm²? (Resistivity of tungsten = 5.6×10⁻⁸ Ω·m.)",
+  "options": [
+   "1.12 Ω",
+   "1120 Ω",
+   "0.747 Ω",
+   "0.00112 Ω"
+  ],
+  "answer": "A",
+  "solution": "R = ρL/A = 5.6×10⁻⁸×10/(0.5×10⁻⁶) = 1.12 Ω.",
+  "id": "PHY-CE-1154"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current in branches",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Resistors of 6 Ω and 6 Ω are connected in parallel across a 36 V battery. What total current is drawn from the battery?",
+  "options": [
+   "1 A",
+   "6 A",
+   "3 A",
+   "12 A"
+  ],
+  "answer": "D",
+  "solution": "I = V/R₁ + V/R₂ = 6 + 6 = 12 A.",
+  "id": "PHY-CE-1155"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of current density?",
+  "options": [
+   "A/m²",
+   "Ω",
+   "kWh",
+   "C"
+  ],
+  "answer": "A",
+  "solution": "Current density has SI unit A/m².",
+  "id": "PHY-CE-1156"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "cells in series and parallel",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "2 identical cells, each of emf 2 V and internal resistance 0.2 Ω, are connected in series. What is the total emf?",
+  "options": [
+   "4 V",
+   "20 V",
+   "1 V",
+   "4.2 V"
+  ],
+  "answer": "A",
+  "solution": "E_total = nE = 4 V.",
+  "id": "PHY-CE-1157"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The series resistance needed to convert a galvanometer into a voltmeter of range V is",
+  "options": [
+   "VI_g − G",
+   "V/I_g − G",
+   "V/I_g + G",
+   "G − V/I_g"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is V/I_g − G.",
+  "id": "PHY-CE-1158"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "junction rule",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "At a junction a current of 6 A enters and splits into two branches. One branch carries 2 A. What current flows in the other branch?",
+  "options": [
+   "12 A",
+   "8 A",
+   "4 A",
+   "3 A"
+  ],
+  "answer": "C",
+  "solution": "By Kirchhoff's junction rule I₂ = 6 − 2 = 4 A.",
+  "id": "PHY-CE-1159"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "electrical power",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A power cable with a resistance of 0.5 Ω carries a current of 100 A. If it is replaced by an ideal superconducting cable (zero resistance), how much power is saved?",
+  "options": [
+   "50 W",
+   "20000 W",
+   "10000 W",
+   "5000 W"
+  ],
+  "answer": "D",
+  "solution": "P = I²R = 100²×0.5 = 5000 W.",
+  "id": "PHY-CE-1160"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "temperature coefficient",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A copper-like wire has a resistance of 100 Ω at 0 °C and a temperature coefficient of resistance of 0.0039 K⁻¹. What is its resistance at 50 °C?",
+  "options": [
+   "80.5 Ω",
+   "150 Ω",
+   "120 Ω",
+   "19.5 Ω"
+  ],
+  "answer": "C",
+  "solution": "R = R₀(1 + αΔT) = 100(1 + 0.0039×50) = 120 Ω.",
+  "id": "PHY-CE-1161"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "heating effect",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "An immersion heater rated 500 W is used to heat 1 kg of water through 60 K. Assuming all the heat goes into the water (c = 4200 J/kg·K), how long does it take?",
+  "options": [
+   "252 s",
+   "0.00198 s",
+   "504 s",
+   "0.12 s"
+  ],
+  "answer": "C",
+  "solution": "Pt = mcΔT ⇒ t = 504 s.",
+  "id": "PHY-CE-1162"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A uniform wire obeys R = ρL/A. If the cross-sectional area is doubled with all other quantities held constant, what happens to the resistance?",
+  "options": [
+   "It remains unchanged",
+   "It is halved",
+   "It becomes one-quarter of its value",
+   "It doubles"
+  ],
+  "answer": "B",
+  "solution": "resistance ∝ (cross-sectional area)^(-1), so changing the cross-sectional area by a factor 2 changes the resistance by 2^(-1) = 1/2.",
+  "id": "PHY-CE-1163"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "measuring instruments",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A rheostat is used to",
+  "options": [
+   "vary current in a circuit",
+   "measure voltage",
+   "store energy",
+   "measure charge"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is vary current in a circuit.",
+  "id": "PHY-CE-1164"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Joule heating obeys H = I²Rt. If the current is halved with all other quantities held constant, what happens to the heat produced?",
+  "options": [
+   "It is halved",
+   "It becomes four times as large",
+   "It becomes one-eighth of its value",
+   "It becomes one-quarter of its value"
+  ],
+  "answer": "D",
+  "solution": "heat produced ∝ (current)^(2), so changing the current by a factor 1/2 changes the heat produced by 1/2^(2) = 1/4.",
+  "id": "PHY-CE-1165"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "galvanometer conversion",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A galvanometer of resistance 400 Ω gives full-scale deflection for 1 mA. What shunt resistance (in parallel) converts it into an ammeter reading up to 10 A?",
+  "options": [
+   "0.4 Ω",
+   "0.02 Ω",
+   "4000000 Ω",
+   "0.04 Ω"
+  ],
+  "answer": "D",
+  "solution": "S = I_g G/(I − I_g) = 0.04 Ω.",
+  "id": "PHY-CE-1166"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A uniform wire obeys R = ρL/A. If the diameter is halved with all other quantities held constant, what happens to the resistance?",
+  "options": [
+   "It becomes four times as large",
+   "It remains unchanged",
+   "It doubles",
+   "It is halved"
+  ],
+  "answer": "A",
+  "solution": "resistance ∝ (diameter)^(-2), so changing the diameter by a factor 1/2 changes the resistance by 1/2^(-2) = 4.",
+  "id": "PHY-CE-1167"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "energy cost",
+  "difficulty": "easy",
+  "style": "Applied / scenario",
+  "question": "How much electrical energy is used by 8 lamps of 60 W each running for 2 hours?",
+  "options": [
+   "9.6 kWh",
+   "0.96 kWh",
+   "0.096 kWh",
+   "0.12 kWh"
+  ],
+  "answer": "B",
+  "solution": "E = Pt = 8×60 W × 2 h = 0.96 kWh.",
+  "id": "PHY-CE-1168"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of resistivity?",
+  "options": [
+   "Ω·m",
+   "V",
+   "Ω",
+   "kWh"
+  ],
+  "answer": "A",
+  "solution": "Resistivity has SI unit Ω·m.",
+  "id": "PHY-CE-1169"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a vector quantity?",
+  "options": [
+   "conductance",
+   "current density",
+   "potential difference",
+   "electrical power"
+  ],
+  "answer": "B",
+  "solution": "Current density has both magnitude and direction.",
+  "id": "PHY-CE-1170"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "series and parallel resistors",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Resistors of 6 Ω and 10 Ω are connected in series. What is their equivalent resistance?",
+  "options": [
+   "60 Ω",
+   "8 Ω",
+   "3.75 Ω",
+   "16 Ω"
+  ],
+  "answer": "D",
+  "solution": "R = R₁ + R₂ = 16 Ω.",
+  "id": "PHY-CE-1171"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A heater obeys P = V²/R. If the resistance is quadrupled with all other quantities held constant, what happens to the power dissipated?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It becomes four times as large",
+   "It becomes one-sixteenth of its value",
+   "It becomes one-eighth of its value"
+  ],
+  "answer": "A",
+  "solution": "power dissipated ∝ (resistance)^(-1), so changing the resistance by a factor 4 changes the power dissipated by 4^(-1) = 1/4.",
+  "id": "PHY-CE-1172"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Free electrons drift in a conductor, with I = nAev. If the cross-sectional area is reduced to one-quarter with all other quantities held constant, what happens to the drift speed?",
+  "options": [
+   "It doubles",
+   "It remains unchanged",
+   "It becomes four times as large",
+   "It becomes one-quarter of its value"
+  ],
+  "answer": "C",
+  "solution": "drift speed ∝ (cross-sectional area)^(-1), so changing the cross-sectional area by a factor 1/4 changes the drift speed by 1/4^(-1) = 4.",
+  "id": "PHY-CE-1173"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "electrical power",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A current of 2 A flows through a 10 Ω resistor. What power is dissipated in it?",
+  "options": [
+   "40 W",
+   "0.4 W",
+   "200 W",
+   "20 W"
+  ],
+  "answer": "A",
+  "solution": "P = I²R = 2²×10 = 40 W.",
+  "id": "PHY-CE-1174"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The current flowing through a conductor is the rate of flow of",
+  "options": [
+   "power",
+   "charge",
+   "energy",
+   "voltage"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is charge.",
+  "id": "PHY-CE-1175"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A resistor dissipates power P = I²R. If the current is halved with all other quantities held constant, what happens to the power dissipated?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It is halved",
+   "It doubles",
+   "It becomes one-eighth of its value"
+  ],
+  "answer": "A",
+  "solution": "power dissipated ∝ (current)^(2), so changing the current by a factor 1/2 changes the power dissipated by 1/2^(2) = 1/4.",
+  "id": "PHY-CE-1176"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "RC time constant",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A 2 kΩ resistor is connected in series with a 1 µF capacitor. What is the time constant of the circuit?",
+  "options": [
+   "2.0 s",
+   "2.0×10⁻⁶ s",
+   "2.0×10⁻³ s",
+   "2.0×10⁹ s"
+  ],
+  "answer": "C",
+  "solution": "τ = RC = 2×10³ × 1×10⁻⁶ = 2.0×10⁻³ s.",
+  "id": "PHY-CE-1177"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "Ohm's law",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A 3 Ω resistor is connected to a 24 V battery. What current flows through it?",
+  "options": [
+   "0.125 A",
+   "72 A",
+   "8 A",
+   "27 A"
+  ],
+  "answer": "C",
+  "solution": "I = V/R = 24/3 = 8 A.",
+  "id": "PHY-CE-1178"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "junction rule",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "At a circuit junction an incoming current of 8 A splits into two outgoing branches. One branch carries 2.5 A and the other contains a 10 Ω resistor. What is the potential difference across the 10 Ω resistor?",
+  "options": [
+   "25 V",
+   "55 V",
+   "105 V",
+   "80 V"
+  ],
+  "answer": "B",
+  "solution": "I₂ = 8 − 2.5 = 5.5 A; V = IR = 55 V.",
+  "id": "PHY-CE-1179"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A uniform wire obeys R = ρL/A. If the cross-sectional area is reduced to one-quarter with all other quantities held constant, what happens to the resistance?",
+  "options": [
+   "It becomes four times as large",
+   "It becomes eight times as large",
+   "It becomes sixteen times as large",
+   "It remains unchanged"
+  ],
+  "answer": "A",
+  "solution": "resistance ∝ (cross-sectional area)^(-1), so changing the cross-sectional area by a factor 1/4 changes the resistance by 1/4^(-1) = 4.",
+  "id": "PHY-CE-1180"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "What are the dimensions of resistivity?",
+  "options": [
+   "ML²T⁻³",
+   "ML²T⁻³A⁻¹",
+   "M⁻¹L⁻²T³A²",
+   "ML³T⁻³A⁻²"
+  ],
+  "answer": "D",
+  "solution": "Dimensions of resistivity: ML³T⁻³A⁻².",
+  "id": "PHY-CE-1181"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Joule heating obeys H = I²Rt. If the time is reduced to one-quarter with all other quantities held constant, what happens to the heat produced?",
+  "options": [
+   "It becomes four times as large",
+   "It becomes one-quarter of its value",
+   "It remains unchanged",
+   "It is halved"
+  ],
+  "answer": "B",
+  "solution": "heat produced ∝ (time)^(1), so changing the time by a factor 1/4 changes the heat produced by 1/4^(1) = 1/4.",
+  "id": "PHY-CE-1182"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The ohmmeter is based on",
+  "options": [
+   "a battery in series with a variable resistance and galvanometer",
+   "an oscillator",
+   "a transformer",
+   "a parallel resistor only"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is a battery in series with a variable resistance and galvanometer.",
+  "id": "PHY-CE-1183"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "drift velocity",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A copper wire of cross-sectional area 4 mm² carries a current of 10 A. What is the drift speed of the free electrons? (n = 8.5 × 10²⁸ m⁻³, e = 1.6 × 10⁻¹⁹ C.)",
+  "options": [
+   "1.84×10⁻⁷ m/s",
+   "7.35×10⁻¹⁰ m/s",
+   "5.44×10⁵ m/s",
+   "1.84×10⁻⁴ m/s"
+  ],
+  "answer": "D",
+  "solution": "v = I/(nAe) = 1.84×10⁻⁴ m/s.",
+  "id": "PHY-CE-1184"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "energy cost",
+  "difficulty": "easy",
+  "style": "Applied / scenario",
+  "question": "How much electrical energy is used by 8 lamps of 1000 W each running for 5 hours?",
+  "options": [
+   "400 kWh",
+   "4 kWh",
+   "40 kWh",
+   "40000 kWh"
+  ],
+  "answer": "C",
+  "solution": "E = Pt = 8×1000 W × 5 h = 40 kWh.",
+  "id": "PHY-CE-1185"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "circuits extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A portable heater designed for 1200 W at 120 V is connected to 60 V, resistance constant. The power it dissipates is",
+  "options": [
+   "1125 W",
+   "600 W",
+   "900 W",
+   "300 W"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is 300 W.",
+  "id": "PHY-CE-1186"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "circuits extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Copper wire connecting a battery to a bulb is thick because",
+  "options": [
+   "thick wire has lower resistance and wastes less energy",
+   "thick wire stores charge",
+   "thick wire has higher voltage",
+   "thin wire carries more current"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is thick wire has lower resistance and wastes less energy.",
+  "id": "PHY-CE-1187"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "charge and electrons",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "How many electrons pass a point in a wire in 10 s when the current is 10 A? (e = 1.6 × 10⁻¹⁹ C.)",
+  "options": [
+   "6.25×10²³",
+   "6.25×10¹⁷",
+   "1.6×10⁻¹⁷",
+   "6.25×10²⁰"
+  ],
+  "answer": "D",
+  "solution": "N = It/e = 6.25×10²⁰.",
+  "id": "PHY-CE-1188"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Free electrons drift in a conductor, with I = nAev. If the current is doubled with all other quantities held constant, what happens to the drift speed?",
+  "options": [
+   "It doubles",
+   "It remains unchanged",
+   "It is halved",
+   "It becomes four times as large"
+  ],
+  "answer": "A",
+  "solution": "drift speed ∝ (current)^(1), so changing the current by a factor 2 changes the drift speed by 2^(1) = 2.",
+  "id": "PHY-CE-1189"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "temperature coefficient",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A copper-like wire has a resistance of 10 Ω at 0 °C and a temperature coefficient of resistance of 0.004 K⁻¹. What is its resistance at 100 °C?",
+  "options": [
+   "10 Ω",
+   "14 Ω",
+   "4 Ω",
+   "110 Ω"
+  ],
+  "answer": "B",
+  "solution": "R = R₀(1 + αΔT) = 10(1 + 0.004×100) = 14 Ω.",
+  "id": "PHY-CE-1190"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "Ohm's law",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A potential difference of 24 V drives a current of 4.8 A through a conductor. What is its resistance?",
+  "options": [
+   "5 Ω",
+   "0.2 Ω",
+   "10 Ω",
+   "115 Ω"
+  ],
+  "answer": "A",
+  "solution": "R = V/I = 5 Ω.",
+  "id": "PHY-CE-1191"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "circuits extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which wire has the greatest resistance if all are the same material and at the same temperature?",
+  "options": [
+   "Short and thin",
+   "Short and thick",
+   "Long and thick",
+   "Long and thin"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is Long and thin.",
+  "id": "PHY-CE-1192"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Kirchhoff's junction rule is based on conservation of",
+  "options": [
+   "charge",
+   "momentum",
+   "energy",
+   "mass"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is charge.",
+  "id": "PHY-CE-1193"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The shunt resistance needed to convert a galvanometer (resistance G, full-scale current I_g) into an ammeter of range I is",
+  "options": [
+   "G/(I − I_g)",
+   "I_g G/(I − I_g)",
+   "I G/I_g",
+   "(I − I_g)G/I_g"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is I_g G/(I − I_g).",
+  "id": "PHY-CE-1194"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "electrical power",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A heater designed to operate at 1000 W from a 240 V outlet is connected to a 360 V outlet. Assuming its resistance remains constant, what power does it dissipate?",
+  "options": [
+   "2250 W",
+   "444 W",
+   "3380 W",
+   "1500 W"
+  ],
+  "answer": "A",
+  "solution": "P = V²/R, so P' = P(V'/V)² = 1000×(3/2)² = 2250 W.",
+  "id": "PHY-CE-1195"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "series and parallel resistors",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Resistors of 20 Ω and 10 Ω are connected in parallel. What is their equivalent resistance?",
+  "options": [
+   "30 Ω",
+   "0.15 Ω",
+   "15 Ω",
+   "6.67 Ω"
+  ],
+  "answer": "D",
+  "solution": "1/R = 1/20 + 1/10 ⇒ R = 6.67 Ω.",
+  "id": "PHY-CE-1196"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The drift velocity of electrons in a conductor is",
+  "options": [
+   "equal to the speed of light",
+   "very small compared to the thermal velocity",
+   "greater than the speed of light",
+   "zero"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is very small compared to the thermal velocity.",
+  "id": "PHY-CE-1197"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A resistor dissipates power P = I²R. If the current is quadrupled with all other quantities held constant, what happens to the power dissipated?",
+  "options": [
+   "It becomes four times as large",
+   "It becomes eight times as large",
+   "It becomes sixteen times as large",
+   "It becomes one-sixteenth of its value"
+  ],
+  "answer": "C",
+  "solution": "power dissipated ∝ (current)^(2), so changing the current by a factor 4 changes the power dissipated by 4^(2) = 16.",
+  "id": "PHY-CE-1198"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "emf and internal resistance",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A cell of emf 6 V and internal resistance 0.5 Ω is short-circuited. What is the short-circuit current?",
+  "options": [
+   "12 A",
+   "3 A",
+   "6.5 A",
+   "0.0833 A"
+  ],
+  "answer": "A",
+  "solution": "I = E/r = 12 A.",
+  "id": "PHY-CE-1199"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "heating effect",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A heater coil of resistance 50 Ω carries a current of 2 A for 30 s. How much heat is produced?",
+  "options": [
+   "120 J",
+   "3000 J",
+   "6.67 J",
+   "6000 J"
+  ],
+  "answer": "D",
+  "solution": "H = I²Rt = 6000 J.",
+  "id": "PHY-CE-1200"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the electric current?",
+  "options": [
+   "I = Q/t",
+   "I = Q/t²",
+   "I = Qt",
+   "I = t/Q"
+  ],
+  "answer": "A",
+  "solution": "Electric current = I = Q/t.",
+  "id": "PHY-CE-1201"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "resistivity",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the resistance of a copper wire of length 2 m and cross-sectional area 4 mm²? (Resistivity of copper = 1.7×10⁻⁸ Ω·m.)",
+  "options": [
+   "8.5×10⁻³ Ω",
+   "8.5 Ω",
+   "8.5×10⁻⁹ Ω",
+   "8.5×10⁻⁶ Ω"
+  ],
+  "answer": "A",
+  "solution": "R = ρL/A = 1.7×10⁻⁸×2/(4×10⁻⁶) = 8.5×10⁻³ Ω.",
+  "id": "PHY-CE-1202"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The direction of conventional current is",
+  "options": [
+   "from negative to positive outside the source",
+   "the direction of electron flow",
+   "from positive to negative terminal outside the source",
+   "always along the electric field in the source only"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is from positive to negative terminal outside the source.",
+  "id": "PHY-CE-1203"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Electric power transmitted over long distances loses energy mainly as",
+  "options": [
+   "light",
+   "heat in the wires",
+   "sound",
+   "magnetic energy only"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is heat in the wires.",
+  "id": "PHY-CE-1204"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Power dissipated in a resistor is",
+  "options": [
+   "I²R",
+   "I/R²",
+   "V²R",
+   "IR²"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is I²R.",
+  "id": "PHY-CE-1205"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "circuits extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A bulb marked 60 W, 220 V has a resistance of about",
+  "options": [
+   "160 Ω",
+   "3.7 Ω",
+   "13 200 Ω",
+   "807 Ω"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is 807 Ω.",
+  "id": "PHY-CE-1206"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A resistor dissipates power P = I²R. If the current is tripled with all other quantities held constant, what happens to the power dissipated?",
+  "options": [
+   "It becomes one-third of its value",
+   "It triples",
+   "It becomes one-ninth of its value",
+   "It becomes nine times as large"
+  ],
+  "answer": "D",
+  "solution": "power dissipated ∝ (current)^(2), so changing the current by a factor 3 changes the power dissipated by 3^(2) = 9.",
+  "id": "PHY-CE-1207"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "1 kilowatt-hour equals",
+  "options": [
+   "1000 J",
+   "3.6 × 10⁶ J",
+   "3600 J",
+   "3.6 × 10³ J"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is 3.6 × 10⁶ J.",
+  "id": "PHY-CE-1208"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "circuits extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Free electrons drift in a wire at about",
+  "options": [
+   "340 m/s",
+   "10⁻⁴ m/s",
+   "10⁶ m/s",
+   "3 × 10⁸ m/s"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is 10⁻⁴ m/s.",
+  "id": "PHY-CE-1209"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "electrical power",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 220 Ω resistor is connected across a 12 V supply. What power does it dissipate?",
+  "options": [
+   "2640 W",
+   "31700 W",
+   "0.655 W",
+   "1.31 W"
+  ],
+  "answer": "C",
+  "solution": "P = V²/R = 0.655 W.",
+  "id": "PHY-CE-1210"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "measuring instruments",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Before measuring an unknown resistance with an ohmmeter (part of an AVO meter), the procedure for zeroing is to",
+  "options": [
+   "connect to a known resistance and adjust for zero deflection",
+   "connect to a voltage source and adjust for zero deflection",
+   "short-circuit the terminals and adjust the variable resistance for full-scale deflection",
+   "open the terminals and adjust the zero screw until the needle is at zero"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is short-circuit the terminals and adjust the variable resistance for full-scale deflection.",
+  "id": "PHY-CE-1211"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "electrical power",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A power cable with a resistance of 0.5 Ω carries a current of 50 A. If it is replaced by an ideal superconducting cable (zero resistance), how much power is saved?",
+  "options": [
+   "2500 W",
+   "1250 W",
+   "5000 W",
+   "25 W"
+  ],
+  "answer": "B",
+  "solution": "P = I²R = 50²×0.5 = 1250 W.",
+  "id": "PHY-CE-1212"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "RC time constant",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A 2 kΩ resistor is connected in series with a 10 µF capacitor. What is the time constant of the circuit?",
+  "options": [
+   "20 s",
+   "0.005 s",
+   "0.02 s",
+   "2 s"
+  ],
+  "answer": "C",
+  "solution": "τ = RC = 2×10³ × 10×10⁻⁶ = 0.02 s.",
+  "id": "PHY-CE-1213"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "measuring instruments",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The principle of a Wheatstone bridge is",
+  "options": [
+   "conservation of charge only",
+   "balance of potential at two junctions so no current flows through the galvanometer",
+   "Joule heating",
+   "Lenz's law"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is balance of potential at two junctions so no current flows through the galvanometer.",
+  "id": "PHY-CE-1214"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the electromotive force?",
+  "options": [
+   "E = Ir/V",
+   "E = V/Ir",
+   "E = V − Ir",
+   "E = V + Ir"
+  ],
+  "answer": "D",
+  "solution": "Electromotive force = E = V + Ir.",
+  "id": "PHY-CE-1215"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A uniform wire obeys R = ρL/A. If the diameter is doubled with all other quantities held constant, what happens to the resistance?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It becomes one-eighth of its value",
+   "It is halved",
+   "It doubles"
+  ],
+  "answer": "A",
+  "solution": "resistance ∝ (diameter)^(-2), so changing the diameter by a factor 2 changes the resistance by 2^(-2) = 1/4.",
+  "id": "PHY-CE-1216"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "circuits extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Joule heating in a wire is greatest for",
+  "options": [
+   "zero current",
+   "high current and high resistance",
+   "low current and low resistance",
+   "zero resistance"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is high current and high resistance.",
+  "id": "PHY-CE-1217"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Free electrons drift in a conductor, with I = nAev. If the current is increased five-fold with all other quantities held constant, what happens to the drift speed?",
+  "options": [
+   "It remains unchanged",
+   "It becomes ten times as large",
+   "It becomes one-fifth of its value",
+   "It becomes five times as large"
+  ],
+  "answer": "D",
+  "solution": "drift speed ∝ (current)^(1), so changing the current by a factor 5 changes the drift speed by 5^(1) = 5.",
+  "id": "PHY-CE-1218"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "electrical power",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A power cable with a resistance of 0.5 Ω carries a current of 10 A. If it is replaced by an ideal superconducting cable (zero resistance), how much power is saved?",
+  "options": [
+   "20 W",
+   "5 W",
+   "50 W",
+   "100 W"
+  ],
+  "answer": "C",
+  "solution": "P = I²R = 10²×0.5 = 50 W.",
+  "id": "PHY-CE-1219"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "circuits extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which quantity is the same for every component in a parallel circuit?",
+  "options": [
+   "Power",
+   "Potential difference",
+   "Resistance",
+   "Current"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is Potential difference.",
+  "id": "PHY-CE-1220"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "galvanometer conversion",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A galvanometer of resistance 100 Ω gives full-scale deflection for 2 mA. What shunt resistance (in parallel) converts it into an ammeter reading up to 2 A?",
+  "options": [
+   "0.01 Ω",
+   "100000 Ω",
+   "1 Ω",
+   "0.1 Ω"
+  ],
+  "answer": "D",
+  "solution": "S = I_g G/(I − I_g) = 0.1 Ω.",
+  "id": "PHY-CE-1221"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Ohm's law states that, at constant temperature, the current through a conductor is",
+  "options": [
+   "proportional to the potential difference across it",
+   "inversely proportional to the potential difference",
+   "proportional to the square of the potential difference",
+   "independent of the potential difference"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is proportional to the potential difference across it.",
+  "id": "PHY-CE-1222"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "circuits extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A superconducting cable has zero resistance, so the power wasted as heat in it is",
+  "options": [
+   "equal to I²R with R large",
+   "maximum",
+   "equal to VI",
+   "zero"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is zero.",
+  "id": "PHY-CE-1223"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A uniform wire obeys R = ρL/A. If the diameter is tripled with all other quantities held constant, what happens to the resistance?",
+  "options": [
+   "It triples",
+   "It becomes nine times as large",
+   "It remains unchanged",
+   "It becomes one-ninth of its value"
+  ],
+  "answer": "D",
+  "solution": "resistance ∝ (diameter)^(-2), so changing the diameter by a factor 3 changes the resistance by 3^(-2) = 1/9.",
+  "id": "PHY-CE-1224"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "circuits extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In a potentiometer experiment the balance length increases when",
+  "options": [
+   "the wire's resistance is zero",
+   "the emf being compared increases",
+   "the driver cell's emf increases",
+   "the galvanometer sensitivity decreases"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is the emf being compared increases.",
+  "id": "PHY-CE-1225"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "electrical power",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 220 Ω resistor is connected across a 240 V supply. What power does it dissipate?",
+  "options": [
+   "262 W",
+   "524 W",
+   "1.09 W",
+   "52800 W"
+  ],
+  "answer": "A",
+  "solution": "P = V²/R = 262 W.",
+  "id": "PHY-CE-1226"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "emf and internal resistance",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A battery of emf 12 V and internal resistance 2 Ω delivers current to a 20 Ω resistor. What is its terminal potential difference?",
+  "options": [
+   "21.8 V",
+   "13.1 V",
+   "12 V",
+   "10.9 V"
+  ],
+  "answer": "D",
+  "solution": "I = 0.545 A; V = E − Ir = 10.9 V.",
+  "id": "PHY-CE-1227"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The algebraic sum of currents at a junction is",
+  "options": [
+   "equal to the resistance",
+   "equal to the emf",
+   "zero",
+   "maximum"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is zero.",
+  "id": "PHY-CE-1228"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A conductor obeying Ohm's law is called",
+  "options": [
+   "superconducting",
+   "non-ohmic",
+   "semiconducting",
+   "ohmic"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is ohmic.",
+  "id": "PHY-CE-1229"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Free electrons drift in a conductor, with I = nAev. If the cross-sectional area is tripled with all other quantities held constant, what happens to the drift speed?",
+  "options": [
+   "It becomes one-ninth of its value",
+   "It triples",
+   "It becomes one-third of its value",
+   "It remains unchanged"
+  ],
+  "answer": "C",
+  "solution": "drift speed ∝ (cross-sectional area)^(-1), so changing the cross-sectional area by a factor 3 changes the drift speed by 3^(-1) = 1/3.",
+  "id": "PHY-CE-1230"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "RC time constant",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A 100 kΩ resistor is connected in series with a 1 µF capacitor. What is the time constant of the circuit?",
+  "options": [
+   "1 s",
+   "100 s",
+   "0.1 s",
+   "0.025 s"
+  ],
+  "answer": "C",
+  "solution": "τ = RC = 100×10³ × 1×10⁻⁶ = 0.1 s.",
+  "id": "PHY-CE-1231"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The terminal potential difference of a battery is less than its emf when",
+  "options": [
+   "it is open-circuited",
+   "it is new",
+   "no current flows",
+   "current is drawn from it"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is current is drawn from it.",
+  "id": "PHY-CE-1232"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in A?",
+  "options": [
+   "electric charge",
+   "conductance",
+   "current density",
+   "electric current"
+  ],
+  "answer": "D",
+  "solution": "The SI unit of electric current is A.",
+  "id": "PHY-CE-1233"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "When identical cells are connected in series, the total emf",
+  "options": [
+   "is the average of the emfs",
+   "is the sum of their emfs",
+   "is the emf of one cell",
+   "is zero"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is is the sum of their emfs.",
+  "id": "PHY-CE-1234"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "resistivity",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A wire of resistance 2 Ω is stretched uniformly to 2 times its original length (volume constant). What is its new resistance?",
+  "options": [
+   "0.5 Ω",
+   "4 Ω",
+   "8 Ω",
+   "16 Ω"
+  ],
+  "answer": "C",
+  "solution": "When length ×2, area ÷2, so R becomes ×2² = 4 times: 8 Ω.",
+  "id": "PHY-CE-1235"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "current electricity scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Free electrons drift in a conductor, with I = nAev. If the current is tripled with all other quantities held constant, what happens to the drift speed?",
+  "options": [
+   "It becomes one-third of its value",
+   "It remains unchanged",
+   "It triples",
+   "It becomes nine times as large"
+  ],
+  "answer": "C",
+  "solution": "drift speed ∝ (current)^(1), so changing the current by a factor 3 changes the drift speed by 3^(1) = 3.",
+  "id": "PHY-CE-1236"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "Ohm's law",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A potential difference of 220 V drives a current of 110 A through a conductor. What is its resistance?",
+  "options": [
+   "0.5 Ω",
+   "4 Ω",
+   "330 Ω",
+   "2 Ω"
+  ],
+  "answer": "D",
+  "solution": "R = V/I = 2 Ω.",
+  "id": "PHY-CE-1237"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "measuring instruments",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A multimeter (AVO meter) can measure",
+  "options": [
+   "only voltage",
+   "only power",
+   "current, voltage and resistance",
+   "only resistance"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is current, voltage and resistance.",
+  "id": "PHY-CE-1238"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "circuits extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which graph shape represents an ohmic conductor on a V–I plot?",
+  "options": [
+   "A straight line through the origin",
+   "A parabola",
+   "A curve bending upward",
+   "A horizontal line"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is A straight line through the origin.",
+  "id": "PHY-CE-1239"
+ },
+ {
+  "topic": "Current Electricity",
+  "subtopic": "series and parallel resistors",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Resistors of 10 Ω and 30 Ω are connected in parallel. What is their equivalent resistance?",
+  "options": [
+   "7.5 Ω",
+   "40 Ω",
+   "20 Ω",
+   "0.133 Ω"
+  ],
+  "answer": "A",
+  "solution": "1/R = 1/10 + 1/30 ⇒ R = 7.5 Ω.",
+  "id": "PHY-CE-1240"
+ }
+]

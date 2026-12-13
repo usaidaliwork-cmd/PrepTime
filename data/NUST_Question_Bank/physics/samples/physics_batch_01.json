@@ -1,0 +1,282 @@
+[
+ {
+  "id": "PHY-S1-01",
+  "topic": "OPT",
+  "style": "Concept",
+  "question": "Young's double slit: green laser replaced by red, slit separation and screen distance fixed. Pattern change?",
+  "options": [
+   "Fringe spacing decreases slightly, central max shifts",
+   "Fringe spacing increases, central maximum stays at same position",
+   "Fringe spacing same, pattern less distinct",
+   "Fringe spacing doubles, pattern shifts by half a fringe"
+  ],
+  "answer": "B",
+  "solution": "Fringe spacing = λD/d; red λ > green λ so spacing increases. Central maximum (zero path difference) stays put."
+ },
+ {
+  "id": "PHY-S1-02",
+  "topic": "EMI",
+  "style": "Formula",
+  "question": "Rod of length L moves at speed v in uniform field B, mutually perpendicular. Induced emf?",
+  "options": [
+   "ε = BL/v",
+   "ε = B/vL",
+   "ε = BLv",
+   "ε = BvL/2"
+  ],
+  "answer": "C",
+  "solution": "ε = BLv for mutually perpendicular rod, velocity and field."
+ },
+ {
+  "id": "PHY-S1-03",
+  "topic": "FLU",
+  "style": "Applied",
+  "question": "Blood as incompressible fluid with constant volume flow rate. Mean speed where cross-section decreases?",
+  "options": [
+   "Decreases in proportion to area",
+   "Stays constant",
+   "Increases as area decreases",
+   "Becomes zero"
+  ],
+  "answer": "C",
+  "solution": "Continuity: A·v = constant, so v rises as A falls."
+ },
+ {
+  "id": "PHY-S1-04",
+  "topic": "CUR",
+  "style": "Numerical",
+  "question": "Heater 1200 W at 120 V; connected to 60 V with constant resistance. New power?",
+  "options": [
+   "1125 W",
+   "600 W",
+   "300 W",
+   "900 W"
+  ],
+  "answer": "C",
+  "solution": "P = V²/R; halving V quarters P: 1200/4 = 300 W."
+ },
+ {
+  "id": "PHY-S1-05",
+  "topic": "CUR",
+  "style": "Concept",
+  "question": "Procedure for zeroing an ohmmeter (AVO meter) before measuring resistance?",
+  "options": [
+   "Connect to known resistance, adjust for zero deflection",
+   "Short-circuit terminals, adjust variable resistance for full-scale deflection",
+   "Open terminals, adjust zero screw until needle at zero",
+   "Connect to a voltage source, adjust for zero deflection"
+  ],
+  "answer": "B",
+  "solution": "Shorting the leads = 0 Ω, which must read full-scale deflection; adjust the series variable resistor."
+ },
+ {
+  "id": "PHY-S1-06",
+  "topic": "CUR",
+  "style": "Numerical",
+  "question": "R ∝ L/A. Wire (L1,A1,R1) vs same-material wire with length 2L1 and area A1/2. R2?",
+  "options": [
+   "R1/4",
+   "R1/2",
+   "2R1",
+   "4R1"
+  ],
+  "answer": "D",
+  "solution": "R2 = ρ(2L1)/(A1/2) = 4R1."
+ },
+ {
+  "id": "PHY-S1-07",
+  "topic": "NUC",
+  "style": "Concept",
+  "question": "Well-defined distance an alpha particle travels in a medium before coming to rest?",
+  "options": [
+   "Half-life period",
+   "Range",
+   "Penetration depth limit",
+   "Mean free path length"
+  ],
+  "answer": "B",
+  "solution": "Alpha particles have a definite range in a medium."
+ },
+ {
+  "id": "PHY-S1-08",
+  "topic": "WAV",
+  "style": "Numerical",
+  "question": "Speed of sound in dry air at 0°C from Laplace expression with γ=1.4, nearest whole number?",
+  "options": [
+   "331 m/s",
+   "335 m/s",
+   "340 m/s",
+   "343 m/s"
+  ],
+  "answer": "A",
+  "solution": "v = √(γP/ρ) = √(1.4×101325/1.29) ≈ 331 m/s. (Answer depends on ρ≈1.29 at 0°C; 343 is for 20°C.)"
+ },
+ {
+  "id": "PHY-S1-09",
+  "topic": "CUR",
+  "style": "Concept",
+  "question": "Why ideal ammeter (zero R) and ideal voltmeter (infinite R) help accurate measurement?",
+  "options": [
+   "Ammeter draws no current, voltmeter provides no path for current",
+   "Ammeter ensures max current through galvanometer, voltmeter measures pd across terminals",
+   "Both designed to have negligible impact on circuit's original operating conditions",
+   "Ammeter measures current but has small effect on current"
+  ],
+  "answer": "C",
+  "solution": "Zero series resistance and infinite parallel resistance leave the circuit undisturbed."
+ },
+ {
+  "id": "PHY-S1-10",
+  "topic": "EMW",
+  "style": "Concept",
+  "question": "Fundamental condition for generating electromagnetic waves?",
+  "options": [
+   "Constant electric field",
+   "Steady magnetic field",
+   "A change in electric or magnetic flux",
+   "Presence of a charged particle"
+  ],
+  "answer": "C",
+  "solution": "Time-varying E and B fields sustain each other (strictly, accelerating charge is the source). Best listed option: C."
+ },
+ {
+  "id": "PHY-S1-11",
+  "topic": "KIN",
+  "style": "Numerical",
+  "question": "Stone dropped from 20 m, g = 9.8 m/s². Speed just before impact (1 d.p.)?",
+  "options": [
+   "14.0 m/s",
+   "19.8 m/s",
+   "28.0 m/s",
+   "39.2 m/s"
+  ],
+  "answer": "B",
+  "solution": "v = √(2gh) = √(2×9.8×20) = √392 ≈ 19.8 m/s."
+ },
+ {
+  "id": "PHY-S1-12",
+  "topic": "ELS",
+  "style": "Formula",
+  "question": "Which expression represents Gauss's law?",
+  "options": [
+   "Φ = E·A",
+   "Φ = Q/ε0",
+   "Φ = Qε0",
+   "Φ = ε0/Q"
+  ],
+  "answer": "B",
+  "solution": "Net flux through closed surface = enclosed charge/ε0."
+ },
+ {
+  "id": "PHY-S1-13",
+  "topic": "DYN",
+  "style": "Concept",
+  "question": "Isolated elastic collision: which quantity is conserved besides total momentum?",
+  "options": [
+   "Thermal energy alone",
+   "Total linear momentum",
+   "Potential energy",
+   "Total kinetic energy"
+  ],
+  "answer": "D",
+  "solution": "Elastic = KE conserved too. (Option B repeats momentum, which is the given.)"
+ },
+ {
+  "id": "PHY-S1-14",
+  "topic": "WEN",
+  "style": "Concept",
+  "question": "Ball at h1 above table, table at h2 above floor. Height for GPE relative to floor?",
+  "options": [
+   "h1 relative to table top",
+   "h2 of table above floor",
+   "Total height (h1+h2)",
+   "Difference (h1 − h2)"
+  ],
+  "answer": "C",
+  "solution": "GPE = mg(h1+h2) measured from the chosen reference (floor)."
+ },
+ {
+  "id": "PHY-S1-15",
+  "topic": "WAV",
+  "style": "Concept",
+  "question": "Which properties of a string determine its stationary-wave frequencies?",
+  "options": [
+   "Density, elasticity, temperature",
+   "Speed of waves, number of loops, amplitude",
+   "Tension, length, mass per unit length",
+   "Material composition, cross-section, viscosity"
+  ],
+  "answer": "C",
+  "solution": "f = (n/2L)√(T/μ)."
+ },
+ {
+  "id": "PHY-S1-16",
+  "topic": "WAV",
+  "style": "Concept",
+  "question": "Astronaut on EVA sees a star but cannot be heard. Fundamental difference between light and sound?",
+  "options": [
+   "Light constant speed, sound not",
+   "Light is EM and travels in vacuum; sound is mechanical and needs a medium",
+   "Sound has longer wavelength",
+   "Light always louder than sound"
+  ],
+  "answer": "B",
+  "solution": "Sound needs a material medium; light does not."
+ },
+ {
+  "id": "PHY-S1-17",
+  "topic": "SHM",
+  "style": "Formula",
+  "question": "SHM speed in terms of ω, amplitude x0, displacement x?",
+  "options": [
+   "v = ω√(x0²+x²)",
+   "v = ω√(x²−x0²)",
+   "v = ω√(x0²−x²)",
+   "v = ω(x0²−x²)"
+  ],
+  "answer": "C",
+  "solution": "v = ω√(x0²−x²); max at x=0, zero at x=±x0."
+ },
+ {
+  "id": "PHY-S1-18",
+  "topic": "KIN",
+  "style": "Concept",
+  "question": "Which statement correctly defines uniform acceleration?",
+  "options": [
+   "Velocity changes by equal amounts in unequal intervals",
+   "Speed constant",
+   "Acceleration changes by equal amounts in equal intervals",
+   "Velocity changes by equal amounts in equal intervals of time"
+  ],
+  "answer": "D",
+  "solution": "Constant a ⇒ equal Δv in equal Δt."
+ },
+ {
+  "id": "PHY-S1-19",
+  "topic": "ELS",
+  "style": "Numerical",
+  "question": "Test charge 3.0×10⁻⁶ C feels 0.06 N. Electric field?",
+  "options": [
+   "2.0×10⁴ N/C",
+   "1.8×10⁻⁷ N/C",
+   "5.0×10⁻⁵ N/C",
+   "2.0×10³ N/C"
+  ],
+  "answer": "A",
+  "solution": "E = F/q = 0.06/3×10⁻⁶ = 2.0×10⁴ N/C."
+ },
+ {
+  "id": "PHY-S1-20",
+  "topic": "MOD",
+  "style": "Concept",
+  "question": "Heisenberg ΔxΔp ≥ h/4π. What does h represent?",
+  "options": [
+   "Gravitational constant",
+   "Boltzmann constant",
+   "Planck's constant",
+   "Reduced Planck's constant"
+  ],
+  "answer": "C",
+  "solution": "h = Planck's constant (ħ = h/2π would be reduced)."
+ }
+]

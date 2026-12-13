@@ -1,0 +1,3602 @@
+[
+ {
+  "id": "ENG-AN-1001",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Choose the antonym of 'lofty'",
+  "options": [
+   "Tall",
+   "High",
+   "Towering",
+   "Low"
+  ],
+  "answer": "D",
+  "solution": "'lofty' means very high. Its opposite is 'low'; the other options are synonyms of 'lofty'."
+ },
+ {
+  "id": "ENG-AN-1002",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'hostility'?",
+  "options": [
+   "Aggression",
+   "Enmity",
+   "Unfriendliness",
+   "Kindness"
+  ],
+  "answer": "D",
+  "solution": "'hostility' means unfriendly or aggressive feeling. Its opposite is 'kindness'; the other options are synonyms of 'hostility'."
+ },
+ {
+  "id": "ENG-AN-1003",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Identify the antonym of 'comply'.",
+  "options": [
+   "Conform",
+   "Obey",
+   "Submit",
+   "Disobey"
+  ],
+  "answer": "D",
+  "solution": "'comply' means to act in accordance with a rule. Its opposite is 'disobey'; the other options are synonyms of 'comply'."
+ },
+ {
+  "id": "ENG-AN-1004",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'mundane'",
+  "options": [
+   "Exciting",
+   "Routine",
+   "Commonplace",
+   "Ordinary"
+  ],
+  "answer": "A",
+  "solution": "'mundane' means ordinary and lacking excitement. Its opposite is 'exciting'; the other options are synonyms of 'mundane'."
+ },
+ {
+  "id": "ENG-AN-1005",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "What is the antonym of 'zeal'?",
+  "options": [
+   "Indifference",
+   "Enthusiasm",
+   "Passion",
+   "Fervour"
+  ],
+  "answer": "A",
+  "solution": "'zeal' means great energy and enthusiasm. Its opposite is 'indifference'; the other options are synonyms of 'zeal'."
+ },
+ {
+  "id": "ENG-AN-1006",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'obstinate'",
+  "options": [
+   "Unyielding",
+   "Headstrong",
+   "Stubborn",
+   "Yielding"
+  ],
+  "answer": "D",
+  "solution": "'obstinate' means stubbornly refusing to change one's mind. Its opposite is 'yielding'; the other options are synonyms of 'obstinate'."
+ },
+ {
+  "id": "ENG-AN-1007",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'indigenous'?",
+  "options": [
+   "Original",
+   "Native",
+   "Local",
+   "Foreign"
+  ],
+  "answer": "D",
+  "solution": "'indigenous' means originally belonging to a place. Its opposite is 'foreign'; the other options are synonyms of 'indigenous'."
+ },
+ {
+  "id": "ENG-AN-1008",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Identify the antonym of 'vivid'.",
+  "options": [
+   "Faint",
+   "Graphic",
+   "Lively",
+   "Bright"
+  ],
+  "answer": "A",
+  "solution": "'vivid' means bright, clear and strongly felt. Its opposite is 'faint'; the other options are synonyms of 'vivid'."
+ },
+ {
+  "id": "ENG-AN-1009",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'solemn'",
+  "options": [
+   "Serious",
+   "Lighthearted",
+   "Grave",
+   "Earnest"
+  ],
+  "answer": "B",
+  "solution": "'solemn' means serious and dignified. Its opposite is 'lighthearted'; the other options are synonyms of 'solemn'."
+ },
+ {
+  "id": "ENG-AN-1010",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "What is the antonym of 'timid'?",
+  "options": [
+   "Fearful",
+   "Bold",
+   "Shy",
+   "Nervous"
+  ],
+  "answer": "B",
+  "solution": "'timid' means shy and lacking courage. Its opposite is 'bold'; the other options are synonyms of 'timid'."
+ },
+ {
+  "id": "ENG-AN-1011",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'robust'",
+  "options": [
+   "Healthy",
+   "Frail",
+   "Strong",
+   "Sturdy"
+  ],
+  "answer": "B",
+  "solution": "'robust' means strong and healthy. Its opposite is 'frail'; the other options are synonyms of 'robust'."
+ },
+ {
+  "id": "ENG-AN-1012",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'mitigate'?",
+  "options": [
+   "Reduce",
+   "Lessen",
+   "Intensify",
+   "Ease"
+  ],
+  "answer": "C",
+  "solution": "'mitigate' means to make less severe or harmful. Its opposite is 'intensify'; the other options are synonyms of 'mitigate'."
+ },
+ {
+  "id": "ENG-AN-1013",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'undermine'.",
+  "options": [
+   "Weaken",
+   "Sabotage",
+   "Erode",
+   "Strengthen"
+  ],
+  "answer": "D",
+  "solution": "'undermine' means to weaken gradually. Its opposite is 'strengthen'; the other options are synonyms of 'undermine'."
+ },
+ {
+  "id": "ENG-AN-1014",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'prosperity'",
+  "options": [
+   "Wealth",
+   "Failure",
+   "Success",
+   "Affluence"
+  ],
+  "answer": "B",
+  "solution": "'prosperity' means the state of being successful and wealthy. Its opposite is 'failure'; the other options are synonyms of 'prosperity'."
+ },
+ {
+  "id": "ENG-AN-1015",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "What is the antonym of 'ancient'?",
+  "options": [
+   "Old",
+   "Recent",
+   "Antique",
+   "Archaic"
+  ],
+  "answer": "B",
+  "solution": "'ancient' means belonging to a very distant past. Its opposite is 'recent'; the other options are synonyms of 'ancient'."
+ },
+ {
+  "id": "ENG-AN-1016",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'superficial'",
+  "options": [
+   "Shallow",
+   "Profound",
+   "External",
+   "Cursory"
+  ],
+  "answer": "B",
+  "solution": "'superficial' means concerned only with what is on the surface. Its opposite is 'profound'; the other options are synonyms of 'superficial'."
+ },
+ {
+  "id": "ENG-AN-1017",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'allocate'?",
+  "options": [
+   "Distribute",
+   "Assign",
+   "Allot",
+   "Keep"
+  ],
+  "answer": "D",
+  "solution": "'allocate' means to give out for a particular purpose. Its opposite is 'keep'; the other options are synonyms of 'allocate'."
+ },
+ {
+  "id": "ENG-AN-1018",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "hard",
+  "question": "Identify the antonym of 'austere'.",
+  "options": [
+   "Strict",
+   "Spartan",
+   "Indulgent",
+   "Stern"
+  ],
+  "answer": "C",
+  "solution": "'austere' means plain and strict, without luxury. Its opposite is 'indulgent'; the other options are synonyms of 'austere'."
+ },
+ {
+  "id": "ENG-AN-1019",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Select the word opposite in meaning to 'scarce'",
+  "options": [
+   "Rare",
+   "Meagre",
+   "Sparse",
+   "Abundant"
+  ],
+  "answer": "D",
+  "solution": "'scarce' means hard to find because there is too little. Its opposite is 'abundant'; the other options are synonyms of 'scarce'."
+ },
+ {
+  "id": "ENG-AN-1020",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "What is the antonym of 'wary'?",
+  "options": [
+   "Reckless",
+   "Cautious",
+   "Watchful",
+   "Careful"
+  ],
+  "answer": "A",
+  "solution": "'wary' means cautious about possible dangers. Its opposite is 'reckless'; the other options are synonyms of 'wary'."
+ },
+ {
+  "id": "ENG-AN-1021",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Choose the antonym of 'defy'",
+  "options": [
+   "Submit",
+   "Resist",
+   "Disobey",
+   "Challenge"
+  ],
+  "answer": "A",
+  "solution": "'defy' means to openly refuse to obey. Its opposite is 'submit'; the other options are synonyms of 'defy'."
+ },
+ {
+  "id": "ENG-AN-1022",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'cunning'?",
+  "options": [
+   "Sly",
+   "Honest",
+   "Crafty",
+   "Shrewd"
+  ],
+  "answer": "B",
+  "solution": "'cunning' means clever in a sly or deceitful way. Its opposite is 'honest'; the other options are synonyms of 'cunning'."
+ },
+ {
+  "id": "ENG-AN-1023",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'hasten'.",
+  "options": [
+   "Accelerate",
+   "Slow",
+   "Speed",
+   "Hurry"
+  ],
+  "answer": "B",
+  "solution": "'hasten' means to make something happen sooner. Its opposite is 'slow'; the other options are synonyms of 'hasten'."
+ },
+ {
+  "id": "ENG-AN-1024",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'transparent'",
+  "options": [
+   "Evident",
+   "Sheer",
+   "Clear",
+   "Murky"
+  ],
+  "answer": "D",
+  "solution": "'transparent' means clear enough to see through. Its opposite is 'murky'; the other options are synonyms of 'transparent'."
+ },
+ {
+  "id": "ENG-AN-1025",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "What is the antonym of 'serene'?",
+  "options": [
+   "Disturbed",
+   "Placid",
+   "Peaceful",
+   "Calm"
+  ],
+  "answer": "A",
+  "solution": "'serene' means calm and peaceful. Its opposite is 'disturbed'; the other options are synonyms of 'serene'."
+ },
+ {
+  "id": "ENG-AN-1026",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'benign'",
+  "options": [
+   "Malignant",
+   "Harmless",
+   "Gentle",
+   "Kind"
+  ],
+  "answer": "A",
+  "solution": "'benign' means gentle and harmless. Its opposite is 'malignant'; the other options are synonyms of 'benign'."
+ },
+ {
+  "id": "ENG-AN-1027",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Which word is opposite in meaning to 'spacious'?",
+  "options": [
+   "Extensive",
+   "Vast",
+   "Confined",
+   "Roomy"
+  ],
+  "answer": "C",
+  "solution": "'spacious' means having plenty of room. Its opposite is 'confined'; the other options are synonyms of 'spacious'."
+ },
+ {
+  "id": "ENG-AN-1028",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'negligent'.",
+  "options": [
+   "Lax",
+   "Careful",
+   "Neglectful",
+   "Careless"
+  ],
+  "answer": "B",
+  "solution": "'negligent' means failing to take proper care. Its opposite is 'careful'; the other options are synonyms of 'negligent'."
+ },
+ {
+  "id": "ENG-AN-1029",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'affluence'",
+  "options": [
+   "Wealth",
+   "Need",
+   "Riches",
+   "Prosperity"
+  ],
+  "answer": "B",
+  "solution": "'affluence' means great wealth. Its opposite is 'need'; the other options are synonyms of 'affluence'."
+ },
+ {
+  "id": "ENG-AN-1030",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "What is the antonym of 'sufficient'?",
+  "options": [
+   "Adequate",
+   "Enough",
+   "Scant",
+   "Ample"
+  ],
+  "answer": "C",
+  "solution": "'sufficient' means enough for a purpose. Its opposite is 'scant'; the other options are synonyms of 'sufficient'."
+ },
+ {
+  "id": "ENG-AN-1031",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'shrewd'",
+  "options": [
+   "Clever",
+   "Foolish",
+   "Sharp",
+   "Astute"
+  ],
+  "answer": "B",
+  "solution": "'shrewd' means having sharp judgement; clever. Its opposite is 'foolish'; the other options are synonyms of 'shrewd'."
+ },
+ {
+  "id": "ENG-AN-1032",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'facilitate'?",
+  "options": [
+   "Obstruct",
+   "Assist",
+   "Help",
+   "Ease"
+  ],
+  "answer": "A",
+  "solution": "'facilitate' means to make a process easier. Its opposite is 'obstruct'; the other options are synonyms of 'facilitate'."
+ },
+ {
+  "id": "ENG-AN-1033",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'commend'.",
+  "options": [
+   "Applaud",
+   "Compliment",
+   "Blame",
+   "Praise"
+  ],
+  "answer": "C",
+  "solution": "'commend' means to praise formally. Its opposite is 'blame'; the other options are synonyms of 'commend'."
+ },
+ {
+  "id": "ENG-AN-1034",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Select the word opposite in meaning to 'compliment'",
+  "options": [
+   "Flattery",
+   "Praise",
+   "Tribute",
+   "Insult"
+  ],
+  "answer": "D",
+  "solution": "'compliment' means a polite expression of praise. Its opposite is 'insult'; the other options are synonyms of 'compliment'."
+ },
+ {
+  "id": "ENG-AN-1035",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "What is the antonym of 'embrace'?",
+  "options": [
+   "Refuse",
+   "Accept",
+   "Welcome",
+   "Adopt"
+  ],
+  "answer": "A",
+  "solution": "'embrace' means to accept willingly and eagerly. Its opposite is 'refuse'; the other options are synonyms of 'embrace'."
+ },
+ {
+  "id": "ENG-AN-1036",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'skeptical'",
+  "options": [
+   "Suspicious",
+   "Doubtful",
+   "Dubious",
+   "Certain"
+  ],
+  "answer": "D",
+  "solution": "'skeptical' means doubtful about whether something is true. Its opposite is 'certain'; the other options are synonyms of 'skeptical'."
+ },
+ {
+  "id": "ENG-AN-1037",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'tenacious'?",
+  "options": [
+   "Weak",
+   "Determined",
+   "Persistent",
+   "Resolute"
+  ],
+  "answer": "A",
+  "solution": "'tenacious' means holding firmly to a goal; persistent. Its opposite is 'weak'; the other options are synonyms of 'tenacious'."
+ },
+ {
+  "id": "ENG-AN-1038",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'deviate'.",
+  "options": [
+   "Follow",
+   "Diverge",
+   "Digress",
+   "Stray"
+  ],
+  "answer": "A",
+  "solution": "'deviate' means to turn away from a standard course. Its opposite is 'follow'; the other options are synonyms of 'deviate'."
+ },
+ {
+  "id": "ENG-AN-1039",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'volatile'",
+  "options": [
+   "Unstable",
+   "Unpredictable",
+   "Constant",
+   "Changeable"
+  ],
+  "answer": "C",
+  "solution": "'volatile' means likely to change suddenly. Its opposite is 'constant'; the other options are synonyms of 'volatile'."
+ },
+ {
+  "id": "ENG-AN-1040",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "What is the antonym of 'diminish'?",
+  "options": [
+   "Decrease",
+   "Reduce",
+   "Increase",
+   "Lessen"
+  ],
+  "answer": "C",
+  "solution": "'diminish' means to become or make smaller. Its opposite is 'increase'; the other options are synonyms of 'diminish'."
+ },
+ {
+  "id": "ENG-AN-1041",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'malice'",
+  "options": [
+   "Ill will",
+   "Goodwill",
+   "Hatred",
+   "Spite"
+  ],
+  "answer": "B",
+  "solution": "'malice' means the desire to harm others. Its opposite is 'goodwill'; the other options are synonyms of 'malice'."
+ },
+ {
+  "id": "ENG-AN-1042",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'abrupt'?",
+  "options": [
+   "Unexpected",
+   "Sharp",
+   "Smooth",
+   "Sudden"
+  ],
+  "answer": "C",
+  "solution": "'abrupt' means sudden and unexpected. Its opposite is 'smooth'; the other options are synonyms of 'abrupt'."
+ },
+ {
+  "id": "ENG-AN-1043",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'pacify'.",
+  "options": [
+   "Soothe",
+   "Provoke",
+   "Appease",
+   "Calm"
+  ],
+  "answer": "B",
+  "solution": "'pacify' means to calm and quieten. Its opposite is 'provoke'; the other options are synonyms of 'pacify'."
+ },
+ {
+  "id": "ENG-AN-1044",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'flourish'",
+  "options": [
+   "Blossom",
+   "Thrive",
+   "Prosper",
+   "Wither"
+  ],
+  "answer": "D",
+  "solution": "'flourish' means to grow or develop well. Its opposite is 'wither'; the other options are synonyms of 'flourish'."
+ },
+ {
+  "id": "ENG-AN-1045",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "What is the antonym of 'reject'?",
+  "options": [
+   "Refuse",
+   "Dismiss",
+   "Decline",
+   "Approve"
+  ],
+  "answer": "D",
+  "solution": "'reject' means to refuse to accept. Its opposite is 'approve'; the other options are synonyms of 'reject'."
+ },
+ {
+  "id": "ENG-AN-1046",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Choose the antonym of 'colossal'",
+  "options": [
+   "Tiny",
+   "Enormous",
+   "Huge",
+   "Gigantic"
+  ],
+  "answer": "A",
+  "solution": "'colossal' means extremely large. Its opposite is 'tiny'; the other options are synonyms of 'colossal'."
+ },
+ {
+  "id": "ENG-AN-1047",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'dubious'?",
+  "options": [
+   "Questionable",
+   "Doubtful",
+   "Uncertain",
+   "Reliable"
+  ],
+  "answer": "D",
+  "solution": "'dubious' means doubtful and not to be relied upon. Its opposite is 'reliable'; the other options are synonyms of 'dubious'."
+ },
+ {
+  "id": "ENG-AN-1048",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'tangible'.",
+  "options": [
+   "Imaginary",
+   "Concrete",
+   "Touchable",
+   "Real"
+  ],
+  "answer": "A",
+  "solution": "'tangible' means real and able to be touched. Its opposite is 'imaginary'; the other options are synonyms of 'tangible'."
+ },
+ {
+  "id": "ENG-AN-1049",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'ardent'",
+  "options": [
+   "Indifferent",
+   "Fervent",
+   "Passionate",
+   "Enthusiastic"
+  ],
+  "answer": "A",
+  "solution": "'ardent' means full of passion and enthusiasm. Its opposite is 'indifferent'; the other options are synonyms of 'ardent'."
+ },
+ {
+  "id": "ENG-AN-1050",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "What is the antonym of 'agile'?",
+  "options": [
+   "Lithe",
+   "Nimble",
+   "Quick",
+   "Slow"
+  ],
+  "answer": "D",
+  "solution": "'agile' means able to move quickly and easily. Its opposite is 'slow'; the other options are synonyms of 'agile'."
+ },
+ {
+  "id": "ENG-AN-1051",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Choose the antonym of 'acquire'",
+  "options": [
+   "Secure",
+   "Gain",
+   "Surrender",
+   "Obtain"
+  ],
+  "answer": "C",
+  "solution": "'acquire' means to gain or obtain. Its opposite is 'surrender'; the other options are synonyms of 'acquire'."
+ },
+ {
+  "id": "ENG-AN-1052",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'coarse'?",
+  "options": [
+   "Rough",
+   "Harsh",
+   "Crude",
+   "Smooth"
+  ],
+  "answer": "D",
+  "solution": "'coarse' means rough in texture or manner. Its opposite is 'smooth'; the other options are synonyms of 'coarse'."
+ },
+ {
+  "id": "ENG-AN-1053",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'fervent'.",
+  "options": [
+   "Earnest",
+   "Indifferent",
+   "Passionate",
+   "Intense"
+  ],
+  "answer": "B",
+  "solution": "'fervent' means showing strong and sincere feeling. Its opposite is 'indifferent'; the other options are synonyms of 'fervent'."
+ },
+ {
+  "id": "ENG-AN-1054",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'renowned'",
+  "options": [
+   "Anonymous",
+   "Eminent",
+   "Celebrated",
+   "Famous"
+  ],
+  "answer": "A",
+  "solution": "'renowned' means widely known and admired. Its opposite is 'anonymous'; the other options are synonyms of 'renowned'."
+ },
+ {
+  "id": "ENG-AN-1055",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "What is the antonym of 'brittle'?",
+  "options": [
+   "Flexible",
+   "Breakable",
+   "Fragile",
+   "Delicate"
+  ],
+  "answer": "A",
+  "solution": "'brittle' means hard but easily broken. Its opposite is 'flexible'; the other options are synonyms of 'brittle'."
+ },
+ {
+  "id": "ENG-AN-1056",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'replenish'",
+  "options": [
+   "Drain",
+   "Refill",
+   "Restore",
+   "Restock"
+  ],
+  "answer": "A",
+  "solution": "'replenish' means to fill up again. Its opposite is 'drain'; the other options are synonyms of 'replenish'."
+ },
+ {
+  "id": "ENG-AN-1057",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'imminent'?",
+  "options": [
+   "Approaching",
+   "Impending",
+   "Near",
+   "Far"
+  ],
+  "answer": "D",
+  "solution": "'imminent' means about to happen very soon. Its opposite is 'far'; the other options are synonyms of 'imminent'."
+ },
+ {
+  "id": "ENG-AN-1058",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Identify the antonym of 'ally'.",
+  "options": [
+   "Supporter",
+   "Enemy",
+   "Friend",
+   "Partner"
+  ],
+  "answer": "B",
+  "solution": "'ally' means a person or country that gives support. Its opposite is 'enemy'; the other options are synonyms of 'ally'."
+ },
+ {
+  "id": "ENG-AN-1059",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'callous'",
+  "options": [
+   "Unfeeling",
+   "Heartless",
+   "Insensitive",
+   "Caring"
+  ],
+  "answer": "D",
+  "solution": "'callous' means showing no concern for the feelings of others. Its opposite is 'caring'; the other options are synonyms of 'callous'."
+ },
+ {
+  "id": "ENG-AN-1060",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "What is the antonym of 'mediocre'?",
+  "options": [
+   "Ordinary",
+   "Average",
+   "Exceptional",
+   "Unremarkable"
+  ],
+  "answer": "C",
+  "solution": "'mediocre' means only average; not very good. Its opposite is 'exceptional'; the other options are synonyms of 'mediocre'."
+ },
+ {
+  "id": "ENG-AN-1061",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "hard",
+  "question": "Choose the antonym of 'abate'",
+  "options": [
+   "Intensify",
+   "Decrease",
+   "Lessen",
+   "Subside"
+  ],
+  "answer": "A",
+  "solution": "'abate' means to become less intense. Its opposite is 'intensify'; the other options are synonyms of 'abate'."
+ },
+ {
+  "id": "ENG-AN-1062",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'clarity'?",
+  "options": [
+   "Lucidity",
+   "Transparency",
+   "Vagueness",
+   "Clearness"
+  ],
+  "answer": "C",
+  "solution": "'clarity' means the quality of being clear. Its opposite is 'vagueness'; the other options are synonyms of 'clarity'."
+ },
+ {
+  "id": "ENG-AN-1063",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'discreet'.",
+  "options": [
+   "Tactful",
+   "Cautious",
+   "Careful",
+   "Tactless"
+  ],
+  "answer": "D",
+  "solution": "'discreet' means careful and tactful in speech or action. Its opposite is 'tactless'; the other options are synonyms of 'discreet'."
+ },
+ {
+  "id": "ENG-AN-1064",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Select the word opposite in meaning to 'courtesy'",
+  "options": [
+   "Respect",
+   "Civility",
+   "Rudeness",
+   "Politeness"
+  ],
+  "answer": "C",
+  "solution": "'courtesy' means polite behaviour. Its opposite is 'rudeness'; the other options are synonyms of 'courtesy'."
+ },
+ {
+  "id": "ENG-AN-1065",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "What is the antonym of 'ambition'?",
+  "options": [
+   "Goal",
+   "Aspiration",
+   "Drive",
+   "Apathy"
+  ],
+  "answer": "D",
+  "solution": "'ambition' means a strong desire to achieve something. Its opposite is 'apathy'; the other options are synonyms of 'ambition'."
+ },
+ {
+  "id": "ENG-AN-1066",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'notorious'",
+  "options": [
+   "Scandalous",
+   "Infamous",
+   "Reputable",
+   "Disreputable"
+  ],
+  "answer": "C",
+  "solution": "'notorious' means famous for something bad. Its opposite is 'reputable'; the other options are synonyms of 'notorious'."
+ },
+ {
+  "id": "ENG-AN-1067",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'candid'?",
+  "options": [
+   "Sincere",
+   "Evasive",
+   "Frank",
+   "Open"
+  ],
+  "answer": "B",
+  "solution": "'candid' means honest and straightforward in speech. Its opposite is 'evasive'; the other options are synonyms of 'candid'."
+ },
+ {
+  "id": "ENG-AN-1068",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "hard",
+  "question": "Identify the antonym of 'contemptuous'.",
+  "options": [
+   "Admiring",
+   "Derisive",
+   "Disdainful",
+   "Scornful"
+  ],
+  "answer": "A",
+  "solution": "'contemptuous' means showing a lack of respect. Its opposite is 'admiring'; the other options are synonyms of 'contemptuous'."
+ },
+ {
+  "id": "ENG-AN-1069",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'scarcity'",
+  "options": [
+   "Lack",
+   "Shortage",
+   "Deficiency",
+   "Surplus"
+  ],
+  "answer": "D",
+  "solution": "'scarcity' means a shortage of something. Its opposite is 'surplus'; the other options are synonyms of 'scarcity'."
+ },
+ {
+  "id": "ENG-AN-1070",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "What is the antonym of 'dormant'?",
+  "options": [
+   "Sleeping",
+   "Inactive",
+   "Active",
+   "Idle"
+  ],
+  "answer": "C",
+  "solution": "'dormant' means temporarily inactive, as if asleep. Its opposite is 'active'; the other options are synonyms of 'dormant'."
+ },
+ {
+  "id": "ENG-AN-1071",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'conspicuous'",
+  "options": [
+   "Unnoticeable",
+   "Noticeable",
+   "Prominent",
+   "Obvious"
+  ],
+  "answer": "A",
+  "solution": "'conspicuous' means easily seen or noticed. Its opposite is 'unnoticeable'; the other options are synonyms of 'conspicuous'."
+ },
+ {
+  "id": "ENG-AN-1072",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'vigorous'?",
+  "options": [
+   "Energetic",
+   "Hearty",
+   "Strong",
+   "Languid"
+  ],
+  "answer": "D",
+  "solution": "'vigorous' means strong, healthy and full of energy. Its opposite is 'languid'; the other options are synonyms of 'vigorous'."
+ },
+ {
+  "id": "ENG-AN-1073",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'mandatory'.",
+  "options": [
+   "Optional",
+   "Obligatory",
+   "Required",
+   "Compulsory"
+  ],
+  "answer": "A",
+  "solution": "'mandatory' means required by law or rule. Its opposite is 'optional'; the other options are synonyms of 'mandatory'."
+ },
+ {
+  "id": "ENG-AN-1074",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Select the word opposite in meaning to 'humid'",
+  "options": [
+   "Arid",
+   "Moist",
+   "Muggy",
+   "Damp"
+  ],
+  "answer": "A",
+  "solution": "'humid' means damp and moist in the air. Its opposite is 'arid'; the other options are synonyms of 'humid'."
+ },
+ {
+  "id": "ENG-AN-1075",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "What is the antonym of 'arid'?",
+  "options": [
+   "Parched",
+   "Waterless",
+   "Dry",
+   "Damp"
+  ],
+  "answer": "D",
+  "solution": "'arid' means very dry with little rain. Its opposite is 'damp'; the other options are synonyms of 'arid'."
+ },
+ {
+  "id": "ENG-AN-1076",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'haste'",
+  "options": [
+   "Hurry",
+   "Rush",
+   "Delay",
+   "Speed"
+  ],
+  "answer": "C",
+  "solution": "'haste' means great speed in acting. Its opposite is 'delay'; the other options are synonyms of 'haste'."
+ },
+ {
+  "id": "ENG-AN-1077",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'exemplary'?",
+  "options": [
+   "Poor",
+   "Faultless",
+   "Ideal",
+   "Commendable"
+  ],
+  "answer": "A",
+  "solution": "'exemplary' means serving as an excellent model. Its opposite is 'poor'; the other options are synonyms of 'exemplary'."
+ },
+ {
+  "id": "ENG-AN-1078",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'gallant'.",
+  "options": [
+   "Craven",
+   "Courageous",
+   "Brave",
+   "Heroic"
+  ],
+  "answer": "A",
+  "solution": "'gallant' means brave and honourable. Its opposite is 'craven'; the other options are synonyms of 'gallant'."
+ },
+ {
+  "id": "ENG-AN-1079",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Select the word opposite in meaning to 'vibrant'",
+  "options": [
+   "Lively",
+   "Dull",
+   "Colourful",
+   "Energetic"
+  ],
+  "answer": "B",
+  "solution": "'vibrant' means full of energy and life. Its opposite is 'dull'; the other options are synonyms of 'vibrant'."
+ },
+ {
+  "id": "ENG-AN-1080",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "What is the antonym of 'gracious'?",
+  "options": [
+   "Kind",
+   "Discourteous",
+   "Courteous",
+   "Polite"
+  ],
+  "answer": "B",
+  "solution": "'gracious' means polite, kind and pleasant. Its opposite is 'discourteous'; the other options are synonyms of 'gracious'."
+ },
+ {
+  "id": "ENG-AN-1081",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'zealous'",
+  "options": [
+   "Eager",
+   "Enthusiastic",
+   "Unconcerned",
+   "Passionate"
+  ],
+  "answer": "C",
+  "solution": "'zealous' means full of eager enthusiasm for a cause. Its opposite is 'unconcerned'; the other options are synonyms of 'zealous'."
+ },
+ {
+  "id": "ENG-AN-1082",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Which word is opposite in meaning to 'feeble'?",
+  "options": [
+   "Frail",
+   "Powerless",
+   "Strong",
+   "Weak"
+  ],
+  "answer": "C",
+  "solution": "'feeble' means lacking physical strength. Its opposite is 'strong'; the other options are synonyms of 'feeble'."
+ },
+ {
+  "id": "ENG-AN-1083",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'profound'.",
+  "options": [
+   "Thoughtful",
+   "Deep",
+   "Superficial",
+   "Intense"
+  ],
+  "answer": "C",
+  "solution": "'profound' means very deep, intense or insightful. Its opposite is 'superficial'; the other options are synonyms of 'profound'."
+ },
+ {
+  "id": "ENG-AN-1084",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'inept'",
+  "options": [
+   "Adept",
+   "Clumsy",
+   "Incompetent",
+   "Unskilled"
+  ],
+  "answer": "A",
+  "solution": "'inept' means clumsy and lacking skill. Its opposite is 'adept'; the other options are synonyms of 'inept'."
+ },
+ {
+  "id": "ENG-AN-1085",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "What is the antonym of 'hazardous'?",
+  "options": [
+   "Safe",
+   "Dangerous",
+   "Perilous",
+   "Risky"
+  ],
+  "answer": "A",
+  "solution": "'hazardous' means involving danger or risk. Its opposite is 'safe'; the other options are synonyms of 'hazardous'."
+ },
+ {
+  "id": "ENG-AN-1086",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'augment'",
+  "options": [
+   "Increase",
+   "Decrease",
+   "Enlarge",
+   "Expand"
+  ],
+  "answer": "B",
+  "solution": "'augment' means to make greater in size or amount. Its opposite is 'decrease'; the other options are synonyms of 'augment'."
+ },
+ {
+  "id": "ENG-AN-1087",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'sullen'?",
+  "options": [
+   "Gloomy",
+   "Moody",
+   "Sulky",
+   "Lively"
+  ],
+  "answer": "D",
+  "solution": "'sullen' means bad-tempered and silent. Its opposite is 'lively'; the other options are synonyms of 'sullen'."
+ },
+ {
+  "id": "ENG-AN-1088",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'meek'.",
+  "options": [
+   "Gentle",
+   "Bold",
+   "Docile",
+   "Submissive"
+  ],
+  "answer": "B",
+  "solution": "'meek' means quiet, gentle and easily imposed on. Its opposite is 'bold'; the other options are synonyms of 'meek'."
+ },
+ {
+  "id": "ENG-AN-1089",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'jovial'",
+  "options": [
+   "Jolly",
+   "Merry",
+   "Cheerful",
+   "Serious"
+  ],
+  "answer": "D",
+  "solution": "'jovial' means cheerful and friendly. Its opposite is 'serious'; the other options are synonyms of 'jovial'."
+ },
+ {
+  "id": "ENG-AN-1090",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "What is the antonym of 'impetuous'?",
+  "options": [
+   "Careful",
+   "Rash",
+   "Impulsive",
+   "Hasty"
+  ],
+  "answer": "A",
+  "solution": "'impetuous' means acting quickly without thinking. Its opposite is 'careful'; the other options are synonyms of 'impetuous'."
+ },
+ {
+  "id": "ENG-AN-1091",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'fortitude'",
+  "options": [
+   "Resilience",
+   "Bravery",
+   "Courage",
+   "Cowardice"
+  ],
+  "answer": "D",
+  "solution": "'fortitude' means courage in facing pain or difficulty. Its opposite is 'cowardice'; the other options are synonyms of 'fortitude'."
+ },
+ {
+  "id": "ENG-AN-1092",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Which word is opposite in meaning to 'crucial'?",
+  "options": [
+   "Vital",
+   "Essential",
+   "Critical",
+   "Trivial"
+  ],
+  "answer": "D",
+  "solution": "'crucial' means extremely important; decisive. Its opposite is 'trivial'; the other options are synonyms of 'crucial'."
+ },
+ {
+  "id": "ENG-AN-1093",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'auspicious'.",
+  "options": [
+   "Fortunate",
+   "Promising",
+   "Unfavourable",
+   "Favourable"
+  ],
+  "answer": "C",
+  "solution": "'auspicious' means showing signs of future success. Its opposite is 'unfavourable'; the other options are synonyms of 'auspicious'."
+ },
+ {
+  "id": "ENG-AN-1094",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Select the word opposite in meaning to 'reckless'",
+  "options": [
+   "Cautious",
+   "Careless",
+   "Irresponsible",
+   "Rash"
+  ],
+  "answer": "A",
+  "solution": "'reckless' means acting without thinking about the danger. Its opposite is 'cautious'; the other options are synonyms of 'reckless'."
+ },
+ {
+  "id": "ENG-AN-1095",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "What is the antonym of 'content'?",
+  "options": [
+   "Pleased",
+   "Satisfied",
+   "Fulfilled",
+   "Unhappy"
+  ],
+  "answer": "D",
+  "solution": "'content' means happy and satisfied with what one has. Its opposite is 'unhappy'; the other options are synonyms of 'content'."
+ },
+ {
+  "id": "ENG-AN-1096",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'audacious'",
+  "options": [
+   "Bold",
+   "Fearful",
+   "Fearless",
+   "Daring"
+  ],
+  "answer": "B",
+  "solution": "'audacious' means showing a willingness to take bold risks. Its opposite is 'fearful'; the other options are synonyms of 'audacious'."
+ },
+ {
+  "id": "ENG-AN-1097",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'fiasco'?",
+  "options": [
+   "Success",
+   "Disaster",
+   "Failure",
+   "Flop"
+  ],
+  "answer": "A",
+  "solution": "'fiasco' means a complete and humiliating failure. Its opposite is 'success'; the other options are synonyms of 'fiasco'."
+ },
+ {
+  "id": "ENG-AN-1098",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Identify the antonym of 'conceal'.",
+  "options": [
+   "Hide",
+   "Mask",
+   "Expose",
+   "Cover"
+  ],
+  "answer": "C",
+  "solution": "'conceal' means to keep hidden. Its opposite is 'expose'; the other options are synonyms of 'conceal'."
+ },
+ {
+  "id": "ENG-AN-1099",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'deplete'",
+  "options": [
+   "Exhaust",
+   "Empty",
+   "Drain",
+   "Restore"
+  ],
+  "answer": "D",
+  "solution": "'deplete' means to use up or reduce greatly. Its opposite is 'restore'; the other options are synonyms of 'deplete'."
+ },
+ {
+  "id": "ENG-AN-1100",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "What is the antonym of 'mourn'?",
+  "options": [
+   "Lament",
+   "Sorrow",
+   "Grieve",
+   "Celebrate"
+  ],
+  "answer": "D",
+  "solution": "'mourn' means to feel deep sorrow for a loss. Its opposite is 'celebrate'; the other options are synonyms of 'mourn'."
+ },
+ {
+  "id": "ENG-AN-1101",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'discord'",
+  "options": [
+   "Strife",
+   "Agreement",
+   "Disagreement",
+   "Conflict"
+  ],
+  "answer": "B",
+  "solution": "'discord' means disagreement between people. Its opposite is 'agreement'; the other options are synonyms of 'discord'."
+ },
+ {
+  "id": "ENG-AN-1102",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Which word is opposite in meaning to 'reluctant'?",
+  "options": [
+   "Hesitant",
+   "Unwilling",
+   "Keen",
+   "Loath"
+  ],
+  "answer": "C",
+  "solution": "'reluctant' means unwilling and hesitant. Its opposite is 'keen'; the other options are synonyms of 'reluctant'."
+ },
+ {
+  "id": "ENG-AN-1103",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'inhibit'.",
+  "options": [
+   "Restrain",
+   "Encourage",
+   "Restrict",
+   "Hinder"
+  ],
+  "answer": "B",
+  "solution": "'inhibit' means to hold back or restrain. Its opposite is 'encourage'; the other options are synonyms of 'inhibit'."
+ },
+ {
+  "id": "ENG-AN-1104",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Select the word opposite in meaning to 'radiant'",
+  "options": [
+   "Glowing",
+   "Bright",
+   "Shining",
+   "Gloomy"
+  ],
+  "answer": "D",
+  "solution": "'radiant' means shining brightly. Its opposite is 'gloomy'; the other options are synonyms of 'radiant'."
+ },
+ {
+  "id": "ENG-AN-1105",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "What is the antonym of 'novice'?",
+  "options": [
+   "Beginner",
+   "Professional",
+   "Amateur",
+   "Newcomer"
+  ],
+  "answer": "B",
+  "solution": "'novice' means a person new to a skill or activity. Its opposite is 'professional'; the other options are synonyms of 'novice'."
+ },
+ {
+  "id": "ENG-AN-1106",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'lethal'",
+  "options": [
+   "Mortal",
+   "Harmless",
+   "Deadly",
+   "Fatal"
+  ],
+  "answer": "B",
+  "solution": "'lethal' means able to cause death. Its opposite is 'harmless'; the other options are synonyms of 'lethal'."
+ },
+ {
+  "id": "ENG-AN-1107",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Which word is opposite in meaning to 'relevant'?",
+  "options": [
+   "Applicable",
+   "Related",
+   "Unrelated",
+   "Pertinent"
+  ],
+  "answer": "C",
+  "solution": "'relevant' means closely connected to the matter at hand. Its opposite is 'unrelated'; the other options are synonyms of 'relevant'."
+ },
+ {
+  "id": "ENG-AN-1108",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'resolute'.",
+  "options": [
+   "Steadfast",
+   "Determined",
+   "Firm",
+   "Doubtful"
+  ],
+  "answer": "D",
+  "solution": "'resolute' means firmly determined. Its opposite is 'doubtful'; the other options are synonyms of 'resolute'."
+ },
+ {
+  "id": "ENG-AN-1109",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Select the word opposite in meaning to 'tedious'",
+  "options": [
+   "Interesting",
+   "Boring",
+   "Tiresome",
+   "Wearisome"
+  ],
+  "answer": "A",
+  "solution": "'tedious' means boring because it is long or slow. Its opposite is 'interesting'; the other options are synonyms of 'tedious'."
+ },
+ {
+  "id": "ENG-AN-1110",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "What is the antonym of 'endorse'?",
+  "options": [
+   "Back",
+   "Reject",
+   "Support",
+   "Approve"
+  ],
+  "answer": "B",
+  "solution": "'endorse' means to give public support or approval. Its opposite is 'reject'; the other options are synonyms of 'endorse'."
+ },
+ {
+  "id": "ENG-AN-1111",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'lucid'",
+  "options": [
+   "Transparent",
+   "Muddled",
+   "Clear",
+   "Understandable"
+  ],
+  "answer": "B",
+  "solution": "'lucid' means clearly expressed and easy to understand. Its opposite is 'muddled'; the other options are synonyms of 'lucid'."
+ },
+ {
+  "id": "ENG-AN-1112",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'potent'?",
+  "options": [
+   "Powerful",
+   "Mighty",
+   "Strong",
+   "Weak"
+  ],
+  "answer": "D",
+  "solution": "'potent' means having great power or effect. Its opposite is 'weak'; the other options are synonyms of 'potent'."
+ },
+ {
+  "id": "ENG-AN-1113",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'refrain'.",
+  "options": [
+   "Abstain",
+   "Indulge",
+   "Avoid",
+   "Desist"
+  ],
+  "answer": "B",
+  "solution": "'refrain' means to hold oneself back from doing something. Its opposite is 'indulge'; the other options are synonyms of 'refrain'."
+ },
+ {
+  "id": "ENG-AN-1114",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'amplify'",
+  "options": [
+   "Increase",
+   "Boost",
+   "Lessen",
+   "Magnify"
+  ],
+  "answer": "C",
+  "solution": "'amplify' means to make louder or greater. Its opposite is 'lessen'; the other options are synonyms of 'amplify'."
+ },
+ {
+  "id": "ENG-AN-1115",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "What is the antonym of 'amiable'?",
+  "options": [
+   "Pleasant",
+   "Hostile",
+   "Genial",
+   "Friendly"
+  ],
+  "answer": "B",
+  "solution": "'amiable' means friendly and pleasant. Its opposite is 'hostile'; the other options are synonyms of 'amiable'."
+ },
+ {
+  "id": "ENG-AN-1116",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'shun'",
+  "options": [
+   "Avoid",
+   "Seek",
+   "Ignore",
+   "Evade"
+  ],
+  "answer": "B",
+  "solution": "'shun' means to deliberately avoid. Its opposite is 'seek'; the other options are synonyms of 'shun'."
+ },
+ {
+  "id": "ENG-AN-1117",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'gregarious'?",
+  "options": [
+   "Sociable",
+   "Outgoing",
+   "Solitary",
+   "Friendly"
+  ],
+  "answer": "C",
+  "solution": "'gregarious' means fond of company; sociable. Its opposite is 'solitary'; the other options are synonyms of 'gregarious'."
+ },
+ {
+  "id": "ENG-AN-1118",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Identify the antonym of 'modest'.",
+  "options": [
+   "Reserved",
+   "Humble",
+   "Boastful",
+   "Unassuming"
+  ],
+  "answer": "C",
+  "solution": "'modest' means not boastful about one's abilities. Its opposite is 'boastful'; the other options are synonyms of 'modest'."
+ },
+ {
+  "id": "ENG-AN-1119",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'formidable'",
+  "options": [
+   "Daunting",
+   "Intimidating",
+   "Easy",
+   "Powerful"
+  ],
+  "answer": "C",
+  "solution": "'formidable' means inspiring fear or respect because of great strength. Its opposite is 'easy'; the other options are synonyms of 'formidable'."
+ },
+ {
+  "id": "ENG-AN-1120",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "What is the antonym of 'deliberate'?",
+  "options": [
+   "Unplanned",
+   "Planned",
+   "Conscious",
+   "Intentional"
+  ],
+  "answer": "A",
+  "solution": "'deliberate' means done on purpose. Its opposite is 'unplanned'; the other options are synonyms of 'deliberate'."
+ },
+ {
+  "id": "ENG-AN-1121",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'hinder'",
+  "options": [
+   "Impede",
+   "Hamper",
+   "Obstruct",
+   "Help"
+  ],
+  "answer": "D",
+  "solution": "'hinder' means to make progress difficult. Its opposite is 'help'; the other options are synonyms of 'hinder'."
+ },
+ {
+  "id": "ENG-AN-1122",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'contradict'?",
+  "options": [
+   "Deny",
+   "Dispute",
+   "Support",
+   "Oppose"
+  ],
+  "answer": "C",
+  "solution": "'contradict' means to say the opposite of what was said. Its opposite is 'support'; the other options are synonyms of 'contradict'."
+ },
+ {
+  "id": "ENG-AN-1123",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Identify the antonym of 'obstacle'.",
+  "options": [
+   "Hindrance",
+   "Advantage",
+   "Barrier",
+   "Hurdle"
+  ],
+  "answer": "B",
+  "solution": "'obstacle' means something that blocks progress. Its opposite is 'advantage'; the other options are synonyms of 'obstacle'."
+ },
+ {
+  "id": "ENG-AN-1124",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'hospitable'",
+  "options": [
+   "Unfriendly",
+   "Friendly",
+   "Generous",
+   "Welcoming"
+  ],
+  "answer": "A",
+  "solution": "'hospitable' means friendly and welcoming to guests. Its opposite is 'unfriendly'; the other options are synonyms of 'hospitable'."
+ },
+ {
+  "id": "ENG-AN-1125",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "What is the antonym of 'condemn'?",
+  "options": [
+   "Criticise",
+   "Censure",
+   "Denounce",
+   "Approve"
+  ],
+  "answer": "D",
+  "solution": "'condemn' means to express strong disapproval of. Its opposite is 'approve'; the other options are synonyms of 'condemn'."
+ },
+ {
+  "id": "ENG-AN-1126",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Choose the antonym of 'famine'",
+  "options": [
+   "Feast",
+   "Scarcity",
+   "Starvation",
+   "Hunger"
+  ],
+  "answer": "A",
+  "solution": "'famine' means an extreme shortage of food. Its opposite is 'feast'; the other options are synonyms of 'famine'."
+ },
+ {
+  "id": "ENG-AN-1127",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'inevitable'?",
+  "options": [
+   "Unavoidable",
+   "Avoidable",
+   "Certain",
+   "Inescapable"
+  ],
+  "answer": "B",
+  "solution": "'inevitable' means certain to happen and impossible to avoid. Its opposite is 'avoidable'; the other options are synonyms of 'inevitable'."
+ },
+ {
+  "id": "ENG-AN-1128",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'pliable'.",
+  "options": [
+   "Bendable",
+   "Supple",
+   "Stiff",
+   "Flexible"
+  ],
+  "answer": "C",
+  "solution": "'pliable' means easily bent or shaped. Its opposite is 'stiff'; the other options are synonyms of 'pliable'."
+ },
+ {
+  "id": "ENG-AN-1129",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'squander'",
+  "options": [
+   "Preserve",
+   "Fritter",
+   "Waste",
+   "Misuse"
+  ],
+  "answer": "A",
+  "solution": "'squander' means to waste foolishly. Its opposite is 'preserve'; the other options are synonyms of 'squander'."
+ },
+ {
+  "id": "ENG-AN-1130",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "What is the antonym of 'triumph'?",
+  "options": [
+   "Victory",
+   "Conquest",
+   "Defeat",
+   "Success"
+  ],
+  "answer": "C",
+  "solution": "'triumph' means a great victory or achievement. Its opposite is 'defeat'; the other options are synonyms of 'triumph'."
+ },
+ {
+  "id": "ENG-AN-1131",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'prudent'",
+  "options": [
+   "Careful",
+   "Wise",
+   "Sensible",
+   "Foolish"
+  ],
+  "answer": "D",
+  "solution": "'prudent' means wise and careful in making decisions. Its opposite is 'foolish'; the other options are synonyms of 'prudent'."
+ },
+ {
+  "id": "ENG-AN-1132",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'copious'?",
+  "options": [
+   "Abundant",
+   "Ample",
+   "Sparse",
+   "Plentiful"
+  ],
+  "answer": "C",
+  "solution": "'copious' means existing in large amounts. Its opposite is 'sparse'; the other options are synonyms of 'copious'."
+ },
+ {
+  "id": "ENG-AN-1133",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'meagre'.",
+  "options": [
+   "Insufficient",
+   "Sparse",
+   "Ample",
+   "Scanty"
+  ],
+  "answer": "C",
+  "solution": "'meagre' means too small in amount. Its opposite is 'ample'; the other options are synonyms of 'meagre'."
+ },
+ {
+  "id": "ENG-AN-1134",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'scrutinize'",
+  "options": [
+   "Inspect",
+   "Overlook",
+   "Examine",
+   "Study"
+  ],
+  "answer": "B",
+  "solution": "'scrutinize' means to examine very closely. Its opposite is 'overlook'; the other options are synonyms of 'scrutinize'."
+ },
+ {
+  "id": "ENG-AN-1135",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "What is the antonym of 'adept'?",
+  "options": [
+   "Skilled",
+   "Clumsy",
+   "Expert",
+   "Proficient"
+  ],
+  "answer": "B",
+  "solution": "'adept' means very skilled at something. Its opposite is 'clumsy'; the other options are synonyms of 'adept'."
+ },
+ {
+  "id": "ENG-AN-1136",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'dwindle'",
+  "options": [
+   "Grow",
+   "Diminish",
+   "Shrink",
+   "Decline"
+  ],
+  "answer": "A",
+  "solution": "'dwindle' means to gradually become smaller. Its opposite is 'grow'; the other options are synonyms of 'dwindle'."
+ },
+ {
+  "id": "ENG-AN-1137",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Which word is opposite in meaning to 'fragile'?",
+  "options": [
+   "Breakable",
+   "Robust",
+   "Delicate",
+   "Brittle"
+  ],
+  "answer": "B",
+  "solution": "'fragile' means easily broken or damaged. Its opposite is 'robust'; the other options are synonyms of 'fragile'."
+ },
+ {
+  "id": "ENG-AN-1138",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "hard",
+  "question": "Identify the antonym of 'relinquish'.",
+  "options": [
+   "Hold",
+   "Yield",
+   "Surrender",
+   "Abandon"
+  ],
+  "answer": "A",
+  "solution": "'relinquish' means to give up or let go of. Its opposite is 'hold'; the other options are synonyms of 'relinquish'."
+ },
+ {
+  "id": "ENG-AN-1139",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Select the word opposite in meaning to 'linger'",
+  "options": [
+   "Leave",
+   "Loiter",
+   "Stay",
+   "Remain"
+  ],
+  "answer": "A",
+  "solution": "'linger' means to stay longer than needed. Its opposite is 'leave'; the other options are synonyms of 'linger'."
+ },
+ {
+  "id": "ENG-AN-1140",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "What is the antonym of 'cowardice'?",
+  "options": [
+   "Spinelessness",
+   "Timidity",
+   "Fear",
+   "Courage"
+  ],
+  "answer": "D",
+  "solution": "'cowardice' means lack of courage. Its opposite is 'courage'; the other options are synonyms of 'cowardice'."
+ },
+ {
+  "id": "ENG-AN-1141",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'mimic'",
+  "options": [
+   "Copy",
+   "Invent",
+   "Echo",
+   "Imitate"
+  ],
+  "answer": "B",
+  "solution": "'mimic' means to imitate closely. Its opposite is 'invent'; the other options are synonyms of 'mimic'."
+ },
+ {
+  "id": "ENG-AN-1142",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'revoke'?",
+  "options": [
+   "Approve",
+   "Withdraw",
+   "Repeal",
+   "Cancel"
+  ],
+  "answer": "A",
+  "solution": "'revoke' means to officially cancel. Its opposite is 'approve'; the other options are synonyms of 'revoke'."
+ },
+ {
+  "id": "ENG-AN-1143",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'gullible'.",
+  "options": [
+   "Credulous",
+   "Naive",
+   "Suspicious",
+   "Trusting"
+  ],
+  "answer": "C",
+  "solution": "'gullible' means easily fooled or persuaded. Its opposite is 'suspicious'; the other options are synonyms of 'gullible'."
+ },
+ {
+  "id": "ENG-AN-1144",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'lenient'",
+  "options": [
+   "Merciful",
+   "Severe",
+   "Tolerant",
+   "Gentle"
+  ],
+  "answer": "B",
+  "solution": "'lenient' means not strict; showing mercy in punishment. Its opposite is 'severe'; the other options are synonyms of 'lenient'."
+ },
+ {
+  "id": "ENG-AN-1145",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "What is the antonym of 'abolish'?",
+  "options": [
+   "Eliminate",
+   "End",
+   "Cancel",
+   "Establish"
+  ],
+  "answer": "D",
+  "solution": "'abolish' means to officially put an end to. Its opposite is 'establish'; the other options are synonyms of 'abolish'."
+ },
+ {
+  "id": "ENG-AN-1146",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Choose the antonym of 'elevate'",
+  "options": [
+   "Drop",
+   "Raise",
+   "Lift",
+   "Promote"
+  ],
+  "answer": "A",
+  "solution": "'elevate' means to raise to a higher level. Its opposite is 'drop'; the other options are synonyms of 'elevate'."
+ },
+ {
+  "id": "ENG-AN-1147",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'evade'?",
+  "options": [
+   "Dodge",
+   "Meet",
+   "Escape",
+   "Avoid"
+  ],
+  "answer": "B",
+  "solution": "'evade' means to avoid or escape from. Its opposite is 'meet'; the other options are synonyms of 'evade'."
+ },
+ {
+  "id": "ENG-AN-1148",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'versatile'.",
+  "options": [
+   "Adaptable",
+   "Resourceful",
+   "Inflexible",
+   "Flexible"
+  ],
+  "answer": "C",
+  "solution": "'versatile' means able to adapt to many different uses. Its opposite is 'inflexible'; the other options are synonyms of 'versatile'."
+ },
+ {
+  "id": "ENG-AN-1149",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'crude'",
+  "options": [
+   "Rude",
+   "Rough",
+   "Unrefined",
+   "Polite"
+  ],
+  "answer": "D",
+  "solution": "'crude' means rough and lacking skill or manners. Its opposite is 'polite'; the other options are synonyms of 'crude'."
+ },
+ {
+  "id": "ENG-AN-1150",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "What is the antonym of 'retain'?",
+  "options": [
+   "Hold",
+   "Discard",
+   "Keep",
+   "Preserve"
+  ],
+  "answer": "B",
+  "solution": "'retain' means to continue to have; to keep. Its opposite is 'discard'; the other options are synonyms of 'retain'."
+ },
+ {
+  "id": "ENG-AN-1151",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'bolster'",
+  "options": [
+   "Strengthen",
+   "Weaken",
+   "Support",
+   "Reinforce"
+  ],
+  "answer": "B",
+  "solution": "'bolster' means to strengthen or support. Its opposite is 'weaken'; the other options are synonyms of 'bolster'."
+ },
+ {
+  "id": "ENG-AN-1152",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'feasible'?",
+  "options": [
+   "Practical",
+   "Workable",
+   "Impractical",
+   "Possible"
+  ],
+  "answer": "C",
+  "solution": "'feasible' means possible and likely to work. Its opposite is 'impractical'; the other options are synonyms of 'feasible'."
+ },
+ {
+  "id": "ENG-AN-1153",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Identify the antonym of 'diligent'.",
+  "options": [
+   "Indolent",
+   "Hardworking",
+   "Assiduous",
+   "Industrious"
+  ],
+  "answer": "A",
+  "solution": "'diligent' means hardworking and careful in effort. Its opposite is 'indolent'; the other options are synonyms of 'diligent'."
+ },
+ {
+  "id": "ENG-AN-1154",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Select the word opposite in meaning to 'hasty'",
+  "options": [
+   "Slow",
+   "Rushed",
+   "Impulsive",
+   "Hurried"
+  ],
+  "answer": "A",
+  "solution": "'hasty' means done too quickly without care. Its opposite is 'slow'; the other options are synonyms of 'hasty'."
+ },
+ {
+  "id": "ENG-AN-1155",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "What is the antonym of 'punctual'?",
+  "options": [
+   "Tardy",
+   "Timely",
+   "Regular",
+   "Prompt"
+  ],
+  "answer": "A",
+  "solution": "'punctual' means arriving or happening at the agreed time. Its opposite is 'tardy'; the other options are synonyms of 'punctual'."
+ },
+ {
+  "id": "ENG-AN-1156",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'deter'",
+  "options": [
+   "Discourage",
+   "Dissuade",
+   "Prevent",
+   "Motivate"
+  ],
+  "answer": "D",
+  "solution": "'deter' means to discourage from acting. Its opposite is 'motivate'; the other options are synonyms of 'deter'."
+ },
+ {
+  "id": "ENG-AN-1157",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Which word is opposite in meaning to 'vague'?",
+  "options": [
+   "Hazy",
+   "Indistinct",
+   "Clear",
+   "Unclear"
+  ],
+  "answer": "C",
+  "solution": "'vague' means not clearly expressed or understood. Its opposite is 'clear'; the other options are synonyms of 'vague'."
+ },
+ {
+  "id": "ENG-AN-1158",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "hard",
+  "question": "Identify the antonym of 'vindicate'.",
+  "options": [
+   "Justify",
+   "Absolve",
+   "Clear",
+   "Accuse"
+  ],
+  "answer": "D",
+  "solution": "'vindicate' means to clear of blame or suspicion. Its opposite is 'accuse'; the other options are synonyms of 'vindicate'."
+ },
+ {
+  "id": "ENG-AN-1159",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'compel'",
+  "options": [
+   "Force",
+   "Oblige",
+   "Release",
+   "Pressure"
+  ],
+  "answer": "C",
+  "solution": "'compel' means to force someone to do something. Its opposite is 'release'; the other options are synonyms of 'compel'."
+ },
+ {
+  "id": "ENG-AN-1160",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "What is the antonym of 'novel'?",
+  "options": [
+   "Original",
+   "Fresh",
+   "Old",
+   "New"
+  ],
+  "answer": "C",
+  "solution": "'novel' means new and different from anything before. Its opposite is 'old'; the other options are synonyms of 'novel'."
+ },
+ {
+  "id": "ENG-AN-1161",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'coherent'",
+  "options": [
+   "Organised",
+   "Consistent",
+   "Logical",
+   "Illogical"
+  ],
+  "answer": "D",
+  "solution": "'coherent' means logical and consistent. Its opposite is 'illogical'; the other options are synonyms of 'coherent'."
+ },
+ {
+  "id": "ENG-AN-1162",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "hard",
+  "question": "Which word is opposite in meaning to 'latent'?",
+  "options": [
+   "Concealed",
+   "Apparent",
+   "Potential",
+   "Hidden"
+  ],
+  "answer": "B",
+  "solution": "'latent' means present but not yet visible or active. Its opposite is 'apparent'; the other options are synonyms of 'latent'."
+ },
+ {
+  "id": "ENG-AN-1163",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Identify the antonym of 'optimistic'.",
+  "options": [
+   "Hopeful",
+   "Pessimistic",
+   "Positive",
+   "Confident"
+  ],
+  "answer": "B",
+  "solution": "'optimistic' means hopeful about the future. Its opposite is 'pessimistic'; the other options are synonyms of 'optimistic'."
+ },
+ {
+  "id": "ENG-AN-1164",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'adamant'",
+  "options": [
+   "Firm",
+   "Determined",
+   "Yielding",
+   "Unshakable"
+  ],
+  "answer": "C",
+  "solution": "'adamant' means refusing to change one's mind. Its opposite is 'yielding'; the other options are synonyms of 'adamant'."
+ },
+ {
+  "id": "ENG-AN-1165",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "What is the antonym of 'yearn'?",
+  "options": [
+   "Crave",
+   "Reject",
+   "Long",
+   "Desire"
+  ],
+  "answer": "B",
+  "solution": "'yearn' means to have a strong desire for. Its opposite is 'reject'; the other options are synonyms of 'yearn'."
+ },
+ {
+  "id": "ENG-AN-1166",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Choose the antonym of 'anxious'",
+  "options": [
+   "Worried",
+   "Uneasy",
+   "Calm",
+   "Nervous"
+  ],
+  "answer": "C",
+  "solution": "'anxious' means worried and uneasy. Its opposite is 'calm'; the other options are synonyms of 'anxious'."
+ },
+ {
+  "id": "ENG-AN-1167",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Which word is opposite in meaning to 'superb'?",
+  "options": [
+   "Terrible",
+   "Excellent",
+   "Magnificent",
+   "Splendid"
+  ],
+  "answer": "A",
+  "solution": "'superb' means of excellent quality. Its opposite is 'terrible'; the other options are synonyms of 'superb'."
+ },
+ {
+  "id": "ENG-AN-1168",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Identify the antonym of 'loyal'.",
+  "options": [
+   "Steadfast",
+   "Faithful",
+   "Unfaithful",
+   "Devoted"
+  ],
+  "answer": "C",
+  "solution": "'loyal' means faithful to a person or cause. Its opposite is 'unfaithful'; the other options are synonyms of 'loyal'."
+ },
+ {
+  "id": "ENG-AN-1169",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'terse'",
+  "options": [
+   "Lengthy",
+   "Brief",
+   "Concise",
+   "Curt"
+  ],
+  "answer": "A",
+  "solution": "'terse' means using few words, sometimes rudely short. Its opposite is 'lengthy'; the other options are synonyms of 'terse'."
+ },
+ {
+  "id": "ENG-AN-1170",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "What is the antonym of 'vanity'?",
+  "options": [
+   "Humility",
+   "Egotism",
+   "Conceit",
+   "Pride"
+  ],
+  "answer": "A",
+  "solution": "'vanity' means excessive pride in one's own looks or abilities. Its opposite is 'humility'; the other options are synonyms of 'vanity'."
+ },
+ {
+  "id": "ENG-AN-1171",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'prolific'",
+  "options": [
+   "Fertile",
+   "Productive",
+   "Fruitful",
+   "Unfruitful"
+  ],
+  "answer": "D",
+  "solution": "'prolific' means producing a great deal. Its opposite is 'unfruitful'; the other options are synonyms of 'prolific'."
+ },
+ {
+  "id": "ENG-AN-1172",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "hard",
+  "question": "Which word is opposite in meaning to 'ubiquitous'?",
+  "options": [
+   "Widespread",
+   "Pervasive",
+   "Omnipresent",
+   "Rare"
+  ],
+  "answer": "D",
+  "solution": "'ubiquitous' means found everywhere at the same time. Its opposite is 'rare'; the other options are synonyms of 'ubiquitous'."
+ },
+ {
+  "id": "ENG-AN-1173",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'insolent'.",
+  "options": [
+   "Cheeky",
+   "Rude",
+   "Respectful",
+   "Impudent"
+  ],
+  "answer": "C",
+  "solution": "'insolent' means showing disrespect and rudeness. Its opposite is 'respectful'; the other options are synonyms of 'insolent'."
+ },
+ {
+  "id": "ENG-AN-1174",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Select the word opposite in meaning to 'vast'",
+  "options": [
+   "Immense",
+   "Limited",
+   "Extensive",
+   "Huge"
+  ],
+  "answer": "B",
+  "solution": "'vast' means extremely large in area. Its opposite is 'limited'; the other options are synonyms of 'vast'."
+ },
+ {
+  "id": "ENG-AN-1175",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "What is the antonym of 'ominous'?",
+  "options": [
+   "Promising",
+   "Menacing",
+   "Sinister",
+   "Threatening"
+  ],
+  "answer": "A",
+  "solution": "'ominous' means suggesting that something bad will happen. Its opposite is 'promising'; the other options are synonyms of 'ominous'."
+ },
+ {
+  "id": "ENG-AN-1176",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'reprimand'",
+  "options": [
+   "Reward",
+   "Scold",
+   "Rebuke",
+   "Reproach"
+  ],
+  "answer": "A",
+  "solution": "'reprimand' means to scold formally. Its opposite is 'reward'; the other options are synonyms of 'reprimand'."
+ },
+ {
+  "id": "ENG-AN-1177",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Which word is opposite in meaning to 'sincere'?",
+  "options": [
+   "Honest",
+   "Deceitful",
+   "Genuine",
+   "Heartfelt"
+  ],
+  "answer": "B",
+  "solution": "'sincere' means honest and not pretending. Its opposite is 'deceitful'; the other options are synonyms of 'sincere'."
+ },
+ {
+  "id": "ENG-AN-1178",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Identify the antonym of 'humble'.",
+  "options": [
+   "Arrogant",
+   "Unassuming",
+   "Modest",
+   "Meek"
+  ],
+  "answer": "A",
+  "solution": "'humble' means modest and not proud. Its opposite is 'arrogant'; the other options are synonyms of 'humble'."
+ },
+ {
+  "id": "ENG-AN-1179",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "hard",
+  "question": "Select the word opposite in meaning to 'stoic'",
+  "options": [
+   "Uncomplaining",
+   "Calm",
+   "Unemotional",
+   "Excitable"
+  ],
+  "answer": "D",
+  "solution": "'stoic' means bearing hardship without showing emotion. Its opposite is 'excitable'; the other options are synonyms of 'stoic'."
+ },
+ {
+  "id": "ENG-AN-1180",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "What is the antonym of 'intricate'?",
+  "options": [
+   "Straightforward",
+   "Elaborate",
+   "Complex",
+   "Detailed"
+  ],
+  "answer": "A",
+  "solution": "'intricate' means having many small, complex parts. Its opposite is 'straightforward'; the other options are synonyms of 'intricate'."
+ },
+ {
+  "id": "ENG-AN-1181",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "hard",
+  "question": "Choose the antonym of 'fathom'",
+  "options": [
+   "Understand",
+   "Comprehend",
+   "Grasp",
+   "Misunderstand"
+  ],
+  "answer": "D",
+  "solution": "'fathom' means to understand after careful thought. Its opposite is 'misunderstand'; the other options are synonyms of 'fathom'."
+ },
+ {
+  "id": "ENG-AN-1182",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "hard",
+  "question": "Which word is opposite in meaning to 'judicious'?",
+  "options": [
+   "Prudent",
+   "Unwise",
+   "Wise",
+   "Sensible"
+  ],
+  "answer": "B",
+  "solution": "'judicious' means showing good judgement and sense. Its opposite is 'unwise'; the other options are synonyms of 'judicious'."
+ },
+ {
+  "id": "ENG-AN-1183",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Identify the antonym of 'hilarious'.",
+  "options": [
+   "Comical",
+   "Solemn",
+   "Funny",
+   "Amusing"
+  ],
+  "answer": "B",
+  "solution": "'hilarious' means extremely funny. Its opposite is 'solemn'; the other options are synonyms of 'hilarious'."
+ },
+ {
+  "id": "ENG-AN-1184",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'apathetic'",
+  "options": [
+   "Indifferent",
+   "Unconcerned",
+   "Enthusiastic",
+   "Uninterested"
+  ],
+  "answer": "C",
+  "solution": "'apathetic' means showing no interest or concern. Its opposite is 'enthusiastic'; the other options are synonyms of 'apathetic'."
+ },
+ {
+  "id": "ENG-AN-1185",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "What is the antonym of 'eccentric'?",
+  "options": [
+   "Unconventional",
+   "Peculiar",
+   "Conventional",
+   "Odd"
+  ],
+  "answer": "C",
+  "solution": "'eccentric' means unusual and slightly strange in behaviour. Its opposite is 'conventional'; the other options are synonyms of 'eccentric'."
+ },
+ {
+  "id": "ENG-AN-1186",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'eminent'",
+  "options": [
+   "Insignificant",
+   "Famous",
+   "Prominent",
+   "Distinguished"
+  ],
+  "answer": "A",
+  "solution": "'eminent' means famous and respected in a field. Its opposite is 'insignificant'; the other options are synonyms of 'eminent'."
+ },
+ {
+  "id": "ENG-AN-1187",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'resilient'?",
+  "options": [
+   "Hardy",
+   "Adaptable",
+   "Tough",
+   "Fragile"
+  ],
+  "answer": "D",
+  "solution": "'resilient' means able to recover quickly from difficulties. Its opposite is 'fragile'; the other options are synonyms of 'resilient'."
+ },
+ {
+  "id": "ENG-AN-1188",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Identify the antonym of 'cordial'.",
+  "options": [
+   "Friendly",
+   "Warm",
+   "Unfriendly",
+   "Courteous"
+  ],
+  "answer": "C",
+  "solution": "'cordial' means warm and friendly in manner. Its opposite is 'unfriendly'; the other options are synonyms of 'cordial'."
+ },
+ {
+  "id": "ENG-AN-1189",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Select the word opposite in meaning to 'trivial'",
+  "options": [
+   "Minor",
+   "Unimportant",
+   "Petty",
+   "Major"
+  ],
+  "answer": "D",
+  "solution": "'trivial' means of little value or importance. Its opposite is 'major'; the other options are synonyms of 'trivial'."
+ },
+ {
+  "id": "ENG-AN-1190",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "What is the antonym of 'provoke'?",
+  "options": [
+   "Irritate",
+   "Anger",
+   "Annoy",
+   "Calm"
+  ],
+  "answer": "D",
+  "solution": "'provoke' means to cause anger or a strong reaction. Its opposite is 'calm'; the other options are synonyms of 'provoke'."
+ },
+ {
+  "id": "ENG-AN-1191",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'suppress'",
+  "options": [
+   "Crush",
+   "Stifle",
+   "Restrain",
+   "Express"
+  ],
+  "answer": "D",
+  "solution": "'suppress' means to put an end to by force or hold back. Its opposite is 'express'; the other options are synonyms of 'suppress'."
+ },
+ {
+  "id": "ENG-AN-1192",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'naive'?",
+  "options": [
+   "Gullible",
+   "Worldly",
+   "Unsophisticated",
+   "Innocent"
+  ],
+  "answer": "B",
+  "solution": "'naive' means lacking experience or worldly wisdom. Its opposite is 'worldly'; the other options are synonyms of 'naive'."
+ },
+ {
+  "id": "ENG-AN-1193",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'hoard'.",
+  "options": [
+   "Store",
+   "Amass",
+   "Stockpile",
+   "Spend"
+  ],
+  "answer": "D",
+  "solution": "'hoard' means to collect and keep a large store secretly. Its opposite is 'spend'; the other options are synonyms of 'hoard'."
+ },
+ {
+  "id": "ENG-AN-1194",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Select the word opposite in meaning to 'impoverished'",
+  "options": [
+   "Penniless",
+   "Rich",
+   "Poor",
+   "Needy"
+  ],
+  "answer": "B",
+  "solution": "'impoverished' means very poor. Its opposite is 'rich'; the other options are synonyms of 'impoverished'."
+ },
+ {
+  "id": "ENG-AN-1195",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "What is the antonym of 'frantic'?",
+  "options": [
+   "Frenzied",
+   "Hectic",
+   "Relaxed",
+   "Desperate"
+  ],
+  "answer": "C",
+  "solution": "'frantic' means wild with worry or fear. Its opposite is 'relaxed'; the other options are synonyms of 'frantic'."
+ },
+ {
+  "id": "ENG-AN-1196",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'obsolete'",
+  "options": [
+   "Archaic",
+   "Outmoded",
+   "Modern",
+   "Outdated"
+  ],
+  "answer": "C",
+  "solution": "'obsolete' means no longer in use; out of date. Its opposite is 'modern'; the other options are synonyms of 'obsolete'."
+ },
+ {
+  "id": "ENG-AN-1197",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'consent'?",
+  "options": [
+   "Denial",
+   "Permission",
+   "Agreement",
+   "Approval"
+  ],
+  "answer": "A",
+  "solution": "'consent' means permission to do something. Its opposite is 'denial'; the other options are synonyms of 'consent'."
+ },
+ {
+  "id": "ENG-AN-1198",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Identify the antonym of 'gloomy'.",
+  "options": [
+   "Dreary",
+   "Depressed",
+   "Joyful",
+   "Dismal"
+  ],
+  "answer": "C",
+  "solution": "'gloomy' means dark and depressing; lacking hope. Its opposite is 'joyful'; the other options are synonyms of 'gloomy'."
+ },
+ {
+  "id": "ENG-AN-1199",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Select the word opposite in meaning to 'reveal'",
+  "options": [
+   "Expose",
+   "Disclose",
+   "Conceal",
+   "Show"
+  ],
+  "answer": "C",
+  "solution": "'reveal' means to make known or visible. Its opposite is 'conceal'; the other options are synonyms of 'reveal'."
+ },
+ {
+  "id": "ENG-AN-1200",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "What is the antonym of 'curtail'?",
+  "options": [
+   "Shorten",
+   "Lengthen",
+   "Cut",
+   "Reduce"
+  ],
+  "answer": "B",
+  "solution": "'curtail' means to cut short or reduce. Its opposite is 'lengthen'; the other options are synonyms of 'curtail'."
+ },
+ {
+  "id": "ENG-AN-1201",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Choose the antonym of 'enhance'",
+  "options": [
+   "Improve",
+   "Boost",
+   "Diminish",
+   "Strengthen"
+  ],
+  "answer": "C",
+  "solution": "'enhance' means to improve the quality of. Its opposite is 'diminish'; the other options are synonyms of 'enhance'."
+ },
+ {
+  "id": "ENG-AN-1202",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Which word is opposite in meaning to 'abundant'?",
+  "options": [
+   "Ample",
+   "Scarce",
+   "Plentiful",
+   "Copious"
+  ],
+  "answer": "B",
+  "solution": "'abundant' means existing in large quantities. Its opposite is 'scarce'; the other options are synonyms of 'abundant'."
+ },
+ {
+  "id": "ENG-AN-1203",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'spurious'.",
+  "options": [
+   "Authentic",
+   "Bogus",
+   "Fake",
+   "False"
+  ],
+  "answer": "A",
+  "solution": "'spurious' means not genuine; false. Its opposite is 'authentic'; the other options are synonyms of 'spurious'."
+ },
+ {
+  "id": "ENG-AN-1204",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Select the word opposite in meaning to 'generosity'",
+  "options": [
+   "Stinginess",
+   "Kindness",
+   "Liberality",
+   "Charity"
+  ],
+  "answer": "A",
+  "solution": "'generosity' means willingness to give freely. Its opposite is 'stinginess'; the other options are synonyms of 'generosity'."
+ },
+ {
+  "id": "ENG-AN-1205",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "What is the antonym of 'rigid'?",
+  "options": [
+   "Unbending",
+   "Stiff",
+   "Inflexible",
+   "Flexible"
+  ],
+  "answer": "D",
+  "solution": "'rigid' means stiff and not able to bend. Its opposite is 'flexible'; the other options are synonyms of 'rigid'."
+ },
+ {
+  "id": "ENG-AN-1206",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'utilize'",
+  "options": [
+   "Neglect",
+   "Employ",
+   "Apply",
+   "Use"
+  ],
+  "answer": "A",
+  "solution": "'utilize' means to make practical use of. Its opposite is 'neglect'; the other options are synonyms of 'utilize'."
+ },
+ {
+  "id": "ENG-AN-1207",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'lucrative'?",
+  "options": [
+   "Profitable",
+   "Gainful",
+   "Fruitless",
+   "Rewarding"
+  ],
+  "answer": "C",
+  "solution": "'lucrative' means producing a great deal of profit. Its opposite is 'fruitless'; the other options are synonyms of 'lucrative'."
+ },
+ {
+  "id": "ENG-AN-1208",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Identify the antonym of 'gratitude'.",
+  "options": [
+   "Gratefulness",
+   "Ingratitude",
+   "Thankfulness",
+   "Appreciation"
+  ],
+  "answer": "B",
+  "solution": "'gratitude' means the quality of being thankful. Its opposite is 'ingratitude'; the other options are synonyms of 'gratitude'."
+ },
+ {
+  "id": "ENG-AN-1209",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'spontaneous'",
+  "options": [
+   "Natural",
+   "Impulsive",
+   "Unplanned",
+   "Deliberate"
+  ],
+  "answer": "D",
+  "solution": "'spontaneous' means done naturally without planning. Its opposite is 'deliberate'; the other options are synonyms of 'spontaneous'."
+ },
+ {
+  "id": "ENG-AN-1210",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "hard",
+  "question": "What is the antonym of 'reticent'?",
+  "options": [
+   "Quiet",
+   "Restrained",
+   "Expressive",
+   "Reserved"
+  ],
+  "answer": "C",
+  "solution": "'reticent' means not revealing one's thoughts easily. Its opposite is 'expressive'; the other options are synonyms of 'reticent'."
+ },
+ {
+  "id": "ENG-AN-1211",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'sluggish'",
+  "options": [
+   "Slow",
+   "Torpid",
+   "Active",
+   "Inactive"
+  ],
+  "answer": "C",
+  "solution": "'sluggish' means slow-moving and lacking energy. Its opposite is 'active'; the other options are synonyms of 'sluggish'."
+ },
+ {
+  "id": "ENG-AN-1212",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Which word is opposite in meaning to 'fertile'?",
+  "options": [
+   "Infertile",
+   "Fruitful",
+   "Productive",
+   "Rich"
+  ],
+  "answer": "A",
+  "solution": "'fertile' means able to produce plenty of crops. Its opposite is 'infertile'; the other options are synonyms of 'fertile'."
+ },
+ {
+  "id": "ENG-AN-1213",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'ambiguous'.",
+  "options": [
+   "Definite",
+   "Equivocal",
+   "Vague",
+   "Unclear"
+  ],
+  "answer": "A",
+  "solution": "'ambiguous' means open to more than one meaning. Its opposite is 'definite'; the other options are synonyms of 'ambiguous'."
+ },
+ {
+  "id": "ENG-AN-1214",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Select the word opposite in meaning to 'vacant'",
+  "options": [
+   "Empty",
+   "Unoccupied",
+   "Occupied",
+   "Void"
+  ],
+  "answer": "C",
+  "solution": "'vacant' means empty and not occupied. Its opposite is 'occupied'; the other options are synonyms of 'vacant'."
+ },
+ {
+  "id": "ENG-AN-1215",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "What is the antonym of 'emerge'?",
+  "options": [
+   "Arise",
+   "Surface",
+   "Vanish",
+   "Appear"
+  ],
+  "answer": "C",
+  "solution": "'emerge' means to come out and become visible. Its opposite is 'vanish'; the other options are synonyms of 'emerge'."
+ },
+ {
+  "id": "ENG-AN-1216",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'compassionate'",
+  "options": [
+   "Kind",
+   "Sympathetic",
+   "Merciless",
+   "Caring"
+  ],
+  "answer": "C",
+  "solution": "'compassionate' means feeling sympathy for the suffering of others. Its opposite is 'merciless'; the other options are synonyms of 'compassionate'."
+ },
+ {
+  "id": "ENG-AN-1217",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'hectic'?",
+  "options": [
+   "Calm",
+   "Chaotic",
+   "Busy",
+   "Frantic"
+  ],
+  "answer": "A",
+  "solution": "'hectic' means full of frantic activity. Its opposite is 'calm'; the other options are synonyms of 'hectic'."
+ },
+ {
+  "id": "ENG-AN-1218",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'deficit'.",
+  "options": [
+   "Deficiency",
+   "Excess",
+   "Shortfall",
+   "Shortage"
+  ],
+  "answer": "B",
+  "solution": "'deficit' means the amount by which something is too small. Its opposite is 'excess'; the other options are synonyms of 'deficit'."
+ },
+ {
+  "id": "ENG-AN-1219",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "hard",
+  "question": "Select the word opposite in meaning to 'expedite'",
+  "options": [
+   "Quicken",
+   "Advance",
+   "Slow",
+   "Accelerate"
+  ],
+  "answer": "C",
+  "solution": "'expedite' means to make a process happen faster. Its opposite is 'slow'; the other options are synonyms of 'expedite'."
+ },
+ {
+  "id": "ENG-AN-1220",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "What is the antonym of 'subtle'?",
+  "options": [
+   "Understated",
+   "Delicate",
+   "Faint",
+   "Obvious"
+  ],
+  "answer": "D",
+  "solution": "'subtle' means delicate and not obvious. Its opposite is 'obvious'; the other options are synonyms of 'subtle'."
+ },
+ {
+  "id": "ENG-AN-1221",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'monotonous'",
+  "options": [
+   "Repetitive",
+   "Dull",
+   "Unvarying",
+   "Lively"
+  ],
+  "answer": "D",
+  "solution": "'monotonous' means dull because it never changes. Its opposite is 'lively'; the other options are synonyms of 'monotonous'."
+ },
+ {
+  "id": "ENG-AN-1222",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "hard",
+  "question": "Which word is opposite in meaning to 'ephemeral'?",
+  "options": [
+   "Enduring",
+   "Brief",
+   "Short-lived",
+   "Fleeting"
+  ],
+  "answer": "A",
+  "solution": "'ephemeral' means lasting for a very short time. Its opposite is 'enduring'; the other options are synonyms of 'ephemeral'."
+ },
+ {
+  "id": "ENG-AN-1223",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'vigilant'.",
+  "options": [
+   "Careless",
+   "Attentive",
+   "Alert",
+   "Watchful"
+  ],
+  "answer": "A",
+  "solution": "'vigilant' means keeping careful watch for danger. Its opposite is 'careless'; the other options are synonyms of 'vigilant'."
+ },
+ {
+  "id": "ENG-AN-1224",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'pompous'",
+  "options": [
+   "Boastful",
+   "Modest",
+   "Arrogant",
+   "Conceited"
+  ],
+  "answer": "B",
+  "solution": "'pompous' means showing too much self-importance. Its opposite is 'modest'; the other options are synonyms of 'pompous'."
+ },
+ {
+  "id": "ENG-AN-1225",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "What is the antonym of 'sparse'?",
+  "options": [
+   "Scanty",
+   "Abundant",
+   "Scattered",
+   "Thin"
+  ],
+  "answer": "B",
+  "solution": "'sparse' means thinly scattered; not dense. Its opposite is 'abundant'; the other options are synonyms of 'sparse'."
+ },
+ {
+  "id": "ENG-AN-1226",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "Choose the antonym of 'tranquil'",
+  "options": [
+   "Peaceful",
+   "Turbulent",
+   "Serene",
+   "Calm"
+  ],
+  "answer": "B",
+  "solution": "'tranquil' means calm and free from disturbance. Its opposite is 'turbulent'; the other options are synonyms of 'tranquil'."
+ },
+ {
+  "id": "ENG-AN-1227",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'barren'?",
+  "options": [
+   "Infertile",
+   "Lifeless",
+   "Fruitful",
+   "Desolate"
+  ],
+  "answer": "C",
+  "solution": "'barren' means unable to produce crops or fruit. Its opposite is 'fruitful'; the other options are synonyms of 'barren'."
+ },
+ {
+  "id": "ENG-AN-1228",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'diminutive'.",
+  "options": [
+   "Small",
+   "Enormous",
+   "Miniature",
+   "Tiny"
+  ],
+  "answer": "B",
+  "solution": "'diminutive' means extremely small. Its opposite is 'enormous'; the other options are synonyms of 'diminutive'."
+ },
+ {
+  "id": "ENG-AN-1229",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'humility'",
+  "options": [
+   "Humbleness",
+   "Meekness",
+   "Modesty",
+   "Arrogance"
+  ],
+  "answer": "D",
+  "solution": "'humility' means a modest view of oneself. Its opposite is 'arrogance'; the other options are synonyms of 'humility'."
+ },
+ {
+  "id": "ENG-AN-1230",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "What is the antonym of 'genuine'?",
+  "options": [
+   "Authentic",
+   "False",
+   "Real",
+   "Sincere"
+  ],
+  "answer": "B",
+  "solution": "'genuine' means truly what it is said to be. Its opposite is 'false'; the other options are synonyms of 'genuine'."
+ },
+ {
+  "id": "ENG-AN-1231",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'solitude'",
+  "options": [
+   "Isolation",
+   "Companionship",
+   "Seclusion",
+   "Loneliness"
+  ],
+  "answer": "B",
+  "solution": "'solitude' means the state of being alone. Its opposite is 'companionship'; the other options are synonyms of 'solitude'."
+ },
+ {
+  "id": "ENG-AN-1232",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'tact'?",
+  "options": [
+   "Diplomacy",
+   "Discretion",
+   "Sensitivity",
+   "Rudeness"
+  ],
+  "answer": "D",
+  "solution": "'tact' means skill in dealing with people without offending. Its opposite is 'rudeness'; the other options are synonyms of 'tact'."
+ },
+ {
+  "id": "ENG-AN-1233",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'eloquent'.",
+  "options": [
+   "Articulate",
+   "Fluent",
+   "Expressive",
+   "Hesitant"
+  ],
+  "answer": "D",
+  "solution": "'eloquent' means fluent and persuasive in speaking. Its opposite is 'hesitant'; the other options are synonyms of 'eloquent'."
+ },
+ {
+  "id": "ENG-AN-1234",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'meticulous'",
+  "options": [
+   "Precise",
+   "Painstaking",
+   "Negligent",
+   "Thorough"
+  ],
+  "answer": "C",
+  "solution": "'meticulous' means extremely careful about small details. Its opposite is 'negligent'; the other options are synonyms of 'meticulous'."
+ },
+ {
+  "id": "ENG-AN-1235",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "easy",
+  "question": "What is the antonym of 'frugal'?",
+  "options": [
+   "Thrifty",
+   "Careful",
+   "Economical",
+   "Wasteful"
+  ],
+  "answer": "D",
+  "solution": "'frugal' means careful about spending money. Its opposite is 'wasteful'; the other options are synonyms of 'frugal'."
+ },
+ {
+  "id": "ENG-AN-1236",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Choose the antonym of 'opaque'",
+  "options": [
+   "Impenetrable",
+   "Murky",
+   "Clear",
+   "Cloudy"
+  ],
+  "answer": "C",
+  "solution": "'opaque' means not allowing light to pass through. Its opposite is 'clear'; the other options are synonyms of 'opaque'."
+ },
+ {
+  "id": "ENG-AN-1237",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Which word is opposite in meaning to 'intrepid'?",
+  "options": [
+   "Brave",
+   "Adventurous",
+   "Fearless",
+   "Cowardly"
+  ],
+  "answer": "D",
+  "solution": "'intrepid' means fearless and adventurous. Its opposite is 'cowardly'; the other options are synonyms of 'intrepid'."
+ },
+ {
+  "id": "ENG-AN-1238",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Identify the antonym of 'blatant'.",
+  "options": [
+   "Obvious",
+   "Subtle",
+   "Flagrant",
+   "Glaring"
+  ],
+  "answer": "B",
+  "solution": "'blatant' means completely obvious, often shamelessly so. Its opposite is 'subtle'; the other options are synonyms of 'blatant'."
+ },
+ {
+  "id": "ENG-AN-1239",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "medium",
+  "question": "Select the word opposite in meaning to 'integrity'",
+  "options": [
+   "Corruption",
+   "Uprightness",
+   "Principle",
+   "Honesty"
+  ],
+  "answer": "A",
+  "solution": "'integrity' means honesty and strong moral principles. Its opposite is 'corruption'; the other options are synonyms of 'integrity'."
+ },
+ {
+  "id": "ENG-AN-1240",
+  "topic": "Antonyms",
+  "subtopic": "Antonym",
+  "difficulty": "hard",
+  "question": "What is the antonym of 'exacerbate'?",
+  "options": [
+   "Worsen",
+   "Aggravate",
+   "Soothe",
+   "Intensify"
+  ],
+  "answer": "C",
+  "solution": "'exacerbate' means to make a bad situation worse. Its opposite is 'soothe'; the other options are synonyms of 'exacerbate'."
+ }
+]

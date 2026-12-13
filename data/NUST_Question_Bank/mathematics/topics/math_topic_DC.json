@@ -1,0 +1,3842 @@
+[
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivative at a point",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $f(x)=-2x^{4}+3x^{3}-4$, find $f'(-2)$.",
+  "options": [
+   "$98$",
+   "$100$",
+   "$101$",
+   "$97$"
+  ],
+  "answer": "B",
+  "solution": "$f'(x)=-8x^{3}+9x^{2}$, so $f'(-2)=100$.",
+  "id": "MATH-DC-1001"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A particle moves along a line with displacement $s=3t^{3}-5t^{2}$ metres. Find its acceleration at $t=3$ s.",
+  "options": [
+   "$42$",
+   "$46$",
+   "$22$",
+   "$44$"
+  ],
+  "answer": "D",
+  "solution": "$a=\\dfrac{d^2s}{dt^2}=18t-10$; at $t=3$, $a=44$ m/s$^2$.",
+  "id": "MATH-DC-1002"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Critical points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "How many critical points does the function $y=x^{2}+4x-5$ have?",
+  "options": [
+   "$0$",
+   "$3$",
+   "$1$",
+   "$2$"
+  ],
+  "answer": "C",
+  "solution": "Solve $y'=0$: the number of real solutions is 1.",
+  "id": "MATH-DC-1003"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Find the rate of change of the volume of a sphere with respect to its radius when $r=2$ cm (in terms of $\\pi$).",
+  "options": [
+   "$32\\pi$",
+   "$17\\pi$",
+   "$16\\pi$",
+   "$20\\pi$"
+  ],
+  "answer": "C",
+  "solution": "$V=\\dfrac43\\pi r^3$, so $\\dfrac{dV}{dr}=4\\pi r^2=16\\pi$.",
+  "id": "MATH-DC-1004"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Second derivative",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find $\\dfrac{d^2y}{dx^2}$ if $y=-4x^{3}-6x^{2}+6x+3$.",
+  "options": [
+   "$-24x$",
+   "$-12x-24$",
+   "$-24x-12$",
+   "$-24x-10$"
+  ],
+  "answer": "C",
+  "solution": "Differentiate twice: $y'=-12x^{2}-12x+6$, $y''=-24x-12$.",
+  "id": "MATH-DC-1005"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiation of polynomials",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find $\\dfrac{dy}{dx}$ if $y=6x^{3}-4x^{2}+x+3$.",
+  "options": [
+   "$-8x^{2}+x$",
+   "$18x^{2}-8x+1$",
+   "$18x^{2}-8x+2$",
+   "$18x^{2}-8x+\\dfrac{1}{2}$"
+  ],
+  "answer": "B",
+  "solution": "Differentiate term by term with $\\dfrac{d}{dx}x^n=nx^{n-1}$: $y'=18x^{2}-8x+1$.",
+  "id": "MATH-DC-1006"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiation formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$\\dfrac{d}{dx}(\\cot x)$ equals",
+  "options": [
+   "$-\\sec^2x$",
+   "$-\\csc^2x$",
+   "$\\csc^2x$",
+   "$\\tan x$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $-\\csc^2x$.",
+  "id": "MATH-DC-1007"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Maxima and minima",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the maximum value of $y=-2x^{2}-12x+6$.",
+  "options": [
+   "$48$",
+   "$23$",
+   "$24$",
+   "$26$"
+  ],
+  "answer": "C",
+  "solution": "$y'=-4x-12=0$ gives $x=-3$; the value there is $24$.",
+  "id": "MATH-DC-1008"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A particle moves along a line with displacement $s=4t^{3}+8t^{2}+2t$ metres. Find its acceleration at $t=4$ s.",
+  "options": [
+   "$258$",
+   "$336$",
+   "$-112$",
+   "$112$"
+  ],
+  "answer": "D",
+  "solution": "$a=\\dfrac{d^2s}{dt^2}=24t+16$; at $t=4$, $a=112$ m/s$^2$.",
+  "id": "MATH-DC-1009"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Maxima and minima",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the maximum value of $y=-x^{2}-6x+9$.",
+  "options": [
+   "$16$",
+   "$17$",
+   "$18$",
+   "$19$"
+  ],
+  "answer": "C",
+  "solution": "$y'=-2x-6=0$ gives $x=-3$; the value there is $18$.",
+  "id": "MATH-DC-1010"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Maxima and minima",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the difference between the local maximum and local minimum values of $f(x)=x^{3}-3x^{2}-24x$.",
+  "options": [
+   "$105$",
+   "$\\dfrac{1}{108}$",
+   "$324$",
+   "$108$"
+  ],
+  "answer": "D",
+  "solution": "Local max $=f(-2)=28$, local min $=f(4)=-80$; difference $=108$.",
+  "id": "MATH-DC-1011"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivative at a point",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $f(x)=-x^{3}-5x^{2}+6x+2$, find $f'(3)$.",
+  "options": [
+   "$-\\dfrac{1}{51}$",
+   "$-49$",
+   "$-51$",
+   "$-50$"
+  ],
+  "answer": "C",
+  "solution": "$f'(x)=-3x^{2}-10x+6$, so $f'(3)=-51$.",
+  "id": "MATH-DC-1012"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Second derivative",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find $\\dfrac{d^2y}{dx^2}$ if $y=3x^{5}-x^{4}+2x^{3}+5x^{2}-4x+1$.",
+  "options": [
+   "$60x^{3}-12x^{2}+12x+20$",
+   "$60x^{3}+10x^{2}+12x-12$",
+   "$60x^{3}-12x^{2}+12x+10$",
+   "$60x^{3}-11x^{2}+12x+10$"
+  ],
+  "answer": "C",
+  "solution": "Differentiate twice: $y'=15x^{4}-4x^{3}+6x^{2}+10x-4$, $y''=60x^{3}-12x^{2}+12x+10$.",
+  "id": "MATH-DC-1013"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Chain rule",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left[(2x)^{2}\\right]$.",
+  "options": [
+   "$-4(2x)$",
+   "$8(2x)$",
+   "$4(2x)^{2}$",
+   "$4(2x)$"
+  ],
+  "answer": "D",
+  "solution": "Chain rule: $n(2x)^{n-1}\\cdot(2)'=4(2x)$.",
+  "id": "MATH-DC-1014"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Limits",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\lim_{x\\to4}\\dfrac{x^3-64}{x-4}$.",
+  "options": [
+   "$50$",
+   "$45$",
+   "$144$",
+   "$48$"
+  ],
+  "answer": "D",
+  "solution": "$\\dfrac{x^3-a^3}{x-a}\\to3a^2=48$.",
+  "id": "MATH-DC-1015"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Second derivative",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find $\\dfrac{d^2y}{dx^2}$ if $y=-4x^{5}+2x^{4}-x^{3}+4$.",
+  "options": [
+   "$-80x^{3}+24x^{2}-6x$",
+   "$-80x^{3}-6x^{2}+24x$",
+   "$-80x^{3}+24x^{2}-8x$",
+   "$-160x^{3}+24x^{2}-6x$"
+  ],
+  "answer": "A",
+  "solution": "Differentiate twice: $y'=-20x^{4}+8x^{3}-3x^{2}$, $y''=-80x^{3}+24x^{2}-6x$.",
+  "id": "MATH-DC-1016"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Chain rule",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left[(-2x+5)^{6}\\right]$.",
+  "options": [
+   "$6(-2x+5)^{5}$",
+   "$-12(-2x+5)^{5}$",
+   "$12(-2x+5)^{5}$",
+   "$-12(-2x+5)^{6}$"
+  ],
+  "answer": "B",
+  "solution": "Chain rule: $n(-2x+5)^{n-1}\\cdot(-2)'=-12(-2x+5)^{5}$.",
+  "id": "MATH-DC-1017"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Maxima and minima",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the difference between the local maximum and local minimum values of $f(x)=x^{3}+9x^{2}+24x$.",
+  "options": [
+   "$3$",
+   "$8$",
+   "$4$",
+   "$7$"
+  ],
+  "answer": "C",
+  "solution": "Local max $=f(-4)=-16$, local min $=f(-2)=-20$; difference $=4$.",
+  "id": "MATH-DC-1018"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The radius of a circle increases. Find the rate of change of its area $A$ with respect to the radius when $r=3$ cm (in terms of $\\pi$).",
+  "options": [
+   "$7\\pi$",
+   "$9\\pi$",
+   "$6\\pi$",
+   "$3\\pi$"
+  ],
+  "answer": "C",
+  "solution": "$A=\\pi r^2$, so $\\dfrac{dA}{dr}=2\\pi r=6\\pi$.",
+  "id": "MATH-DC-1019"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Limits",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\lim_{x\\to3}\\dfrac{x^3-27}{x-3}$.",
+  "options": [
+   "$\\dfrac{1}{27}$",
+   "$26$",
+   "$54$",
+   "$27$"
+  ],
+  "answer": "D",
+  "solution": "$\\dfrac{x^3-a^3}{x-a}\\to3a^2=27$.",
+  "id": "MATH-DC-1020"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivatives of exponential and logarithmic functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left(e^{2x}\\right)$.",
+  "options": [
+   "$e^{2x}$",
+   "$-2e^{2x}$",
+   "$3e^{2x}$",
+   "$2e^{2x}$"
+  ],
+  "answer": "D",
+  "solution": "Apply the standard derivative (with chain rule where needed): $2e^{2x}$.",
+  "id": "MATH-DC-1021"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The radius of a circle increases. Find the rate of change of its area $A$ with respect to the radius when $r=5$ cm (in terms of $\\pi$).",
+  "options": [
+   "$5\\pi$",
+   "$11\\pi$",
+   "$10\\pi$",
+   "$20\\pi$"
+  ],
+  "answer": "C",
+  "solution": "$A=\\pi r^2$, so $\\dfrac{dA}{dr}=2\\pi r=10\\pi$.",
+  "id": "MATH-DC-1022"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Maxima and minima",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the maximum value of $y=-2x^{2}-16x+6$.",
+  "options": [
+   "$39$",
+   "$38$",
+   "$37$",
+   "$-4$"
+  ],
+  "answer": "B",
+  "solution": "$y'=-4x-16=0$ gives $x=-4$; the value there is $38$.",
+  "id": "MATH-DC-1023"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Increasing and decreasing functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=e^{-x}$ is",
+  "options": [
+   "decreasing on all of $\\mathbb{R}$",
+   "constant",
+   "decreasing only for $x>0$",
+   "increasing on all of $\\mathbb{R}$"
+  ],
+  "answer": "A",
+  "solution": "Check the sign of $f'(x)$.",
+  "id": "MATH-DC-1024"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiation of polynomials",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find $\\dfrac{dy}{dx}$ if $y=-5x^{3}+2x^{2}+5x$.",
+  "options": [
+   "$-15x^{2}+4x+\\dfrac{5}{2}$",
+   "$-15x^{2}+8x+5$",
+   "$-15x^{2}+5$",
+   "$-15x^{2}+4x+5$"
+  ],
+  "answer": "D",
+  "solution": "Differentiate term by term with $\\dfrac{d}{dx}x^n=nx^{n-1}$: $y'=-15x^{2}+4x+5$.",
+  "id": "MATH-DC-1025"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=2x^{2}+16x+33$ has, at its stationary point $x=-4$,",
+  "options": [
+   "a local minimum",
+   "neither a maximum nor a minimum",
+   "a local maximum",
+   "a point of inflection"
+  ],
+  "answer": "A",
+  "solution": "$f'(x)=4x+16=0$ at $x=-4$ and $f''(x)=4$, which is positive, so the point is a local minimum.",
+  "id": "MATH-DC-1026"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Find the rate of change of the volume of a sphere with respect to its radius when $r=1$ cm (in terms of $\\pi$).",
+  "options": [
+   "$1\\pi$",
+   "$5\\pi$",
+   "$8\\pi$",
+   "$4\\pi$"
+  ],
+  "answer": "D",
+  "solution": "$V=\\dfrac43\\pi r^3$, so $\\dfrac{dV}{dr}=4\\pi r^2=4\\pi$.",
+  "id": "MATH-DC-1027"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differential calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The limit $\\displaystyle\\lim_{x\\to0}(1+x)^{1/x}$ equals",
+  "options": [
+   "$\\infty$",
+   "$e$",
+   "$0$",
+   "$1$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $e$.",
+  "id": "MATH-DC-1028"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Maxima and minima",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the local minimum value of $f(x)=x^{3}-48x$.",
+  "options": [
+   "$-128$",
+   "$-125$",
+   "$-384$",
+   "$-64$"
+  ],
+  "answer": "A",
+  "solution": "$f''(4)>0$, so the minimum is at $x=4$: $f(4)=-128$.",
+  "id": "MATH-DC-1029"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Tangents and normals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the equation of the normal to $y=-3x^{2}+3x-1$ at $x=0$.",
+  "options": [
+   "$y=-3x-1$",
+   "$y=3x-1$",
+   "$y=\\dfrac{1}{3}x-1$",
+   "$y=-\\dfrac{1}{3}x-1$"
+  ],
+  "answer": "D",
+  "solution": "Tangent slope $=3$, so normal slope $=-\\dfrac{1}{3}$. Using the point $(0,-1)$ gives $y=-\\dfrac{1}{3}x-1$.",
+  "id": "MATH-DC-1030"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Increasing and decreasing functions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "For what values of $x$ is $f(x)=x^2-12x+5$ decreasing?",
+  "options": [
+   "$x>-6$",
+   "$x<6$",
+   "$x<12$",
+   "$x>6$"
+  ],
+  "answer": "B",
+  "solution": "$f'(x)=2x-12$, which is negative when $x<6$.",
+  "id": "MATH-DC-1031"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiability",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "At which point is $f(x)=|x-2|$ not differentiable?",
+  "options": [
+   "$x=0$",
+   "$x=4$",
+   "$x=1$",
+   "$x=2$"
+  ],
+  "answer": "D",
+  "solution": "The graph of an absolute-value function has a sharp corner where the expression inside $|\\cdot|$ is zero, namely $x=2$.",
+  "id": "MATH-DC-1032"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiability",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "At which point is $f(x)=|x+1|+3$ not differentiable?",
+  "options": [
+   "$x=1$",
+   "$x=-2$",
+   "$x=-1$",
+   "$x=0$"
+  ],
+  "answer": "C",
+  "solution": "The graph of an absolute-value function has a sharp corner where the expression inside $|\\cdot|$ is zero, namely $x=-1$.",
+  "id": "MATH-DC-1033"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiation of polynomials",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find $\\dfrac{dy}{dx}$ if $y=2x^{5}+x^{4}-3x^{3}-4x^{2}-x+1$.",
+  "options": [
+   "$10x^{4}+4x^{3}-9x^{2}-8x-1$",
+   "$-8x^{4}+4x^{3}-9x^{2}+10x-1$",
+   "$10x^{4}+4x^{3}-9x^{2}-8x-2$",
+   "$4x^{4}-9x^{3}-8x^{2}-x$"
+  ],
+  "answer": "A",
+  "solution": "Differentiate term by term with $\\dfrac{d}{dx}x^n=nx^{n-1}$: $y'=10x^{4}+4x^{3}-9x^{2}-8x-1$.",
+  "id": "MATH-DC-1034"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivatives of trigonometric functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left(\\sin\\,2x\\right)$.",
+  "options": [
+   "$4\\cos 2x$",
+   "$2\\cos 2x$",
+   "$\\cos 2x$",
+   "$-2\\cos 2x$"
+  ],
+  "answer": "B",
+  "solution": "$\\dfrac{d}{dx}\\sin\\,kx=k\\cos\\,kx$, with $k=2$.",
+  "id": "MATH-DC-1035"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Limits",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\lim_{x\\to0}\\dfrac{e^{3x}-1}{x}$.",
+  "options": [
+   "$3$",
+   "$\\dfrac{1}{3}$",
+   "$6$",
+   "$1$"
+  ],
+  "answer": "A",
+  "solution": "$\\dfrac{e^{ax}-1}{x}\\to a=3$.",
+  "id": "MATH-DC-1036"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Critical points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "How many critical points does the function $y=x^{3}+2x+4$ have?",
+  "options": [
+   "$0$",
+   "$3$",
+   "$2$",
+   "$1$"
+  ],
+  "answer": "A",
+  "solution": "Solve $y'=0$: the number of real solutions is 0.",
+  "id": "MATH-DC-1037"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiation of polynomials",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find $\\dfrac{dy}{dx}$ if $y=-4x^{5}-x^{4}+3x^{3}+6x^{2}-4x+3$.",
+  "options": [
+   "$-20x^{4}-4x^{3}+9x^{2}+12x-4$",
+   "$-4x^{4}-4x^{3}+9x^{2}+12x-20$",
+   "$-20x^{4}-4x^{3}+\\dfrac{9}{2}x^{2}+12x-4$",
+   "$-20x^{4}-4x^{3}+11x^{2}+12x-4$"
+  ],
+  "answer": "A",
+  "solution": "Differentiate term by term with $\\dfrac{d}{dx}x^n=nx^{n-1}$: $y'=-20x^{4}-4x^{3}+9x^{2}+12x-4$.",
+  "id": "MATH-DC-1038"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Among all rectangles with perimeter 48 cm, find the maximum possible area.",
+  "options": [
+   "$144$",
+   "$147$",
+   "$142$",
+   "$432$"
+  ],
+  "answer": "A",
+  "solution": "Let the sides be $x$ and $24-x$; $A=x(24-x)$ is maximum at $x=12$ (a square), giving $144$ cm$^2$.",
+  "id": "MATH-DC-1039"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Tangents and normals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the equation of the normal to $y=-4x^{2}-4$ at $x=-2$.",
+  "options": [
+   "$y=-\\dfrac{1}{16}x-\\dfrac{161}{8}$",
+   "$y=-\\dfrac{1}{16}x-\\dfrac{153}{8}$",
+   "$y=\\dfrac{1}{16}x-\\dfrac{161}{8}$",
+   "$y=-16x-\\dfrac{161}{8}$"
+  ],
+  "answer": "A",
+  "solution": "Tangent slope $=16$, so normal slope $=-\\dfrac{1}{16}$. Using the point $(-2,-20)$ gives $y=-\\dfrac{1}{16}x-\\dfrac{161}{8}$.",
+  "id": "MATH-DC-1040"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differential calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Acceleration is the",
+  "options": [
+   "ratio of displacement to time",
+   "integral of velocity",
+   "derivative of velocity with respect to time",
+   "derivative of acceleration"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is derivative of velocity with respect to time.",
+  "id": "MATH-DC-1041"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Product and quotient rules",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $y=\\dfrac{x^{2}}{x+1}$, find $\\dfrac{dy}{dx}$ at $x=3$.",
+  "options": [
+   "$\\dfrac{15}{32}$",
+   "$-\\dfrac{1}{16}$",
+   "$\\dfrac{15}{16}$",
+   "$-\\dfrac{15}{16}$"
+  ],
+  "answer": "C",
+  "solution": "Quotient rule: $y'=\\dfrac{2x(x+1)-x^{2}}{(x+1)^2}$; at $x=3$ this is $\\dfrac{15}{16}$.",
+  "id": "MATH-DC-1042"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differential calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The Mean Value Theorem guarantees a point $c$ where $f'(c)$ equals",
+  "options": [
+   "$f(b)-f(a)$",
+   "$\\dfrac{f(a)+f(b)}{2}$",
+   "$0$ always",
+   "$\\dfrac{f(b)-f(a)}{b-a}$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $\\dfrac{f(b)-f(a)}{b-a}$.",
+  "id": "MATH-DC-1043"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=-x^{2}-9$ has, at its stationary point $x=0$,",
+  "options": [
+   "neither a maximum nor a minimum",
+   "a point of inflection",
+   "a local maximum",
+   "a local minimum"
+  ],
+  "answer": "C",
+  "solution": "$f'(x)=-2x=0$ at $x=0$ and $f''(x)=-2$, which is negative, so the point is a local maximum.",
+  "id": "MATH-DC-1044"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A ball is thrown upward so that its height is $h=-5t^{2}+30t$ metres after $t$ seconds. Find the maximum height reached.",
+  "options": [
+   "$47$",
+   "$135$",
+   "$45$",
+   "$43$"
+  ],
+  "answer": "C",
+  "solution": "$h'=30-10t=0$ gives $t=3$; then $h=45$ m.",
+  "id": "MATH-DC-1045"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Tangents and normals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the equation of the normal to $y=2x^{2}+x+2$ at $x=-2$.",
+  "options": [
+   "$y=\\dfrac{1}{7}x+\\dfrac{54}{7}$",
+   "$y=-7x-6$",
+   "$y=-\\dfrac{1}{7}x+\\dfrac{58}{7}$",
+   "$y=\\dfrac{1}{7}x+\\dfrac{58}{7}$"
+  ],
+  "answer": "D",
+  "solution": "Tangent slope $=-7$, so normal slope $=\\dfrac{1}{7}$. Using the point $(-2,8)$ gives $y=\\dfrac{1}{7}x+\\dfrac{58}{7}$.",
+  "id": "MATH-DC-1046"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Critical points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "How many critical points does the function $y=6x+1$ have?",
+  "options": [
+   "$3$",
+   "$1$",
+   "$0$",
+   "$2$"
+  ],
+  "answer": "C",
+  "solution": "Solve $y'=0$: the number of real solutions is 0.",
+  "id": "MATH-DC-1047"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Increasing and decreasing functions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "For what values of $x$ is $f(x)=x^2-6x+5$ decreasing?",
+  "options": [
+   "$x<3$",
+   "$x<-3$",
+   "$x<6$",
+   "$x>6$"
+  ],
+  "answer": "A",
+  "solution": "$f'(x)=2x-6$, which is negative when $x<3$.",
+  "id": "MATH-DC-1048"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Chain rule",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left[(4x+3)^{3}\\right]$.",
+  "options": [
+   "$12(4x+3)^{3}$",
+   "$4(4x+3)^{2}$",
+   "$12(4x+3)^{2}$",
+   "$-12(4x+3)^{2}$"
+  ],
+  "answer": "C",
+  "solution": "Chain rule: $n(4x+3)^{n-1}\\cdot(4)'=12(4x+3)^{2}$.",
+  "id": "MATH-DC-1049"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Product and quotient rules",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $y=x^{2}(x+2)$, find $\\dfrac{dy}{dx}$ at $x=1$.",
+  "options": [
+   "$14$",
+   "$6$",
+   "$7$",
+   "$10$"
+  ],
+  "answer": "C",
+  "solution": "Product rule: $y'=2x(x+2)+x^{2}$; at $x=1$ this is $7$.",
+  "id": "MATH-DC-1050"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiability",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "At which point is $f(x)=|x+5|$ not differentiable?",
+  "options": [
+   "$x=-3$",
+   "$x=-5$",
+   "$x=-6$",
+   "$x=0$"
+  ],
+  "answer": "B",
+  "solution": "The graph of an absolute-value function has a sharp corner where the expression inside $|\\cdot|$ is zero, namely $x=-5$.",
+  "id": "MATH-DC-1051"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=-3x^{2}-24x-53$ has, at its stationary point $x=-4$,",
+  "options": [
+   "a local maximum",
+   "a point of inflection",
+   "a local minimum",
+   "neither a maximum nor a minimum"
+  ],
+  "answer": "A",
+  "solution": "$f'(x)=-6x-24=0$ at $x=-4$ and $f''(x)=-6$, which is negative, so the point is a local maximum.",
+  "id": "MATH-DC-1052"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Increasing and decreasing functions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "For what values of $x$ is $f(x)=x^2-2x+5$ decreasing?",
+  "options": [
+   "$x<1$",
+   "$x<2$",
+   "$x>1$",
+   "$x>2$"
+  ],
+  "answer": "A",
+  "solution": "$f'(x)=2x-2$, which is negative when $x<1$.",
+  "id": "MATH-DC-1053"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differential calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $f'(a)=0$ and $f''(a)>0$, then $f$ has at $x=a$",
+  "options": [
+   "a point of inflection necessarily",
+   "no extremum",
+   "a local minimum",
+   "a local maximum"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is a local minimum.",
+  "id": "MATH-DC-1054"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Limits",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\lim_{x\\to0}\\dfrac{\\sin 7x}{7x}\\cdot\\dfrac{7x}{3x}$.",
+  "options": [
+   "$-\\dfrac{7}{3}$",
+   "$\\dfrac{3}{7}$",
+   "$\\dfrac{7}{3}$",
+   "$-\\dfrac{2}{3}$"
+  ],
+  "answer": "C",
+  "solution": "$\\dfrac{\\sin ax}{ax}\\to1$, leaving $\\dfrac{7}{3}=\\dfrac{7}{3}$.",
+  "id": "MATH-DC-1055"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differential calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A function that is differentiable at a point must be",
+  "options": [
+   "zero at that point",
+   "increasing at that point",
+   "linear near that point",
+   "continuous at that point"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is continuous at that point.",
+  "id": "MATH-DC-1056"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Limits",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\lim_{x\\to5}\\dfrac{x^2-25}{x-5}$.",
+  "options": [
+   "$10$",
+   "$8$",
+   "$25$",
+   "$13$"
+  ],
+  "answer": "A",
+  "solution": "Factor: $\\dfrac{(x-5)(x+5)}{x-5}=x+5\\to10$.",
+  "id": "MATH-DC-1057"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Tangents and normals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the slope of the tangent to $y=-4x^{2}-4x+2$ at $x=3$.",
+  "options": [
+   "$-28$",
+   "$-56$",
+   "$-31$",
+   "$-84$"
+  ],
+  "answer": "A",
+  "solution": "Slope $=y'(3)=-28$.",
+  "id": "MATH-DC-1058"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiation formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$\\dfrac{d}{dx}(x^n)$ equals",
+  "options": [
+   "$nx^{n-1}$",
+   "$x^{n-1}$",
+   "$(n-1)x^n$",
+   "$\\dfrac{x^{n+1}}{n+1}$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $nx^{n-1}$.",
+  "id": "MATH-DC-1059"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiation formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$\\dfrac{d}{dx}\\left(\\sqrt{x}\\right)$ equals",
+  "options": [
+   "$2\\sqrt x$",
+   "$\\dfrac{\\sqrt x}{2}$",
+   "$\\dfrac{1}{2\\sqrt x}$",
+   "$\\dfrac{1}{\\sqrt x}$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $\\dfrac{1}{2\\sqrt x}$.",
+  "id": "MATH-DC-1060"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiability",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "At which point is $f(x)=|x+5|+3$ not differentiable?",
+  "options": [
+   "$x=-6$",
+   "$x=0$",
+   "$x=-5$",
+   "$x=-4$"
+  ],
+  "answer": "C",
+  "solution": "The graph of an absolute-value function has a sharp corner where the expression inside $|\\cdot|$ is zero, namely $x=-5$.",
+  "id": "MATH-DC-1061"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivatives of trigonometric functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left(\\cos\\,4x\\right)$.",
+  "options": [
+   "$16\\sin 4x$",
+   "$\\sin 4x$",
+   "$-4\\sin 4x$",
+   "$4\\sin 4x$"
+  ],
+  "answer": "C",
+  "solution": "$\\dfrac{d}{dx}\\cos\\,kx=-k\\sin\\,kx$, with $k=4$.",
+  "id": "MATH-DC-1062"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiation formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The chain rule states that $\\dfrac{d}{dx}f(g(x))$ equals",
+  "options": [
+   "$f'(g(x))+g'(x)$",
+   "$f(g'(x))$",
+   "$f'(g(x))\\cdot g'(x)$",
+   "$f'(x)g'(x)$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $f'(g(x))\\cdot g'(x)$.",
+  "id": "MATH-DC-1063"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A particle moves along a line with displacement $s=t^{3}+2t^{2}+6t$ metres. Find its acceleration at $t=4$ s.",
+  "options": [
+   "$84$",
+   "$28$",
+   "$14$",
+   "$31$"
+  ],
+  "answer": "B",
+  "solution": "$a=\\dfrac{d^2s}{dt^2}=6t+4$; at $t=4$, $a=28$ m/s$^2$.",
+  "id": "MATH-DC-1064"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Critical points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "How many critical points does the function $y=4x+4$ have?",
+  "options": [
+   "$0$",
+   "$2$",
+   "$1$",
+   "$3$"
+  ],
+  "answer": "A",
+  "solution": "Solve $y'=0$: the number of real solutions is 0.",
+  "id": "MATH-DC-1065"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A particle moves along a line with displacement $s=3t^{3}-t^{2}+t$ metres. Find its acceleration at $t=3$ s.",
+  "options": [
+   "$55$",
+   "$52$",
+   "$26$",
+   "$-52$"
+  ],
+  "answer": "B",
+  "solution": "$a=\\dfrac{d^2s}{dt^2}=18t-2$; at $t=3$, $a=52$ m/s$^2$.",
+  "id": "MATH-DC-1066"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Maxima and minima",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the minimum value of $y=3x^{2}-18x+4$.",
+  "options": [
+   "$-23$",
+   "$-20$",
+   "$-46$",
+   "$-21$"
+  ],
+  "answer": "A",
+  "solution": "$y'=6x-18=0$ gives $x=3$; the value there is $-23$.",
+  "id": "MATH-DC-1067"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiability",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "At which point is $f(x)=2|x-3|$ not differentiable?",
+  "options": [
+   "$x=2$",
+   "$x=5$",
+   "$x=3$",
+   "$x=0$"
+  ],
+  "answer": "C",
+  "solution": "The graph of an absolute-value function has a sharp corner where the expression inside $|\\cdot|$ is zero, namely $x=3$.",
+  "id": "MATH-DC-1068"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Maxima and minima",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the local maximum value of $f(x)=x^{3}-3x^{2}-9x$.",
+  "options": [
+   "$10$",
+   "$2$",
+   "$5$",
+   "$\\dfrac{1}{5}$"
+  ],
+  "answer": "C",
+  "solution": "$f''(x)=6x-6$; $f''(-1)<0$, so the maximum is at $x=-1$: $f(-1)=5$.",
+  "id": "MATH-DC-1069"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Increasing and decreasing functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=e^{x}$ is",
+  "options": [
+   "increasing only for $x>0$",
+   "constant",
+   "decreasing on all of $\\mathbb{R}$",
+   "increasing on all of $\\mathbb{R}$"
+  ],
+  "answer": "D",
+  "solution": "Check the sign of $f'(x)$.",
+  "id": "MATH-DC-1070"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Maxima and minima",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the difference between the local maximum and local minimum values of $f(x)=x^{3}-3x$.",
+  "options": [
+   "$2$",
+   "$12$",
+   "$6$",
+   "$4$"
+  ],
+  "answer": "D",
+  "solution": "Local max $=f(-1)=2$, local min $=f(1)=-2$; difference $=4$.",
+  "id": "MATH-DC-1071"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Limits",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\lim_{x\\to0}\\dfrac{\\tan 5x}{x}$.",
+  "options": [
+   "$7$",
+   "$\\dfrac{5}{2}$",
+   "$5$",
+   "$2$"
+  ],
+  "answer": "C",
+  "solution": "$\\dfrac{\\tan ax}{x}\\to a=5$.",
+  "id": "MATH-DC-1072"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Second derivative",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find $\\dfrac{d^2y}{dx^2}$ if $y=-6x^{5}+3x^{4}-6x^{3}+6x^{2}-x-1$.",
+  "options": [
+   "$-120x^{3}+36x^{2}-18x+12$",
+   "$-120x^{3}+36x^{2}+12$",
+   "$-120x^{3}+36x^{2}-36x+12$",
+   "$-120x^{3}+36x^{2}+36x+12$"
+  ],
+  "answer": "C",
+  "solution": "Differentiate twice: $y'=-30x^{4}+12x^{3}-18x^{2}+12x-1$, $y''=-120x^{3}+36x^{2}-36x+12$.",
+  "id": "MATH-DC-1073"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivatives of exponential and logarithmic functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left(\\ln(3x+2)\\right)$.",
+  "options": [
+   "$\\dfrac{1}{3x+2}$",
+   "$\\dfrac{3x}{3x+2}$",
+   "$3(3x+2)$",
+   "$\\dfrac{3}{3x+2}$"
+  ],
+  "answer": "D",
+  "solution": "Apply the standard derivative (with chain rule where needed): $\\dfrac{3}{3x+2}$.",
+  "id": "MATH-DC-1074"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Maxima and minima",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the critical points of $f(x)=x^{3}+3x^{2}-9x$.",
+  "options": [
+   "$x=-3,\\ x=1$",
+   "$x=-3,\\ x=-1$",
+   "$x=-2,\\ x=1$",
+   "$x=-3,\\ x=-2$"
+  ],
+  "answer": "A",
+  "solution": "$f'(x)=3(x--3)(x-1)=0$ gives $x=-3,1$.",
+  "id": "MATH-DC-1075"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=-x^{2}+8x-22$ has, at its stationary point $x=4$,",
+  "options": [
+   "a local maximum",
+   "neither a maximum nor a minimum",
+   "a point of inflection",
+   "a local minimum"
+  ],
+  "answer": "A",
+  "solution": "$f'(x)=-2x+8=0$ at $x=4$ and $f''(x)=-2$, which is negative, so the point is a local maximum.",
+  "id": "MATH-DC-1076"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Tangents and normals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the equation of the normal to $y=2x^{2}+3x-3$ at $x=0$.",
+  "options": [
+   "$y=3x-3$",
+   "$y=-\\dfrac{1}{3}x-3$",
+   "$y=\\dfrac{1}{3}x-3$",
+   "$y=-3x-3$"
+  ],
+  "answer": "B",
+  "solution": "Tangent slope $=3$, so normal slope $=-\\dfrac{1}{3}$. Using the point $(0,-3)$ gives $y=-\\dfrac{1}{3}x-3$.",
+  "id": "MATH-DC-1077"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Maxima and minima",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the critical points of $f(x)=x^{3}+3x^{2}$.",
+  "options": [
+   "$x=2,\\ x=0$",
+   "$x=-2,\\ x=0$",
+   "$x=0,\\ x=-2$",
+   "$x=-1,\\ x=0$"
+  ],
+  "answer": "B",
+  "solution": "$f'(x)=3(x--2)(x-0)=0$ gives $x=-2,0$.",
+  "id": "MATH-DC-1078"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Limits",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\lim_{x\\to\\infty}\\dfrac{x^{2}+5x+5}{8x^{2}+5x+5}$.",
+  "options": [
+   "$\\infty$",
+   "$\\dfrac{1}{8}$",
+   "$-\\dfrac{1}{8}$",
+   "$\\dfrac{17}{8}$"
+  ],
+  "answer": "B",
+  "solution": "Divide by $x^2$: the limit is the ratio of leading coefficients $\\dfrac{1}{8}=\\dfrac{1}{8}$.",
+  "id": "MATH-DC-1079"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Maxima and minima",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the minimum value of $y=2x^{2}+8x+6$.",
+  "options": [
+   "$-6$",
+   "$-5$",
+   "$-\\dfrac{1}{2}$",
+   "$-2$"
+  ],
+  "answer": "D",
+  "solution": "$y'=4x+8=0$ gives $x=-2$; the value there is $-2$.",
+  "id": "MATH-DC-1080"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Critical points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "How many critical points does the function $y=x^{3}-6x$ have?",
+  "options": [
+   "$3$",
+   "$2$",
+   "$1$",
+   "$0$"
+  ],
+  "answer": "B",
+  "solution": "Solve $y'=0$: the number of real solutions is 2.",
+  "id": "MATH-DC-1081"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiation of polynomials",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find $\\dfrac{dy}{dx}$ if $y=-2x^{5}+4x^{4}+3x^{3}-5x^{2}+3x-1$.",
+  "options": [
+   "$9x^{4}+16x^{3}-10x^{2}-10x+3$",
+   "$-11x^{4}+16x^{3}+9x^{2}-10x+3$",
+   "$-10x^{4}+16x^{3}+9x^{2}-10x+3$",
+   "$-10x^{4}+16x^{3}+9x^{2}-10x+\\dfrac{3}{2}$"
+  ],
+  "answer": "C",
+  "solution": "Differentiate term by term with $\\dfrac{d}{dx}x^n=nx^{n-1}$: $y'=-10x^{4}+16x^{3}+9x^{2}-10x+3$.",
+  "id": "MATH-DC-1082"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Product and quotient rules",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $y=x^{2}(x+5)$, find $\\dfrac{dy}{dx}$ at $x=3$.",
+  "options": [
+   "$-57$",
+   "$\\dfrac{57}{2}$",
+   "$57$",
+   "$114$"
+  ],
+  "answer": "C",
+  "solution": "Product rule: $y'=2x(x+5)+x^{2}$; at $x=3$ this is $57$.",
+  "id": "MATH-DC-1083"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivatives of trigonometric functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left(\\cos\\,2x\\right)$.",
+  "options": [
+   "$-2\\sin 2x$",
+   "$2\\sin 2x$",
+   "$4\\sin 2x$",
+   "$\\sin 2x$"
+  ],
+  "answer": "A",
+  "solution": "$\\dfrac{d}{dx}\\cos\\,kx=-k\\sin\\,kx$, with $k=2$.",
+  "id": "MATH-DC-1084"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiability",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "At which point is $f(x)=2|x-5|$ not differentiable?",
+  "options": [
+   "$x=4$",
+   "$x=7$",
+   "$x=5$",
+   "$x=6$"
+  ],
+  "answer": "C",
+  "solution": "The graph of an absolute-value function has a sharp corner where the expression inside $|\\cdot|$ is zero, namely $x=5$.",
+  "id": "MATH-DC-1085"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The radius of a circle increases. Find the rate of change of its area $A$ with respect to the radius when $r=6$ cm (in terms of $\\pi$).",
+  "options": [
+   "$36\\pi$",
+   "$24\\pi$",
+   "$6\\pi$",
+   "$12\\pi$"
+  ],
+  "answer": "D",
+  "solution": "$A=\\pi r^2$, so $\\dfrac{dA}{dr}=2\\pi r=12\\pi$.",
+  "id": "MATH-DC-1086"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiability",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "At which point is $f(x)=|x+3|$ not differentiable?",
+  "options": [
+   "$x=-3$",
+   "$x=-2$",
+   "$x=-1$",
+   "$x=0$"
+  ],
+  "answer": "A",
+  "solution": "The graph of an absolute-value function has a sharp corner where the expression inside $|\\cdot|$ is zero, namely $x=-3$.",
+  "id": "MATH-DC-1087"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Second derivative",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find $\\dfrac{d^2y}{dx^2}$ if $y=2x^{5}-2x^{4}-6x^{3}-2x^{2}-3x-1$.",
+  "options": [
+   "$40x^{3}-48x^{2}-36x-4$",
+   "$-24x^{3}+40x^{2}-36x-4$",
+   "$40x^{3}-24x^{2}-36x-4$",
+   "$-24x^{3}-36x^{2}-4x$"
+  ],
+  "answer": "C",
+  "solution": "Differentiate twice: $y'=10x^{4}-8x^{3}-18x^{2}-4x-3$, $y''=40x^{3}-24x^{2}-36x-4$.",
+  "id": "MATH-DC-1088"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=3x^{2}-6x+3$ has, at its stationary point $x=1$,",
+  "options": [
+   "neither a maximum nor a minimum",
+   "a local minimum",
+   "a local maximum",
+   "a point of inflection"
+  ],
+  "answer": "B",
+  "solution": "$f'(x)=6x-6=0$ at $x=1$ and $f''(x)=6$, which is positive, so the point is a local minimum.",
+  "id": "MATH-DC-1089"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivative at a point",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $f(x)=-3x^{3}+5x^{2}+x+6$, find $f'(3)$.",
+  "options": [
+   "$-49$",
+   "$-25$",
+   "$-53$",
+   "$-50$"
+  ],
+  "answer": "D",
+  "solution": "$f'(x)=-9x^{2}+10x+1$, so $f'(3)=-50$.",
+  "id": "MATH-DC-1090"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Limits",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\lim_{x\\to2}\\dfrac{x^3-8}{x-2}$.",
+  "options": [
+   "$14$",
+   "$6$",
+   "$15$",
+   "$12$"
+  ],
+  "answer": "D",
+  "solution": "$\\dfrac{x^3-a^3}{x-a}\\to3a^2=12$.",
+  "id": "MATH-DC-1091"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The radius of a circle increases. Find the rate of change of its area $A$ with respect to the radius when $r=4$ cm (in terms of $\\pi$).",
+  "options": [
+   "$8\\pi$",
+   "$4\\pi$",
+   "$9\\pi$",
+   "$16\\pi$"
+  ],
+  "answer": "A",
+  "solution": "$A=\\pi r^2$, so $\\dfrac{dA}{dr}=2\\pi r=8\\pi$.",
+  "id": "MATH-DC-1092"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Critical points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "How many critical points does the function $y=x^{3}-24x-4$ have?",
+  "options": [
+   "$2$",
+   "$0$",
+   "$3$",
+   "$1$"
+  ],
+  "answer": "A",
+  "solution": "Solve $y'=0$: the number of real solutions is 2.",
+  "id": "MATH-DC-1093"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A particle moves along a line with displacement $s=2t^{3}-t^{2}+5t$ metres. Find its acceleration at $t=3$ s.",
+  "options": [
+   "$32$",
+   "$34$",
+   "$-34$",
+   "$36$"
+  ],
+  "answer": "B",
+  "solution": "$a=\\dfrac{d^2s}{dt^2}=12t-2$; at $t=3$, $a=34$ m/s$^2$.",
+  "id": "MATH-DC-1094"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Maxima and minima",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the difference between the local maximum and local minimum values of $f(x)=x^{3}-27x$.",
+  "options": [
+   "$108$",
+   "$109$",
+   "$54$",
+   "$111$"
+  ],
+  "answer": "A",
+  "solution": "Local max $=f(-3)=54$, local min $=f(3)=-54$; difference $=108$.",
+  "id": "MATH-DC-1095"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiability",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "At which point is $f(x)=2|x+2|$ not differentiable?",
+  "options": [
+   "$x=-2$",
+   "$x=-1$",
+   "$x=0$",
+   "$x=-3$"
+  ],
+  "answer": "A",
+  "solution": "The graph of an absolute-value function has a sharp corner where the expression inside $|\\cdot|$ is zero, namely $x=-2$.",
+  "id": "MATH-DC-1096"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivatives of exponential and logarithmic functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left(e^{-2x}\\right)$.",
+  "options": [
+   "$-2xe^{-3x}$",
+   "$-2e^{-2x}$",
+   "$--2e^{-2x}$",
+   "$-1e^{-2x}$"
+  ],
+  "answer": "B",
+  "solution": "Apply the standard derivative (with chain rule where needed): $-2e^{-2x}$.",
+  "id": "MATH-DC-1097"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivative at a point",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $f(x)=x^{2}+5x-3$, find $f'(-1)$.",
+  "options": [
+   "$\\dfrac{3}{2}$",
+   "$-7$",
+   "$3$",
+   "$9$"
+  ],
+  "answer": "C",
+  "solution": "$f'(x)=2x+5$, so $f'(-1)=3$.",
+  "id": "MATH-DC-1098"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Critical points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "How many critical points does the function $y=x^{3}+2x-5$ have?",
+  "options": [
+   "$2$",
+   "$0$",
+   "$1$",
+   "$3$"
+  ],
+  "answer": "B",
+  "solution": "Solve $y'=0$: the number of real solutions is 0.",
+  "id": "MATH-DC-1099"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiability",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "At which point is $f(x)=2|x+3|$ not differentiable?",
+  "options": [
+   "$x=-4$",
+   "$x=-2$",
+   "$x=-1$",
+   "$x=-3$"
+  ],
+  "answer": "D",
+  "solution": "The graph of an absolute-value function has a sharp corner where the expression inside $|\\cdot|$ is zero, namely $x=-3$.",
+  "id": "MATH-DC-1100"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=x^{2}-5$ has, at its stationary point $x=0$,",
+  "options": [
+   "a local maximum",
+   "neither a maximum nor a minimum",
+   "a local minimum",
+   "a point of inflection"
+  ],
+  "answer": "C",
+  "solution": "$f'(x)=2x=0$ at $x=0$ and $f''(x)=2$, which is positive, so the point is a local minimum.",
+  "id": "MATH-DC-1101"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Maxima and minima",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the difference between the local maximum and local minimum values of $f(x)=x^{3}+6x^{2}$.",
+  "options": [
+   "$\\dfrac{1}{32}$",
+   "$32$",
+   "$29$",
+   "$-32$"
+  ],
+  "answer": "B",
+  "solution": "Local max $=f(-4)=32$, local min $=f(0)=0$; difference $=32$.",
+  "id": "MATH-DC-1102"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=-2x^{2}+8x+1$ has, at its stationary point $x=2$,",
+  "options": [
+   "a local maximum",
+   "a local minimum",
+   "neither a maximum nor a minimum",
+   "a point of inflection"
+  ],
+  "answer": "A",
+  "solution": "$f'(x)=-4x+8=0$ at $x=2$ and $f''(x)=-4$, which is negative, so the point is a local maximum.",
+  "id": "MATH-DC-1103"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Maxima and minima",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the local minimum value of $f(x)=x^{3}-12x$.",
+  "options": [
+   "$-18$",
+   "$-13$",
+   "$-32$",
+   "$-16$"
+  ],
+  "answer": "D",
+  "solution": "$f''(2)>0$, so the minimum is at $x=2$: $f(2)=-16$.",
+  "id": "MATH-DC-1104"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differential calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The derivative $f'(a)$ geometrically represents",
+  "options": [
+   "the slope of the tangent to the curve at $x=a$",
+   "the length of the curve at $x=a$",
+   "the area under the curve at $x=a$",
+   "the value of the function at $x=a$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is the slope of the tangent to the curve at $x=a$.",
+  "id": "MATH-DC-1105"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Critical points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "How many critical points does the function $y=x^{3}+3x-4$ have?",
+  "options": [
+   "$1$",
+   "$0$",
+   "$2$",
+   "$3$"
+  ],
+  "answer": "B",
+  "solution": "Solve $y'=0$: the number of real solutions is 0.",
+  "id": "MATH-DC-1106"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Critical points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "How many critical points does the function $y=x^{3}+9x-3$ have?",
+  "options": [
+   "$1$",
+   "$0$",
+   "$3$",
+   "$2$"
+  ],
+  "answer": "B",
+  "solution": "Solve $y'=0$: the number of real solutions is 0.",
+  "id": "MATH-DC-1107"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=3x^{2}+12x+3$ has, at its stationary point $x=-2$,",
+  "options": [
+   "a point of inflection",
+   "a local maximum",
+   "a local minimum",
+   "neither a maximum nor a minimum"
+  ],
+  "answer": "C",
+  "solution": "$f'(x)=6x+12=0$ at $x=-2$ and $f''(x)=6$, which is positive, so the point is a local minimum.",
+  "id": "MATH-DC-1108"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivatives of trigonometric functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left(\\sin\\,4x\\right)$.",
+  "options": [
+   "$4\\cos 4x$",
+   "$\\cos 4x$",
+   "$4\\sin 4x$",
+   "$-4\\sin 4x$"
+  ],
+  "answer": "A",
+  "solution": "$\\dfrac{d}{dx}\\sin\\,kx=k\\cos\\,kx$, with $k=4$.",
+  "id": "MATH-DC-1109"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiation formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$\\dfrac{d}{dx}(\\sec x)$ equals",
+  "options": [
+   "$-\\sec x\\tan x$",
+   "$\\csc x\\cot x$",
+   "$\\sec x\\tan x$",
+   "$\\sec^2x$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $\\sec x\\tan x$.",
+  "id": "MATH-DC-1110"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Maxima and minima",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the minimum value of $y=x^{2}-6x$.",
+  "options": [
+   "$9$",
+   "$-9$",
+   "$-12$",
+   "$-6$"
+  ],
+  "answer": "B",
+  "solution": "$y'=2x-6=0$ gives $x=3$; the value there is $-9$.",
+  "id": "MATH-DC-1111"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiability",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "At which point is $f(x)=|x+4|+3$ not differentiable?",
+  "options": [
+   "$x=-5$",
+   "$x=-2$",
+   "$x=-3$",
+   "$x=-4$"
+  ],
+  "answer": "D",
+  "solution": "The graph of an absolute-value function has a sharp corner where the expression inside $|\\cdot|$ is zero, namely $x=-4$.",
+  "id": "MATH-DC-1112"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Tangents and normals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the equation of the tangent to $y=-4x^{2}+2$ at $x=2$.",
+  "options": [
+   "$y=-16x+18$",
+   "$y=-16x-14$",
+   "$y=16x+18$",
+   "$y=-16x-46$"
+  ],
+  "answer": "A",
+  "solution": "$y'(2)=-16$, $y(2)=-14$; line: $y--14=-16(x-2)$ gives $y=-16x+18$.",
+  "id": "MATH-DC-1113"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Find the rate of change of the volume of a sphere with respect to its radius when $r=3$ cm (in terms of $\\pi$).",
+  "options": [
+   "$72\\pi$",
+   "$9\\pi$",
+   "$40\\pi$",
+   "$36\\pi$"
+  ],
+  "answer": "D",
+  "solution": "$V=\\dfrac43\\pi r^3$, so $\\dfrac{dV}{dr}=4\\pi r^2=36\\pi$.",
+  "id": "MATH-DC-1114"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A particle moves along a line with displacement $s=3t^{3}+7t^{2}+5t$ metres. Find its acceleration at $t=3$ s.",
+  "options": [
+   "$65$",
+   "$-68$",
+   "$68$",
+   "$67$"
+  ],
+  "answer": "C",
+  "solution": "$a=\\dfrac{d^2s}{dt^2}=18t+14$; at $t=3$, $a=68$ m/s$^2$.",
+  "id": "MATH-DC-1115"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=x^{2}-4x+13$ has, at its stationary point $x=2$,",
+  "options": [
+   "a local minimum",
+   "a point of inflection",
+   "neither a maximum nor a minimum",
+   "a local maximum"
+  ],
+  "answer": "A",
+  "solution": "$f'(x)=2x-4=0$ at $x=2$ and $f''(x)=2$, which is positive, so the point is a local minimum.",
+  "id": "MATH-DC-1116"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differential calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "$\\displaystyle\\lim_{x\\to\\infty}\\dfrac1x$ equals",
+  "options": [
+   "does not exist",
+   "$0$",
+   "$1$",
+   "$\\infty$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $0$.",
+  "id": "MATH-DC-1117"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiability",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "At which point is $f(x)=2|x-1|$ not differentiable?",
+  "options": [
+   "$x=3$",
+   "$x=2$",
+   "$x=1$",
+   "$x=0$"
+  ],
+  "answer": "C",
+  "solution": "The graph of an absolute-value function has a sharp corner where the expression inside $|\\cdot|$ is zero, namely $x=1$.",
+  "id": "MATH-DC-1118"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiability",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "At which point is $f(x)=|x-1|$ not differentiable?",
+  "options": [
+   "$x=1$",
+   "$x=3$",
+   "$x=0$",
+   "$x=2$"
+  ],
+  "answer": "A",
+  "solution": "The graph of an absolute-value function has a sharp corner where the expression inside $|\\cdot|$ is zero, namely $x=1$.",
+  "id": "MATH-DC-1119"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Critical points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "How many critical points does the function $y=x^{3}-24x+2$ have?",
+  "options": [
+   "$0$",
+   "$1$",
+   "$3$",
+   "$2$"
+  ],
+  "answer": "D",
+  "solution": "Solve $y'=0$: the number of real solutions is 2.",
+  "id": "MATH-DC-1120"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Critical points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "How many critical points does the function $y=x^{2}-5x-4$ have?",
+  "options": [
+   "$0$",
+   "$3$",
+   "$1$",
+   "$2$"
+  ],
+  "answer": "C",
+  "solution": "Solve $y'=0$: the number of real solutions is 1.",
+  "id": "MATH-DC-1121"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Critical points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "How many critical points does the function $y=x^{2}-x+2$ have?",
+  "options": [
+   "$2$",
+   "$3$",
+   "$1$",
+   "$0$"
+  ],
+  "answer": "C",
+  "solution": "Solve $y'=0$: the number of real solutions is 1.",
+  "id": "MATH-DC-1122"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivative at a point",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $f(x)=-4x^{2}+5x+3$, find $f'(-3)$.",
+  "options": [
+   "$\\dfrac{1}{29}$",
+   "$32$",
+   "$29$",
+   "$\\dfrac{29}{2}$"
+  ],
+  "answer": "C",
+  "solution": "$f'(x)=-8x+5$, so $f'(-3)=29$.",
+  "id": "MATH-DC-1123"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Critical points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "How many critical points does the function $y=2x^{2}+5x-1$ have?",
+  "options": [
+   "$3$",
+   "$0$",
+   "$1$",
+   "$2$"
+  ],
+  "answer": "C",
+  "solution": "Solve $y'=0$: the number of real solutions is 1.",
+  "id": "MATH-DC-1124"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=-2x^{2}-16x-41$ has, at its stationary point $x=-4$,",
+  "options": [
+   "a local minimum",
+   "a point of inflection",
+   "neither a maximum nor a minimum",
+   "a local maximum"
+  ],
+  "answer": "D",
+  "solution": "$f'(x)=-4x-16=0$ at $x=-4$ and $f''(x)=-4$, which is negative, so the point is a local maximum.",
+  "id": "MATH-DC-1125"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=-x^{2}-4x-1$ has, at its stationary point $x=-2$,",
+  "options": [
+   "a local minimum",
+   "neither a maximum nor a minimum",
+   "a point of inflection",
+   "a local maximum"
+  ],
+  "answer": "D",
+  "solution": "$f'(x)=-2x-4=0$ at $x=-2$ and $f''(x)=-2$, which is negative, so the point is a local maximum.",
+  "id": "MATH-DC-1126"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiability",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "At which point is $f(x)=|x-4|$ not differentiable?",
+  "options": [
+   "$x=6$",
+   "$x=4$",
+   "$x=0$",
+   "$x=3$"
+  ],
+  "answer": "B",
+  "solution": "The graph of an absolute-value function has a sharp corner where the expression inside $|\\cdot|$ is zero, namely $x=4$.",
+  "id": "MATH-DC-1127"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differential calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Rolle's theorem requires that $f(a)$ equals",
+  "options": [
+   "$a$",
+   "$0$",
+   "$f'(a)$",
+   "$f(b)$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $f(b)$.",
+  "id": "MATH-DC-1128"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A particle moves along a line with displacement $s=2t^{3}-3t^{2}$ metres. Find its acceleration at $t=2$ s.",
+  "options": [
+   "$12$",
+   "$20$",
+   "$18$",
+   "$16$"
+  ],
+  "answer": "C",
+  "solution": "$a=\\dfrac{d^2s}{dt^2}=12t-6$; at $t=2$, $a=18$ m/s$^2$.",
+  "id": "MATH-DC-1129"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Limits",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\lim_{x\\to\\infty}\\dfrac{6x^{2}+x-1}{9x^{2}-x+1}$.",
+  "options": [
+   "$-\\dfrac{7}{3}$",
+   "$2$",
+   "$\\dfrac{2}{3}$",
+   "$\\dfrac{11}{3}$"
+  ],
+  "answer": "C",
+  "solution": "Divide by $x^2$: the limit is the ratio of leading coefficients $\\dfrac{6}{9}=\\dfrac{2}{3}$.",
+  "id": "MATH-DC-1130"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Chain rule",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left[(5x+2)^{3}\\right]$.",
+  "options": [
+   "$3(5x+2)^{2}$",
+   "$16(5x+2)^{2}$",
+   "$-15(5x+2)^{2}$",
+   "$15(5x+2)^{2}$"
+  ],
+  "answer": "D",
+  "solution": "Chain rule: $n(5x+2)^{n-1}\\cdot(5)'=15(5x+2)^{2}$.",
+  "id": "MATH-DC-1131"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiability",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "At which point is $f(x)=2|x-2|$ not differentiable?",
+  "options": [
+   "$x=1$",
+   "$x=3$",
+   "$x=2$",
+   "$x=0$"
+  ],
+  "answer": "C",
+  "solution": "The graph of an absolute-value function has a sharp corner where the expression inside $|\\cdot|$ is zero, namely $x=2$.",
+  "id": "MATH-DC-1132"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Tangents and normals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the slope of the tangent to $y=-3x^{2}-4x+4$ at $x=2$.",
+  "options": [
+   "$-18$",
+   "$-16$",
+   "$-48$",
+   "$-19$"
+  ],
+  "answer": "B",
+  "solution": "Slope $=y'(2)=-16$.",
+  "id": "MATH-DC-1133"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivatives of exponential and logarithmic functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left(3^{x}\\right)$.",
+  "options": [
+   "$3^{x}\\ln 3$",
+   "$x3^{x-1}$",
+   "$3^{x}\\ln x$",
+   "$\\dfrac{3^{x}}{\\ln 3}$"
+  ],
+  "answer": "A",
+  "solution": "Apply the standard derivative (with chain rule where needed): $3^{x}\\ln 3$.",
+  "id": "MATH-DC-1134"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differential calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=|x|$ is not differentiable at",
+  "options": [
+   "$x=0$",
+   "$x=-1$",
+   "every point",
+   "$x=1$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $x=0$.",
+  "id": "MATH-DC-1135"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Chain rule",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left[(3x+1)^{5}\\right]$.",
+  "options": [
+   "$3(3x+1)^{4}$",
+   "$15(3x+1)^{3}$",
+   "$16(3x+1)^{4}$",
+   "$15(3x+1)^{4}$"
+  ],
+  "answer": "D",
+  "solution": "Chain rule: $n(3x+1)^{n-1}\\cdot(3)'=15(3x+1)^{4}$.",
+  "id": "MATH-DC-1136"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=2x^{2}-3$ has, at its stationary point $x=0$,",
+  "options": [
+   "neither a maximum nor a minimum",
+   "a point of inflection",
+   "a local minimum",
+   "a local maximum"
+  ],
+  "answer": "C",
+  "solution": "$f'(x)=4x=0$ at $x=0$ and $f''(x)=4$, which is positive, so the point is a local minimum.",
+  "id": "MATH-DC-1137"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Limits",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\lim_{x\\to0}\\dfrac{e^{2x}-1}{x}$.",
+  "options": [
+   "$6$",
+   "$4$",
+   "$0$",
+   "$2$"
+  ],
+  "answer": "D",
+  "solution": "$\\dfrac{e^{ax}-1}{x}\\to a=2$.",
+  "id": "MATH-DC-1138"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differential calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The derivative of $f(x)$ from first principles is defined as",
+  "options": [
+   "$\\displaystyle\\lim_{h\\to0}\\dfrac{f(x+h)-f(x)}{h}$",
+   "$\\displaystyle\\lim_{h\\to0}\\dfrac{f(x+h)+f(x)}{h}$",
+   "$\\displaystyle\\lim_{h\\to0}\\dfrac{f(x)-f(x-h)}{x}$",
+   "$\\displaystyle\\lim_{h\\to\\infty}\\dfrac{f(x+h)-f(x)}{h}$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $\\displaystyle\\lim_{h\\to0}\\dfrac{f(x+h)-f(x)}{h}$.",
+  "id": "MATH-DC-1139"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Product and quotient rules",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $y=x^{2}(x+5)$, find $\\dfrac{dy}{dx}$ at $x=2$.",
+  "options": [
+   "$32$",
+   "$31$",
+   "$96$",
+   "$30$"
+  ],
+  "answer": "A",
+  "solution": "Product rule: $y'=2x(x+5)+x^{2}$; at $x=2$ this is $32$.",
+  "id": "MATH-DC-1140"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A particle moves along a line with displacement $s=t^{3}-4t^{2}+4t$ metres. Find its velocity at $t=2$ s.",
+  "options": [
+   "$2$",
+   "$-1$",
+   "$0$",
+   "$1$"
+  ],
+  "answer": "C",
+  "solution": "$v=\\dfrac{ds}{dt}=3t^{2}-8t+4$; at $t=2$, $v=0$ m/s.",
+  "id": "MATH-DC-1141"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differential calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A stationary (critical) point satisfies",
+  "options": [
+   "$f'(x)=0$",
+   "$f''(x)=0$ only",
+   "$f(x)=0$",
+   "$f'(x)=1$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $f'(x)=0$.",
+  "id": "MATH-DC-1142"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Critical points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "How many critical points does the function $y=x^{3}+8x+1$ have?",
+  "options": [
+   "$0$",
+   "$1$",
+   "$3$",
+   "$2$"
+  ],
+  "answer": "A",
+  "solution": "Solve $y'=0$: the number of real solutions is 0.",
+  "id": "MATH-DC-1143"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiation formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The product rule states that $(uv)'$ equals",
+  "options": [
+   "$u'v'$",
+   "$\\dfrac{u'v-uv'}{v^2}$",
+   "$u'v+uv'$",
+   "$u'v-uv'$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $u'v+uv'$.",
+  "id": "MATH-DC-1144"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A particle moves along a line with displacement $s=3t^{3}-4t^{2}+2t$ metres. Find its acceleration at $t=1$ s.",
+  "options": [
+   "$30$",
+   "$10$",
+   "$11$",
+   "$8$"
+  ],
+  "answer": "B",
+  "solution": "$a=\\dfrac{d^2s}{dt^2}=18t-8$; at $t=1$, $a=10$ m/s$^2$.",
+  "id": "MATH-DC-1145"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=3x^{2}-1$ has, at its stationary point $x=0$,",
+  "options": [
+   "a point of inflection",
+   "neither a maximum nor a minimum",
+   "a local maximum",
+   "a local minimum"
+  ],
+  "answer": "D",
+  "solution": "$f'(x)=6x=0$ at $x=0$ and $f''(x)=6$, which is positive, so the point is a local minimum.",
+  "id": "MATH-DC-1146"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiability",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "At which point is $f(x)=|x-5|+3$ not differentiable?",
+  "options": [
+   "$x=0$",
+   "$x=6$",
+   "$x=4$",
+   "$x=5$"
+  ],
+  "answer": "D",
+  "solution": "The graph of an absolute-value function has a sharp corner where the expression inside $|\\cdot|$ is zero, namely $x=5$.",
+  "id": "MATH-DC-1147"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiability",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "At which point is $f(x)=|x-0|$ not differentiable?",
+  "options": [
+   "$x=2$",
+   "$x=0$",
+   "$x=1$",
+   "$x=-1$"
+  ],
+  "answer": "B",
+  "solution": "The graph of an absolute-value function has a sharp corner where the expression inside $|\\cdot|$ is zero, namely $x=0$.",
+  "id": "MATH-DC-1148"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differential calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The instantaneous velocity of a particle is the",
+  "options": [
+   "displacement divided by time taken",
+   "second derivative of displacement",
+   "integral of acceleration over a fixed interval",
+   "first derivative of displacement with respect to time"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is first derivative of displacement with respect to time.",
+  "id": "MATH-DC-1149"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Increasing and decreasing functions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "For what values of $x$ is $f(x)=x^2-4x+5$ increasing?",
+  "options": [
+   "$x<2$",
+   "$x>-2$",
+   "$x>2$",
+   "$x<4$"
+  ],
+  "answer": "C",
+  "solution": "$f'(x)=2x-4$, which is positive when $x>2$.",
+  "id": "MATH-DC-1150"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivatives of exponential and logarithmic functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left(5^{x}\\right)$.",
+  "options": [
+   "$\\dfrac{5^{x}}{\\ln 5}$",
+   "$x5^{x-1}$",
+   "$5^{x}$",
+   "$5^{x}\\ln 5$"
+  ],
+  "answer": "D",
+  "solution": "Apply the standard derivative (with chain rule where needed): $5^{x}\\ln 5$.",
+  "id": "MATH-DC-1151"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Product and quotient rules",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $y=x^{3}(x+3)$, find $\\dfrac{dy}{dx}$ at $x=3$.",
+  "options": [
+   "$187$",
+   "$-189$",
+   "$378$",
+   "$189$"
+  ],
+  "answer": "D",
+  "solution": "Product rule: $y'=3x^{2}(x+3)+x^{3}$; at $x=3$ this is $189$.",
+  "id": "MATH-DC-1152"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivative at a point",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $f(x)=-x^{3}-x^{2}+x$, find $f'(-1)$.",
+  "options": [
+   "$-2$",
+   "$0$",
+   "$3$",
+   "$-1$"
+  ],
+  "answer": "B",
+  "solution": "$f'(x)=-3x^{2}-2x+1$, so $f'(-1)=0$.",
+  "id": "MATH-DC-1153"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Product and quotient rules",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $y=\\dfrac{x^{2}}{x+1}$, find $\\dfrac{dy}{dx}$ at $x=2$.",
+  "options": [
+   "$\\dfrac{16}{9}$",
+   "$\\dfrac{8}{9}$",
+   "$\\dfrac{26}{9}$",
+   "$-\\dfrac{10}{9}$"
+  ],
+  "answer": "B",
+  "solution": "Quotient rule: $y'=\\dfrac{2x(x+1)-x^{2}}{(x+1)^2}$; at $x=2$ this is $\\dfrac{8}{9}$.",
+  "id": "MATH-DC-1154"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Increasing and decreasing functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=-x^3$ is",
+  "options": [
+   "decreasing on all of $\\mathbb{R}$",
+   "decreasing only for $x>0$",
+   "increasing only for $x<0$",
+   "increasing on all of $\\mathbb{R}$"
+  ],
+  "answer": "A",
+  "solution": "Check the sign of $f'(x)$.",
+  "id": "MATH-DC-1155"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A particle moves along a line with displacement $s=4t^{3}+9t^{2}+3t$ metres. Find its acceleration at $t=3$ s.",
+  "options": [
+   "$88$",
+   "$270$",
+   "$90$",
+   "$87$"
+  ],
+  "answer": "C",
+  "solution": "$a=\\dfrac{d^2s}{dt^2}=24t+18$; at $t=3$, $a=90$ m/s$^2$.",
+  "id": "MATH-DC-1156"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=-2x^{2}-2$ has, at its stationary point $x=0$,",
+  "options": [
+   "a point of inflection",
+   "a local maximum",
+   "neither a maximum nor a minimum",
+   "a local minimum"
+  ],
+  "answer": "B",
+  "solution": "$f'(x)=-4x=0$ at $x=0$ and $f''(x)=-4$, which is negative, so the point is a local maximum.",
+  "id": "MATH-DC-1157"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differential calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The derivative of a constant is",
+  "options": [
+   "$0$",
+   "undefined",
+   "$1$",
+   "the constant itself"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $0$.",
+  "id": "MATH-DC-1158"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Maxima and minima",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the minimum value of $y=2x^{2}-12x+2$.",
+  "options": [
+   "$3$",
+   "$16$",
+   "$-19$",
+   "$-16$"
+  ],
+  "answer": "D",
+  "solution": "$y'=4x-12=0$ gives $x=3$; the value there is $-16$.",
+  "id": "MATH-DC-1159"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The cost of producing $x$ items is $C(x)=3x^3+39x$. Find the marginal cost $C'(x)$ when $x=9$.",
+  "options": [
+   "$768$",
+   "$765$",
+   "$770$",
+   "$769$"
+  ],
+  "answer": "A",
+  "solution": "$C'(x)=9x^2+39$; at $x=9$ it is $768$.",
+  "id": "MATH-DC-1160"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Product and quotient rules",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $y=\\dfrac{x^{4}}{x+2}$, find $\\dfrac{dy}{dx}$ at $x=2$.",
+  "options": [
+   "$\\dfrac{1}{7}$",
+   "$\\dfrac{7}{2}$",
+   "$7$",
+   "$14$"
+  ],
+  "answer": "C",
+  "solution": "Quotient rule: $y'=\\dfrac{4x^{3}(x+2)-x^{4}}{(x+2)^2}$; at $x=2$ this is $7$.",
+  "id": "MATH-DC-1161"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Chain rule",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left[(-3x+2)^{2}\\right]$.",
+  "options": [
+   "$6(-3x+2)$",
+   "$-5(-3x+2)$",
+   "$2(-3x+2)$",
+   "$-6(-3x+2)$"
+  ],
+  "answer": "D",
+  "solution": "Chain rule: $n(-3x+2)^{n-1}\\cdot(-3)'=-6(-3x+2)$.",
+  "id": "MATH-DC-1162"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A particle moves along a line with displacement $s=3t^{3}+8t^{2}+6t$ metres. Find its acceleration at $t=1$ s.",
+  "options": [
+   "$102$",
+   "$68$",
+   "$32$",
+   "$34$"
+  ],
+  "answer": "D",
+  "solution": "$a=\\dfrac{d^2s}{dt^2}=18t+16$; at $t=1$, $a=34$ m/s$^2$.",
+  "id": "MATH-DC-1163"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differential calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A point where the concavity of the curve changes is called",
+  "options": [
+   "a point of inflection",
+   "a cusp",
+   "an asymptote",
+   "a critical maximum"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is a point of inflection.",
+  "id": "MATH-DC-1164"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=2x^{2}-4x-4$ has, at its stationary point $x=1$,",
+  "options": [
+   "a local minimum",
+   "a local maximum",
+   "neither a maximum nor a minimum",
+   "a point of inflection"
+  ],
+  "answer": "A",
+  "solution": "$f'(x)=4x-4=0$ at $x=1$ and $f''(x)=4$, which is positive, so the point is a local minimum.",
+  "id": "MATH-DC-1165"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=-2x^{2}-8x-2$ has, at its stationary point $x=-2$,",
+  "options": [
+   "a local minimum",
+   "a point of inflection",
+   "neither a maximum nor a minimum",
+   "a local maximum"
+  ],
+  "answer": "D",
+  "solution": "$f'(x)=-4x-8=0$ at $x=-2$ and $f''(x)=-4$, which is negative, so the point is a local maximum.",
+  "id": "MATH-DC-1166"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Tangents and normals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the equation of the tangent to $y=x^{2}+2x-3$ at $x=2$.",
+  "options": [
+   "$y=6x+5$",
+   "$y=-6x-7$",
+   "$y=6x-7$",
+   "$y=7x-7$"
+  ],
+  "answer": "C",
+  "solution": "$y'(2)=6$, $y(2)=5$; line: $y-5=6(x-2)$ gives $y=6x-7$.",
+  "id": "MATH-DC-1167"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivatives of exponential and logarithmic functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left(\\ln(3x+1)\\right)$.",
+  "options": [
+   "$\\dfrac{3}{3x+1}$",
+   "$\\dfrac{3}{3x}$",
+   "$3(3x+1)$",
+   "$\\dfrac{3x}{3x+1}$"
+  ],
+  "answer": "A",
+  "solution": "Apply the standard derivative (with chain rule where needed): $\\dfrac{3}{3x+1}$.",
+  "id": "MATH-DC-1168"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The radius of a circle increases. Find the rate of change of its area $A$ with respect to the radius when $r=12$ cm (in terms of $\\pi$).",
+  "options": [
+   "$144\\pi$",
+   "$48\\pi$",
+   "$24\\pi$",
+   "$25\\pi$"
+  ],
+  "answer": "C",
+  "solution": "$A=\\pi r^2$, so $\\dfrac{dA}{dr}=2\\pi r=24\\pi$.",
+  "id": "MATH-DC-1169"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=-2x^{2}+12x-10$ has, at its stationary point $x=3$,",
+  "options": [
+   "neither a maximum nor a minimum",
+   "a local maximum",
+   "a point of inflection",
+   "a local minimum"
+  ],
+  "answer": "B",
+  "solution": "$f'(x)=-4x+12=0$ at $x=3$ and $f''(x)=-4$, which is negative, so the point is a local maximum.",
+  "id": "MATH-DC-1170"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Product and quotient rules",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $y=\\dfrac{x^{3}}{x+1}$, find $\\dfrac{dy}{dx}$ at $x=3$.",
+  "options": [
+   "$\\dfrac{33}{16}$",
+   "$\\dfrac{81}{16}$",
+   "$\\dfrac{243}{16}$",
+   "$\\dfrac{113}{16}$"
+  ],
+  "answer": "B",
+  "solution": "Quotient rule: $y'=\\dfrac{3x^{2}(x+1)-x^{3}}{(x+1)^2}$; at $x=3$ this is $\\dfrac{81}{16}$.",
+  "id": "MATH-DC-1171"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Find the rate of change of the volume of a sphere with respect to its radius when $r=5$ cm (in terms of $\\pi$).",
+  "options": [
+   "$200\\pi$",
+   "$100\\pi$",
+   "$101\\pi$",
+   "$25\\pi$"
+  ],
+  "answer": "B",
+  "solution": "$V=\\dfrac43\\pi r^3$, so $\\dfrac{dV}{dr}=4\\pi r^2=100\\pi$.",
+  "id": "MATH-DC-1172"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Chain rule",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left[(5x+1)^{2}\\right]$.",
+  "options": [
+   "$-10(5x+1)$",
+   "$5(5x+1)$",
+   "$10(5x+1)$",
+   "$2(5x+1)$"
+  ],
+  "answer": "C",
+  "solution": "Chain rule: $n(5x+1)^{n-1}\\cdot(5)'=10(5x+1)$.",
+  "id": "MATH-DC-1173"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiation of polynomials",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find $\\dfrac{dy}{dx}$ if $y=x^{5}-6x^{3}+3x^{2}-x-3$.",
+  "options": [
+   "$-18x^{4}+5x^{2}+6x-1$",
+   "$5x^{4}-9x^{2}+6x-1$",
+   "$5x^{4}-18x^{2}+6x-1$",
+   "$5x^{4}-2x^{3}-18x^{2}+6x-1$"
+  ],
+  "answer": "C",
+  "solution": "Differentiate term by term with $\\dfrac{d}{dx}x^n=nx^{n-1}$: $y'=5x^{4}-18x^{2}+6x-1$.",
+  "id": "MATH-DC-1174"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivative at a point",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $f(x)=5x^{2}+3x+5$, find $f'(2)$.",
+  "options": [
+   "$24$",
+   "$25$",
+   "$23$",
+   "$31$"
+  ],
+  "answer": "C",
+  "solution": "$f'(x)=10x+3$, so $f'(2)=23$.",
+  "id": "MATH-DC-1175"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The cost of producing $x$ items is $C(x)=2x^3+36x$. Find the marginal cost $C'(x)$ when $x=7$.",
+  "options": [
+   "$330$",
+   "$990$",
+   "$\\dfrac{1}{330}$",
+   "$938$"
+  ],
+  "answer": "A",
+  "solution": "$C'(x)=6x^2+36$; at $x=7$ it is $330$.",
+  "id": "MATH-DC-1176"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Maxima and minima",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the critical points of $f(x)=x^{3}-48x$.",
+  "options": [
+   "$x=-16,\\ x=0$",
+   "$x=4,\\ x=-4$",
+   "$x=-4,\\ x=-4$",
+   "$x=-4,\\ x=4$"
+  ],
+  "answer": "D",
+  "solution": "$f'(x)=3(x--4)(x-4)=0$ gives $x=-4,4$.",
+  "id": "MATH-DC-1177"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiability",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "At which point is $f(x)=|x+1|$ not differentiable?",
+  "options": [
+   "$x=-1$",
+   "$x=0$",
+   "$x=-2$",
+   "$x=1$"
+  ],
+  "answer": "A",
+  "solution": "The graph of an absolute-value function has a sharp corner where the expression inside $|\\cdot|$ is zero, namely $x=-1$.",
+  "id": "MATH-DC-1178"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=2x^{2}-8x+11$ has, at its stationary point $x=2$,",
+  "options": [
+   "a point of inflection",
+   "a local maximum",
+   "neither a maximum nor a minimum",
+   "a local minimum"
+  ],
+  "answer": "D",
+  "solution": "$f'(x)=4x-8=0$ at $x=2$ and $f''(x)=4$, which is positive, so the point is a local minimum.",
+  "id": "MATH-DC-1179"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivative at a point",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $f(x)=-2x^{3}-3x^{2}+6x+6$, find $f'(1)$.",
+  "options": [
+   "$-18$",
+   "$6$",
+   "$-6$",
+   "$-4$"
+  ],
+  "answer": "C",
+  "solution": "$f'(x)=-6x^{2}-6x+6$, so $f'(1)=-6$.",
+  "id": "MATH-DC-1180"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Among all rectangles with perimeter 40 cm, find the maximum possible area.",
+  "options": [
+   "$100$",
+   "$103$",
+   "$101$",
+   "$300$"
+  ],
+  "answer": "A",
+  "solution": "Let the sides be $x$ and $20-x$; $A=x(20-x)$ is maximum at $x=10$ (a square), giving $100$ cm$^2$.",
+  "id": "MATH-DC-1181"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivatives of exponential and logarithmic functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left(\\ln(4x+1)\\right)$.",
+  "options": [
+   "$\\dfrac{4}{4x+1}$",
+   "$4(4x+1)$",
+   "$\\dfrac{1}{4x+1}$",
+   "$\\dfrac{4}{4x}$"
+  ],
+  "answer": "A",
+  "solution": "Apply the standard derivative (with chain rule where needed): $\\dfrac{4}{4x+1}$.",
+  "id": "MATH-DC-1182"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivatives of trigonometric functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left(\\cos\\,3x\\right)$.",
+  "options": [
+   "$3\\sin 3x$",
+   "$3\\cos 3x$",
+   "$-3\\sin 3x$",
+   "$\\sin 3x$"
+  ],
+  "answer": "C",
+  "solution": "$\\dfrac{d}{dx}\\cos\\,kx=-k\\sin\\,kx$, with $k=3$.",
+  "id": "MATH-DC-1183"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiability",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "At which point is $f(x)=|x-1|+3$ not differentiable?",
+  "options": [
+   "$x=0$",
+   "$x=3$",
+   "$x=1$",
+   "$x=2$"
+  ],
+  "answer": "C",
+  "solution": "The graph of an absolute-value function has a sharp corner where the expression inside $|\\cdot|$ is zero, namely $x=1$.",
+  "id": "MATH-DC-1184"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Increasing and decreasing functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=\\ln x$ is",
+  "options": [
+   "constant",
+   "decreasing on its domain",
+   "increasing on its domain $x>0$",
+   "increasing only for $x>1$"
+  ],
+  "answer": "C",
+  "solution": "Check the sign of $f'(x)$.",
+  "id": "MATH-DC-1185"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Critical points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "How many critical points does the function $y=8x+2$ have?",
+  "options": [
+   "$3$",
+   "$0$",
+   "$1$",
+   "$2$"
+  ],
+  "answer": "B",
+  "solution": "Solve $y'=0$: the number of real solutions is 0.",
+  "id": "MATH-DC-1186"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differential calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $f'(x)<0$ on an interval, the function is",
+  "options": [
+   "decreasing on that interval",
+   "constant on that interval",
+   "increasing on that interval",
+   "periodic"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is decreasing on that interval.",
+  "id": "MATH-DC-1187"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Critical points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "How many critical points does the function $y=x^{3}+4x-2$ have?",
+  "options": [
+   "$2$",
+   "$3$",
+   "$1$",
+   "$0$"
+  ],
+  "answer": "D",
+  "solution": "Solve $y'=0$: the number of real solutions is 0.",
+  "id": "MATH-DC-1188"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Product and quotient rules",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If $y=x^{2}(x+3)$, find $\\dfrac{dy}{dx}$ at $x=3$.",
+  "options": [
+   "$\\dfrac{1}{45}$",
+   "$135$",
+   "$45$",
+   "$6$"
+  ],
+  "answer": "C",
+  "solution": "Product rule: $y'=2x(x+3)+x^{2}$; at $x=3$ this is $45$.",
+  "id": "MATH-DC-1189"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differential calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following limits equals $1$?",
+  "options": [
+   "$\\displaystyle\\lim_{x\\to\\infty}\\dfrac{\\sin x}{x}$",
+   "$\\displaystyle\\lim_{x\\to0}\\dfrac{x}{\\sin 2x}$",
+   "$\\displaystyle\\lim_{x\\to0}\\dfrac{\\sin x}{x}$",
+   "$\\displaystyle\\lim_{x\\to0}\\dfrac{\\cos x}{x}$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $\\displaystyle\\lim_{x\\to0}\\dfrac{\\sin x}{x}$.",
+  "id": "MATH-DC-1190"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Limits",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\lim_{x\\to\\infty}\\dfrac{4x^{2}+x-4}{5x^{2}-4x+1}$.",
+  "options": [
+   "$-\\dfrac{11}{5}$",
+   "$\\dfrac{5}{4}$",
+   "$\\dfrac{4}{5}$",
+   "$\\infty$"
+  ],
+  "answer": "C",
+  "solution": "Divide by $x^2$: the limit is the ratio of leading coefficients $\\dfrac{4}{5}=\\dfrac{4}{5}$.",
+  "id": "MATH-DC-1191"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiability",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "At which point is $f(x)=|x+3|+3$ not differentiable?",
+  "options": [
+   "$x=0$",
+   "$x=-2$",
+   "$x=-4$",
+   "$x=-3$"
+  ],
+  "answer": "D",
+  "solution": "The graph of an absolute-value function has a sharp corner where the expression inside $|\\cdot|$ is zero, namely $x=-3$.",
+  "id": "MATH-DC-1192"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Among all rectangles with perimeter 32 cm, find the maximum possible area.",
+  "options": [
+   "$66$",
+   "$64$",
+   "$65$",
+   "$\\dfrac{1}{64}$"
+  ],
+  "answer": "B",
+  "solution": "Let the sides be $x$ and $16-x$; $A=x(16-x)$ is maximum at $x=8$ (a square), giving $64$ cm$^2$.",
+  "id": "MATH-DC-1193"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivatives of trigonometric functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left(\\sin\\,6x\\right)$.",
+  "options": [
+   "$6\\cos 6x$",
+   "$-6\\cos 6x$",
+   "$6\\sin 6x$",
+   "$36\\cos 6x$"
+  ],
+  "answer": "A",
+  "solution": "$\\dfrac{d}{dx}\\sin\\,kx=k\\cos\\,kx$, with $k=6$.",
+  "id": "MATH-DC-1194"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivatives of exponential and logarithmic functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left(e^{3x}\\right)$.",
+  "options": [
+   "$e^{3x}$",
+   "$3e^{3x}$",
+   "$4e^{3x}$",
+   "$-3e^{3x}$"
+  ],
+  "answer": "B",
+  "solution": "Apply the standard derivative (with chain rule where needed): $3e^{3x}$.",
+  "id": "MATH-DC-1195"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Chain rule",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left[(3x+2)^{4}\\right]$.",
+  "options": [
+   "$12(3x+2)^{2}$",
+   "$12(3x+2)^{3}$",
+   "$12(3x+2)^{4}$",
+   "$13(3x+2)^{3}$"
+  ],
+  "answer": "B",
+  "solution": "Chain rule: $n(3x+2)^{n-1}\\cdot(3)'=12(3x+2)^{3}$.",
+  "id": "MATH-DC-1196"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differential calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A function $f$ is differentiable at $x=a$ only if it is",
+  "options": [
+   "constant near $x=a$",
+   "continuous at $x=a$",
+   "zero at $x=a$",
+   "increasing at $x=a$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is continuous at $x=a$.",
+  "id": "MATH-DC-1197"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=2x^{2}+2$ has, at its stationary point $x=0$,",
+  "options": [
+   "neither a maximum nor a minimum",
+   "a point of inflection",
+   "a local maximum",
+   "a local minimum"
+  ],
+  "answer": "D",
+  "solution": "$f'(x)=4x=0$ at $x=0$ and $f''(x)=4$, which is positive, so the point is a local minimum.",
+  "id": "MATH-DC-1198"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Tangents and normals",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the slope of the tangent to $y=3x^{2}+3$ at $x=3$.",
+  "options": [
+   "$54$",
+   "$15$",
+   "$9$",
+   "$18$"
+  ],
+  "answer": "D",
+  "solution": "Slope $=y'(3)=18$.",
+  "id": "MATH-DC-1199"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differential calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $f'(a)=0$ and $f''(a)<0$, then $f$ has at $x=a$",
+  "options": [
+   "a local minimum",
+   "no extremum",
+   "a local maximum",
+   "a point of inflection necessarily"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is a local maximum.",
+  "id": "MATH-DC-1200"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Chain rule",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left[(5x+2)^{2}\\right]$.",
+  "options": [
+   "$10(5x+2)$",
+   "$20(5x+2)$",
+   "$5(5x+2)$",
+   "$11(5x+2)$"
+  ],
+  "answer": "A",
+  "solution": "Chain rule: $n(5x+2)^{n-1}\\cdot(5)'=10(5x+2)$.",
+  "id": "MATH-DC-1201"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=2x^{2}+4x$ has, at its stationary point $x=-1$,",
+  "options": [
+   "a local maximum",
+   "a local minimum",
+   "neither a maximum nor a minimum",
+   "a point of inflection"
+  ],
+  "answer": "B",
+  "solution": "$f'(x)=4x+4=0$ at $x=-1$ and $f''(x)=4$, which is positive, so the point is a local minimum.",
+  "id": "MATH-DC-1202"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Critical points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "How many critical points does the function $y=x^{3}-3x-3$ have?",
+  "options": [
+   "$0$",
+   "$2$",
+   "$3$",
+   "$1$"
+  ],
+  "answer": "B",
+  "solution": "Solve $y'=0$: the number of real solutions is 2.",
+  "id": "MATH-DC-1203"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Increasing and decreasing functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=x^3$ is",
+  "options": [
+   "increasing only for $x>0$",
+   "decreasing only for $x<0$",
+   "increasing on all of $\\mathbb{R}$",
+   "decreasing on all of $\\mathbb{R}$"
+  ],
+  "answer": "C",
+  "solution": "Check the sign of $f'(x)$.",
+  "id": "MATH-DC-1204"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=-x^{2}+8x-7$ has, at its stationary point $x=4$,",
+  "options": [
+   "a local maximum",
+   "a point of inflection",
+   "a local minimum",
+   "neither a maximum nor a minimum"
+  ],
+  "answer": "A",
+  "solution": "$f'(x)=-2x+8=0$ at $x=4$ and $f''(x)=-2$, which is negative, so the point is a local maximum.",
+  "id": "MATH-DC-1205"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Increasing and decreasing functions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=x^2$ is",
+  "options": [
+   "increasing for $x<0$ and decreasing for $x>0$",
+   "decreasing for $x<0$ and increasing for $x>0$",
+   "increasing on all of $\\mathbb{R}$",
+   "decreasing on all of $\\mathbb{R}$"
+  ],
+  "answer": "B",
+  "solution": "Check the sign of $f'(x)$.",
+  "id": "MATH-DC-1206"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=3x^{2}+2$ has, at its stationary point $x=0$,",
+  "options": [
+   "neither a maximum nor a minimum",
+   "a point of inflection",
+   "a local maximum",
+   "a local minimum"
+  ],
+  "answer": "D",
+  "solution": "$f'(x)=6x=0$ at $x=0$ and $f''(x)=6$, which is positive, so the point is a local minimum.",
+  "id": "MATH-DC-1207"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A particle moves along a line with displacement $s=t^{3}-5t^{2}+4t$ metres. Find its acceleration at $t=4$ s.",
+  "options": [
+   "$14$",
+   "$42$",
+   "$17$",
+   "$7$"
+  ],
+  "answer": "A",
+  "solution": "$a=\\dfrac{d^2s}{dt^2}=6t-10$; at $t=4$, $a=14$ m/s$^2$.",
+  "id": "MATH-DC-1208"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The cost of producing $x$ items is $C(x)=2x^3+22x$. Find the marginal cost $C'(x)$ when $x=4$.",
+  "options": [
+   "$119$",
+   "$118$",
+   "$121$",
+   "$59$"
+  ],
+  "answer": "B",
+  "solution": "$C'(x)=6x^2+22$; at $x=4$ it is $118$.",
+  "id": "MATH-DC-1209"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Limits",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\displaystyle\\lim_{x\\to0}\\dfrac{e^{7x}-1}{x}$.",
+  "options": [
+   "$7$",
+   "$-7$",
+   "$21$",
+   "$\\dfrac{7}{2}$"
+  ],
+  "answer": "A",
+  "solution": "$\\dfrac{e^{ax}-1}{x}\\to a=7$.",
+  "id": "MATH-DC-1210"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivatives of trigonometric functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left(\\sin\\,5x\\right)$.",
+  "options": [
+   "$25\\cos 5x$",
+   "$5\\cos 5x$",
+   "$5\\sin 5x$",
+   "$\\cos 5x$"
+  ],
+  "answer": "B",
+  "solution": "$\\dfrac{d}{dx}\\sin\\,kx=k\\cos\\,kx$, with $k=5$.",
+  "id": "MATH-DC-1211"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiation of polynomials",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find $\\dfrac{dy}{dx}$ if $y=6x^{4}-4x^{3}-4x^{2}+2x+1$.",
+  "options": [
+   "$24x^{3}-12x^{2}-6x+2$",
+   "$-24x^{3}-12x^{2}-8x+2$",
+   "$24x^{3}-24x^{2}-8x+2$",
+   "$24x^{3}-12x^{2}-8x+2$"
+  ],
+  "answer": "D",
+  "solution": "Differentiate term by term with $\\dfrac{d}{dx}x^n=nx^{n-1}$: $y'=24x^{3}-12x^{2}-8x+2$.",
+  "id": "MATH-DC-1212"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Second derivative",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find $\\dfrac{d^2y}{dx^2}$ if $y=-2x^{4}+2x^{2}+3$.",
+  "options": [
+   "$-23x^{2}+4$",
+   "$-24x^{2}+4$",
+   "$-24x^{2}-4$",
+   "$-48x^{2}+4$"
+  ],
+  "answer": "B",
+  "solution": "Differentiate twice: $y'=-8x^{3}+4x$, $y''=-24x^{2}+4$.",
+  "id": "MATH-DC-1213"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Critical points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "How many critical points does the function $y=6x-4$ have?",
+  "options": [
+   "$3$",
+   "$2$",
+   "$1$",
+   "$0$"
+  ],
+  "answer": "D",
+  "solution": "Solve $y'=0$: the number of real solutions is 0.",
+  "id": "MATH-DC-1214"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=2x^{2}-16x+36$ has, at its stationary point $x=4$,",
+  "options": [
+   "a point of inflection",
+   "neither a maximum nor a minimum",
+   "a local minimum",
+   "a local maximum"
+  ],
+  "answer": "C",
+  "solution": "$f'(x)=4x-16=0$ at $x=4$ and $f''(x)=4$, which is positive, so the point is a local minimum.",
+  "id": "MATH-DC-1215"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivatives of exponential and logarithmic functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left(\\ln(2x+1)\\right)$.",
+  "options": [
+   "$\\dfrac{1}{2x+1}$",
+   "$\\dfrac{2}{2x+1}$",
+   "$\\dfrac{2x}{2x+1}$",
+   "$2(2x+1)$"
+  ],
+  "answer": "B",
+  "solution": "Apply the standard derivative (with chain rule where needed): $\\dfrac{2}{2x+1}$.",
+  "id": "MATH-DC-1216"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiation of polynomials",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find $\\dfrac{dy}{dx}$ if $y=6x^{4}+6x^{3}+6x^{2}+3x-5$.",
+  "options": [
+   "$24x^{3}+18x^{2}+12x+6$",
+   "$24x^{3}+18x^{2}+12x+3$",
+   "$24x^{3}+18x^{2}+12x$",
+   "$48x^{3}+18x^{2}+12x+3$"
+  ],
+  "answer": "B",
+  "solution": "Differentiate term by term with $\\dfrac{d}{dx}x^n=nx^{n-1}$: $y'=24x^{3}+18x^{2}+12x+3$.",
+  "id": "MATH-DC-1217"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=-3x^{2}-18x-33$ has, at its stationary point $x=-3$,",
+  "options": [
+   "a local maximum",
+   "a local minimum",
+   "neither a maximum nor a minimum",
+   "a point of inflection"
+  ],
+  "answer": "A",
+  "solution": "$f'(x)=-6x-18=0$ at $x=-3$ and $f''(x)=-6$, which is negative, so the point is a local maximum.",
+  "id": "MATH-DC-1218"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivatives of trigonometric functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left(\\cos\\,6x\\right)$.",
+  "options": [
+   "$-6\\sin 6x$",
+   "$6\\sin 6x$",
+   "$\\sin 6x$",
+   "$-6\\cos 6x$"
+  ],
+  "answer": "A",
+  "solution": "$\\dfrac{d}{dx}\\cos\\,kx=-k\\sin\\,kx$, with $k=6$.",
+  "id": "MATH-DC-1219"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Chain rule",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left[(2x-2)^{6}\\right]$.",
+  "options": [
+   "$13(2x-2)^{5}$",
+   "$6(2x-2)^{5}$",
+   "$-12(2x-2)^{5}$",
+   "$12(2x-2)^{5}$"
+  ],
+  "answer": "D",
+  "solution": "Chain rule: $n(2x-2)^{n-1}\\cdot(2)'=12(2x-2)^{5}$.",
+  "id": "MATH-DC-1220"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivative at a point",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $f(x)=x^{4}+5x^{3}-2x^{2}+2x-2$, find $f'(-1)$.",
+  "options": [
+   "$51$",
+   "$20$",
+   "$\\dfrac{17}{2}$",
+   "$17$"
+  ],
+  "answer": "D",
+  "solution": "$f'(x)=4x^{3}+15x^{2}-4x+2$, so $f'(-1)=17$.",
+  "id": "MATH-DC-1221"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivatives of trigonometric functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left(\\cos\\,5x\\right)$.",
+  "options": [
+   "$-5\\cos 5x$",
+   "$-5\\sin 5x$",
+   "$\\sin 5x$",
+   "$25\\sin 5x$"
+  ],
+  "answer": "B",
+  "solution": "$\\dfrac{d}{dx}\\cos\\,kx=-k\\sin\\,kx$, with $k=5$.",
+  "id": "MATH-DC-1222"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Chain rule",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left[(2x+2)^{4}\\right]$.",
+  "options": [
+   "$-8(2x+2)^{3}$",
+   "$8(2x+2)^{3}$",
+   "$8(2x+2)^{4}$",
+   "$9(2x+2)^{3}$"
+  ],
+  "answer": "B",
+  "solution": "Chain rule: $n(2x+2)^{n-1}\\cdot(2)'=8(2x+2)^{3}$.",
+  "id": "MATH-DC-1223"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Nature of stationary points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The function $f(x)=x^{2}+6x+7$ has, at its stationary point $x=-3$,",
+  "options": [
+   "a local maximum",
+   "a local minimum",
+   "neither a maximum nor a minimum",
+   "a point of inflection"
+  ],
+  "answer": "B",
+  "solution": "$f'(x)=2x+6=0$ at $x=-3$ and $f''(x)=2$, which is positive, so the point is a local minimum.",
+  "id": "MATH-DC-1224"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differential calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $f'(x)>0$ on an interval, the function is",
+  "options": [
+   "decreasing on that interval",
+   "increasing on that interval",
+   "discontinuous",
+   "constant on that interval"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is increasing on that interval.",
+  "id": "MATH-DC-1225"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivatives of exponential and logarithmic functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left(\\ln(3x+5)\\right)$.",
+  "options": [
+   "$\\dfrac{3}{3x+5}$",
+   "$3(3x+5)$",
+   "$\\dfrac{3}{3x}$",
+   "$\\dfrac{1}{3x+5}$"
+  ],
+  "answer": "A",
+  "solution": "Apply the standard derivative (with chain rule where needed): $\\dfrac{3}{3x+5}$.",
+  "id": "MATH-DC-1226"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Critical points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "How many critical points does the function $y=x^{3}+5x+4$ have?",
+  "options": [
+   "$0$",
+   "$2$",
+   "$1$",
+   "$3$"
+  ],
+  "answer": "A",
+  "solution": "Solve $y'=0$: the number of real solutions is 0.",
+  "id": "MATH-DC-1227"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Critical points",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "How many critical points does the function $y=x^{3}-18x-2$ have?",
+  "options": [
+   "$0$",
+   "$3$",
+   "$1$",
+   "$2$"
+  ],
+  "answer": "D",
+  "solution": "Solve $y'=0$: the number of real solutions is 2.",
+  "id": "MATH-DC-1228"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differential calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $f''(x)>0$ on an interval, the graph is",
+  "options": [
+   "concave down",
+   "a straight line",
+   "decreasing",
+   "concave up"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is concave up.",
+  "id": "MATH-DC-1229"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivatives of exponential and logarithmic functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left(7^{x}\\right)$.",
+  "options": [
+   "$7^{x}\\ln x$",
+   "$7^{x}\\ln 7$",
+   "$\\dfrac{7^{x}}{\\ln 7}$",
+   "$7^{x}$"
+  ],
+  "answer": "B",
+  "solution": "Apply the standard derivative (with chain rule where needed): $7^{x}\\ln 7$.",
+  "id": "MATH-DC-1230"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Increasing and decreasing functions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "For what values of $x$ is $f(x)=x^2-6x+5$ increasing?",
+  "options": [
+   "$x<-3$",
+   "$x>6$",
+   "$x>3$",
+   "$x<3$"
+  ],
+  "answer": "C",
+  "solution": "$f'(x)=2x-6$, which is positive when $x>3$.",
+  "id": "MATH-DC-1231"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Increasing and decreasing functions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "For what values of $x$ is $f(x)=x^2-4x+5$ decreasing?",
+  "options": [
+   "$x>2$",
+   "$x>-2$",
+   "$x<4$",
+   "$x<2$"
+  ],
+  "answer": "D",
+  "solution": "$f'(x)=2x-4$, which is negative when $x<2$.",
+  "id": "MATH-DC-1232"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Derivatives of trigonometric functions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find $\\dfrac{d}{dx}\\left(\\sin\\,3x\\right)$.",
+  "options": [
+   "$-3\\cos 3x$",
+   "$3\\cos 3x$",
+   "$\\cos 3x$",
+   "$9\\cos 3x$"
+  ],
+  "answer": "B",
+  "solution": "$\\dfrac{d}{dx}\\sin\\,kx=k\\cos\\,kx$, with $k=3$.",
+  "id": "MATH-DC-1233"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Maxima and minima",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the minimum value of $y=x^{2}+8x-4$.",
+  "options": [
+   "$-20$",
+   "$-60$",
+   "$-\\dfrac{1}{20}$",
+   "$-17$"
+  ],
+  "answer": "A",
+  "solution": "$y'=2x+8=0$ gives $x=-4$; the value there is $-20$.",
+  "id": "MATH-DC-1234"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Among all rectangles with perimeter 28 cm, find the maximum possible area.",
+  "options": [
+   "$49$",
+   "$51$",
+   "$46$",
+   "$52$"
+  ],
+  "answer": "A",
+  "solution": "Let the sides be $x$ and $14-x$; $A=x(14-x)$ is maximum at $x=7$ (a square), giving $49$ cm$^2$.",
+  "id": "MATH-DC-1235"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differential calculus concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "L'Hôpital's rule applies to limits of the form",
+  "options": [
+   "$\\dfrac10$",
+   "$1^{0}$ only",
+   "$\\dfrac00$ or $\\dfrac\\infty\\infty$",
+   "$0+\\infty$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $\\dfrac00$ or $\\dfrac\\infty\\infty$.",
+  "id": "MATH-DC-1236"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Applications of derivatives",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A particle moves along a line with displacement $s=2t^{3}-4t^{2}+t$ metres. Find its velocity at $t=1$ s.",
+  "options": [
+   "$-3$",
+   "$0$",
+   "$-1$",
+   "$-2$"
+  ],
+  "answer": "C",
+  "solution": "$v=\\dfrac{ds}{dt}=6t^{2}-8t+1$; at $t=1$, $v=-1$ m/s.",
+  "id": "MATH-DC-1237"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Second derivative",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find $\\dfrac{d^2y}{dx^2}$ if $y=-5x^{3}+x^{2}-x+2$.",
+  "options": [
+   "$-28x+2$",
+   "$-15x^{2}+2x-1$",
+   "$-30x+4$",
+   "$-30x+2$"
+  ],
+  "answer": "D",
+  "solution": "Differentiate twice: $y'=-15x^{2}+2x-1$, $y''=-30x+2$.",
+  "id": "MATH-DC-1238"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiation of polynomials",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find $\\dfrac{dy}{dx}$ if $y=x^{4}+3x^{3}-6x-5$.",
+  "options": [
+   "$4x^{3}+9x^{2}-6$",
+   "$9x^{3}-6x$",
+   "$4x^{3}+9x^{2}-12$",
+   "$4x^{3}+18x^{2}-6$"
+  ],
+  "answer": "A",
+  "solution": "Differentiate term by term with $\\dfrac{d}{dx}x^n=nx^{n-1}$: $y'=4x^{3}+9x^{2}-6$.",
+  "id": "MATH-DC-1239"
+ },
+ {
+  "topic": "Differential Calculus",
+  "subtopic": "Differentiability",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "At which point is $f(x)=2|x+5|$ not differentiable?",
+  "options": [
+   "$x=-6$",
+   "$x=-3$",
+   "$x=-5$",
+   "$x=0$"
+  ],
+  "answer": "C",
+  "solution": "The graph of an absolute-value function has a sharp corner where the expression inside $|\\cdot|$ is zero, namely $x=-5$.",
+  "id": "MATH-DC-1240"
+ }
+]

@@ -1,0 +1,843 @@
+[
+ {
+  "id": "PHY-S1-01",
+  "topic": "OPT",
+  "style": "Concept",
+  "question": "Young's double slit: green laser replaced by red, slit separation and screen distance fixed. Pattern change?",
+  "options": [
+   "Fringe spacing decreases slightly, central max shifts",
+   "Fringe spacing increases, central maximum stays at same position",
+   "Fringe spacing same, pattern less distinct",
+   "Fringe spacing doubles, pattern shifts by half a fringe"
+  ],
+  "answer": "B",
+  "solution": "Fringe spacing = λD/d; red λ > green λ so spacing increases. Central maximum (zero path difference) stays put."
+ },
+ {
+  "id": "PHY-S1-02",
+  "topic": "EMI",
+  "style": "Formula",
+  "question": "Rod of length L moves at speed v in uniform field B, mutually perpendicular. Induced emf?",
+  "options": [
+   "ε = BL/v",
+   "ε = B/vL",
+   "ε = BLv",
+   "ε = BvL/2"
+  ],
+  "answer": "C",
+  "solution": "ε = BLv for mutually perpendicular rod, velocity and field."
+ },
+ {
+  "id": "PHY-S1-03",
+  "topic": "FLU",
+  "style": "Applied",
+  "question": "Blood as incompressible fluid with constant volume flow rate. Mean speed where cross-section decreases?",
+  "options": [
+   "Decreases in proportion to area",
+   "Stays constant",
+   "Increases as area decreases",
+   "Becomes zero"
+  ],
+  "answer": "C",
+  "solution": "Continuity: A·v = constant, so v rises as A falls."
+ },
+ {
+  "id": "PHY-S1-04",
+  "topic": "CUR",
+  "style": "Numerical",
+  "question": "Heater 1200 W at 120 V; connected to 60 V with constant resistance. New power?",
+  "options": [
+   "1125 W",
+   "600 W",
+   "300 W",
+   "900 W"
+  ],
+  "answer": "C",
+  "solution": "P = V²/R; halving V quarters P: 1200/4 = 300 W."
+ },
+ {
+  "id": "PHY-S1-05",
+  "topic": "CUR",
+  "style": "Concept",
+  "question": "Procedure for zeroing an ohmmeter (AVO meter) before measuring resistance?",
+  "options": [
+   "Connect to known resistance, adjust for zero deflection",
+   "Short-circuit terminals, adjust variable resistance for full-scale deflection",
+   "Open terminals, adjust zero screw until needle at zero",
+   "Connect to a voltage source, adjust for zero deflection"
+  ],
+  "answer": "B",
+  "solution": "Shorting the leads = 0 Ω, which must read full-scale deflection; adjust the series variable resistor."
+ },
+ {
+  "id": "PHY-S1-06",
+  "topic": "CUR",
+  "style": "Numerical",
+  "question": "R ∝ L/A. Wire (L1,A1,R1) vs same-material wire with length 2L1 and area A1/2. R2?",
+  "options": [
+   "R1/4",
+   "R1/2",
+   "2R1",
+   "4R1"
+  ],
+  "answer": "D",
+  "solution": "R2 = ρ(2L1)/(A1/2) = 4R1."
+ },
+ {
+  "id": "PHY-S1-07",
+  "topic": "NUC",
+  "style": "Concept",
+  "question": "Well-defined distance an alpha particle travels in a medium before coming to rest?",
+  "options": [
+   "Half-life period",
+   "Range",
+   "Penetration depth limit",
+   "Mean free path length"
+  ],
+  "answer": "B",
+  "solution": "Alpha particles have a definite range in a medium."
+ },
+ {
+  "id": "PHY-S1-08",
+  "topic": "WAV",
+  "style": "Numerical",
+  "question": "Speed of sound in dry air at 0°C from Laplace expression with γ=1.4, nearest whole number?",
+  "options": [
+   "331 m/s",
+   "335 m/s",
+   "340 m/s",
+   "343 m/s"
+  ],
+  "answer": "A",
+  "solution": "v = √(γP/ρ) = √(1.4×101325/1.29) ≈ 331 m/s. (Answer depends on ρ≈1.29 at 0°C; 343 is for 20°C.)"
+ },
+ {
+  "id": "PHY-S1-09",
+  "topic": "CUR",
+  "style": "Concept",
+  "question": "Why ideal ammeter (zero R) and ideal voltmeter (infinite R) help accurate measurement?",
+  "options": [
+   "Ammeter draws no current, voltmeter provides no path for current",
+   "Ammeter ensures max current through galvanometer, voltmeter measures pd across terminals",
+   "Both designed to have negligible impact on circuit's original operating conditions",
+   "Ammeter measures current but has small effect on current"
+  ],
+  "answer": "C",
+  "solution": "Zero series resistance and infinite parallel resistance leave the circuit undisturbed."
+ },
+ {
+  "id": "PHY-S1-10",
+  "topic": "EMW",
+  "style": "Concept",
+  "question": "Fundamental condition for generating electromagnetic waves?",
+  "options": [
+   "Constant electric field",
+   "Steady magnetic field",
+   "A change in electric or magnetic flux",
+   "Presence of a charged particle"
+  ],
+  "answer": "C",
+  "solution": "Time-varying E and B fields sustain each other (strictly, accelerating charge is the source). Best listed option: C."
+ },
+ {
+  "id": "PHY-S1-11",
+  "topic": "KIN",
+  "style": "Numerical",
+  "question": "Stone dropped from 20 m, g = 9.8 m/s². Speed just before impact (1 d.p.)?",
+  "options": [
+   "14.0 m/s",
+   "19.8 m/s",
+   "28.0 m/s",
+   "39.2 m/s"
+  ],
+  "answer": "B",
+  "solution": "v = √(2gh) = √(2×9.8×20) = √392 ≈ 19.8 m/s."
+ },
+ {
+  "id": "PHY-S1-12",
+  "topic": "ELS",
+  "style": "Formula",
+  "question": "Which expression represents Gauss's law?",
+  "options": [
+   "Φ = E·A",
+   "Φ = Q/ε0",
+   "Φ = Qε0",
+   "Φ = ε0/Q"
+  ],
+  "answer": "B",
+  "solution": "Net flux through closed surface = enclosed charge/ε0."
+ },
+ {
+  "id": "PHY-S1-13",
+  "topic": "DYN",
+  "style": "Concept",
+  "question": "Isolated elastic collision: which quantity is conserved besides total momentum?",
+  "options": [
+   "Thermal energy alone",
+   "Total linear momentum",
+   "Potential energy",
+   "Total kinetic energy"
+  ],
+  "answer": "D",
+  "solution": "Elastic = KE conserved too. (Option B repeats momentum, which is the given.)"
+ },
+ {
+  "id": "PHY-S1-14",
+  "topic": "WEN",
+  "style": "Concept",
+  "question": "Ball at h1 above table, table at h2 above floor. Height for GPE relative to floor?",
+  "options": [
+   "h1 relative to table top",
+   "h2 of table above floor",
+   "Total height (h1+h2)",
+   "Difference (h1 − h2)"
+  ],
+  "answer": "C",
+  "solution": "GPE = mg(h1+h2) measured from the chosen reference (floor)."
+ },
+ {
+  "id": "PHY-S1-15",
+  "topic": "WAV",
+  "style": "Concept",
+  "question": "Which properties of a string determine its stationary-wave frequencies?",
+  "options": [
+   "Density, elasticity, temperature",
+   "Speed of waves, number of loops, amplitude",
+   "Tension, length, mass per unit length",
+   "Material composition, cross-section, viscosity"
+  ],
+  "answer": "C",
+  "solution": "f = (n/2L)√(T/μ)."
+ },
+ {
+  "id": "PHY-S1-16",
+  "topic": "WAV",
+  "style": "Concept",
+  "question": "Astronaut on EVA sees a star but cannot be heard. Fundamental difference between light and sound?",
+  "options": [
+   "Light constant speed, sound not",
+   "Light is EM and travels in vacuum; sound is mechanical and needs a medium",
+   "Sound has longer wavelength",
+   "Light always louder than sound"
+  ],
+  "answer": "B",
+  "solution": "Sound needs a material medium; light does not."
+ },
+ {
+  "id": "PHY-S1-17",
+  "topic": "SHM",
+  "style": "Formula",
+  "question": "SHM speed in terms of ω, amplitude x0, displacement x?",
+  "options": [
+   "v = ω√(x0²+x²)",
+   "v = ω√(x²−x0²)",
+   "v = ω√(x0²−x²)",
+   "v = ω(x0²−x²)"
+  ],
+  "answer": "C",
+  "solution": "v = ω√(x0²−x²); max at x=0, zero at x=±x0."
+ },
+ {
+  "id": "PHY-S1-18",
+  "topic": "KIN",
+  "style": "Concept",
+  "question": "Which statement correctly defines uniform acceleration?",
+  "options": [
+   "Velocity changes by equal amounts in unequal intervals",
+   "Speed constant",
+   "Acceleration changes by equal amounts in equal intervals",
+   "Velocity changes by equal amounts in equal intervals of time"
+  ],
+  "answer": "D",
+  "solution": "Constant a ⇒ equal Δv in equal Δt."
+ },
+ {
+  "id": "PHY-S1-19",
+  "topic": "ELS",
+  "style": "Numerical",
+  "question": "Test charge 3.0×10⁻⁶ C feels 0.06 N. Electric field?",
+  "options": [
+   "2.0×10⁴ N/C",
+   "1.8×10⁻⁷ N/C",
+   "5.0×10⁻⁵ N/C",
+   "2.0×10³ N/C"
+  ],
+  "answer": "A",
+  "solution": "E = F/q = 0.06/3×10⁻⁶ = 2.0×10⁴ N/C."
+ },
+ {
+  "id": "PHY-S1-20",
+  "topic": "MOD",
+  "style": "Concept",
+  "question": "Heisenberg ΔxΔp ≥ h/4π. What does h represent?",
+  "options": [
+   "Gravitational constant",
+   "Boltzmann constant",
+   "Planck's constant",
+   "Reduced Planck's constant"
+  ],
+  "answer": "C",
+  "solution": "h = Planck's constant (ħ = h/2π would be reduced)."
+ },
+ {
+  "id": "PHY-S2-01",
+  "topic": "WAV",
+  "style": "Numerical",
+  "question": "IR remote at 950 nm. Period of the EM wave? (c = 3.00×10⁸ m/s)",
+  "options": [
+   "3.17×10⁻¹⁵ s",
+   "9.50×10⁻⁷ s",
+   "3.17×10⁻¹² s",
+   "3.17×10⁻¹⁶ s"
+  ],
+  "answer": "A",
+  "solution": "T = λ/c = 950×10⁻⁹/3×10⁸ = 3.17×10⁻¹⁵ s."
+ },
+ {
+  "id": "PHY-S2-02",
+  "topic": "ELC",
+  "style": "Concept",
+  "question": "TTL gate receives 3.5 V. How is it recognised?",
+  "options": [
+   "Low (0)",
+   "High (1)",
+   "Needs amplification",
+   "Needs voltage conversion"
+  ],
+  "answer": "B",
+  "solution": "TTL: ≥ ~2 V is logic high."
+ },
+ {
+  "id": "PHY-S2-03",
+  "topic": "MEAS",
+  "style": "Formula",
+  "question": "How is fractional uncertainty calculated?",
+  "options": [
+   "Measured value × absolute uncertainty",
+   "Measured value / 100",
+   "Absolute uncertainty / measured value",
+   "Absolute uncertainty + measured value"
+  ],
+  "answer": "C",
+  "solution": "Fractional uncertainty = Δx / x."
+ },
+ {
+  "id": "PHY-S2-04",
+  "topic": "AC",
+  "style": "Numerical",
+  "question": "150 µF capacitor on 50 Hz AC. Capacitive reactance (1 d.p., π≈3.14)?",
+  "options": [
+   "2.1 Ω",
+   "21.2 Ω",
+   "212 Ω",
+   "0.047 Ω"
+  ],
+  "answer": "B",
+  "solution": "Xc = 1/(2πfC) = 1/(2×3.14×50×150×10⁻⁶) ≈ 21.2 Ω."
+ },
+ {
+  "id": "PHY-S2-05",
+  "topic": "CUR",
+  "style": "Numerical",
+  "question": "[REPEAT of S1-04] Heater 1200 W at 120 V on 60 V supply: new power?",
+  "options": [
+   "1125 W",
+   "600 W",
+   "300 W",
+   "900 W"
+  ],
+  "answer": "C",
+  "solution": "P ∝ V²: 1200/4 = 300 W.",
+  "repeat_of": "PHY-S1-04"
+ },
+ {
+  "id": "PHY-S2-06",
+  "topic": "NUC",
+  "style": "Concept",
+  "question": "Significance of RBE factor in radiation dosimetry?",
+  "options": [
+   "Total energy released in nuclear reaction",
+   "Rate of decay of isotope",
+   "Compares biological damage of different radiation types for same absorbed dose",
+   "Ratio of absorbed dose to exposure"
+  ],
+  "answer": "C",
+  "solution": "RBE = relative biological damage per equal absorbed dose."
+ },
+ {
+  "id": "PHY-S2-07",
+  "topic": "NUC",
+  "style": "Concept",
+  "question": "Radiation stopped by thin paper and slightly deflected by magnetic field. Most likely?",
+  "options": [
+   "Gamma rays",
+   "Beta particles",
+   "Alpha particles",
+   "Positrons"
+  ],
+  "answer": "C",
+  "solution": "Alpha: stopped by paper, heavy so only slightly deflected. Beta is not stopped by paper; gamma not deflected."
+ },
+ {
+  "id": "PHY-S2-08",
+  "topic": "WEN",
+  "style": "Concept",
+  "question": "On a force–displacement graph, how is net work found?",
+  "options": [
+   "Add only areas above axis",
+   "Signed sum of areas between curve and axis",
+   "Slope of curve",
+   "Max force × total time"
+  ],
+  "answer": "B",
+  "solution": "W = ∫F dx; areas below the axis count negative."
+ },
+ {
+  "id": "PHY-S2-09",
+  "topic": "SOL",
+  "style": "Concept",
+  "question": "Smallest 3-D structure repeating to form a crystalline solid?",
+  "options": [
+   "Molecule",
+   "Crystal lattice",
+   "Unit cell",
+   "Supercell"
+  ],
+  "answer": "C",
+  "solution": "The unit cell is the repeating building block."
+ },
+ {
+  "id": "PHY-S2-10",
+  "topic": "COM",
+  "style": "Applied",
+  "question": "Jungle outpost with severe electrical disturbances: AM or FM?",
+  "options": [
+   "AM, longer distance less attenuation",
+   "FM, designed to minimise effect of electrical interference",
+   "AM, more robust against fading",
+   "FM, higher frequency range for multiplexing"
+  ],
+  "answer": "B",
+  "solution": "Noise adds amplitude variation; FM carries information in frequency so is resistant to it."
+ },
+ {
+  "id": "PHY-S2-11",
+  "topic": "WAV",
+  "style": "Concept",
+  "question": "Points on a rope as a transverse periodic wave travels along it?",
+  "options": [
+   "Travel along with wave",
+   "Oscillate perpendicular to wave direction",
+   "Remain stationary",
+   "Rotate in circles"
+  ],
+  "answer": "B",
+  "solution": "Transverse wave: particle motion ⟂ propagation, no net transport."
+ },
+ {
+  "id": "PHY-S2-12",
+  "topic": "CUR",
+  "style": "Formula",
+  "question": "Relationship between emf E, terminal pd V, current I, internal resistance r?",
+  "options": [
+   "E = V − Ir",
+   "E = V + Ir",
+   "V = E + Ir",
+   "I = E/(V − r)"
+  ],
+  "answer": "B",
+  "solution": "V = E − Ir ⇒ E = V + Ir."
+ },
+ {
+  "id": "PHY-S2-13",
+  "topic": "ELC",
+  "style": "Concept",
+  "question": "Which bias lowers p-n junction barrier and allows substantial current?",
+  "options": [
+   "Reverse saturation",
+   "Zero bias",
+   "Forward bias",
+   "Avalanche breakdown"
+  ],
+  "answer": "C",
+  "solution": "Forward bias narrows depletion region."
+ },
+ {
+  "id": "PHY-S2-14",
+  "topic": "EMI",
+  "style": "Formula",
+  "question": "Flux through each turn Φ related to N, L, I?",
+  "options": [
+   "Φ = L/(N×I)",
+   "Φ = (N×I)/L",
+   "Φ = (L×I)/N",
+   "Φ = L×I×N"
+  ],
+  "answer": "C",
+  "solution": "NΦ = LI ⇒ Φ = LI/N."
+ },
+ {
+  "id": "PHY-S2-15",
+  "topic": "MEAS",
+  "style": "Concept",
+  "question": "Precision of a measurement is primarily determined by?",
+  "options": [
+   "Experimental design",
+   "Skill of experimenter",
+   "Instrument or device used",
+   "Number of significant figures"
+  ],
+  "answer": "C",
+  "solution": "Precision is limited by the instrument's resolution. (Arguable: sig figs reflect it.)"
+ },
+ {
+  "id": "PHY-S2-16",
+  "topic": "MOD",
+  "style": "Concept",
+  "question": "Primary function of a mass spectrograph?",
+  "options": [
+   "Generate high-energy particles",
+   "Measure temperature of vaporised elements",
+   "Separate isotopes and determine relative abundances and masses",
+   "Same, with accuracy of 0.01 u"
+  ],
+  "answer": "C",
+  "solution": "Marked C (general). D adds a specific accuracy claim not in the definition."
+ },
+ {
+  "id": "PHY-S2-17",
+  "topic": "WEN",
+  "style": "Applied",
+  "question": "Suitcase carried horizontally at constant velocity. Work done by hand?",
+  "options": [
+   "Positive",
+   "Negative",
+   "Zero, force perpendicular to displacement",
+   "Depends on velocity, work = force × velocity"
+  ],
+  "answer": "C",
+  "solution": "Hand force is vertical, displacement horizontal: W = Fd cos90° = 0."
+ },
+ {
+  "id": "PHY-S2-18",
+  "topic": "MOD",
+  "style": "Concept",
+  "question": "X-ray photon hits stationary electron; longer wavelength, deflected. Phenomenon?",
+  "options": [
+   "Photoelectric effect",
+   "Compton scattering",
+   "Pair production",
+   "Rayleigh scattering"
+  ],
+  "answer": "B",
+  "solution": "Wavelength increase after scattering from an electron = Compton effect."
+ },
+ {
+  "id": "PHY-S2-19",
+  "topic": "CUR",
+  "style": "Numerical",
+  "question": "Junction: 6 A in, one branch 2.5 A, other has 10 Ω. pd across 10 Ω?",
+  "options": [
+   "25 V",
+   "35 V",
+   "60 V",
+   "85 V"
+  ],
+  "answer": "B",
+  "solution": "I = 6 − 2.5 = 3.5 A; V = IR = 35 V."
+ },
+ {
+  "id": "PHY-S2-20",
+  "topic": "MOD",
+  "style": "Applied",
+  "question": "Astronaut at significant fraction of c. Earth observer's measurement of pulse rate?",
+  "options": [
+   "Faster",
+   "Slower",
+   "Same",
+   "No pulse"
+  ],
+  "answer": "B",
+  "solution": "Time dilation: moving clocks (and pulse) run slow."
+ },
+ {
+  "id": "PHY-S3-01",
+  "topic": "CIR",
+  "style": "Applied",
+  "question": "Merry-go-round rotating at constant angular speed; Child A near centre, Child B at edge. True statement?",
+  "options": [
+   "Same linear speed",
+   "Same angular speed",
+   "A has greater angular speed (closer to axis)",
+   "B has smaller angular displacement than A in same time"
+  ],
+  "answer": "B",
+  "solution": "Rigid body: all points share ω and Δθ; v = ωr differs."
+ },
+ {
+  "id": "PHY-S3-02",
+  "topic": "MOD",
+  "style": "Formula",
+  "question": "de Broglie wavelength λ in terms of momentum p?",
+  "options": [
+   "λ = p/h",
+   "λ = h/p",
+   "λ = h·p",
+   "λ = p·c"
+  ],
+  "answer": "B",
+  "solution": "λ = h/p."
+ },
+ {
+  "id": "PHY-S3-03",
+  "topic": "EMI",
+  "style": "Concept",
+  "question": "How is self-inductance of a coil defined?",
+  "options": [
+   "Product of induced emf and current",
+   "Ratio of induced emf to current",
+   "Ratio of induced emf to rate of change of current",
+   "Difference of emf and rate of change of current"
+  ],
+  "answer": "C",
+  "solution": "|ε| = L dI/dt ⇒ L = ε/(dI/dt)."
+ },
+ {
+  "id": "PHY-S3-04",
+  "topic": "MAG",
+  "style": "Formula",
+  "question": "Coil N turns, area A, current I, field B; plane of coil makes angle α with B. Torque?",
+  "options": [
+   "τ = NIBA sin α",
+   "τ = NIBA cos α",
+   "τ = NIBA / sin α",
+   "τ = NIAB"
+  ],
+  "answer": "B",
+  "solution": "Torque = NIAB sinθ with θ the angle between normal and B; plane angle α gives θ = 90°−α, so τ = NIAB cos α."
+ },
+ {
+  "id": "PHY-S3-05",
+  "topic": "CUR",
+  "style": "Numerical",
+  "question": "Cable 0.02 Ω carries 20 A. Power saved if replaced by superconductor?",
+  "options": [
+   "8 W",
+   "0 W",
+   "400 W",
+   "0.04 W"
+  ],
+  "answer": "A",
+  "solution": "P = I²R = 400×0.02 = 8 W."
+ },
+ {
+  "id": "PHY-S3-06",
+  "topic": "THE",
+  "style": "Concept",
+  "question": "Which pair must stay constant for Boyle's law on an ideal gas?",
+  "options": [
+   "Number of moles and temperature",
+   "Pressure",
+   "Volume and moles",
+   "Temperature"
+  ],
+  "answer": "A",
+  "solution": "PV = const at fixed n and T."
+ },
+ {
+  "id": "PHY-S3-07",
+  "topic": "VEC",
+  "style": "Numerical",
+  "question": "U = 10.0 m along +x, V = 6.0 m along +y. |R| of U+V?",
+  "options": [
+   "16.0 m",
+   "4.0 m",
+   "11.66 m",
+   "10.0 m"
+  ],
+  "answer": "C",
+  "solution": "√(10²+6²)=√136 ≈ 11.66 m."
+ },
+ {
+  "id": "PHY-S3-08",
+  "topic": "AC",
+  "style": "Numerical",
+  "question": "AC with RMS 25 A; peak increased by 10%. New RMS?",
+  "options": [
+   "25 A",
+   "27.5 A",
+   "22.5 A",
+   "35.35 A"
+  ],
+  "answer": "B",
+  "solution": "I_rms = I0/√2 ∝ I0, so 25×1.1 = 27.5 A."
+ },
+ {
+  "id": "PHY-S3-09",
+  "topic": "ELS",
+  "style": "Numerical",
+  "question": "q1=+3 µC at (0,4 cm), q2=+4 µC at (3 cm,0), q3=−5 µC at origin. |net force on q3|? (k=9×10⁹)",
+  "options": [
+   "84.4 N",
+   "150 N",
+   "200 N",
+   "217 N"
+  ],
+  "answer": "D",
+  "solution": "F1=k q1q3/r²=84.4 N (+y); F2=200 N (+x); net = √(84.4²+200²) ≈ 217 N."
+ },
+ {
+  "id": "PHY-S3-10",
+  "topic": "OPT",
+  "style": "Concept",
+  "question": "Polarizing sunglasses mainly block which polarization of glare from a wet road?",
+  "options": [
+   "Every polarization equally",
+   "Vertically polarized",
+   "Horizontally polarized",
+   "Only circularly polarized"
+  ],
+  "answer": "C",
+  "solution": "Reflected glare is mostly horizontally polarized; lenses pass vertical."
+ },
+ {
+  "id": "PHY-S3-11",
+  "topic": "KIN",
+  "style": "Concept",
+  "question": "Which situation has zero velocity but non-zero acceleration?",
+  "options": [
+   "Car at constant speed in circle",
+   "Object at rest on flat surface",
+   "Ball thrown up, at the top",
+   "Satellite orbiting at constant speed"
+  ],
+  "answer": "C",
+  "solution": "At the top v = 0 but a = g."
+ },
+ {
+  "id": "PHY-S3-12",
+  "topic": "WAV",
+  "style": "Concept",
+  "question": "Speaker A at 440 Hz. Which frequency for B gives distinct beats?",
+  "options": [
+   "441 Hz",
+   "440 Hz",
+   "880 Hz",
+   "220 Hz"
+  ],
+  "answer": "A",
+  "solution": "Beats need a small frequency difference (1 Hz here)."
+ },
+ {
+  "id": "PHY-S3-13",
+  "topic": "ELS",
+  "style": "Concept",
+  "question": "Two oppositely charged closely spaced parallel metal plates: where is charge concentrated?",
+  "options": [
+   "Uniformly through volume",
+   "Only on edges",
+   "On the inner surfaces",
+   "Equally on inner and outer surfaces"
+  ],
+  "answer": "C",
+  "solution": "Mutual attraction pulls charge to the facing (inner) surfaces."
+ },
+ {
+  "id": "PHY-S3-14",
+  "topic": "EMI",
+  "style": "Applied",
+  "question": "Inductor with stored energy, disconnected from DC source and connected to a small bulb. Observation?",
+  "options": [
+   "Bulb won't light; inductors store energy only when current changes",
+   "Bulb flashes brightly for a moment as stored magnetic energy converts to light and heat",
+   "Bulb glows steadily; inductor is constant voltage source",
+   "Bulb lights faintly then slowly fades"
+  ],
+  "answer": "B",
+  "solution": "Stored energy ½LI² is released through the bulb; current decays. Marked B (arguable vs D; depends on stored current)."
+ },
+ {
+  "id": "PHY-S3-15",
+  "topic": "WEN",
+  "style": "Numerical",
+  "question": "Car 1200 kg at 72 km/h. Kinetic energy?",
+  "options": [
+   "2.4×10⁵ J",
+   "2.4×10⁴ J",
+   "2.4×10⁶ J",
+   "1.2×10⁵ J"
+  ],
+  "answer": "A",
+  "solution": "v = 20 m/s; KE = ½×1200×400 = 2.4×10⁵ J."
+ },
+ {
+  "id": "PHY-S3-16",
+  "topic": "MAG",
+  "style": "Concept",
+  "question": "In EM diagrams, a dot (•) denotes current…",
+  "options": [
+   "Parallel to plane of paper",
+   "Flowing out of the plane of paper",
+   "Flowing in a loop",
+   "Flowing into the plane of paper"
+  ],
+  "answer": "B",
+  "solution": "Dot = arrow tip toward viewer (out of page); cross = into page."
+ },
+ {
+  "id": "PHY-S3-17",
+  "topic": "OPT",
+  "style": "Numerical",
+  "question": "Green light of wavelength 500 nm. Frequency? (c=3.00×10⁸ m/s)",
+  "options": [
+   "6.0×10¹⁴ Hz",
+   "1.5×10⁻¹⁵ Hz",
+   "6.0×10¹¹ Hz",
+   "1.5×10¹⁴ Hz"
+  ],
+  "answer": "A",
+  "solution": "f = c/λ = 3×10⁸/500×10⁻⁹ = 6.0×10¹⁴ Hz."
+ },
+ {
+  "id": "PHY-S3-18",
+  "topic": "VEC",
+  "style": "Numerical",
+  "question": "r = (6i + 6j) m. Magnitude in simplest radical form?",
+  "options": [
+   "6√2 m",
+   "√72 m",
+   "12 m",
+   "2√6 m"
+  ],
+  "answer": "A",
+  "solution": "√(36+36)=√72 = 6√2 m (√72 is equal but not simplified)."
+ },
+ {
+  "id": "PHY-S3-19",
+  "topic": "DYN",
+  "style": "Numerical",
+  "question": "2.0 kg at 8.0 m/s right hits 3.0 kg at 2.0 m/s left, stick together. Common velocity? KE conserved?",
+  "options": [
+   "2.0 m/s right, Yes",
+   "2.0 m/s right, No",
+   "3.0 m/s left, Yes",
+   "4.4 m/s right, No"
+  ],
+  "answer": "B",
+  "solution": "p = 16−6 = 10; v = 10/5 = 2 m/s right. KE: 70 J → 10 J, so not conserved."
+ },
+ {
+  "id": "PHY-S3-20",
+  "topic": "DYN",
+  "style": "Numerical",
+  "question": "Vertical spring: natural length 20.0 cm, k = 150 N/m, 3.0 kg hung (g=9.8). New equilibrium length?",
+  "options": [
+   "0.196 cm",
+   "19.6 cm",
+   "39.6 cm",
+   "21.96 cm"
+  ],
+  "answer": "C",
+  "solution": "x = mg/k = 29.4/150 = 0.196 m = 19.6 cm; length = 39.6 cm."
+ }
+]

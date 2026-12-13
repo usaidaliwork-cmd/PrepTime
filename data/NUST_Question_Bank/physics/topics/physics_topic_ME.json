@@ -1,0 +1,2882 @@
+[
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "flux and Faraday's law",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A conducting rod of length 0.2 m moves at 20 m/s in a uniform magnetic field of 1 T. The rod, velocity and field are mutually perpendicular. What is the induced emf?",
+  "options": [
+   "8 V",
+   "0.01 V",
+   "4 V",
+   "0.25 V"
+  ],
+  "answer": "C",
+  "solution": "ε = BLv = 4 V.",
+  "id": "PHY-ME-1001"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A proton and an alpha particle enter a magnetic field with the same speed perpendicular to the field. The radius of the path is",
+  "options": [
+   "zero for both",
+   "greater for the proton",
+   "greater for the alpha particle",
+   "the same for both"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is greater for the alpha particle.",
+  "id": "PHY-ME-1002"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "field of a wire/solenoid/loop",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A long solenoid has 2000 turns per metre and carries a current of 2 A. What is the magnetic field inside it? (μ₀ = 4π × 10⁻⁷ T·m/A.)",
+  "options": [
+   "1.26×10⁻⁹ T",
+   "1.58×10⁻² T",
+   "1.01×10⁻² T",
+   "5.03×10⁻³ T"
+  ],
+  "answer": "D",
+  "solution": "B = μ₀nI = 5.03×10⁻³ T.",
+  "id": "PHY-ME-1003"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "circular path of a charge",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "An electron moves at 2.0×10⁶ m/s perpendicular to a uniform magnetic field of 0.1 T. What is the radius of its circular path? (e = 1.6 × 10⁻¹⁹ C, m = 9.11×10⁻³¹ kg.)",
+  "options": [
+   "7.15×10⁻⁴ m",
+   "1.14×10⁻⁴ m",
+   "1.14×10⁻⁶ m",
+   "5.69×10⁻⁵ m"
+  ],
+  "answer": "B",
+  "solution": "r = mv/qB = 1.14×10⁻⁴ m.",
+  "id": "PHY-ME-1004"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "velocity selector",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In a velocity selector, an electric field of 1.0×10⁵ V/m and a perpendicular magnetic field of 0.1 T are applied. What speed do the undeflected charges have?",
+  "options": [
+   "1.0×10⁴ m/s",
+   "5.0×10⁵ m/s",
+   "1.0×10⁶ m/s",
+   "2.0×10⁶ m/s"
+  ],
+  "answer": "C",
+  "solution": "qE = qvB ⇒ v = E/B = 1.0×10⁶ m/s.",
+  "id": "PHY-ME-1005"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the induced emf?",
+  "options": [
+   "ε = −t/Φ",
+   "ε = −dΦ/dt",
+   "ε = −Φt",
+   "ε = −dt/dΦ"
+  ],
+  "answer": "B",
+  "solution": "Induced emf = ε = −dΦ/dt.",
+  "id": "PHY-ME-1006"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A coil carries current in a uniform field (τ = NIAB). If the number of turns is increased ten-fold with all other quantities held constant, what happens to the torque?",
+  "options": [
+   "It becomes ten times as large",
+   "It becomes one-tenth of its value",
+   "It remains unchanged",
+   "It becomes five times as large"
+  ],
+  "answer": "A",
+  "solution": "torque ∝ (number of turns)^(1), so changing the number of turns by a factor 10 changes the torque by 10^(1) = 10.",
+  "id": "PHY-ME-1007"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A charge moves in a circle in a magnetic field, r = mv/qB. If the magnetic field is quadrupled with all other quantities held constant, what happens to the radius of the path?",
+  "options": [
+   "It remains unchanged",
+   "It becomes one-quarter of its value",
+   "It becomes one-eighth of its value",
+   "It becomes four times as large"
+  ],
+  "answer": "B",
+  "solution": "radius of the path ∝ (magnetic field)^(-1), so changing the magnetic field by a factor 4 changes the radius of the path by 4^(-1) = 1/4.",
+  "id": "PHY-ME-1008"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "inductor energy release",
+  "difficulty": "hard",
+  "style": "Applied / scenario",
+  "question": "An inductor that has carried a steady DC current for a long time is suddenly disconnected from the source and immediately connected across a small light bulb. What is the most likely observation and reason?",
+  "options": [
+   "The bulb lights only if the inductor is replaced by a capacitor",
+   "The bulb lights briefly as the inductor releases its stored magnetic energy",
+   "The bulb glows steadily because the inductor acts as a constant voltage source",
+   "The bulb does not light because inductors store energy only while current changes"
+  ],
+  "answer": "B",
+  "solution": "The stored energy ½LI² is released through the bulb as the current decays.",
+  "id": "PHY-ME-1009"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "flux and Faraday's law",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A conducting rod of length 0.5 m moves at 2 m/s in a uniform magnetic field of 0.1 T. The rod, velocity and field are mutually perpendicular. What is the induced emf?",
+  "options": [
+   "0.05 V",
+   "0.1 V",
+   "0.2 V",
+   "0.025 V"
+  ],
+  "answer": "B",
+  "solution": "ε = BLv = 0.1 V.",
+  "id": "PHY-ME-1010"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Eddy currents are",
+  "options": [
+   "currents in a resistor",
+   "direct currents",
+   "currents in a vacuum",
+   "circulating currents induced in a solid conductor by a changing flux"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is circulating currents induced in a solid conductor by a changing flux.",
+  "id": "PHY-ME-1011"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A long straight wire carries current. If the distance from the wire is tripled with all other quantities held constant, what happens to the magnetic field?",
+  "options": [
+   "It remains unchanged",
+   "It becomes one-third of its value",
+   "It triples",
+   "It becomes one-ninth of its value"
+  ],
+  "answer": "B",
+  "solution": "magnetic field ∝ (distance from the wire)^(-1), so changing the distance from the wire by a factor 3 changes the magnetic field by 3^(-1) = 1/3.",
+  "id": "PHY-ME-1012"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in Wb?",
+  "options": [
+   "magnetic force on a charge",
+   "permeability of free space",
+   "magnetic flux",
+   "induced emf"
+  ],
+  "answer": "C",
+  "solution": "The SI unit of magnetic flux is Wb.",
+  "id": "PHY-ME-1013"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Faraday's law of electromagnetic induction states that the induced emf is proportional to",
+  "options": [
+   "the resistance of the circuit",
+   "the rate of change of magnetic flux",
+   "the magnetic flux",
+   "the magnetic field strength"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is the rate of change of magnetic flux.",
+  "id": "PHY-ME-1014"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A cross (×) in an electromagnetic diagram conventionally represents current flowing",
+  "options": [
+   "in a circle",
+   "along the plane of the paper",
+   "out of the plane of the paper",
+   "into the plane of the paper"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is into the plane of the paper.",
+  "id": "PHY-ME-1015"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "What are the dimensions of magnetic force on a charge?",
+  "options": [
+   "MLT⁻²",
+   "ML²T⁻²",
+   "ML²T⁻²A⁻¹",
+   "MT⁻²A⁻¹"
+  ],
+  "answer": "A",
+  "solution": "Dimensions of magnetic force on a charge: MLT⁻².",
+  "id": "PHY-ME-1016"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in J?",
+  "options": [
+   "inductance",
+   "energy stored in an inductor",
+   "permeability of free space",
+   "magnetic force on a charge"
+  ],
+  "answer": "B",
+  "solution": "The SI unit of energy stored in an inductor is J.",
+  "id": "PHY-ME-1017"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The weber is equal to",
+  "options": [
+   "A·s",
+   "T/m",
+   "V·s",
+   "N·m"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is V·s.",
+  "id": "PHY-ME-1018"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a vector quantity?",
+  "options": [
+   "permeability of free space",
+   "magnetic force on a charge",
+   "induced emf",
+   "magnetic flux"
+  ],
+  "answer": "B",
+  "solution": "Magnetic force on a charge has both magnitude and direction.",
+  "id": "PHY-ME-1019"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A current-carrying loop in a magnetic field tends to rotate until its plane is",
+  "options": [
+   "parallel to the field",
+   "at 45° to the field",
+   "at 30° to the field",
+   "perpendicular to the field"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is perpendicular to the field.",
+  "id": "PHY-ME-1020"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "force on a current-carrying wire",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A straight wire of length 1 m carries a current of 3 A in a uniform magnetic field of 0.5 T. What is the force on the wire when it is perpendicular to the field?",
+  "options": [
+   "0.75 N",
+   "15 N",
+   "3 N",
+   "1.5 N"
+  ],
+  "answer": "D",
+  "solution": "F = BIL sinθ = 1.5 N.",
+  "id": "PHY-ME-1021"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "torque on a coil",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A flat coil of 50 turns and area 0.05 m² carries a current of 5 A and its plane is parallel to a uniform magnetic field of 0.5 T. What is the maximum torque on the coil?",
+  "options": [
+   "6.25 N·m",
+   "2500 N·m",
+   "12.5 N·m",
+   "3.12 N·m"
+  ],
+  "answer": "A",
+  "solution": "τ_max = NIAB = 6.25 N·m.",
+  "id": "PHY-ME-1022"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The SI unit of magnetic flux is the",
+  "options": [
+   "henry",
+   "gauss",
+   "weber",
+   "tesla"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is weber.",
+  "id": "PHY-ME-1023"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "inductance",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "The current through a 2 H inductor changes by 5 A in 0.05 s. What is the magnitude of the induced emf?",
+  "options": [
+   "50 V",
+   "400 V",
+   "100 V",
+   "200 V"
+  ],
+  "answer": "D",
+  "solution": "ε = L ΔI/Δt = 200 V.",
+  "id": "PHY-ME-1024"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "When the current in a coil is switched off suddenly, a spark may appear across the switch because",
+  "options": [
+   "the coil gains charge",
+   "the current becomes infinite",
+   "the changing flux induces a large back emf",
+   "the supply voltage doubles"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is the changing flux induces a large back emf.",
+  "id": "PHY-ME-1025"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In a cyclotron, charged particles are accelerated by",
+  "options": [
+   "an alternating electric field with a magnetic field making them circulate",
+   "a magnetic field alone",
+   "a steady electric field alone",
+   "a gravitational field"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is an alternating electric field with a magnetic field making them circulate.",
+  "id": "PHY-ME-1026"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "Which expression gives the magnetic field inside a long solenoid with n turns per unit length?",
+  "options": [
+   "nI/μ₀",
+   "μ₀I/n",
+   "μ₀nI",
+   "μ₀n/I"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is μ₀nI.",
+  "id": "PHY-ME-1027"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of magnetic force on a charge?",
+  "options": [
+   "N",
+   "H",
+   "T·m/A",
+   "Wb"
+  ],
+  "answer": "A",
+  "solution": "Magnetic force on a charge has SI unit N.",
+  "id": "PHY-ME-1028"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in H?",
+  "options": [
+   "energy stored in an inductor",
+   "permeability of free space",
+   "inductance",
+   "magnetic flux"
+  ],
+  "answer": "C",
+  "solution": "The SI unit of inductance is H.",
+  "id": "PHY-ME-1029"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "force on a current-carrying wire",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A straight wire of length 5 m carries a current of 10 A in a uniform magnetic field of 0.05 T. What is the force on the wire when it is at 30° to the field?",
+  "options": [
+   "2.17 N",
+   "0.625 N",
+   "1.25 N",
+   "2.5 N"
+  ],
+  "answer": "C",
+  "solution": "F = BIL sinθ = 1.25 N.",
+  "id": "PHY-ME-1030"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A charge moves in a circle in a magnetic field, r = mv/qB. If the magnetic field is halved with all other quantities held constant, what happens to the radius of the path?",
+  "options": [
+   "It remains unchanged",
+   "It becomes four times as large",
+   "It doubles",
+   "It is halved"
+  ],
+  "answer": "C",
+  "solution": "radius of the path ∝ (magnetic field)^(-1), so changing the magnetic field by a factor 1/2 changes the radius of the path by 1/2^(-1) = 2.",
+  "id": "PHY-ME-1031"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "field of a wire/solenoid/loop",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A circular coil of 10 turns and radius 0.1 m carries a current of 1 A. What is the magnetic field at its centre? (μ₀ = 4π × 10⁻⁷ T·m/A.)",
+  "options": [
+   "3.14×10⁻⁵ T",
+   "6.28×10⁻⁶ T",
+   "1.26×10⁻⁴ T",
+   "6.28×10⁻⁵ T"
+  ],
+  "answer": "D",
+  "solution": "B = μ₀NI/2R = 6.28×10⁻⁵ T.",
+  "id": "PHY-ME-1032"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "flux and Faraday's law",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A conducting rod of length 0.2 m moves at 2 m/s in a uniform magnetic field of 0.2 T. The rod, velocity and field are mutually perpendicular. What is the induced emf?",
+  "options": [
+   "0.08 V",
+   "0.04 V",
+   "0.16 V",
+   "0.5 V"
+  ],
+  "answer": "A",
+  "solution": "ε = BLv = 0.08 V.",
+  "id": "PHY-ME-1033"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "force on a charge",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 3 µC charge moves at 3.0×10⁶ m/s perpendicular to a magnetic field of 0.02 T. What is the magnitude of the magnetic force on it?",
+  "options": [
+   "0.36 N",
+   "180000 N",
+   "0.18 N",
+   "450 N"
+  ],
+  "answer": "C",
+  "solution": "F = qvB sinθ = 0.18 N.",
+  "id": "PHY-ME-1034"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A rod moves across a magnetic field (ε = BLv). If the speed is reduced to one-quarter with all other quantities held constant, what happens to the induced emf?",
+  "options": [
+   "It becomes four times as large",
+   "It becomes one-quarter of its value",
+   "It is halved",
+   "It becomes one-sixteenth of its value"
+  ],
+  "answer": "B",
+  "solution": "induced emf ∝ (speed)^(1), so changing the speed by a factor 1/4 changes the induced emf by 1/4^(1) = 1/4.",
+  "id": "PHY-ME-1035"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "circular path of a charge",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "An electron moves at 5.0×10⁶ m/s perpendicular to a uniform magnetic field of 1 T. What is the radius of its circular path? (e = 1.6 × 10⁻¹⁹ C, m = 9.11×10⁻³¹ kg.)",
+  "options": [
+   "1.79×10⁻⁴ m",
+   "5.69×10⁻⁵ m",
+   "2.85×10⁻⁵ m",
+   "1.42×10⁻⁵ m"
+  ],
+  "answer": "C",
+  "solution": "r = mv/qB = 2.85×10⁻⁵ m.",
+  "id": "PHY-ME-1036"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "torque on a coil",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A coil of 20 turns, area 0.02 m², carrying 1 A is placed in a uniform field of 0.5 T with the plane of the coil making an angle of 30° with the field. What is the torque on the coil?",
+  "options": [
+   "0.173 N·m",
+   "0.4 N·m",
+   "0.346 N·m",
+   "500 N·m"
+  ],
+  "answer": "A",
+  "solution": "τ = NIBA cosα (α = angle between the plane and B) = 0.173 N·m.",
+  "id": "PHY-ME-1037"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The torque on a current-carrying coil in a uniform magnetic field is maximum when the plane of the coil is",
+  "options": [
+   "perpendicular to the field",
+   "at 45° to the field",
+   "parallel to the field",
+   "at 30° to the field"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is parallel to the field.",
+  "id": "PHY-ME-1038"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A mass spectrograph is used to",
+  "options": [
+   "amplify signals",
+   "accelerate particles to high energy for nuclear reactions",
+   "separate isotopes and determine their relative abundances and masses",
+   "measure temperature"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is separate isotopes and determine their relative abundances and masses.",
+  "id": "PHY-ME-1039"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "Which expression gives the radius of the circular path of a charge q of mass m and speed v in a field B?",
+  "options": [
+   "mvqB",
+   "qB/mv",
+   "mv/qB",
+   "mB/qv"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is mv/qB.",
+  "id": "PHY-ME-1040"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "torque on a coil",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A coil of 50 turns, area 0.1 m², carrying 0.5 A is placed in a uniform field of 0.1 T with the plane of the coil making an angle of 0° with the field. What is the torque on the coil?",
+  "options": [
+   "25 N·m",
+   "0.125 N·m",
+   "0.25 N·m",
+   "0.5 N·m"
+  ],
+  "answer": "C",
+  "solution": "τ = NIBA cosα (α = angle between the plane and B) = 0.25 N·m.",
+  "id": "PHY-ME-1041"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "circular path of a charge",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "An electron moves at 1.0×10⁵ m/s perpendicular to a uniform magnetic field of 0.5 T. What is the radius of its circular path? (e = 1.6 × 10⁻¹⁹ C, m = 9.11×10⁻³¹ kg.)",
+  "options": [
+   "7.15×10⁻⁶ m",
+   "2.28×10⁻⁶ m",
+   "8.78×10⁵ m",
+   "1.14×10⁻⁶ m"
+  ],
+  "answer": "D",
+  "solution": "r = mv/qB = 1.14×10⁻⁶ m.",
+  "id": "PHY-ME-1042"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "inductance",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "How much energy is stored in the magnetic field of a 2 H inductor carrying 5 A?",
+  "options": [
+   "12.5 J",
+   "25 J",
+   "5 J",
+   "50 J"
+  ],
+  "answer": "B",
+  "solution": "U = ½LI² = 25 J.",
+  "id": "PHY-ME-1043"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the magnetic flux?",
+  "options": [
+   "Φ = B/A",
+   "Φ = BA cosθ",
+   "Φ = A/B",
+   "Φ = BA sinθ"
+  ],
+  "answer": "B",
+  "solution": "Magnetic flux = Φ = BA cosθ.",
+  "id": "PHY-ME-1044"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A long straight wire carries current. If the distance from the wire is reduced to one-third with all other quantities held constant, what happens to the magnetic field?",
+  "options": [
+   "It triples",
+   "It remains unchanged",
+   "It becomes six times as large",
+   "It becomes one-third of its value"
+  ],
+  "answer": "A",
+  "solution": "magnetic field ∝ (distance from the wire)^(-1), so changing the distance from the wire by a factor 1/3 changes the magnetic field by 1/3^(-1) = 3.",
+  "id": "PHY-ME-1045"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "Which expression gives the magnetic flux through a loop of area A in a field B at angle θ to the normal?",
+  "options": [
+   "BA sinθ",
+   "BA cosθ",
+   "BAθ",
+   "B/A"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is BA cosθ.",
+  "id": "PHY-ME-1046"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A diamagnetic substance is",
+  "options": [
+   "weakly repelled by a magnet",
+   "strongly attracted",
+   "weakly attracted",
+   "unaffected"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is weakly repelled by a magnet.",
+  "id": "PHY-ME-1047"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The field of a bar magnet at its equatorial region compared with that near a pole is",
+  "options": [
+   "weaker",
+   "reversed",
+   "the same",
+   "stronger"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is weaker.",
+  "id": "PHY-ME-1048"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "applied magnetism",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "An electron beam in a cathode-ray tube is deflected by a magnetic field because",
+  "options": [
+   "the beam gains kinetic energy",
+   "a force acts on moving charges perpendicular to their velocity",
+   "the field attracts them like a magnet's pole",
+   "the electrons are heated"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is a force acts on moving charges perpendicular to their velocity.",
+  "id": "PHY-ME-1049"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "applied magnetism",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A metal detector at an airport works mainly by",
+  "options": [
+   "the photoelectric effect",
+   "the Doppler effect",
+   "radioactivity",
+   "electromagnetic induction"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is electromagnetic induction.",
+  "id": "PHY-ME-1050"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The magnetic force on a current-carrying wire in a field is maximum when the wire is",
+  "options": [
+   "at 30°",
+   "at 45°",
+   "parallel to the field",
+   "perpendicular to the field"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is perpendicular to the field.",
+  "id": "PHY-ME-1051"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A velocity selector passes undeflected only those charged particles whose speed is",
+  "options": [
+   "E/B",
+   "B/E",
+   "zero",
+   "EB"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is E/B.",
+  "id": "PHY-ME-1052"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A ferromagnetic material loses its ferromagnetism above the",
+  "options": [
+   "Curie temperature",
+   "melting point",
+   "critical angle",
+   "boiling point"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is Curie temperature.",
+  "id": "PHY-ME-1053"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A step-up transformer increases the voltage but decreases the",
+  "options": [
+   "frequency",
+   "number of turns of the primary only",
+   "power in the ideal case",
+   "current"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is current.",
+  "id": "PHY-ME-1054"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "force on a charge",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 10 µC charge moves at 2000 m/s perpendicular to a magnetic field of 0.02 T. What is the magnitude of the magnetic force on it?",
+  "options": [
+   "1.0 N",
+   "4.0×10⁻⁴ N",
+   "1.0×10⁻¹⁰ N",
+   "8.0×10⁻⁴ N"
+  ],
+  "answer": "B",
+  "solution": "F = qvB sinθ = 4.0×10⁻⁴ N.",
+  "id": "PHY-ME-1055"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A charge moves perpendicular to a magnetic field. If the magnetic field is halved with all other quantities held constant, what happens to the magnetic force?",
+  "options": [
+   "It remains unchanged",
+   "It doubles",
+   "It is halved",
+   "It becomes one-quarter of its value"
+  ],
+  "answer": "C",
+  "solution": "magnetic force ∝ (magnetic field)^(1), so changing the magnetic field by a factor 1/2 changes the magnetic force by 1/2^(1) = 1/2.",
+  "id": "PHY-ME-1056"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A charge moves perpendicular to a magnetic field. If the magnetic field is increased five-fold with all other quantities held constant, what happens to the magnetic force?",
+  "options": [
+   "It becomes five times as large",
+   "It remains unchanged",
+   "It becomes ten times as large",
+   "It becomes one-fifth of its value"
+  ],
+  "answer": "A",
+  "solution": "magnetic force ∝ (magnetic field)^(1), so changing the magnetic field by a factor 5 changes the magnetic force by 5^(1) = 5.",
+  "id": "PHY-ME-1057"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the inductance?",
+  "options": [
+   "L = Φ/NI",
+   "L = I/NΦ",
+   "L = NI/Φ",
+   "L = NΦ/I"
+  ],
+  "answer": "D",
+  "solution": "Inductance = L = NΦ/I.",
+  "id": "PHY-ME-1058"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Two parallel wires carrying currents in the same direction",
+  "options": [
+   "attract each other",
+   "exert zero net force",
+   "do not interact",
+   "repel each other"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is attract each other.",
+  "id": "PHY-ME-1059"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "velocity selector",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In a velocity selector, an electric field of 1.0×10⁵ V/m and a perpendicular magnetic field of 0.05 T are applied. What speed do the undeflected charges have?",
+  "options": [
+   "2.0×10⁶ m/s",
+   "1.0×10⁶ m/s",
+   "5.0×10⁻⁷ m/s",
+   "4.0×10⁶ m/s"
+  ],
+  "answer": "A",
+  "solution": "qE = qvB ⇒ v = E/B = 2.0×10⁶ m/s.",
+  "id": "PHY-ME-1060"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "applied magnetism",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A mass spectrograph deflects singly charged ions in a magnetic field. For the same speed, heavier isotopes",
+  "options": [
+   "follow circles of smaller radius",
+   "move in straight lines",
+   "have the same radius",
+   "follow circles of larger radius"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is follow circles of larger radius.",
+  "id": "PHY-ME-1061"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "force on a current-carrying wire",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A straight wire of length 5 m carries a current of 1 A in a uniform magnetic field of 0.2 T. What is the force on the wire when it is perpendicular to the field?",
+  "options": [
+   "10 N",
+   "0.04 N",
+   "1 N",
+   "0.5 N"
+  ],
+  "answer": "C",
+  "solution": "F = BIL sinθ = 1 N.",
+  "id": "PHY-ME-1062"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A rod moves across a magnetic field (ε = BLv). If the speed is increased ten-fold with all other quantities held constant, what happens to the induced emf?",
+  "options": [
+   "It becomes one-tenth of its value",
+   "It becomes ten times as large",
+   "It becomes five times as large",
+   "It remains unchanged"
+  ],
+  "answer": "B",
+  "solution": "induced emf ∝ (speed)^(1), so changing the speed by a factor 10 changes the induced emf by 10^(1) = 10.",
+  "id": "PHY-ME-1063"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The transformer works on the principle of",
+  "options": [
+   "self-induction",
+   "the Hall effect",
+   "Ohm's law",
+   "mutual induction"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is mutual induction.",
+  "id": "PHY-ME-1064"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The magnetic force on a moving charge does",
+  "options": [
+   "work equal to qvB",
+   "negative work",
+   "positive work",
+   "no work"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is no work.",
+  "id": "PHY-ME-1065"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "What are the dimensions of energy stored in an inductor?",
+  "options": [
+   "MT⁻²A⁻¹",
+   "ML²T⁻³A⁻¹",
+   "MLT⁻²A⁻²",
+   "ML²T⁻²"
+  ],
+  "answer": "D",
+  "solution": "Dimensions of energy stored in an inductor: ML²T⁻².",
+  "id": "PHY-ME-1066"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "circular path of a charge",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A proton moves at 1.0×10⁵ m/s perpendicular to a uniform magnetic field of 0.1 T. What is the radius of its circular path? (e = 1.6 × 10⁻¹⁹ C, m = 1.67×10⁻²⁷ kg.)",
+  "options": [
+   "1.04×10⁻² m",
+   "2.09×10⁻² m",
+   "1.04×10⁻⁴ m",
+   "6.56×10⁻² m"
+  ],
+  "answer": "A",
+  "solution": "r = mv/qB = 1.04×10⁻² m.",
+  "id": "PHY-ME-1067"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Soft iron is used for electromagnet cores because it has",
+  "options": [
+   "high coercivity",
+   "high resistance",
+   "low permeability",
+   "high permeability and low retentivity"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is high permeability and low retentivity.",
+  "id": "PHY-ME-1068"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "circular path of a charge",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A proton moves at 5.0×10⁶ m/s perpendicular to a uniform magnetic field of 1 T. What is the radius of its circular path? (e = 1.6 × 10⁻¹⁹ C, m = 1.67×10⁻²⁷ kg.)",
+  "options": [
+   "5.22×10⁻² m",
+   "2.61×10⁻² m",
+   "1.92×10¹ m",
+   "3.28×10⁻¹ m"
+  ],
+  "answer": "A",
+  "solution": "r = mv/qB = 5.22×10⁻² m.",
+  "id": "PHY-ME-1069"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If the speed of a conductor moving in a magnetic field is doubled, the induced emf",
+  "options": [
+   "doubles",
+   "quadruples",
+   "stays the same",
+   "halves"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is doubles.",
+  "id": "PHY-ME-1070"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "force on a charge",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 3 µC charge moves at 1000 m/s perpendicular to a magnetic field of 0.05 T. What is the magnitude of the magnetic force on it?",
+  "options": [
+   "3.0×10⁻⁴ N",
+   "1.5×10² N",
+   "1.5×10⁻⁴ N",
+   "7.5×10⁻⁵ N"
+  ],
+  "answer": "C",
+  "solution": "F = qvB sinθ = 1.5×10⁻⁴ N.",
+  "id": "PHY-ME-1071"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A long straight wire carries current. If the current is doubled with all other quantities held constant, what happens to the magnetic field at a fixed point?",
+  "options": [
+   "It becomes four times as large",
+   "It doubles",
+   "It is halved",
+   "It remains unchanged"
+  ],
+  "answer": "B",
+  "solution": "magnetic field at a fixed point ∝ (current)^(1), so changing the current by a factor 2 changes the magnetic field at a fixed point by 2^(1) = 2.",
+  "id": "PHY-ME-1072"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "flux and Faraday's law",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A coil of 100 turns experiences a change in magnetic flux of 0.05 Wb in 0.5 s. What is the magnitude of the induced emf?",
+  "options": [
+   "0.1 V",
+   "10 V",
+   "1000 V",
+   "20 V"
+  ],
+  "answer": "B",
+  "solution": "ε = NΔΦ/Δt = 10 V.",
+  "id": "PHY-ME-1073"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "field of a wire/solenoid/loop",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A circular coil of 1 turns and radius 0.05 m carries a current of 2 A. What is the magnetic field at its centre? (μ₀ = 4π × 10⁻⁷ T·m/A.)",
+  "options": [
+   "2.51×10⁻⁵ T",
+   "5.03×10⁻⁵ T",
+   "8.0×10⁻⁶ T",
+   "1.26×10⁻⁵ T"
+  ],
+  "answer": "A",
+  "solution": "B = μ₀NI/2R = 2.51×10⁻⁵ T.",
+  "id": "PHY-ME-1074"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of inductance?",
+  "options": [
+   "J",
+   "H",
+   "T",
+   "Wb"
+  ],
+  "answer": "B",
+  "solution": "Inductance has SI unit H.",
+  "id": "PHY-ME-1075"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A charge moves in a circle in a magnetic field, r = mv/qB. If the speed is doubled with all other quantities held constant, what happens to the radius of the path?",
+  "options": [
+   "It becomes four times as large",
+   "It is halved",
+   "It remains unchanged",
+   "It doubles"
+  ],
+  "answer": "D",
+  "solution": "radius of the path ∝ (speed)^(1), so changing the speed by a factor 2 changes the radius of the path by 2^(1) = 2.",
+  "id": "PHY-ME-1076"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "flux and Faraday's law",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A conducting rod of length 1 m moves at 20 m/s in a uniform magnetic field of 0.5 T. The rod, velocity and field are mutually perpendicular. What is the induced emf?",
+  "options": [
+   "20 V",
+   "10 V",
+   "5 V",
+   "0.025 V"
+  ],
+  "answer": "B",
+  "solution": "ε = BLv = 10 V.",
+  "id": "PHY-ME-1077"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A long straight wire carries current. If the distance from the wire is doubled with all other quantities held constant, what happens to the magnetic field?",
+  "options": [
+   "It doubles",
+   "It becomes one-quarter of its value",
+   "It remains unchanged",
+   "It is halved"
+  ],
+  "answer": "D",
+  "solution": "magnetic field ∝ (distance from the wire)^(-1), so changing the distance from the wire by a factor 2 changes the magnetic field by 2^(-1) = 1/2.",
+  "id": "PHY-ME-1078"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A charged particle moving perpendicular to a uniform magnetic field follows",
+  "options": [
+   "a circular path",
+   "a spiral outward",
+   "a parabola",
+   "a straight line"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is a circular path.",
+  "id": "PHY-ME-1079"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "applied magnetism",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A 50 Hz AC generator is replaced by one of the same design but turning twice as fast. The peak emf",
+  "options": [
+   "remains the same",
+   "quadruples",
+   "halves",
+   "doubles"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is doubles.",
+  "id": "PHY-ME-1080"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of energy stored in an inductor?",
+  "options": [
+   "H",
+   "T",
+   "V",
+   "J"
+  ],
+  "answer": "D",
+  "solution": "Energy stored in an inductor has SI unit J.",
+  "id": "PHY-ME-1081"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A generator converts",
+  "options": [
+   "electrical energy into mechanical energy",
+   "mechanical energy into electrical energy",
+   "heat to light",
+   "light to electrical energy"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is mechanical energy into electrical energy.",
+  "id": "PHY-ME-1082"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "force on a charge",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 2 µC charge moves at 1.0×10⁵ m/s perpendicular to a magnetic field of 1 T. What is the magnitude of the magnetic force on it?",
+  "options": [
+   "0.2 N",
+   "0.4 N",
+   "0.1 N",
+   "200000 N"
+  ],
+  "answer": "A",
+  "solution": "F = qvB sinθ = 0.2 N.",
+  "id": "PHY-ME-1083"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A rod moves across a magnetic field (ε = BLv). If the speed is doubled with all other quantities held constant, what happens to the induced emf?",
+  "options": [
+   "It is halved",
+   "It doubles",
+   "It remains unchanged",
+   "It becomes four times as large"
+  ],
+  "answer": "B",
+  "solution": "induced emf ∝ (speed)^(1), so changing the speed by a factor 2 changes the induced emf by 2^(1) = 2.",
+  "id": "PHY-ME-1084"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The commutator in a DC motor",
+  "options": [
+   "stores energy",
+   "reverses the current every half turn",
+   "increases the voltage",
+   "cools the coil"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is reverses the current every half turn.",
+  "id": "PHY-ME-1085"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "field of a wire/solenoid/loop",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A circular coil of 10 turns and radius 0.05 m carries a current of 1 A. What is the magnetic field at its centre? (μ₀ = 4π × 10⁻⁷ T·m/A.)",
+  "options": [
+   "6.28×10⁻⁵ T",
+   "1.26×10⁻⁴ T",
+   "2.51×10⁻⁴ T",
+   "1.26×10⁻⁵ T"
+  ],
+  "answer": "B",
+  "solution": "B = μ₀NI/2R = 1.26×10⁻⁴ T.",
+  "id": "PHY-ME-1086"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The magnetic flux through a surface is zero when the surface is",
+  "options": [
+   "at 60° to the field",
+   "in a strong field",
+   "perpendicular to the field",
+   "parallel to the field"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is parallel to the field.",
+  "id": "PHY-ME-1087"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A charge moves in a circle in a magnetic field, r = mv/qB. If the speed is reduced to one-third with all other quantities held constant, what happens to the radius of the path?",
+  "options": [
+   "It becomes one-ninth of its value",
+   "It becomes one-third of its value",
+   "It remains unchanged",
+   "It triples"
+  ],
+  "answer": "B",
+  "solution": "radius of the path ∝ (speed)^(1), so changing the speed by a factor 1/3 changes the radius of the path by 1/3^(1) = 1/3.",
+  "id": "PHY-ME-1088"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "flux and Faraday's law",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A generator coil of 100 turns and area 0.02 m² rotates at an angular speed of 100 rad/s in a field of 0.5 T. What is the peak emf produced?",
+  "options": [
+   "200 V",
+   "100 V",
+   "5000 V",
+   "0.01 V"
+  ],
+  "answer": "B",
+  "solution": "ε₀ = NBAω = 100 V.",
+  "id": "PHY-ME-1089"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "field of a wire/solenoid/loop",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A long solenoid has 500 turns per metre and carries a current of 5 A. What is the magnetic field inside it? (μ₀ = 4π × 10⁻⁷ T·m/A.)",
+  "options": [
+   "6.28×10⁻³ T",
+   "1.57×10⁻³ T",
+   "1.26×10⁻⁴ T",
+   "3.14×10⁻³ T"
+  ],
+  "answer": "D",
+  "solution": "B = μ₀nI = 3.14×10⁻³ T.",
+  "id": "PHY-ME-1090"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "force on a charge",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 1 µC charge moves at 1000 m/s perpendicular to a magnetic field of 2 T. What is the magnitude of the magnetic force on it?",
+  "options": [
+   "4.0×10⁻³ N",
+   "2.0×10³ N",
+   "2.0×10⁻³ N",
+   "2.0×10⁻⁹ N"
+  ],
+  "answer": "C",
+  "solution": "F = qvB sinθ = 2.0×10⁻³ N.",
+  "id": "PHY-ME-1091"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "An inductor connected to a DC source for a long time behaves as",
+  "options": [
+   "a capacitor",
+   "an open circuit",
+   "a plain wire (zero opposition at steady state)",
+   "a battery"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is a plain wire (zero opposition at steady state).",
+  "id": "PHY-ME-1092"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "inductance",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "How much energy is stored in the magnetic field of a 2 H inductor carrying 10 A?",
+  "options": [
+   "10 J",
+   "100 J",
+   "20 J",
+   "200 J"
+  ],
+  "answer": "B",
+  "solution": "U = ½LI² = 100 J.",
+  "id": "PHY-ME-1093"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A dot (•) in an electromagnetic diagram conventionally represents current flowing",
+  "options": [
+   "out of the plane of the paper",
+   "in a loop",
+   "parallel to the plane of the paper",
+   "into the plane of the paper"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is out of the plane of the paper.",
+  "id": "PHY-ME-1094"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "field of a wire/solenoid/loop",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the magnetic field at a distance of 0.1 m from a long straight wire carrying 20 A? (μ₀ = 4π × 10⁻⁷ T·m/A.)",
+  "options": [
+   "8.0×10⁻⁵ T",
+   "1.26×10⁻⁴ T",
+   "2.51×10⁻⁴ T",
+   "4.0×10⁻⁵ T"
+  ],
+  "answer": "D",
+  "solution": "B = μ₀I/2πr = 4.0×10⁻⁵ T.",
+  "id": "PHY-ME-1095"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The unit of magnetic flux density, the tesla, can be written as",
+  "options": [
+   "N·A/m",
+   "A/(N·m)",
+   "N·m/A",
+   "N/(A·m)"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is N/(A·m).",
+  "id": "PHY-ME-1096"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "applied magnetism",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A magnet is pushed into a coil connected to a galvanometer. If it is pushed in faster, the galvanometer deflection",
+  "options": [
+   "increases",
+   "decreases",
+   "stays the same",
+   "reverses"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is increases.",
+  "id": "PHY-ME-1097"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "circular path of a charge",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "An electron moves at 1.0×10⁶ m/s perpendicular to a uniform magnetic field of 0.05 T. What is the radius of its circular path? (e = 1.6 × 10⁻¹⁹ C, m = 9.11×10⁻³¹ kg.)",
+  "options": [
+   "5.69×10⁻⁵ m",
+   "1.14×10⁻⁴ m",
+   "8.78×10³ m",
+   "2.85×10⁻⁷ m"
+  ],
+  "answer": "B",
+  "solution": "r = mv/qB = 1.14×10⁻⁴ m.",
+  "id": "PHY-ME-1098"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "flux and Faraday's law",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A conducting rod of length 2 m moves at 2 m/s in a uniform magnetic field of 0.1 T. The rod, velocity and field are mutually perpendicular. What is the induced emf?",
+  "options": [
+   "0.4 V",
+   "0.1 V",
+   "0.025 V",
+   "0.2 V"
+  ],
+  "answer": "A",
+  "solution": "ε = BLv = 0.4 V.",
+  "id": "PHY-ME-1099"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "field of a wire/solenoid/loop",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the magnetic field at a distance of 0.1 m from a long straight wire carrying 1 A? (μ₀ = 4π × 10⁻⁷ T·m/A.)",
+  "options": [
+   "6.28×10⁻⁶ T",
+   "1.0×10⁻⁶ T",
+   "2.0×10⁻⁶ T",
+   "1.26×10⁻⁵ T"
+  ],
+  "answer": "C",
+  "solution": "B = μ₀I/2πr = 2.0×10⁻⁶ T.",
+  "id": "PHY-ME-1100"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A charge moves perpendicular to a magnetic field. If the magnetic field is reduced to one-quarter with all other quantities held constant, what happens to the magnetic force?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It is halved",
+   "It remains unchanged",
+   "It becomes four times as large"
+  ],
+  "answer": "A",
+  "solution": "magnetic force ∝ (magnetic field)^(1), so changing the magnetic field by a factor 1/4 changes the magnetic force by 1/4^(1) = 1/4.",
+  "id": "PHY-ME-1101"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "An inductor stores energy U = ½LI². If the current is tripled with all other quantities held constant, what happens to the stored energy?",
+  "options": [
+   "It becomes one-third of its value",
+   "It becomes nine times as large",
+   "It becomes one-ninth of its value",
+   "It triples"
+  ],
+  "answer": "B",
+  "solution": "stored energy ∝ (current)^(2), so changing the current by a factor 3 changes the stored energy by 3^(2) = 9.",
+  "id": "PHY-ME-1102"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In Lenz's law, the minus sign in Faraday's law indicates",
+  "options": [
+   "the flux is zero",
+   "the induced emf opposes the change in flux",
+   "charge is lost",
+   "the emf is negative"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is the induced emf opposes the change in flux.",
+  "id": "PHY-ME-1103"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "An inductor stores energy U = ½LI². If the current is reduced to one-third with all other quantities held constant, what happens to the stored energy?",
+  "options": [
+   "It becomes one-third of its value",
+   "It remains unchanged",
+   "It becomes one-ninth of its value",
+   "It becomes nine times as large"
+  ],
+  "answer": "C",
+  "solution": "stored energy ∝ (current)^(2), so changing the current by a factor 1/3 changes the stored energy by 1/3^(2) = 1/9.",
+  "id": "PHY-ME-1104"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "inductance",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "The current through a 0.1 H inductor changes by 1 A in 0.5 s. What is the magnitude of the induced emf?",
+  "options": [
+   "0.2 V",
+   "20 V",
+   "0.05 V",
+   "0.1 V"
+  ],
+  "answer": "A",
+  "solution": "ε = L ΔI/Δt = 0.2 V.",
+  "id": "PHY-ME-1105"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The direction of the magnetic force on a current-carrying conductor is given by",
+  "options": [
+   "Fleming's right-hand rule",
+   "Ohm's law",
+   "Lenz's law",
+   "Fleming's left-hand rule"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is Fleming's left-hand rule.",
+  "id": "PHY-ME-1106"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "force on a current-carrying wire",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A straight wire of length 5 m carries a current of 5 A in a uniform magnetic field of 0.05 T. What is the force on the wire when it is at 30° to the field?",
+  "options": [
+   "1.25 N",
+   "1.08 N",
+   "0.312 N",
+   "0.625 N"
+  ],
+  "answer": "D",
+  "solution": "F = BIL sinθ = 0.625 N.",
+  "id": "PHY-ME-1107"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A rod moves across a magnetic field (ε = BLv). If the length is halved with all other quantities held constant, what happens to the induced emf?",
+  "options": [
+   "It remains unchanged",
+   "It doubles",
+   "It becomes one-quarter of its value",
+   "It is halved"
+  ],
+  "answer": "D",
+  "solution": "induced emf ∝ (length)^(1), so changing the length by a factor 1/2 changes the induced emf by 1/2^(1) = 1/2.",
+  "id": "PHY-ME-1108"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "applied magnetism",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A moving-coil galvanometer needle deflects when current flows because",
+  "options": [
+   "the magnet heats up",
+   "the coil in the magnetic field experiences a torque",
+   "the coil expands",
+   "charges accumulate on the coil"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is the coil in the magnetic field experiences a torque.",
+  "id": "PHY-ME-1109"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "flux and Faraday's law",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A generator coil of 200 turns and area 0.01 m² rotates at an angular speed of 314 rad/s in a field of 0.5 T. What is the peak emf produced?",
+  "options": [
+   "314 V",
+   "0.00318 V",
+   "31400 V",
+   "628 V"
+  ],
+  "answer": "A",
+  "solution": "ε₀ = NBAω = 314 V.",
+  "id": "PHY-ME-1110"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A long straight wire carries current. If the current is increased five-fold with all other quantities held constant, what happens to the magnetic field at a fixed point?",
+  "options": [
+   "It remains unchanged",
+   "It becomes ten times as large",
+   "It becomes five times as large",
+   "It becomes one-fifth of its value"
+  ],
+  "answer": "C",
+  "solution": "magnetic field at a fixed point ∝ (current)^(1), so changing the current by a factor 5 changes the magnetic field at a fixed point by 5^(1) = 5.",
+  "id": "PHY-ME-1111"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "flux and Faraday's law",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A conducting rod of length 0.2 m moves at 20 m/s in a uniform magnetic field of 0.05 T. The rod, velocity and field are mutually perpendicular. What is the induced emf?",
+  "options": [
+   "0.1 V",
+   "0.0125 V",
+   "0.4 V",
+   "0.2 V"
+  ],
+  "answer": "D",
+  "solution": "ε = BLv = 0.2 V.",
+  "id": "PHY-ME-1112"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A rod moves across a magnetic field (ε = BLv). If the speed is quadrupled with all other quantities held constant, what happens to the induced emf?",
+  "options": [
+   "It becomes sixteen times as large",
+   "It becomes four times as large",
+   "It becomes eight times as large",
+   "It doubles"
+  ],
+  "answer": "B",
+  "solution": "induced emf ∝ (speed)^(1), so changing the speed by a factor 4 changes the induced emf by 4^(1) = 4.",
+  "id": "PHY-ME-1113"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The induced emf in a coil is zero when the flux through it",
+  "options": [
+   "is constant",
+   "is changing",
+   "is reversing rapidly",
+   "is large"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is is constant.",
+  "id": "PHY-ME-1114"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "torque on a coil",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A flat coil of 10 turns and area 0.05 m² carries a current of 5 A and its plane is parallel to a uniform magnetic field of 1 T. What is the maximum torque on the coil?",
+  "options": [
+   "5 N·m",
+   "2.5 N·m",
+   "50 N·m",
+   "1000 N·m"
+  ],
+  "answer": "B",
+  "solution": "τ_max = NIAB = 2.5 N·m.",
+  "id": "PHY-ME-1115"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "An electron moving in a magnetic field experiences no force if",
+  "options": [
+   "its speed is large",
+   "it moves along the field",
+   "its charge is small",
+   "it moves perpendicular to the field"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is it moves along the field.",
+  "id": "PHY-ME-1116"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Fleming's right-hand rule is used to find the direction of",
+  "options": [
+   "magnetic field",
+   "electric field",
+   "induced current",
+   "force on a conductor"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is induced current.",
+  "id": "PHY-ME-1117"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The torque on a coil in a uniform field is zero when the plane of the coil is",
+  "options": [
+   "perpendicular to the field",
+   "at 30°",
+   "at 45°",
+   "parallel to the field"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is perpendicular to the field.",
+  "id": "PHY-ME-1118"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "inductance",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "How much energy is stored in the magnetic field of a 0.1 H inductor carrying 1 A?",
+  "options": [
+   "0.075 J",
+   "0.1 J",
+   "0.05 J",
+   "0.025 J"
+  ],
+  "answer": "C",
+  "solution": "U = ½LI² = 0.05 J.",
+  "id": "PHY-ME-1119"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "force on a current-carrying wire",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A straight wire of length 0.5 m carries a current of 1 A in a uniform magnetic field of 0.5 T. What is the force on the wire when it is perpendicular to the field?",
+  "options": [
+   "0.25 N",
+   "0.5 N",
+   "1 N",
+   "0.125 N"
+  ],
+  "answer": "A",
+  "solution": "F = BIL sinθ = 0.25 N.",
+  "id": "PHY-ME-1120"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "force on a charge",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 2 µC charge moves at 1.0×10⁶ m/s perpendicular to a magnetic field of 0.05 T. What is the magnitude of the magnetic force on it?",
+  "options": [
+   "0.2 N",
+   "40 N",
+   "0.1 N",
+   "100000 N"
+  ],
+  "answer": "C",
+  "solution": "F = qvB sinθ = 0.1 N.",
+  "id": "PHY-ME-1121"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "inductance",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "How much energy is stored in the magnetic field of a 5 H inductor carrying 5 A?",
+  "options": [
+   "125 J",
+   "31.2 J",
+   "62.5 J",
+   "25 J"
+  ],
+  "answer": "C",
+  "solution": "U = ½LI² = 62.5 J.",
+  "id": "PHY-ME-1122"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "force on a current-carrying wire",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A straight wire of length 0.5 m carries a current of 1 A in a uniform magnetic field of 0.02 T. What is the force on the wire when it is perpendicular to the field?",
+  "options": [
+   "0.02 N",
+   "0.01 N",
+   "0.1 N",
+   "0.04 N"
+  ],
+  "answer": "B",
+  "solution": "F = BIL sinθ = 0.01 N.",
+  "id": "PHY-ME-1123"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Two parallel wires carrying currents in opposite directions",
+  "options": [
+   "attract each other",
+   "rotate",
+   "do not interact",
+   "repel each other"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is repel each other.",
+  "id": "PHY-ME-1124"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "field of a wire/solenoid/loop",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A long solenoid has 2000 turns per metre and carries a current of 0.5 A. What is the magnetic field inside it? (μ₀ = 4π × 10⁻⁷ T·m/A.)",
+  "options": [
+   "1.26×10⁻³ T",
+   "3.14×10⁻¹⁰ T",
+   "6.28×10⁻⁴ T",
+   "2.51×10⁻³ T"
+  ],
+  "answer": "A",
+  "solution": "B = μ₀nI = 1.26×10⁻³ T.",
+  "id": "PHY-ME-1125"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The SI unit of magnetic field is the",
+  "options": [
+   "gauss",
+   "weber",
+   "tesla",
+   "henry"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is tesla.",
+  "id": "PHY-ME-1126"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A long straight wire carries current. If the current is halved with all other quantities held constant, what happens to the magnetic field at a fixed point?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It remains unchanged",
+   "It is halved",
+   "It doubles"
+  ],
+  "answer": "C",
+  "solution": "magnetic field at a fixed point ∝ (current)^(1), so changing the current by a factor 1/2 changes the magnetic field at a fixed point by 1/2^(1) = 1/2.",
+  "id": "PHY-ME-1127"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "field of a wire/solenoid/loop",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A long solenoid has 1000 turns per metre and carries a current of 0.5 A. What is the magnetic field inside it? (μ₀ = 4π × 10⁻⁷ T·m/A.)",
+  "options": [
+   "6.28×10⁻⁴ T",
+   "2.51×10⁻³ T",
+   "1.26×10⁻³ T",
+   "3.14×10⁻⁴ T"
+  ],
+  "answer": "A",
+  "solution": "B = μ₀nI = 6.28×10⁻⁴ T.",
+  "id": "PHY-ME-1128"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "force on a charge",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 10 µC charge moves at 1.0×10⁶ m/s perpendicular to a magnetic field of 0.01 T. What is the magnitude of the magnetic force on it?",
+  "options": [
+   "0.2 N",
+   "0.1 N",
+   "100000 N",
+   "1000 N"
+  ],
+  "answer": "B",
+  "solution": "F = qvB sinθ = 0.1 N.",
+  "id": "PHY-ME-1129"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A coil with more turns in a changing magnetic flux produces",
+  "options": [
+   "the same emf",
+   "a greater induced emf",
+   "a smaller induced emf",
+   "no emf"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is a greater induced emf.",
+  "id": "PHY-ME-1130"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A coil carries current in a uniform field (τ = NIAB). If the number of turns is increased five-fold with all other quantities held constant, what happens to the torque?",
+  "options": [
+   "It becomes one-fifth of its value",
+   "It remains unchanged",
+   "It becomes ten times as large",
+   "It becomes five times as large"
+  ],
+  "answer": "D",
+  "solution": "torque ∝ (number of turns)^(1), so changing the number of turns by a factor 5 changes the torque by 5^(1) = 5.",
+  "id": "PHY-ME-1131"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Self-inductance of a coil depends on",
+  "options": [
+   "the current in it",
+   "the time",
+   "the potential applied",
+   "its number of turns, area and core material"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is its number of turns, area and core material.",
+  "id": "PHY-ME-1132"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the energy stored in an inductor?",
+  "options": [
+   "U = LI²",
+   "U = ½LI",
+   "U = ½LI²",
+   "U = ½L²I"
+  ],
+  "answer": "C",
+  "solution": "Energy stored in an inductor = U = ½LI².",
+  "id": "PHY-ME-1133"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "An inductor stores energy U = ½LI². If the current is halved with all other quantities held constant, what happens to the stored energy?",
+  "options": [
+   "It remains unchanged",
+   "It doubles",
+   "It becomes one-quarter of its value",
+   "It becomes one-eighth of its value"
+  ],
+  "answer": "C",
+  "solution": "stored energy ∝ (current)^(2), so changing the current by a factor 1/2 changes the stored energy by 1/2^(2) = 1/4.",
+  "id": "PHY-ME-1134"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "force on a current-carrying wire",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A straight wire of length 0.5 m carries a current of 1 A in a uniform magnetic field of 0.2 T. What is the force on the wire when it is at 30° to the field?",
+  "options": [
+   "0.05 N",
+   "0.0866 N",
+   "0.1 N",
+   "1 N"
+  ],
+  "answer": "A",
+  "solution": "F = BIL sinθ = 0.05 N.",
+  "id": "PHY-ME-1135"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "An inductor stores energy U = ½LI². If the current is quadrupled with all other quantities held constant, what happens to the stored energy?",
+  "options": [
+   "It becomes sixteen times as large",
+   "It becomes eight times as large",
+   "It becomes one-quarter of its value",
+   "It remains unchanged"
+  ],
+  "answer": "A",
+  "solution": "stored energy ∝ (current)^(2), so changing the current by a factor 4 changes the stored energy by 4^(2) = 16.",
+  "id": "PHY-ME-1136"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Magnetic field lines",
+  "options": [
+   "start from north poles and never end",
+   "form closed loops",
+   "never form loops",
+   "start and end on charges"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is form closed loops.",
+  "id": "PHY-ME-1137"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "An inductor stores energy U = ½LI². If the current is doubled with all other quantities held constant, what happens to the stored energy?",
+  "options": [
+   "It remains unchanged",
+   "It becomes four times as large",
+   "It doubles",
+   "It becomes sixteen times as large"
+  ],
+  "answer": "B",
+  "solution": "stored energy ∝ (current)^(2), so changing the current by a factor 2 changes the stored energy by 2^(2) = 4.",
+  "id": "PHY-ME-1138"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A rod moves across a magnetic field (ε = BLv). If the speed is tripled with all other quantities held constant, what happens to the induced emf?",
+  "options": [
+   "It becomes nine times as large",
+   "It becomes six times as large",
+   "It triples",
+   "It remains unchanged"
+  ],
+  "answer": "C",
+  "solution": "induced emf ∝ (speed)^(1), so changing the speed by a factor 3 changes the induced emf by 3^(1) = 3.",
+  "id": "PHY-ME-1139"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The magnitude of the force on a charge moving with velocity v in a magnetic field B is",
+  "options": [
+   "qv/B",
+   "qvB sinθ",
+   "qvB cosθ",
+   "qvB"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is qvB sinθ.",
+  "id": "PHY-ME-1140"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A long straight wire carries current. If the distance from the wire is quadrupled with all other quantities held constant, what happens to the magnetic field?",
+  "options": [
+   "It remains unchanged",
+   "It becomes one-sixteenth of its value",
+   "It becomes four times as large",
+   "It becomes one-quarter of its value"
+  ],
+  "answer": "D",
+  "solution": "magnetic field ∝ (distance from the wire)^(-1), so changing the distance from the wire by a factor 4 changes the magnetic field by 4^(-1) = 1/4.",
+  "id": "PHY-ME-1141"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "inductance",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "The current through a 0.5 H inductor changes by 4 A in 0.1 s. What is the magnitude of the induced emf?",
+  "options": [
+   "40 V",
+   "20 V",
+   "10 V",
+   "0.0125 V"
+  ],
+  "answer": "B",
+  "solution": "ε = L ΔI/Δt = 20 V.",
+  "id": "PHY-ME-1142"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Mutual induction is the production of an emf in one coil due to",
+  "options": [
+   "heating",
+   "gravity",
+   "a changing current in a neighbouring coil",
+   "a constant current in the same coil"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is a changing current in a neighbouring coil.",
+  "id": "PHY-ME-1143"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Lenz's law is a consequence of conservation of",
+  "options": [
+   "mass",
+   "momentum",
+   "charge",
+   "energy"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is energy.",
+  "id": "PHY-ME-1144"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The energy stored in an inductor is in the form of",
+  "options": [
+   "electric field energy",
+   "heat",
+   "magnetic field energy",
+   "chemical energy"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is magnetic field energy.",
+  "id": "PHY-ME-1145"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Magnetic field lines outside a bar magnet go from",
+  "options": [
+   "the poles inwards",
+   "south to north pole",
+   "the centre outwards",
+   "north to south pole"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is north to south pole.",
+  "id": "PHY-ME-1146"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "force on a charge",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 10 µC charge moves at 5000 m/s perpendicular to a magnetic field of 1 T. What is the magnitude of the magnetic force on it?",
+  "options": [
+   "0.025 N",
+   "0.1 N",
+   "50000 N",
+   "0.05 N"
+  ],
+  "answer": "D",
+  "solution": "F = qvB sinθ = 0.05 N.",
+  "id": "PHY-ME-1147"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "When a charged particle moves parallel to a uniform magnetic field its path is",
+  "options": [
+   "a spiral",
+   "a parabola",
+   "a straight line",
+   "a circle"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is a straight line.",
+  "id": "PHY-ME-1148"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Mutual inductance between two coils depends on",
+  "options": [
+   "the colour of the wire",
+   "only the voltage",
+   "only the current",
+   "their geometry, separation and core"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is their geometry, separation and core.",
+  "id": "PHY-ME-1149"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The magnetic field around a straight current-carrying wire consists of",
+  "options": [
+   "straight lines parallel to the wire",
+   "radial lines",
+   "concentric circles around the wire",
+   "no definite pattern"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is concentric circles around the wire.",
+  "id": "PHY-ME-1150"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The velocity of charges that pass undeflected through crossed fields E and B is",
+  "options": [
+   "B/E",
+   "E/B",
+   "EB",
+   "E²/B"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is E/B.",
+  "id": "PHY-ME-1151"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "What are the dimensions of inductance?",
+  "options": [
+   "ML²T⁻²A⁻²",
+   "MLT⁻²A⁻²",
+   "ML²T⁻²A⁻¹",
+   "MLT⁻²"
+  ],
+  "answer": "A",
+  "solution": "Dimensions of inductance: ML²T⁻²A⁻².",
+  "id": "PHY-ME-1152"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "An inductor stores energy U = ½LI². If the current is reduced to one-quarter with all other quantities held constant, what happens to the stored energy?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It becomes one-sixteenth of its value",
+   "It becomes one-eighth of its value",
+   "It becomes sixteen times as large"
+  ],
+  "answer": "B",
+  "solution": "stored energy ∝ (current)^(2), so changing the current by a factor 1/4 changes the stored energy by 1/4^(2) = 1/16.",
+  "id": "PHY-ME-1153"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A coil carries current in a uniform field (τ = NIAB). If the current is reduced to one-third with all other quantities held constant, what happens to the torque?",
+  "options": [
+   "It becomes one-third of its value",
+   "It remains unchanged",
+   "It triples",
+   "It becomes one-ninth of its value"
+  ],
+  "answer": "A",
+  "solution": "torque ∝ (current)^(1), so changing the current by a factor 1/3 changes the torque by 1/3^(1) = 1/3.",
+  "id": "PHY-ME-1154"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "circular path of a charge",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "An electron moves at 5.0×10⁶ m/s perpendicular to a uniform magnetic field of 0.5 T. What is the radius of its circular path? (e = 1.6 × 10⁻¹⁹ C, m = 9.11×10⁻³¹ kg.)",
+  "options": [
+   "1.42×10⁻⁵ m",
+   "5.69×10⁻⁵ m",
+   "1.76×10⁴ m",
+   "1.14×10⁻⁴ m"
+  ],
+  "answer": "B",
+  "solution": "r = mv/qB = 5.69×10⁻⁵ m.",
+  "id": "PHY-ME-1155"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "applied magnetism",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A long solenoid is wound with more turns per metre carrying the same current. The magnetic field inside it",
+  "options": [
+   "is unchanged",
+   "decreases",
+   "reverses",
+   "increases"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is increases.",
+  "id": "PHY-ME-1156"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the magnetic force on a charge?",
+  "options": [
+   "F = qvB sinθ",
+   "F = qv/B",
+   "F = qB/v",
+   "F = vB/q"
+  ],
+  "answer": "A",
+  "solution": "Magnetic force on a charge = F = qvB sinθ.",
+  "id": "PHY-ME-1157"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of magnetic field (flux density)?",
+  "options": [
+   "T",
+   "N",
+   "J",
+   "T·m/A"
+  ],
+  "answer": "A",
+  "solution": "Magnetic field (flux density) has SI unit T.",
+  "id": "PHY-ME-1158"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "torque on a coil",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A flat coil of 100 turns and area 0.02 m² carries a current of 5 A and its plane is parallel to a uniform magnetic field of 0.1 T. What is the maximum torque on the coil?",
+  "options": [
+   "0.5 N·m",
+   "1 N·m",
+   "10 N·m",
+   "50 N·m"
+  ],
+  "answer": "B",
+  "solution": "τ_max = NIAB = 1 N·m.",
+  "id": "PHY-ME-1159"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "inductance",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "The current through a 2 H inductor changes by 10 A in 0.02 s. What is the magnitude of the induced emf?",
+  "options": [
+   "0.4 V",
+   "2000 V",
+   "0.004 V",
+   "1000 V"
+  ],
+  "answer": "D",
+  "solution": "ε = L ΔI/Δt = 1000 V.",
+  "id": "PHY-ME-1160"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The magnetic force on a charge is zero when the charge moves",
+  "options": [
+   "at 90° to the field",
+   "at 45° to the field",
+   "parallel to the field",
+   "perpendicular to the field"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is parallel to the field.",
+  "id": "PHY-ME-1161"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "torque on a coil",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A coil of 100 turns, area 0.05 m², carrying 0.5 A is placed in a uniform field of 0.1 T with the plane of the coil making an angle of 0° with the field. What is the torque on the coil?",
+  "options": [
+   "0.5 N·m",
+   "0.125 N·m",
+   "0.25 N·m",
+   "100 N·m"
+  ],
+  "answer": "C",
+  "solution": "τ = NIBA cosα (α = angle between the plane and B) = 0.25 N·m.",
+  "id": "PHY-ME-1162"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "One tesla equals one",
+  "options": [
+   "henry per second",
+   "weber per square metre",
+   "newton per ampere",
+   "joule per coulomb"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is weber per square metre.",
+  "id": "PHY-ME-1163"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A moving charge produces",
+  "options": [
+   "only an electric field",
+   "no field",
+   "only a magnetic field",
+   "both electric and magnetic fields"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is both electric and magnetic fields.",
+  "id": "PHY-ME-1164"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "velocity selector",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In a velocity selector, an electric field of 2.0×10³ V/m and a perpendicular magnetic field of 0.1 T are applied. What speed do the undeflected charges have?",
+  "options": [
+   "5.0×10⁻⁵ m/s",
+   "2.0×10² m/s",
+   "2.0×10⁴ m/s",
+   "4.0×10⁴ m/s"
+  ],
+  "answer": "C",
+  "solution": "qE = qvB ⇒ v = E/B = 2.0×10⁴ m/s.",
+  "id": "PHY-ME-1165"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A rod moves across a magnetic field (ε = BLv). If the speed is increased five-fold with all other quantities held constant, what happens to the induced emf?",
+  "options": [
+   "It becomes five times as large",
+   "It becomes one-fifth of its value",
+   "It remains unchanged",
+   "It becomes ten times as large"
+  ],
+  "answer": "A",
+  "solution": "induced emf ∝ (speed)^(1), so changing the speed by a factor 5 changes the induced emf by 5^(1) = 5.",
+  "id": "PHY-ME-1166"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "Which expression correctly relates the magnetic flux Φ through each turn of a coil to its N turns, self-inductance L and current I?",
+  "options": [
+   "Φ = LI/N",
+   "Φ = L/NI",
+   "Φ = NI/L",
+   "Φ = LIN"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is Φ = LI/N.",
+  "id": "PHY-ME-1167"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in N?",
+  "options": [
+   "magnetic flux",
+   "magnetic force on a charge",
+   "energy stored in an inductor",
+   "permeability of free space"
+  ],
+  "answer": "B",
+  "solution": "The SI unit of magnetic force on a charge is N.",
+  "id": "PHY-ME-1168"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Eddy currents can be reduced by",
+  "options": [
+   "increasing the frequency",
+   "laminating the core",
+   "using a thicker solid core",
+   "using a copper core"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is laminating the core.",
+  "id": "PHY-ME-1169"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The self-inductance of a coil is defined as the ratio of",
+  "options": [
+   "the induced emf to the rate of change of current",
+   "the product of induced emf and current",
+   "the induced emf to the current",
+   "the flux to the area"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is the induced emf to the rate of change of current.",
+  "id": "PHY-ME-1170"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A coil carries current in a uniform field (τ = NIAB). If the current is increased ten-fold with all other quantities held constant, what happens to the torque?",
+  "options": [
+   "It remains unchanged",
+   "It becomes one-tenth of its value",
+   "It becomes five times as large",
+   "It becomes ten times as large"
+  ],
+  "answer": "D",
+  "solution": "torque ∝ (current)^(1), so changing the current by a factor 10 changes the torque by 10^(1) = 10.",
+  "id": "PHY-ME-1171"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "force on a charge",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 3 µC charge moves at 1.0×10⁵ m/s at 30° to a magnetic field of 0.01 T. What is the magnitude of the magnetic force on it?",
+  "options": [
+   "2.6×10⁻³ N",
+   "1.5×10⁻³ N",
+   "3.0×10⁻¹³ N",
+   "3.0×10⁻³ N"
+  ],
+  "answer": "B",
+  "solution": "F = qvB sinθ = 1.5×10⁻³ N.",
+  "id": "PHY-ME-1172"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the magnetic field (flux density)?",
+  "options": [
+   "B = F/(qv²)",
+   "B = F/(qv)",
+   "B = Fqv",
+   "B = qv/F"
+  ],
+  "answer": "B",
+  "solution": "Magnetic field (flux density) = B = F/(qv).",
+  "id": "PHY-ME-1173"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "applied magnetism",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A rod moves through a magnetic field at constant velocity. The induced emf is zero when the rod moves",
+  "options": [
+   "perpendicular to the field",
+   "at 90° to the field",
+   "parallel to the field",
+   "at 45° to the field"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is parallel to the field.",
+  "id": "PHY-ME-1174"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A moving-coil galvanometer works on the principle that",
+  "options": [
+   "resistance changes with heat",
+   "a changing flux induces emf",
+   "a charge produces a field",
+   "a current-carrying coil in a magnetic field experiences a torque"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is a current-carrying coil in a magnetic field experiences a torque.",
+  "id": "PHY-ME-1175"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "force on a current-carrying wire",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A straight wire of length 0.5 m carries a current of 1 A in a uniform magnetic field of 0.1 T. What is the force on the wire when it is perpendicular to the field?",
+  "options": [
+   "0.05 N",
+   "0.1 N",
+   "0.025 N",
+   "0.5 N"
+  ],
+  "answer": "A",
+  "solution": "F = BIL sinθ = 0.05 N.",
+  "id": "PHY-ME-1176"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a vector quantity?",
+  "options": [
+   "inductance",
+   "magnetic flux",
+   "energy stored in an inductor",
+   "magnetic field (flux density)"
+  ],
+  "answer": "D",
+  "solution": "Magnetic field (flux density) has both magnitude and direction.",
+  "id": "PHY-ME-1177"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "Which expression gives the energy stored in an inductor?",
+  "options": [
+   "½LI",
+   "½LI²",
+   "½L²I",
+   "LI²"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is ½LI².",
+  "id": "PHY-ME-1178"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A DC motor converts",
+  "options": [
+   "mechanical energy into electrical energy",
+   "electrical energy into mechanical energy",
+   "light into mechanical energy",
+   "heat into electrical energy"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is electrical energy into mechanical energy.",
+  "id": "PHY-ME-1179"
+ },
+ {
+  "topic": "Magnetism & EM Induction",
+  "subtopic": "magnetism formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "Which expression gives the induced emf of a rod of length L moving at speed v perpendicular to field B?",
+  "options": [
+   "BLv/2",
+   "BL/v",
+   "B/Lv",
+   "BLv"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is BLv.",
+  "id": "PHY-ME-1180"
+ }
+]

@@ -1,0 +1,3362 @@
+[
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $2x-3>-8$.",
+  "options": [
+   "$x>-\\dfrac{11}{2}$",
+   "$x<-\\dfrac{5}{2}$",
+   "$x>-\\dfrac{5}{2}$",
+   "$x>\\dfrac{5}{2}$"
+  ],
+  "answer": "C",
+  "solution": "Subtract -3 and divide by 2: $x>-\\dfrac{5}{2}$.",
+  "id": "MATH-OA-1001"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $4x+5>1$?",
+  "options": [
+   "$-9$",
+   "$-4$",
+   "$-10$",
+   "$13$"
+  ],
+  "answer": "D",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1002"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Logarithms and exponents",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Solve $\\log_{4}x=4$.",
+  "options": [
+   "$-256$",
+   "$768$",
+   "$256$",
+   "$257$"
+  ],
+  "answer": "C",
+  "solution": "$x=4^{4}=256$.",
+  "id": "MATH-OA-1003"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A linear programming problem with constraints $x\\ge0$, $y\\ge0$ restricts the solution to the",
+  "options": [
+   "first quadrant",
+   "whole plane",
+   "third quadrant",
+   "second quadrant"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is first quadrant.",
+  "id": "MATH-OA-1004"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Remainder and factor theorems",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the remainder when $x^{3}+x^{2}+5x+3$ is divided by $x+1$.",
+  "options": [
+   "$10$",
+   "$2$",
+   "$-1$",
+   "$-2$"
+  ],
+  "answer": "D",
+  "solution": "Remainder theorem: $f(-1)=-2$.",
+  "id": "MATH-OA-1005"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $4x+6>11$?",
+  "options": [
+   "$0$",
+   "$-8$",
+   "$10$",
+   "$-4$"
+  ],
+  "answer": "C",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1006"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The equation $2x+3y=6$ represents",
+  "options": [
+   "a parabola",
+   "a straight line",
+   "a circle",
+   "an ellipse"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is a straight line.",
+  "id": "MATH-OA-1007"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The system $x+y=2$, $2x+2y=4$ has",
+  "options": [
+   "exactly one solution",
+   "no solution",
+   "exactly two solutions",
+   "infinitely many solutions"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is infinitely many solutions.",
+  "id": "MATH-OA-1008"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear and simultaneous equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $2x+3y=25$ and $1x-4y=-26$, find $x+y$.",
+  "options": [
+   "$9$",
+   "$12$",
+   "$8$",
+   "$6$"
+  ],
+  "answer": "A",
+  "solution": "Solving the pair gives $x=2$, $y=7$.",
+  "id": "MATH-OA-1009"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A workshop can produce at most 5 units of product A or at most 10 units of product B per day (not both). If profit per unit is Rs. 60 for A and Rs. 70 for B, what is the maximum daily profit?",
+  "options": [
+   "$697$",
+   "$700$",
+   "$350$",
+   "$2100$"
+  ],
+  "answer": "B",
+  "solution": "Compare $60\\times5=300$ and $70\\times10=700$; the larger is the maximum.",
+  "id": "MATH-OA-1010"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $2x+6<5$?",
+  "options": [
+   "$-6$",
+   "$11$",
+   "$1$",
+   "$2$"
+  ],
+  "answer": "A",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1011"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Ratio, proportion and variation",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Two numbers are in the ratio $3:6$ and their sum is 81. Find the larger number.",
+  "options": [
+   "$27$",
+   "$108$",
+   "$54$",
+   "$52$"
+  ],
+  "answer": "C",
+  "solution": "Each part is $\\dfrac{81}{9}=9$; the larger number is $54$.",
+  "id": "MATH-OA-1012"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The change of base formula is $\\log_a b=$",
+  "options": [
+   "$\\ln b-\\ln a$",
+   "$\\dfrac{\\ln a}{\\ln b}$",
+   "$\\dfrac{\\ln b}{\\ln a}$",
+   "$\\ln a\\cdot\\ln b$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $\\dfrac{\\ln b}{\\ln a}$.",
+  "id": "MATH-OA-1013"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Partial fractions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $\\dfrac{6x}{(x-2)(x-3)}=\\dfrac{A}{x-2}+\\dfrac{B}{x-3}$, find $A+B$.",
+  "options": [
+   "$6$",
+   "$12$",
+   "$\\dfrac{1}{6}$",
+   "$5$"
+  ],
+  "answer": "A",
+  "solution": "Cover-up method: $A=-12$ at $x=2$, and $B$ is found similarly at $x=3$; $A=-12$, $B=18$.",
+  "id": "MATH-OA-1014"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Logarithms and exponents",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\log_{5}125$.",
+  "options": [
+   "$-3$",
+   "$3$",
+   "$\\dfrac{1}{3}$",
+   "$1$"
+  ],
+  "answer": "B",
+  "solution": "$5^{3}=125$, so the logarithm is $3$.",
+  "id": "MATH-OA-1015"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The statement $a:b=c:d$ is called a",
+  "options": [
+   "ratio",
+   "proportion",
+   "equation of a line",
+   "series"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is proportion.",
+  "id": "MATH-OA-1016"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The remainder when $f(x)$ is divided by $x-a$ is",
+  "options": [
+   "$0$ always",
+   "$f(a)$",
+   "$f(-a)$",
+   "$f'(a)$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $f(a)$.",
+  "id": "MATH-OA-1017"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $2x-5<-1$?",
+  "options": [
+   "$14$",
+   "$-4$",
+   "$9$",
+   "$6$"
+  ],
+  "answer": "B",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1018"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear and simultaneous equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $7x+4=46$.",
+  "options": [
+   "$\\dfrac{1}{6}$",
+   "$9$",
+   "$6$",
+   "$4$"
+  ],
+  "answer": "C",
+  "solution": "$7x=42$, so $x=6$.",
+  "id": "MATH-OA-1019"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $6x+2<-3$?",
+  "options": [
+   "$-8$",
+   "$14$",
+   "$11$",
+   "$5$"
+  ],
+  "answer": "A",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1020"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear and simultaneous equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $6x+5=5$.",
+  "options": [
+   "$0$",
+   "$1$",
+   "$-2$",
+   "$-1$"
+  ],
+  "answer": "A",
+  "solution": "$6x=0$, so $x=0$.",
+  "id": "MATH-OA-1021"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Logarithms and exponents",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\log_{10}10000$.",
+  "options": [
+   "$-4$",
+   "$7$",
+   "$4$",
+   "$3$"
+  ],
+  "answer": "C",
+  "solution": "$10^{4}=10000$, so the logarithm is $4$.",
+  "id": "MATH-OA-1022"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The logarithm of a negative number is",
+  "options": [
+   "not defined in the real numbers",
+   "one",
+   "zero",
+   "negative"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is not defined in the real numbers.",
+  "id": "MATH-OA-1023"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Ratio, proportion and variation",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Two numbers are in the ratio $4:7$ and their sum is 77. Find the larger number.",
+  "options": [
+   "$46$",
+   "$-49$",
+   "$49$",
+   "$48$"
+  ],
+  "answer": "C",
+  "solution": "Each part is $\\dfrac{77}{11}=7$; the larger number is $49$.",
+  "id": "MATH-OA-1024"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(4,0)$, $(6,2)$, $(0,5)$. Find the minimum value of $Z=5x+3y$.",
+  "options": [
+   "$36$",
+   "$5$",
+   "$0$",
+   "$71$"
+  ],
+  "answer": "C",
+  "solution": "Evaluate $Z$ at each corner: 0, 20, 36, 15. The minimum is $0$.",
+  "id": "MATH-OA-1025"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "When both sides of an inequality are multiplied by a negative number, the inequality sign",
+  "options": [
+   "stays the same",
+   "becomes equality",
+   "is removed",
+   "reverses"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is reverses.",
+  "id": "MATH-OA-1026"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Partial fractions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $\\dfrac{6x-2}{(x-2)(x+5)}=\\dfrac{A}{x-2}+\\dfrac{B}{x+5}$, find $A$.",
+  "options": [
+   "$\\dfrac{3}{7}$",
+   "$\\dfrac{17}{7}$",
+   "$\\dfrac{10}{7}$",
+   "$\\dfrac{7}{10}$"
+  ],
+  "answer": "C",
+  "solution": "Cover-up method: $A=\\dfrac{10}{7}$ at $x=2$, and $B$ is found similarly at $x=-5$; $A=\\dfrac{10}{7}$, $B=\\dfrac{32}{7}$.",
+  "id": "MATH-OA-1027"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Remainder and factor theorems",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the remainder when $-x^{3}+6x^{2}+x-4$ is divided by $x+3$.",
+  "options": [
+   "$222$",
+   "$74$",
+   "$75$",
+   "$73$"
+  ],
+  "answer": "B",
+  "solution": "Remainder theorem: $f(-3)=74$.",
+  "id": "MATH-OA-1028"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear and simultaneous equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $3x+2y=15$ and $4x-4y=40$, find $x+y$.",
+  "options": [
+   "$3$",
+   "$5$",
+   "$12$",
+   "$4$"
+  ],
+  "answer": "D",
+  "solution": "Solving the pair gives $x=7$, $y=-3$.",
+  "id": "MATH-OA-1029"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Ratio, proportion and variation",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "If $y$ varies inversely as $x$ and $y=6$ when $x=12$, find $y$ when $x=3$.",
+  "options": [
+   "$12$",
+   "$\\dfrac{1}{24}$",
+   "$24$",
+   "$48$"
+  ],
+  "answer": "C",
+  "solution": "$xy=k=72$, so $y=24$.",
+  "id": "MATH-OA-1030"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(8,0)$, $(6,4)$, $(0,6)$. Find the minimum value of $Z=4x+6y$.",
+  "options": [
+   "$36$",
+   "$116$",
+   "$0$",
+   "$6$"
+  ],
+  "answer": "C",
+  "solution": "Evaluate $Z$ at each corner: 0, 32, 48, 36. The minimum is $0$.",
+  "id": "MATH-OA-1031"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Polynomials",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the sum of the roots of $2x^{3}+x^{2}-9x+6=0$.",
+  "options": [
+   "$-\\dfrac{5}{2}$",
+   "$-\\dfrac{1}{4}$",
+   "$-1$",
+   "$-\\dfrac{1}{2}$"
+  ],
+  "answer": "D",
+  "solution": "Sum of roots $=-\\dfrac{b}{a}=-\\dfrac{1}{2}$.",
+  "id": "MATH-OA-1032"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(8,0)$, $(3,2)$, $(0,3)$. Find the maximum value of $Z=1x+1y$.",
+  "options": [
+   "$3$",
+   "$9$",
+   "$0$",
+   "$8$"
+  ],
+  "answer": "D",
+  "solution": "Evaluate $Z$ at each corner: 0, 8, 5, 3. The maximum is $8$.",
+  "id": "MATH-OA-1033"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear and simultaneous equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $6x+3=9$.",
+  "options": [
+   "$0$",
+   "$2$",
+   "$9$",
+   "$1$"
+  ],
+  "answer": "D",
+  "solution": "$6x=6$, so $x=1$.",
+  "id": "MATH-OA-1034"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Ratio, proportion and variation",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "If $y$ varies inversely as $x$ and $y=2$ when $x=6$, find $y$ when $x=12$.",
+  "options": [
+   "$-1$",
+   "$2$",
+   "$1$",
+   "$3$"
+  ],
+  "answer": "C",
+  "solution": "$xy=k=12$, so $y=1$.",
+  "id": "MATH-OA-1035"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Polynomials",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "How many roots (counting multiplicity) does a polynomial of degree 7 have over the complex numbers?",
+  "options": [
+   "$14$",
+   "$7$",
+   "$10$",
+   "$5$"
+  ],
+  "answer": "B",
+  "solution": "A degree-$n$ polynomial has exactly $n$ complex roots.",
+  "id": "MATH-OA-1036"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $6x-2<4$?",
+  "options": [
+   "$-7$",
+   "$7$",
+   "$4$",
+   "$1$"
+  ],
+  "answer": "A",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1037"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "For the constraints $x\\ge0,\\ y\\ge0,\\ \\dfrac{x}{9}+\\dfrac{y}{6}\\le1$, the corner points of the feasible region are",
+  "options": [
+   "$(0,0),\\ (6,0),\\ (0,9)$",
+   "$(9,0),\\ (0,6)$",
+   "$(0,0),\\ (9,6)$",
+   "$(0,0),\\ (9,0),\\ (0,6)$"
+  ],
+  "answer": "D",
+  "solution": "The line meets the axes at $(9,0)$ and $(0,6)$; with the origin these form the triangle.",
+  "id": "MATH-OA-1038"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Logarithms and exponents",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Solve $2^{x}=32$.",
+  "options": [
+   "$5$",
+   "$4$",
+   "$\\dfrac{5}{2}$",
+   "$7$"
+  ],
+  "answer": "A",
+  "solution": "$2^x=2^{5}$, so $x=5$.",
+  "id": "MATH-OA-1039"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $4x-2>1$.",
+  "options": [
+   "$x<\\dfrac{3}{4}$",
+   "$x>-\\dfrac{3}{4}$",
+   "$x>-\\dfrac{1}{4}$",
+   "$x>\\dfrac{3}{4}$"
+  ],
+  "answer": "D",
+  "solution": "Subtract -2 and divide by 4: $x>\\dfrac{3}{4}$.",
+  "id": "MATH-OA-1040"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear and simultaneous equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $4x+4y=36$ and $2x-2y=-2$, find $x+y$.",
+  "options": [
+   "$7$",
+   "$9$",
+   "$11$",
+   "$27$"
+  ],
+  "answer": "B",
+  "solution": "Solving the pair gives $x=4$, $y=5$.",
+  "id": "MATH-OA-1041"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear and simultaneous equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $3x+4y=0$ and $3x-2y=0$, find $x+y$.",
+  "options": [
+   "$-2$",
+   "$0$",
+   "$2$",
+   "$1$"
+  ],
+  "answer": "B",
+  "solution": "Solving the pair gives $x=0$, $y=0$.",
+  "id": "MATH-OA-1042"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "For the constraints $x\\ge0,\\ y\\ge0,\\ \\dfrac{x}{8}+\\dfrac{y}{10}\\le1$, the corner points of the feasible region are",
+  "options": [
+   "$(8,0),\\ (0,10)$",
+   "$(0,0),\\ (8,0),\\ (0,10)$",
+   "$(0,0),\\ (10,0),\\ (0,8)$",
+   "$(0,0),\\ (8,10)$"
+  ],
+  "answer": "B",
+  "solution": "The line meets the axes at $(8,0)$ and $(0,10)$; with the origin these form the triangle.",
+  "id": "MATH-OA-1043"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A workshop can produce at most 4 units of product A or at most 3 units of product B per day (not both). If profit per unit is Rs. 90 for A and Rs. 40 for B, what is the maximum daily profit?",
+  "options": [
+   "$359$",
+   "$480$",
+   "$360$",
+   "$358$"
+  ],
+  "answer": "C",
+  "solution": "Compare $90\\times4=360$ and $40\\times3=120$; the larger is the maximum.",
+  "id": "MATH-OA-1044"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear and simultaneous equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $3x+1y=4$ and $4x-4y=32$, find $x+y$.",
+  "options": [
+   "$-1$",
+   "$-2$",
+   "$-3$",
+   "$1$"
+  ],
+  "answer": "B",
+  "solution": "Solving the pair gives $x=3$, $y=-5$.",
+  "id": "MATH-OA-1045"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $6x+4>8$?",
+  "options": [
+   "$9$",
+   "$-8$",
+   "$-2$",
+   "$-10$"
+  ],
+  "answer": "A",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1046"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Ratio, proportion and variation",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "If $y$ varies directly as $x$ and $y=45$ when $x=5$, find $y$ when $x=20$.",
+  "options": [
+   "$-180$",
+   "$90$",
+   "$181$",
+   "$180$"
+  ],
+  "answer": "D",
+  "solution": "$y=kx$ with $k=9$, so $y=180$.",
+  "id": "MATH-OA-1047"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $4x<9$?",
+  "options": [
+   "$4$",
+   "$-1$",
+   "$10$",
+   "$6$"
+  ],
+  "answer": "B",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1048"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Logarithms and exponents",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Solve $\\log_{4}x=2$.",
+  "options": [
+   "$48$",
+   "$19$",
+   "$\\dfrac{1}{16}$",
+   "$16$"
+  ],
+  "answer": "D",
+  "solution": "$x=4^{2}=16$.",
+  "id": "MATH-OA-1049"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $4x-1<6$.",
+  "options": [
+   "$x<-\\dfrac{7}{4}$",
+   "$x>\\dfrac{7}{4}$",
+   "$x<\\dfrac{7}{4}$",
+   "$x<\\dfrac{5}{4}$"
+  ],
+  "answer": "C",
+  "solution": "Subtract -1 and divide by 4: $x<\\dfrac{7}{4}$.",
+  "id": "MATH-OA-1050"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Partial fractions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $\\dfrac{5x-5}{(x+5)(x-1)}=\\dfrac{A}{x+5}+\\dfrac{B}{x-1}$, find $A+B$.",
+  "options": [
+   "$10$",
+   "$5$",
+   "$\\dfrac{1}{5}$",
+   "$6$"
+  ],
+  "answer": "B",
+  "solution": "Cover-up method: $A=5$ at $x=-5$, and $B$ is found similarly at $x=1$; $A=5$, $B=0$.",
+  "id": "MATH-OA-1051"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear and simultaneous equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $1x+2y=-2$ and $3x-4y=34$, find $x+y$.",
+  "options": [
+   "$-2$",
+   "$2$",
+   "$6$",
+   "$-1$"
+  ],
+  "answer": "B",
+  "solution": "Solving the pair gives $x=6$, $y=-4$.",
+  "id": "MATH-OA-1052"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A shop makes profit of Rs. 40 on each chair and Rs. 30 on each table. If it makes $x$ chairs and $y$ tables, the objective function to be maximised is",
+  "options": [
+   "$Z=70(x+y)$",
+   "$Z=30x+40y$",
+   "$Z=40x+30y$",
+   "$Z=40xy$"
+  ],
+  "answer": "C",
+  "solution": "Total profit $=$ (profit per chair)$x$ + (profit per table)$y$.",
+  "id": "MATH-OA-1053"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(7,0)$, $(3,5)$, $(0,5)$. Find the minimum value of $Z=4x+1y$.",
+  "options": [
+   "$4$",
+   "$0$",
+   "$50$",
+   "$5$"
+  ],
+  "answer": "B",
+  "solution": "Evaluate $Z$ at each corner: 0, 28, 17, 5. The minimum is $0$.",
+  "id": "MATH-OA-1054"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $4x+3>5$?",
+  "options": [
+   "$13$",
+   "$-8$",
+   "$-5$",
+   "$-2$"
+  ],
+  "answer": "A",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1055"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $2x-5>-3$?",
+  "options": [
+   "$12$",
+   "$1$",
+   "$0$",
+   "$-8$"
+  ],
+  "answer": "A",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1056"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $3x-3>3$.",
+  "options": [
+   "$x>2$",
+   "$x<2$",
+   "$x>0$",
+   "$x>-2$"
+  ],
+  "answer": "A",
+  "solution": "Subtract -3 and divide by 3: $x>2$.",
+  "id": "MATH-OA-1057"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $5x-4<9$?",
+  "options": [
+   "$4$",
+   "$1$",
+   "$8$",
+   "$11$"
+  ],
+  "answer": "B",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1058"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(4,0)$, $(4,4)$, $(0,3)$. Find the minimum value of $Z=5x+3y$.",
+  "options": [
+   "$0$",
+   "$3$",
+   "$5$",
+   "$9$"
+  ],
+  "answer": "A",
+  "solution": "Evaluate $Z$ at each corner: 0, 20, 32, 9. The minimum is $0$.",
+  "id": "MATH-OA-1059"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "For a cubic $ax^3+bx^2+cx+d=0$, the sum of the roots is",
+  "options": [
+   "$\\dfrac ca$",
+   "$\\dfrac ba$",
+   "$-\\dfrac ba$",
+   "$-\\dfrac da$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $-\\dfrac ba$.",
+  "id": "MATH-OA-1060"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $4x+6>1$?",
+  "options": [
+   "$11$",
+   "$-9$",
+   "$-6$",
+   "$-3$"
+  ],
+  "answer": "A",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1061"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Partial fractions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $\\dfrac{5x+5}{(x-3)(x-4)}=\\dfrac{A}{x-3}+\\dfrac{B}{x-4}$, find $A$.",
+  "options": [
+   "$-21$",
+   "$-20$",
+   "$20$",
+   "$-\\dfrac{1}{20}$"
+  ],
+  "answer": "B",
+  "solution": "Cover-up method: $A=-20$ at $x=3$, and $B$ is found similarly at $x=4$; $A=-20$, $B=25$.",
+  "id": "MATH-OA-1062"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Logarithms and exponents",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Solve $3^{x}=27$.",
+  "options": [
+   "$6$",
+   "$4$",
+   "$9$",
+   "$3$"
+  ],
+  "answer": "D",
+  "solution": "$3^x=3^{3}$, so $x=3$.",
+  "id": "MATH-OA-1063"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Remainder and factor theorems",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the remainder when $x^{3}+x^{2}+4x$ is divided by $x+3$.",
+  "options": [
+   "$-29$",
+   "$-90$",
+   "$-30$",
+   "$-60$"
+  ],
+  "answer": "C",
+  "solution": "Remainder theorem: $f(-3)=-30$.",
+  "id": "MATH-OA-1064"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear and simultaneous equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $7x-6=22$.",
+  "options": [
+   "$22$",
+   "$3$",
+   "$4$",
+   "$7$"
+  ],
+  "answer": "C",
+  "solution": "$7x=28$, so $x=4$.",
+  "id": "MATH-OA-1065"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $5x+4>2$.",
+  "options": [
+   "$x>\\dfrac{6}{5}$",
+   "$x>-\\dfrac{2}{5}$",
+   "$x<-\\dfrac{2}{5}$",
+   "$x>\\dfrac{2}{5}$"
+  ],
+  "answer": "B",
+  "solution": "Subtract 4 and divide by 5: $x>-\\dfrac{2}{5}$.",
+  "id": "MATH-OA-1066"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Polynomials",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the sum of the roots of $2x^{3}-2x^{2}+6x+1=0$.",
+  "options": [
+   "$1$",
+   "$0$",
+   "$4$",
+   "$2$"
+  ],
+  "answer": "A",
+  "solution": "Sum of roots $=-\\dfrac{b}{a}=1$.",
+  "id": "MATH-OA-1067"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(7,0)$, $(5,5)$, $(0,7)$. Find the maximum value of $Z=4x+3y$.",
+  "options": [
+   "$84$",
+   "$35$",
+   "$0$",
+   "$38$"
+  ],
+  "answer": "B",
+  "solution": "Evaluate $Z$ at each corner: 0, 28, 35, 21. The maximum is $35$.",
+  "id": "MATH-OA-1068"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(4,0)$, $(6,5)$, $(0,8)$. Find the maximum value of $Z=2x+3y$.",
+  "options": [
+   "$30$",
+   "$27$",
+   "$24$",
+   "$0$"
+  ],
+  "answer": "B",
+  "solution": "Evaluate $Z$ at each corner: 0, 8, 27, 24. The maximum is $27$.",
+  "id": "MATH-OA-1069"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "For the constraints $x\\ge0,\\ y\\ge0,\\ \\dfrac{x}{4}+\\dfrac{y}{10}\\le1$, the corner points of the feasible region are",
+  "options": [
+   "$(4,0),\\ (0,10)$",
+   "$(0,0),\\ (4,10)$",
+   "$(0,0),\\ (4,0),\\ (0,10)$",
+   "$(0,0),\\ (10,0),\\ (0,4)$"
+  ],
+  "answer": "C",
+  "solution": "The line meets the axes at $(4,0)$ and $(0,10)$; with the origin these form the triangle.",
+  "id": "MATH-OA-1070"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(5,0)$, $(6,4)$, $(0,3)$. Find the minimum value of $Z=2x+6y$.",
+  "options": [
+   "$6$",
+   "$0$",
+   "$10$",
+   "$36$"
+  ],
+  "answer": "B",
+  "solution": "Evaluate $Z$ at each corner: 0, 10, 36, 18. The minimum is $0$.",
+  "id": "MATH-OA-1071"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $3x+3<5$.",
+  "options": [
+   "$x<\\dfrac{8}{3}$",
+   "$x<\\dfrac{2}{3}$",
+   "$x>\\dfrac{2}{3}$",
+   "$x<-\\dfrac{2}{3}$"
+  ],
+  "answer": "B",
+  "solution": "Subtract 3 and divide by 3: $x<\\dfrac{2}{3}$.",
+  "id": "MATH-OA-1072"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear and simultaneous equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $1x+1y=-3$ and $1x-4y=-8$, find $x+y$.",
+  "options": [
+   "$0$",
+   "$-3$",
+   "$-9$",
+   "$-6$"
+  ],
+  "answer": "B",
+  "solution": "Solving the pair gives $x=-4$, $y=1$.",
+  "id": "MATH-OA-1073"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A linear inequality's solution set is represented on the number line by",
+  "options": [
+   "a closed curve",
+   "an interval (ray)",
+   "a single point",
+   "two points"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is an interval (ray).",
+  "id": "MATH-OA-1074"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $5x+5>12$?",
+  "options": [
+   "$0$",
+   "$1$",
+   "$-7$",
+   "$9$"
+  ],
+  "answer": "D",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1075"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear and simultaneous equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $7x+1=1$.",
+  "options": [
+   "$1$",
+   "$-3$",
+   "$3$",
+   "$0$"
+  ],
+  "answer": "D",
+  "solution": "$7x=0$, so $x=0$.",
+  "id": "MATH-OA-1076"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(7,0)$, $(3,3)$, $(0,3)$. Find the minimum value of $Z=5x+3y$.",
+  "options": [
+   "$35$",
+   "$9$",
+   "$24$",
+   "$0$"
+  ],
+  "answer": "D",
+  "solution": "Evaluate $Z$ at each corner: 0, 35, 24, 9. The minimum is $0$.",
+  "id": "MATH-OA-1077"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear and simultaneous equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $5x-8=-13$.",
+  "options": [
+   "$-3$",
+   "$-13$",
+   "$-1$",
+   "$0$"
+  ],
+  "answer": "C",
+  "solution": "$5x=-5$, so $x=-1$.",
+  "id": "MATH-OA-1078"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Polynomials",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "How many roots (counting multiplicity) does a polynomial of degree 5 have over the complex numbers?",
+  "options": [
+   "$\\dfrac{1}{5}$",
+   "$3$",
+   "$15$",
+   "$5$"
+  ],
+  "answer": "D",
+  "solution": "A degree-$n$ polynomial has exactly $n$ complex roots.",
+  "id": "MATH-OA-1079"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $3x+4<-2$.",
+  "options": [
+   "$x<-2$",
+   "$x<2$",
+   "$x>-2$",
+   "$x<\\dfrac{2}{3}$"
+  ],
+  "answer": "A",
+  "solution": "Subtract 4 and divide by 3: $x<-2$.",
+  "id": "MATH-OA-1080"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $3x+4<-1$?",
+  "options": [
+   "$14$",
+   "$3$",
+   "$-4$",
+   "$2$"
+  ],
+  "answer": "C",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1081"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In a linear programming problem, the function to be maximised or minimised is called the",
+  "options": [
+   "objective function",
+   "constraint",
+   "feasible solution",
+   "slack"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is objective function.",
+  "id": "MATH-OA-1082"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $5x<7$?",
+  "options": [
+   "$12$",
+   "$-3$",
+   "$5$",
+   "$13$"
+  ],
+  "answer": "B",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1083"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(7,0)$, $(4,2)$, $(0,6)$. Find the maximum value of $Z=3x+5y$.",
+  "options": [
+   "$22$",
+   "$33$",
+   "$30$",
+   "$35$"
+  ],
+  "answer": "C",
+  "solution": "Evaluate $Z$ at each corner: 0, 21, 22, 30. The maximum is $30$.",
+  "id": "MATH-OA-1084"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Remainder and factor theorems",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the remainder when $2x^{3}+2x^{2}-5x-6$ is divided by $x+2$.",
+  "options": [
+   "$-3$",
+   "$-4$",
+   "$-7$",
+   "$-12$"
+  ],
+  "answer": "B",
+  "solution": "Remainder theorem: $f(-2)=-4$.",
+  "id": "MATH-OA-1085"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "$x-a$ is a factor of $f(x)$ if and only if",
+  "options": [
+   "$f'(a)=0$",
+   "$f(a)=0$",
+   "$f(0)=a$",
+   "$f(a)=1$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $f(a)=0$.",
+  "id": "MATH-OA-1086"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $4x-7>5$.",
+  "options": [
+   "$x>3$",
+   "$x>-3$",
+   "$x>-\\dfrac{1}{2}$",
+   "$x<3$"
+  ],
+  "answer": "A",
+  "solution": "Subtract -7 and divide by 4: $x>3$.",
+  "id": "MATH-OA-1087"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $5x-6<1$?",
+  "options": [
+   "$14$",
+   "$-6$",
+   "$5$",
+   "$3$"
+  ],
+  "answer": "B",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1088"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A shop makes profit of Rs. 50 on each chair and Rs. 30 on each table. If it makes $x$ chairs and $y$ tables, the objective function to be maximised is",
+  "options": [
+   "$Z=50x+30y$",
+   "$Z=80(x+y)$",
+   "$Z=50xy$",
+   "$Z=30x+50y$"
+  ],
+  "answer": "A",
+  "solution": "Total profit $=$ (profit per chair)$x$ + (profit per table)$y$.",
+  "id": "MATH-OA-1089"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Remainder and factor theorems",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the remainder when $-x^{3}+5x^{2}+6x-1$ is divided by $x-1$.",
+  "options": [
+   "$-1$",
+   "$9$",
+   "$11$",
+   "$12$"
+  ],
+  "answer": "B",
+  "solution": "Remainder theorem: $f(1)=9$.",
+  "id": "MATH-OA-1090"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $5x-4>0$?",
+  "options": [
+   "$-9$",
+   "$-4$",
+   "$0$",
+   "$1$"
+  ],
+  "answer": "D",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1091"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "$\\log_a a$ equals",
+  "options": [
+   "$0$",
+   "undefined",
+   "$a$",
+   "$1$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $1$.",
+  "id": "MATH-OA-1092"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "For the constraints $x\\ge0,\\ y\\ge0,\\ \\dfrac{x}{7}+\\dfrac{y}{6}\\le1$, the corner points of the feasible region are",
+  "options": [
+   "$(0,0),\\ (6,0),\\ (0,7)$",
+   "$(7,0),\\ (0,6)$",
+   "$(0,0),\\ (7,6)$",
+   "$(0,0),\\ (7,0),\\ (0,6)$"
+  ],
+  "answer": "D",
+  "solution": "The line meets the axes at $(7,0)$ and $(0,6)$; with the origin these form the triangle.",
+  "id": "MATH-OA-1093"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Polynomials",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "How many roots (counting multiplicity) does a polynomial of degree 6 have over the complex numbers?",
+  "options": [
+   "$18$",
+   "$4$",
+   "$6$",
+   "$-6$"
+  ],
+  "answer": "C",
+  "solution": "A degree-$n$ polynomial has exactly $n$ complex roots.",
+  "id": "MATH-OA-1094"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $5x+8>-2$.",
+  "options": [
+   "$x>2$",
+   "$x<-2$",
+   "$x>-2$",
+   "$x>\\dfrac{6}{5}$"
+  ],
+  "answer": "C",
+  "solution": "Subtract 8 and divide by 5: $x>-2$.",
+  "id": "MATH-OA-1095"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Logarithms and exponents",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Solve $2^{x}=16$.",
+  "options": [
+   "$16$",
+   "$12$",
+   "$1$",
+   "$4$"
+  ],
+  "answer": "D",
+  "solution": "$2^x=2^{4}$, so $x=4$.",
+  "id": "MATH-OA-1096"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(8,0)$, $(3,4)$, $(0,3)$. Find the minimum value of $Z=4x+1y$.",
+  "options": [
+   "$16$",
+   "$1$",
+   "$0$",
+   "$3$"
+  ],
+  "answer": "C",
+  "solution": "Evaluate $Z$ at each corner: 0, 32, 16, 3. The minimum is $0$.",
+  "id": "MATH-OA-1097"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(7,0)$, $(6,4)$, $(0,4)$. Find the maximum value of $Z=4x+6y$.",
+  "options": [
+   "$48$",
+   "$100$",
+   "$52$",
+   "$24$"
+  ],
+  "answer": "A",
+  "solution": "Evaluate $Z$ at each corner: 0, 28, 48, 24. The maximum is $48$.",
+  "id": "MATH-OA-1098"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A workshop can produce at most 3 units of product A or at most 8 units of product B per day (not both). If profit per unit is Rs. 50 for A and Rs. 20 for B, what is the maximum daily profit?",
+  "options": [
+   "$160$",
+   "$310$",
+   "$159$",
+   "$\\dfrac{1}{160}$"
+  ],
+  "answer": "A",
+  "solution": "Compare $50\\times3=150$ and $20\\times8=160$; the larger is the maximum.",
+  "id": "MATH-OA-1099"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $2x-5>4$?",
+  "options": [
+   "$9$",
+   "$-2$",
+   "$-4$",
+   "$-7$"
+  ],
+  "answer": "A",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1100"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $6x<5$?",
+  "options": [
+   "$5$",
+   "$11$",
+   "$-9$",
+   "$8$"
+  ],
+  "answer": "C",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1101"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $2x-3>-4$.",
+  "options": [
+   "$x>-\\dfrac{7}{2}$",
+   "$x>-\\dfrac{1}{2}$",
+   "$x>\\dfrac{1}{2}$",
+   "$x<-\\dfrac{1}{2}$"
+  ],
+  "answer": "B",
+  "solution": "Subtract -3 and divide by 2: $x>-\\dfrac{1}{2}$.",
+  "id": "MATH-OA-1102"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Ratio, proportion and variation",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A mixture contains 2 parts of a liquid costing Rs. 10 per litre and 3 parts of another costing Rs. 25 per litre. Find the cost per litre of the mixture.",
+  "options": [
+   "$22$",
+   "$16$",
+   "$19$",
+   "$57$"
+  ],
+  "answer": "C",
+  "solution": "Cost $=\\dfrac{2\\cdot10+3\\cdot25}{5}=19$.",
+  "id": "MATH-OA-1103"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $4x+5<8$?",
+  "options": [
+   "$0$",
+   "$8$",
+   "$5$",
+   "$13$"
+  ],
+  "answer": "A",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1104"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Partial fractions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $\\dfrac{2x}{(x+3)(x+0)}=\\dfrac{A}{x+3}+\\dfrac{B}{x+0}$, find $B$.",
+  "options": [
+   "$3$",
+   "$-1$",
+   "$0$",
+   "$1$"
+  ],
+  "answer": "C",
+  "solution": "Cover-up method: $A=2$ at $x=-3$, and $B$ is found similarly at $x=0$; $A=2$, $B=0$.",
+  "id": "MATH-OA-1105"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Polynomials",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the product of the roots of $x^{3}-4x^{2}-2x-3=0$.",
+  "options": [
+   "$\\dfrac{3}{2}$",
+   "$6$",
+   "$3$",
+   "$5$"
+  ],
+  "answer": "C",
+  "solution": "Product of roots $=-\\dfrac{d}{a}=3$.",
+  "id": "MATH-OA-1106"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Ratio, proportion and variation",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A mixture contains 2 parts of a liquid costing Rs. 20 per litre and 3 parts of another costing Rs. 30 per litre. Find the cost per litre of the mixture.",
+  "options": [
+   "$26$",
+   "$23$",
+   "$52$",
+   "$28$"
+  ],
+  "answer": "A",
+  "solution": "Cost $=\\dfrac{2\\cdot20+3\\cdot30}{5}=26$.",
+  "id": "MATH-OA-1107"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Partial fractions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $\\dfrac{6x+2}{(x+0)(x+5)}=\\dfrac{A}{x+0}+\\dfrac{B}{x+5}$, find $A$.",
+  "options": [
+   "$\\dfrac{2}{5}$",
+   "$\\dfrac{4}{5}$",
+   "$-\\dfrac{3}{5}$",
+   "$-\\dfrac{2}{5}$"
+  ],
+  "answer": "A",
+  "solution": "Cover-up method: $A=\\dfrac{2}{5}$ at $x=0$, and $B$ is found similarly at $x=-5$; $A=\\dfrac{2}{5}$, $B=\\dfrac{28}{5}$.",
+  "id": "MATH-OA-1108"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear and simultaneous equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $7x-1=-15$.",
+  "options": [
+   "$-4$",
+   "$-2$",
+   "$2$",
+   "$-3$"
+  ],
+  "answer": "B",
+  "solution": "$7x=-14$, so $x=-2$.",
+  "id": "MATH-OA-1109"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Ratio, proportion and variation",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "If $y$ varies inversely as $x$ and $y=3$ when $x=4$, find $y$ when $x=6$.",
+  "options": [
+   "$6$",
+   "$4$",
+   "$0$",
+   "$2$"
+  ],
+  "answer": "D",
+  "solution": "$xy=k=12$, so $y=2$.",
+  "id": "MATH-OA-1110"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(3,0)$, $(6,4)$, $(0,3)$. Find the maximum value of $Z=3x+1y$.",
+  "options": [
+   "$22$",
+   "$0$",
+   "$34$",
+   "$9$"
+  ],
+  "answer": "A",
+  "solution": "Evaluate $Z$ at each corner: 0, 9, 22, 3. The maximum is $22$.",
+  "id": "MATH-OA-1111"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The logarithm of $1$ to any valid base is",
+  "options": [
+   "$1$",
+   "undefined",
+   "the base",
+   "$0$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $0$.",
+  "id": "MATH-OA-1112"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A workshop can produce at most 5 units of product A or at most 6 units of product B per day (not both). If profit per unit is Rs. 20 for A and Rs. 80 for B, what is the maximum daily profit?",
+  "options": [
+   "$1440$",
+   "$479$",
+   "$480$",
+   "$477$"
+  ],
+  "answer": "C",
+  "solution": "Compare $20\\times5=100$ and $80\\times6=480$; the larger is the maximum.",
+  "id": "MATH-OA-1113"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Ratio, proportion and variation",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The average of 4 numbers is 67. When a new number 68 is included, find the new average.",
+  "options": [
+   "$\\dfrac{346}{5}$",
+   "$\\dfrac{135}{2}$",
+   "$\\dfrac{672}{5}$",
+   "$\\dfrac{336}{5}$"
+  ],
+  "answer": "D",
+  "solution": "New average $=\\dfrac{268+68}{5}=\\dfrac{336}{5}$.",
+  "id": "MATH-OA-1114"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(7,0)$, $(3,4)$, $(0,7)$. Find the maximum value of $Z=4x+4y$.",
+  "options": [
+   "$32$",
+   "$0$",
+   "$84$",
+   "$28$"
+  ],
+  "answer": "D",
+  "solution": "Evaluate $Z$ at each corner: 0, 28, 28, 28. The maximum is $28$.",
+  "id": "MATH-OA-1115"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $6x-1<4$?",
+  "options": [
+   "$11$",
+   "$-9$",
+   "$1$",
+   "$12$"
+  ],
+  "answer": "B",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1116"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "For a cubic $ax^3+bx^2+cx+d=0$, the product of the roots is",
+  "options": [
+   "$-\\dfrac ba$",
+   "$\\dfrac ca$",
+   "$-\\dfrac da$",
+   "$\\dfrac da$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $-\\dfrac da$.",
+  "id": "MATH-OA-1117"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear and simultaneous equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $4x+4=-4$.",
+  "options": [
+   "$2$",
+   "$0$",
+   "$-1$",
+   "$-2$"
+  ],
+  "answer": "D",
+  "solution": "$4x=-8$, so $x=-2$.",
+  "id": "MATH-OA-1118"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Ratio, proportion and variation",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The average of 3 numbers is 85. When a new number 52 is included, find the new average.",
+  "options": [
+   "$\\dfrac{921}{4}$",
+   "$\\dfrac{311}{4}$",
+   "$\\dfrac{307}{4}$",
+   "$\\dfrac{319}{4}$"
+  ],
+  "answer": "C",
+  "solution": "New average $=\\dfrac{255+52}{4}=\\dfrac{307}{4}$.",
+  "id": "MATH-OA-1119"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $4x+3>3$?",
+  "options": [
+   "$-5$",
+   "$-4$",
+   "$0$",
+   "$8$"
+  ],
+  "answer": "D",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1120"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Logarithms and exponents",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Solve $\\log_{3}x=2$.",
+  "options": [
+   "$9$",
+   "$6$",
+   "$10$",
+   "$11$"
+  ],
+  "answer": "A",
+  "solution": "$x=3^{2}=9$.",
+  "id": "MATH-OA-1121"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The partial fraction form of $\\dfrac{1}{(x-a)^2}$-type repeated factor $\\dfrac{px+q}{(x-a)^2}$ is",
+  "options": [
+   "$\\dfrac{A}{x-a}-\\dfrac{B}{x+a}$",
+   "$\\dfrac{A}{x-a}+\\dfrac{B}{(x-a)^2}$",
+   "$\\dfrac{A}{(x-a)^2}$ only",
+   "$\\dfrac{Ax+B}{x-a}$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $\\dfrac{A}{x-a}+\\dfrac{B}{(x-a)^2}$.",
+  "id": "MATH-OA-1122"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear and simultaneous equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $6x-8=-32$.",
+  "options": [
+   "$4$",
+   "$-4$",
+   "$-7$",
+   "$-5$"
+  ],
+  "answer": "B",
+  "solution": "$6x=-24$, so $x=-4$.",
+  "id": "MATH-OA-1123"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Polynomials",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the sum of the roots of $x^{3}-5x^{2}-7x-9=0$.",
+  "options": [
+   "$2$",
+   "$5$",
+   "$4$",
+   "$10$"
+  ],
+  "answer": "B",
+  "solution": "Sum of roots $=-\\dfrac{b}{a}=5$.",
+  "id": "MATH-OA-1124"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(5,0)$, $(3,3)$, $(0,3)$. Find the maximum value of $Z=2x+2y$.",
+  "options": [
+   "$10$",
+   "$0$",
+   "$12$",
+   "$6$"
+  ],
+  "answer": "C",
+  "solution": "Evaluate $Z$ at each corner: 0, 10, 12, 6. The maximum is $12$.",
+  "id": "MATH-OA-1125"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(4,0)$, $(5,3)$, $(0,3)$. Find the maximum value of $Z=6x+6y$.",
+  "options": [
+   "$48$",
+   "$18$",
+   "$90$",
+   "$54$"
+  ],
+  "answer": "A",
+  "solution": "Evaluate $Z$ at each corner: 0, 24, 48, 18. The maximum is $48$.",
+  "id": "MATH-OA-1126"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Polynomials",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the product of the roots of $3x^{3}+x^{2}+5x+3=0$.",
+  "options": [
+   "$-1$",
+   "$2$",
+   "$-2$",
+   "$-4$"
+  ],
+  "answer": "A",
+  "solution": "Product of roots $=-\\dfrac{d}{a}=-1$.",
+  "id": "MATH-OA-1127"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear and simultaneous equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $3x+4y=5$ and $2x-1y=-15$, find $x+y$.",
+  "options": [
+   "$5$",
+   "$0$",
+   "$1$",
+   "$3$"
+  ],
+  "answer": "B",
+  "solution": "Solving the pair gives $x=-5$, $y=5$.",
+  "id": "MATH-OA-1128"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $3x+4>4$?",
+  "options": [
+   "$0$",
+   "$-1$",
+   "$5$",
+   "$-4$"
+  ],
+  "answer": "C",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1129"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Remainder and factor theorems",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $x+3$ is a factor of $x^{3}+2x^{2}-x+k$, find $k$.",
+  "options": [
+   "$4$",
+   "$\\dfrac{1}{6}$",
+   "$7$",
+   "$6$"
+  ],
+  "answer": "D",
+  "solution": "Factor theorem: $f(-3)=0$ gives $-6+k=0$, so $k=6$.",
+  "id": "MATH-OA-1130"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $6x-6>1$?",
+  "options": [
+   "$6$",
+   "$1$",
+   "$-3$",
+   "$-6$"
+  ],
+  "answer": "A",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1131"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Ratio, proportion and variation",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "If $y$ varies directly as $x$ and $y=20$ when $x=4$, find $y$ when $x=8$.",
+  "options": [
+   "$80$",
+   "$120$",
+   "$-40$",
+   "$40$"
+  ],
+  "answer": "D",
+  "solution": "$y=kx$ with $k=5$, so $y=40$.",
+  "id": "MATH-OA-1132"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Ratio, proportion and variation",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "If $y$ varies directly as $x$ and $y=36$ when $x=6$, find $y$ when $x=18$.",
+  "options": [
+   "$108$",
+   "$-108$",
+   "$105$",
+   "$324$"
+  ],
+  "answer": "A",
+  "solution": "$y=kx$ with $k=6$, so $y=108$.",
+  "id": "MATH-OA-1133"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $5x+3>3$?",
+  "options": [
+   "$2$",
+   "$-6$",
+   "$0$",
+   "$-4$"
+  ],
+  "answer": "A",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1134"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $-2x-9>-3$.",
+  "options": [
+   "$x>-3$",
+   "$x<-3$",
+   "$x<3$",
+   "$x<6$"
+  ],
+  "answer": "B",
+  "solution": "Subtract -9 and divide by -2 (reversing the inequality): $x<-3$.",
+  "id": "MATH-OA-1135"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(7,0)$, $(6,2)$, $(0,8)$. Find the minimum value of $Z=3x+6y$.",
+  "options": [
+   "$21$",
+   "$48$",
+   "$30$",
+   "$0$"
+  ],
+  "answer": "D",
+  "solution": "Evaluate $Z$ at each corner: 0, 21, 30, 48. The minimum is $0$.",
+  "id": "MATH-OA-1136"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(3,0)$, $(6,2)$, $(0,6)$. Find the maximum value of $Z=5x+2y$.",
+  "options": [
+   "$39$",
+   "$34$",
+   "$61$",
+   "$15$"
+  ],
+  "answer": "B",
+  "solution": "Evaluate $Z$ at each corner: 0, 15, 34, 12. The maximum is $34$.",
+  "id": "MATH-OA-1137"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(4,0)$, $(3,2)$, $(0,5)$. Find the maximum value of $Z=5x+4y$.",
+  "options": [
+   "$63$",
+   "$23$",
+   "$20$",
+   "$28$"
+  ],
+  "answer": "B",
+  "solution": "Evaluate $Z$ at each corner: 0, 20, 23, 20. The maximum is $23$.",
+  "id": "MATH-OA-1138"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Ratio, proportion and variation",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "If $y$ varies directly as $x$ and $y=54$ when $x=6$, find $y$ when $x=24$.",
+  "options": [
+   "$213$",
+   "$219$",
+   "$648$",
+   "$216$"
+  ],
+  "answer": "D",
+  "solution": "$y=kx$ with $k=9$, so $y=216$.",
+  "id": "MATH-OA-1139"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $6x-2<12$?",
+  "options": [
+   "$8$",
+   "$12$",
+   "$2$",
+   "$10$"
+  ],
+  "answer": "C",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1140"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The partial fraction form of $\\dfrac{1}{(x-a)(x-b)}$ ($a\\neq b$) is",
+  "options": [
+   "$\\dfrac{A}{(x-a)(x-b)}$",
+   "$\\dfrac{A}{x-a}+\\dfrac{B}{x-b}$",
+   "$A(x-a)+B(x-b)$",
+   "$\\dfrac{Ax+B}{x-a}$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $\\dfrac{A}{x-a}+\\dfrac{B}{x-b}$.",
+  "id": "MATH-OA-1141"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(8,0)$, $(4,3)$, $(0,4)$. Find the maximum value of $Z=2x+1y$.",
+  "options": [
+   "$18$",
+   "$17$",
+   "$11$",
+   "$16$"
+  ],
+  "answer": "D",
+  "solution": "Evaluate $Z$ at each corner: 0, 16, 11, 4. The maximum is $16$.",
+  "id": "MATH-OA-1142"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $5x-5>1$?",
+  "options": [
+   "$-2$",
+   "$-1$",
+   "$10$",
+   "$1$"
+  ],
+  "answer": "C",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1143"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear and simultaneous equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $2x+5=1$.",
+  "options": [
+   "$1$",
+   "$-2$",
+   "$-6$",
+   "$-1$"
+  ],
+  "answer": "B",
+  "solution": "$2x=-4$, so $x=-2$.",
+  "id": "MATH-OA-1144"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "For the constraints $x\\ge0,\\ y\\ge0,\\ \\dfrac{x}{7}+\\dfrac{y}{5}\\le1$, the corner points of the feasible region are",
+  "options": [
+   "$(0,0),\\ (7,0),\\ (0,5)$",
+   "$(0,0),\\ (7,5)$",
+   "$(0,0),\\ (5,0),\\ (0,7)$",
+   "$(7,0),\\ (0,5)$"
+  ],
+  "answer": "A",
+  "solution": "The line meets the axes at $(7,0)$ and $(0,5)$; with the origin these form the triangle.",
+  "id": "MATH-OA-1145"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(4,0)$, $(6,3)$, $(0,5)$. Find the minimum value of $Z=1x+5y$.",
+  "options": [
+   "$1$",
+   "$0$",
+   "$5$",
+   "$21$"
+  ],
+  "answer": "B",
+  "solution": "Evaluate $Z$ at each corner: 0, 4, 21, 25. The minimum is $0$.",
+  "id": "MATH-OA-1146"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Partial fractions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $\\dfrac{6x-5}{(x+4)(x+2)}=\\dfrac{A}{x+4}+\\dfrac{B}{x+2}$, find $B$.",
+  "options": [
+   "$-17$",
+   "$-\\dfrac{19}{2}$",
+   "$-\\dfrac{15}{2}$",
+   "$-\\dfrac{17}{2}$"
+  ],
+  "answer": "D",
+  "solution": "Cover-up method: $A=\\dfrac{29}{2}$ at $x=-4$, and $B$ is found similarly at $x=-2$; $A=\\dfrac{29}{2}$, $B=-\\dfrac{17}{2}$.",
+  "id": "MATH-OA-1147"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $3x+3>5$.",
+  "options": [
+   "$x>-\\dfrac{2}{3}$",
+   "$x>\\dfrac{2}{3}$",
+   "$x<\\dfrac{2}{3}$",
+   "$x>\\dfrac{8}{3}$"
+  ],
+  "answer": "B",
+  "solution": "Subtract 3 and divide by 3: $x>\\dfrac{2}{3}$.",
+  "id": "MATH-OA-1148"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(8,0)$, $(4,4)$, $(0,8)$. Find the maximum value of $Z=6x+3y$.",
+  "options": [
+   "$54$",
+   "$51$",
+   "$108$",
+   "$48$"
+  ],
+  "answer": "D",
+  "solution": "Evaluate $Z$ at each corner: 0, 48, 36, 24. The maximum is $48$.",
+  "id": "MATH-OA-1149"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $4x-3<-1$?",
+  "options": [
+   "$2$",
+   "$-1$",
+   "$3$",
+   "$11$"
+  ],
+  "answer": "B",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1150"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $4x+2<6$.",
+  "options": [
+   "$x<1$",
+   "$x<-1$",
+   "$x<2$",
+   "$x>1$"
+  ],
+  "answer": "A",
+  "solution": "Subtract 2 and divide by 4: $x<1$.",
+  "id": "MATH-OA-1151"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear and simultaneous equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $4x+2y=-12$ and $2x-3y=-30$, find $x+y$.",
+  "options": [
+   "$3$",
+   "$-2$",
+   "$1$",
+   "$0$"
+  ],
+  "answer": "D",
+  "solution": "Solving the pair gives $x=-6$, $y=6$.",
+  "id": "MATH-OA-1152"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(8,0)$, $(6,5)$, $(0,3)$. Find the minimum value of $Z=4x+5y$.",
+  "options": [
+   "$96$",
+   "$5$",
+   "$4$",
+   "$0$"
+  ],
+  "answer": "D",
+  "solution": "Evaluate $Z$ at each corner: 0, 32, 49, 15. The minimum is $0$.",
+  "id": "MATH-OA-1153"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $3x-2<8$?",
+  "options": [
+   "$-1$",
+   "$8$",
+   "$14$",
+   "$10$"
+  ],
+  "answer": "A",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1154"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Partial fractions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $\\dfrac{5x}{(x+3)(x+4)}=\\dfrac{A}{x+3}+\\dfrac{B}{x+4}$, find $A$.",
+  "options": [
+   "$15$",
+   "$-14$",
+   "$-15$",
+   "$-\\dfrac{1}{15}$"
+  ],
+  "answer": "C",
+  "solution": "Cover-up method: $A=-15$ at $x=-3$, and $B$ is found similarly at $x=-4$; $A=-15$, $B=20$.",
+  "id": "MATH-OA-1155"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Logarithms and exponents",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Solve $\\log_{5}x=2$.",
+  "options": [
+   "$75$",
+   "$25$",
+   "$\\dfrac{25}{2}$",
+   "$-25$"
+  ],
+  "answer": "B",
+  "solution": "$x=5^{2}=25$.",
+  "id": "MATH-OA-1156"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A shop makes profit of Rs. 80 on each chair and Rs. 70 on each table. If it makes $x$ chairs and $y$ tables, the objective function to be maximised is",
+  "options": [
+   "$Z=80x+70y$",
+   "$Z=150(x+y)$",
+   "$Z=70x+80y$",
+   "$Z=80xy$"
+  ],
+  "answer": "A",
+  "solution": "Total profit $=$ (profit per chair)$x$ + (profit per table)$y$.",
+  "id": "MATH-OA-1157"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(8,0)$, $(3,5)$, $(0,3)$. Find the maximum value of $Z=5x+4y$.",
+  "options": [
+   "$40$",
+   "$0$",
+   "$44$",
+   "$45$"
+  ],
+  "answer": "A",
+  "solution": "Evaluate $Z$ at each corner: 0, 40, 35, 12. The maximum is $40$.",
+  "id": "MATH-OA-1158"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Polynomials",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the sum of the roots of $x^{3}-8x^{2}-2x-7=0$.",
+  "options": [
+   "$8$",
+   "$11$",
+   "$5$",
+   "$16$"
+  ],
+  "answer": "A",
+  "solution": "Sum of roots $=-\\dfrac{b}{a}=8$.",
+  "id": "MATH-OA-1159"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear and simultaneous equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $5x+8=48$.",
+  "options": [
+   "$11$",
+   "$16$",
+   "$6$",
+   "$8$"
+  ],
+  "answer": "D",
+  "solution": "$5x=40$, so $x=8$.",
+  "id": "MATH-OA-1160"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $6x-2<1$?",
+  "options": [
+   "$1$",
+   "$-8$",
+   "$12$",
+   "$9$"
+  ],
+  "answer": "B",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1161"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear and simultaneous equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $3x-1=14$.",
+  "options": [
+   "$-5$",
+   "$14$",
+   "$\\dfrac{5}{2}$",
+   "$5$"
+  ],
+  "answer": "D",
+  "solution": "$3x=15$, so $x=5$.",
+  "id": "MATH-OA-1162"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Logarithms and exponents",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Solve $\\log_{4}x=3$.",
+  "options": [
+   "$64$",
+   "$66$",
+   "$-64$",
+   "$63$"
+  ],
+  "answer": "A",
+  "solution": "$x=4^{3}=64$.",
+  "id": "MATH-OA-1163"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $6x+5<11$?",
+  "options": [
+   "$-10$",
+   "$14$",
+   "$6$",
+   "$9$"
+  ],
+  "answer": "A",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1164"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear and simultaneous equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $4x-6=-2$.",
+  "options": [
+   "$-2$",
+   "$0$",
+   "$1$",
+   "$2$"
+  ],
+  "answer": "C",
+  "solution": "$4x=4$, so $x=1$.",
+  "id": "MATH-OA-1165"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $5x-1>6$?",
+  "options": [
+   "$5$",
+   "$-6$",
+   "$-9$",
+   "$-7$"
+  ],
+  "answer": "A",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1166"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(5,0)$, $(3,3)$, $(0,6)$. Find the minimum value of $Z=1x+3y$.",
+  "options": [
+   "$0$",
+   "$12$",
+   "$5$",
+   "$3$"
+  ],
+  "answer": "A",
+  "solution": "Evaluate $Z$ at each corner: 0, 5, 12, 18. The minimum is $0$.",
+  "id": "MATH-OA-1167"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A workshop can produce at most 7 units of product A or at most 7 units of product B per day (not both). If profit per unit is Rs. 20 for A and Rs. 90 for B, what is the maximum daily profit?",
+  "options": [
+   "$315$",
+   "$\\dfrac{1}{630}$",
+   "$627$",
+   "$630$"
+  ],
+  "answer": "D",
+  "solution": "Compare $20\\times7=140$ and $90\\times7=630$; the larger is the maximum.",
+  "id": "MATH-OA-1168"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $y$ varies directly as $x$, then",
+  "options": [
+   "$xy$ is constant",
+   "$x+y$ is constant",
+   "$y-x$ is constant",
+   "$\\dfrac yx$ is constant"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $\\dfrac yx$ is constant.",
+  "id": "MATH-OA-1169"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Remainder and factor theorems",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $x-3$ is a factor of $x^{3}+2x^{2}-3x+k$, find $k$.",
+  "options": [
+   "$-38$",
+   "$-36$",
+   "$-39$",
+   "$-18$"
+  ],
+  "answer": "B",
+  "solution": "Factor theorem: $f(3)=0$ gives $36+k=0$, so $k=-36$.",
+  "id": "MATH-OA-1170"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $2x-9<-7$.",
+  "options": [
+   "$x>1$",
+   "$x<-8$",
+   "$x<1$",
+   "$x<-1$"
+  ],
+  "answer": "C",
+  "solution": "Subtract -9 and divide by 2: $x<1$.",
+  "id": "MATH-OA-1171"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(7,0)$, $(4,3)$, $(0,3)$. Find the minimum value of $Z=3x+5y$.",
+  "options": [
+   "$0$",
+   "$21$",
+   "$15$",
+   "$63$"
+  ],
+  "answer": "A",
+  "solution": "Evaluate $Z$ at each corner: 0, 21, 27, 15. The minimum is $0$.",
+  "id": "MATH-OA-1172"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The system $x+y=2$, $x+y=5$ has",
+  "options": [
+   "infinitely many solutions",
+   "no solution",
+   "exactly two solutions",
+   "exactly one solution"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is no solution.",
+  "id": "MATH-OA-1173"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(6,0)$, $(6,5)$, $(0,5)$. Find the maximum value of $Z=6x+6y$.",
+  "options": [
+   "$72$",
+   "$36$",
+   "$66$",
+   "$132$"
+  ],
+  "answer": "C",
+  "solution": "Evaluate $Z$ at each corner: 0, 36, 66, 30. The maximum is $66$.",
+  "id": "MATH-OA-1174"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In linear programming, the set of points satisfying all constraints is called the",
+  "options": [
+   "unbounded line",
+   "optimal line",
+   "feasible region",
+   "objective region"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is feasible region.",
+  "id": "MATH-OA-1175"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $a:b=c:d$, then",
+  "options": [
+   "$ac=bd$",
+   "$ab=cd$",
+   "$ad=bc$",
+   "$a+d=b+c$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $ad=bc$.",
+  "id": "MATH-OA-1176"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Ratio, proportion and variation",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The price of an item is increased by 20%. If the original price was Rs. 500, find the new price.",
+  "options": [
+   "$600$",
+   "$-600$",
+   "$\\dfrac{1}{600}$",
+   "$598$"
+  ],
+  "answer": "A",
+  "solution": "New price $=500\\times\\dfrac{120}{100}=600$.",
+  "id": "MATH-OA-1177"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Ratio, proportion and variation",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The price of an item is increased by 40%. If the original price was Rs. 500, find the new price.",
+  "options": [
+   "$698$",
+   "$2100$",
+   "$700$",
+   "$697$"
+  ],
+  "answer": "C",
+  "solution": "New price $=500\\times\\dfrac{140}{100}=700$.",
+  "id": "MATH-OA-1178"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $4x-6<-1$?",
+  "options": [
+   "$13$",
+   "$-4$",
+   "$12$",
+   "$7$"
+  ],
+  "answer": "B",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1179"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Ratio, proportion and variation",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The price of an item is increased by 10%. If the original price was Rs. 400, find the new price.",
+  "options": [
+   "$440$",
+   "$\\dfrac{1}{440}$",
+   "$442$",
+   "$441$"
+  ],
+  "answer": "A",
+  "solution": "New price $=400\\times\\dfrac{110}{100}=440$.",
+  "id": "MATH-OA-1180"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $5x-7>7$.",
+  "options": [
+   "$x<\\dfrac{14}{5}$",
+   "$x>-\\dfrac{14}{5}$",
+   "$x>0$",
+   "$x>\\dfrac{14}{5}$"
+  ],
+  "answer": "D",
+  "solution": "Subtract -7 and divide by 5: $x>\\dfrac{14}{5}$.",
+  "id": "MATH-OA-1181"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A shop makes profit of Rs. 80 on each chair and Rs. 60 on each table. If it makes $x$ chairs and $y$ tables, the objective function to be maximised is",
+  "options": [
+   "$Z=80xy$",
+   "$Z=80x+60y$",
+   "$Z=60x+80y$",
+   "$Z=140(x+y)$"
+  ],
+  "answer": "B",
+  "solution": "Total profit $=$ (profit per chair)$x$ + (profit per table)$y$.",
+  "id": "MATH-OA-1182"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Remainder and factor theorems",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $x+2$ is a factor of $x^{3}+x^{2}+5x+k$, find $k$.",
+  "options": [
+   "$14$",
+   "$\\dfrac{1}{14}$",
+   "$15$",
+   "$7$"
+  ],
+  "answer": "A",
+  "solution": "Factor theorem: $f(-2)=0$ gives $-14+k=0$, so $k=14$.",
+  "id": "MATH-OA-1183"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Logarithms and exponents",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "Solve $\\log_{2}x=3$.",
+  "options": [
+   "$\\dfrac{1}{8}$",
+   "$8$",
+   "$4$",
+   "$16$"
+  ],
+  "answer": "B",
+  "solution": "$x=2^{3}=8$.",
+  "id": "MATH-OA-1184"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Applied / word problem",
+  "question": "A shop makes profit of Rs. 30 on each chair and Rs. 40 on each table. If it makes $x$ chairs and $y$ tables, the objective function to be maximised is",
+  "options": [
+   "$Z=70(x+y)$",
+   "$Z=30x+40y$",
+   "$Z=30xy$",
+   "$Z=40x+30y$"
+  ],
+  "answer": "B",
+  "solution": "Total profit $=$ (profit per chair)$x$ + (profit per table)$y$.",
+  "id": "MATH-OA-1185"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $5x+2>-3$.",
+  "options": [
+   "$x>-1$",
+   "$x<-1$",
+   "$x>-\\dfrac{1}{5}$",
+   "$x>1$"
+  ],
+  "answer": "A",
+  "solution": "Subtract 2 and divide by 5: $x>-1$.",
+  "id": "MATH-OA-1186"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $-2x+5<1$.",
+  "options": [
+   "$x>-2$",
+   "$x<2$",
+   "$x>-3$",
+   "$x>2$"
+  ],
+  "answer": "D",
+  "solution": "Subtract 5 and divide by -2 (reversing the inequality): $x>2$.",
+  "id": "MATH-OA-1187"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Remainder and factor theorems",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the remainder when $x^{3}+2x$ is divided by $x+1$.",
+  "options": [
+   "$-4$",
+   "$-9$",
+   "$-3$",
+   "$-\\dfrac{1}{3}$"
+  ],
+  "answer": "C",
+  "solution": "Remainder theorem: $f(-1)=-3$.",
+  "id": "MATH-OA-1188"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $5x-5>1$?",
+  "options": [
+   "$0$",
+   "$6$",
+   "$-1$",
+   "$1$"
+  ],
+  "answer": "B",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1189"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$a^2-b^2$ factorises as",
+  "options": [
+   "$(a+b)^2$",
+   "$(a-b)(a-b)$",
+   "$(a-b)^2$",
+   "$(a-b)(a+b)$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $(a-b)(a+b)$.",
+  "id": "MATH-OA-1190"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Remainder and factor theorems",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Find the remainder when $2x^{3}-6x^{2}+4x$ is divided by $x-3$.",
+  "options": [
+   "$13$",
+   "$36$",
+   "$15$",
+   "$12$"
+  ],
+  "answer": "D",
+  "solution": "Remainder theorem: $f(3)=12$.",
+  "id": "MATH-OA-1191"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Ratio, proportion and variation",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "If $y$ varies inversely as $x$ and $y=6$ when $x=4$, find $y$ when $x=1$.",
+  "options": [
+   "$27$",
+   "$23$",
+   "$12$",
+   "$24$"
+  ],
+  "answer": "D",
+  "solution": "$xy=k=24$, so $y=24$.",
+  "id": "MATH-OA-1192"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The optimal value of a linear objective function over a bounded feasible region occurs at",
+  "options": [
+   "the origin always",
+   "an interior point only",
+   "a corner (vertex) point",
+   "the centre of the region"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is a corner (vertex) point.",
+  "id": "MATH-OA-1193"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Ratio, proportion and variation",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Two numbers are in the ratio $4:2$ and their sum is 66. Find the larger number.",
+  "options": [
+   "$44$",
+   "$\\dfrac{1}{44}$",
+   "$46$",
+   "$47$"
+  ],
+  "answer": "A",
+  "solution": "Each part is $\\dfrac{66}{6}=11$; the larger number is $44$.",
+  "id": "MATH-OA-1194"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Ratio, proportion and variation",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Two numbers are in the ratio $2:4$ and their sum is 18. Find the larger number.",
+  "options": [
+   "$12$",
+   "$15$",
+   "$10$",
+   "$\\dfrac{1}{12}$"
+  ],
+  "answer": "A",
+  "solution": "Each part is $\\dfrac{18}{6}=3$; the larger number is $12$.",
+  "id": "MATH-OA-1195"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Ratio, proportion and variation",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "If $y$ varies directly as $x$ and $y=15$ when $x=3$, find $y$ when $x=12$.",
+  "options": [
+   "$60$",
+   "$57$",
+   "$59$",
+   "$30$"
+  ],
+  "answer": "A",
+  "solution": "$y=kx$ with $k=5$, so $y=60$.",
+  "id": "MATH-OA-1196"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Partial fractions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $\\dfrac{2x+1}{(x-1)(x-4)}=\\dfrac{A}{x-1}+\\dfrac{B}{x-4}$, find $A+B$.",
+  "options": [
+   "$3$",
+   "$4$",
+   "$2$",
+   "$-2$"
+  ],
+  "answer": "C",
+  "solution": "Cover-up method: $A=-1$ at $x=1$, and $B$ is found similarly at $x=4$; $A=-1$, $B=3$.",
+  "id": "MATH-OA-1197"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear and simultaneous equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "If $3x+1y=-14$ and $4x-4y=-8$, find $x+y$.",
+  "options": [
+   "$-18$",
+   "$-5$",
+   "$-6$",
+   "$-2$"
+  ],
+  "answer": "C",
+  "solution": "Solving the pair gives $x=-4$, $y=-2$.",
+  "id": "MATH-OA-1198"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear and simultaneous equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $3x=27$.",
+  "options": [
+   "$11$",
+   "$\\dfrac{9}{2}$",
+   "$9$",
+   "$18$"
+  ],
+  "answer": "C",
+  "solution": "$3x=27$, so $x=9$.",
+  "id": "MATH-OA-1199"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $4x-1>-8$.",
+  "options": [
+   "$x>-\\dfrac{7}{4}$",
+   "$x<-\\dfrac{7}{4}$",
+   "$x>\\dfrac{7}{4}$",
+   "$x>-\\dfrac{9}{4}$"
+  ],
+  "answer": "A",
+  "solution": "Subtract -1 and divide by 4: $x>-\\dfrac{7}{4}$.",
+  "id": "MATH-OA-1200"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Ratio, proportion and variation",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The average of 3 numbers is 77. When a new number 57 is included, find the new average.",
+  "options": [
+   "$\\dfrac{1}{72}$",
+   "$72$",
+   "$36$",
+   "$74$"
+  ],
+  "answer": "B",
+  "solution": "New average $=\\dfrac{231+57}{4}=72$.",
+  "id": "MATH-OA-1201"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Ratio, proportion and variation",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The price of an item is increased by 20%. If the original price was Rs. 400, find the new price.",
+  "options": [
+   "$481$",
+   "$1440$",
+   "$960$",
+   "$480$"
+  ],
+  "answer": "D",
+  "solution": "New price $=400\\times\\dfrac{120}{100}=480$.",
+  "id": "MATH-OA-1202"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $5x+7<9$.",
+  "options": [
+   "$x<\\dfrac{16}{5}$",
+   "$x<-\\dfrac{2}{5}$",
+   "$x>\\dfrac{2}{5}$",
+   "$x<\\dfrac{2}{5}$"
+  ],
+  "answer": "D",
+  "solution": "Subtract 7 and divide by 5: $x<\\dfrac{2}{5}$.",
+  "id": "MATH-OA-1203"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(8,0)$, $(3,5)$, $(0,7)$. Find the minimum value of $Z=5x+4y$.",
+  "options": [
+   "$28$",
+   "$0$",
+   "$35$",
+   "$103$"
+  ],
+  "answer": "B",
+  "solution": "Evaluate $Z$ at each corner: 0, 40, 35, 28. The minimum is $0$.",
+  "id": "MATH-OA-1204"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A polynomial of degree $n$ has at most",
+  "options": [
+   "one root",
+   "$2n$ roots",
+   "$n$ roots",
+   "$n+1$ roots"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $n$ roots.",
+  "id": "MATH-OA-1205"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear inequalities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following values of $x$ satisfies $2x<-1$?",
+  "options": [
+   "$-3$",
+   "$3$",
+   "$0$",
+   "$8$"
+  ],
+  "answer": "A",
+  "solution": "Substitute each value into the inequality and keep the one that makes it true.",
+  "id": "MATH-OA-1206"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Algebra concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $y$ varies inversely as $x$, then",
+  "options": [
+   "$x+y$ is constant",
+   "$xy$ is constant",
+   "$\\dfrac yx$ is constant",
+   "$y-x$ is constant"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $xy$ is constant.",
+  "id": "MATH-OA-1207"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(8,0)$, $(5,2)$, $(0,8)$. Find the minimum value of $Z=3x+6y$.",
+  "options": [
+   "$0$",
+   "$27$",
+   "$3$",
+   "$99$"
+  ],
+  "answer": "A",
+  "solution": "Evaluate $Z$ at each corner: 0, 24, 27, 48. The minimum is $0$.",
+  "id": "MATH-OA-1208"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Partial fractions",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "If $\\dfrac{2x+4}{(x-1)(x-3)}=\\dfrac{A}{x-1}+\\dfrac{B}{x-3}$, find $B$.",
+  "options": [
+   "$5$",
+   "$6$",
+   "$\\dfrac{1}{5}$",
+   "$4$"
+  ],
+  "answer": "A",
+  "solution": "Cover-up method: $A=-3$ at $x=1$, and $B$ is found similarly at $x=3$; $A=-3$, $B=5$.",
+  "id": "MATH-OA-1209"
+ },
+ {
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear programming",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The corner points of a feasible region are $(0,0)$, $(8,0)$, $(4,4)$, $(0,4)$. Find the minimum value of $Z=5x+6y$.",
+  "options": [
+   "$44$",
+   "$0$",
+   "$6$",
+   "$40$"
+  ],
+  "answer": "B",
+  "solution": "Evaluate $Z$ at each corner: 0, 40, 44, 24. The minimum is $0$.",
+  "id": "MATH-OA-1210"
+ }
+]

@@ -1,0 +1,962 @@
+[
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Viscosity of a liquid generally",
+  "options": [
+   "increases with temperature",
+   "is independent of temperature",
+   "is zero",
+   "decreases with increasing temperature"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is decreases with increasing temperature.",
+  "id": "PHY-FT-1001"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "buoyancy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A block of volume 0.002 m³ is completely submerged in water (density 1000 kg/m³). What is the buoyant force on it? (Use g = 9.8 m/s².)",
+  "options": [
+   "9.8 N",
+   "19.6 N",
+   "4900000 N",
+   "2 N"
+  ],
+  "answer": "B",
+  "solution": "F = ρVg = 1000×0.002×9.8 = 19.6 N.",
+  "id": "PHY-FT-1002"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "heat engine",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the maximum (Carnot) efficiency of a heat engine operating between reservoirs at 1000 K and 400 K?",
+  "options": [
+   "60%",
+   "30%",
+   "600%",
+   "150%"
+  ],
+  "answer": "A",
+  "solution": "η = 1 − Tc/Th = 60%.",
+  "id": "PHY-FT-1003"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "gas laws",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A gas at constant pressure occupies 6 L at 200 K. What volume does it occupy at 600 K?",
+  "options": [
+   "18 L",
+   "406 L",
+   "36 L",
+   "2 L"
+  ],
+  "answer": "A",
+  "solution": "V ∝ T: V₂ = V₁T₂/T₁ = 18 L.",
+  "id": "PHY-FT-1004"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "hydraulic press",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In a hydraulic press the small piston has an area of 5 cm² and the large piston 50 cm². What force on the large piston results from a 20 N force on the small piston?",
+  "options": [
+   "2 N",
+   "1000 N",
+   "30 N",
+   "200 N"
+  ],
+  "answer": "D",
+  "solution": "F₂ = F₁A₂/A₁ = 200 N.",
+  "id": "PHY-FT-1005"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "heat engine",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the maximum (Carnot) efficiency of a heat engine operating between reservoirs at 800 K and 200 K?",
+  "options": [
+   "37.5%",
+   "300%",
+   "75%",
+   "600%"
+  ],
+  "answer": "C",
+  "solution": "η = 1 − Tc/Th = 75%.",
+  "id": "PHY-FT-1006"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "latent heat",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "How much heat is required to vaporise water at 100 °C of mass 2 kg? (Latent heat = 2.26 × 10⁶ J/kg.)",
+  "options": [
+   "4.52×10⁷ J",
+   "4.52×10⁶ J",
+   "4.52×10³ J",
+   "9.04×10⁶ J"
+  ],
+  "answer": "B",
+  "solution": "Q = mL = 4.52×10⁶ J.",
+  "id": "PHY-FT-1007"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in Pa?",
+  "options": [
+   "pressure",
+   "density",
+   "specific heat capacity",
+   "coefficient of viscosity"
+  ],
+  "answer": "A",
+  "solution": "The SI unit of pressure is Pa.",
+  "id": "PHY-FT-1008"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "first law",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A gas absorbs 100 J of heat and does 300 J of work on its surroundings. What is the change in its internal energy?",
+  "options": [
+   "400 J",
+   "200 J",
+   "300 J",
+   "−200 J"
+  ],
+  "answer": "D",
+  "solution": "ΔU = Q − W = 100 − 300 = -200 J.",
+  "id": "PHY-FT-1009"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "latent heat",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "How much heat is required to vaporise water at 100 °C of mass 0.5 kg? (Latent heat = 2.26 × 10⁶ J/kg.)",
+  "options": [
+   "1.13×10⁷ J",
+   "1.13×10³ J",
+   "5.65×10⁵ J",
+   "1.13×10⁶ J"
+  ],
+  "answer": "D",
+  "solution": "Q = mL = 1.13×10⁶ J.",
+  "id": "PHY-FT-1010"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Ideal gas at constant volume. If the absolute temperature is tripled with all other quantities held constant, what happens to the pressure?",
+  "options": [
+   "It remains unchanged",
+   "It becomes one-third of its value",
+   "It becomes six times as large",
+   "It triples"
+  ],
+  "answer": "D",
+  "solution": "pressure ∝ (absolute temperature)^(1), so changing the absolute temperature by a factor 3 changes the pressure by 3^(1) = 3.",
+  "id": "PHY-FT-1011"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the volume flow rate?",
+  "options": [
+   "Q = A/v",
+   "Q = Av",
+   "Q = Av²",
+   "Q = v/A"
+  ],
+  "answer": "B",
+  "solution": "Volume flow rate = Q = Av.",
+  "id": "PHY-FT-1012"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "What are the dimensions of latent heat?",
+  "options": [
+   "L²T⁻²K⁻¹",
+   "ML⁻¹T⁻¹",
+   "L²T⁻²",
+   "L³T⁻¹"
+  ],
+  "answer": "C",
+  "solution": "Dimensions of latent heat: L²T⁻².",
+  "id": "PHY-FT-1013"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "floating body",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A solid block of density 800 kg/m³ floats in water (density 1000 kg/m³). What percentage of its volume is submerged?",
+  "options": [
+   "40%",
+   "20%",
+   "80%",
+   "800%"
+  ],
+  "answer": "C",
+  "solution": "Floating: submerged fraction = ρ_body/ρ_fluid = 80%.",
+  "id": "PHY-FT-1014"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "thermal expansion",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A metal rod of length 5 m has a coefficient of linear expansion of 24 × 10⁻⁶ K⁻¹. By how much does its length increase when heated by 100 K?",
+  "options": [
+   "0.012 mm",
+   "12 mm",
+   "24 mm",
+   "12000 mm"
+  ],
+  "answer": "B",
+  "solution": "ΔL = αLΔT = 24×10⁻⁶×5×100 = 12 mm.",
+  "id": "PHY-FT-1015"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Heat flows spontaneously from a body at",
+  "options": [
+   "lower to higher temperature",
+   "higher temperature to lower temperature",
+   "any temperature",
+   "equal temperatures"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is higher temperature to lower temperature.",
+  "id": "PHY-FT-1016"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Charles' law states that, at constant pressure,",
+  "options": [
+   "volume is inversely proportional to temperature",
+   "volume is proportional to absolute temperature",
+   "pressure is proportional to temperature",
+   "volume is proportional to pressure"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is volume is proportional to absolute temperature.",
+  "id": "PHY-FT-1017"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "heat capacity",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "How much heat is needed to raise the temperature of 1 kg of water (specific heat capacity 4200 J/kg·K) by 30 K?",
+  "options": [
+   "1.26×10⁵ J",
+   "3.0×10¹ J",
+   "2.52×10⁵ J",
+   "4.2×10³ J"
+  ],
+  "answer": "A",
+  "solution": "Q = mcΔT = 1×4200×30 = 126000 J.",
+  "id": "PHY-FT-1018"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "continuity equation",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "Blood is modelled as an incompressible fluid flowing through an artery of cross-sectional area 2 cm² at 1 m/s. In a narrowed section the area is 0.4 cm². What is the mean speed there?",
+  "options": [
+   "2 m/s",
+   "5 m/s",
+   "0.4 m/s",
+   "0.2 m/s"
+  ],
+  "answer": "B",
+  "solution": "A₁v₁ = A₂v₂ ⇒ v₂ = 5 m/s.",
+  "id": "PHY-FT-1019"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of specific heat capacity?",
+  "options": [
+   "kg/m³",
+   "J/(kg·K)",
+   "Pa",
+   "Pa·s"
+  ],
+  "answer": "B",
+  "solution": "Specific heat capacity has SI unit J/(kg·K).",
+  "id": "PHY-FT-1020"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "continuity equation",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "Blood is modelled as an incompressible fluid flowing through an artery of cross-sectional area 5 cm² at 2 m/s. In a narrowed section the area is 2.5 cm². What is the mean speed there?",
+  "options": [
+   "10 m/s",
+   "5 m/s",
+   "1 m/s",
+   "4 m/s"
+  ],
+  "answer": "D",
+  "solution": "A₁v₁ = A₂v₂ ⇒ v₂ = 4 m/s.",
+  "id": "PHY-FT-1021"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "What are the dimensions of specific heat capacity?",
+  "options": [
+   "L³T⁻¹",
+   "ML⁻³",
+   "L²T⁻²K⁻¹",
+   "L²T⁻²"
+  ],
+  "answer": "C",
+  "solution": "Dimensions of specific heat capacity: L²T⁻²K⁻¹.",
+  "id": "PHY-FT-1022"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "heat capacity",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "How much heat is needed to raise the temperature of 0.1 kg of water (specific heat capacity 4200 J/kg·K) by 20 K?",
+  "options": [
+   "8400 J",
+   "4200 J",
+   "84000 J",
+   "2 J"
+  ],
+  "answer": "A",
+  "solution": "Q = mcΔT = 0.1×4200×20 = 8400 J.",
+  "id": "PHY-FT-1023"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which pair of quantities must stay constant for Boyle's law to apply to an ideal gas?",
+  "options": [
+   "Volume and number of moles",
+   "Pressure and volume",
+   "Pressure and temperature",
+   "Number of moles and temperature"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is Number of moles and temperature.",
+  "id": "PHY-FT-1024"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the latent heat?",
+  "options": [
+   "L = Qm",
+   "L = m/Q",
+   "L = Q/m²",
+   "L = Q/m"
+  ],
+  "answer": "D",
+  "solution": "Latent heat = L = Q/m.",
+  "id": "PHY-FT-1025"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in J/kg?",
+  "options": [
+   "specific heat capacity",
+   "density",
+   "latent heat",
+   "pressure"
+  ],
+  "answer": "C",
+  "solution": "The SI unit of latent heat is J/kg.",
+  "id": "PHY-FT-1026"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of density?",
+  "options": [
+   "J/kg",
+   "m³/s",
+   "J/(kg·K)",
+   "kg/m³"
+  ],
+  "answer": "D",
+  "solution": "Density has SI unit kg/m³.",
+  "id": "PHY-FT-1027"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A fluid in equilibrium has pressure P = ρgh. If the depth is tripled with all other quantities held constant, what happens to the pressure at the bottom?",
+  "options": [
+   "It becomes six times as large",
+   "It becomes one-third of its value",
+   "It triples",
+   "It remains unchanged"
+  ],
+  "answer": "C",
+  "solution": "pressure at the bottom ∝ (depth)^(1), so changing the depth by a factor 3 changes the pressure at the bottom by 3^(1) = 3.",
+  "id": "PHY-FT-1028"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A body floats when its average density is",
+  "options": [
+   "equal to twice the fluid's",
+   "zero",
+   "greater than that of the fluid",
+   "less than that of the fluid"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is less than that of the fluid.",
+  "id": "PHY-FT-1029"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluid pressure",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "What is the pressure due to a column of sea water (density 1030 kg/m³) of height 2 m? (Use g = 9.8 m/s².)",
+  "options": [
+   "20200 Pa",
+   "19.6 Pa",
+   "10100 Pa",
+   "2060 Pa"
+  ],
+  "answer": "A",
+  "solution": "P = ρgh = 1030×9.8×2 = 20200 Pa.",
+  "id": "PHY-FT-1030"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "heat capacity",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "How much heat is needed to raise the temperature of 0.1 kg of aluminium (specific heat capacity 900 J/kg·K) by 30 K?",
+  "options": [
+   "90 J",
+   "3 J",
+   "27000 J",
+   "2700 J"
+  ],
+  "answer": "D",
+  "solution": "Q = mcΔT = 0.1×900×30 = 2700 J.",
+  "id": "PHY-FT-1031"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluid pressure",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "What is the pressure due to a column of mercury (density 13600 kg/m³) of height 20 m? (Use g = 9.8 m/s².)",
+  "options": [
+   "1.96×10² Pa",
+   "1.33×10⁵ Pa",
+   "2.67×10⁶ Pa",
+   "1.33×10⁶ Pa"
+  ],
+  "answer": "C",
+  "solution": "P = ρgh = 13600×9.8×20 = 2.67×10⁶ Pa.",
+  "id": "PHY-FT-1032"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "heat capacity",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "How much heat is needed to raise the temperature of 0.2 kg of aluminium (specific heat capacity 900 J/kg·K) by 30 K?",
+  "options": [
+   "5400 J",
+   "6 J",
+   "27000 J",
+   "2700 J"
+  ],
+  "answer": "A",
+  "solution": "Q = mcΔT = 0.2×900×30 = 5400 J.",
+  "id": "PHY-FT-1033"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In steady horizontal flow, where the speed of a fluid is higher, the pressure is",
+  "options": [
+   "infinite",
+   "lower",
+   "higher",
+   "the same"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is lower.",
+  "id": "PHY-FT-1034"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The specific heat capacity of water is about",
+  "options": [
+   "4.2 J/kg·K",
+   "420 J/kg·K",
+   "42 000 J/kg·K",
+   "4200 J/kg·K"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is 4200 J/kg·K.",
+  "id": "PHY-FT-1035"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluid pressure",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "What is the pressure due to a column of water (density 1000 kg/m³) of height 20 m? (Use g = 9.8 m/s².)",
+  "options": [
+   "1.96×10² Pa",
+   "2.0×10⁴ Pa",
+   "1.96×10⁵ Pa",
+   "3.92×10⁵ Pa"
+  ],
+  "answer": "C",
+  "solution": "P = ρgh = 1000×9.8×20 = 1.96×10⁵ Pa.",
+  "id": "PHY-FT-1036"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "buoyancy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A block of volume 0.005 m³ is completely submerged in water (density 1000 kg/m³). What is the buoyant force on it? (Use g = 9.8 m/s².)",
+  "options": [
+   "98 N",
+   "24.5 N",
+   "49 N",
+   "5 N"
+  ],
+  "answer": "C",
+  "solution": "F = ρVg = 1000×0.005×9.8 = 49 N.",
+  "id": "PHY-FT-1037"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "continuity equation",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "Blood is modelled as an incompressible fluid flowing through an artery of cross-sectional area 5 cm² at 1 m/s. In a narrowed section the area is 1.25 cm². What is the mean speed there?",
+  "options": [
+   "4 m/s",
+   "1.25 m/s",
+   "5 m/s",
+   "0.25 m/s"
+  ],
+  "answer": "A",
+  "solution": "A₁v₁ = A₂v₂ ⇒ v₂ = 4 m/s.",
+  "id": "PHY-FT-1038"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "applied fluids and heat",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A sealed syringe's plunger is pushed in at constant temperature. The pressure of the trapped gas",
+  "options": [
+   "stays the same",
+   "increases",
+   "decreases",
+   "becomes zero"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is increases.",
+  "id": "PHY-FT-1039"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "first law",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A gas absorbs 800 J of heat and does 300 J of work on its surroundings. What is the change in its internal energy?",
+  "options": [
+   "500 J",
+   "2400 J",
+   "300 J",
+   "800 J"
+  ],
+  "answer": "A",
+  "solution": "ΔU = Q − W = 800 − 300 = 500 J.",
+  "id": "PHY-FT-1040"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "buoyancy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A block of volume 0.001 m³ is completely submerged in water (density 1000 kg/m³). What is the buoyant force on it? (Use g = 9.8 m/s².)",
+  "options": [
+   "19.6 N",
+   "9800000 N",
+   "9.8 N",
+   "0.0098 N"
+  ],
+  "answer": "C",
+  "solution": "F = ρVg = 1000×0.001×9.8 = 9.8 N.",
+  "id": "PHY-FT-1041"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A fluid in equilibrium has pressure P = ρgh. If the depth is doubled with all other quantities held constant, what happens to the pressure at the bottom?",
+  "options": [
+   "It doubles",
+   "It becomes four times as large",
+   "It is halved",
+   "It remains unchanged"
+  ],
+  "answer": "A",
+  "solution": "pressure at the bottom ∝ (depth)^(1), so changing the depth by a factor 2 changes the pressure at the bottom by 2^(1) = 2.",
+  "id": "PHY-FT-1042"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "gas laws",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A gas at 2 atm occupies 6 L. It is compressed isothermally to 3 L. What is its new pressure?",
+  "options": [
+   "1 atm",
+   "4 atm",
+   "12 atm",
+   "8 atm"
+  ],
+  "answer": "B",
+  "solution": "P₁V₁ = P₂V₂ ⇒ P₂ = 4 atm.",
+  "id": "PHY-FT-1043"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "continuity equation",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "Blood is modelled as an incompressible fluid flowing through an artery of cross-sectional area 2 cm² at 2 m/s. In a narrowed section the area is 0.5 cm². What is the mean speed there?",
+  "options": [
+   "4 m/s",
+   "1 m/s",
+   "8 m/s",
+   "0.5 m/s"
+  ],
+  "answer": "C",
+  "solution": "A₁v₁ = A₂v₂ ⇒ v₂ = 8 m/s.",
+  "id": "PHY-FT-1044"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "hydraulic press",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In a hydraulic press the small piston has an area of 10 cm² and the large piston 50 cm². What force on the large piston results from a 100 N force on the small piston?",
+  "options": [
+   "250 N",
+   "500 N",
+   "105 N",
+   "5000 N"
+  ],
+  "answer": "B",
+  "solution": "F₂ = F₁A₂/A₁ = 500 N.",
+  "id": "PHY-FT-1045"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Ideal gas at constant temperature (Boyle's law). If the volume is reduced to one-quarter with all other quantities held constant, what happens to the pressure?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It becomes four times as large",
+   "It becomes sixteen times as large",
+   "It remains unchanged"
+  ],
+  "answer": "B",
+  "solution": "pressure ∝ (volume)^(-1), so changing the volume by a factor 1/4 changes the pressure by 1/4^(-1) = 4.",
+  "id": "PHY-FT-1046"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "floating body",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A solid block of density 600 kg/m³ floats in water (density 1000 kg/m³). What percentage of its volume is submerged?",
+  "options": [
+   "1.67%",
+   "30%",
+   "600%",
+   "60%"
+  ],
+  "answer": "D",
+  "solution": "Floating: submerged fraction = ρ_body/ρ_fluid = 60%.",
+  "id": "PHY-FT-1047"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Ideal gas at constant temperature (Boyle's law). If the volume is quadrupled with all other quantities held constant, what happens to the pressure?",
+  "options": [
+   "It becomes four times as large",
+   "It remains unchanged",
+   "It becomes one-quarter of its value",
+   "It becomes one-eighth of its value"
+  ],
+  "answer": "C",
+  "solution": "pressure ∝ (volume)^(-1), so changing the volume by a factor 4 changes the pressure by 4^(-1) = 1/4.",
+  "id": "PHY-FT-1048"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "floating body",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A solid block of density 500 kg/m³ floats in water (density 1000 kg/m³). What percentage of its volume is submerged?",
+  "options": [
+   "500%",
+   "2%",
+   "25%",
+   "50%"
+  ],
+  "answer": "D",
+  "solution": "Floating: submerged fraction = ρ_body/ρ_fluid = 50%.",
+  "id": "PHY-FT-1049"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "applied fluids and heat",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A ship made of steel floats because",
+  "options": [
+   "water pushes only upward",
+   "steel is hollow inside only",
+   "its overall average density is less than that of water",
+   "steel is lighter than water"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is its overall average density is less than that of water.",
+  "id": "PHY-FT-1050"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A barometer measures",
+  "options": [
+   "humidity",
+   "atmospheric pressure",
+   "altitude only",
+   "temperature"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is atmospheric pressure.",
+  "id": "PHY-FT-1051"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "gas laws",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A gas at 2 atm occupies 4 L. It is compressed isothermally to 0.8 L. What is its new pressure?",
+  "options": [
+   "7 atm",
+   "10 atm",
+   "0.4 atm",
+   "8 atm"
+  ],
+  "answer": "B",
+  "solution": "P₁V₁ = P₂V₂ ⇒ P₂ = 10 atm.",
+  "id": "PHY-FT-1052"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "gas laws",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What volume does 2 mol of an ideal gas occupy at 273 K and a pressure of 1.0×10⁶ Pa? (R = 8.31 J/mol·K.)",
+  "options": [
+   "9.07×10⁻³ m³",
+   "2.27×10⁻³ m³",
+   "6.09×10⁴ m³",
+   "4.54×10⁻³ m³"
+  ],
+  "answer": "D",
+  "solution": "V = nRT/P = 4.54×10⁻³ m³.",
+  "id": "PHY-FT-1053"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "heat capacity",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "How much heat is needed to raise the temperature of 0.5 kg of iron (specific heat capacity 470 J/kg·K) by 20 K?",
+  "options": [
+   "235 J",
+   "9400 J",
+   "10 J",
+   "4700 J"
+  ],
+  "answer": "D",
+  "solution": "Q = mcΔT = 0.5×470×20 = 4700 J.",
+  "id": "PHY-FT-1054"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "thermal expansion",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A metal rod of length 1 m has a coefficient of linear expansion of 17 × 10⁻⁶ K⁻¹. By how much does its length increase when heated by 100 K?",
+  "options": [
+   "17 mm",
+   "1.7 mm",
+   "0.85 mm",
+   "1700 mm"
+  ],
+  "answer": "B",
+  "solution": "ΔL = αLΔT = 17×10⁻⁶×1×100 = 1.7 mm.",
+  "id": "PHY-FT-1055"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the specific heat capacity?",
+  "options": [
+   "c = mΔT/Q",
+   "c = QmΔT",
+   "c = Q/(mΔT)",
+   "c = Q/(mΔT²)"
+  ],
+  "answer": "C",
+  "solution": "Specific heat capacity = c = Q/(mΔT).",
+  "id": "PHY-FT-1056"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The second law of thermodynamics implies that",
+  "options": [
+   "no heat engine can be 100% efficient",
+   "heat flows from cold to hot spontaneously",
+   "entropy always decreases",
+   "energy is created in engines"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is no heat engine can be 100% efficient.",
+  "id": "PHY-FT-1057"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The absolute zero of temperature is",
+  "options": [
+   "−273 °C",
+   "−373 °C",
+   "−100 °C",
+   "0 °C"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is −273 °C.",
+  "id": "PHY-FT-1058"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The first law of thermodynamics is expressed as",
+  "options": [
+   "ΔU = W − Q²",
+   "ΔU = Q + W²",
+   "ΔU = Q − W",
+   "ΔU = QW"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is ΔU = Q − W.",
+  "id": "PHY-FT-1059"
+ },
+ {
+  "topic": "Fluids & Thermal Physics",
+  "subtopic": "fluids and heat",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Pascal's law states that pressure applied to an enclosed fluid is",
+  "options": [
+   "transmitted equally in all directions",
+   "transmitted only downward",
+   "doubled",
+   "absorbed"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is transmitted equally in all directions.",
+  "id": "PHY-FT-1060"
+ }
+]

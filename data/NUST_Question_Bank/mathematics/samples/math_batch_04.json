@@ -1,0 +1,323 @@
+[
+ {
+  "id": "MATH-NS-0401",
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Sets",
+  "difficulty": "easy",
+  "question": "Out of 80 candidates interviewed for a job, 50 had previous work experience and 60 had a relevant degree. If every candidate had at least one of these qualifications, how many had both?",
+  "options": [
+   "20",
+   "30",
+   "40",
+   "110"
+  ],
+  "answer": "B",
+  "solution": "$n(E\\cap D)=n(E)+n(D)-n(E\\cup D)=50+60-80=30$.",
+  "style": "Applied / word problem"
+ },
+ {
+  "id": "MATH-OA-0402",
+  "topic": "Other (Algebra)",
+  "subtopic": "Average speed",
+  "difficulty": "medium",
+  "question": "A car travels from city A to city B at an average speed of 80 km/h and returns at an average speed of 120 km/h. What is the average speed for the entire round trip?",
+  "options": [
+   "100 km/h",
+   "96 km/h",
+   "90 km/h",
+   "105 km/h"
+  ],
+  "answer": "B",
+  "solution": "Equal distances, so use the harmonic mean: $\\frac{2\\cdot80\\cdot120}{80+120}=96$ km/h. The arithmetic mean (100) is the common mistake.",
+  "style": "Applied / word problem"
+ },
+ {
+  "id": "MATH-DC-0403",
+  "topic": "Differential Calculus",
+  "subtopic": "Continuity",
+  "difficulty": "medium",
+  "question": "A signal $S(d)$ drops suddenly to zero at distance $d_0$ and then jumps to a different non-zero value for $d>d_0$. At $d_0$ itself the signal is defined as the average of the two surrounding values. What type of discontinuity does $S(d)$ have at $d=d_0$?",
+  "options": [
+   "Removable discontinuity",
+   "Infinite discontinuity",
+   "Jump discontinuity",
+   "Oscillating discontinuity"
+  ],
+  "answer": "C",
+  "solution": "The left and right limits exist but differ, and the function value does not match both: a jump discontinuity.",
+  "style": "Applied / word problem"
+ },
+ {
+  "id": "MATH-DC-0404",
+  "topic": "Differential Calculus",
+  "subtopic": "Limits",
+  "difficulty": "medium",
+  "question": "A model uses the expression $(1+kx)^{1/x}$. What must $k$ be for the limit of this expression to be $e^4$ as $x\\to0$?",
+  "options": [
+   "16",
+   "$\\dfrac14$",
+   "4",
+   "3.99"
+  ],
+  "answer": "C",
+  "solution": "$\\lim_{x\\to0}(1+kx)^{1/x}=e^{k}$, so $e^k=e^4\\Rightarrow k=4$.",
+  "style": "Numerical calculation"
+ },
+ {
+  "id": "MATH-AG-0405",
+  "topic": "Analytic Geometry",
+  "subtopic": "Parabola",
+  "difficulty": "easy",
+  "question": "For a standard parabola $x^2=4ay$ (opening upwards), how does increasing the positive value of $a$ affect its shape?",
+  "options": [
+   "The vertex shifts away from the origin.",
+   "The directrix moves closer to the focus.",
+   "The parabola becomes wider.",
+   "The parabola becomes narrower."
+  ],
+  "answer": "C",
+  "solution": "$y=\\frac{x^2}{4a}$: a larger $a$ gives a smaller coefficient, so the curve is flatter and wider. The vertex stays at the origin, and focus-to-directrix distance $2a$ increases.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-OA-0406",
+  "topic": "Other (Algebra)",
+  "subtopic": "Linear equations",
+  "difficulty": "easy",
+  "question": "The sum of two numbers is 40. If three times the first number is subtracted from twice the second number, the result is 10. What are the two numbers?",
+  "options": [
+   "15 and 25",
+   "14 and 26",
+   "16 and 24",
+   "12 and 28"
+  ],
+  "answer": "B",
+  "solution": "$x+y=40$ and $2y-3x=10$. Then $y=40-x$, so $80-5x=10\\Rightarrow x=14$, $y=26$.",
+  "style": "Applied / word problem"
+ },
+ {
+  "id": "MATH-FG-0407",
+  "topic": "Functions & Graphs",
+  "subtopic": "Domain & range",
+  "difficulty": "medium",
+  "question": "Consider $f(x)=e^x$ and $g(x)=\\ln x$. Which statement accurately compares their domains and ranges?",
+  "options": [
+   "Both functions have horizontal asymptotes at $y=0$.",
+   "Both functions have a domain of all real numbers.",
+   "The domain of $f$ is the range of $g$, and the range of $f$ is the domain of $g$.",
+   "The range of $f$ is all real numbers, while the range of $g$ is the positive real numbers."
+  ],
+  "answer": "C",
+  "solution": "$f$: domain $\\mathbb R$, range $(0,\\infty)$. $g$: domain $(0,\\infty)$, range $\\mathbb R$. They are inverses, so domain and range swap. Also $\\ln x$ has no horizontal asymptote.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-BT-0408",
+  "topic": "Mathematical Induction & Binomial Theorem",
+  "subtopic": "Middle term",
+  "difficulty": "easy",
+  "question": "In the finite binomial expansion of $(a+b)^n$, with $n$ a non-negative integer, when is there exactly one middle term?",
+  "options": [
+   "When $n$ is greater than 5",
+   "When $n$ is an even integer",
+   "When $n$ is a prime number",
+   "When $n$ is an odd integer"
+  ],
+  "answer": "B",
+  "solution": "The expansion has $n+1$ terms. This is odd (one middle term) exactly when $n$ is even. For odd $n$ there are two middle terms.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-BT-0409",
+  "topic": "Mathematical Induction & Binomial Theorem",
+  "subtopic": "General term",
+  "difficulty": "medium",
+  "question": "In the expansion of $\\left(x^2-\\dfrac1x\\right)^9$, a term independent of $x$ exists. What is the conceptual basis for finding it?",
+  "options": [
+   "Its binomial coefficient must equal 1.",
+   "The term is always the middle term of the expansion.",
+   "The exponents of $x$ contributed by the two parts of the binomial must add to zero in that term.",
+   "The power of the first term must equal the power of the second term."
+  ],
+  "answer": "C",
+  "solution": "$T_{r+1}=\\binom9r(x^2)^{9-r}\\left(-\\frac1x\\right)^r$ has $x^{18-3r}$. Setting $18-3r=0$ gives $r=6$, so the term is $\\binom96=84$ (not the middle term).",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-TR-0410",
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometric functions & identities",
+  "difficulty": "medium",
+  "question": "Convert an angle of $210^\\circ$ into radians. Then find the sine of that angle.",
+  "options": [
+   "$5\\pi/6$ radians; $\\sin=\\tfrac12$",
+   "$11\\pi/6$ radians; $\\sin=-\\tfrac12$",
+   "$7\\pi/6$ radians; $\\sin=\\tfrac12$",
+   "$7\\pi/6$ radians; $\\sin=-\\tfrac12$"
+  ],
+  "answer": "D",
+  "solution": "$210^\\circ\\times\\frac{\\pi}{180}=\\frac{7\\pi}{6}$. It lies in quadrant III with reference angle $30^\\circ$, so $\\sin=-\\frac12$.",
+  "style": "Numerical calculation"
+ },
+ {
+  "id": "MATH-OA-0411",
+  "topic": "Other (Algebra)",
+  "subtopic": "Partial fractions",
+  "difficulty": "easy",
+  "question": "What is the general classification of the expression $Ax+B$, which appears as the numerator for an irreducible quadratic factor in partial fraction decomposition?",
+  "options": [
+   "A quadratic expression",
+   "A constant term",
+   "A linear expression",
+   "A polynomial of degree zero"
+  ],
+  "answer": "C",
+  "solution": "$Ax+B$ is a polynomial of degree 1, i.e. a linear expression. It is one degree below the quadratic denominator factor.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-BT-0412",
+  "topic": "Mathematical Induction & Binomial Theorem",
+  "subtopic": "General term",
+  "difficulty": "easy",
+  "question": "When solving for the parameter $n$ in a binomial expansion, the algebra reduces to $n-2=4n$. What is the value of $n$?",
+  "options": [
+   "$n=\\tfrac23$",
+   "$n=-\\tfrac23$",
+   "$n=-\\tfrac12$",
+   "$n=2$"
+  ],
+  "answer": "B",
+  "solution": "$n-2=4n\\Rightarrow-2=3n\\Rightarrow n=-\\frac23$.",
+  "style": "Numerical calculation"
+ },
+ {
+  "id": "MATH-TR-0413",
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometric functions & identities",
+  "difficulty": "easy",
+  "question": "What is the domain of the trigonometric function $\\sin\\theta$?",
+  "options": [
+   "All real numbers except $(2n+1)\\pi/2$, where $n\\in\\mathbb Z$",
+   "All positive real numbers",
+   "All real numbers",
+   "All real numbers except $n\\pi$, where $n\\in\\mathbb Z$"
+  ],
+  "answer": "C",
+  "solution": "$\\sin\\theta$ is defined for every real $\\theta$. The excluded sets belong to $\\tan$ and $\\csc$/$\\cot$.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-TR-0414",
+  "topic": "Trigonometry",
+  "subtopic": "Inverse functions",
+  "difficulty": "hard",
+  "question": "A vector has an $x$-component of $-5$ and a $y$-component of $12$. An angle $\\alpha$ satisfies $\\cot\\alpha=-\\tfrac{5}{12}$ and lies in the principal range of $\\cot^{-1}x$. What is $\\sin\\alpha$?",
+  "options": [
+   "$-\\tfrac{12}{13}$",
+   "$\\tfrac{12}{13}$",
+   "$\\tfrac{5}{13}$",
+   "$-\\tfrac{5}{12}$"
+  ],
+  "answer": "B",
+  "solution": "The principal range of $\\cot^{-1}$ is $(0,\\pi)$, and $\\cot\\alpha<0$ puts $\\alpha$ in quadrant II where $\\sin\\alpha>0$. With $r=\\sqrt{25+144}=13$, $\\sin\\alpha=\\frac{12}{13}$.",
+  "style": "Numerical calculation"
+ },
+ {
+  "id": "MATH-BT-0415",
+  "topic": "Mathematical Induction & Binomial Theorem",
+  "subtopic": "Binomial series",
+  "difficulty": "easy",
+  "question": "For a negative or non-integer exponent $n$, which open interval always guarantees convergence of the binomial series for $(1+x)^n$?",
+  "options": [
+   "$|x|>1$",
+   "$|x|\\le1$",
+   "$x=0$",
+   "$|x|<1$"
+  ],
+  "answer": "D",
+  "solution": "The binomial series converges for $|x|<1$. At the endpoints convergence depends on $n$.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-OA-0416",
+  "topic": "Other (Algebra)",
+  "subtopic": "Partial fractions",
+  "difficulty": "easy",
+  "question": "In resolving an algebraic fraction into partial fractions, what do symbols like $A$, $B$, $C$, $D$ typically represent?",
+  "options": [
+   "Constants that are always zero",
+   "Numerical coefficients whose values must be determined",
+   "Arbitrary functions of $x$",
+   "Independent variables"
+  ],
+  "answer": "B",
+  "solution": "They are unknown constant coefficients, found by equating coefficients or substituting convenient values of $x$.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-TR-0417",
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometric equations",
+  "difficulty": "medium",
+  "question": "Which of the following angles is a solution of $2\\cos\\theta+\\sqrt3=0$ within the interval $[0^\\circ,360^\\circ)$?",
+  "options": [
+   "$30^\\circ$",
+   "$240^\\circ$",
+   "$150^\\circ$",
+   "$300^\\circ$"
+  ],
+  "answer": "C",
+  "solution": "$\\cos\\theta=-\\frac{\\sqrt3}{2}$ gives $\\theta=150^\\circ$ or $210^\\circ$. Only $150^\\circ$ is listed.",
+  "style": "Numerical calculation"
+ },
+ {
+  "id": "MATH-VC-0418",
+  "topic": "Vectors",
+  "subtopic": "Scalar & vector product",
+  "difficulty": "easy",
+  "question": "For what value of $m$ are the vectors $\\mathbf A=2\\mathbf i+m\\mathbf j-3\\mathbf k$ and $\\mathbf B=3\\mathbf i-2\\mathbf j+4\\mathbf k$ perpendicular?",
+  "options": [
+   "$m=3$",
+   "$m=-3$",
+   "$m=9$",
+   "$m=-9$"
+  ],
+  "answer": "B",
+  "solution": "$\\mathbf A\\cdot\\mathbf B=6-2m-12=0\\Rightarrow m=-3$.",
+  "style": "Numerical calculation"
+ },
+ {
+  "id": "MATH-MD-0419",
+  "topic": "Matrices & Determinants",
+  "subtopic": "Types of matrices",
+  "difficulty": "medium",
+  "question": "A square matrix $Q$ has all real entries and is also Hermitian. What additional specific property must $Q$ possess?",
+  "options": [
+   "$Q$ must be a diagonal matrix.",
+   "$Q$ must be skew-Hermitian.",
+   "$Q$ must be a symmetric matrix.",
+   "$Q$ must have all zero diagonal elements."
+  ],
+  "answer": "C",
+  "solution": "Hermitian means $Q=Q^{H}$. For real entries $Q^{H}=Q^{T}$, so $Q=Q^{T}$, i.e. symmetric.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-TR-0420",
+  "topic": "Trigonometry",
+  "subtopic": "Solution of triangles",
+  "difficulty": "easy",
+  "question": "In the context of half-angle formulas for a triangle with side lengths $a$, $b$, $c$, what does the variable $s$ represent?",
+  "options": [
+   "The semi-perimeter squared",
+   "The area of the triangle divided by 2",
+   "Half the perimeter of the triangle",
+   "The longest side of the triangle"
+  ],
+  "answer": "C",
+  "solution": "$s=\\frac{a+b+c}{2}$.",
+  "repeat_of": "MATH-TR-0309",
+  "style": "Concept / definition"
+ }
+]

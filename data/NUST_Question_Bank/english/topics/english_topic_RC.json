@@ -1,0 +1,2252 @@
+[
+ {
+  "id": "ENG-RC-1001",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Before the invention of electric light, people depended on candles, oil lamps and the sun to organise their day. Work often stopped at dusk, and cities were far quieter at night. The arrival of electric lighting extended the working day and gave birth to the busy night-time economy we know today. Question: What changed after electric lighting arrived?",
+  "options": [
+   "Candles became popular.",
+   "People stopped working altogether.",
+   "Cities became quieter.",
+   "The working day was extended."
+  ],
+  "answer": "D",
+  "solution": "The passage says it extended the working day."
+ },
+ {
+  "id": "ENG-RC-1002",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The invention of the compass allowed sailors to travel far from the coast with confidence. Before it, they navigated by the sun and stars, which were useless on cloudy days. With a reliable sense of direction, explorers could cross oceans and open new trade routes. Question: What can be inferred from the passage?",
+  "options": [
+   "The compass helped expand exploration and trade.",
+   "Ships could not cross oceans.",
+   "Explorers preferred to stay near the coast.",
+   "Trade routes were closed."
+  ],
+  "answer": "A",
+  "solution": "The last sentence links it to exploration."
+ },
+ {
+  "id": "ENG-RC-1003",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The camera obscura, an early ancestor of the modern camera, was a darkened room with a tiny hole in one wall. Light passing through the hole projected an upside-down image of the outside scene on the opposite wall. Artists used it for centuries to trace accurate drawings of landscapes. Question: How did artists use the camera obscura?",
+  "options": [
+   "To trace accurate drawings of landscapes",
+   "To store photographs",
+   "To magnify tiny objects",
+   "To make colour paints"
+  ],
+  "answer": "A",
+  "solution": "The passage says they traced landscapes."
+ },
+ {
+  "id": "ENG-RC-1004",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Time management is a skill that can be learned. Students who plan their day, set priorities and avoid distractions generally complete more work in less time. Those who delay tasks until the last moment often feel stressed and produce lower-quality work. Question: What happens to students who delay tasks, according to the passage?",
+  "options": [
+   "They need less sleep.",
+   "They often feel stressed and produce poorer work.",
+   "They become more creative.",
+   "They finish early."
+  ],
+  "answer": "B",
+  "solution": "The last sentence states this."
+ },
+ {
+  "id": "ENG-RC-1005",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Honesty is often described as the foundation of trust. When people tell the truth consistently, others learn that they can rely on their words. A single lie, however, can damage a reputation that took years to build, and rebuilding that trust is far harder than losing it. Question: What does the passage say about a single lie?",
+  "options": [
+   "It is easily forgiven.",
+   "It can destroy a reputation built over years.",
+   "It has no lasting effect.",
+   "It improves trust."
+  ],
+  "answer": "B",
+  "solution": "The passage says a lie can damage a long-built reputation."
+ },
+ {
+  "id": "ENG-RC-1006",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The camera obscura, an early ancestor of the modern camera, was a darkened room with a tiny hole in one wall. Light passing through the hole projected an upside-down image of the outside scene on the opposite wall. Artists used it for centuries to trace accurate drawings of landscapes. Question: What kind of image did the camera obscura produce?",
+  "options": [
+   "A sound recording",
+   "An upside-down image",
+   "A moving film",
+   "A coloured model"
+  ],
+  "answer": "B",
+  "solution": "The passage says it was upside-down."
+ },
+ {
+  "id": "ENG-RC-1007",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Urban planners are increasingly adding green spaces such as parks and rooftop gardens to crowded cities. Plants cool the air, absorb pollutants and give residents a place to relax. Studies also suggest that people living near green areas report lower stress and better health. Question: What can be inferred about people who live near green areas?",
+  "options": [
+   "They spend less time outdoors.",
+   "They may enjoy better health.",
+   "They always avoid illness.",
+   "They dislike crowded cities."
+  ],
+  "answer": "B",
+  "solution": "Studies suggest better health and lower stress."
+ },
+ {
+  "id": "ENG-RC-1008",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Mahatma Gandhi and Quaid-e-Azam Muhammad Ali Jinnah both trained as lawyers before entering politics. Jinnah, in particular, became known for his careful reasoning and his belief in constitutional methods. His discipline and integrity earned him respect even from his opponents. Question: What did both leaders have in common, according to the passage?",
+  "options": [
+   "They were soldiers.",
+   "They trained as lawyers.",
+   "They were born in the same city.",
+   "They were doctors."
+  ],
+  "answer": "B",
+  "solution": "The first sentence says so."
+ },
+ {
+  "id": "ENG-RC-1009",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Volunteering offers benefits to both the community and the volunteer. Communities gain extra help with tasks such as cleaning parks or tutoring children, while volunteers build new skills and a sense of purpose. Many employers also regard volunteering as a sign of responsibility and initiative. Question: Whom does volunteering benefit, according to the passage?",
+  "options": [
+   "Only the volunteer",
+   "Only the community",
+   "Both the community and the volunteer",
+   "Only employers"
+  ],
+  "answer": "C",
+  "solution": "The first sentence states both benefit."
+ },
+ {
+  "id": "ENG-RC-1010",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Pacific Ocean is the largest and deepest ocean on Earth, covering about one third of the planet's surface. It contains the Mariana Trench, whose deepest point is more than ten kilometres below the surface. Despite the extreme pressure there, scientists have found living creatures in the trench. Question: What is the main idea of the passage?",
+  "options": [
+   "Pressure helps life to grow.",
+   "The Pacific is the smallest ocean.",
+   "The Mariana Trench is shallow.",
+   "The Pacific Ocean is vast and very deep."
+  ],
+  "answer": "D",
+  "solution": "It describes the Pacific's size and depth."
+ },
+ {
+  "id": "ENG-RC-1011",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Many people think that genius is purely a matter of natural talent. Biographies of great scientists and artists, however, reveal years of disciplined practice behind their achievements. Talent may open the door, but sustained effort is what carries a person through it. Question: What does the phrase \"open the door\" suggest about talent?",
+  "options": [
+   "It gives a person a starting chance.",
+   "It prevents hard work.",
+   "It closes opportunities.",
+   "It guarantees success."
+  ],
+  "answer": "A",
+  "solution": "Talent only begins the journey."
+ },
+ {
+  "id": "ENG-RC-1012",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The ancient Egyptians built pyramids as tombs for their pharaohs, believing that the king's spirit needed a protected home for the afterlife. Thousands of workers cut, moved and lifted enormous stone blocks with ramps, sledges and simple tools. The precision of the finished structures still amazes engineers today. Question: Which phrase best captures the tone of the last sentence?",
+  "options": [
+   "Admiration",
+   "Confusion",
+   "Boredom",
+   "Disapproval"
+  ],
+  "answer": "A",
+  "solution": "The word \"amazes\" shows admiration."
+ },
+ {
+  "id": "ENG-RC-1013",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Desert animals have adapted to survive with very little water. The camel stores fat in its hump and can go days without drinking, while the fennec fox has large ears that release body heat. Many small desert creatures stay in burrows during the day and come out only at night, when it is cooler. Question: What do the fennec fox's large ears do?",
+  "options": [
+   "Release body heat",
+   "Store water",
+   "Dig burrows",
+   "Find food"
+  ],
+  "answer": "A",
+  "solution": "The passage says they release body heat."
+ },
+ {
+  "id": "ENG-RC-1014",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Wind turbines convert the energy of moving air into electricity without producing smoke or greenhouse gases. They work best in open, windy places such as coasts and plains. However, they depend on the weather, so engineers combine them with other sources to keep the power supply steady. Question: What is a limitation of wind turbines, according to the passage?",
+  "options": [
+   "They depend on the weather.",
+   "They are used only in cities.",
+   "They produce smoke.",
+   "They need no wind."
+  ],
+  "answer": "A",
+  "solution": "The passage says they depend on the weather."
+ },
+ {
+  "id": "ENG-RC-1015",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The invention of the printing press by Johannes Gutenberg in the fifteenth century transformed the way knowledge was shared. Before it, books were copied by hand and were so costly that only the wealthy and the clergy could afford them. Printing made books cheaper and more widely available, which helped literacy spread across Europe. Question: Why were books expensive before the printing press?",
+  "options": [
+   "They were taxed heavily.",
+   "They were copied by hand.",
+   "They were printed on gold sheets.",
+   "They were imported from Asia."
+  ],
+  "answer": "B",
+  "solution": "The passage states books were copied by hand."
+ },
+ {
+  "id": "ENG-RC-1016",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The invention of the compass allowed sailors to travel far from the coast with confidence. Before it, they navigated by the sun and stars, which were useless on cloudy days. With a reliable sense of direction, explorers could cross oceans and open new trade routes. Question: Why was the compass important to sailors?",
+  "options": [
+   "It replaced the need for crew.",
+   "It made ships faster.",
+   "It helped them catch fish.",
+   "It gave a reliable sense of direction in any weather."
+  ],
+  "answer": "D",
+  "solution": "It worked when the sun and stars were hidden."
+ },
+ {
+  "id": "ENG-RC-1017",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Nile is the longest river in Africa and has supported life in Egypt for thousands of years. Each year its floods once deposited rich silt on the surrounding land, making farming possible in an otherwise dry country. Even today, most Egyptians live within a few kilometres of its banks. Question: What is the main idea of the passage?",
+  "options": [
+   "The Nile is the shortest river in Africa.",
+   "The Nile has long been vital to life in Egypt.",
+   "Egypt has no farmland.",
+   "Floods destroyed Egyptian farming."
+  ],
+  "answer": "B",
+  "solution": "It describes the river's importance."
+ },
+ {
+  "id": "ENG-RC-1018",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Leonardo da Vinci is remembered as a painter, but he was also an engineer, anatomist and inventor. His notebooks contain sketches of flying machines, bridges and studies of the human body, many of them centuries ahead of their time. His curiosity about every subject made him a model of the Renaissance thinker. Question: What does \"centuries ahead of their time\" suggest?",
+  "options": [
+   "His inventions were built at once.",
+   "His ideas were old-fashioned.",
+   "His ideas were far more advanced than his era.",
+   "His notebooks were lost."
+  ],
+  "answer": "C",
+  "solution": "It means ahead of his period."
+ },
+ {
+  "id": "ENG-RC-1019",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Coral reefs cover less than one percent of the ocean floor, yet they support about a quarter of all marine species. Rising ocean temperatures cause corals to expel the algae that give them colour and food, a process called bleaching. If the warming continues, scientists fear that many reefs will die within decades. Question: What is the main concern expressed in the passage?",
+  "options": [
+   "Coral reefs are covering more of the ocean floor.",
+   "Algae are harmful to coral reefs.",
+   "Marine species prefer warm water.",
+   "Ocean warming threatens coral reefs and the life they support."
+  ],
+  "answer": "D",
+  "solution": "The passage warns that warming may destroy reefs."
+ },
+ {
+  "id": "ENG-RC-1020",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Rainwater harvesting is an old technique that is gaining new attention in regions with limited water. Rain from rooftops is collected in tanks and used for gardening, washing and sometimes drinking after treatment. By reducing the demand on rivers and wells, it helps communities cope with shortages. Question: What is the main purpose of rainwater harvesting?",
+  "options": [
+   "To reduce demand on other water sources",
+   "To fill the oceans",
+   "To pollute rivers",
+   "To increase rainfall"
+  ],
+  "answer": "A",
+  "solution": "The last sentence states this."
+ },
+ {
+  "id": "ENG-RC-1021",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: A balanced diet includes carbohydrates for energy, proteins for growth and repair, and small amounts of fats and vitamins. Eating too much of any single food group, however, can lead to health problems. Nutritionists therefore recommend variety and moderation at every meal. Question: What is the main idea of the passage?",
+  "options": [
+   "Carbohydrates are harmful.",
+   "One food group is enough.",
+   "A healthy diet needs a mix of foods in sensible amounts.",
+   "Vitamins are not needed."
+  ],
+  "answer": "C",
+  "solution": "It stresses balance."
+ },
+ {
+  "id": "ENG-RC-1022",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Good teamwork depends on clear communication. When members share their ideas openly and listen to one another, problems are identified early and solved quickly. Teams that fail to communicate often duplicate effort or work against each other without realising it. Question: What can happen when a team does not communicate?",
+  "options": [
+   "Problems are solved quickly.",
+   "Work is finished early.",
+   "Members may duplicate effort.",
+   "Ideas are shared openly."
+  ],
+  "answer": "C",
+  "solution": "The passage mentions duplicated effort."
+ },
+ {
+  "id": "ENG-RC-1023",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Olympic Games began in ancient Greece as a festival to honour the god Zeus. Athletes competed in running, wrestling and chariot races, and the winners were crowned with olive wreaths. The modern Games, revived in 1896, bring together athletes from nearly every nation of the world. Question: What is the main idea of the passage?",
+  "options": [
+   "Zeus was a famous athlete.",
+   "The Olympics were invented in 1896.",
+   "Only running was part of the ancient Games.",
+   "The Olympics have a long history from ancient Greece to the modern day."
+  ],
+  "answer": "D",
+  "solution": "It traces the Games from ancient to modern."
+ },
+ {
+  "id": "ENG-RC-1024",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Bees are essential pollinators, carrying pollen from one flower to another and enabling plants to produce fruit and seeds. A large share of the foods that people eat depend on this process. The decline of bee populations around the world has therefore alarmed farmers and scientists alike. Question: Why have farmers and scientists been alarmed?",
+  "options": [
+   "Bees are becoming too numerous.",
+   "Bee populations are declining.",
+   "Flowers are disappearing in cities.",
+   "Honey is too cheap."
+  ],
+  "answer": "B",
+  "solution": "The last sentence states the alarm."
+ },
+ {
+  "id": "ENG-RC-1025",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Plastic bags can take hundreds of years to break down, and many end up in rivers and oceans where animals mistake them for food. Several countries have therefore introduced a small charge or banned them completely. The result has been a sharp fall in the number of bags used. Question: Why are plastic bags harmful to animals?",
+  "options": [
+   "They are heavy.",
+   "Animals mistake them for food.",
+   "They are sharp.",
+   "They are poisonous when new."
+  ],
+  "answer": "B",
+  "solution": "The passage says animals mistake them for food."
+ },
+ {
+  "id": "ENG-RC-1026",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Many people think that genius is purely a matter of natural talent. Biographies of great scientists and artists, however, reveal years of disciplined practice behind their achievements. Talent may open the door, but sustained effort is what carries a person through it. Question: What is the author's view on talent and effort?",
+  "options": [
+   "Talent alone is enough.",
+   "Effort is essential for success beyond talent.",
+   "Genius cannot be learned.",
+   "Effort is useless without luck."
+  ],
+  "answer": "B",
+  "solution": "The last sentence stresses sustained effort."
+ },
+ {
+  "id": "ENG-RC-1027",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Indus Valley Civilization, which flourished around 2500 BCE, had remarkably well-planned cities such as Mohenjo-daro and Harappa. The streets were laid out in a grid, and houses were connected to covered drains. Such careful planning suggests a highly organised society with a strong sense of public health. Question: What is the main idea of the passage?",
+  "options": [
+   "People of the Indus Valley avoided cities.",
+   "Harappa was destroyed by floods.",
+   "The Indus Valley cities show advanced urban planning.",
+   "Mohenjo-daro was the largest city in the world."
+  ],
+  "answer": "C",
+  "solution": "It describes planned cities."
+ },
+ {
+  "id": "ENG-RC-1028",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Desert animals have adapted to survive with very little water. The camel stores fat in its hump and can go days without drinking, while the fennec fox has large ears that release body heat. Many small desert creatures stay in burrows during the day and come out only at night, when it is cooler. Question: Why do many small desert creatures come out at night?",
+  "options": [
+   "Food is available only at night.",
+   "It is cooler then.",
+   "They cannot see in daylight.",
+   "Predators are absent by day."
+  ],
+  "answer": "B",
+  "solution": "The passage says it is cooler at night."
+ },
+ {
+  "id": "ENG-RC-1029",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Taj Mahal, built by the Mughal emperor Shah Jahan in memory of his wife Mumtaz Mahal, took more than twenty years and thousands of craftsmen to complete. Its white marble surface changes colour with the light, appearing pink at dawn and golden at sunset. It is regarded as one of the finest examples of Mughal architecture. Question: What happens to the marble's colour during the day?",
+  "options": [
+   "It changes with the light.",
+   "It stays pure white always.",
+   "It fades permanently.",
+   "It turns black at night only."
+  ],
+  "answer": "A",
+  "solution": "The passage describes colour changes."
+ },
+ {
+  "id": "ENG-RC-1030",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Silk Road was not a single road but a network of trade routes linking China with the Mediterranean. Merchants carried silk, spices and paper westward, and brought back gold, glass and horses. Along with goods, the routes carried ideas, religions and technologies between distant civilizations. Question: What does the passage mainly describe?",
+  "options": [
+   "A single road built by one emperor",
+   "The Silk Road as a network that exchanged goods and ideas",
+   "The wars fought along trade routes",
+   "The history of silk production only"
+  ],
+  "answer": "B",
+  "solution": "It stresses a network that moved goods and ideas."
+ },
+ {
+  "id": "ENG-RC-1031",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Marie Curie was the first woman to win a Nobel Prize and the only person to win it in two different sciences. Working in a poorly equipped shed, she and her husband isolated the elements polonium and radium. Her determination in the face of limited resources and social prejudice made her an inspiration to later scientists. Question: What did Marie Curie achieve, according to the passage?",
+  "options": [
+   "She won the Nobel Prize only once.",
+   "She built a famous laboratory.",
+   "She won Nobel Prizes in two different sciences.",
+   "She discovered electricity."
+  ],
+  "answer": "C",
+  "solution": "The passage says she won in two different sciences."
+ },
+ {
+  "id": "ENG-RC-1032",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Coral reefs cover less than one percent of the ocean floor, yet they support about a quarter of all marine species. Rising ocean temperatures cause corals to expel the algae that give them colour and food, a process called bleaching. If the warming continues, scientists fear that many reefs will die within decades. Question: What happens during coral bleaching?",
+  "options": [
+   "Corals grow rapidly in warm water.",
+   "Corals absorb extra algae.",
+   "Corals turn into rock.",
+   "Corals lose the algae that give them colour and food."
+  ],
+  "answer": "D",
+  "solution": "The passage defines bleaching as expelling algae."
+ },
+ {
+  "id": "ENG-RC-1033",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Glaciers are huge masses of ice that move slowly under their own weight. As the planet warms, many glaciers are melting faster than they can be replenished by snowfall. The meltwater raises sea levels and, in the long run, threatens the water supply of millions of people who depend on glacier-fed rivers. Question: Why is glacier melting a concern, according to the passage?",
+  "options": [
+   "It raises sea levels and threatens water supplies.",
+   "It increases snowfall.",
+   "It makes rivers freeze.",
+   "It slows the planet's warming."
+  ],
+  "answer": "A",
+  "solution": "The passage lists these effects."
+ },
+ {
+  "id": "ENG-RC-1034",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Amazon rainforest produces a significant share of the world's oxygen and is home to millions of species. Yet large areas are cleared every year for farming and logging. Conservationists warn that if deforestation continues at the present rate, the forest may reach a point from which it cannot recover. Question: What do conservationists warn about?",
+  "options": [
+   "Farming has stopped.",
+   "The forest may be damaged beyond recovery.",
+   "The forest will grow too fast.",
+   "Oxygen will become harmful."
+  ],
+  "answer": "B",
+  "solution": "The passage warns about a point of no recovery."
+ },
+ {
+  "id": "ENG-RC-1035",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Silk Road was not a single road but a network of trade routes linking China with the Mediterranean. Merchants carried silk, spices and paper westward, and brought back gold, glass and horses. Along with goods, the routes carried ideas, religions and technologies between distant civilizations. Question: What can be inferred from the final sentence?",
+  "options": [
+   "Religions did not spread by trade.",
+   "Trade also helped civilizations influence each other.",
+   "Merchants avoided sharing ideas.",
+   "Technologies stayed in one region."
+  ],
+  "answer": "B",
+  "solution": "Ideas moved with goods between civilizations."
+ },
+ {
+  "id": "ENG-RC-1036",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Good teamwork depends on clear communication. When members share their ideas openly and listen to one another, problems are identified early and solved quickly. Teams that fail to communicate often duplicate effort or work against each other without realising it. Question: What is the main idea of the passage?",
+  "options": [
+   "Teams should avoid sharing ideas.",
+   "Clear communication is vital for effective teamwork.",
+   "Duplication of effort is helpful.",
+   "Listening is unnecessary."
+  ],
+  "answer": "B",
+  "solution": "The first sentence states the main idea."
+ },
+ {
+  "id": "ENG-RC-1037",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Great Wall of China was built over many centuries by different dynasties to protect the empire from invaders. Although many people believe it is a single continuous wall, it is actually a series of walls, towers and natural barriers. Much of what tourists visit today was built during the Ming dynasty. Question: Why was the wall built?",
+  "options": [
+   "To store food",
+   "To mark a trade route",
+   "To attract tourists",
+   "To defend the empire from invaders"
+  ],
+  "answer": "D",
+  "solution": "The passage states it was built to protect from invaders."
+ },
+ {
+  "id": "ENG-RC-1038",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The invention of the compass allowed sailors to travel far from the coast with confidence. Before it, they navigated by the sun and stars, which were useless on cloudy days. With a reliable sense of direction, explorers could cross oceans and open new trade routes. Question: What did sailors use before the compass?",
+  "options": [
+   "The sun and stars",
+   "Radio signals",
+   "Maps of the ocean floor",
+   "Satellites"
+  ],
+  "answer": "A",
+  "solution": "The passage names the sun and stars."
+ },
+ {
+  "id": "ENG-RC-1039",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Bees are essential pollinators, carrying pollen from one flower to another and enabling plants to produce fruit and seeds. A large share of the foods that people eat depend on this process. The decline of bee populations around the world has therefore alarmed farmers and scientists alike. Question: What can be inferred from the passage?",
+  "options": [
+   "Bees are not needed for farming.",
+   "Human food supply could suffer if bees disappear.",
+   "Pollination is harmful.",
+   "Plants can grow only without bees."
+  ],
+  "answer": "B",
+  "solution": "Much food depends on pollination."
+ },
+ {
+  "id": "ENG-RC-1040",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Indus Valley Civilization, which flourished around 2500 BCE, had remarkably well-planned cities such as Mohenjo-daro and Harappa. The streets were laid out in a grid, and houses were connected to covered drains. Such careful planning suggests a highly organised society with a strong sense of public health. Question: What does the planning of the cities suggest, according to the passage?",
+  "options": [
+   "The society was highly organised.",
+   "The people lacked technology.",
+   "The society was nomadic.",
+   "The cities were built in a hurry."
+  ],
+  "answer": "A",
+  "solution": "The passage states this inference in the last sentence."
+ },
+ {
+  "id": "ENG-RC-1041",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Reading fiction can improve empathy. By following the thoughts and feelings of characters, readers practise seeing the world through other people's eyes. Research suggests that regular readers are often better at understanding the emotions of those around them. Question: What is the main idea of the passage?",
+  "options": [
+   "Characters are not real.",
+   "Fiction is a waste of time.",
+   "Fiction helps readers understand others.",
+   "Regular readers dislike people."
+  ],
+  "answer": "C",
+  "solution": "It links fiction to empathy."
+ },
+ {
+  "id": "ENG-RC-1042",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Photosynthesis is the process by which green plants use sunlight to turn water and carbon dioxide into glucose and oxygen. The glucose provides energy for growth, while the oxygen is released into the air. Without this process, most living things on Earth would have no food or oxygen. Question: What is the main idea of the passage?",
+  "options": [
+   "Plants do not need sunlight.",
+   "Glucose is a gas.",
+   "Oxygen is harmful to plants.",
+   "Photosynthesis is essential for life on Earth."
+  ],
+  "answer": "D",
+  "solution": "The last sentence stresses how essential it is."
+ },
+ {
+  "id": "ENG-RC-1043",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Honeybees communicate the location of food through a special movement known as the waggle dance. The angle of the dance relative to the vertical shows the direction of the food in relation to the sun, while the duration of the waggle indicates the distance. Other bees in the hive watch the dance and fly directly to the flowers. Question: According to the passage, what does the duration of the waggle show?",
+  "options": [
+   "The type of flower",
+   "The number of bees needed",
+   "The direction of the food",
+   "The distance to the food"
+  ],
+  "answer": "D",
+  "solution": "The passage says duration indicates distance."
+ },
+ {
+  "id": "ENG-RC-1044",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The human heart beats about one hundred thousand times a day, pumping blood to every part of the body. Regular exercise strengthens the heart so that it can pump more blood with each beat. As a result, athletes often have a lower resting heart rate than people who exercise rarely. Question: What is the main idea of the passage?",
+  "options": [
+   "The heart should rest often.",
+   "The heart stops at night.",
+   "Athletes have weak hearts.",
+   "Exercise strengthens the heart."
+  ],
+  "answer": "D",
+  "solution": "It describes how exercise improves heart strength."
+ },
+ {
+  "id": "ENG-RC-1045",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Sleep is not merely a period of rest; it is an active process during which the brain stores memories and clears away waste. Students who sleep well after studying tend to remember more than those who stay awake all night. Experts therefore recommend that teenagers aim for eight to ten hours of sleep each night. Question: What is the main idea of the passage?",
+  "options": [
+   "Good sleep supports memory and overall brain function.",
+   "Teenagers should study all night.",
+   "Memories are stored while awake only.",
+   "Sleep is only a period of rest."
+  ],
+  "answer": "A",
+  "solution": "The passage presents sleep as an active, useful process."
+ },
+ {
+  "id": "ENG-RC-1046",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Olympic Games began in ancient Greece as a festival to honour the god Zeus. Athletes competed in running, wrestling and chariot races, and the winners were crowned with olive wreaths. The modern Games, revived in 1896, bring together athletes from nearly every nation of the world. Question: When were the modern Games revived?",
+  "options": [
+   "1776",
+   "1936",
+   "1914",
+   "1896"
+  ],
+  "answer": "D",
+  "solution": "The passage gives 1896."
+ },
+ {
+  "id": "ENG-RC-1047",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Wind turbines convert the energy of moving air into electricity without producing smoke or greenhouse gases. They work best in open, windy places such as coasts and plains. However, they depend on the weather, so engineers combine them with other sources to keep the power supply steady. Question: Where do wind turbines work best?",
+  "options": [
+   "In dense forests",
+   "In open, windy places",
+   "Inside buildings",
+   "Deep underground"
+  ],
+  "answer": "B",
+  "solution": "Coasts and plains are named."
+ },
+ {
+  "id": "ENG-RC-1048",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Social media has changed how people receive news. Stories now spread within minutes, but many are shared before anyone checks whether they are true. Media experts advise readers to check the source of a story and compare it with other reports before sharing it. Question: What problem does the passage identify?",
+  "options": [
+   "News spreads too slowly.",
+   "People stop reading news.",
+   "False stories can spread quickly.",
+   "Experts avoid social media."
+  ],
+  "answer": "C",
+  "solution": "Many stories are shared before being checked."
+ },
+ {
+  "id": "ENG-RC-1049",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: A balanced diet includes carbohydrates for energy, proteins for growth and repair, and small amounts of fats and vitamins. Eating too much of any single food group, however, can lead to health problems. Nutritionists therefore recommend variety and moderation at every meal. Question: What do nutritionists recommend?",
+  "options": [
+   "Variety and moderation at every meal",
+   "Eating one large meal",
+   "Avoiding all fats",
+   "Eating only proteins"
+  ],
+  "answer": "A",
+  "solution": "The last sentence states this."
+ },
+ {
+  "id": "ENG-RC-1050",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Leonardo da Vinci is remembered as a painter, but he was also an engineer, anatomist and inventor. His notebooks contain sketches of flying machines, bridges and studies of the human body, many of them centuries ahead of their time. His curiosity about every subject made him a model of the Renaissance thinker. Question: What quality of Leonardo da Vinci is emphasised in the passage?",
+  "options": [
+   "His love of money",
+   "His fear of machines",
+   "His wide-ranging curiosity",
+   "His dislike of art"
+  ],
+  "answer": "C",
+  "solution": "The last sentence stresses his curiosity."
+ },
+ {
+  "id": "ENG-RC-1051",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Rainwater harvesting is an old technique that is gaining new attention in regions with limited water. Rain from rooftops is collected in tanks and used for gardening, washing and sometimes drinking after treatment. By reducing the demand on rivers and wells, it helps communities cope with shortages. Question: How is the collected rain used?",
+  "options": [
+   "Only for industry",
+   "Only for farming",
+   "Only for sports fields",
+   "For gardening, washing and sometimes drinking"
+  ],
+  "answer": "D",
+  "solution": "The passage lists these uses."
+ },
+ {
+  "id": "ENG-RC-1052",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Time management is a skill that can be learned. Students who plan their day, set priorities and avoid distractions generally complete more work in less time. Those who delay tasks until the last moment often feel stressed and produce lower-quality work. Question: What can be inferred from the passage?",
+  "options": [
+   "Time management can be improved with practice.",
+   "Distractions raise marks.",
+   "Time management is an inborn gift.",
+   "Plans are useless."
+  ],
+  "answer": "A",
+  "solution": "The first sentence says it can be learned."
+ },
+ {
+  "id": "ENG-RC-1053",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: When Neil Armstrong stepped on the Moon in 1969, he described it as one small step for man and one giant leap for mankind. The Apollo mission required the work of hundreds of thousands of engineers, scientists and technicians. Its success showed what humans can achieve through cooperation and determination. Question: How many people contributed to the Apollo mission?",
+  "options": [
+   "Only a few astronauts",
+   "Hundreds of thousands",
+   "Only two",
+   "About fifty"
+  ],
+  "answer": "B",
+  "solution": "The passage says hundreds of thousands."
+ },
+ {
+  "id": "ENG-RC-1054",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Sleep is not merely a period of rest; it is an active process during which the brain stores memories and clears away waste. Students who sleep well after studying tend to remember more than those who stay awake all night. Experts therefore recommend that teenagers aim for eight to ten hours of sleep each night. Question: Why do students who sleep after studying remember more?",
+  "options": [
+   "They avoid distractions.",
+   "They do less work.",
+   "The brain stores memories during sleep.",
+   "They study for longer hours."
+  ],
+  "answer": "C",
+  "solution": "The passage says the brain stores memories during sleep."
+ },
+ {
+  "id": "ENG-RC-1055",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Olympic Games began in ancient Greece as a festival to honour the god Zeus. Athletes competed in running, wrestling and chariot races, and the winners were crowned with olive wreaths. The modern Games, revived in 1896, bring together athletes from nearly every nation of the world. Question: How were winners rewarded in the ancient Games?",
+  "options": [
+   "They became kings.",
+   "They were given land.",
+   "They were crowned with olive wreaths.",
+   "They received gold medals."
+  ],
+  "answer": "C",
+  "solution": "The passage mentions olive wreaths."
+ },
+ {
+  "id": "ENG-RC-1056",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Sleep is not merely a period of rest; it is an active process during which the brain stores memories and clears away waste. Students who sleep well after studying tend to remember more than those who stay awake all night. Experts therefore recommend that teenagers aim for eight to ten hours of sleep each night. Question: According to the passage, how much sleep do experts recommend for teenagers?",
+  "options": [
+   "Six hours exactly",
+   "Twelve hours",
+   "Eight to ten hours",
+   "Four to six hours"
+  ],
+  "answer": "C",
+  "solution": "The recommendation is stated directly."
+ },
+ {
+  "id": "ENG-RC-1057",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Bees are essential pollinators, carrying pollen from one flower to another and enabling plants to produce fruit and seeds. A large share of the foods that people eat depend on this process. The decline of bee populations around the world has therefore alarmed farmers and scientists alike. Question: Why are bees important?",
+  "options": [
+   "They protect farms from storms.",
+   "They enable plants to produce fruit and seeds.",
+   "They produce all the world's honey only.",
+   "They grow flowers."
+  ],
+  "answer": "B",
+  "solution": "The passage explains pollination."
+ },
+ {
+  "id": "ENG-RC-1058",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: When Neil Armstrong stepped on the Moon in 1969, he described it as one small step for man and one giant leap for mankind. The Apollo mission required the work of hundreds of thousands of engineers, scientists and technicians. Its success showed what humans can achieve through cooperation and determination. Question: What does the passage say the Apollo mission showed?",
+  "options": [
+   "That space travel is easy",
+   "That engineers are unnecessary",
+   "That the Moon is close",
+   "What cooperation and determination can achieve"
+  ],
+  "answer": "D",
+  "solution": "The last sentence states this."
+ },
+ {
+  "id": "ENG-RC-1059",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Nile is the longest river in Africa and has supported life in Egypt for thousands of years. Each year its floods once deposited rich silt on the surrounding land, making farming possible in an otherwise dry country. Even today, most Egyptians live within a few kilometres of its banks. Question: Where do most Egyptians live today?",
+  "options": [
+   "Along the coast only",
+   "In the desert interior",
+   "On mountain tops",
+   "Close to the river's banks"
+  ],
+  "answer": "D",
+  "solution": "The last sentence states this."
+ },
+ {
+  "id": "ENG-RC-1060",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Coral reefs cover less than one percent of the ocean floor, yet they support about a quarter of all marine species. Rising ocean temperatures cause corals to expel the algae that give them colour and food, a process called bleaching. If the warming continues, scientists fear that many reefs will die within decades. Question: What can be inferred about coral reefs?",
+  "options": [
+   "They are found in every part of the ocean.",
+   "They are unaffected by climate.",
+   "They support very few species.",
+   "They are important to ocean biodiversity."
+  ],
+  "answer": "D",
+  "solution": "A quarter of species depend on a tiny area."
+ },
+ {
+  "id": "ENG-RC-1061",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Wind turbines convert the energy of moving air into electricity without producing smoke or greenhouse gases. They work best in open, windy places such as coasts and plains. However, they depend on the weather, so engineers combine them with other sources to keep the power supply steady. Question: What is the main idea of the passage?",
+  "options": [
+   "Weather never changes.",
+   "Wind power is useless.",
+   "Turbines make smoke.",
+   "Wind turbines are clean but need support from other sources."
+  ],
+  "answer": "D",
+  "solution": "It states both the benefit and the limit."
+ },
+ {
+  "id": "ENG-RC-1062",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The ancient library of Alexandria was one of the largest collections of knowledge in the ancient world. Scholars from many lands came to study scrolls on mathematics, astronomy and medicine. Its gradual decline, and the loss of countless texts, is still mourned by historians today. Question: What subjects were studied at the library?",
+  "options": [
+   "Cooking and farming",
+   "Law and trade",
+   "Mathematics, astronomy and medicine",
+   "Sports and music"
+  ],
+  "answer": "C",
+  "solution": "The passage lists these subjects."
+ },
+ {
+  "id": "ENG-RC-1063",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Glaciers are huge masses of ice that move slowly under their own weight. As the planet warms, many glaciers are melting faster than they can be replenished by snowfall. The meltwater raises sea levels and, in the long run, threatens the water supply of millions of people who depend on glacier-fed rivers. Question: What can be inferred about glacier-fed rivers?",
+  "options": [
+   "Many people rely on them for water.",
+   "They are found only in cities.",
+   "They carry no water.",
+   "They never change in size."
+  ],
+  "answer": "A",
+  "solution": "Millions depend on them."
+ },
+ {
+  "id": "ENG-RC-1064",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Athletes often train for years to improve by a tiny fraction of a second. Coaches emphasise that progress is rarely dramatic or sudden; it is the result of many small improvements added together. This idea, sometimes called marginal gains, is now used in business and education as well as sport. Question: What is the main idea of the passage?",
+  "options": [
+   "Coaches reject training.",
+   "Athletes never improve.",
+   "Steady small improvements lead to success.",
+   "Success is purely luck."
+  ],
+  "answer": "C",
+  "solution": "It promotes marginal gains."
+ },
+ {
+  "id": "ENG-RC-1065",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The ancient Egyptians built pyramids as tombs for their pharaohs, believing that the king's spirit needed a protected home for the afterlife. Thousands of workers cut, moved and lifted enormous stone blocks with ramps, sledges and simple tools. The precision of the finished structures still amazes engineers today. Question: Why did the Egyptians build pyramids?",
+  "options": [
+   "As markets for trade",
+   "As military forts",
+   "As schools for priests",
+   "As tombs for their pharaohs"
+  ],
+  "answer": "D",
+  "solution": "The passage says they were tombs."
+ },
+ {
+  "id": "ENG-RC-1066",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The camera obscura, an early ancestor of the modern camera, was a darkened room with a tiny hole in one wall. Light passing through the hole projected an upside-down image of the outside scene on the opposite wall. Artists used it for centuries to trace accurate drawings of landscapes. Question: What is the main idea of the passage?",
+  "options": [
+   "Artists disliked early cameras.",
+   "Cameras can only draw landscapes.",
+   "Rooms should have holes in walls.",
+   "The camera obscura was an early forerunner of the camera."
+  ],
+  "answer": "D",
+  "solution": "It presents the camera obscura as an ancestor."
+ },
+ {
+  "id": "ENG-RC-1067",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Recycling paper saves trees, uses less energy than making new paper and reduces the amount of waste sent to landfills. Yet paper fibres can only be recycled a limited number of times before they become too short to be useful. For this reason, experts urge people to use less paper as well as to recycle it. Question: What is the main idea of the passage?",
+  "options": [
+   "Recycling has no benefit.",
+   "Recycling helps, but reducing paper use is also important.",
+   "Fibres last forever.",
+   "Paper should never be recycled."
+  ],
+  "answer": "B",
+  "solution": "It combines both points."
+ },
+ {
+  "id": "ENG-RC-1068",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Athletes often train for years to improve by a tiny fraction of a second. Coaches emphasise that progress is rarely dramatic or sudden; it is the result of many small improvements added together. This idea, sometimes called marginal gains, is now used in business and education as well as sport. Question: Where is the idea of marginal gains now used?",
+  "options": [
+   "In business and education as well as sport",
+   "Only in sport",
+   "Only in hospitals",
+   "Only in schools"
+  ],
+  "answer": "A",
+  "solution": "The last sentence states this."
+ },
+ {
+  "id": "ENG-RC-1069",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Honeybees communicate the location of food through a special movement known as the waggle dance. The angle of the dance relative to the vertical shows the direction of the food in relation to the sun, while the duration of the waggle indicates the distance. Other bees in the hive watch the dance and fly directly to the flowers. Question: What is the main idea of the passage?",
+  "options": [
+   "Honeybees depend on the sun to build their hives.",
+   "Honeybees dance only when they are in danger.",
+   "Honeybees use a dance to share information about food.",
+   "Honeybees prefer flowers that are close to the hive."
+  ],
+  "answer": "C",
+  "solution": "The passage explains how the waggle dance passes on food information."
+ },
+ {
+  "id": "ENG-RC-1070",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Taj Mahal, built by the Mughal emperor Shah Jahan in memory of his wife Mumtaz Mahal, took more than twenty years and thousands of craftsmen to complete. Its white marble surface changes colour with the light, appearing pink at dawn and golden at sunset. It is regarded as one of the finest examples of Mughal architecture. Question: Why was the Taj Mahal built?",
+  "options": [
+   "In memory of Shah Jahan's wife",
+   "As a fort for defence",
+   "As a palace for visitors",
+   "As a school"
+  ],
+  "answer": "A",
+  "solution": "The passage states this directly."
+ },
+ {
+  "id": "ENG-RC-1071",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Athletes often train for years to improve by a tiny fraction of a second. Coaches emphasise that progress is rarely dramatic or sudden; it is the result of many small improvements added together. This idea, sometimes called marginal gains, is now used in business and education as well as sport. Question: What does the idea of marginal gains suggest?",
+  "options": [
+   "Training is unnecessary.",
+   "Progress is sudden and dramatic.",
+   "Only large changes matter.",
+   "Small improvements add up to big progress."
+  ],
+  "answer": "D",
+  "solution": "It is defined in the second sentence."
+ },
+ {
+  "id": "ENG-RC-1072",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Pacific Ocean is the largest and deepest ocean on Earth, covering about one third of the planet's surface. It contains the Mariana Trench, whose deepest point is more than ten kilometres below the surface. Despite the extreme pressure there, scientists have found living creatures in the trench. Question: What surprising fact does the passage report about the Mariana Trench?",
+  "options": [
+   "Living creatures exist there despite extreme pressure.",
+   "It is the shallowest part of the ocean.",
+   "It is warmer than the surface.",
+   "No scientists have visited it."
+  ],
+  "answer": "A",
+  "solution": "The last sentence reports this."
+ },
+ {
+  "id": "ENG-RC-1073",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Rainwater harvesting is an old technique that is gaining new attention in regions with limited water. Rain from rooftops is collected in tanks and used for gardening, washing and sometimes drinking after treatment. By reducing the demand on rivers and wells, it helps communities cope with shortages. Question: What can be inferred about water-scarce regions?",
+  "options": [
+   "They have no rivers.",
+   "They reject old techniques.",
+   "They may benefit from collecting rain.",
+   "They never receive rain."
+  ],
+  "answer": "C",
+  "solution": "It is \"gaining new attention\" there."
+ },
+ {
+  "id": "ENG-RC-1074",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Reading fiction can improve empathy. By following the thoughts and feelings of characters, readers practise seeing the world through other people's eyes. Research suggests that regular readers are often better at understanding the emotions of those around them. Question: What benefit of reading fiction is mentioned?",
+  "options": [
+   "It raises one's height.",
+   "It can improve empathy.",
+   "It improves eyesight.",
+   "It reduces sleep."
+  ],
+  "answer": "B",
+  "solution": "The first sentence states this."
+ },
+ {
+  "id": "ENG-RC-1075",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Many people think that genius is purely a matter of natural talent. Biographies of great scientists and artists, however, reveal years of disciplined practice behind their achievements. Talent may open the door, but sustained effort is what carries a person through it. Question: What do biographies reveal, according to the passage?",
+  "options": [
+   "A dislike of work",
+   "Years of disciplined practice",
+   "Dependence on luck",
+   "Sudden and effortless success"
+  ],
+  "answer": "B",
+  "solution": "The passage names disciplined practice."
+ },
+ {
+  "id": "ENG-RC-1076",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Honesty is often described as the foundation of trust. When people tell the truth consistently, others learn that they can rely on their words. A single lie, however, can damage a reputation that took years to build, and rebuilding that trust is far harder than losing it. Question: What is the main idea of the passage?",
+  "options": [
+   "Trust is easy to rebuild.",
+   "Reputation is not important.",
+   "Honesty is essential for building and keeping trust.",
+   "Truth should be avoided."
+  ],
+  "answer": "C",
+  "solution": "It stresses honesty as the foundation of trust."
+ },
+ {
+  "id": "ENG-RC-1077",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Reading fiction can improve empathy. By following the thoughts and feelings of characters, readers practise seeing the world through other people's eyes. Research suggests that regular readers are often better at understanding the emotions of those around them. Question: How does fiction help readers, according to the passage?",
+  "options": [
+   "By removing emotions",
+   "By teaching them mathematics",
+   "By making them silent",
+   "By letting them see through other people's eyes"
+  ],
+  "answer": "D",
+  "solution": "The second sentence explains it."
+ },
+ {
+  "id": "ENG-RC-1078",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Great Wall of China was built over many centuries by different dynasties to protect the empire from invaders. Although many people believe it is a single continuous wall, it is actually a series of walls, towers and natural barriers. Much of what tourists visit today was built during the Ming dynasty. Question: Which dynasty built much of the section visited today?",
+  "options": [
+   "The Tang dynasty",
+   "The Qing dynasty",
+   "The Ming dynasty",
+   "The Han dynasty"
+  ],
+  "answer": "C",
+  "solution": "The passage names the Ming dynasty."
+ },
+ {
+  "id": "ENG-RC-1079",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Pacific Ocean is the largest and deepest ocean on Earth, covering about one third of the planet's surface. It contains the Mariana Trench, whose deepest point is more than ten kilometres below the surface. Despite the extreme pressure there, scientists have found living creatures in the trench. Question: About how much of the planet's surface does the Pacific cover?",
+  "options": [
+   "About two thirds",
+   "About one tenth",
+   "About one third",
+   "About one half"
+  ],
+  "answer": "C",
+  "solution": "The passage gives one third."
+ },
+ {
+  "id": "ENG-RC-1080",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Mount Everest, the highest mountain on Earth, attracts hundreds of climbers every year. The climb is dangerous because of thin air, extreme cold and sudden storms. Climbers often spend weeks acclimatising at high camps before attempting the final ascent. Question: What is the main idea of the passage?",
+  "options": [
+   "Few people visit Everest.",
+   "Climbing Everest is demanding and dangerous.",
+   "Everest is easy to climb.",
+   "Storms never occur on Everest."
+  ],
+  "answer": "B",
+  "solution": "It describes the difficulty and danger."
+ },
+ {
+  "id": "ENG-RC-1081",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Great Wall of China was built over many centuries by different dynasties to protect the empire from invaders. Although many people believe it is a single continuous wall, it is actually a series of walls, towers and natural barriers. Much of what tourists visit today was built during the Ming dynasty. Question: What misconception does the passage correct?",
+  "options": [
+   "That the Great Wall protected no one",
+   "That the wall was built in one year",
+   "That the Great Wall is one continuous wall",
+   "That the Great Wall was built for tourists"
+  ],
+  "answer": "C",
+  "solution": "The passage says it is a series of walls and towers."
+ },
+ {
+  "id": "ENG-RC-1082",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Good teamwork depends on clear communication. When members share their ideas openly and listen to one another, problems are identified early and solved quickly. Teams that fail to communicate often duplicate effort or work against each other without realising it. Question: What does the passage suggest about listening?",
+  "options": [
+   "It helps teams find problems early.",
+   "It is a sign of weakness.",
+   "It wastes time.",
+   "It is needed only for leaders."
+  ],
+  "answer": "A",
+  "solution": "Listening is linked to early problem spotting."
+ },
+ {
+  "id": "ENG-RC-1083",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Marie Curie was the first woman to win a Nobel Prize and the only person to win it in two different sciences. Working in a poorly equipped shed, she and her husband isolated the elements polonium and radium. Her determination in the face of limited resources and social prejudice made her an inspiration to later scientists. Question: Which quality of Marie Curie is most emphasised in the passage?",
+  "options": [
+   "Luck",
+   "Wealth",
+   "Carelessness",
+   "Determination"
+  ],
+  "answer": "D",
+  "solution": "The passage highlights her determination despite limits."
+ },
+ {
+  "id": "ENG-RC-1084",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The invention of the printing press by Johannes Gutenberg in the fifteenth century transformed the way knowledge was shared. Before it, books were copied by hand and were so costly that only the wealthy and the clergy could afford them. Printing made books cheaper and more widely available, which helped literacy spread across Europe. Question: What is the significance of the printing press, according to the passage?",
+  "options": [
+   "It made books cheaper and helped literacy spread.",
+   "It made hand-copying more popular.",
+   "It reduced the number of books in Europe.",
+   "It was used only by the clergy."
+  ],
+  "answer": "A",
+  "solution": "The passage links cheaper books to growing literacy."
+ },
+ {
+  "id": "ENG-RC-1085",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Mahatma Gandhi and Quaid-e-Azam Muhammad Ali Jinnah both trained as lawyers before entering politics. Jinnah, in particular, became known for his careful reasoning and his belief in constitutional methods. His discipline and integrity earned him respect even from his opponents. Question: What quality of Jinnah is emphasised in the passage?",
+  "options": [
+   "His dislike of law",
+   "His discipline and integrity",
+   "His fear of debate",
+   "His love of luxury"
+  ],
+  "answer": "B",
+  "solution": "The last sentence highlights these qualities."
+ },
+ {
+  "id": "ENG-RC-1086",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Silk Road was not a single road but a network of trade routes linking China with the Mediterranean. Merchants carried silk, spices and paper westward, and brought back gold, glass and horses. Along with goods, the routes carried ideas, religions and technologies between distant civilizations. Question: According to the passage, what travelled westward along the routes?",
+  "options": [
+   "Only religions",
+   "Gold, glass and horses",
+   "Only soldiers",
+   "Silk, spices and paper"
+  ],
+  "answer": "D",
+  "solution": "The passage lists silk, spices and paper going west."
+ },
+ {
+  "id": "ENG-RC-1087",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Photosynthesis is the process by which green plants use sunlight to turn water and carbon dioxide into glucose and oxygen. The glucose provides energy for growth, while the oxygen is released into the air. Without this process, most living things on Earth would have no food or oxygen. Question: What do plants use the glucose for?",
+  "options": [
+   "Releasing oxygen",
+   "Absorbing sunlight",
+   "Making water",
+   "Energy for growth"
+  ],
+  "answer": "D",
+  "solution": "The passage says glucose provides energy for growth."
+ },
+ {
+  "id": "ENG-RC-1088",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Urban planners are increasingly adding green spaces such as parks and rooftop gardens to crowded cities. Plants cool the air, absorb pollutants and give residents a place to relax. Studies also suggest that people living near green areas report lower stress and better health. Question: Which benefit of plants is mentioned in the passage?",
+  "options": [
+   "They absorb pollutants.",
+   "They increase traffic.",
+   "They produce electricity.",
+   "They reduce the cost of housing."
+  ],
+  "answer": "A",
+  "solution": "Absorbing pollutants is stated directly."
+ },
+ {
+  "id": "ENG-RC-1089",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Desert animals have adapted to survive with very little water. The camel stores fat in its hump and can go days without drinking, while the fennec fox has large ears that release body heat. Many small desert creatures stay in burrows during the day and come out only at night, when it is cooler. Question: What is the main idea of the passage?",
+  "options": [
+   "Desert animals have special adaptations to survive.",
+   "Camels cannot live without water.",
+   "Foxes live only in burrows.",
+   "All desert animals are nocturnal."
+  ],
+  "answer": "A",
+  "solution": "It lists several adaptations to desert life."
+ },
+ {
+  "id": "ENG-RC-1090",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: A balanced diet includes carbohydrates for energy, proteins for growth and repair, and small amounts of fats and vitamins. Eating too much of any single food group, however, can lead to health problems. Nutritionists therefore recommend variety and moderation at every meal. Question: What are proteins needed for, according to the passage?",
+  "options": [
+   "Making vitamins",
+   "Cooling the body",
+   "Quick energy",
+   "Growth and repair"
+  ],
+  "answer": "D",
+  "solution": "Proteins are for growth and repair."
+ },
+ {
+  "id": "ENG-RC-1091",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Plastic bags can take hundreds of years to break down, and many end up in rivers and oceans where animals mistake them for food. Several countries have therefore introduced a small charge or banned them completely. The result has been a sharp fall in the number of bags used. Question: What has been the result of charging for plastic bags?",
+  "options": [
+   "A rise in their use",
+   "A ban on all packaging",
+   "A sharp fall in their use",
+   "No change in their use"
+  ],
+  "answer": "C",
+  "solution": "The last sentence states the result."
+ },
+ {
+  "id": "ENG-RC-1092",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Cricket is played by two teams of eleven players, and a match can last anywhere from a few hours to five days. One team bats and tries to score runs, while the other bowls and fields to get the batters out. The sport is hugely popular in countries such as Pakistan, India and England. Question: What does the fielding team try to do?",
+  "options": [
+   "Get the batters out",
+   "Score the most runs",
+   "Rest between overs",
+   "Change the rules"
+  ],
+  "answer": "A",
+  "solution": "The fielding team tries to dismiss the batters."
+ },
+ {
+  "id": "ENG-RC-1093",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Karakoram Highway, linking Pakistan and China, winds through some of the highest mountain ranges in the world. Built over two decades by thousands of workers, it has been called the eighth wonder of the world because of the difficulty of its construction. Today it carries both trade and tourists across the border. Question: What is the main idea of the passage?",
+  "options": [
+   "The highway was built in a year.",
+   "The highway avoids mountains.",
+   "It links two cities in one country.",
+   "The Karakoram Highway is a remarkable engineering achievement."
+  ],
+  "answer": "D",
+  "solution": "It stresses a hard-won engineering feat."
+ },
+ {
+  "id": "ENG-RC-1094",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Electric cars produce no exhaust fumes, which makes them attractive for improving air quality in cities. However, the electricity used to charge them is often generated by burning coal or gas, so their overall environmental benefit depends on the source of power. Experts therefore argue that clean power plants are just as important as clean vehicles. Question: What do experts argue, according to the passage?",
+  "options": [
+   "Clean power plants matter as much as clean vehicles.",
+   "Only electric cars matter.",
+   "Power plants should burn more coal.",
+   "Air quality cannot improve."
+  ],
+  "answer": "A",
+  "solution": "The last sentence states this view."
+ },
+ {
+  "id": "ENG-RC-1095",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Marie Curie was the first woman to win a Nobel Prize and the only person to win it in two different sciences. Working in a poorly equipped shed, she and her husband isolated the elements polonium and radium. Her determination in the face of limited resources and social prejudice made her an inspiration to later scientists. Question: Why does the author mention the \"poorly equipped shed\"?",
+  "options": [
+   "To show she worked despite limited resources",
+   "To suggest her work was poor",
+   "To explain why she moved abroad",
+   "To show she disliked laboratories"
+  ],
+  "answer": "A",
+  "solution": "It highlights the difficult conditions she overcame."
+ },
+ {
+  "id": "ENG-RC-1096",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The ancient library of Alexandria was one of the largest collections of knowledge in the ancient world. Scholars from many lands came to study scrolls on mathematics, astronomy and medicine. Its gradual decline, and the loss of countless texts, is still mourned by historians today. Question: What is the main idea of the passage?",
+  "options": [
+   "The library was never used.",
+   "The library of Alexandria was a great centre of learning whose loss is regretted.",
+   "It was a small collection.",
+   "Scholars avoided it."
+  ],
+  "answer": "B",
+  "solution": "It describes importance and loss."
+ },
+ {
+  "id": "ENG-RC-1097",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Recycling paper saves trees, uses less energy than making new paper and reduces the amount of waste sent to landfills. Yet paper fibres can only be recycled a limited number of times before they become too short to be useful. For this reason, experts urge people to use less paper as well as to recycle it. Question: Which benefit of recycling paper is mentioned?",
+  "options": [
+   "It makes paper last forever.",
+   "It saves trees.",
+   "It creates more landfills.",
+   "It increases energy use."
+  ],
+  "answer": "B",
+  "solution": "The first sentence lists the benefits."
+ },
+ {
+  "id": "ENG-RC-1098",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The human heart beats about one hundred thousand times a day, pumping blood to every part of the body. Regular exercise strengthens the heart so that it can pump more blood with each beat. As a result, athletes often have a lower resting heart rate than people who exercise rarely. Question: Why do athletes often have a lower resting heart rate?",
+  "options": [
+   "They eat less.",
+   "Their hearts are smaller.",
+   "They avoid exercise.",
+   "Their stronger hearts pump more blood per beat."
+  ],
+  "answer": "D",
+  "solution": "The passage links a stronger heart to more blood per beat."
+ },
+ {
+  "id": "ENG-RC-1099",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Cricket is played by two teams of eleven players, and a match can last anywhere from a few hours to five days. One team bats and tries to score runs, while the other bowls and fields to get the batters out. The sport is hugely popular in countries such as Pakistan, India and England. Question: What does the passage say about the length of a cricket match?",
+  "options": [
+   "It lasts exactly three hours.",
+   "It has no time limit.",
+   "It always lasts one day.",
+   "It can range from a few hours to five days."
+  ],
+  "answer": "D",
+  "solution": "The passage gives this range."
+ },
+ {
+  "id": "ENG-RC-1100",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The invention of the printing press by Johannes Gutenberg in the fifteenth century transformed the way knowledge was shared. Before it, books were copied by hand and were so costly that only the wealthy and the clergy could afford them. Printing made books cheaper and more widely available, which helped literacy spread across Europe. Question: Which word best describes the effect of the printing press?",
+  "options": [
+   "Trivial",
+   "Transformative",
+   "Harmful",
+   "Temporary"
+  ],
+  "answer": "B",
+  "solution": "The passage says it \"transformed\" how knowledge was shared."
+ },
+ {
+  "id": "ENG-RC-1101",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Recycling paper saves trees, uses less energy than making new paper and reduces the amount of waste sent to landfills. Yet paper fibres can only be recycled a limited number of times before they become too short to be useful. For this reason, experts urge people to use less paper as well as to recycle it. Question: Why do experts urge people to use less paper?",
+  "options": [
+   "Paper fibres can be recycled only a limited number of times.",
+   "Paper is poisonous.",
+   "Recycling costs more energy than new paper.",
+   "Trees grow too quickly."
+  ],
+  "answer": "A",
+  "solution": "The passage gives this reason."
+ },
+ {
+  "id": "ENG-RC-1102",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Bats are the only mammals capable of true flight. Many species find their way in the dark by echolocation, emitting high-pitched sounds and listening for the echoes that bounce back from objects. This allows them to catch tiny insects in complete darkness. Question: How do many bats find their way in the dark?",
+  "options": [
+   "By following the moonlight",
+   "By listening to echoes of the sounds they make",
+   "By feeling the wind with their wings",
+   "By using their sense of smell"
+  ],
+  "answer": "B",
+  "solution": "The passage describes echolocation."
+ },
+ {
+  "id": "ENG-RC-1103",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Amazon rainforest produces a significant share of the world's oxygen and is home to millions of species. Yet large areas are cleared every year for farming and logging. Conservationists warn that if deforestation continues at the present rate, the forest may reach a point from which it cannot recover. Question: What is the main idea of the passage?",
+  "options": [
+   "Deforestation threatens the Amazon and its species.",
+   "The Amazon is too small to matter.",
+   "Oxygen is made only in cities.",
+   "Logging is good for wildlife."
+  ],
+  "answer": "A",
+  "solution": "It describes the threat of deforestation."
+ },
+ {
+  "id": "ENG-RC-1104",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: When Alexander Graham Bell patented the telephone in 1876, many people saw it as a curiosity rather than a useful tool. Within a few decades, however, telephone lines connected homes, businesses and governments across continents. The invention reshaped how people did business and kept in touch with one another. Question: What was the long-term effect of the telephone?",
+  "options": [
+   "It changed how people did business and communicated.",
+   "It made travel unnecessary.",
+   "It replaced all printed books.",
+   "It was soon forgotten."
+  ],
+  "answer": "A",
+  "solution": "The last sentence states this effect."
+ },
+ {
+  "id": "ENG-RC-1105",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Honeybees communicate the location of food through a special movement known as the waggle dance. The angle of the dance relative to the vertical shows the direction of the food in relation to the sun, while the duration of the waggle indicates the distance. Other bees in the hive watch the dance and fly directly to the flowers. Question: What can be inferred about the other bees in the hive?",
+  "options": [
+   "They ignore messages from other bees.",
+   "They fly in random directions.",
+   "They can understand the dance and act on it.",
+   "They cannot see the dancing bee."
+  ],
+  "answer": "C",
+  "solution": "They fly directly to the flowers after watching."
+ },
+ {
+  "id": "ENG-RC-1106",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Cricket is played by two teams of eleven players, and a match can last anywhere from a few hours to five days. One team bats and tries to score runs, while the other bowls and fields to get the batters out. The sport is hugely popular in countries such as Pakistan, India and England. Question: What is the main idea of the passage?",
+  "options": [
+   "It argues cricket is too long.",
+   "It compares cricket to football.",
+   "It explains the history of cricket.",
+   "It describes how cricket is played and where it is popular."
+  ],
+  "answer": "D",
+  "solution": "The passage gives a basic description of the sport."
+ },
+ {
+  "id": "ENG-RC-1107",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Electric cars produce no exhaust fumes, which makes them attractive for improving air quality in cities. However, the electricity used to charge them is often generated by burning coal or gas, so their overall environmental benefit depends on the source of power. Experts therefore argue that clean power plants are just as important as clean vehicles. Question: What is the tone of the passage?",
+  "options": [
+   "Balanced",
+   "Mocking",
+   "Angry",
+   "Humorous"
+  ],
+  "answer": "A",
+  "solution": "It presents both a benefit and a limitation."
+ },
+ {
+  "id": "ENG-RC-1108",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Volunteering offers benefits to both the community and the volunteer. Communities gain extra help with tasks such as cleaning parks or tutoring children, while volunteers build new skills and a sense of purpose. Many employers also regard volunteering as a sign of responsibility and initiative. Question: What do employers think about volunteering, according to the passage?",
+  "options": [
+   "They see it as a sign of responsibility.",
+   "They think it wastes time.",
+   "They ignore it.",
+   "They pay volunteers."
+  ],
+  "answer": "A",
+  "solution": "The last sentence says so."
+ },
+ {
+  "id": "ENG-RC-1109",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Camels are well known as the \"ships of the desert\". Their broad, padded feet keep them from sinking in sand, and their long eyelashes protect their eyes from blowing dust. These adaptations have made them the most reliable form of transport across desert regions for thousands of years. Question: What can be inferred about camels' feet?",
+  "options": [
+   "They help prevent sinking in sand.",
+   "They are unsuited to deserts.",
+   "They cause injuries.",
+   "They are small and narrow."
+  ],
+  "answer": "A",
+  "solution": "Broad padded feet stop sinking."
+ },
+ {
+  "id": "ENG-RC-1110",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Earthquakes occur when stress builds up along cracks in the Earth's crust, known as faults, and is suddenly released. The released energy travels as seismic waves that shake the ground. Although scientists cannot predict exactly when an earthquake will strike, building codes can reduce the damage when one does. Question: What cannot be done, according to the passage?",
+  "options": [
+   "Predict exactly when an earthquake will strike",
+   "Find faults",
+   "Measure seismic waves",
+   "Build safer structures"
+  ],
+  "answer": "A",
+  "solution": "The passage says exact prediction is not possible."
+ },
+ {
+  "id": "ENG-RC-1111",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Photosynthesis is the process by which green plants use sunlight to turn water and carbon dioxide into glucose and oxygen. The glucose provides energy for growth, while the oxygen is released into the air. Without this process, most living things on Earth would have no food or oxygen. Question: What does photosynthesis produce?",
+  "options": [
+   "Carbon dioxide and water",
+   "Glucose and oxygen",
+   "Sunlight and soil",
+   "Only oxygen"
+  ],
+  "answer": "B",
+  "solution": "The passage names glucose and oxygen."
+ },
+ {
+  "id": "ENG-RC-1112",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Mount Everest, the highest mountain on Earth, attracts hundreds of climbers every year. The climb is dangerous because of thin air, extreme cold and sudden storms. Climbers often spend weeks acclimatising at high camps before attempting the final ascent. Question: Why do climbers spend weeks at high camps?",
+  "options": [
+   "To avoid tourists",
+   "To adjust to the thin air",
+   "To collect snow",
+   "To repair their boots"
+  ],
+  "answer": "B",
+  "solution": "Acclimatising means adjusting to the altitude."
+ },
+ {
+  "id": "ENG-RC-1113",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: When Alexander Graham Bell patented the telephone in 1876, many people saw it as a curiosity rather than a useful tool. Within a few decades, however, telephone lines connected homes, businesses and governments across continents. The invention reshaped how people did business and kept in touch with one another. Question: What does the passage suggest about early reactions to the telephone?",
+  "options": [
+   "It was cheap to install.",
+   "It was banned by governments.",
+   "Many people thought it was only a curiosity.",
+   "Everyone saw its value at once."
+  ],
+  "answer": "C",
+  "solution": "The passage says many saw it as a curiosity."
+ },
+ {
+  "id": "ENG-RC-1114",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Earthquakes occur when stress builds up along cracks in the Earth's crust, known as faults, and is suddenly released. The released energy travels as seismic waves that shake the ground. Although scientists cannot predict exactly when an earthquake will strike, building codes can reduce the damage when one does. Question: What is the main idea of the passage?",
+  "options": [
+   "Building codes cause earthquakes.",
+   "Earthquakes are always predictable.",
+   "Earthquakes cannot be predicted, but their damage can be reduced.",
+   "Faults are harmless."
+  ],
+  "answer": "C",
+  "solution": "It combines cause and mitigation."
+ },
+ {
+  "id": "ENG-RC-1115",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Before the invention of electric light, people depended on candles, oil lamps and the sun to organise their day. Work often stopped at dusk, and cities were far quieter at night. The arrival of electric lighting extended the working day and gave birth to the busy night-time economy we know today. Question: What can be inferred about life before electric light?",
+  "options": [
+   "Nights were brighter.",
+   "People worked at night.",
+   "Activity slowed down after dark.",
+   "Cities were noisy at night."
+  ],
+  "answer": "C",
+  "solution": "Work often stopped at dusk."
+ },
+ {
+  "id": "ENG-RC-1116",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Volunteering offers benefits to both the community and the volunteer. Communities gain extra help with tasks such as cleaning parks or tutoring children, while volunteers build new skills and a sense of purpose. Many employers also regard volunteering as a sign of responsibility and initiative. Question: What is the main idea of the passage?",
+  "options": [
+   "Volunteers should be paid.",
+   "Communities need no help.",
+   "Volunteering is valuable for everyone involved.",
+   "Only students should volunteer."
+  ],
+  "answer": "C",
+  "solution": "It lists benefits for all."
+ },
+ {
+  "id": "ENG-RC-1117",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Honesty is often described as the foundation of trust. When people tell the truth consistently, others learn that they can rely on their words. A single lie, however, can damage a reputation that took years to build, and rebuilding that trust is far harder than losing it. Question: Which statement is supported by the passage?",
+  "options": [
+   "Lying builds a reputation.",
+   "Trust returns quickly after a lie.",
+   "Honest people are never trusted.",
+   "Rebuilding trust is harder than losing it."
+  ],
+  "answer": "D",
+  "solution": "The last sentence says so."
+ },
+ {
+  "id": "ENG-RC-1118",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Cyber safety is an important skill for young people. Strong passwords, caution about sharing personal details and care when clicking unknown links all reduce the risk of being scammed. Parents and schools can help by talking openly about the dangers that exist online. Question: What is the main idea of the passage?",
+  "options": [
+   "Online life is perfectly safe.",
+   "Young people need to practise safe online habits.",
+   "Schools should ban the internet.",
+   "Passwords are unnecessary."
+  ],
+  "answer": "B",
+  "solution": "It focuses on cyber safety."
+ },
+ {
+  "id": "ENG-RC-1119",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Karakoram Highway, linking Pakistan and China, winds through some of the highest mountain ranges in the world. Built over two decades by thousands of workers, it has been called the eighth wonder of the world because of the difficulty of its construction. Today it carries both trade and tourists across the border. Question: What does the highway carry today?",
+  "options": [
+   "Only goods from China",
+   "Only soldiers",
+   "Only mail",
+   "Trade and tourists"
+  ],
+  "answer": "D",
+  "solution": "The last sentence names them."
+ },
+ {
+  "id": "ENG-RC-1120",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Urban planners are increasingly adding green spaces such as parks and rooftop gardens to crowded cities. Plants cool the air, absorb pollutants and give residents a place to relax. Studies also suggest that people living near green areas report lower stress and better health. Question: What is the main idea of the passage?",
+  "options": [
+   "Stress is caused only by pollution.",
+   "Rooftop gardens are expensive to maintain.",
+   "Green spaces make cities healthier and more pleasant.",
+   "Cities should avoid building roads."
+  ],
+  "answer": "C",
+  "solution": "The passage lists benefits of urban green spaces."
+ },
+ {
+  "id": "ENG-RC-1121",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The human heart beats about one hundred thousand times a day, pumping blood to every part of the body. Regular exercise strengthens the heart so that it can pump more blood with each beat. As a result, athletes often have a lower resting heart rate than people who exercise rarely. Question: Which statement is supported by the passage?",
+  "options": [
+   "A lower heart rate is always harmful.",
+   "The heart pumps blood throughout the body.",
+   "The heart beats only during exercise.",
+   "Blood travels only to the brain."
+  ],
+  "answer": "B",
+  "solution": "The first sentence states this."
+ },
+ {
+  "id": "ENG-RC-1122",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Many students believe that reading a chapter several times is the best way to learn it. Research, however, shows that testing yourself on the material is far more effective than re-reading. Retrieving information from memory strengthens it, making it easier to recall later. Question: Why is self-testing effective?",
+  "options": [
+   "Retrieving information strengthens memory.",
+   "It takes less time.",
+   "It avoids all mistakes.",
+   "It replaces the teacher."
+  ],
+  "answer": "A",
+  "solution": "The passage says retrieval strengthens memory."
+ },
+ {
+  "id": "ENG-RC-1123",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Bats are the only mammals capable of true flight. Many species find their way in the dark by echolocation, emitting high-pitched sounds and listening for the echoes that bounce back from objects. This allows them to catch tiny insects in complete darkness. Question: What is the main idea of the passage?",
+  "options": [
+   "Bats have a special ability to navigate and hunt in darkness.",
+   "Insects are the only food bats eat.",
+   "Bats are birds that fly at night.",
+   "Bats cannot see at all."
+  ],
+  "answer": "A",
+  "solution": "It explains how bats use echolocation."
+ },
+ {
+  "id": "ENG-RC-1124",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Indus Valley Civilization, which flourished around 2500 BCE, had remarkably well-planned cities such as Mohenjo-daro and Harappa. The streets were laid out in a grid, and houses were connected to covered drains. Such careful planning suggests a highly organised society with a strong sense of public health. Question: Which feature of the cities is mentioned?",
+  "options": [
+   "Underground markets",
+   "Moats filled with water",
+   "Streets laid out in a grid",
+   "Towering castles"
+  ],
+  "answer": "C",
+  "solution": "The passage mentions grid streets and drains."
+ },
+ {
+  "id": "ENG-RC-1125",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Before the invention of electric light, people depended on candles, oil lamps and the sun to organise their day. Work often stopped at dusk, and cities were far quieter at night. The arrival of electric lighting extended the working day and gave birth to the busy night-time economy we know today. Question: What is the main idea of the passage?",
+  "options": [
+   "Cities were always bright.",
+   "Electric lighting transformed daily life and work.",
+   "Candles were better than electric lights.",
+   "Electric light was never used."
+  ],
+  "answer": "B",
+  "solution": "It describes the effect of electric light."
+ },
+ {
+  "id": "ENG-RC-1126",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: When Neil Armstrong stepped on the Moon in 1969, he described it as one small step for man and one giant leap for mankind. The Apollo mission required the work of hundreds of thousands of engineers, scientists and technicians. Its success showed what humans can achieve through cooperation and determination. Question: What is the tone of the passage?",
+  "options": [
+   "Indifferent",
+   "Sarcastic",
+   "Appreciative",
+   "Critical"
+  ],
+  "answer": "C",
+  "solution": "It praises the achievement."
+ },
+ {
+  "id": "ENG-RC-1127",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Mount Everest, the highest mountain on Earth, attracts hundreds of climbers every year. The climb is dangerous because of thin air, extreme cold and sudden storms. Climbers often spend weeks acclimatising at high camps before attempting the final ascent. Question: Which is NOT mentioned as a danger of the climb?",
+  "options": [
+   "Avalanches in the valley",
+   "Extreme cold",
+   "Sudden storms",
+   "Thin air"
+  ],
+  "answer": "A",
+  "solution": "Avalanches are not listed in the passage."
+ },
+ {
+  "id": "ENG-RC-1128",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Mahatma Gandhi and Quaid-e-Azam Muhammad Ali Jinnah both trained as lawyers before entering politics. Jinnah, in particular, became known for his careful reasoning and his belief in constitutional methods. His discipline and integrity earned him respect even from his opponents. Question: What does \"constitutional methods\" suggest?",
+  "options": [
+   "Ignoring the courts",
+   "Avoiding politics",
+   "Working within the law and legal rules",
+   "Using force"
+  ],
+  "answer": "C",
+  "solution": "It means following legal, lawful ways."
+ },
+ {
+  "id": "ENG-RC-1129",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: When Alexander Graham Bell patented the telephone in 1876, many people saw it as a curiosity rather than a useful tool. Within a few decades, however, telephone lines connected homes, businesses and governments across continents. The invention reshaped how people did business and kept in touch with one another. Question: Which word best describes the telephone's development?",
+  "options": [
+   "Rapid",
+   "Stagnant",
+   "Declining",
+   "Accidental"
+  ],
+  "answer": "A",
+  "solution": "It spread across continents within decades."
+ },
+ {
+  "id": "ENG-RC-1130",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Earthquakes occur when stress builds up along cracks in the Earth's crust, known as faults, and is suddenly released. The released energy travels as seismic waves that shake the ground. Although scientists cannot predict exactly when an earthquake will strike, building codes can reduce the damage when one does. Question: What causes earthquakes?",
+  "options": [
+   "Sudden release of stress along faults",
+   "The Moon's pull",
+   "Heavy rain",
+   "Strong winds"
+  ],
+  "answer": "A",
+  "solution": "The first sentence explains the cause."
+ },
+ {
+  "id": "ENG-RC-1131",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Leonardo da Vinci is remembered as a painter, but he was also an engineer, anatomist and inventor. His notebooks contain sketches of flying machines, bridges and studies of the human body, many of them centuries ahead of their time. His curiosity about every subject made him a model of the Renaissance thinker. Question: What do his notebooks contain?",
+  "options": [
+   "Only poems",
+   "Only paintings",
+   "Sketches of flying machines, bridges and the human body",
+   "Maps of Europe"
+  ],
+  "answer": "C",
+  "solution": "The passage lists these sketches."
+ },
+ {
+  "id": "ENG-RC-1132",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The ancient library of Alexandria was one of the largest collections of knowledge in the ancient world. Scholars from many lands came to study scrolls on mathematics, astronomy and medicine. Its gradual decline, and the loss of countless texts, is still mourned by historians today. Question: What do historians mourn today?",
+  "options": [
+   "The building of new libraries",
+   "The study of astronomy",
+   "The gain of knowledge",
+   "The loss of countless texts"
+  ],
+  "answer": "D",
+  "solution": "The last sentence states this."
+ },
+ {
+  "id": "ENG-RC-1133",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Social media has changed how people receive news. Stories now spread within minutes, but many are shared before anyone checks whether they are true. Media experts advise readers to check the source of a story and compare it with other reports before sharing it. Question: What advice do media experts give?",
+  "options": [
+   "Avoid all news.",
+   "Share news immediately.",
+   "Trust only popular stories.",
+   "Check the source and compare reports before sharing."
+  ],
+  "answer": "D",
+  "solution": "The last sentence gives this advice."
+ },
+ {
+  "id": "ENG-RC-1134",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Taj Mahal, built by the Mughal emperor Shah Jahan in memory of his wife Mumtaz Mahal, took more than twenty years and thousands of craftsmen to complete. Its white marble surface changes colour with the light, appearing pink at dawn and golden at sunset. It is regarded as one of the finest examples of Mughal architecture. Question: What is the tone of the passage?",
+  "options": [
+   "Critical",
+   "Admiring",
+   "Fearful",
+   "Bored"
+  ],
+  "answer": "B",
+  "solution": "It praises the monument."
+ },
+ {
+  "id": "ENG-RC-1135",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Many students believe that reading a chapter several times is the best way to learn it. Research, however, shows that testing yourself on the material is far more effective than re-reading. Retrieving information from memory strengthens it, making it easier to recall later. Question: What is the main idea of the passage?",
+  "options": [
+   "Chapters should be read once.",
+   "Memory cannot be improved.",
+   "Students should avoid studying.",
+   "Active recall is a better study method than re-reading."
+  ],
+  "answer": "D",
+  "solution": "The passage promotes active recall."
+ },
+ {
+  "id": "ENG-RC-1136",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Amazon rainforest produces a significant share of the world's oxygen and is home to millions of species. Yet large areas are cleared every year for farming and logging. Conservationists warn that if deforestation continues at the present rate, the forest may reach a point from which it cannot recover. Question: Which activities clear the forest, according to the passage?",
+  "options": [
+   "Tourism and fishing",
+   "Hunting only",
+   "Mining and shipping",
+   "Farming and logging"
+  ],
+  "answer": "D",
+  "solution": "Farming and logging are named."
+ },
+ {
+  "id": "ENG-RC-1137",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Bats are the only mammals capable of true flight. Many species find their way in the dark by echolocation, emitting high-pitched sounds and listening for the echoes that bounce back from objects. This allows them to catch tiny insects in complete darkness. Question: What can be inferred about bats?",
+  "options": [
+   "They are silent animals.",
+   "They can hunt successfully without light.",
+   "They rely only on eyesight.",
+   "They avoid insects."
+  ],
+  "answer": "B",
+  "solution": "They catch insects in complete darkness."
+ },
+ {
+  "id": "ENG-RC-1138",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Camels are well known as the \"ships of the desert\". Their broad, padded feet keep them from sinking in sand, and their long eyelashes protect their eyes from blowing dust. These adaptations have made them the most reliable form of transport across desert regions for thousands of years. Question: What do the camel's long eyelashes do?",
+  "options": [
+   "Scare predators",
+   "Attract insects",
+   "Protect its eyes from dust",
+   "Help it swim"
+  ],
+  "answer": "C",
+  "solution": "The passage states this."
+ },
+ {
+  "id": "ENG-RC-1139",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Cyber safety is an important skill for young people. Strong passwords, caution about sharing personal details and care when clicking unknown links all reduce the risk of being scammed. Parents and schools can help by talking openly about the dangers that exist online. Question: Who can help young people stay safe online?",
+  "options": [
+   "Only strangers",
+   "Parents and schools",
+   "Only friends",
+   "Only police"
+  ],
+  "answer": "B",
+  "solution": "The last sentence mentions them."
+ },
+ {
+  "id": "ENG-RC-1140",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Time management is a skill that can be learned. Students who plan their day, set priorities and avoid distractions generally complete more work in less time. Those who delay tasks until the last moment often feel stressed and produce lower-quality work. Question: What is the main idea of the passage?",
+  "options": [
+   "Stress improves quality.",
+   "Students should work only at night.",
+   "Planning and prioritising improve productivity.",
+   "Distractions help concentration."
+  ],
+  "answer": "C",
+  "solution": "It promotes planning and prioritising."
+ },
+ {
+  "id": "ENG-RC-1141",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Many students believe that reading a chapter several times is the best way to learn it. Research, however, shows that testing yourself on the material is far more effective than re-reading. Retrieving information from memory strengthens it, making it easier to recall later. Question: What does the passage suggest about re-reading?",
+  "options": [
+   "It harms memory.",
+   "It should replace all testing.",
+   "It is less effective than self-testing.",
+   "It is the best study method."
+  ],
+  "answer": "C",
+  "solution": "The passage contrasts re-reading with testing."
+ },
+ {
+  "id": "ENG-RC-1142",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Social media has changed how people receive news. Stories now spread within minutes, but many are shared before anyone checks whether they are true. Media experts advise readers to check the source of a story and compare it with other reports before sharing it. Question: What is the main idea of the passage?",
+  "options": [
+   "News should be banned.",
+   "All stories are true.",
+   "Social media is useless.",
+   "Readers should be careful about what they share online."
+  ],
+  "answer": "D",
+  "solution": "The passage urges verification."
+ },
+ {
+  "id": "ENG-RC-1143",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Camels are well known as the \"ships of the desert\". Their broad, padded feet keep them from sinking in sand, and their long eyelashes protect their eyes from blowing dust. These adaptations have made them the most reliable form of transport across desert regions for thousands of years. Question: Why are camels called the \"ships of the desert\"?",
+  "options": [
+   "They float on water.",
+   "They are shaped like ships.",
+   "They are reliable transport across desert regions.",
+   "They live near the sea."
+  ],
+  "answer": "C",
+  "solution": "The last sentence explains their reliability."
+ },
+ {
+  "id": "ENG-RC-1144",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Karakoram Highway, linking Pakistan and China, winds through some of the highest mountain ranges in the world. Built over two decades by thousands of workers, it has been called the eighth wonder of the world because of the difficulty of its construction. Today it carries both trade and tourists across the border. Question: Why has the highway been called the eighth wonder of the world?",
+  "options": [
+   "Because it is made of gold",
+   "Because of the difficulty of its construction",
+   "Because it has no curves",
+   "Because it is the shortest road"
+  ],
+  "answer": "B",
+  "solution": "The passage gives this reason."
+ },
+ {
+  "id": "ENG-RC-1145",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Plastic bags can take hundreds of years to break down, and many end up in rivers and oceans where animals mistake them for food. Several countries have therefore introduced a small charge or banned them completely. The result has been a sharp fall in the number of bags used. Question: What is the main idea of the passage?",
+  "options": [
+   "Charges and bans can reduce plastic bag pollution.",
+   "Plastic bags are biodegradable.",
+   "Oceans need more bags.",
+   "Animals prefer plastic."
+  ],
+  "answer": "A",
+  "solution": "It shows how policies cut plastic bag use."
+ },
+ {
+  "id": "ENG-RC-1146",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The Nile is the longest river in Africa and has supported life in Egypt for thousands of years. Each year its floods once deposited rich silt on the surrounding land, making farming possible in an otherwise dry country. Even today, most Egyptians live within a few kilometres of its banks. Question: Why was the Nile important to Egyptian farming?",
+  "options": [
+   "It carried salt to the fields.",
+   "It froze every winter.",
+   "Its floods left rich silt on the land.",
+   "It dried up every year."
+  ],
+  "answer": "C",
+  "solution": "The passage says floods deposited rich silt."
+ },
+ {
+  "id": "ENG-RC-1147",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Cyber safety is an important skill for young people. Strong passwords, caution about sharing personal details and care when clicking unknown links all reduce the risk of being scammed. Parents and schools can help by talking openly about the dangers that exist online. Question: What reduces the risk of being scammed, according to the passage?",
+  "options": [
+   "Sharing passwords with friends",
+   "Posting private details",
+   "Strong passwords and caution with personal details",
+   "Clicking every link"
+  ],
+  "answer": "C",
+  "solution": "The second sentence lists these."
+ },
+ {
+  "id": "ENG-RC-1148",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: The ancient Egyptians built pyramids as tombs for their pharaohs, believing that the king's spirit needed a protected home for the afterlife. Thousands of workers cut, moved and lifted enormous stone blocks with ramps, sledges and simple tools. The precision of the finished structures still amazes engineers today. Question: What does the passage suggest about Egyptian builders?",
+  "options": [
+   "They avoided stone.",
+   "They had modern machines.",
+   "They worked without plans.",
+   "They were highly skilled."
+  ],
+  "answer": "D",
+  "solution": "Precision amazes engineers today."
+ },
+ {
+  "id": "ENG-RC-1149",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Glaciers are huge masses of ice that move slowly under their own weight. As the planet warms, many glaciers are melting faster than they can be replenished by snowfall. The meltwater raises sea levels and, in the long run, threatens the water supply of millions of people who depend on glacier-fed rivers. Question: What does \"replenished\" most nearly mean in the passage?",
+  "options": [
+   "Removed",
+   "Measured",
+   "Frozen",
+   "Refilled"
+  ],
+  "answer": "D",
+  "solution": "Glaciers are refilled by snowfall."
+ },
+ {
+  "id": "ENG-RC-1150",
+  "topic": "Reading Comprehension",
+  "subtopic": "Passage-based",
+  "difficulty": "medium",
+  "question": "Passage: Electric cars produce no exhaust fumes, which makes them attractive for improving air quality in cities. However, the electricity used to charge them is often generated by burning coal or gas, so their overall environmental benefit depends on the source of power. Experts therefore argue that clean power plants are just as important as clean vehicles. Question: What is the main point of the passage?",
+  "options": [
+   "Electric cars are worse than petrol cars.",
+   "The benefit of electric cars depends on how electricity is produced.",
+   "Coal is the best fuel for cars.",
+   "Cities should ban all vehicles."
+  ],
+  "answer": "B",
+  "solution": "The passage ties vehicle benefit to the power source."
+ }
+]

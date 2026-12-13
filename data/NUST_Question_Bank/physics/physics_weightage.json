@@ -1,0 +1,119 @@
+{
+ "samples": 60,
+ "topic_counts": {
+  "Optics & EM Waves": 4,
+  "Magnetism & EM Induction": 6,
+  "Fluids & Thermal Physics": 2,
+  "Current Electricity": 8,
+  "Modern Physics & Nuclear": 8,
+  "Oscillations & Waves": 7,
+  "Kinematics": 3,
+  "Electrostatics": 4,
+  "Dynamics & Momentum": 3,
+  "Work, Energy & Power": 4,
+  "Electronics & Communication": 3,
+  "Vectors & Measurements": 4,
+  "Alternating Current": 2,
+  "Solid State": 1,
+  "Circular & Rotational Motion": 1
+ },
+ "topic_pct": {
+  "Optics & EM Waves": 6.7,
+  "Magnetism & EM Induction": 10.0,
+  "Fluids & Thermal Physics": 3.3,
+  "Current Electricity": 13.3,
+  "Modern Physics & Nuclear": 13.3,
+  "Oscillations & Waves": 11.7,
+  "Kinematics": 5.0,
+  "Electrostatics": 6.7,
+  "Dynamics & Momentum": 5.0,
+  "Work, Energy & Power": 6.7,
+  "Electronics & Communication": 5.0,
+  "Vectors & Measurements": 6.7,
+  "Alternating Current": 3.3,
+  "Solid State": 1.7,
+  "Circular & Rotational Motion": 1.7
+ },
+ "style_counts": {
+  "Concept": 28,
+  "Formula": 8,
+  "Applied": 6,
+  "Numerical": 18
+ },
+ "style_pct": {
+  "Concept": 46.7,
+  "Formula": 13.3,
+  "Applied": 10.0,
+  "Numerical": 30.0
+ },
+ "proposed_1800": {
+  "Optics & EM Waves": 120,
+  "Magnetism & EM Induction": 180,
+  "Fluids & Thermal Physics": 60,
+  "Current Electricity": 240,
+  "Modern Physics & Nuclear": 240,
+  "Oscillations & Waves": 210,
+  "Kinematics": 90,
+  "Electrostatics": 120,
+  "Dynamics & Momentum": 90,
+  "Work, Energy & Power": 120,
+  "Electronics & Communication": 90,
+  "Vectors & Measurements": 120,
+  "Alternating Current": 60,
+  "Solid State": 30,
+  "Circular & Rotational Motion": 30
+ },
+ "g": 9.8,
+ "final_bank": {
+  "total": 1800,
+  "topic_counts": {
+   "Vectors & Measurements": 120,
+   "Kinematics": 90,
+   "Dynamics & Momentum": 90,
+   "Work, Energy & Power": 120,
+   "Circular & Rotational Motion": 30,
+   "Oscillations & Waves": 210,
+   "Fluids & Thermal Physics": 60,
+   "Electrostatics": 120,
+   "Current Electricity": 240,
+   "Magnetism & EM Induction": 180,
+   "Alternating Current": 60,
+   "Optics & EM Waves": 120,
+   "Electronics & Communication": 90,
+   "Modern Physics & Nuclear": 240,
+   "Solid State": 30
+  },
+  "style_counts": {
+   "Concept / definition": 860,
+   "Applied / scenario": 185,
+   "Numerical calculation": 568,
+   "Formula / expression": 187
+  },
+  "style_pct": {
+   "Concept / definition": 47.8,
+   "Applied / scenario": 10.3,
+   "Numerical calculation": 31.6,
+   "Formula / expression": 10.4
+  },
+  "difficulty": {
+   "medium": 874,
+   "easy": 835,
+   "hard": 91
+  }
+ },
+ "target_style_pct_from_samples": {
+  "Concept / definition": 47,
+  "Numerical calculation": 30,
+  "Formula / expression": 13,
+  "Applied / scenario": 10
+ },
+ "conventions": {
+  "g": "9.8 m/s² (stated in every question that uses it)",
+  "c": "3.00×10⁸ m/s",
+  "h": "6.63×10⁻³⁴ J·s",
+  "e": "1.6×10⁻¹⁹ C",
+  "k": "9.0×10⁹ N·m²/C² (stated in questions)",
+  "pi": "3.14 where stated",
+  "mu0": "4π×10⁻⁷ T·m/A"
+ }
+}

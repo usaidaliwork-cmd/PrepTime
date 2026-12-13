@@ -1,0 +1,3362 @@
+[
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a geometric progression?",
+  "options": [
+   "$36,49,64,81,\\ldots$",
+   "$6,18,36,60,\\ldots$",
+   "$6,10,14,18,\\ldots$",
+   "$6,18,54,162,\\ldots$"
+  ],
+  "answer": "D",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1001"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A sequence is defined by $a_1=5$ and $a_{n+1}=2a_n-1$. Find $a_5$.",
+  "options": [
+   "$\\dfrac{65}{2}$",
+   "$65$",
+   "$67$",
+   "$195$"
+  ],
+  "answer": "B",
+  "solution": "Apply the recurrence four times to reach $a_5=65$.",
+  "id": "MATH-SS-1002"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a geometric progression?",
+  "options": [
+   "$25,36,49,64,\\ldots$",
+   "$5,15,30,50,\\ldots$",
+   "$5,15,45,135,\\ldots$",
+   "$5,8,11,14,\\ldots$"
+  ],
+  "answer": "C",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1003"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{16}(3k+0)$.",
+  "options": [
+   "$405$",
+   "$-408$",
+   "$408$",
+   "$407$"
+  ],
+  "answer": "C",
+  "solution": "Use the standard summation formulae to get $408$.",
+  "id": "MATH-SS-1004"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a geometric progression?",
+  "options": [
+   "$2,6,18,54,\\ldots$",
+   "$4,9,16,25,\\ldots$",
+   "$2,6,12,20,\\ldots$",
+   "$2,5,8,11,\\ldots$"
+  ],
+  "answer": "A",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1005"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an arithmetic progression?",
+  "options": [
+   "$2,6,12,20,\\ldots$",
+   "$2,6,18,54,\\ldots$",
+   "$2,6,10,14,\\ldots$",
+   "$4,9,16,25,\\ldots$"
+  ],
+  "answer": "C",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1006"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$3+3(3)+3(3)^2+\\cdots$",
+   "$3+3(-2)+3(-2)^2+\\cdots$",
+   "$3+3(\\dfrac{1}{4})+3(\\dfrac{1}{4})^2+\\cdots$",
+   "$3+3(2)+3(2)^2+\\cdots$"
+  ],
+  "answer": "C",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1007"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Geometric progressions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the 5th term of the geometric progression $5,10,20,40,\\ldots$",
+  "options": [
+   "$40$",
+   "$80$",
+   "$-80$",
+   "$240$"
+  ],
+  "answer": "B",
+  "solution": "$a_n=ar^{n-1}=5\\cdot(2)^{4}=80$.",
+  "id": "MATH-SS-1008"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Infinite geometric series",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the sum to infinity of the series $11+\\dfrac{33}{4}+\\dfrac{99}{16}+\\cdots$",
+  "options": [
+   "$45$",
+   "$\\dfrac{44}{3}$",
+   "$44$",
+   "$\\dfrac{11}{4}$"
+  ],
+  "answer": "C",
+  "solution": "$S_\\infty=\\dfrac{a}{1-r}=\\dfrac{11}{1-(\\dfrac{3}{4})}=44$.",
+  "id": "MATH-SS-1009"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the sum of the first 25 terms of the arithmetic progression $8,11,14,17,\\ldots$",
+  "options": [
+   "$1100$",
+   "$1099$",
+   "$3300$",
+   "$1183$"
+  ],
+  "answer": "A",
+  "solution": "$S_n=\\dfrac n2[2a+(n-1)d]=\\dfrac{25}{2}[16+72]=1100$.",
+  "id": "MATH-SS-1010"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "An infinite geometric series converges if",
+  "options": [
+   "$|r|<1$",
+   "$r=1$",
+   "$r>1$",
+   "$|r|>1$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $|r|<1$.",
+  "id": "MATH-SS-1011"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Geometric progressions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the 7th term of the geometric progression $-2,-6,-18,-54,\\ldots$",
+  "options": [
+   "$-1458$",
+   "$-1455$",
+   "$-1460$",
+   "$-2916$"
+  ],
+  "answer": "A",
+  "solution": "$a_n=ar^{n-1}=-2\\cdot(3)^{6}=-1458$.",
+  "id": "MATH-SS-1012"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$1+1(\\dfrac{1}{2})+1(\\dfrac{1}{2})^2+\\cdots$",
+   "$1+1(3)+1(3)^2+\\cdots$",
+   "$1+1(-3)+1(-3)^2+\\cdots$",
+   "$1+1(\\dfrac{3}{2})+1(\\dfrac{3}{2})^2+\\cdots$"
+  ],
+  "answer": "A",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1013"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In a GP, the product of terms equidistant from the beginning and end is",
+  "options": [
+   "zero",
+   "increasing",
+   "the common ratio",
+   "constant"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is constant.",
+  "id": "MATH-SS-1014"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$3+3(-2)+3(-2)^2+\\cdots$",
+   "$3+3(\\dfrac{3}{4})+3(\\dfrac{3}{4})^2+\\cdots$",
+   "$3+3(-3)+3(-3)^2+\\cdots$",
+   "$3+3(\\dfrac{3}{2})+3(\\dfrac{3}{2})^2+\\cdots$"
+  ],
+  "answer": "B",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1015"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The sum of an AP with first term $a$, last term $l$ and $n$ terms is",
+  "options": [
+   "$\\dfrac n2(a+l)$",
+   "$\\dfrac n2(l-a)$",
+   "$\\dfrac{a+l}{2n}$",
+   "$n(a+l)$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $\\dfrac n2(a+l)$.",
+  "id": "MATH-SS-1016"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$4+4(-1)+4(-1)^2+\\cdots$",
+   "$4+4(-3)+4(-3)^2+\\cdots$",
+   "$4+4(1)+4(1)^2+\\cdots$",
+   "$4+4(-\\dfrac{1}{2})+4(-\\dfrac{1}{2})^2+\\cdots$"
+  ],
+  "answer": "D",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1017"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Applications of sequences",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A person's starting monthly salary is Rs. 20000 and increases by Rs. 1000 every year. What is the monthly salary in year 6?",
+  "options": [
+   "$\\dfrac{1}{25000}$",
+   "$24997$",
+   "$25000$",
+   "$-25000$"
+  ],
+  "answer": "C",
+  "solution": "AP with $a=20000$, $d=1000$: $a_{6}=25000$.",
+  "id": "MATH-SS-1018"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "The sum of the first 30 terms of an arithmetic progression is 1455 and its first term is 5. Find the common difference.",
+  "options": [
+   "$\\dfrac{3}{2}$",
+   "$2$",
+   "$4$",
+   "$3$"
+  ],
+  "answer": "D",
+  "solution": "$S_n=\\dfrac n2[2a+(n-1)d]$ gives $d=3$.",
+  "id": "MATH-SS-1019"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Geometric progressions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the sum of the first 5 terms of the geometric progression $2,8,32,128,\\ldots$",
+  "options": [
+   "$682$",
+   "$683$",
+   "$2730$",
+   "$-682$"
+  ],
+  "answer": "A",
+  "solution": "$S_n=\\dfrac{a(r^n-1)}{r-1}=\\dfrac{2(4^{5}-1)}{3}=682$.",
+  "id": "MATH-SS-1020"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$5+5(\\dfrac{2}{3})+5(\\dfrac{2}{3})^2+\\cdots$",
+   "$5+5(-3)+5(-3)^2+\\cdots$",
+   "$5+5(1)+5(1)^2+\\cdots$",
+   "$5+5(-2)+5(-2)^2+\\cdots$"
+  ],
+  "answer": "A",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1021"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The sum of the first $n$ odd natural numbers is",
+  "options": [
+   "$n^2$",
+   "$n(n+1)$",
+   "$\\dfrac{n(n+1)}{2}$",
+   "$2n$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $n^2$.",
+  "id": "MATH-SS-1022"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{18}k^2$.",
+  "options": [
+   "$2107$",
+   "$2110$",
+   "$2109$",
+   "$\\dfrac{2109}{2}$"
+  ],
+  "answer": "C",
+  "solution": "Use the standard summation formulae to get $2109$.",
+  "id": "MATH-SS-1023"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$5+5(\\dfrac{3}{2})+5(\\dfrac{3}{2})^2+\\cdots$",
+   "$5+5(-2)+5(-2)^2+\\cdots$",
+   "$5+5(-3)+5(-3)^2+\\cdots$",
+   "$5+5(-\\dfrac{1}{3})+5(-\\dfrac{1}{3})^2+\\cdots$"
+  ],
+  "answer": "D",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1024"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$3+3(3)+3(3)^2+\\cdots$",
+   "$3+3(2)+3(2)^2+\\cdots$",
+   "$3+3(-2)+3(-2)^2+\\cdots$",
+   "$3+3(\\dfrac{2}{3})+3(\\dfrac{2}{3})^2+\\cdots$"
+  ],
+  "answer": "D",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1025"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$4+4(2)+4(2)^2+\\cdots$",
+   "$4+4(1)+4(1)^2+\\cdots$",
+   "$4+4(\\dfrac{3}{4})+4(\\dfrac{3}{4})^2+\\cdots$",
+   "$4+4(\\dfrac{5}{2})+4(\\dfrac{5}{2})^2+\\cdots$"
+  ],
+  "answer": "C",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1026"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{9}(4k+4)$.",
+  "options": [
+   "$432$",
+   "$214$",
+   "$219$",
+   "$216$"
+  ],
+  "answer": "D",
+  "solution": "Use the standard summation formulae to get $216$.",
+  "id": "MATH-SS-1027"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{5}(3k+2)$.",
+  "options": [
+   "$58$",
+   "$\\dfrac{1}{55}$",
+   "$165$",
+   "$55$"
+  ],
+  "answer": "D",
+  "solution": "Use the standard summation formulae to get $55$.",
+  "id": "MATH-SS-1028"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "How many terms are there in the arithmetic progression $3,7,11,\\ldots,39$?",
+  "options": [
+   "$\\dfrac{1}{10}$",
+   "$10$",
+   "$20$",
+   "$13$"
+  ],
+  "answer": "B",
+  "solution": "$n=\\dfrac{l-a}{d}+1=9+1=10$.",
+  "id": "MATH-SS-1029"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Geometric progressions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the sum of the first 5 terms of the geometric progression $3,9,27,81,\\ldots$",
+  "options": [
+   "$726$",
+   "$1089$",
+   "$363$",
+   "$364$"
+  ],
+  "answer": "C",
+  "solution": "$S_n=\\dfrac{a(r^n-1)}{r-1}=\\dfrac{3(3^{5}-1)}{2}=363$.",
+  "id": "MATH-SS-1030"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Applications of sequences",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A ball is dropped from a height of 16 m and rebounds to $\\dfrac{2}{3}$ of its previous height each time. Find the total distance it travels before coming to rest.",
+  "options": [
+   "$240$",
+   "$-80$",
+   "$160$",
+   "$80$"
+  ],
+  "answer": "D",
+  "solution": "Distance $=h+2h\\left(q+q^2+\\cdots\\right)=h\\cdot\\dfrac{1+q}{1-q}=80$ m.",
+  "id": "MATH-SS-1031"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A sequence is a function whose domain is",
+  "options": [
+   "the set of real numbers",
+   "the set of natural numbers",
+   "the set of integers",
+   "the set of rational numbers"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is the set of natural numbers.",
+  "id": "MATH-SS-1032"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the 32nd term of the arithmetic progression $-2,7,16,25,\\ldots$",
+  "options": [
+   "$\\dfrac{1}{277}$",
+   "$276$",
+   "$277$",
+   "$279$"
+  ],
+  "answer": "C",
+  "solution": "$a_n=a+(n-1)d=-2+31(9)=277$.",
+  "id": "MATH-SS-1033"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a geometric progression?",
+  "options": [
+   "$4,8,16,32,\\ldots$",
+   "$4,12,24,40,\\ldots$",
+   "$4,8,12,16,\\ldots$",
+   "$16,25,36,49,\\ldots$"
+  ],
+  "answer": "A",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1034"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an arithmetic progression?",
+  "options": [
+   "$5,10,20,40,\\ldots$",
+   "$5,15,30,50,\\ldots$",
+   "$25,36,49,64,\\ldots$",
+   "$5,7,9,11,\\ldots$"
+  ],
+  "answer": "D",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1035"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{25}k$.",
+  "options": [
+   "$325$",
+   "$328$",
+   "$324$",
+   "$-325$"
+  ],
+  "answer": "A",
+  "solution": "Use the standard summation formulae to get $325$.",
+  "id": "MATH-SS-1036"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{17}k$.",
+  "options": [
+   "$151$",
+   "$153$",
+   "$152$",
+   "$150$"
+  ],
+  "answer": "B",
+  "solution": "Use the standard summation formulae to get $153$.",
+  "id": "MATH-SS-1037"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a harmonic progression?",
+  "options": [
+   "$\\dfrac{1}{3},\\dfrac{1}{7},\\dfrac{1}{11},\\dfrac{1}{15},\\ldots$",
+   "$9,16,25,36,\\ldots$",
+   "$3,9,18,30,\\ldots$",
+   "$3,7,11,15,\\ldots$"
+  ],
+  "answer": "A",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1038"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{9}(2k-1)$.",
+  "options": [
+   "$81$",
+   "$-81$",
+   "$\\dfrac{1}{81}$",
+   "$243$"
+  ],
+  "answer": "A",
+  "solution": "Use the standard summation formulae to get $81$.",
+  "id": "MATH-SS-1039"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the sum of the first 29 terms of the arithmetic progression $-1,-3,-5,-7,\\ldots$",
+  "options": [
+   "$-842$",
+   "$-841$",
+   "$-844$",
+   "$841$"
+  ],
+  "answer": "B",
+  "solution": "$S_n=\\dfrac n2[2a+(n-1)d]=\\dfrac{29}{2}[-2-56]=-841$.",
+  "id": "MATH-SS-1040"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Infinite geometric series",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the sum to infinity of the series $3-1+\\dfrac{1}{3}+\\cdots$",
+  "options": [
+   "$2$",
+   "$\\dfrac{9}{4}$",
+   "$4$",
+   "$\\dfrac{9}{2}$"
+  ],
+  "answer": "B",
+  "solution": "$S_\\infty=\\dfrac{a}{1-r}=\\dfrac{3}{1-(-\\dfrac{1}{3})}=\\dfrac{9}{4}$.",
+  "id": "MATH-SS-1041"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Applications of sequences",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A person's starting monthly salary is Rs. 30000 and increases by Rs. 1500 every year. What is the monthly salary in year 5?",
+  "options": [
+   "$\\dfrac{1}{36000}$",
+   "$36000$",
+   "$108000$",
+   "$36002$"
+  ],
+  "answer": "B",
+  "solution": "AP with $a=30000$, $d=1500$: $a_{5}=36000$.",
+  "id": "MATH-SS-1042"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Means",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "For two positive numbers, if $AM=\\dfrac{13}{2}$ and $HM=\\dfrac{60}{13}$, find the square of their geometric mean.",
+  "options": [
+   "$31$",
+   "$30$",
+   "$-30$",
+   "$29$"
+  ],
+  "answer": "B",
+  "solution": "$GM^2=AM\\times HM=30$.",
+  "id": "MATH-SS-1043"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a harmonic progression?",
+  "options": [
+   "$\\dfrac{1}{4},\\dfrac{1}{6},\\dfrac{1}{8},\\dfrac{1}{10},\\ldots$",
+   "$16,25,36,49,\\ldots$",
+   "$4,6,8,10,\\ldots$",
+   "$4,12,24,40,\\ldots$"
+  ],
+  "answer": "A",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1044"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$2+2(\\dfrac{3}{2})+2(\\dfrac{3}{2})^2+\\cdots$",
+   "$2+2(-2)+2(-2)^2+\\cdots$",
+   "$2+2(-\\dfrac{1}{3})+2(-\\dfrac{1}{3})^2+\\cdots$",
+   "$2+2(-3)+2(-3)^2+\\cdots$"
+  ],
+  "answer": "C",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1045"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The common difference of $5,9,13,17,\\ldots$ is",
+  "options": [
+   "$\\dfrac{9}{5}$",
+   "$-4$",
+   "$5$",
+   "$4$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $4$.",
+  "id": "MATH-SS-1046"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{24}(2k-1)$.",
+  "options": [
+   "$573$",
+   "$576$",
+   "$\\dfrac{1}{576}$",
+   "$1728$"
+  ],
+  "answer": "B",
+  "solution": "Use the standard summation formulae to get $576$.",
+  "id": "MATH-SS-1047"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the next term of the sequence $1,2,4,8,\\ldots$",
+  "options": [
+   "$16$",
+   "$14$",
+   "$8$",
+   "$-16$"
+  ],
+  "answer": "A",
+  "solution": "This is a geometric sequence with ratio $2$; the next term is $16$.",
+  "id": "MATH-SS-1048"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Applications of sequences",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A person's starting monthly salary is Rs. 30000 and increases by Rs. 500 every year. What is the monthly salary in year 9?",
+  "options": [
+   "$34000$",
+   "$17000$",
+   "$34003$",
+   "$-34000$"
+  ],
+  "answer": "A",
+  "solution": "AP with $a=30000$, $d=500$: $a_{9}=34000$.",
+  "id": "MATH-SS-1049"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "For positive numbers, which inequality is correct?",
+  "options": [
+   "$AM\\ge GM\\ge HM$",
+   "$HM\\ge GM\\ge AM$",
+   "$GM\\ge AM\\ge HM$",
+   "$AM\\le GM\\le HM$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $AM\\ge GM\\ge HM$.",
+  "id": "MATH-SS-1050"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "For two positive numbers, $AM\\times HM$ equals",
+  "options": [
+   "$GM^2$",
+   "$GM$",
+   "$HM^2$",
+   "$AM^2$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $GM^2$.",
+  "id": "MATH-SS-1051"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a harmonic progression?",
+  "options": [
+   "$16,25,36,49,\\ldots$",
+   "$4,7,10,13,\\ldots$",
+   "$4,12,24,40,\\ldots$",
+   "$\\dfrac{1}{4},\\dfrac{1}{7},\\dfrac{1}{10},\\dfrac{1}{13},\\ldots$"
+  ],
+  "answer": "D",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1052"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the 40th term of the arithmetic progression $-7,-4,-1,2,\\ldots$",
+  "options": [
+   "$220$",
+   "$109$",
+   "$110$",
+   "$113$"
+  ],
+  "answer": "C",
+  "solution": "$a_n=a+(n-1)d=-7+39(3)=110$.",
+  "id": "MATH-SS-1053"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the sum of the first 10 terms of the arithmetic progression $-2,0,2,4,\\ldots$",
+  "options": [
+   "$68$",
+   "$73$",
+   "$70$",
+   "$88$"
+  ],
+  "answer": "C",
+  "solution": "$S_n=\\dfrac n2[2a+(n-1)d]=\\dfrac{10}{2}[-4+18]=70$.",
+  "id": "MATH-SS-1054"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the 31st term of the arithmetic progression $-1,-6,-11,-16,\\ldots$",
+  "options": [
+   "$-153$",
+   "$-151$",
+   "$-156$",
+   "$-453$"
+  ],
+  "answer": "B",
+  "solution": "$a_n=a+(n-1)d=-1+30(-5)=-151$.",
+  "id": "MATH-SS-1055"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{20}k^3$.",
+  "options": [
+   "$44100$",
+   "$44103$",
+   "$44099$",
+   "$132300$"
+  ],
+  "answer": "A",
+  "solution": "Use the standard summation formulae to get $44100$.",
+  "id": "MATH-SS-1056"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The sequence $1,1,2,3,5,8,\\ldots$ is called the",
+  "options": [
+   "arithmetic sequence",
+   "harmonic sequence",
+   "geometric sequence",
+   "Fibonacci sequence"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is Fibonacci sequence.",
+  "id": "MATH-SS-1057"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The sum of an AP is called an",
+  "options": [
+   "harmonic series",
+   "arithmetic series",
+   "power series",
+   "geometric series"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is arithmetic series.",
+  "id": "MATH-SS-1058"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Applications of sequences",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The first row of a theatre has 12 seats and each next row has 2 more seats than the previous one. How many seats are there in 9 rows?",
+  "options": [
+   "$360$",
+   "$177$",
+   "$180$",
+   "$90$"
+  ],
+  "answer": "C",
+  "solution": "$S_n=\\dfrac n2[2a+(n-1)d]=180$.",
+  "id": "MATH-SS-1059"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Geometric progressions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the sum of the first 7 terms of the geometric progression $6,-18,54,-162,\\ldots$",
+  "options": [
+   "$3282$",
+   "$3280$",
+   "$6564$",
+   "$\\dfrac{1}{3282}$"
+  ],
+  "answer": "A",
+  "solution": "$S_n=\\dfrac{a(r^n-1)}{r-1}=\\dfrac{6(-3^{7}-1)}{-4}=3282$.",
+  "id": "MATH-SS-1060"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a geometric progression?",
+  "options": [
+   "$16,25,36,49,\\ldots$",
+   "$4,12,36,108,\\ldots$",
+   "$4,6,8,10,\\ldots$",
+   "$4,12,24,40,\\ldots$"
+  ],
+  "answer": "B",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1061"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a geometric progression?",
+  "options": [
+   "$1,3,6,10,\\ldots$",
+   "$1,4,9,16,\\ldots$",
+   "$1,6,11,16,\\ldots$",
+   "$1,3,9,27,\\ldots$"
+  ],
+  "answer": "D",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1062"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$1+1(3)+1(3)^2+\\cdots$",
+   "$1+1(\\dfrac{1}{4})+1(\\dfrac{1}{4})^2+\\cdots$",
+   "$1+1(1)+1(1)^2+\\cdots$",
+   "$1+1(\\dfrac{3}{2})+1(\\dfrac{3}{2})^2+\\cdots$"
+  ],
+  "answer": "B",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1063"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Applications of sequences",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Logs are stacked so that the bottom row has 11 logs and each row above has one fewer, up to a single log on top. How many logs are there in total?",
+  "options": [
+   "$64$",
+   "$33$",
+   "$198$",
+   "$66$"
+  ],
+  "answer": "D",
+  "solution": "$1+2+\\cdots+11=\\dfrac{11\\cdot12}{2}=66$.",
+  "id": "MATH-SS-1064"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Means",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the geometric mean of 80 and 125.",
+  "options": [
+   "$\\sqrt{205}$",
+   "$\\dfrac{205}{2}$",
+   "$100$",
+   "$10000$"
+  ],
+  "answer": "C",
+  "solution": "$GM=\\sqrt{ab}=\\sqrt{10000}=100$.",
+  "id": "MATH-SS-1065"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Geometric progressions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the sum of the first 5 terms of the geometric progression $5,-15,45,-135,\\ldots$",
+  "options": [
+   "$-305$",
+   "$\\dfrac{305}{2}$",
+   "$305$",
+   "$610$"
+  ],
+  "answer": "C",
+  "solution": "$S_n=\\dfrac{a(r^n-1)}{r-1}=\\dfrac{5(-3^{5}-1)}{-4}=305$.",
+  "id": "MATH-SS-1066"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Applications of sequences",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The first row of a theatre has 12 seats and each next row has 3 more seats than the previous one. How many seats are there in 9 rows?",
+  "options": [
+   "$216$",
+   "$\\dfrac{1}{216}$",
+   "$215$",
+   "$219$"
+  ],
+  "answer": "A",
+  "solution": "$S_n=\\dfrac n2[2a+(n-1)d]=216$.",
+  "id": "MATH-SS-1067"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an arithmetic progression?",
+  "options": [
+   "$4,12,36,108,\\ldots$",
+   "$4,12,24,40,\\ldots$",
+   "$4,7,10,13,\\ldots$",
+   "$16,25,36,49,\\ldots$"
+  ],
+  "answer": "C",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1068"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The sum of the first $n$ terms of a GP ($r\\neq1$) is",
+  "options": [
+   "$\\dfrac{a(r^n-1)}{r-1}$",
+   "$\\dfrac{a(1-r)}{1-r^n}$",
+   "$\\dfrac{a(r^n+1)}{r-1}$",
+   "$\\dfrac{ar^n}{r-1}$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $\\dfrac{a(r^n-1)}{r-1}$.",
+  "id": "MATH-SS-1069"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an arithmetic progression?",
+  "options": [
+   "$2,6,12,20,\\ldots$",
+   "$2,4,6,8,\\ldots$",
+   "$4,9,16,25,\\ldots$",
+   "$2,6,18,54,\\ldots$"
+  ],
+  "answer": "B",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1070"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a harmonic progression?",
+  "options": [
+   "$\\dfrac{1}{6},\\dfrac{1}{9},\\dfrac{1}{12},\\dfrac{1}{15},\\ldots$",
+   "$6,18,36,60,\\ldots$",
+   "$36,49,64,81,\\ldots$",
+   "$6,9,12,15,\\ldots$"
+  ],
+  "answer": "A",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1071"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Equality in $AM\\ge GM$ holds when",
+  "options": [
+   "the numbers are positive",
+   "the numbers are in AP",
+   "the numbers are in GP",
+   "all the numbers are equal"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is all the numbers are equal.",
+  "id": "MATH-SS-1072"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the 14th term of the arithmetic progression $-3,0,3,6,\\ldots$",
+  "options": [
+   "$36$",
+   "$35$",
+   "$72$",
+   "$108$"
+  ],
+  "answer": "A",
+  "solution": "$a_n=a+(n-1)d=-3+13(3)=36$.",
+  "id": "MATH-SS-1073"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an arithmetic progression?",
+  "options": [
+   "$4,9,14,19,\\ldots$",
+   "$16,25,36,49,\\ldots$",
+   "$4,8,16,32,\\ldots$",
+   "$4,12,24,40,\\ldots$"
+  ],
+  "answer": "A",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1074"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Applications of sequences",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The first row of a theatre has 17 seats and each next row has 3 more seats than the previous one. How many seats are there in 12 rows?",
+  "options": [
+   "$403$",
+   "$402$",
+   "$804$",
+   "$401$"
+  ],
+  "answer": "B",
+  "solution": "$S_n=\\dfrac n2[2a+(n-1)d]=402$.",
+  "id": "MATH-SS-1075"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{10}(2k-1)$.",
+  "options": [
+   "$200$",
+   "$103$",
+   "$100$",
+   "$110$"
+  ],
+  "answer": "C",
+  "solution": "Use the standard summation formulae to get $100$.",
+  "id": "MATH-SS-1076"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a harmonic progression?",
+  "options": [
+   "$\\dfrac{1}{5},\\dfrac{1}{8},\\dfrac{1}{11},\\dfrac{1}{14},\\ldots$",
+   "$5,8,11,14,\\ldots$",
+   "$5,15,30,50,\\ldots$",
+   "$25,36,49,64,\\ldots$"
+  ],
+  "answer": "A",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1077"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Applications of sequences",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The first row of a theatre has 12 seats and each next row has 4 more seats than the previous one. How many seats are there in 12 rows?",
+  "options": [
+   "$1224$",
+   "$408$",
+   "$-408$",
+   "$407$"
+  ],
+  "answer": "B",
+  "solution": "$S_n=\\dfrac n2[2a+(n-1)d]=408$.",
+  "id": "MATH-SS-1078"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Applications of sequences",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A ball is dropped from a height of 12 m and rebounds to $\\dfrac{1}{2}$ of its previous height each time. Find the total distance it travels before coming to rest.",
+  "options": [
+   "$72$",
+   "$36$",
+   "$33$",
+   "$18$"
+  ],
+  "answer": "B",
+  "solution": "Distance $=h+2h\\left(q+q^2+\\cdots\\right)=h\\cdot\\dfrac{1+q}{1-q}=36$ m.",
+  "id": "MATH-SS-1079"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$2+2(-3)+2(-3)^2+\\cdots$",
+   "$2+2(\\dfrac{3}{2})+2(\\dfrac{3}{2})^2+\\cdots$",
+   "$2+2(\\dfrac{2}{3})+2(\\dfrac{2}{3})^2+\\cdots$",
+   "$2+2(1)+2(1)^2+\\cdots$"
+  ],
+  "answer": "C",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1080"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the sum of the first 6 terms of the arithmetic progression $2,7,12,17,\\ldots$",
+  "options": [
+   "$-87$",
+   "$87$",
+   "$\\dfrac{1}{87}$",
+   "$85$"
+  ],
+  "answer": "B",
+  "solution": "$S_n=\\dfrac n2[2a+(n-1)d]=\\dfrac{6}{2}[4+25]=87$.",
+  "id": "MATH-SS-1081"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a harmonic progression?",
+  "options": [
+   "$2,4,6,8,\\ldots$",
+   "$2,6,12,20,\\ldots$",
+   "$4,9,16,25,\\ldots$",
+   "$\\dfrac{1}{2},\\dfrac{1}{4},\\dfrac{1}{6},\\dfrac{1}{8},\\ldots$"
+  ],
+  "answer": "D",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1082"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The $n$th term of an AP with first term $a$ and common difference $d$ is",
+  "options": [
+   "$a+(n-1)d$",
+   "$a+nd$",
+   "$a+(n+1)d$",
+   "$ad^{n-1}$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $a+(n-1)d$.",
+  "id": "MATH-SS-1083"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Geometric progressions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the 7th term of the geometric progression $1,2,4,8,\\ldots$",
+  "options": [
+   "$62$",
+   "$64$",
+   "$128$",
+   "$\\dfrac{1}{64}$"
+  ],
+  "answer": "B",
+  "solution": "$a_n=ar^{n-1}=1\\cdot(2)^{6}=64$.",
+  "id": "MATH-SS-1084"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the next term of the sequence $1,3,9,27,\\ldots$",
+  "options": [
+   "$81$",
+   "$243$",
+   "$\\dfrac{1}{81}$",
+   "$30$"
+  ],
+  "answer": "A",
+  "solution": "This is a geometric sequence with ratio $3$; the next term is $81$.",
+  "id": "MATH-SS-1085"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Geometric progressions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the sum of the first 5 terms of the geometric progression $3,12,48,192,\\ldots$",
+  "options": [
+   "$1022$",
+   "$1023$",
+   "$1024$",
+   "$1026$"
+  ],
+  "answer": "B",
+  "solution": "$S_n=\\dfrac{a(r^n-1)}{r-1}=\\dfrac{3(4^{5}-1)}{3}=1023$.",
+  "id": "MATH-SS-1086"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the 19th term of the arithmetic progression $-9,-4,1,6,\\ldots$",
+  "options": [
+   "$\\dfrac{1}{81}$",
+   "$81$",
+   "$80$",
+   "$83$"
+  ],
+  "answer": "B",
+  "solution": "$a_n=a+(n-1)d=-9+18(5)=81$.",
+  "id": "MATH-SS-1087"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a geometric progression?",
+  "options": [
+   "$9,16,25,36,\\ldots$",
+   "$3,6,12,24,\\ldots$",
+   "$3,9,18,30,\\ldots$",
+   "$3,7,11,15,\\ldots$"
+  ],
+  "answer": "B",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1088"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The sum of $n$ arithmetic means inserted between $a$ and $b$ equals",
+  "options": [
+   "$\\dfrac{(n+1)(a+b)}{2}$",
+   "$n(a+b)$",
+   "$\\dfrac{n(a+b)}{2}$",
+   "$\\dfrac{n(b-a)}{2}$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $\\dfrac{n(a+b)}{2}$.",
+  "id": "MATH-SS-1089"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a geometric progression?",
+  "options": [
+   "$3,9,27,81,\\ldots$",
+   "$3,9,18,30,\\ldots$",
+   "$3,6,9,12,\\ldots$",
+   "$9,16,25,36,\\ldots$"
+  ],
+  "answer": "A",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1090"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the sum of the first 11 terms of the arithmetic progression $-3,-2,-1,0,\\ldots$",
+  "options": [
+   "$30$",
+   "$23$",
+   "$22$",
+   "$20$"
+  ],
+  "answer": "C",
+  "solution": "$S_n=\\dfrac n2[2a+(n-1)d]=\\dfrac{11}{2}[-6+10]=22$.",
+  "id": "MATH-SS-1091"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Geometric progressions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the 8th term of the geometric progression $2,6,18,54,\\ldots$",
+  "options": [
+   "$\\dfrac{1}{4374}$",
+   "$4375$",
+   "$4372$",
+   "$4374$"
+  ],
+  "answer": "D",
+  "solution": "$a_n=ar^{n-1}=2\\cdot(3)^{7}=4374$.",
+  "id": "MATH-SS-1092"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{30}k^3$.",
+  "options": [
+   "$\\dfrac{1}{216225}$",
+   "$-216225$",
+   "$216255$",
+   "$216225$"
+  ],
+  "answer": "D",
+  "solution": "Use the standard summation formulae to get $216225$.",
+  "id": "MATH-SS-1093"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the 17th term of the arithmetic progression $14,22,30,38,\\ldots$",
+  "options": [
+   "$-142$",
+   "$150$",
+   "$142$",
+   "$71$"
+  ],
+  "answer": "C",
+  "solution": "$a_n=a+(n-1)d=14+16(8)=142$.",
+  "id": "MATH-SS-1094"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the sum of the first 11 terms of the arithmetic progression $1,-2,-5,-8,\\ldots$",
+  "options": [
+   "$-152$",
+   "$-186$",
+   "$-462$",
+   "$-154$"
+  ],
+  "answer": "D",
+  "solution": "$S_n=\\dfrac n2[2a+(n-1)d]=\\dfrac{11}{2}[2-30]=-154$.",
+  "id": "MATH-SS-1095"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Applications of sequences",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A ball is dropped from a height of 16 m and rebounds to $\\dfrac{1}{2}$ of its previous height each time. Find the total distance it travels before coming to rest.",
+  "options": [
+   "$45$",
+   "$48$",
+   "$32$",
+   "$46$"
+  ],
+  "answer": "B",
+  "solution": "Distance $=h+2h\\left(q+q^2+\\cdots\\right)=h\\cdot\\dfrac{1+q}{1-q}=48$ m.",
+  "id": "MATH-SS-1096"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a harmonic progression?",
+  "options": [
+   "$\\dfrac{1}{6},\\dfrac{1}{11},\\dfrac{1}{16},\\dfrac{1}{21},\\ldots$",
+   "$6,11,16,21,\\ldots$",
+   "$6,18,36,60,\\ldots$",
+   "$36,49,64,81,\\ldots$"
+  ],
+  "answer": "A",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1097"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an arithmetic progression?",
+  "options": [
+   "$9,16,25,36,\\ldots$",
+   "$3,5,7,9,\\ldots$",
+   "$3,9,18,30,\\ldots$",
+   "$3,6,12,24,\\ldots$"
+  ],
+  "answer": "B",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1098"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$3+3(-\\dfrac{1}{2})+3(-\\dfrac{1}{2})^2+\\cdots$",
+   "$3+3(\\dfrac{5}{2})+3(\\dfrac{5}{2})^2+\\cdots$",
+   "$3+3(3)+3(3)^2+\\cdots$",
+   "$3+3(-2)+3(-2)^2+\\cdots$"
+  ],
+  "answer": "A",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1099"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Geometric progressions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the 7th term of the geometric progression $3,-9,27,-81,\\ldots$",
+  "options": [
+   "$2188$",
+   "$2187$",
+   "$2184$",
+   "$-6561$"
+  ],
+  "answer": "B",
+  "solution": "$a_n=ar^{n-1}=3\\cdot(-3)^{6}=2187$.",
+  "id": "MATH-SS-1100"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$1+1(-3)+1(-3)^2+\\cdots$",
+   "$1+1(-1)+1(-1)^2+\\cdots$",
+   "$1+1(\\dfrac{1}{3})+1(\\dfrac{1}{3})^2+\\cdots$",
+   "$1+1(2)+1(2)^2+\\cdots$"
+  ],
+  "answer": "C",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1101"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Means",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the arithmetic mean of 18 and 23.",
+  "options": [
+   "$\\dfrac{47}{2}$",
+   "$\\dfrac{41}{2}$",
+   "$\\dfrac{2}{41}$",
+   "$\\dfrac{123}{2}$"
+  ],
+  "answer": "B",
+  "solution": "$AM=\\dfrac{a+b}{2}=\\dfrac{41}{2}$.",
+  "id": "MATH-SS-1102"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{10}k^2$.",
+  "options": [
+   "$385$",
+   "$\\dfrac{1}{385}$",
+   "$382$",
+   "$387$"
+  ],
+  "answer": "A",
+  "solution": "Use the standard summation formulae to get $385$.",
+  "id": "MATH-SS-1103"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{28}k^2$.",
+  "options": [
+   "$7711$",
+   "$15428$",
+   "$7714$",
+   "$7716$"
+  ],
+  "answer": "C",
+  "solution": "Use the standard summation formulae to get $7714$.",
+  "id": "MATH-SS-1104"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{14}k^3$.",
+  "options": [
+   "$\\dfrac{11025}{2}$",
+   "$11028$",
+   "$11025$",
+   "$11024$"
+  ],
+  "answer": "C",
+  "solution": "Use the standard summation formulae to get $11025$.",
+  "id": "MATH-SS-1105"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$5+5(\\dfrac{5}{2})+5(\\dfrac{5}{2})^2+\\cdots$",
+   "$5+5(-1)+5(-1)^2+\\cdots$",
+   "$5+5(3)+5(3)^2+\\cdots$",
+   "$5+5(\\dfrac{1}{3})+5(\\dfrac{1}{3})^2+\\cdots$"
+  ],
+  "answer": "D",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1106"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In an arithmetic progression the 11th term is 42 and the common difference is 4. Find the first term.",
+  "options": [
+   "$2$",
+   "$6$",
+   "$4$",
+   "$\\dfrac{1}{2}$"
+  ],
+  "answer": "A",
+  "solution": "$a=a_p-(p-1)d=2$.",
+  "id": "MATH-SS-1107"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Infinite geometric series",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the sum to infinity of the series $10+\\dfrac{10}{3}+\\dfrac{10}{9}+\\cdots$",
+  "options": [
+   "$30$",
+   "$\\dfrac{15}{2}$",
+   "$\\dfrac{40}{3}$",
+   "$15$"
+  ],
+  "answer": "D",
+  "solution": "$S_\\infty=\\dfrac{a}{1-r}=\\dfrac{10}{1-(\\dfrac{1}{3})}=15$.",
+  "id": "MATH-SS-1108"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an arithmetic progression?",
+  "options": [
+   "$5,10,20,40,\\ldots$",
+   "$5,8,11,14,\\ldots$",
+   "$25,36,49,64,\\ldots$",
+   "$5,15,30,50,\\ldots$"
+  ],
+  "answer": "B",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1109"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Applications of sequences",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Logs are stacked so that the bottom row has 16 logs and each row above has one fewer, up to a single log on top. How many logs are there in total?",
+  "options": [
+   "$\\dfrac{1}{136}$",
+   "$408$",
+   "$136$",
+   "$134$"
+  ],
+  "answer": "C",
+  "solution": "$1+2+\\cdots+16=\\dfrac{16\\cdot17}{2}=136$.",
+  "id": "MATH-SS-1110"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $a,b,c$ are in AP, then $b$ is the",
+  "options": [
+   "geometric mean of $a$ and $c$",
+   "product of $a$ and $c$",
+   "harmonic mean of $a$ and $c$",
+   "arithmetic mean of $a$ and $c$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is arithmetic mean of $a$ and $c$.",
+  "id": "MATH-SS-1111"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Infinite geometric series",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the sum to infinity of the series $11+\\dfrac{11}{3}+\\dfrac{11}{9}+\\cdots$",
+  "options": [
+   "$\\dfrac{33}{2}$",
+   "$\\dfrac{22}{3}$",
+   "$\\dfrac{33}{4}$",
+   "$\\dfrac{44}{3}$"
+  ],
+  "answer": "A",
+  "solution": "$S_\\infty=\\dfrac{a}{1-r}=\\dfrac{11}{1-(\\dfrac{1}{3})}=\\dfrac{33}{2}$.",
+  "id": "MATH-SS-1112"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Infinite geometric series",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the sum to infinity of the series $2-\\dfrac{2}{3}+\\dfrac{2}{9}+\\cdots$",
+  "options": [
+   "$\\dfrac{8}{3}$",
+   "$\\dfrac{3}{2}$",
+   "$3$",
+   "$\\dfrac{4}{3}$"
+  ],
+  "answer": "B",
+  "solution": "$S_\\infty=\\dfrac{a}{1-r}=\\dfrac{2}{1-(-\\dfrac{1}{3})}=\\dfrac{3}{2}$.",
+  "id": "MATH-SS-1113"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{30}k$.",
+  "options": [
+   "$465$",
+   "$466$",
+   "$\\dfrac{465}{2}$",
+   "$495$"
+  ],
+  "answer": "A",
+  "solution": "Use the standard summation formulae to get $465$.",
+  "id": "MATH-SS-1114"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In an arithmetic progression the 11th term is 39 and the common difference is 3. Find the first term.",
+  "options": [
+   "$10$",
+   "$6$",
+   "$7$",
+   "$9$"
+  ],
+  "answer": "D",
+  "solution": "$a=a_p-(p-1)d=9$.",
+  "id": "MATH-SS-1115"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$1+1(3)+1(3)^2+\\cdots$",
+   "$1+1(-1)+1(-1)^2+\\cdots$",
+   "$1+1(\\dfrac{3}{2})+1(\\dfrac{3}{2})^2+\\cdots$",
+   "$1+1(-\\dfrac{1}{2})+1(-\\dfrac{1}{2})^2+\\cdots$"
+  ],
+  "answer": "D",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1116"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a harmonic progression?",
+  "options": [
+   "$4,8,12,16,\\ldots$",
+   "$4,12,24,40,\\ldots$",
+   "$\\dfrac{1}{4},\\dfrac{1}{8},\\dfrac{1}{12},\\dfrac{1}{16},\\ldots$",
+   "$16,25,36,49,\\ldots$"
+  ],
+  "answer": "C",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1117"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Geometric progressions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the 8th term of the geometric progression $2,-4,8,-16,\\ldots$",
+  "options": [
+   "$-253$",
+   "$-255$",
+   "$-257$",
+   "$-256$"
+  ],
+  "answer": "D",
+  "solution": "$a_n=ar^{n-1}=2\\cdot(-2)^{7}=-256$.",
+  "id": "MATH-SS-1118"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Geometric progressions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the 8th term of the geometric progression $5,15,45,135,\\ldots$",
+  "options": [
+   "$\\dfrac{10935}{2}$",
+   "$10933$",
+   "$10935$",
+   "$10934$"
+  ],
+  "answer": "C",
+  "solution": "$a_n=ar^{n-1}=5\\cdot(3)^{7}=10935$.",
+  "id": "MATH-SS-1119"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A sequence is defined by $a_1=4$ and $a_{n+1}=3a_n-1$. Find $a_5$.",
+  "options": [
+   "$284$",
+   "$281$",
+   "$286$",
+   "$142$"
+  ],
+  "answer": "A",
+  "solution": "Apply the recurrence four times to reach $a_5=284$.",
+  "id": "MATH-SS-1120"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$5+5(-1)+5(-1)^2+\\cdots$",
+   "$5+5(\\dfrac{1}{4})+5(\\dfrac{1}{4})^2+\\cdots$",
+   "$5+5(2)+5(2)^2+\\cdots$",
+   "$5+5(3)+5(3)^2+\\cdots$"
+  ],
+  "answer": "B",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1121"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "How many terms are there in the arithmetic progression $10,11,12,\\ldots,21$?",
+  "options": [
+   "$12$",
+   "$15$",
+   "$-12$",
+   "$13$"
+  ],
+  "answer": "A",
+  "solution": "$n=\\dfrac{l-a}{d}+1=11+1=12$.",
+  "id": "MATH-SS-1122"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A sequence in which the difference between consecutive terms is constant is called",
+  "options": [
+   "an arithmetic progression",
+   "a harmonic progression",
+   "a Fibonacci sequence",
+   "a geometric progression"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is an arithmetic progression.",
+  "id": "MATH-SS-1123"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a harmonic progression?",
+  "options": [
+   "$6,8,10,12,\\ldots$",
+   "$36,49,64,81,\\ldots$",
+   "$\\dfrac{1}{6},\\dfrac{1}{8},\\dfrac{1}{10},\\dfrac{1}{12},\\ldots$",
+   "$6,18,36,60,\\ldots$"
+  ],
+  "answer": "C",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1124"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In an AP, if each term is multiplied by a non-zero constant, the resulting sequence is",
+  "options": [
+   "also an AP",
+   "a GP",
+   "not a progression",
+   "an HP only"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is also an AP.",
+  "id": "MATH-SS-1125"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Applications of sequences",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A person's starting monthly salary is Rs. 25000 and increases by Rs. 500 every year. What is the monthly salary in year 8?",
+  "options": [
+   "$28500$",
+   "$28499$",
+   "$28503$",
+   "$57000$"
+  ],
+  "answer": "A",
+  "solution": "AP with $a=25000$, $d=500$: $a_{8}=28500$.",
+  "id": "MATH-SS-1126"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a harmonic progression?",
+  "options": [
+   "$\\dfrac{1}{3},\\dfrac{1}{5},\\dfrac{1}{7},\\dfrac{1}{9},\\ldots$",
+   "$9,16,25,36,\\ldots$",
+   "$3,9,18,30,\\ldots$",
+   "$3,5,7,9,\\ldots$"
+  ],
+  "answer": "A",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1127"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a harmonic progression?",
+  "options": [
+   "$4,12,24,40,\\ldots$",
+   "$4,9,14,19,\\ldots$",
+   "$16,25,36,49,\\ldots$",
+   "$\\dfrac{1}{4},\\dfrac{1}{9},\\dfrac{1}{14},\\dfrac{1}{19},\\ldots$"
+  ],
+  "answer": "D",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1128"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$2+2(-1)+2(-1)^2+\\cdots$",
+   "$2+2(2)+2(2)^2+\\cdots$",
+   "$2+2(-\\dfrac{1}{2})+2(-\\dfrac{1}{2})^2+\\cdots$",
+   "$2+2(3)+2(3)^2+\\cdots$"
+  ],
+  "answer": "C",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1129"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a harmonic progression?",
+  "options": [
+   "$\\dfrac{1}{2},\\dfrac{1}{7},\\dfrac{1}{12},\\dfrac{1}{17},\\ldots$",
+   "$2,7,12,17,\\ldots$",
+   "$2,6,12,20,\\ldots$",
+   "$4,9,16,25,\\ldots$"
+  ],
+  "answer": "A",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1130"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$4+4(-2)+4(-2)^2+\\cdots$",
+   "$4+4(3)+4(3)^2+\\cdots$",
+   "$4+4(1)+4(1)^2+\\cdots$",
+   "$4+4(\\dfrac{1}{2})+4(\\dfrac{1}{2})^2+\\cdots$"
+  ],
+  "answer": "D",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1131"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an arithmetic progression?",
+  "options": [
+   "$6,11,16,21,\\ldots$",
+   "$36,49,64,81,\\ldots$",
+   "$6,12,24,48,\\ldots$",
+   "$6,18,36,60,\\ldots$"
+  ],
+  "answer": "A",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1132"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Applications of sequences",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A bacterial culture doubles every hour. If it starts with 1000 bacteria, how many are there after 4 hours?",
+  "options": [
+   "$16001$",
+   "$15998$",
+   "$16002$",
+   "$16000$"
+  ],
+  "answer": "D",
+  "solution": "GP with ratio 2: $1000\\cdot2^{4}=16000$.",
+  "id": "MATH-SS-1133"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a geometric progression?",
+  "options": [
+   "$5,15,30,50,\\ldots$",
+   "$25,36,49,64,\\ldots$",
+   "$5,8,11,14,\\ldots$",
+   "$5,10,20,40,\\ldots$"
+  ],
+  "answer": "D",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1134"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$1+1(1)+1(1)^2+\\cdots$",
+   "$1+1(\\dfrac{5}{2})+1(\\dfrac{5}{2})^2+\\cdots$",
+   "$1+1(\\dfrac{2}{3})+1(\\dfrac{2}{3})^2+\\cdots$",
+   "$1+1(2)+1(2)^2+\\cdots$"
+  ],
+  "answer": "C",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1135"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$4+4(-2)+4(-2)^2+\\cdots$",
+   "$4+4(\\dfrac{5}{2})+4(\\dfrac{5}{2})^2+\\cdots$",
+   "$4+4(\\dfrac{3}{2})+4(\\dfrac{3}{2})^2+\\cdots$",
+   "$4+4(\\dfrac{2}{3})+4(\\dfrac{2}{3})^2+\\cdots$"
+  ],
+  "answer": "D",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1136"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{7}k$.",
+  "options": [
+   "$31$",
+   "$28$",
+   "$56$",
+   "$84$"
+  ],
+  "answer": "B",
+  "solution": "Use the standard summation formulae to get $28$.",
+  "id": "MATH-SS-1137"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{29}k^3$.",
+  "options": [
+   "$189226$",
+   "$\\dfrac{189225}{2}$",
+   "$189222$",
+   "$189225$"
+  ],
+  "answer": "D",
+  "solution": "Use the standard summation formulae to get $189225$.",
+  "id": "MATH-SS-1138"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{16}k^3$.",
+  "options": [
+   "$18495$",
+   "$18499$",
+   "$55488$",
+   "$18496$"
+  ],
+  "answer": "D",
+  "solution": "Use the standard summation formulae to get $18496$.",
+  "id": "MATH-SS-1139"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$2+2(\\dfrac{1}{4})+2(\\dfrac{1}{4})^2+\\cdots$",
+   "$2+2(-3)+2(-3)^2+\\cdots$",
+   "$2+2(2)+2(2)^2+\\cdots$",
+   "$2+2(-2)+2(-2)^2+\\cdots$"
+  ],
+  "answer": "A",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1140"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The $n$th term of a GP with first term $a$ and ratio $r$ is",
+  "options": [
+   "$ar^{n-1}$",
+   "$a^nr$",
+   "$a+(n-1)r$",
+   "$ar^n$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $ar^{n-1}$.",
+  "id": "MATH-SS-1141"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Geometric progressions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the 8th term of the geometric progression $5,-10,20,-40,\\ldots$",
+  "options": [
+   "$-640$",
+   "$-643$",
+   "$-320$",
+   "$-80$"
+  ],
+  "answer": "A",
+  "solution": "$a_n=ar^{n-1}=5\\cdot(-2)^{7}=-640$.",
+  "id": "MATH-SS-1142"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the 27th term of the arithmetic progression $1,4,7,10,\\ldots$",
+  "options": [
+   "$77$",
+   "$76$",
+   "$82$",
+   "$79$"
+  ],
+  "answer": "D",
+  "solution": "$a_n=a+(n-1)d=1+26(3)=79$.",
+  "id": "MATH-SS-1143"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a geometric progression?",
+  "options": [
+   "$2,6,12,20,\\ldots$",
+   "$2,4,8,16,\\ldots$",
+   "$4,9,16,25,\\ldots$",
+   "$2,5,8,11,\\ldots$"
+  ],
+  "answer": "B",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1144"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an arithmetic progression?",
+  "options": [
+   "$2,4,8,16,\\ldots$",
+   "$2,6,12,20,\\ldots$",
+   "$2,5,8,11,\\ldots$",
+   "$4,9,16,25,\\ldots$"
+  ],
+  "answer": "C",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1145"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "How many terms are there in the arithmetic progression $6,5,4,\\ldots,-27$?",
+  "options": [
+   "$\\dfrac{1}{34}$",
+   "$36$",
+   "$102$",
+   "$34$"
+  ],
+  "answer": "D",
+  "solution": "$n=\\dfrac{l-a}{d}+1=33+1=34$.",
+  "id": "MATH-SS-1146"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the sum of the first 8 terms of the arithmetic progression $5,7,9,11,\\ldots$",
+  "options": [
+   "$96$",
+   "$48$",
+   "$98$",
+   "$99$"
+  ],
+  "answer": "A",
+  "solution": "$S_n=\\dfrac n2[2a+(n-1)d]=\\dfrac{8}{2}[10+14]=96$.",
+  "id": "MATH-SS-1147"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{15}k$.",
+  "options": [
+   "$\\dfrac{1}{120}$",
+   "$240$",
+   "$60$",
+   "$120$"
+  ],
+  "answer": "D",
+  "solution": "Use the standard summation formulae to get $120$.",
+  "id": "MATH-SS-1148"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a harmonic progression?",
+  "options": [
+   "$5,15,30,50,\\ldots$",
+   "$25,36,49,64,\\ldots$",
+   "$5,7,9,11,\\ldots$",
+   "$\\dfrac{1}{5},\\dfrac{1}{7},\\dfrac{1}{9},\\dfrac{1}{11},\\ldots$"
+  ],
+  "answer": "D",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1149"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{26}(2k-1)$.",
+  "options": [
+   "$674$",
+   "$338$",
+   "$676$",
+   "$677$"
+  ],
+  "answer": "C",
+  "solution": "Use the standard summation formulae to get $676$.",
+  "id": "MATH-SS-1150"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Applications of sequences",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A ball is dropped from a height of 20 m and rebounds to $\\dfrac{1}{2}$ of its previous height each time. Find the total distance it travels before coming to rest.",
+  "options": [
+   "$59$",
+   "$-60$",
+   "$60$",
+   "$120$"
+  ],
+  "answer": "C",
+  "solution": "Distance $=h+2h\\left(q+q^2+\\cdots\\right)=h\\cdot\\dfrac{1+q}{1-q}=60$ m.",
+  "id": "MATH-SS-1151"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$2+2(-1)+2(-1)^2+\\cdots$",
+   "$2+2(1)+2(1)^2+\\cdots$",
+   "$2+2(3)+2(3)^2+\\cdots$",
+   "$2+2(\\dfrac{1}{2})+2(\\dfrac{1}{2})^2+\\cdots$"
+  ],
+  "answer": "D",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1152"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$4+4(\\dfrac{1}{3})+4(\\dfrac{1}{3})^2+\\cdots$",
+   "$4+4(2)+4(2)^2+\\cdots$",
+   "$4+4(3)+4(3)^2+\\cdots$",
+   "$4+4(-1)+4(-1)^2+\\cdots$"
+  ],
+  "answer": "A",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1153"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The sum to infinity of a GP with $|r|<1$ is",
+  "options": [
+   "$\\dfrac{a}{1+r}$",
+   "$a(1-r)$",
+   "$\\dfrac{a}{r-1}$",
+   "$\\dfrac{a}{1-r}$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $\\dfrac{a}{1-r}$.",
+  "id": "MATH-SS-1154"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Means",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "If 3 arithmetic means are inserted between 15 and 27, find the first mean.",
+  "options": [
+   "$9$",
+   "$18$",
+   "$19$",
+   "$15$"
+  ],
+  "answer": "B",
+  "solution": "$d=\\dfrac{27-15}{4}=3$, so the first mean is $18$.",
+  "id": "MATH-SS-1155"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Applications of sequences",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A ball is dropped from a height of 6 m and rebounds to $\\dfrac{1}{3}$ of its previous height each time. Find the total distance it travels before coming to rest.",
+  "options": [
+   "$-12$",
+   "$6$",
+   "$12$",
+   "$14$"
+  ],
+  "answer": "C",
+  "solution": "Distance $=h+2h\\left(q+q^2+\\cdots\\right)=h\\cdot\\dfrac{1+q}{1-q}=12$ m.",
+  "id": "MATH-SS-1156"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a harmonic progression?",
+  "options": [
+   "$\\dfrac{1}{3},\\dfrac{1}{6},\\dfrac{1}{9},\\dfrac{1}{12},\\ldots$",
+   "$3,6,9,12,\\ldots$",
+   "$3,9,18,30,\\ldots$",
+   "$9,16,25,36,\\ldots$"
+  ],
+  "answer": "A",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1157"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$\\displaystyle\\sum_{k=1}^{n}k^2$ equals",
+  "options": [
+   "$\\dfrac{n(n+1)(2n+1)}{6}$",
+   "$\\dfrac{n(n+1)(n+2)}{6}$",
+   "$\\dfrac{n^2(n+1)^2}{4}$",
+   "$\\dfrac{n(n+1)}{2}$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $\\dfrac{n(n+1)(2n+1)}{6}$.",
+  "id": "MATH-SS-1158"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{10}k$.",
+  "options": [
+   "$53$",
+   "$55$",
+   "$-55$",
+   "$\\dfrac{1}{55}$"
+  ],
+  "answer": "B",
+  "solution": "Use the standard summation formulae to get $55$.",
+  "id": "MATH-SS-1159"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $a,b,c$ are in GP, then",
+  "options": [
+   "$\\dfrac2b=\\dfrac1a+\\dfrac1c$",
+   "$2b=a+c$",
+   "$b=a+c$",
+   "$b^2=ac$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $b^2=ac$.",
+  "id": "MATH-SS-1160"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$5+5(\\dfrac{3}{2})+5(\\dfrac{3}{2})^2+\\cdots$",
+   "$5+5(\\dfrac{1}{2})+5(\\dfrac{1}{2})^2+\\cdots$",
+   "$5+5(2)+5(2)^2+\\cdots$",
+   "$5+5(-3)+5(-3)^2+\\cdots$"
+  ],
+  "answer": "B",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1161"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an arithmetic progression?",
+  "options": [
+   "$5,15,30,50,\\ldots$",
+   "$5,10,20,40,\\ldots$",
+   "$25,36,49,64,\\ldots$",
+   "$5,10,15,20,\\ldots$"
+  ],
+  "answer": "D",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1162"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Applications of sequences",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Logs are stacked so that the bottom row has 12 logs and each row above has one fewer, up to a single log on top. How many logs are there in total?",
+  "options": [
+   "$39$",
+   "$156$",
+   "$78$",
+   "$77$"
+  ],
+  "answer": "C",
+  "solution": "$1+2+\\cdots+12=\\dfrac{12\\cdot13}{2}=78$.",
+  "id": "MATH-SS-1163"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a harmonic progression?",
+  "options": [
+   "$\\dfrac{1}{6},\\dfrac{1}{10},\\dfrac{1}{14},\\dfrac{1}{18},\\ldots$",
+   "$36,49,64,81,\\ldots$",
+   "$6,10,14,18,\\ldots$",
+   "$6,18,36,60,\\ldots$"
+  ],
+  "answer": "A",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1164"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an arithmetic progression?",
+  "options": [
+   "$1,4,9,16,\\ldots$",
+   "$1,2,4,8,\\ldots$",
+   "$1,3,6,10,\\ldots$",
+   "$1,3,5,7,\\ldots$"
+  ],
+  "answer": "D",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1165"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$5+5(-1)+5(-1)^2+\\cdots$",
+   "$5+5(-2)+5(-2)^2+\\cdots$",
+   "$5+5(-\\dfrac{1}{2})+5(-\\dfrac{1}{2})^2+\\cdots$",
+   "$5+5(2)+5(2)^2+\\cdots$"
+  ],
+  "answer": "C",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1166"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The harmonic mean of $a$ and $b$ is",
+  "options": [
+   "$\\dfrac{a+b}{2}$",
+   "$\\dfrac{2ab}{a+b}$",
+   "$\\sqrt{ab}$",
+   "$\\dfrac{a+b}{2ab}$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $\\dfrac{2ab}{a+b}$.",
+  "id": "MATH-SS-1167"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The sum of the first $n$ terms of an AP is",
+  "options": [
+   "$\\dfrac n2[a+(n-1)d]$",
+   "$n[2a+(n-1)d]$",
+   "$\\dfrac n2[2a+(n-1)d]$",
+   "$\\dfrac{n}{2}[2a+nd]$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $\\dfrac n2[2a+(n-1)d]$.",
+  "id": "MATH-SS-1168"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$3+3(-3)+3(-3)^2+\\cdots$",
+   "$3+3(2)+3(2)^2+\\cdots$",
+   "$3+3(\\dfrac{3}{2})+3(\\dfrac{3}{2})^2+\\cdots$",
+   "$3+3(\\dfrac{1}{2})+3(\\dfrac{1}{2})^2+\\cdots$"
+  ],
+  "answer": "D",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1169"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In an arithmetic progression the 13th term is 28 and the common difference is 2. Find the first term.",
+  "options": [
+   "$8$",
+   "$4$",
+   "$3$",
+   "$-4$"
+  ],
+  "answer": "B",
+  "solution": "$a=a_p-(p-1)d=4$.",
+  "id": "MATH-SS-1170"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$4+4(-2)+4(-2)^2+\\cdots$",
+   "$4+4(-\\dfrac{1}{3})+4(-\\dfrac{1}{3})^2+\\cdots$",
+   "$4+4(\\dfrac{5}{2})+4(\\dfrac{5}{2})^2+\\cdots$",
+   "$4+4(-1)+4(-1)^2+\\cdots$"
+  ],
+  "answer": "B",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1171"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Infinite geometric series",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the sum to infinity of the series $12+\\dfrac{12}{5}+\\dfrac{12}{25}+\\cdots$",
+  "options": [
+   "$10$",
+   "$15$",
+   "$60$",
+   "$\\dfrac{72}{5}$"
+  ],
+  "answer": "B",
+  "solution": "$S_\\infty=\\dfrac{a}{1-r}=\\dfrac{12}{1-(\\dfrac{1}{5})}=15$.",
+  "id": "MATH-SS-1172"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$\\displaystyle\\sum_{k=1}^{n}k$ equals",
+  "options": [
+   "$n(n+1)$",
+   "$\\dfrac{n(n+1)}{2}$",
+   "$n^2$",
+   "$\\dfrac{n(n-1)}{2}$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $\\dfrac{n(n+1)}{2}$.",
+  "id": "MATH-SS-1173"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Applications of sequences",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Logs are stacked so that the bottom row has 15 logs and each row above has one fewer, up to a single log on top. How many logs are there in total?",
+  "options": [
+   "$-120$",
+   "$\\dfrac{1}{120}$",
+   "$60$",
+   "$120$"
+  ],
+  "answer": "D",
+  "solution": "$1+2+\\cdots+15=\\dfrac{15\\cdot16}{2}=120$.",
+  "id": "MATH-SS-1174"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$5+5(-1)+5(-1)^2+\\cdots$",
+   "$5+5(\\dfrac{3}{4})+5(\\dfrac{3}{4})^2+\\cdots$",
+   "$5+5(1)+5(1)^2+\\cdots$",
+   "$5+5(2)+5(2)^2+\\cdots$"
+  ],
+  "answer": "B",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1175"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an arithmetic progression?",
+  "options": [
+   "$4,8,16,32,\\ldots$",
+   "$16,25,36,49,\\ldots$",
+   "$4,8,12,16,\\ldots$",
+   "$4,12,24,40,\\ldots$"
+  ],
+  "answer": "C",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1176"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an arithmetic progression?",
+  "options": [
+   "$2,6,12,20,\\ldots$",
+   "$2,7,12,17,\\ldots$",
+   "$2,6,18,54,\\ldots$",
+   "$4,9,16,25,\\ldots$"
+  ],
+  "answer": "B",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1177"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{13}(2k-2)$.",
+  "options": [
+   "$158$",
+   "$156$",
+   "$157$",
+   "$312$"
+  ],
+  "answer": "B",
+  "solution": "Use the standard summation formulae to get $156$.",
+  "id": "MATH-SS-1178"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{15}k^3$.",
+  "options": [
+   "$14399$",
+   "$14400$",
+   "$14403$",
+   "$14397$"
+  ],
+  "answer": "B",
+  "solution": "Use the standard summation formulae to get $14400$.",
+  "id": "MATH-SS-1179"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the 16th term of the arithmetic progression $-7,-13,-19,-25,\\ldots$",
+  "options": [
+   "$-95$",
+   "$-194$",
+   "$-94$",
+   "$-97$"
+  ],
+  "answer": "D",
+  "solution": "$a_n=a+(n-1)d=-7+15(-6)=-97$.",
+  "id": "MATH-SS-1180"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$3+3(-2)+3(-2)^2+\\cdots$",
+   "$3+3(2)+3(2)^2+\\cdots$",
+   "$3+3(-\\dfrac{1}{3})+3(-\\dfrac{1}{3})^2+\\cdots$",
+   "$3+3(3)+3(3)^2+\\cdots$"
+  ],
+  "answer": "C",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1181"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is an arithmetic progression?",
+  "options": [
+   "$1,4,9,16,\\ldots$",
+   "$1,3,6,10,\\ldots$",
+   "$1,3,9,27,\\ldots$",
+   "$1,5,9,13,\\ldots$"
+  ],
+  "answer": "D",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1182"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The sum of the first $n$ even natural numbers is",
+  "options": [
+   "$n(n+1)$",
+   "$\\dfrac{n(n+1)}{2}$",
+   "$n^2$",
+   "$2n^2$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $n(n+1)$.",
+  "id": "MATH-SS-1183"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A sequence is a harmonic progression if the",
+  "options": [
+   "reciprocals of its terms are in arithmetic progression",
+   "terms are in geometric progression",
+   "terms are in arithmetic progression",
+   "reciprocals of its terms are in geometric progression"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is reciprocals of its terms are in arithmetic progression.",
+  "id": "MATH-SS-1184"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{29}(4k+5)$.",
+  "options": [
+   "$1914$",
+   "$1885$",
+   "$1888$",
+   "$1886$"
+  ],
+  "answer": "B",
+  "solution": "Use the standard summation formulae to get $1885$.",
+  "id": "MATH-SS-1185"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{21}k^2$.",
+  "options": [
+   "$9933$",
+   "$3311$",
+   "$3314$",
+   "$3332$"
+  ],
+  "answer": "B",
+  "solution": "Use the standard summation formulae to get $3311$.",
+  "id": "MATH-SS-1186"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $a,b,c$ are in HP, then",
+  "options": [
+   "$b^2=ac$",
+   "$b=\\dfrac{a+c}{2}$",
+   "$2b=a+c$",
+   "$\\dfrac{2}{b}=\\dfrac1a+\\dfrac1c$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $\\dfrac{2}{b}=\\dfrac1a+\\dfrac1c$.",
+  "id": "MATH-SS-1187"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Applications of sequences",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A ball is dropped from a height of 6 m and rebounds to $\\dfrac{2}{3}$ of its previous height each time. Find the total distance it travels before coming to rest.",
+  "options": [
+   "$15$",
+   "$18$",
+   "$-30$",
+   "$30$"
+  ],
+  "answer": "D",
+  "solution": "Distance $=h+2h\\left(q+q^2+\\cdots\\right)=h\\cdot\\dfrac{1+q}{1-q}=30$ m.",
+  "id": "MATH-SS-1188"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{15}(2k-1)$.",
+  "options": [
+   "$675$",
+   "$240$",
+   "$225$",
+   "$222$"
+  ],
+  "answer": "C",
+  "solution": "Use the standard summation formulae to get $225$.",
+  "id": "MATH-SS-1189"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A sequence is defined by $a_1=2$ and $a_{n+1}=3a_n-1$. Find $a_5$.",
+  "options": [
+   "$122$",
+   "$244$",
+   "$61$",
+   "$124$"
+  ],
+  "answer": "A",
+  "solution": "Apply the recurrence four times to reach $a_5=122$.",
+  "id": "MATH-SS-1190"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Applications of sequences",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A ball is dropped from a height of 6 m and rebounds to $\\dfrac{1}{2}$ of its previous height each time. Find the total distance it travels before coming to rest.",
+  "options": [
+   "$18$",
+   "$15$",
+   "$20$",
+   "$16$"
+  ],
+  "answer": "A",
+  "solution": "Distance $=h+2h\\left(q+q^2+\\cdots\\right)=h\\cdot\\dfrac{1+q}{1-q}=18$ m.",
+  "id": "MATH-SS-1191"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A sequence in which the ratio of consecutive terms is constant is called",
+  "options": [
+   "a harmonic progression",
+   "an arithmetic series",
+   "a geometric progression",
+   "an arithmetic progression"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is a geometric progression.",
+  "id": "MATH-SS-1192"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "How many terms are there in the arithmetic progression $1,6,11,\\ldots,191$?",
+  "options": [
+   "$39$",
+   "$42$",
+   "$\\dfrac{1}{39}$",
+   "$117$"
+  ],
+  "answer": "A",
+  "solution": "$n=\\dfrac{l-a}{d}+1=38+1=39$.",
+  "id": "MATH-SS-1193"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sigma notation",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Evaluate $\\sum_{k=1}^{22}k$.",
+  "options": [
+   "$250$",
+   "$253$",
+   "$759$",
+   "$255$"
+  ],
+  "answer": "B",
+  "solution": "Use the standard summation formulae to get $253$.",
+  "id": "MATH-SS-1194"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a harmonic progression?",
+  "options": [
+   "$1,5,9,13,\\ldots$",
+   "$1,3,6,10,\\ldots$",
+   "$1,4,9,16,\\ldots$",
+   "$\\dfrac{1}{1},\\dfrac{1}{5},\\dfrac{1}{9},\\dfrac{1}{13},\\ldots$"
+  ],
+  "answer": "D",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1195"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "How many terms are there in the arithmetic progression $-1,-2,-3,\\ldots,-32$?",
+  "options": [
+   "$30$",
+   "$33$",
+   "$32$",
+   "$64$"
+  ],
+  "answer": "C",
+  "solution": "$n=\\dfrac{l-a}{d}+1=31+1=32$.",
+  "id": "MATH-SS-1196"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a harmonic progression?",
+  "options": [
+   "$4,9,16,25,\\ldots$",
+   "$2,5,8,11,\\ldots$",
+   "$2,6,12,20,\\ldots$",
+   "$\\dfrac{1}{2},\\dfrac{1}{5},\\dfrac{1}{8},\\dfrac{1}{11},\\ldots$"
+  ],
+  "answer": "D",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1197"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a harmonic progression?",
+  "options": [
+   "$25,36,49,64,\\ldots$",
+   "$\\dfrac{1}{5},\\dfrac{1}{9},\\dfrac{1}{13},\\dfrac{1}{17},\\ldots$",
+   "$5,15,30,50,\\ldots$",
+   "$5,9,13,17,\\ldots$"
+  ],
+  "answer": "B",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1198"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Applications of sequences",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "Ali saves Rs. 100 in the first month, and each following month he saves Rs. 100 more than the previous month. How much has he saved in 10 months?",
+  "options": [
+   "$-5500$",
+   "$5500$",
+   "$5499$",
+   "$16500$"
+  ],
+  "answer": "B",
+  "solution": "$S_n=\\dfrac n2[2a+(n-1)d]=5500$.",
+  "id": "MATH-SS-1199"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic progressions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "The sum of the first 18 terms of an arithmetic progression is 279 and its first term is 7. Find the common difference.",
+  "options": [
+   "$0$",
+   "$3$",
+   "$-2$",
+   "$1$"
+  ],
+  "answer": "D",
+  "solution": "$S_n=\\dfrac n2[2a+(n-1)d]$ gives $d=1$.",
+  "id": "MATH-SS-1200"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Applications of sequences",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The first row of a theatre has 15 seats and each next row has 2 more seats than the previous one. How many seats are there in 9 rows?",
+  "options": [
+   "$208$",
+   "$207$",
+   "$210$",
+   "$-207$"
+  ],
+  "answer": "B",
+  "solution": "$S_n=\\dfrac n2[2a+(n-1)d]=207$.",
+  "id": "MATH-SS-1201"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Means",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the harmonic mean of 3 and 6.",
+  "options": [
+   "$1$",
+   "$4$",
+   "$6$",
+   "$2$"
+  ],
+  "answer": "B",
+  "solution": "$HM=\\dfrac{2ab}{a+b}=4$.",
+  "id": "MATH-SS-1202"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The series $1+\\dfrac12+\\dfrac13+\\dfrac14+\\cdots$ is",
+  "options": [
+   "a GP",
+   "divergent",
+   "convergent to 1",
+   "convergent to 2"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is divergent.",
+  "id": "MATH-SS-1203"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a harmonic progression?",
+  "options": [
+   "$25,36,49,64,\\ldots$",
+   "$5,10,15,20,\\ldots$",
+   "$\\dfrac{1}{5},\\dfrac{1}{10},\\dfrac{1}{15},\\dfrac{1}{20},\\ldots$",
+   "$5,15,30,50,\\ldots$"
+  ],
+  "answer": "C",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1204"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Sequences and series concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The common ratio of a geometric progression $2,6,18,54,\\ldots$ is",
+  "options": [
+   "$4$",
+   "$\\dfrac13$",
+   "$3$",
+   "$2$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $3$.",
+  "id": "MATH-SS-1205"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a geometric progression?",
+  "options": [
+   "$1,3,6,10,\\ldots$",
+   "$1,2,4,8,\\ldots$",
+   "$1,4,9,16,\\ldots$",
+   "$1,3,5,7,\\ldots$"
+  ],
+  "answer": "B",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1206"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Infinite geometric series",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the sum to infinity of the series $7+\\dfrac{7}{3}+\\dfrac{7}{9}+\\cdots$",
+  "options": [
+   "$\\dfrac{21}{2}$",
+   "$\\dfrac{21}{4}$",
+   "$\\dfrac{28}{3}$",
+   "$21$"
+  ],
+  "answer": "A",
+  "solution": "$S_\\infty=\\dfrac{a}{1-r}=\\dfrac{7}{1-(\\dfrac{1}{3})}=\\dfrac{21}{2}$.",
+  "id": "MATH-SS-1207"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Convergence of series",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Which of the following infinite geometric series has a finite sum?",
+  "options": [
+   "$3+3(\\dfrac{1}{3})+3(\\dfrac{1}{3})^2+\\cdots$",
+   "$3+3(2)+3(2)^2+\\cdots$",
+   "$3+3(\\dfrac{5}{2})+3(\\dfrac{5}{2})^2+\\cdots$",
+   "$3+3(3)+3(3)^2+\\cdots$"
+  ],
+  "answer": "A",
+  "solution": "A geometric series converges only if $|r|<1$.",
+  "id": "MATH-SS-1208"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Types of progressions",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a harmonic progression?",
+  "options": [
+   "$\\dfrac{1}{3},\\dfrac{1}{8},\\dfrac{1}{13},\\dfrac{1}{18},\\ldots$",
+   "$3,9,18,30,\\ldots$",
+   "$3,8,13,18,\\ldots$",
+   "$9,16,25,36,\\ldots$"
+  ],
+  "answer": "A",
+  "solution": "Check the common difference (AP), common ratio (GP) or the reciprocals (HP).",
+  "id": "MATH-SS-1209"
+ },
+ {
+  "topic": "Sequences & Series",
+  "subtopic": "Geometric progressions",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Find the sum of the first 4 terms of the geometric progression $6,-12,24,-48,\\ldots$",
+  "options": [
+   "$-33$",
+   "$-90$",
+   "$-31$",
+   "$-30$"
+  ],
+  "answer": "D",
+  "solution": "$S_n=\\dfrac{a(r^n-1)}{r-1}=\\dfrac{6(-2^{4}-1)}{-3}=-30$.",
+  "id": "MATH-SS-1210"
+ }
+]

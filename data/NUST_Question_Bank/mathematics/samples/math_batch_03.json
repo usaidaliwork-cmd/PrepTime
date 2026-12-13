@@ -1,0 +1,327 @@
+[
+ {
+  "id": "MATH-BT-0301",
+  "topic": "Mathematical Induction & Binomial Theorem",
+  "subtopic": "Binomial series",
+  "difficulty": "easy",
+  "question": "What is the common name of the series $1+nx+\\dfrac{n(n-1)}{2!}x^2+\\dfrac{n(n-1)(n-2)}{3!}x^3+\\cdots$ when $n$ is a negative integer or a non-integer?",
+  "options": [
+   "Maclaurin series expansion",
+   "Binomial series",
+   "Taylor series expansion",
+   "Generalized geometric series"
+  ],
+  "answer": "B",
+  "solution": "This is the binomial series for $(1+x)^n$, valid for $|x|<1$ when $n$ is not a non-negative integer.",
+  "note": "It is technically also a Maclaurin series; 'binomial series' is the standard name.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-VC-0302",
+  "topic": "Vectors",
+  "subtopic": "Scalar & vector product",
+  "difficulty": "easy",
+  "question": "What is the mathematical definition of the moment of a force $\\mathbf F$ about a point $O$, if $\\mathbf r$ is the position vector from $O$ to the point of application $P$?",
+  "options": [
+   "$\\mathbf r\\times\\mathbf F$",
+   "$\\mathbf F\\cdot\\mathbf r$",
+   "$|\\mathbf F\\times\\mathbf r|$",
+   "$\\mathbf r\\cdot\\mathbf F$"
+  ],
+  "answer": "A",
+  "solution": "Moment (torque) is the vector $\\mathbf r\\times\\mathbf F$. Dot products give scalars, and $|\\mathbf F\\times\\mathbf r|$ is only a magnitude.",
+  "style": "Formula / identity"
+ },
+ {
+  "id": "MATH-FG-0303",
+  "topic": "Functions & Graphs",
+  "subtopic": "Graphical solutions",
+  "difficulty": "hard",
+  "question": "To find the number of solutions of $\\tan x=x$, a student plots $y=\\tan x$ and $y=x$. Which statement correctly describes the outcome?",
+  "options": [
+   "There is exactly one intersection point, at the origin.",
+   "There are infinitely many intersection points.",
+   "There are no intersection points because the ranges differ.",
+   "There are multiple intersection points, but not infinitely many, because $\\tan x$ is periodic."
+  ],
+  "answer": "B",
+  "solution": "On each branch $(n\\pi,\\,n\\pi+\\tfrac\\pi2)$, $\\tan x$ rises from 0 to $+\\infty$ while $y=x$ stays finite and positive, so they cross once per branch. This gives infinitely many solutions.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-FG-0304",
+  "topic": "Functions & Graphs",
+  "subtopic": "Hyperbolic functions",
+  "difficulty": "medium",
+  "question": "Which expression equals $\\cosh^2x+\\sinh^2x$?",
+  "options": [
+   "$\\cosh x+\\sinh x$",
+   "$\\cosh 2x-\\sinh 2x$",
+   "$\\cosh 2x$",
+   "$\\sinh 2x+\\cosh 2x$"
+  ],
+  "answer": "C",
+  "solution": "$\\cosh^2x+\\sinh^2x=\\frac{e^{2x}+2+e^{-2x}}{4}+\\frac{e^{2x}-2+e^{-2x}}{4}=\\frac{e^{2x}+e^{-2x}}{2}=\\cosh2x$.",
+  "style": "Formula / identity"
+ },
+ {
+  "id": "MATH-QE-0305",
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "easy",
+  "question": "What is the standard formula for the discriminant of the quadratic equation $ax^2+bx+c=0$?",
+  "options": [
+   "$b^2+4ac$",
+   "$a^2-4bc$",
+   "$b^2-4ac$",
+   "$b^2-3ac$"
+  ],
+  "answer": "C",
+  "solution": "$D=b^2-4ac$.",
+  "style": "Formula / identity"
+ },
+ {
+  "id": "MATH-MD-0306",
+  "topic": "Matrices & Determinants",
+  "subtopic": "System of linear equations",
+  "difficulty": "easy",
+  "question": "A system of two simultaneous linear equations $a_{11}x_1+a_{12}x_2=b_1$, $a_{21}x_1+a_{22}x_2=b_2$ is conventionally written in matrix form as:",
+  "options": [
+   "$A-X=B$",
+   "$XA=B$",
+   "$AX=B$",
+   "$A+X=B$"
+  ],
+  "answer": "C",
+  "solution": "With $A$ the coefficient matrix, $X$ the column of unknowns and $B$ the constants column, the system is $AX=B$.",
+  "style": "Formula / identity"
+ },
+ {
+  "id": "MATH-NS-0307",
+  "topic": "Number Systems & Complex Numbers",
+  "subtopic": "Complex numbers",
+  "difficulty": "medium",
+  "question": "If $\\omega$ is a non-real cube root of unity, simplify $\\omega^{-4}$.",
+  "options": [
+   "$\\omega$",
+   "$\\omega^2$",
+   "$0$",
+   "$1$"
+  ],
+  "answer": "B",
+  "solution": "$\\omega^3=1$, so $\\omega^{-4}=\\omega^{-4}\\cdot\\omega^{6}=\\omega^2$.",
+  "style": "Numerical calculation"
+ },
+ {
+  "id": "MATH-BT-0308",
+  "topic": "Mathematical Induction & Binomial Theorem",
+  "subtopic": "Mathematical induction",
+  "difficulty": "easy",
+  "question": "After assuming a statement $S(k)$ is true in mathematical induction, what must be shown to complete the inductive step?",
+  "options": [
+   "$S(k)$ implies $S(k-2)$ is true.",
+   "$S(k+1)$ is also true.",
+   "$S(k)$ is false for all $k$.",
+   "$S(k)$ is true for all positive integers."
+  ],
+  "answer": "B",
+  "solution": "The inductive step proves $S(k)\\Rightarrow S(k+1)$. The conclusion for all positive integers follows after the base case and this step.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-TR-0309",
+  "topic": "Trigonometry",
+  "subtopic": "Solution of triangles",
+  "difficulty": "easy",
+  "question": "In the half-angle formulas for a triangle $ABC$ with sides $a$, $b$, $c$, what does $s$ represent?",
+  "options": [
+   "Half the perimeter of the triangle",
+   "The perimeter of the triangle",
+   "The semi-perimeter plus one side",
+   "The average of the two longest sides"
+  ],
+  "answer": "A",
+  "solution": "$s=\\dfrac{a+b+c}{2}$, the semi-perimeter.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-FG-0310",
+  "topic": "Functions & Graphs",
+  "subtopic": "Types of functions",
+  "difficulty": "easy",
+  "question": "A function in which the variable appears as an exponent is classified as what type of function?",
+  "options": [
+   "Exponential function",
+   "Power function",
+   "Logarithmic function",
+   "Trigonometric function"
+  ],
+  "answer": "A",
+  "solution": "In $f(x)=a^x$ the variable is in the exponent, so it is exponential. In a power function $x^n$ the variable is the base.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-MD-0311",
+  "topic": "Matrices & Determinants",
+  "subtopic": "History",
+  "difficulty": "easy",
+  "question": "Who is credited with first using the word 'matrix' in the context of linear equations?",
+  "options": [
+   "George Boole",
+   "James Sylvester",
+   "Arthur Cayley",
+   "William Rowan Hamilton"
+  ],
+  "answer": "B",
+  "solution": "J. J. Sylvester coined the term 'matrix' in 1850. Cayley developed matrix algebra afterwards.",
+  "note": "Some textbooks credit Cayley. I could not see your source's key; please confirm against your textbook before publishing.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-IC-0312",
+  "topic": "Integral Calculus",
+  "subtopic": "Integration techniques",
+  "difficulty": "medium",
+  "question": "Evaluate $\\displaystyle\\int\\left(\\frac1{x-k}-\\frac1{x+k}\\right)dx$, where $k$ is a non-zero constant.",
+  "options": [
+   "$\\ln|x^2-k^2|+C$",
+   "$\\ln\\left|\\dfrac{x-k}{x+k}\\right|+C$",
+   "$\\ln|x-k|+\\ln|x+k|+C$",
+   "$\\dfrac1{(x-k)^2}-\\dfrac1{(x+k)^2}+C$"
+  ],
+  "answer": "B",
+  "solution": "$\\ln|x-k|-\\ln|x+k|+C=\\ln\\left|\\frac{x-k}{x+k}\\right|+C$.",
+  "style": "Numerical calculation"
+ },
+ {
+  "id": "MATH-SS-0313",
+  "topic": "Sequences & Series",
+  "subtopic": "Means",
+  "difficulty": "medium",
+  "question": "For any two distinct positive real numbers, if $A$, $G$, $H$ are their arithmetic, geometric and harmonic means respectively, which inequality holds?",
+  "options": [
+   "$A<G<H$",
+   "$A=G=H$",
+   "$A>G>H$",
+   "$A<H<G$"
+  ],
+  "answer": "C",
+  "solution": "For distinct positive numbers $A>G>H$, and $G^2=AH$. Equality holds only when the numbers are equal.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-AG-0314",
+  "topic": "Analytic Geometry",
+  "subtopic": "Circles",
+  "difficulty": "easy",
+  "question": "For a line to be tangent to a circle, what condition must hold for the perpendicular distance from the circle's centre to the line?",
+  "options": [
+   "It must be zero or negative.",
+   "It must be less than the radius.",
+   "It must be equal to the radius.",
+   "It must be slightly greater than the radius."
+  ],
+  "answer": "C",
+  "solution": "Distance equal to the radius means the line touches the circle at exactly one point.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-QE-0315",
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "easy",
+  "question": "How many roots, counted with multiplicity over the complex numbers, does the quadratic equation $ax^2+bx+c=0$ ($a\\ne0$) have?",
+  "options": [
+   "Exactly two",
+   "At most one",
+   "Exactly one",
+   "Infinitely many"
+  ],
+  "answer": "A",
+  "solution": "A degree-2 polynomial has exactly 2 roots counting multiplicity; a repeated root counts twice.",
+  "note": "Source question was ambiguous (one or two distinct roots vs exactly two). Reworded so only one answer is correct.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-DC-0316",
+  "topic": "Differential Calculus",
+  "subtopic": "Limits",
+  "difficulty": "hard",
+  "question": "A system's output $y=f(x)$ satisfies $\\dfrac{2x^2-3x+1}{x^2+1}\\le f(x)\\le\\dfrac{2x^2+\\cos x}{x^2+3}$ for all $x>1$. What is the behaviour of the output as $x$ becomes very large?",
+  "options": [
+   "The output approaches 0.",
+   "The output approaches 2.",
+   "The output oscillates indefinitely.",
+   "The output approaches 3."
+  ],
+  "answer": "B",
+  "solution": "Both bounds tend to 2 as $x\\to\\infty$ (divide by $x^2$; $\\cos x/x^2\\to0$). By the squeeze theorem, $f(x)\\to2$.",
+  "style": "Applied / word problem"
+ },
+ {
+  "id": "MATH-AG-0317",
+  "topic": "Analytic Geometry",
+  "subtopic": "Circles",
+  "difficulty": "easy",
+  "question": "How many real and distinct tangents can be drawn to a given circle from an external point?",
+  "options": [
+   "One",
+   "Zero or one",
+   "Two",
+   "Infinitely many"
+  ],
+  "answer": "C",
+  "solution": "Exactly two tangents can be drawn from a point outside a circle.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-IC-0318",
+  "topic": "Integral Calculus",
+  "subtopic": "Differential equations",
+  "difficulty": "easy",
+  "question": "What is the primary purpose of initial conditions when solving differential equations?",
+  "options": [
+   "To define the range of valid solutions.",
+   "To determine the arbitrary constants in the general solution.",
+   "To simplify the differentiation process.",
+   "To transform the differential equation into a simpler form."
+  ],
+  "answer": "B",
+  "solution": "Initial conditions fix the arbitrary constants, giving a particular solution.",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-TR-0319",
+  "topic": "Trigonometry",
+  "subtopic": "Solution of triangles",
+  "difficulty": "medium",
+  "question": "When comparing the half-angle formulas for $\\sin(\\alpha/2)$ and $\\cos(\\alpha/2)$, what is a key difference in the terms found in their numerators?",
+  "options": [
+   "The numerators are identical for sine and cosine formulas.",
+   "Sine formulas involve $s$ multiplied by $(s-a)$, while cosine formulas involve factors like $(s-b)$ and $(s-c)$.",
+   "Sine formulas involve factors like $(s-b)$ and $(s-c)$, while cosine formulas involve $s$ multiplied by $(s-a)$.",
+   "Both always include $s$ multiplied by one of the $(s-\\text{side})$ terms, but with different side lengths."
+  ],
+  "answer": "C",
+  "solution": "$\\sin\\frac{\\alpha}{2}=\\sqrt{\\frac{(s-b)(s-c)}{bc}}$, $\\cos\\frac{\\alpha}{2}=\\sqrt{\\frac{s(s-a)}{bc}}$.",
+  "repeat_of": "MATH-TR-0009 (batch 05)",
+  "style": "Concept / definition"
+ },
+ {
+  "id": "MATH-FG-0320",
+  "topic": "Functions & Graphs",
+  "subtopic": "Hyperbolic functions",
+  "difficulty": "medium",
+  "question": "Which expression is equal to $\\cosh^2x+\\sinh^2x$?",
+  "options": [
+   "$\\sinh 2x+\\cosh 2x$",
+   "$\\cosh 2x$",
+   "$\\cosh x+\\sinh x$",
+   "$\\cosh 2x-\\sinh 2x$"
+  ],
+  "answer": "B",
+  "solution": "$\\cosh^2x+\\sinh^2x=\\frac{e^{2x}+e^{-2x}}{2}=\\cosh 2x$.",
+  "repeat_of": "MATH-FG-0304",
+  "style": "Formula / identity"
+ }
+]

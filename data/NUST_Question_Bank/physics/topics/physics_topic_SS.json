@@ -1,0 +1,482 @@
+[
+ {
+  "topic": "Solid State",
+  "subtopic": "band gap and photon",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A semiconductor has an energy band gap of 1.1 eV. What is the longest wavelength of light that can excite an electron across the gap? (hc = 1240 eV·nm.)",
+  "options": [
+   "1360 nm",
+   "2250 nm",
+   "682 nm",
+   "1130 nm"
+  ],
+  "answer": "D",
+  "solution": "λ = hc/E_g = 1240/1.1 = 1130 nm.",
+  "id": "PHY-SS-1001"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "crystal structure",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The number of atoms per unit cell in a BCC structure is",
+  "options": [
+   "2",
+   "4",
+   "1",
+   "8"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is 2.",
+  "id": "PHY-SS-1002"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "crystal structure",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the smallest three-dimensional basic structure that repeats itself over and over to form a crystalline solid?",
+  "options": [
+   "A supercell",
+   "A crystal lattice",
+   "A unit cell",
+   "A molecule"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is A unit cell.",
+  "id": "PHY-SS-1003"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "solid state scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A cubic unit cell has volume a³. If the edge length is tripled with all other quantities held constant, what happens to the unit-cell volume?",
+  "options": [
+   "It becomes nine times as large",
+   "It remains unchanged",
+   "It becomes 27 times as large",
+   "It triples"
+  ],
+  "answer": "C",
+  "solution": "unit-cell volume ∝ (edge length)^(3), so changing the edge length by a factor 3 changes the unit-cell volume by 3^(3) = 27.",
+  "id": "PHY-SS-1004"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "solid state formulas",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The packing fraction of a crystal is defined as",
+  "options": [
+   "atomic mass / cell volume",
+   "number of atoms / volume of cell",
+   "volume occupied by atoms in a cell / volume of the cell",
+   "volume of the cell / volume of atoms"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is volume occupied by atoms in a cell / volume of the cell.",
+  "id": "PHY-SS-1005"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "band theory",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In a conductor (metal), the valence and conduction bands",
+  "options": [
+   "are absent",
+   "are completely filled with no overlap",
+   "are widely separated",
+   "overlap"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is overlap.",
+  "id": "PHY-SS-1006"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "unit cell",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "How many atoms belong to one unit cell of a body-centred cubic lattice?",
+  "options": [
+   "8",
+   "3",
+   "2",
+   "4"
+  ],
+  "answer": "C",
+  "solution": "Body-centred cubic: 2 atoms per unit cell.",
+  "id": "PHY-SS-1007"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "density of a crystal",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "An FCC metal has a molar mass of 197 g/mol and a cubic cell edge of 4.0 Å. What is its density? (N_A = 6.02 × 10²³ mol⁻¹; 4 atoms per cell.)",
+  "options": [
+   "20500 kg/m³",
+   "5110 kg/m³",
+   "10200 kg/m³",
+   "40900 kg/m³"
+  ],
+  "answer": "A",
+  "solution": "ρ = zM/(N_A a³) = 20500 kg/m³.",
+  "id": "PHY-SS-1008"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "crystal structure",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The number of atoms per unit cell in a simple cubic structure is",
+  "options": [
+   "4",
+   "1",
+   "2",
+   "8"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is 1.",
+  "id": "PHY-SS-1009"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "solid state scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A cubic unit cell has volume a³. If the edge length is halved with all other quantities held constant, what happens to the unit-cell volume?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It remains unchanged",
+   "It is halved",
+   "It becomes one-eighth of its value"
+  ],
+  "answer": "D",
+  "solution": "unit-cell volume ∝ (edge length)^(3), so changing the edge length by a factor 1/2 changes the unit-cell volume by 1/2^(3) = 1/8.",
+  "id": "PHY-SS-1010"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "applied solid state",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "Pure silicon is made more conductive for use in a chip by",
+  "options": [
+   "melting it",
+   "coating it with plastic",
+   "doping it with impurity atoms",
+   "cooling it to absolute zero"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is doping it with impurity atoms.",
+  "id": "PHY-SS-1011"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "band theory",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In a p-type semiconductor the acceptor level lies",
+  "options": [
+   "in the middle of the gap",
+   "just below the conduction band",
+   "inside the conduction band",
+   "just above the valence band"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is just above the valence band.",
+  "id": "PHY-SS-1012"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "crystal structure",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Crystalline solids have",
+  "options": [
+   "a melting point lower than liquids",
+   "a sharp melting point",
+   "a range of melting points",
+   "no melting point"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is a sharp melting point.",
+  "id": "PHY-SS-1013"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "unit cell",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the approximate packing fraction of a body-centred cubic structure (as a percentage)?",
+  "options": [
+   "78%",
+   "68%",
+   "100%",
+   "34%"
+  ],
+  "answer": "B",
+  "solution": "Packing fraction of body-centred cubic ≈ 68%.",
+  "id": "PHY-SS-1014"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "crystal structure",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The number of atoms per unit cell in an FCC structure is",
+  "options": [
+   "1",
+   "4",
+   "6",
+   "2"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is 4.",
+  "id": "PHY-SS-1015"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "crystal structure",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A crystalline solid has",
+  "options": [
+   "no definite melting point",
+   "no unit cell",
+   "a regular, repeating arrangement of atoms",
+   "a random arrangement of atoms"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is a regular, repeating arrangement of atoms.",
+  "id": "PHY-SS-1016"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "band theory",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In an insulator, the energy gap between valence and conduction bands is",
+  "options": [
+   "small",
+   "zero",
+   "large",
+   "negative"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is large.",
+  "id": "PHY-SS-1017"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "solid state formulas",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Bragg's law for X-ray diffraction from crystal planes is",
+  "options": [
+   "d = 2nλ sinθ",
+   "d sinθ = nλ",
+   "2d cosθ = nλ",
+   "2d sinθ = nλ"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is 2d sinθ = nλ.",
+  "id": "PHY-SS-1018"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "crystal structure",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Anisotropy of a single crystal means its physical properties",
+  "options": [
+   "are always zero",
+   "are the same in all directions",
+   "vary with direction",
+   "vary with time"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is vary with direction.",
+  "id": "PHY-SS-1019"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "applied solid state",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A thermistor made from a semiconductor is used in a digital thermometer because its resistance",
+  "options": [
+   "depends only on pressure",
+   "is zero",
+   "changes sharply with temperature",
+   "stays constant"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is changes sharply with temperature.",
+  "id": "PHY-SS-1020"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "crystal structure",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Diamond is a solid with",
+  "options": [
+   "van der Waals bonding",
+   "metallic bonding",
+   "ionic bonding",
+   "covalent bonding"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is covalent bonding.",
+  "id": "PHY-SS-1021"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "crystal structure",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A simple cubic structure has a coordination number of",
+  "options": [
+   "12",
+   "4",
+   "6",
+   "8"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is 6.",
+  "id": "PHY-SS-1022"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "solid state formulas",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "The density of a cubic crystal with z atoms per cell, molar mass M and edge a is",
+  "options": [
+   "N_A/(zMa³)",
+   "zM/(N_A a³)",
+   "zMa³/N_A",
+   "M N_A/(z a³)"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is zM/(N_A a³).",
+  "id": "PHY-SS-1023"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "applied solid state",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A solar cell is made from a semiconductor. It generates a current when",
+  "options": [
+   "photons excite electrons across the band gap",
+   "a magnet is brought near",
+   "the cell is heated in the dark",
+   "the crystal is compressed only"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is photons excite electrons across the band gap.",
+  "id": "PHY-SS-1024"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "crystal structure",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "An amorphous solid",
+  "options": [
+   "has a regular crystal lattice",
+   "has no long-range order",
+   "is always metallic",
+   "has a sharp melting point"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is has no long-range order.",
+  "id": "PHY-SS-1025"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "band theory",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The conductivity of a semiconductor with rising temperature",
+  "options": [
+   "stays constant",
+   "decreases",
+   "becomes zero",
+   "increases"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is increases.",
+  "id": "PHY-SS-1026"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "band gap and photon",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A semiconductor has an energy band gap of 1.4 eV. What is the longest wavelength of light that can excite an electron across the gap? (hc = 1240 eV·nm.)",
+  "options": [
+   "443 nm",
+   "868 nm",
+   "886 nm",
+   "1770 nm"
+  ],
+  "answer": "C",
+  "solution": "λ = hc/E_g = 1240/1.4 = 886 nm.",
+  "id": "PHY-SS-1027"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "band theory",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "At absolute zero, an intrinsic semiconductor behaves like",
+  "options": [
+   "a conductor",
+   "a superconductor",
+   "a magnet",
+   "an insulator"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is an insulator.",
+  "id": "PHY-SS-1028"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "band theory",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In a semiconductor, the energy gap is",
+  "options": [
+   "negative",
+   "small, about 1 eV",
+   "very large, about 10 eV",
+   "zero"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is small, about 1 eV.",
+  "id": "PHY-SS-1029"
+ },
+ {
+  "topic": "Solid State",
+  "subtopic": "applied solid state",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A glass bottle breaks into irregular pieces while a salt crystal splits along flat faces. This shows that",
+  "options": [
+   "both are amorphous",
+   "salt is amorphous",
+   "glass is amorphous and salt is crystalline",
+   "both are crystalline"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is glass is amorphous and salt is crystalline.",
+  "id": "PHY-SS-1030"
+ }
+]

@@ -1,0 +1,3362 @@
+[
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM kinematics",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A particle executes SHM with amplitude 0.02 m and angular frequency 20 rad/s. What is its maximum acceleration?",
+  "options": [
+   "8 m/s²",
+   "4 m/s²",
+   "0.4 m/s²",
+   "20000 m/s²"
+  ],
+  "answer": "A",
+  "solution": "a_max = Aω² = 8 m/s².",
+  "id": "PHY-OW-1001"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The fundamental frequency of an open pipe of length L is",
+  "options": [
+   "v/4L",
+   "v/2L",
+   "4v/L",
+   "v/L"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is v/2L.",
+  "id": "PHY-OW-1002"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "vibrating string frequency",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A string fixed at both ends has length 0.6 m, and waves travel along it at 300 m/s. What is the frequency of its fundamental mode?",
+  "options": [
+   "250 Hz",
+   "180 Hz",
+   "125 Hz",
+   "500 Hz"
+  ],
+  "answer": "A",
+  "solution": "f_n = nv/2L = 250 Hz.",
+  "id": "PHY-OW-1003"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "Doppler effect",
+  "difficulty": "hard",
+  "style": "Applied / scenario",
+  "question": "A siren emitting 400 Hz moves towards a stationary listener at 10 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+  "options": [
+   "103 Hz",
+   "389 Hz",
+   "412 Hz",
+   "1240 Hz"
+  ],
+  "answer": "C",
+  "solution": "f' = f·v/(v − v_s) = 412.1 Hz.",
+  "id": "PHY-OW-1004"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves and oscillations extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A student sets up stationary waves on a string. If the tension is quadrupled (same length), the fundamental frequency",
+  "options": [
+   "doubles",
+   "stays the same",
+   "quadruples",
+   "halves"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is doubles.",
+  "id": "PHY-OW-1005"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The speed of sound is greatest in",
+  "options": [
+   "steel",
+   "water",
+   "vacuum",
+   "air"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is steel.",
+  "id": "PHY-OW-1006"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "speed of sound",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A person shouts and hears the echo from a cliff after 2 s. How far is the cliff? (Speed of sound = 340 m/s.)",
+  "options": [
+   "170 m",
+   "85 m",
+   "340 m",
+   "680 m"
+  ],
+  "answer": "C",
+  "solution": "The sound travels to the cliff and back: d = vt/2 = 340 m.",
+  "id": "PHY-OW-1007"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "simple pendulum",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the time period of a simple pendulum of length 2 m? (Use g = 9.8 m/s² and π = 3.14.)",
+  "options": [
+   "1.28 s",
+   "2.84 s",
+   "5.67 s",
+   "1.42 s"
+  ],
+  "answer": "B",
+  "solution": "T = 2π√(L/g) = 2×3.14×√(2/9.8) = 2.84 s.",
+  "id": "PHY-OW-1008"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Quality (timbre) of a musical note depends on",
+  "options": [
+   "the pitch only",
+   "the waveform (number and strength of harmonics)",
+   "the speed of sound",
+   "the loudness only"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is the waveform (number and strength of harmonics).",
+  "id": "PHY-OW-1009"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves and oscillations extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Two waves of the same frequency and amplitude meet in phase. The resultant amplitude is",
+  "options": [
+   "halved",
+   "the same",
+   "zero",
+   "doubled"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is doubled.",
+  "id": "PHY-OW-1010"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Sound waves in air are",
+  "options": [
+   "transverse",
+   "electromagnetic",
+   "longitudinal",
+   "stationary only"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is longitudinal.",
+  "id": "PHY-OW-1011"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "What are the dimensions of sound level?",
+  "options": [
+   "LT⁻¹",
+   "L",
+   "T",
+   "dimensionless"
+  ],
+  "answer": "D",
+  "solution": "Dimensions of sound level: dimensionless.",
+  "id": "PHY-OW-1012"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which physical properties of a string determine the frequencies at which stationary waves can be set up on it?",
+  "options": [
+   "Tension, length and mass per unit length",
+   "Material composition, cross-section and viscosity",
+   "Density, elasticity and temperature",
+   "Speed of waves, number of loops and amplitude"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is Tension, length and mass per unit length.",
+  "id": "PHY-OW-1013"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "Doppler effect",
+  "difficulty": "hard",
+  "style": "Applied / scenario",
+  "question": "A siren emitting 500 Hz moves towards a stationary listener at 20 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+  "options": [
+   "53100 Hz",
+   "531 Hz",
+   "471 Hz",
+   "520 Hz"
+  ],
+  "answer": "B",
+  "solution": "f' = f·v/(v − v_s) = 531.2 Hz.",
+  "id": "PHY-OW-1014"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The observed frequency when the source moves towards a stationary observer is",
+  "options": [
+   "f·v/(v − v_s)",
+   "f(v + v_s)/v",
+   "f·v/(v + v_s)",
+   "f(v − v_s)/v"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is f·v/(v − v_s).",
+  "id": "PHY-OW-1015"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "spring-mass SHM",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 0.5 kg mass attached to a spring of force constant 200 N/m executes simple harmonic motion. What is its frequency? (Use π = 3.14.)",
+  "options": [
+   "0.314 Hz",
+   "3.18 Hz",
+   "0.00796 Hz",
+   "1.59 Hz"
+  ],
+  "answer": "B",
+  "solution": "f = (1/2π)√(k/m) = 3.18 Hz.",
+  "id": "PHY-OW-1016"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "simple pendulum",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What length of a simple pendulum has a time period of 2 s? (Use g = 9.8 m/s² and π = 3.14.)",
+  "options": [
+   "16.1 m",
+   "0.497 m",
+   "0.994 m",
+   "6.24 m"
+  ],
+  "answer": "C",
+  "solution": "L = gT²/4π² = 9.8×2²/(4×3.14²) = 0.994 m.",
+  "id": "PHY-OW-1017"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "At the closed end of an air column there is",
+  "options": [
+   "both",
+   "an antinode",
+   "a node",
+   "neither"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is a node.",
+  "id": "PHY-OW-1018"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves and oscillations extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A standing wave on a string fixed at both ends has nodes at",
+  "options": [
+   "the centre only",
+   "one end only",
+   "neither end",
+   "both ends"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is both ends.",
+  "id": "PHY-OW-1019"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the sound level?",
+  "options": [
+   "β = log(I/I₀)",
+   "β = 10 log(I/I₀)",
+   "β = 10 log(I₀/I)",
+   "β = 10 (I/I₀)"
+  ],
+  "answer": "B",
+  "solution": "Sound level = β = 10 log(I/I₀).",
+  "id": "PHY-OW-1020"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "oscillation scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A mass-spring system oscillates. If the force constant is reduced to one-ninth with all other quantities held constant, what happens to the time period?",
+  "options": [
+   "It becomes one-third of its value",
+   "It becomes six times as large",
+   "It becomes one-ninth of its value",
+   "It triples"
+  ],
+  "answer": "D",
+  "solution": "time period ∝ (force constant)^(-1/2), so changing the force constant by a factor 1/9 changes the time period by 1/9^(-1/2) = 3.",
+  "id": "PHY-OW-1021"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "string wave speed",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A string of mass per unit length 0.5 kg/m is stretched with a tension of 36 N. What is the speed of a transverse wave on it?",
+  "options": [
+   "17 m/s",
+   "8.49 m/s",
+   "72 m/s",
+   "18 m/s"
+  ],
+  "answer": "B",
+  "solution": "v = √(T/μ) = √(36/0.5) = 8.49 m/s.",
+  "id": "PHY-OW-1022"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The loudness of a sound is determined mainly by its",
+  "options": [
+   "wavelength",
+   "speed",
+   "amplitude",
+   "frequency"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is amplitude.",
+  "id": "PHY-OW-1023"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "As a transverse periodic wave travels along a rope, the points of the rope",
+  "options": [
+   "remain stationary",
+   "travel with the wave along its direction",
+   "oscillate perpendicular to the direction of propagation",
+   "rotate in circles"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is oscillate perpendicular to the direction of propagation.",
+  "id": "PHY-OW-1024"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of wavelength?",
+  "options": [
+   "m",
+   "N/m",
+   "m/s",
+   "rad/s"
+  ],
+  "answer": "A",
+  "solution": "Wavelength has SI unit m.",
+  "id": "PHY-OW-1025"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The frequency of a mass–spring system is",
+  "options": [
+   "2π√(k/m)",
+   "(1/2π)√(k/m)",
+   "(1/2π)√(m/k)",
+   "√(k/m)/π²"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is (1/2π)√(k/m).",
+  "id": "PHY-OW-1026"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM energy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A mass on a spring (k = 200 N/m) oscillates with amplitude 0.1 m. What is the total energy of the oscillation?",
+  "options": [
+   "1 J",
+   "10 J",
+   "20 J",
+   "2 J"
+  ],
+  "answer": "A",
+  "solution": "E = ½kA² = 1 J.",
+  "id": "PHY-OW-1027"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM energy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A mass on a spring (k = 200 N/m) oscillates with amplitude 0.05 m. What is the total energy of the oscillation?",
+  "options": [
+   "0.25 J",
+   "0.5 J",
+   "10 J",
+   "5 J"
+  ],
+  "answer": "A",
+  "solution": "E = ½kA² = 0.25 J.",
+  "id": "PHY-OW-1028"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "string wave speed",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A string of mass per unit length 0.25 kg/m is stretched with a tension of 16 N. What is the speed of a transverse wave on it?",
+  "options": [
+   "8 m/s",
+   "64 m/s",
+   "2 m/s",
+   "4 m/s"
+  ],
+  "answer": "A",
+  "solution": "v = √(T/μ) = √(16/0.25) = 8 m/s.",
+  "id": "PHY-OW-1029"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "beats",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Two tuning forks of frequencies 256 Hz and 259 Hz are sounded together. How many beats per second are heard?",
+  "options": [
+   "129 Hz",
+   "515 Hz",
+   "6 Hz",
+   "3 Hz"
+  ],
+  "answer": "D",
+  "solution": "Beat frequency = |f₁ − f₂| = 3 Hz.",
+  "id": "PHY-OW-1030"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "oscillation scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A point source radiates sound uniformly. If the distance from the source is tripled with all other quantities held constant, what happens to the intensity?",
+  "options": [
+   "It triples",
+   "It becomes nine times as large",
+   "It becomes one-third of its value",
+   "It becomes one-ninth of its value"
+  ],
+  "answer": "D",
+  "solution": "intensity ∝ (distance from the source)^(-2), so changing the distance from the source by a factor 3 changes the intensity by 3^(-2) = 1/9.",
+  "id": "PHY-OW-1031"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "For a mass–spring system, time period is independent of",
+  "options": [
+   "the spring constant",
+   "the acceleration due to gravity",
+   "the mass",
+   "none of these quantities"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is the acceleration due to gravity.",
+  "id": "PHY-OW-1032"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "speed of sound",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Using v = 331 + 0.6θ (θ in °C), what is the speed of sound in air at 10 °C?",
+  "options": [
+   "391 m/s",
+   "325 m/s",
+   "337 m/s",
+   "33700 m/s"
+  ],
+  "answer": "C",
+  "solution": "v = 331 + 0.6×10 = 337 m/s.",
+  "id": "PHY-OW-1033"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "oscillation scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A point source radiates sound uniformly. If the distance from the source is doubled with all other quantities held constant, what happens to the intensity?",
+  "options": [
+   "It is halved",
+   "It becomes one-quarter of its value",
+   "It becomes one-eighth of its value",
+   "It becomes one-sixteenth of its value"
+  ],
+  "answer": "B",
+  "solution": "intensity ∝ (distance from the source)^(-2), so changing the distance from the source by a factor 2 changes the intensity by 2^(-2) = 1/4.",
+  "id": "PHY-OW-1034"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "sound intensity level",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "For a point source radiating uniformly, the distance from the source is multiplied by 5. By what factor does the intensity decrease?",
+  "options": [
+   "1/125",
+   "1/5",
+   "5",
+   "1/25"
+  ],
+  "answer": "D",
+  "solution": "I ∝ 1/r², so the intensity falls to 1/25.",
+  "id": "PHY-OW-1035"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "oscillation scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A wave travels on a stretched string. If the mass per unit length is reduced to one-ninth with all other quantities held constant, what happens to the wave speed?",
+  "options": [
+   "It becomes one-third of its value",
+   "It triples",
+   "It becomes nine times as large",
+   "It becomes six times as large"
+  ],
+  "answer": "B",
+  "solution": "wave speed ∝ (mass per unit length)^(-1/2), so changing the mass per unit length by a factor 1/9 changes the wave speed by 1/9^(-1/2) = 3.",
+  "id": "PHY-OW-1036"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The frequency of oscillation is the number of",
+  "options": [
+   "complete oscillations per second",
+   "cycles per metre",
+   "seconds per oscillation",
+   "metres per oscillation"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is complete oscillations per second.",
+  "id": "PHY-OW-1037"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Constructive interference of two waves occurs when the path difference is",
+  "options": [
+   "an odd multiple of half the wavelength",
+   "an integral multiple of the wavelength",
+   "a quarter wavelength",
+   "zero only"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is an integral multiple of the wavelength.",
+  "id": "PHY-OW-1038"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave equation v = fλ",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A wave of wavelength 0.68 m travels at 174 m/s. What is its frequency?",
+  "options": [
+   "0.00391 Hz",
+   "118 Hz",
+   "512 Hz",
+   "256 Hz"
+  ],
+  "answer": "D",
+  "solution": "f = v/λ = 256 Hz.",
+  "id": "PHY-OW-1039"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The speed of sound in air",
+  "options": [
+   "decreases with temperature",
+   "is independent of temperature",
+   "is independent of the medium",
+   "increases with temperature"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is increases with temperature.",
+  "id": "PHY-OW-1040"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves and oscillations extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A sound wave and a light wave both travel from air into water. The speed of",
+  "options": [
+   "sound decreases and light increases",
+   "sound increases and light decreases",
+   "both increase",
+   "both decrease"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is sound increases and light decreases.",
+  "id": "PHY-OW-1041"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "sound intensity level",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "A sound has an intensity of 10⁻⁸ W/m². What is its sound level in decibels? (Reference intensity I₀ = 10⁻¹² W/m².)",
+  "options": [
+   "120 dB",
+   "40 dB",
+   "80 dB",
+   "4 dB"
+  ],
+  "answer": "B",
+  "solution": "β = 10 log(I/I₀) = 10 log(10^4) = 40 dB.",
+  "id": "PHY-OW-1042"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "organ pipes",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the fundamental frequency of a pipe closed at one end and 0.34 m long? (Speed of sound = 340 m/s.)",
+  "options": [
+   "750 Hz",
+   "250 Hz",
+   "500 Hz",
+   "125 Hz"
+  ],
+  "answer": "B",
+  "solution": "f₁ = v/4L = 340/(4×0.34) = 250 Hz.",
+  "id": "PHY-OW-1043"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "Doppler effect",
+  "difficulty": "hard",
+  "style": "Applied / scenario",
+  "question": "A siren emitting 600 Hz moves away from a stationary listener at 10 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+  "options": [
+   "618 Hz",
+   "1170 Hz",
+   "874 Hz",
+   "583 Hz"
+  ],
+  "answer": "D",
+  "solution": "f' = f·v/(v + v_s) = 582.9 Hz.",
+  "id": "PHY-OW-1044"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves and oscillations extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The velocity of a wave on a string increases when",
+  "options": [
+   "mass per unit length increases",
+   "the string is lengthened at constant tension",
+   "tension increases",
+   "frequency increases at constant tension"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is tension increases.",
+  "id": "PHY-OW-1045"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The time period of a simple pendulum of length L is",
+  "options": [
+   "2π√(g/L)",
+   "2π(L/g)",
+   "2π√(L/g)",
+   "π√(L/g)"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is 2π√(L/g).",
+  "id": "PHY-OW-1046"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "beats",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Two tuning forks of frequencies 440 Hz and 435 Hz are sounded together. How many beats per second are heard?",
+  "options": [
+   "438 Hz",
+   "875 Hz",
+   "219 Hz",
+   "5 Hz"
+  ],
+  "answer": "D",
+  "solution": "Beat frequency = |f₁ − f₂| = 5 Hz.",
+  "id": "PHY-OW-1047"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "organ pipes",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the second harmonic frequency of a pipe open at both ends and 0.34 m long? (Speed of sound = 340 m/s.)",
+  "options": [
+   "1000 Hz",
+   "500 Hz",
+   "4000 Hz",
+   "2000 Hz"
+  ],
+  "answer": "A",
+  "solution": "f_n = nv/2L = 1000 Hz.",
+  "id": "PHY-OW-1048"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the force constant of a spring?",
+  "options": [
+   "k = x/F",
+   "k = F/x",
+   "k = F/x²",
+   "k = Fx"
+  ],
+  "answer": "B",
+  "solution": "Force constant of a spring = k = F/x.",
+  "id": "PHY-OW-1049"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "Doppler effect",
+  "difficulty": "hard",
+  "style": "Applied / scenario",
+  "question": "A siren emitting 1000 Hz moves towards a stationary listener at 20 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+  "options": [
+   "1060 Hz",
+   "708 Hz",
+   "944 Hz",
+   "1020 Hz"
+  ],
+  "answer": "A",
+  "solution": "f' = f·v/(v − v_s) = 1062 Hz.",
+  "id": "PHY-OW-1050"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "speed of sound",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Using v = 331 + 0.6θ (θ in °C), what is the speed of sound in air at 40 °C?",
+  "options": [
+   "355 m/s",
+   "371 m/s",
+   "379 m/s",
+   "571 m/s"
+  ],
+  "answer": "A",
+  "solution": "v = 331 + 0.6×40 = 355 m/s.",
+  "id": "PHY-OW-1051"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "oscillation scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A point source radiates sound uniformly. If the distance from the source is reduced to one-third with all other quantities held constant, what happens to the intensity?",
+  "options": [
+   "It triples",
+   "It remains unchanged",
+   "It becomes one-ninth of its value",
+   "It becomes nine times as large"
+  ],
+  "answer": "D",
+  "solution": "intensity ∝ (distance from the source)^(-2), so changing the distance from the source by a factor 1/3 changes the intensity by 1/3^(-2) = 9.",
+  "id": "PHY-OW-1052"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves and oscillations extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following changes when a sound wave enters a different medium?",
+  "options": [
+   "Frequency",
+   "Pitch",
+   "Wavelength and speed",
+   "Period"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is Wavelength and speed.",
+  "id": "PHY-OW-1053"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "What are the dimensions of wavelength?",
+  "options": [
+   "L",
+   "T⁻¹",
+   "MT⁻²",
+   "LT⁻¹"
+  ],
+  "answer": "A",
+  "solution": "Dimensions of wavelength: L.",
+  "id": "PHY-OW-1054"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM energy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A mass on a spring (k = 100 N/m) oscillates with amplitude 0.05 m. What is the total energy of the oscillation?",
+  "options": [
+   "0.25 J",
+   "0.0625 J",
+   "2.5 J",
+   "0.125 J"
+  ],
+  "answer": "D",
+  "solution": "E = ½kA² = 0.125 J.",
+  "id": "PHY-OW-1055"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves and oscillations extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "For a simple pendulum, doubling the amplitude (small angles) changes its period by",
+  "options": [
+   "a factor of two",
+   "a factor of one-half",
+   "a factor of four",
+   "no change"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is no change.",
+  "id": "PHY-OW-1056"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The distance between two successive crests of a wave is its",
+  "options": [
+   "amplitude",
+   "period",
+   "frequency",
+   "wavelength"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is wavelength.",
+  "id": "PHY-OW-1057"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "beats",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Two tuning forks of frequencies 500 Hz and 495 Hz are sounded together. How many beats per second are heard?",
+  "options": [
+   "498 Hz",
+   "10 Hz",
+   "249 Hz",
+   "5 Hz"
+  ],
+  "answer": "D",
+  "solution": "Beat frequency = |f₁ − f₂| = 5 Hz.",
+  "id": "PHY-OW-1058"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "organ pipes",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the fundamental frequency of a pipe open at both ends and 0.5 m long? (Speed of sound = 340 m/s.)",
+  "options": [
+   "3400 Hz",
+   "170 Hz",
+   "680 Hz",
+   "340 Hz"
+  ],
+  "answer": "D",
+  "solution": "f_n = nv/2L = 340 Hz.",
+  "id": "PHY-OW-1059"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "spring-mass SHM",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 0.1 kg mass attached to a spring of force constant 40 N/m executes simple harmonic motion. What is its frequency? (Use π = 3.14.)",
+  "options": [
+   "1.59 Hz",
+   "6.37 Hz",
+   "20 Hz",
+   "3.18 Hz"
+  ],
+  "answer": "D",
+  "solution": "f = (1/2π)√(k/m) = 3.18 Hz.",
+  "id": "PHY-OW-1060"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The total energy of a body in SHM is proportional to",
+  "options": [
+   "the period",
+   "the square of the amplitude",
+   "the amplitude",
+   "the cube of the amplitude"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is the square of the amplitude.",
+  "id": "PHY-OW-1061"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A wave transports",
+  "options": [
+   "matter without energy",
+   "neither energy nor matter",
+   "energy without transporting matter",
+   "both matter and energy"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is energy without transporting matter.",
+  "id": "PHY-OW-1062"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "speed of sound",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Using v = 331 + 0.6θ (θ in °C), what is the speed of sound in air at 20 °C?",
+  "options": [
+   "451 m/s",
+   "343 m/s",
+   "319 m/s",
+   "355 m/s"
+  ],
+  "answer": "B",
+  "solution": "v = 331 + 0.6×20 = 343 m/s.",
+  "id": "PHY-OW-1063"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "vibrating string frequency",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A string fixed at both ends has length 0.8 m, and waves travel along it at 480 m/s. What is the frequency of its second harmonic?",
+  "options": [
+   "768 Hz",
+   "600 Hz",
+   "1200 Hz",
+   "300 Hz"
+  ],
+  "answer": "B",
+  "solution": "f_n = nv/2L = 600 Hz.",
+  "id": "PHY-OW-1064"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The displacement of a particle in SHM starting from the mean position is",
+  "options": [
+   "x = A cos ωt²",
+   "x = A sin ωt",
+   "x = Aω t",
+   "x = A sin ω"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is x = A sin ωt.",
+  "id": "PHY-OW-1065"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "Doppler effect",
+  "difficulty": "hard",
+  "style": "Applied / scenario",
+  "question": "A siren emitting 440 Hz moves towards a stationary listener at 34 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+  "options": [
+   "489 Hz",
+   "400 Hz",
+   "474 Hz",
+   "244 Hz"
+  ],
+  "answer": "A",
+  "solution": "f' = f·v/(v − v_s) = 488.9 Hz.",
+  "id": "PHY-OW-1066"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "Doppler effect",
+  "difficulty": "hard",
+  "style": "Applied / scenario",
+  "question": "A siren emitting 400 Hz moves away from a stationary listener at 10 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+  "options": [
+   "412 Hz",
+   "389 Hz",
+   "3890 Hz",
+   "38.9 Hz"
+  ],
+  "answer": "B",
+  "solution": "f' = f·v/(v + v_s) = 388.6 Hz.",
+  "id": "PHY-OW-1067"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "spring-mass SHM",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 1 kg mass attached to a spring of force constant 4 N/m executes simple harmonic motion. What is its frequency? (Use π = 3.14.)",
+  "options": [
+   "0.318 Hz",
+   "0.637 Hz",
+   "3.14 Hz",
+   "0.0796 Hz"
+  ],
+  "answer": "A",
+  "solution": "f = (1/2π)√(k/m) = 0.318 Hz.",
+  "id": "PHY-OW-1068"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves and oscillations extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Two identical waves meet exactly out of phase. The resultant amplitude is",
+  "options": [
+   "the same",
+   "doubled",
+   "zero",
+   "halved"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is zero.",
+  "id": "PHY-OW-1069"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of intensity of a wave?",
+  "options": [
+   "dB",
+   "rad/s",
+   "W/m²",
+   "m/s"
+  ],
+  "answer": "C",
+  "solution": "Intensity of a wave has SI unit W/m².",
+  "id": "PHY-OW-1070"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "oscillation scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A simple pendulum oscillates. If the length is reduced to one-quarter with all other quantities held constant, what happens to the time period?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It remains unchanged",
+   "It becomes one-eighth of its value",
+   "It is halved"
+  ],
+  "answer": "D",
+  "solution": "time period ∝ (length)^(1/2), so changing the length by a factor 1/4 changes the time period by 1/4^(1/2) = 1/2.",
+  "id": "PHY-OW-1071"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "oscillation scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A point source radiates sound uniformly. If the distance from the source is halved with all other quantities held constant, what happens to the intensity?",
+  "options": [
+   "It doubles",
+   "It becomes eight times as large",
+   "It becomes sixteen times as large",
+   "It becomes four times as large"
+  ],
+  "answer": "D",
+  "solution": "intensity ∝ (distance from the source)^(-2), so changing the distance from the source by a factor 1/2 changes the intensity by 1/2^(-2) = 4.",
+  "id": "PHY-OW-1072"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "oscillation scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A simple pendulum oscillates. If the acceleration due to gravity is reduced to one-ninth with all other quantities held constant, what happens to the time period?",
+  "options": [
+   "It becomes one-third of its value",
+   "It becomes nine times as large",
+   "It triples",
+   "It becomes six times as large"
+  ],
+  "answer": "C",
+  "solution": "time period ∝ (acceleration due to gravity)^(-1/2), so changing the acceleration due to gravity by a factor 1/9 changes the time period by 1/9^(-1/2) = 3.",
+  "id": "PHY-OW-1073"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The speed of a transverse wave on a string with tension T and mass per unit length μ is",
+  "options": [
+   "√(T/μ)",
+   "√(μ/T)",
+   "T/μ",
+   "Tμ"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is √(T/μ).",
+  "id": "PHY-OW-1074"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave equation v = fλ",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A wave of wavelength 0.34 m travels at 0.68 m/s. What is its frequency?",
+  "options": [
+   "0.5 Hz",
+   "2 Hz",
+   "4 Hz",
+   "0.231 Hz"
+  ],
+  "answer": "B",
+  "solution": "f = v/λ = 2 Hz.",
+  "id": "PHY-OW-1075"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM kinematics",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A particle executes SHM with amplitude 0.2 m and angular frequency 4 rad/s. What is its maximum acceleration?",
+  "options": [
+   "80 m/s²",
+   "0.0125 m/s²",
+   "3.2 m/s²",
+   "1.6 m/s²"
+  ],
+  "answer": "C",
+  "solution": "a_max = Aω² = 3.2 m/s².",
+  "id": "PHY-OW-1076"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The fundamental frequency of a closed pipe of length L is",
+  "options": [
+   "v/2L",
+   "v/4L",
+   "v/L",
+   "2v/L"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is v/4L.",
+  "id": "PHY-OW-1077"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM kinematics",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A particle executes SHM with amplitude 0.5 m and angular frequency 8 rad/s. What is its maximum acceleration?",
+  "options": [
+   "16 m/s²",
+   "0.00781 m/s²",
+   "32 m/s²",
+   "128 m/s²"
+  ],
+  "answer": "C",
+  "solution": "a_max = Aω² = 32 m/s².",
+  "id": "PHY-OW-1078"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves and oscillations extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The speed of a particle in SHM at displacement x = A/2 is",
+  "options": [
+   "(√3/2) Aω",
+   "(√2/2) Aω",
+   "Aω/2",
+   "Aω"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is (√3/2) Aω.",
+  "id": "PHY-OW-1079"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in s?",
+  "options": [
+   "time period",
+   "wave speed",
+   "frequency",
+   "intensity of a wave"
+  ],
+  "answer": "A",
+  "solution": "The SI unit of time period is s.",
+  "id": "PHY-OW-1080"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "simple pendulum",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the time period of a simple pendulum of length 0.25 m? (Use g = 9.8 m/s² and π = 3.14.)",
+  "options": [
+   "0.502 s",
+   "2.01 s",
+   "39.3 s",
+   "1 s"
+  ],
+  "answer": "D",
+  "solution": "T = 2π√(L/g) = 2×3.14×√(0.25/9.8) = 1 s.",
+  "id": "PHY-OW-1081"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "oscillation scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A simple pendulum oscillates. If the length is increased to nine times with all other quantities held constant, what happens to the time period?",
+  "options": [
+   "It triples",
+   "It becomes nine times as large",
+   "It becomes one-third of its value",
+   "It remains unchanged"
+  ],
+  "answer": "A",
+  "solution": "time period ∝ (length)^(1/2), so changing the length by a factor 9 changes the time period by 9^(1/2) = 3.",
+  "id": "PHY-OW-1082"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "oscillation scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A stretched string vibrates. If the tension is quadrupled with all other quantities held constant, what happens to the fundamental frequency?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It is halved",
+   "It doubles",
+   "It becomes four times as large"
+  ],
+  "answer": "C",
+  "solution": "fundamental frequency ∝ (tension)^(1/2), so changing the tension by a factor 4 changes the fundamental frequency by 4^(1/2) = 2.",
+  "id": "PHY-OW-1083"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The total energy of a particle in SHM is",
+  "options": [
+   "proportional to its speed",
+   "constant",
+   "maximum at the mean position only",
+   "zero at the mean position"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is constant.",
+  "id": "PHY-OW-1084"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In simple harmonic motion the acceleration is",
+  "options": [
+   "zero at the extremes",
+   "constant",
+   "proportional to the speed",
+   "proportional to the displacement and directed towards the mean position"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is proportional to the displacement and directed towards the mean position.",
+  "id": "PHY-OW-1085"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in m?",
+  "options": [
+   "intensity of a wave",
+   "amplitude",
+   "wave speed",
+   "time period"
+  ],
+  "answer": "B",
+  "solution": "The SI unit of amplitude is m.",
+  "id": "PHY-OW-1086"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of wave speed?",
+  "options": [
+   "s",
+   "W/m²",
+   "m/s",
+   "m"
+  ],
+  "answer": "C",
+  "solution": "Wave speed has SI unit m/s.",
+  "id": "PHY-OW-1087"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "Doppler effect",
+  "difficulty": "hard",
+  "style": "Applied / scenario",
+  "question": "A siren emitting 400 Hz moves towards a stationary listener at 20 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+  "options": [
+   "850 Hz",
+   "142 Hz",
+   "425 Hz",
+   "376 Hz"
+  ],
+  "answer": "C",
+  "solution": "f' = f·v/(v − v_s) = 425 Hz.",
+  "id": "PHY-OW-1088"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "beats",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Two tuning forks of frequencies 512 Hz and 510 Hz are sounded together. How many beats per second are heard?",
+  "options": [
+   "2 Hz",
+   "511 Hz",
+   "4 Hz",
+   "1020 Hz"
+  ],
+  "answer": "A",
+  "solution": "Beat frequency = |f₁ − f₂| = 2 Hz.",
+  "id": "PHY-OW-1089"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Destructive interference occurs when the path difference is",
+  "options": [
+   "an odd multiple of half the wavelength",
+   "one wavelength",
+   "an integral multiple of the wavelength",
+   "zero"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is an odd multiple of half the wavelength.",
+  "id": "PHY-OW-1090"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "applied waves",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A child on a swing is pushed at the right moment each cycle so that the amplitude builds up. This is",
+  "options": [
+   "damping",
+   "resonance",
+   "beats",
+   "diffraction"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is resonance.",
+  "id": "PHY-OW-1091"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM energy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A mass on a spring (k = 50 N/m) oscillates with amplitude 0.2 m. What is the total energy of the oscillation?",
+  "options": [
+   "1 J",
+   "0.5 J",
+   "5 J",
+   "2 J"
+  ],
+  "answer": "A",
+  "solution": "E = ½kA² = 1 J.",
+  "id": "PHY-OW-1092"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves and oscillations extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A mass-spring system is taken to the Moon. Its time period",
+  "options": [
+   "becomes zero",
+   "increases",
+   "remains the same",
+   "decreases"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is remains the same.",
+  "id": "PHY-OW-1093"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The beat frequency of two notes f₁ and f₂ is",
+  "options": [
+   "f₁ + f₂",
+   "f₁f₂",
+   "(f₁ + f₂)/2",
+   "|f₁ − f₂|"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is |f₁ − f₂|.",
+  "id": "PHY-OW-1094"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Diffraction is most noticeable when the size of the obstacle is",
+  "options": [
+   "much smaller than the wavelength",
+   "comparable to the wavelength",
+   "much larger than the wavelength",
+   "independent of the wavelength"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is comparable to the wavelength.",
+  "id": "PHY-OW-1095"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The phase difference between the displacement and acceleration in SHM is",
+  "options": [
+   "0",
+   "π",
+   "π/2",
+   "3π/2"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is π.",
+  "id": "PHY-OW-1096"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Sound level is measured in",
+  "options": [
+   "decibels",
+   "watts",
+   "newtons",
+   "hertz"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is decibels.",
+  "id": "PHY-OW-1097"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The sound level in decibels is given by",
+  "options": [
+   "log(I/I₀)",
+   "10 log(I/I₀)",
+   "10 log(I₀/I)",
+   "10 (I/I₀)"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is 10 log(I/I₀).",
+  "id": "PHY-OW-1098"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "sound intensity level",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The intensity of a sound is increased by a factor of 10000. By how many decibels does the sound level increase?",
+  "options": [
+   "20 dB",
+   "4 dB",
+   "80 dB",
+   "40 dB"
+  ],
+  "answer": "D",
+  "solution": "Δβ = 10 log(10000) = 40 dB.",
+  "id": "PHY-OW-1099"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "applied waves",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A guitar string is tightened and plucked again. The pitch of the note",
+  "options": [
+   "stays the same",
+   "becomes zero",
+   "rises",
+   "falls"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is rises.",
+  "id": "PHY-OW-1100"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The maximum speed of a particle in SHM is",
+  "options": [
+   "ω²A²",
+   "Aω",
+   "Aω²",
+   "A/ω"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is Aω.",
+  "id": "PHY-OW-1101"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The phase difference between the displacement and velocity in SHM is",
+  "options": [
+   "π/2",
+   "π",
+   "2π",
+   "0"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is π/2.",
+  "id": "PHY-OW-1102"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "oscillation scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A simple pendulum oscillates. If the length is quadrupled with all other quantities held constant, what happens to the time period?",
+  "options": [
+   "It remains unchanged",
+   "It doubles",
+   "It becomes four times as large",
+   "It is halved"
+  ],
+  "answer": "B",
+  "solution": "time period ∝ (length)^(1/2), so changing the length by a factor 4 changes the time period by 4^(1/2) = 2.",
+  "id": "PHY-OW-1103"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "string wave speed",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A string of mass per unit length 0.01 kg/m is stretched with a tension of 144 N. What is the speed of a transverse wave on it?",
+  "options": [
+   "120 m/s",
+   "14400 m/s",
+   "1.44 m/s",
+   "240 m/s"
+  ],
+  "answer": "A",
+  "solution": "v = √(T/μ) = √(144/0.01) = 120 m/s.",
+  "id": "PHY-OW-1104"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "oscillation scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A stretched string vibrates. If the tension is reduced to one-quarter with all other quantities held constant, what happens to the fundamental frequency?",
+  "options": [
+   "It remains unchanged",
+   "It is halved",
+   "It becomes one-quarter of its value",
+   "It doubles"
+  ],
+  "answer": "B",
+  "solution": "fundamental frequency ∝ (tension)^(1/2), so changing the tension by a factor 1/4 changes the fundamental frequency by 1/4^(1/2) = 1/2.",
+  "id": "PHY-OW-1105"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "organ pipes",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the fundamental frequency of a pipe closed at one end and 1 m long? (Speed of sound = 340 m/s.)",
+  "options": [
+   "85 Hz",
+   "170 Hz",
+   "340 Hz",
+   "42.5 Hz"
+  ],
+  "answer": "A",
+  "solution": "f₁ = v/4L = 340/(4×1) = 85 Hz.",
+  "id": "PHY-OW-1106"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "oscillation scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A particle executes SHM. If the amplitude is doubled with all other quantities held constant, what happens to the total energy?",
+  "options": [
+   "It becomes eight times as large",
+   "It becomes one-quarter of its value",
+   "It becomes four times as large",
+   "It becomes sixteen times as large"
+  ],
+  "answer": "C",
+  "solution": "total energy ∝ (amplitude)^(2), so changing the amplitude by a factor 2 changes the total energy by 2^(2) = 4.",
+  "id": "PHY-OW-1107"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The period of a simple pendulum for small oscillations depends on",
+  "options": [
+   "its mass",
+   "its length and g",
+   "its amplitude",
+   "the material of the bob"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is its length and g.",
+  "id": "PHY-OW-1108"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "beats",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Two tuning forks of frequencies 500 Hz and 492 Hz are sounded together. How many beats per second are heard?",
+  "options": [
+   "16 Hz",
+   "248 Hz",
+   "8 Hz",
+   "992 Hz"
+  ],
+  "answer": "C",
+  "solution": "Beat frequency = |f₁ − f₂| = 8 Hz.",
+  "id": "PHY-OW-1109"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The period of a simple pendulum, if taken to the Moon, would",
+  "options": [
+   "remain the same",
+   "decrease",
+   "become zero",
+   "increase"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is increase.",
+  "id": "PHY-OW-1110"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A pendulum clock runs slow. To correct it, the pendulum length should be",
+  "options": [
+   "increased",
+   "kept the same",
+   "decreased",
+   "doubled"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is decreased.",
+  "id": "PHY-OW-1111"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "string wave speed",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A string of mass per unit length 0.5 kg/m is stretched with a tension of 49 N. What is the speed of a transverse wave on it?",
+  "options": [
+   "24.5 m/s",
+   "9.9 m/s",
+   "19.8 m/s",
+   "4.95 m/s"
+  ],
+  "answer": "B",
+  "solution": "v = √(T/μ) = √(49/0.5) = 9.9 m/s.",
+  "id": "PHY-OW-1112"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM kinematics",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A particle executes SHM with amplitude 0.2 m and angular frequency 2 rad/s. What is its maximum acceleration?",
+  "options": [
+   "0.4 m/s²",
+   "20 m/s²",
+   "0.8 m/s²",
+   "0.05 m/s²"
+  ],
+  "answer": "C",
+  "solution": "a_max = Aω² = 0.8 m/s².",
+  "id": "PHY-OW-1113"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM kinematics",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A particle executes SHM with amplitude 0.05 m and angular frequency 5 rad/s. What is its speed when its displacement from the mean position is 0.03 m?",
+  "options": [
+   "0.292 m/s",
+   "0.4 m/s",
+   "0.15 m/s",
+   "0.2 m/s"
+  ],
+  "answer": "D",
+  "solution": "v = ω√(A² − x²) = 0.2 m/s.",
+  "id": "PHY-OW-1114"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "oscillation scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A stretched string vibrates. If the length is tripled with all other quantities held constant, what happens to the fundamental frequency?",
+  "options": [
+   "It becomes one-third of its value",
+   "It triples",
+   "It remains unchanged",
+   "It becomes one-ninth of its value"
+  ],
+  "answer": "A",
+  "solution": "fundamental frequency ∝ (length)^(-1), so changing the length by a factor 3 changes the fundamental frequency by 3^(-1) = 1/3.",
+  "id": "PHY-OW-1115"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Two coherent sources have",
+  "options": [
+   "a constant phase difference",
+   "random phase",
+   "different frequencies",
+   "equal amplitude only"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is a constant phase difference.",
+  "id": "PHY-OW-1116"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in dB?",
+  "options": [
+   "frequency",
+   "wave speed",
+   "sound level",
+   "angular frequency"
+  ],
+  "answer": "C",
+  "solution": "The SI unit of sound level is dB.",
+  "id": "PHY-OW-1117"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "oscillation scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A simple pendulum oscillates. If the length is reduced to one-ninth with all other quantities held constant, what happens to the time period?",
+  "options": [
+   "It triples",
+   "It becomes one-third of its value",
+   "It becomes nine times as large",
+   "It becomes one-ninth of its value"
+  ],
+  "answer": "B",
+  "solution": "time period ∝ (length)^(1/2), so changing the length by a factor 1/9 changes the time period by 1/9^(1/2) = 1/3.",
+  "id": "PHY-OW-1118"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves and oscillations extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Waves on water, when passing through a gap comparable to their wavelength,",
+  "options": [
+   "stop",
+   "double in frequency",
+   "spread out (diffract)",
+   "reflect completely"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is spread out (diffract).",
+  "id": "PHY-OW-1119"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Sound waves with frequency above 20 kHz are called",
+  "options": [
+   "subsonic",
+   "infrasonic",
+   "ultrasonic",
+   "audible"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is ultrasonic.",
+  "id": "PHY-OW-1120"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves and oscillations extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The loudness of a sound wave increases when its",
+  "options": [
+   "speed increases",
+   "amplitude increases",
+   "frequency increases",
+   "wavelength increases"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is amplitude increases.",
+  "id": "PHY-OW-1121"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "spring-mass SHM",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 1 kg mass attached to a spring of force constant 200 N/m executes simple harmonic motion. What is its frequency? (Use π = 3.14.)",
+  "options": [
+   "0.444 Hz",
+   "4.5 Hz",
+   "2.25 Hz",
+   "0.0113 Hz"
+  ],
+  "answer": "C",
+  "solution": "f = (1/2π)√(k/m) = 2.25 Hz.",
+  "id": "PHY-OW-1122"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In forced oscillations the system vibrates with the frequency of",
+  "options": [
+   "twice the driving frequency",
+   "its natural frequency",
+   "the driving force",
+   "zero"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is the driving force.",
+  "id": "PHY-OW-1123"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "speed of sound",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Using v = 331 + 0.6θ (θ in °C), what is the speed of sound in air at 25 °C?",
+  "options": [
+   "316 m/s",
+   "481 m/s",
+   "356 m/s",
+   "346 m/s"
+  ],
+  "answer": "D",
+  "solution": "v = 331 + 0.6×25 = 346 m/s.",
+  "id": "PHY-OW-1124"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "oscillation scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A stretched string vibrates. If the length is reduced to one-quarter with all other quantities held constant, what happens to the fundamental frequency?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It becomes four times as large",
+   "It becomes eight times as large",
+   "It doubles"
+  ],
+  "answer": "B",
+  "solution": "fundamental frequency ∝ (length)^(-1), so changing the length by a factor 1/4 changes the fundamental frequency by 1/4^(-1) = 4.",
+  "id": "PHY-OW-1125"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The principle of superposition states that the resultant displacement is",
+  "options": [
+   "always zero",
+   "the product of displacements",
+   "the vector sum of the individual displacements",
+   "the difference of amplitudes"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is the vector sum of the individual displacements.",
+  "id": "PHY-OW-1126"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "applied waves",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "An earthquake produces both longitudinal (P) waves and transverse (S) waves. A seismograph first detects the",
+  "options": [
+   "P waves",
+   "surface waves",
+   "light waves",
+   "S waves"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is P waves.",
+  "id": "PHY-OW-1127"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves and oscillations extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The graph of displacement against time for SHM is",
+  "options": [
+   "a sine curve",
+   "a circle",
+   "a parabola",
+   "a straight line"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is a sine curve.",
+  "id": "PHY-OW-1128"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "applied waves",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A wine glass shatters when a singer holds a note at its natural frequency. This is an example of",
+  "options": [
+   "resonance",
+   "refraction",
+   "the Doppler effect",
+   "interference"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is resonance.",
+  "id": "PHY-OW-1129"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The motion of a mass on a spring is simple harmonic if the restoring force is",
+  "options": [
+   "proportional to the speed",
+   "proportional to the square of displacement",
+   "constant",
+   "proportional to the displacement"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is proportional to the displacement.",
+  "id": "PHY-OW-1130"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "spring-mass SHM",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 1 kg mass attached to a spring of force constant 25 N/m executes simple harmonic motion. What is its frequency? (Use π = 3.14.)",
+  "options": [
+   "1.26 Hz",
+   "0.0318 Hz",
+   "0.796 Hz",
+   "0.398 Hz"
+  ],
+  "answer": "C",
+  "solution": "f = (1/2π)√(k/m) = 0.796 Hz.",
+  "id": "PHY-OW-1131"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM kinematics",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A particle executes SHM with amplitude 0.05 m and angular frequency 5 rad/s. What is its maximum acceleration?",
+  "options": [
+   "0.002 m/s²",
+   "1.25 m/s²",
+   "0.625 m/s²",
+   "0.25 m/s²"
+  ],
+  "answer": "B",
+  "solution": "a_max = Aω² = 1.25 m/s².",
+  "id": "PHY-OW-1132"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "sound intensity level",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "The intensity of a sound is increased by a factor of 100. By how many decibels does the sound level increase?",
+  "options": [
+   "40 dB",
+   "20 dB",
+   "100 dB",
+   "2 dB"
+  ],
+  "answer": "B",
+  "solution": "Δβ = 10 log(100) = 20 dB.",
+  "id": "PHY-OW-1133"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The speed of sound in a gas according to Laplace is",
+  "options": [
+   "√(ρ/γP)",
+   "√(γP/ρ)",
+   "γP/ρ",
+   "√(P/ρ)"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is √(γP/ρ).",
+  "id": "PHY-OW-1134"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "Doppler effect",
+  "difficulty": "hard",
+  "style": "Applied / scenario",
+  "question": "A siren emitting 500 Hz moves away from a stationary listener at 20 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+  "options": [
+   "531 Hz",
+   "944 Hz",
+   "472 Hz",
+   "157 Hz"
+  ],
+  "answer": "C",
+  "solution": "f' = f·v/(v + v_s) = 472.2 Hz.",
+  "id": "PHY-OW-1135"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "What are the dimensions of wave speed?",
+  "options": [
+   "T",
+   "LT⁻¹",
+   "T⁻¹",
+   "MT⁻³"
+  ],
+  "answer": "B",
+  "solution": "Dimensions of wave speed: LT⁻¹.",
+  "id": "PHY-OW-1136"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "oscillation scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A particle executes SHM. If the amplitude is quadrupled with all other quantities held constant, what happens to the total energy?",
+  "options": [
+   "It becomes sixteen times as large",
+   "It becomes four times as large",
+   "It becomes eight times as large",
+   "It becomes one-sixteenth of its value"
+  ],
+  "answer": "A",
+  "solution": "total energy ∝ (amplitude)^(2), so changing the amplitude by a factor 4 changes the total energy by 4^(2) = 16.",
+  "id": "PHY-OW-1137"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in W/m²?",
+  "options": [
+   "intensity of a wave",
+   "sound level",
+   "frequency",
+   "amplitude"
+  ],
+  "answer": "A",
+  "solution": "The SI unit of intensity of a wave is W/m².",
+  "id": "PHY-OW-1138"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Stationary waves are formed by",
+  "options": [
+   "superposition of two identical waves travelling in opposite directions",
+   "diffraction",
+   "two waves travelling in the same direction",
+   "a single wave reflected without phase change"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is superposition of two identical waves travelling in opposite directions.",
+  "id": "PHY-OW-1139"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "organ pipes",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the fundamental frequency of a pipe closed at one end and 0.25 m long? (Speed of sound = 340 m/s.)",
+  "options": [
+   "680 Hz",
+   "170 Hz",
+   "340 Hz",
+   "1020 Hz"
+  ],
+  "answer": "C",
+  "solution": "f₁ = v/4L = 340/(4×0.25) = 340 Hz.",
+  "id": "PHY-OW-1140"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "oscillation scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A mass-spring system oscillates. If the mass is reduced to one-ninth with all other quantities held constant, what happens to the time period?",
+  "options": [
+   "It becomes one-third of its value",
+   "It becomes one-ninth of its value",
+   "It becomes nine times as large",
+   "It triples"
+  ],
+  "answer": "A",
+  "solution": "time period ∝ (mass)^(1/2), so changing the mass by a factor 1/9 changes the time period by 1/9^(1/2) = 1/3.",
+  "id": "PHY-OW-1141"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Intensity of sound from a point source varies with distance r as",
+  "options": [
+   "1/r²",
+   "r²",
+   "r",
+   "1/r"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is 1/r².",
+  "id": "PHY-OW-1142"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave equation v = fλ",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A wave of wavelength 0.2 m travels at 20 m/s. What is its frequency?",
+  "options": [
+   "200 Hz",
+   "0.01 Hz",
+   "4 Hz",
+   "100 Hz"
+  ],
+  "answer": "D",
+  "solution": "f = v/λ = 100 Hz.",
+  "id": "PHY-OW-1143"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "applied waves",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "Two guitar strings of nearly equal frequency are plucked together and the sound seems to pulse in loudness. This is due to",
+  "options": [
+   "beats",
+   "echo",
+   "resonance",
+   "diffraction"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is beats.",
+  "id": "PHY-OW-1144"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following waves cannot travel through a vacuum?",
+  "options": [
+   "Radio waves",
+   "Light waves",
+   "Sound waves",
+   "X-rays"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is Sound waves.",
+  "id": "PHY-OW-1145"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The pitch of a sound is determined by its",
+  "options": [
+   "frequency",
+   "speed",
+   "waveform only",
+   "amplitude"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is frequency.",
+  "id": "PHY-OW-1146"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves and oscillations extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Ultrasonic waves are used in medical scanning because they",
+  "options": [
+   "are audible",
+   "travel faster than light",
+   "are reflected at boundaries between tissues",
+   "are absorbed completely"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is are reflected at boundaries between tissues.",
+  "id": "PHY-OW-1147"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the intensity of a wave?",
+  "options": [
+   "I = P/A",
+   "I = P/A²",
+   "I = PA",
+   "I = A/P"
+  ],
+  "answer": "A",
+  "solution": "Intensity of a wave = I = P/A.",
+  "id": "PHY-OW-1148"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "spring-mass SHM",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 4 kg mass attached to a spring of force constant 200 N/m executes simple harmonic motion. What is its frequency? (Use π = 3.14.)",
+  "options": [
+   "0.888 Hz",
+   "2.25 Hz",
+   "1.13 Hz",
+   "7.07 Hz"
+  ],
+  "answer": "C",
+  "solution": "f = (1/2π)√(k/m) = 1.13 Hz.",
+  "id": "PHY-OW-1149"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "vibrating string frequency",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A string fixed at both ends has length 0.8 m, and waves travel along it at 240 m/s. What is the frequency of its second harmonic?",
+  "options": [
+   "600 Hz",
+   "300 Hz",
+   "384 Hz",
+   "150 Hz"
+  ],
+  "answer": "B",
+  "solution": "f_n = nv/2L = 300 Hz.",
+  "id": "PHY-OW-1150"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The astronaut outside a space station cannot be heard by a colleague, though light from a star is seen. This illustrates that",
+  "options": [
+   "light travels at constant speed while sound does not",
+   "light is always louder than sound",
+   "light is electromagnetic and travels in vacuum while sound is mechanical and needs a medium",
+   "sound has a longer wavelength than light"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is light is electromagnetic and travels in vacuum while sound is mechanical and needs a medium.",
+  "id": "PHY-OW-1151"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "oscillation scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A particle executes SHM. If the angular frequency is halved with all other quantities held constant, what happens to the maximum speed?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It remains unchanged",
+   "It is halved",
+   "It doubles"
+  ],
+  "answer": "C",
+  "solution": "maximum speed ∝ (angular frequency)^(1), so changing the angular frequency by a factor 1/2 changes the maximum speed by 1/2^(1) = 1/2.",
+  "id": "PHY-OW-1152"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "At the extreme position of SHM, the kinetic energy is",
+  "options": [
+   "half the total energy",
+   "maximum",
+   "equal to the potential energy",
+   "zero"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is zero.",
+  "id": "PHY-OW-1153"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "Doppler effect",
+  "difficulty": "hard",
+  "style": "Applied / scenario",
+  "question": "A siren emitting 500 Hz moves towards a stationary listener at 10 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+  "options": [
+   "515 Hz",
+   "485 Hz",
+   "5.15 Hz",
+   "5150 Hz"
+  ],
+  "answer": "A",
+  "solution": "f' = f·v/(v − v_s) = 515.2 Hz.",
+  "id": "PHY-OW-1154"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Beats are produced by",
+  "options": [
+   "waves of equal frequency",
+   "waves of very different frequencies",
+   "refraction of sound",
+   "superposition of two waves of slightly different frequencies"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is superposition of two waves of slightly different frequencies.",
+  "id": "PHY-OW-1155"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "speed of sound",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Using v = 331 + 0.6θ (θ in °C), what is the speed of sound in air at 0 °C?",
+  "options": [
+   "110 m/s",
+   "331 m/s",
+   "82.8 m/s",
+   "3310 m/s"
+  ],
+  "answer": "B",
+  "solution": "v = 331 + 0.6×0 = 331 m/s.",
+  "id": "PHY-OW-1156"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of force constant of a spring?",
+  "options": [
+   "m",
+   "N/m",
+   "Hz",
+   "rad/s"
+  ],
+  "answer": "B",
+  "solution": "Force constant of a spring has SI unit N/m.",
+  "id": "PHY-OW-1157"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "oscillation scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A particle executes SHM. If the amplitude is tripled with all other quantities held constant, what happens to the total energy?",
+  "options": [
+   "It becomes nine times as large",
+   "It becomes one-ninth of its value",
+   "It becomes one-third of its value",
+   "It remains unchanged"
+  ],
+  "answer": "A",
+  "solution": "total energy ∝ (amplitude)^(2), so changing the amplitude by a factor 3 changes the total energy by 3^(2) = 9.",
+  "id": "PHY-OW-1158"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves and oscillations extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The time period of a spring pendulum doubles when the mass is",
+  "options": [
+   "increased by 50%",
+   "doubled",
+   "quadrupled",
+   "halved"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is quadrupled.",
+  "id": "PHY-OW-1159"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which statement about the speed of sound in air is correct?",
+  "options": [
+   "It depends on frequency",
+   "It is greater at a higher temperature",
+   "It is greater at lower humidity",
+   "It is independent of the nature of the gas"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is It is greater at a higher temperature.",
+  "id": "PHY-OW-1160"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "spring-mass SHM",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 0.5 kg mass attached to a spring of force constant 100 N/m executes simple harmonic motion. What is its frequency? (Use π = 3.14.)",
+  "options": [
+   "0.444 Hz",
+   "1.13 Hz",
+   "0.0113 Hz",
+   "2.25 Hz"
+  ],
+  "answer": "D",
+  "solution": "f = (1/2π)√(k/m) = 2.25 Hz.",
+  "id": "PHY-OW-1161"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The Doppler effect causes the observed frequency to increase when",
+  "options": [
+   "the medium is heated",
+   "the source and observer move apart",
+   "the source and observer approach each other",
+   "the source is at rest"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is the source and observer approach each other.",
+  "id": "PHY-OW-1162"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "organ pipes",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the second harmonic frequency of a pipe open at both ends and 0.17 m long? (Speed of sound = 340 m/s.)",
+  "options": [
+   "1000 Hz",
+   "200 Hz",
+   "4000 Hz",
+   "2000 Hz"
+  ],
+  "answer": "D",
+  "solution": "f_n = nv/2L = 2000 Hz.",
+  "id": "PHY-OW-1163"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "Doppler effect",
+  "difficulty": "hard",
+  "style": "Applied / scenario",
+  "question": "A siren emitting 440 Hz moves towards a stationary listener at 40 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+  "options": [
+   "125 Hz",
+   "499 Hz",
+   "480 Hz",
+   "394 Hz"
+  ],
+  "answer": "B",
+  "solution": "f' = f·v/(v − v_s) = 498.7 Hz.",
+  "id": "PHY-OW-1164"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "oscillation scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A simple pendulum oscillates. If the acceleration due to gravity is quadrupled with all other quantities held constant, what happens to the time period?",
+  "options": [
+   "It is halved",
+   "It becomes one-eighth of its value",
+   "It becomes four times as large",
+   "It becomes one-quarter of its value"
+  ],
+  "answer": "A",
+  "solution": "time period ∝ (acceleration due to gravity)^(-1/2), so changing the acceleration due to gravity by a factor 4 changes the time period by 4^(-1/2) = 1/2.",
+  "id": "PHY-OW-1165"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "At the mean position of SHM, the acceleration is",
+  "options": [
+   "maximum",
+   "equal to Aω",
+   "zero",
+   "equal to g"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is zero.",
+  "id": "PHY-OW-1166"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM kinematics",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A particle executes SHM with amplitude 0.2 m and angular frequency 5 rad/s. What is its maximum speed?",
+  "options": [
+   "1 m/s",
+   "5 m/s",
+   "2 m/s",
+   "0.04 m/s"
+  ],
+  "answer": "A",
+  "solution": "v_max = Aω = 1 m/s.",
+  "id": "PHY-OW-1167"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "When a sound wave passes from air into water, its wavelength",
+  "options": [
+   "decreases",
+   "remains the same",
+   "increases",
+   "becomes zero"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is increases.",
+  "id": "PHY-OW-1168"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "simple pendulum",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What length of a simple pendulum has a time period of 1 s? (Use g = 9.8 m/s² and π = 3.14.)",
+  "options": [
+   "0.248 m",
+   "1.56 m",
+   "4.02 m",
+   "0.497 m"
+  ],
+  "answer": "A",
+  "solution": "L = gT²/4π² = 9.8×1²/(4×3.14²) = 0.248 m.",
+  "id": "PHY-OW-1169"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The graph of acceleration against displacement in SHM is",
+  "options": [
+   "a parabola",
+   "a circle",
+   "a straight line with negative slope",
+   "a horizontal line"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is a straight line with negative slope.",
+  "id": "PHY-OW-1170"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves and oscillations extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If the length of a vibrating string is halved at constant tension, its fundamental frequency",
+  "options": [
+   "stays the same",
+   "quadruples",
+   "doubles",
+   "halves"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is doubles.",
+  "id": "PHY-OW-1171"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "string wave speed",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A string of mass per unit length 1 kg/m is stretched with a tension of 100 N. What is the speed of a transverse wave on it?",
+  "options": [
+   "5 m/s",
+   "20 m/s",
+   "100 m/s",
+   "10 m/s"
+  ],
+  "answer": "D",
+  "solution": "v = √(T/μ) = √(100/1) = 10 m/s.",
+  "id": "PHY-OW-1172"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves and oscillations extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A particle in SHM has maximum acceleration when its speed is",
+  "options": [
+   "zero",
+   "equal to Aω",
+   "maximum",
+   "half of maximum"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is zero.",
+  "id": "PHY-OW-1173"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The fundamental frequency of a vibrating string is proportional to",
+  "options": [
+   "the square of tension",
+   "the square root of tension",
+   "the length",
+   "the tension"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is the square root of tension.",
+  "id": "PHY-OW-1174"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the wavelength?",
+  "options": [
+   "λ = v/f²",
+   "λ = vf",
+   "λ = v/f",
+   "λ = f/v"
+  ],
+  "answer": "C",
+  "solution": "Wavelength = λ = v/f.",
+  "id": "PHY-OW-1175"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave equation v = fλ",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A wave of frequency 500 Hz has a wavelength of 0.5 m. What is the speed of the wave?",
+  "options": [
+   "1000 m/s",
+   "500 m/s",
+   "250 m/s",
+   "0.001 m/s"
+  ],
+  "answer": "C",
+  "solution": "v = fλ = 250 m/s.",
+  "id": "PHY-OW-1176"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A closed organ pipe supports",
+  "options": [
+   "no harmonics",
+   "all harmonics",
+   "only odd harmonics",
+   "only even harmonics"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is only odd harmonics.",
+  "id": "PHY-OW-1177"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves and oscillations extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In SHM the kinetic energy equals the potential energy when the displacement is",
+  "options": [
+   "zero",
+   "A",
+   "A/√2",
+   "A/2"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is A/√2.",
+  "id": "PHY-OW-1178"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves and oscillations extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Two organ pipes, one open and one closed, have the same fundamental frequency. The closed pipe is",
+  "options": [
+   "half as long as the open pipe",
+   "the same length",
+   "twice as long",
+   "four times as long"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is half as long as the open pipe.",
+  "id": "PHY-OW-1179"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "Doppler effect",
+  "difficulty": "hard",
+  "style": "Applied / scenario",
+  "question": "A siren emitting 600 Hz moves towards a stationary listener at 10 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+  "options": [
+   "206 Hz",
+   "583 Hz",
+   "618 Hz",
+   "412 Hz"
+  ],
+  "answer": "C",
+  "solution": "f' = f·v/(v − v_s) = 618.2 Hz.",
+  "id": "PHY-OW-1180"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave equation v = fλ",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A wave travels at 5 m/s with a frequency of 10 Hz. What is its wavelength?",
+  "options": [
+   "15 m",
+   "50 m",
+   "1 m",
+   "0.5 m"
+  ],
+  "answer": "D",
+  "solution": "λ = v/f = 0.5 m.",
+  "id": "PHY-OW-1181"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Sound waves with frequency below 20 Hz are called",
+  "options": [
+   "audible",
+   "infrasonic",
+   "ultrasonic",
+   "supersonic"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is infrasonic.",
+  "id": "PHY-OW-1182"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM energy",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A mass on a spring (k = 100 N/m) oscillates with amplitude 0.2 m. What is the total energy of the oscillation?",
+  "options": [
+   "20 J",
+   "2 J",
+   "10 J",
+   "4 J"
+  ],
+  "answer": "B",
+  "solution": "E = ½kA² = 2 J.",
+  "id": "PHY-OW-1183"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave equation v = fλ",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A wave of wavelength 0.2 m travels at 0.4 m/s. What is its frequency?",
+  "options": [
+   "0.6 Hz",
+   "0.5 Hz",
+   "0.08 Hz",
+   "2 Hz"
+  ],
+  "answer": "D",
+  "solution": "f = v/λ = 2 Hz.",
+  "id": "PHY-OW-1184"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The time period of a mass m on a spring of force constant k is",
+  "options": [
+   "2π(m/k)",
+   "2π√(k/m)",
+   "2π√(m/k)",
+   "(1/2π)√(m/k)"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is 2π√(m/k).",
+  "id": "PHY-OW-1185"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the wave speed?",
+  "options": [
+   "v = fλ",
+   "v = fλ²",
+   "v = f/λ",
+   "v = λ/f"
+  ],
+  "answer": "A",
+  "solution": "Wave speed = v = fλ.",
+  "id": "PHY-OW-1186"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "Doppler effect",
+  "difficulty": "hard",
+  "style": "Applied / scenario",
+  "question": "A siren emitting 440 Hz moves away from a stationary listener at 17 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+  "options": [
+   "419 Hz",
+   "140 Hz",
+   "462 Hz",
+   "4.19 Hz"
+  ],
+  "answer": "A",
+  "solution": "f' = f·v/(v + v_s) = 419 Hz.",
+  "id": "PHY-OW-1187"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The maximum acceleration of a particle in SHM is",
+  "options": [
+   "A/ω²",
+   "Aω",
+   "ω²/A",
+   "Aω²"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is Aω².",
+  "id": "PHY-OW-1188"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "organ pipes",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the third harmonic frequency of a pipe open at both ends and 0.5 m long? (Speed of sound = 340 m/s.)",
+  "options": [
+   "1020 Hz",
+   "2040 Hz",
+   "510 Hz",
+   "10200 Hz"
+  ],
+  "answer": "A",
+  "solution": "f_n = nv/2L = 1020 Hz.",
+  "id": "PHY-OW-1189"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The instantaneous speed of a particle in SHM with angular frequency ω, amplitude x₀ and displacement x is",
+  "options": [
+   "ω√(x² − x₀²)",
+   "ω(x₀² − x²)",
+   "ω√(x₀² − x²)",
+   "ω√(x₀² + x²)"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is ω√(x₀² − x²).",
+  "id": "PHY-OW-1190"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The fundamental frequency of a string of length L fixed at both ends is",
+  "options": [
+   "(1/4L)√(T/μ)",
+   "(1/2L)√(T/μ)",
+   "(1/L)√(T/μ)",
+   "2L√(T/μ)"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is (1/2L)√(T/μ).",
+  "id": "PHY-OW-1191"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "simple pendulum",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What length of a simple pendulum has a time period of 3 s? (Use g = 9.8 m/s² and π = 3.14.)",
+  "options": [
+   "14 m",
+   "1.12 m",
+   "4.47 m",
+   "2.24 m"
+  ],
+  "answer": "D",
+  "solution": "L = gT²/4π² = 9.8×3²/(4×3.14²) = 2.24 m.",
+  "id": "PHY-OW-1192"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "oscillation scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A mass-spring system oscillates. If the mass is quadrupled with all other quantities held constant, what happens to the time period?",
+  "options": [
+   "It is halved",
+   "It becomes four times as large",
+   "It doubles",
+   "It remains unchanged"
+  ],
+  "answer": "C",
+  "solution": "time period ∝ (mass)^(1/2), so changing the mass by a factor 4 changes the time period by 4^(1/2) = 2.",
+  "id": "PHY-OW-1193"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "applied waves",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A police siren moving away from a stationary listener is heard with a",
+  "options": [
+   "lower frequency than emitted",
+   "higher frequency than emitted",
+   "zero frequency",
+   "the same frequency"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is lower frequency than emitted.",
+  "id": "PHY-OW-1194"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "oscillation scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A stretched string vibrates. If the length is quadrupled with all other quantities held constant, what happens to the fundamental frequency?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It becomes one-sixteenth of its value",
+   "It becomes one-eighth of its value",
+   "It remains unchanged"
+  ],
+  "answer": "A",
+  "solution": "fundamental frequency ∝ (length)^(-1), so changing the length by a factor 4 changes the fundamental frequency by 4^(-1) = 1/4.",
+  "id": "PHY-OW-1195"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves and oscillations extra",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "An echo is heard when the reflecting surface is at least about 17 m away because",
+  "options": [
+   "the frequency doubles",
+   "the surface absorbs sound",
+   "the ear retains a sound for about 0.1 s",
+   "sound travels slowly"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is the ear retains a sound for about 0.1 s.",
+  "id": "PHY-OW-1196"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The time period of a mass–spring system depends on",
+  "options": [
+   "the speed at the mean position",
+   "the amplitude",
+   "the acceleration due to gravity",
+   "the mass and the spring constant"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is the mass and the spring constant.",
+  "id": "PHY-OW-1197"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave equation v = fλ",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A wave of wavelength 3 m travels at 6 m/s. What is its frequency?",
+  "options": [
+   "18 Hz",
+   "9 Hz",
+   "2 Hz",
+   "0.5 Hz"
+  ],
+  "answer": "C",
+  "solution": "f = v/λ = 2 Hz.",
+  "id": "PHY-OW-1198"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "Doppler effect",
+  "difficulty": "hard",
+  "style": "Applied / scenario",
+  "question": "A siren emitting 600 Hz moves towards a stationary listener at 40 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+  "options": [
+   "2720 Hz",
+   "537 Hz",
+   "640 Hz",
+   "680 Hz"
+  ],
+  "answer": "D",
+  "solution": "f' = f·v/(v − v_s) = 680 Hz.",
+  "id": "PHY-OW-1199"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The distance between two consecutive nodes in a stationary wave is",
+  "options": [
+   "λ/2",
+   "λ/4",
+   "2λ",
+   "λ"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is λ/2.",
+  "id": "PHY-OW-1200"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "vibrating string frequency",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A string fixed at both ends has length 0.8 m, and waves travel along it at 120 m/s. What is the frequency of its fundamental mode?",
+  "options": [
+   "75 Hz",
+   "150 Hz",
+   "96 Hz",
+   "37.5 Hz"
+  ],
+  "answer": "A",
+  "solution": "f_n = nv/2L = 75 Hz.",
+  "id": "PHY-OW-1201"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "simple pendulum",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "What is the time period of a simple pendulum of length 1.5 m? (Use g = 9.8 m/s² and π = 3.14.)",
+  "options": [
+   "4.91 s",
+   "1.23 s",
+   "2.46 s",
+   "0.961 s"
+  ],
+  "answer": "C",
+  "solution": "T = 2π√(L/g) = 2×3.14×√(1.5/9.8) = 2.46 s.",
+  "id": "PHY-OW-1202"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave formulas",
+  "difficulty": "easy",
+  "style": "Formula / expression",
+  "question": "The total energy of a particle in SHM of amplitude A and force constant k is",
+  "options": [
+   "½kA²",
+   "kA",
+   "kA²",
+   "½kA"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is ½kA².",
+  "id": "PHY-OW-1203"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Damped oscillations are those in which",
+  "options": [
+   "energy remains constant",
+   "amplitude increases",
+   "amplitude decreases with time",
+   "frequency increases"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is amplitude decreases with time.",
+  "id": "PHY-OW-1204"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the angular frequency?",
+  "options": [
+   "ω = πf²",
+   "ω = 2π/f",
+   "ω = f/2π",
+   "ω = 2πf"
+  ],
+  "answer": "D",
+  "solution": "Angular frequency = ω = 2πf.",
+  "id": "PHY-OW-1205"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "SHM kinematics",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A particle in SHM has a frequency of 2 Hz. What is its angular frequency? (Use π = 3.14.)",
+  "options": [
+   "0.318 rad/s",
+   "6.28 rad/s",
+   "3.14 rad/s",
+   "12.6 rad/s"
+  ],
+  "answer": "D",
+  "solution": "ω = 2πf = 2×3.14×2 = 12.6 rad/s.",
+  "id": "PHY-OW-1206"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "wave equation v = fλ",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A wave travels at 1.5 m/s with a frequency of 2 Hz. What is its wavelength?",
+  "options": [
+   "3 m",
+   "0.75 m",
+   "1.33 m",
+   "1.5 m"
+  ],
+  "answer": "B",
+  "solution": "λ = v/f = 0.75 m.",
+  "id": "PHY-OW-1207"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "applied waves",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A pendulum clock taken from sea level to the top of a high mountain will",
+  "options": [
+   "run slow",
+   "stop",
+   "run fast",
+   "run at the same rate"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is run slow.",
+  "id": "PHY-OW-1208"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "oscillation scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A stretched string vibrates. If the tension is increased to sixteen times with all other quantities held constant, what happens to the fundamental frequency?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It becomes eight times as large",
+   "It becomes one-sixteenth of its value",
+   "It becomes four times as large"
+  ],
+  "answer": "D",
+  "solution": "fundamental frequency ∝ (tension)^(1/2), so changing the tension by a factor 16 changes the fundamental frequency by 16^(1/2) = 4.",
+  "id": "PHY-OW-1209"
+ },
+ {
+  "topic": "Oscillations & Waves",
+  "subtopic": "waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "When a wave passes from one medium to another, its frequency",
+  "options": [
+   "doubles",
+   "becomes zero",
+   "remains unchanged",
+   "changes"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is remains unchanged.",
+  "id": "PHY-OW-1210"
+ }
+]

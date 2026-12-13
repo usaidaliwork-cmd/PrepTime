@@ -1,0 +1,2402 @@
+[
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Solving quadratic equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $2x^{2}-6x+4=0$.",
+  "options": [
+   "$x=1,\\ 3$",
+   "$x=-1,\\ -2$",
+   "$x=2,\\ 2$",
+   "$x=1,\\ 2$"
+  ],
+  "answer": "D",
+  "solution": "Factorise: $2\\,(x-1)(x-2)=0$, so $x=1,\\ 2$.",
+  "id": "MATH-QE-1001"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Forming equations",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Which quadratic equation has roots $2$ and $8$?",
+  "options": [
+   "$x^{2}+10x+16=0$",
+   "$x^{2}-10x+17=0$",
+   "$x^{2}+10x-16=0$",
+   "$x^{2}-10x+16=0$"
+  ],
+  "answer": "D",
+  "solution": "$x^2-(\\text{sum})x+(\\text{product})=0$ with sum $10$ and product $16$ gives $x^{2}-10x+16=0$.",
+  "id": "MATH-QE-1002"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic formula",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Using the quadratic formula, the solutions of $x^{2}+8x-4=0$ are",
+  "options": [
+   "$x=-8\\pm4\\sqrt{5}$",
+   "$x=-4\\pm2\\sqrt{5}$",
+   "$x=4\\pm2\\sqrt{5}$",
+   "$x=-4\\pm3\\sqrt{2}$"
+  ],
+  "answer": "B",
+  "solution": "$D=80$, so $x=\\dfrac{-8\\pm\\sqrt{80}}{2}$, which simplifies to $-4\\pm2\\sqrt{5}$.",
+  "id": "MATH-QE-1003"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Discriminant",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the discriminant of $x^{2}-5x=0$.",
+  "options": [
+   "$25$",
+   "$24$",
+   "$\\dfrac{25}{2}$",
+   "$23$"
+  ],
+  "answer": "A",
+  "solution": "$D=b^2-4ac=(-5)^2-4(1)(0)=25$.",
+  "id": "MATH-QE-1004"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $2x^{2}+2x+7=0$ are",
+  "options": [
+   "rational and unequal",
+   "real and distinct",
+   "real and equal",
+   "complex (non-real) conjugates"
+  ],
+  "answer": "D",
+  "solution": "$D=2^2-4(2)(7)=-52$, so the roots are complex (non-real) conjugates.",
+  "id": "MATH-QE-1005"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Word problems",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The length of a rectangle exceeds its width by 7 cm and its area is 228 cm$^2$. Find the width.",
+  "options": [
+   "$15$",
+   "$6$",
+   "$12$",
+   "$14$"
+  ],
+  "answer": "C",
+  "solution": "$w(w+7)=228$ gives $w=12$ cm.",
+  "id": "MATH-QE-1006"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Discriminant",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the discriminant of $5x^{2}-9x+3=0$.",
+  "options": [
+   "$-21$",
+   "$63$",
+   "$21$",
+   "$\\dfrac{21}{2}$"
+  ],
+  "answer": "C",
+  "solution": "$D=b^2-4ac=(-9)^2-4(5)(3)=21$.",
+  "id": "MATH-QE-1007"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Word problems",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The product of two consecutive positive integers is 210. Find the larger integer.",
+  "options": [
+   "$-15$",
+   "$30$",
+   "$17$",
+   "$15$"
+  ],
+  "answer": "D",
+  "solution": "$n(n+1)=210$ gives $n=14$; the larger integer is $15$.",
+  "id": "MATH-QE-1008"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Sum and product of roots",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "If $\\alpha,\\beta$ are the roots of $5x^{2}-5x-8=0$, find $(\\alpha-\\beta)^2$.",
+  "options": [
+   "$\\dfrac{37}{5}$",
+   "$\\dfrac{5}{37}$",
+   "$\\dfrac{42}{5}$",
+   "$-\\dfrac{3}{5}$"
+  ],
+  "answer": "A",
+  "solution": "$(\\alpha-\\beta)^2=(\\alpha+\\beta)^2-4\\alpha\\beta=\\dfrac{37}{5}$.",
+  "id": "MATH-QE-1009"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic inequalities",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $x^{2}+3x-40<0$.",
+  "options": [
+   "$x<-8$",
+   "$x<-8\\ \\text{or}\\ x>5$",
+   "$-8<x<5$",
+   "$x>5$"
+  ],
+  "answer": "C",
+  "solution": "Roots are $-8$ and $5$. The parabola opens upward, so it is negative between the roots.",
+  "id": "MATH-QE-1010"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic formula",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Using the quadratic formula, the solutions of $3x^{2}+2x-2=0$ are",
+  "options": [
+   "$x=\\dfrac{-1\\pm\\sqrt{7}}{4}$",
+   "$x=\\dfrac{-1\\pm2}{3}$",
+   "$x=\\dfrac{-1\\pm\\sqrt{7}}{3}$",
+   "$x=\\dfrac{1\\pm\\sqrt{7}}{3}$"
+  ],
+  "answer": "C",
+  "solution": "$D=28$, so $x=\\dfrac{-2\\pm\\sqrt{28}}{6}$, which simplifies to $\\dfrac{-1\\pm\\sqrt{7}}{3}$.",
+  "id": "MATH-QE-1011"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic equations concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If the discriminant $b^2-4ac=0$, the roots are",
+  "options": [
+   "irrational",
+   "complex conjugates",
+   "real and distinct",
+   "real and equal"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is real and equal.",
+  "id": "MATH-QE-1012"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $x^{2}+5x-8=0$ are",
+  "options": [
+   "complex (non-real) conjugates",
+   "rational and unequal",
+   "irrational and unequal",
+   "real and equal"
+  ],
+  "answer": "C",
+  "solution": "$D=5^2-4(1)(-8)=57$, so the roots are irrational and unequal.",
+  "id": "MATH-QE-1013"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Word problems",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The product of a boy's age now and his age 2 years later is 24. Find his present age.",
+  "options": [
+   "$8$",
+   "$-4$",
+   "$\\dfrac{1}{4}$",
+   "$4$"
+  ],
+  "answer": "D",
+  "solution": "$x(x+2)=24$ gives $x=4$ years.",
+  "id": "MATH-QE-1014"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic formula",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Using the quadratic formula, the solutions of $x^{2}-7x-4=0$ are",
+  "options": [
+   "$x=\\dfrac{7\\pm\\sqrt{69}}{2}$",
+   "$x=\\dfrac{7\\pm\\sqrt{65}}{4}$",
+   "$x=\\dfrac{-7\\pm\\sqrt{65}}{2}$",
+   "$x=\\dfrac{7\\pm\\sqrt{65}}{2}$"
+  ],
+  "answer": "D",
+  "solution": "$D=65$, so $x=\\dfrac{7\\pm\\sqrt{65}}{2}$, which simplifies to $\\dfrac{7\\pm\\sqrt{65}}{2}$.",
+  "id": "MATH-QE-1015"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $x^{2}+4x+4=0$ are",
+  "options": [
+   "real and equal",
+   "rational and unequal",
+   "complex (non-real) conjugates",
+   "real and distinct"
+  ],
+  "answer": "A",
+  "solution": "$D=4^2-4(1)(4)=0$, so the roots are real and equal.",
+  "id": "MATH-QE-1016"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The vertex of the parabola $y=ax^2+bx+c$ has $x$-coordinate",
+  "options": [
+   "$-\\dfrac{b}{2a}$",
+   "$\\dfrac{c}{a}$",
+   "$-\\dfrac{b}{a}$",
+   "$\\dfrac{b}{2a}$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $-\\dfrac{b}{2a}$.",
+  "id": "MATH-QE-1017"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic equations concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A quadratic equation can have at most",
+  "options": [
+   "four roots",
+   "two roots",
+   "three roots",
+   "one root"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is two roots.",
+  "id": "MATH-QE-1018"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic equations concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A quadratic equation $ax^2+bx+c=0$ requires that",
+  "options": [
+   "$a=b$",
+   "$a\\neq0$",
+   "$b\\neq0$",
+   "$c\\neq0$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $a\\neq0$.",
+  "id": "MATH-QE-1019"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Solving quadratic equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $x^{2}-5x+4=0$.",
+  "options": [
+   "$x=1,\\ 5$",
+   "$x=-1,\\ -4$",
+   "$x=1,\\ 4$",
+   "$x=-1,\\ 4$"
+  ],
+  "answer": "C",
+  "solution": "Factorise: $(x-1)(x-4)=0$, so $x=1,\\ 4$.",
+  "id": "MATH-QE-1020"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Solving quadratic equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $x^{2}+3x-10=0$.",
+  "options": [
+   "$x=-2,\\ 5$",
+   "$x=2,\\ -4$",
+   "$x=-2,\\ -5$",
+   "$x=-5,\\ 2$"
+  ],
+  "answer": "D",
+  "solution": "Factorise: $(x-2)(x--5)=0$, so $x=2,\\ -5$.",
+  "id": "MATH-QE-1021"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $2x^{2}-2x+5=0$ are",
+  "options": [
+   "complex (non-real) conjugates",
+   "real and distinct",
+   "rational and unequal",
+   "real and equal"
+  ],
+  "answer": "A",
+  "solution": "$D=-2^2-4(2)(5)=-36$, so the roots are complex (non-real) conjugates.",
+  "id": "MATH-QE-1022"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic inequalities",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $x^{2}-11x+28<0$.",
+  "options": [
+   "$x<4$",
+   "$x<4\\ \\text{or}\\ x>7$",
+   "$4<x<7$",
+   "$-7<x<-4$"
+  ],
+  "answer": "C",
+  "solution": "Roots are $4$ and $7$. The parabola opens upward, so it is negative between the roots.",
+  "id": "MATH-QE-1023"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Word problems",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The length of a rectangle exceeds its width by 4 cm and its area is 192 cm$^2$. Find the width.",
+  "options": [
+   "$36$",
+   "$\\dfrac{1}{12}$",
+   "$12$",
+   "$9$"
+  ],
+  "answer": "C",
+  "solution": "$w(w+4)=192$ gives $w=12$ cm.",
+  "id": "MATH-QE-1024"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Sum and product of roots",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "If $\\alpha,\\beta$ are the roots of $3x^{2}-x+2=0$, find the sum of the roots.",
+  "options": [
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{4}{3}$",
+   "$\\dfrac{13}{9}$",
+   "$-\\dfrac{1}{3}$"
+  ],
+  "answer": "A",
+  "solution": "Sum $=-\\dfrac ba=\\dfrac{1}{3}$.",
+  "id": "MATH-QE-1025"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Discriminant",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the discriminant of $-x^{2}-4x-2=0$.",
+  "options": [
+   "$-8$",
+   "$16$",
+   "$8$",
+   "$24$"
+  ],
+  "answer": "C",
+  "solution": "$D=b^2-4ac=(-4)^2-4(-1)(-2)=8$.",
+  "id": "MATH-QE-1026"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Word problems",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The sum of two positive numbers is 14 and their product is 13. Find the smaller number.",
+  "options": [
+   "$1$",
+   "$2$",
+   "$0$",
+   "$4$"
+  ],
+  "answer": "A",
+  "solution": "The numbers are roots of $x^2-14x+13=0$, namely $1$ and $13$.",
+  "id": "MATH-QE-1027"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Conditions on roots",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "If $x=4$ is a root of $x^2+kx+1=0$, find $k$.",
+  "options": [
+   "$-\\dfrac{51}{4}$",
+   "$-\\dfrac{17}{4}$",
+   "$-\\dfrac{4}{17}$",
+   "$-\\dfrac{21}{4}$"
+  ],
+  "answer": "B",
+  "solution": "Substitute: $16+4k+1=0$, so $k=-\\dfrac{17}{4}$.",
+  "id": "MATH-QE-1028"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Discriminant",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the discriminant of $-2x^{2}+5x+3=0$.",
+  "options": [
+   "$47$",
+   "$49$",
+   "$37$",
+   "$\\dfrac{49}{2}$"
+  ],
+  "answer": "B",
+  "solution": "$D=b^2-4ac=(5)^2-4(-2)(3)=49$.",
+  "id": "MATH-QE-1029"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic equations concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The axis of symmetry of $y=ax^2+bx+c$ is",
+  "options": [
+   "$x=-\\dfrac{c}{a}$",
+   "$x=-\\dfrac{b}{2a}$",
+   "$y=-\\dfrac{b}{2a}$",
+   "$x=\\dfrac{b}{2a}$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $x=-\\dfrac{b}{2a}$.",
+  "id": "MATH-QE-1030"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $3x^{2}+4x-3=0$ are",
+  "options": [
+   "complex (non-real) conjugates",
+   "irrational and unequal",
+   "rational and unequal",
+   "real and equal"
+  ],
+  "answer": "B",
+  "solution": "$D=4^2-4(3)(-3)=52$, so the roots are irrational and unequal.",
+  "id": "MATH-QE-1031"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Forming equations",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Which quadratic equation has roots $-6$ and $-8$?",
+  "options": [
+   "$x^{2}+14x+48=0$",
+   "$x^{2}-14x-48=0$",
+   "$x^{2}+15x+48=0$",
+   "$x^{2}+14x+49=0$"
+  ],
+  "answer": "A",
+  "solution": "$x^2-(\\text{sum})x+(\\text{product})=0$ with sum $-14$ and product $48$ gives $x^{2}+14x+48=0$.",
+  "id": "MATH-QE-1032"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Discriminant",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the discriminant of $2x^{2}+4x-9=0$.",
+  "options": [
+   "$\\dfrac{1}{88}$",
+   "$90$",
+   "$52$",
+   "$88$"
+  ],
+  "answer": "D",
+  "solution": "$D=b^2-4ac=(4)^2-4(2)(-9)=88$.",
+  "id": "MATH-QE-1033"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Forming equations",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Which quadratic equation has roots $4$ and $-6$?",
+  "options": [
+   "$x^{2}+2x-24=0$",
+   "$x^{2}+2x+24=0$",
+   "$x^{2}+2x-23=0$",
+   "$x^{2}-2x+24=0$"
+  ],
+  "answer": "A",
+  "solution": "$x^2-(\\text{sum})x+(\\text{product})=0$ with sum $-2$ and product $-24$ gives $x^{2}+2x-24=0$.",
+  "id": "MATH-QE-1034"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Discriminant",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the discriminant of $3x^{2}+4x+2=0$.",
+  "options": [
+   "$-10$",
+   "$-4$",
+   "$-11$",
+   "$-8$"
+  ],
+  "answer": "D",
+  "solution": "$D=b^2-4ac=(4)^2-4(3)(2)=-8$.",
+  "id": "MATH-QE-1035"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Conditions on roots",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "Find $k$ so that $x^{2}+6x+k=0$ has equal roots.",
+  "options": [
+   "$36$",
+   "$18$",
+   "$\\dfrac{1}{9}$",
+   "$9$"
+  ],
+  "answer": "D",
+  "solution": "$D=6^2-4(1)k=0$ gives $k=9$.",
+  "id": "MATH-QE-1036"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Word problems",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A rectangular garden is 8 m by 11 m. A path of uniform width $x$ m is built around it and the new total area is 130 m$^2$. Find $x$.",
+  "options": [
+   "$\\dfrac{1}{2}$",
+   "$0$",
+   "$3$",
+   "$1$"
+  ],
+  "answer": "D",
+  "solution": "$(8+2x)(11+2x)=130$ gives $x=1$ m.",
+  "id": "MATH-QE-1037"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic equations concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The complex roots of a quadratic equation with real coefficients occur in",
+  "options": [
+   "reciprocal pairs always",
+   "conjugate pairs",
+   "equal pairs",
+   "negative pairs"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is conjugate pairs.",
+  "id": "MATH-QE-1038"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $3x^{2}-7x+3=0$ are",
+  "options": [
+   "complex (non-real) conjugates",
+   "rational and unequal",
+   "real and equal",
+   "irrational and unequal"
+  ],
+  "answer": "D",
+  "solution": "$D=-7^2-4(3)(3)=13$, so the roots are irrational and unequal.",
+  "id": "MATH-QE-1039"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Solving quadratic equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $x^{2}-x-6=0$.",
+  "options": [
+   "$x=-1,\\ 3$",
+   "$x=2,\\ -3$",
+   "$x=-2,\\ 4$",
+   "$x=-2,\\ 3$"
+  ],
+  "answer": "D",
+  "solution": "Factorise: $(x--2)(x-3)=0$, so $x=-2,\\ 3$.",
+  "id": "MATH-QE-1040"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Word problems",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A rectangular garden is 8 m by 11 m. A path of uniform width $x$ m is built around it and the new total area is 238 m$^2$. Find $x$.",
+  "options": [
+   "$5$",
+   "$2$",
+   "$3$",
+   "$6$"
+  ],
+  "answer": "C",
+  "solution": "$(8+2x)(11+2x)=238$ gives $x=3$ m.",
+  "id": "MATH-QE-1041"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Word problems",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The length of a rectangle exceeds its width by 1 cm and its area is 240 cm$^2$. Find the width.",
+  "options": [
+   "$-15$",
+   "$\\dfrac{15}{2}$",
+   "$15$",
+   "$45$"
+  ],
+  "answer": "C",
+  "solution": "$w(w+1)=240$ gives $w=15$ cm.",
+  "id": "MATH-QE-1042"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic formula",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Using the quadratic formula, the solutions of $x^{2}+7x-5=0$ are",
+  "options": [
+   "$x=\\dfrac{-7\\pm\\sqrt{73}}{2}$",
+   "$x=\\dfrac{7\\pm\\sqrt{69}}{2}$",
+   "$x=\\dfrac{-7\\pm\\sqrt{59}}{2}$",
+   "$x=\\dfrac{-7\\pm\\sqrt{69}}{2}$"
+  ],
+  "answer": "D",
+  "solution": "$D=69$, so $x=\\dfrac{-7\\pm\\sqrt{69}}{2}$, which simplifies to $\\dfrac{-7\\pm\\sqrt{69}}{2}$.",
+  "id": "MATH-QE-1043"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Conditions on roots",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "For what value(s) of $k$ does $x^2+kx+9=0$ have equal roots?",
+  "options": [
+   "$\\pm 3$",
+   "$\\pm 9$",
+   "$\\pm 6$",
+   "$6$"
+  ],
+  "answer": "C",
+  "solution": "Equal roots need $D=k^2-4(9)=0$, so $k=\\pm6$.",
+  "id": "MATH-QE-1044"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Conditions on roots",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "Find $k$ so that $3x^{2}+10x+k=0$ has equal roots.",
+  "options": [
+   "$25$",
+   "$\\dfrac{25}{3}$",
+   "$\\dfrac{34}{3}$",
+   "$\\dfrac{19}{3}$"
+  ],
+  "answer": "B",
+  "solution": "$D=10^2-4(3)k=0$ gives $k=\\dfrac{25}{3}$.",
+  "id": "MATH-QE-1045"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $x^{2}-5=0$ are",
+  "options": [
+   "real and equal",
+   "rational and unequal",
+   "complex (non-real) conjugates",
+   "irrational and unequal"
+  ],
+  "answer": "D",
+  "solution": "$D=0^2-4(1)(-5)=20$, so the roots are irrational and unequal.",
+  "id": "MATH-QE-1046"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic inequalities",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $x^{2}-14x+48>0$.",
+  "options": [
+   "$x<6$",
+   "$x<-8\\ \\text{or}\\ x>-6$",
+   "$6<x<8$",
+   "$x<6\\ \\text{or}\\ x>8$"
+  ],
+  "answer": "D",
+  "solution": "Roots are $6$ and $8$. The parabola opens upward, so it is positive outside between the roots.",
+  "id": "MATH-QE-1047"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic equations concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The method of solving $ax^2+bx+c=0$ by adding a constant to both sides to form a perfect square is called",
+  "options": [
+   "completing the square",
+   "substitution",
+   "cross multiplication",
+   "synthetic division"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is completing the square.",
+  "id": "MATH-QE-1048"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Word problems",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The length of a rectangle exceeds its width by 6 cm and its area is 280 cm$^2$. Find the width.",
+  "options": [
+   "$14$",
+   "$12$",
+   "$7$",
+   "$28$"
+  ],
+  "answer": "A",
+  "solution": "$w(w+6)=280$ gives $w=14$ cm.",
+  "id": "MATH-QE-1049"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic formula",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Using the quadratic formula, the solutions of $2x^{2}+6x-4=0$ are",
+  "options": [
+   "$x=\\dfrac{-3\\pm\\sqrt{17}}{2}$",
+   "$x=-3\\pm\\sqrt{17}$",
+   "$x=\\dfrac{-3\\pm\\sqrt{13}}{2}$",
+   "$x=\\dfrac{-3\\pm\\sqrt{17}}{3}$"
+  ],
+  "answer": "A",
+  "solution": "$D=68$, so $x=\\dfrac{-6\\pm\\sqrt{68}}{4}$, which simplifies to $\\dfrac{-3\\pm\\sqrt{17}}{2}$.",
+  "id": "MATH-QE-1050"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Solving quadratic equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $3x^{2}-2x-16=0$.",
+  "options": [
+   "$x=-1,\\ \\dfrac{8}{3}$",
+   "$x=2,\\ -\\dfrac{8}{3}$",
+   "$x=-2,\\ \\dfrac{8}{3}$",
+   "$x=-2,\\ \\dfrac{11}{3}$"
+  ],
+  "answer": "C",
+  "solution": "Factorise: $3\\,(x--2)(x-\\dfrac{8}{3})=0$, so $x=-2,\\ \\dfrac{8}{3}$.",
+  "id": "MATH-QE-1051"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Conditions on roots",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "Find $k$ so that $x^{2}+12x+k=0$ has equal roots.",
+  "options": [
+   "$36$",
+   "$34$",
+   "$35$",
+   "$-36$"
+  ],
+  "answer": "A",
+  "solution": "$D=12^2-4(1)k=0$ gives $k=36$.",
+  "id": "MATH-QE-1052"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic equations concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If the discriminant $b^2-4ac>0$, the roots are",
+  "options": [
+   "both zero",
+   "real and distinct",
+   "real and equal",
+   "complex conjugates"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is real and distinct.",
+  "id": "MATH-QE-1053"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic inequalities",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $x^{2}+7x+6<0$.",
+  "options": [
+   "$x<-6$",
+   "$x<-6\\ \\text{or}\\ x>-1$",
+   "$-6<x<-1$",
+   "$x>-1$"
+  ],
+  "answer": "C",
+  "solution": "Roots are $-6$ and $-1$. The parabola opens upward, so it is negative between the roots.",
+  "id": "MATH-QE-1054"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $3x^{2}-4x+2=0$ are",
+  "options": [
+   "rational and unequal",
+   "real and distinct",
+   "real and equal",
+   "complex (non-real) conjugates"
+  ],
+  "answer": "D",
+  "solution": "$D=-4^2-4(3)(2)=-8$, so the roots are complex (non-real) conjugates.",
+  "id": "MATH-QE-1055"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Sum and product of roots",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "If $\\alpha,\\beta$ are the roots of $x^{2}+2x-9=0$, find the sum of the roots.",
+  "options": [
+   "$18$",
+   "$-11$",
+   "$-2$",
+   "$-1$"
+  ],
+  "answer": "C",
+  "solution": "Sum $=-\\dfrac ba=-2$.",
+  "id": "MATH-QE-1056"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic equations concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The quadratic expression $x^2+x+1$ is",
+  "options": [
+   "negative for some $x$",
+   "always positive",
+   "always negative",
+   "zero at two points"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is always positive.",
+  "id": "MATH-QE-1057"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $3x^{2}-1=0$ are",
+  "options": [
+   "real and equal",
+   "rational and unequal",
+   "complex (non-real) conjugates",
+   "irrational and unequal"
+  ],
+  "answer": "D",
+  "solution": "$D=0^2-4(3)(-1)=12$, so the roots are irrational and unequal.",
+  "id": "MATH-QE-1058"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic equations concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If $a,b,c$ are rational and $b^2-4ac$ is a positive perfect square, the roots are",
+  "options": [
+   "equal",
+   "irrational",
+   "complex",
+   "rational and unequal"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is rational and unequal.",
+  "id": "MATH-QE-1059"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $x^{2}+5x-7=0$ are",
+  "options": [
+   "rational and unequal",
+   "complex (non-real) conjugates",
+   "irrational and unequal",
+   "real and equal"
+  ],
+  "answer": "C",
+  "solution": "$D=5^2-4(1)(-7)=53$, so the roots are irrational and unequal.",
+  "id": "MATH-QE-1060"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Solving quadratic equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $x^{2}-15x+56=0$.",
+  "options": [
+   "$x=7,\\ 8$",
+   "$x=-7,\\ 8$",
+   "$x=7,\\ 9$",
+   "$x=8,\\ 8$"
+  ],
+  "answer": "A",
+  "solution": "Factorise: $(x-7)(x-8)=0$, so $x=7,\\ 8$.",
+  "id": "MATH-QE-1061"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $3x^{2}-x=0$ are",
+  "options": [
+   "rational and unequal",
+   "real and equal",
+   "irrational and unequal",
+   "complex (non-real) conjugates"
+  ],
+  "answer": "A",
+  "solution": "$D=-1^2-4(3)(0)=1$, so the roots are rational and unequal.",
+  "id": "MATH-QE-1062"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Discriminant",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the discriminant of $3x^{2}-4x-1=0$.",
+  "options": [
+   "$84$",
+   "$28$",
+   "$56$",
+   "$31$"
+  ],
+  "answer": "B",
+  "solution": "$D=b^2-4ac=(-4)^2-4(3)(-1)=28$.",
+  "id": "MATH-QE-1063"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Conditions on roots",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "If the sum of the roots of $x^2+kx+7=0$ is $6$, find $k$.",
+  "options": [
+   "$-6$",
+   "$-8$",
+   "$-7$",
+   "$-\\dfrac{1}{6}$"
+  ],
+  "answer": "A",
+  "solution": "Sum $=-k=6$, so $k=-6$.",
+  "id": "MATH-QE-1064"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Word problems",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A stone thrown upward reaches height $h=40t-5t^2$ metres after $t$ seconds. At what time does it return to the ground?",
+  "options": [
+   "$8$",
+   "$24$",
+   "$7$",
+   "$11$"
+  ],
+  "answer": "A",
+  "solution": "$h=0$: $t(40-5t)=0$ gives $t=8$ s.",
+  "id": "MATH-QE-1065"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $3x^{2}-2x+8=0$ are",
+  "options": [
+   "rational and unequal",
+   "complex (non-real) conjugates",
+   "real and equal",
+   "real and distinct"
+  ],
+  "answer": "B",
+  "solution": "$D=-2^2-4(3)(8)=-92$, so the roots are complex (non-real) conjugates.",
+  "id": "MATH-QE-1066"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "For the roots $\\alpha,\\beta$ of $ax^2+bx+c=0$, the sum $\\alpha+\\beta$ equals",
+  "options": [
+   "$\\dfrac ca$",
+   "$\\dfrac ba$",
+   "$-\\dfrac ca$",
+   "$-\\dfrac ba$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $-\\dfrac ba$.",
+  "id": "MATH-QE-1067"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $3x^{2}+2x+5=0$ are",
+  "options": [
+   "real and distinct",
+   "complex (non-real) conjugates",
+   "real and equal",
+   "rational and unequal"
+  ],
+  "answer": "B",
+  "solution": "$D=2^2-4(3)(5)=-56$, so the roots are complex (non-real) conjugates.",
+  "id": "MATH-QE-1068"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic formula",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Using the quadratic formula, the solutions of $2x^{2}+6x-3=0$ are",
+  "options": [
+   "$x=\\dfrac{-3\\pm\\sqrt{15}}{3}$",
+   "$x=\\dfrac{-3\\pm4}{2}$",
+   "$x=-3\\pm\\sqrt{15}$",
+   "$x=\\dfrac{-3\\pm\\sqrt{15}}{2}$"
+  ],
+  "answer": "D",
+  "solution": "$D=60$, so $x=\\dfrac{-6\\pm\\sqrt{60}}{4}$, which simplifies to $\\dfrac{-3\\pm\\sqrt{15}}{2}$.",
+  "id": "MATH-QE-1069"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic inequalities",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $x^{2}-25<0$.",
+  "options": [
+   "$x<-5\\ \\text{or}\\ x>5$",
+   "$-5<x<5$",
+   "$x<-5$",
+   "$x>5$"
+  ],
+  "answer": "B",
+  "solution": "Roots are $-5$ and $5$. The parabola opens upward, so it is negative between the roots.",
+  "id": "MATH-QE-1070"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $3x^{2}+x+7=0$ are",
+  "options": [
+   "rational and unequal",
+   "real and distinct",
+   "complex (non-real) conjugates",
+   "real and equal"
+  ],
+  "answer": "C",
+  "solution": "$D=1^2-4(3)(7)=-83$, so the roots are complex (non-real) conjugates.",
+  "id": "MATH-QE-1071"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $x^{2}+2x+8=0$ are",
+  "options": [
+   "complex (non-real) conjugates",
+   "real and equal",
+   "rational and unequal",
+   "real and distinct"
+  ],
+  "answer": "A",
+  "solution": "$D=2^2-4(1)(8)=-28$, so the roots are complex (non-real) conjugates.",
+  "id": "MATH-QE-1072"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Conditions on roots",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "Find $k$ so that $2x^{2}+8x+k=0$ has equal roots.",
+  "options": [
+   "$24$",
+   "$8$",
+   "$16$",
+   "$10$"
+  ],
+  "answer": "B",
+  "solution": "$D=8^2-4(2)k=0$ gives $k=8$.",
+  "id": "MATH-QE-1073"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Forming equations",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Which quadratic equation has roots $-6$ and $-2$?",
+  "options": [
+   "$x^{2}+8x+13=0$",
+   "$x^{2}-8x-12=0$",
+   "$x^{2}+8x-12=0$",
+   "$x^{2}+8x+12=0$"
+  ],
+  "answer": "D",
+  "solution": "$x^2-(\\text{sum})x+(\\text{product})=0$ with sum $-8$ and product $12$ gives $x^{2}+8x+12=0$.",
+  "id": "MATH-QE-1074"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $3x^{2}-4x+4=0$ are",
+  "options": [
+   "real and equal",
+   "real and distinct",
+   "rational and unequal",
+   "complex (non-real) conjugates"
+  ],
+  "answer": "D",
+  "solution": "$D=-4^2-4(3)(4)=-32$, so the roots are complex (non-real) conjugates.",
+  "id": "MATH-QE-1075"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Forming equations",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Which quadratic equation has roots $8$ and $1$?",
+  "options": [
+   "$x^{2}-9x+9=0$",
+   "$x^{2}-9x+8=0$",
+   "$x^{2}-9x-8=0$",
+   "$x^{2}-8x+8=0$"
+  ],
+  "answer": "B",
+  "solution": "$x^2-(\\text{sum})x+(\\text{product})=0$ with sum $9$ and product $8$ gives $x^{2}-9x+8=0$.",
+  "id": "MATH-QE-1076"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Sum and product of roots",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "If $\\alpha,\\beta$ are the roots of $5x^{2}-6x+9=0$, find $\\alpha^2+\\beta^2$.",
+  "options": [
+   "$3$",
+   "$-\\dfrac{29}{25}$",
+   "$\\dfrac{126}{25}$",
+   "$-\\dfrac{54}{25}$"
+  ],
+  "answer": "D",
+  "solution": "$\\alpha^2+\\beta^2=(\\alpha+\\beta)^2-2\\alpha\\beta=-\\dfrac{54}{25}$.",
+  "id": "MATH-QE-1077"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic inequalities",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $x^{2}-x-2<0$.",
+  "options": [
+   "$-1<x<2$",
+   "$x<-1$",
+   "$-2<x<1$",
+   "$x>2$"
+  ],
+  "answer": "A",
+  "solution": "Roots are $-1$ and $2$. The parabola opens upward, so it is negative between the roots.",
+  "id": "MATH-QE-1078"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Sum and product of roots",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "If $\\alpha,\\beta$ are the roots of $3x^{2}-x-4=0$, find $\\dfrac1\\alpha+\\dfrac1\\beta$.",
+  "options": [
+   "$\\dfrac{1}{4}$",
+   "$\\dfrac{3}{4}$",
+   "$-\\dfrac{23}{9}$",
+   "$-\\dfrac{1}{4}$"
+  ],
+  "answer": "D",
+  "solution": "$\\dfrac{\\alpha+\\beta}{\\alpha\\beta}=-\\dfrac{1}{4}$.",
+  "id": "MATH-QE-1079"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Sum and product of roots",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "If $\\alpha,\\beta$ are the roots of $3x^{2}+5x-3=0$, find the sum of the roots.",
+  "options": [
+   "$-\\dfrac{8}{3}$",
+   "$-\\dfrac{2}{3}$",
+   "$-\\dfrac{5}{3}$",
+   "$-\\dfrac{3}{5}$"
+  ],
+  "answer": "C",
+  "solution": "Sum $=-\\dfrac ba=-\\dfrac{5}{3}$.",
+  "id": "MATH-QE-1080"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $2x^{2}+4x-5=0$ are",
+  "options": [
+   "rational and unequal",
+   "irrational and unequal",
+   "complex (non-real) conjugates",
+   "real and equal"
+  ],
+  "answer": "B",
+  "solution": "$D=4^2-4(2)(-5)=56$, so the roots are irrational and unequal.",
+  "id": "MATH-QE-1081"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Solving quadratic equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $x^{2}+8x+7=0$.",
+  "options": [
+   "$x=-7,\\ 1$",
+   "$x=-7,\\ -1$",
+   "$x=-7,\\ 0$",
+   "$x=7,\\ 1$"
+  ],
+  "answer": "B",
+  "solution": "Factorise: $(x--7)(x--1)=0$, so $x=-7,\\ -1$.",
+  "id": "MATH-QE-1082"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Conditions on roots",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "If the sum of the roots of $x^2+kx+7=0$ is $3$, find $k$.",
+  "options": [
+   "$-3$",
+   "$3$",
+   "$-\\dfrac{1}{3}$",
+   "$-6$"
+  ],
+  "answer": "A",
+  "solution": "Sum $=-k=3$, so $k=-3$.",
+  "id": "MATH-QE-1083"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Solving quadratic equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $x^{2}-9x+8=0$.",
+  "options": [
+   "$x=1,\\ 8$",
+   "$x=9,\\ 1$",
+   "$x=-8,\\ -1$",
+   "$x=8,\\ -1$"
+  ],
+  "answer": "A",
+  "solution": "Factorise: $(x-8)(x-1)=0$, so $x=8,\\ 1$.",
+  "id": "MATH-QE-1084"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $x^{2}+x-4=0$ are",
+  "options": [
+   "rational and unequal",
+   "complex (non-real) conjugates",
+   "irrational and unequal",
+   "real and equal"
+  ],
+  "answer": "C",
+  "solution": "$D=1^2-4(1)(-4)=17$, so the roots are irrational and unequal.",
+  "id": "MATH-QE-1085"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Discriminant",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the discriminant of $-2x^{2}+5x+1=0$.",
+  "options": [
+   "$33$",
+   "$99$",
+   "$66$",
+   "$34$"
+  ],
+  "answer": "A",
+  "solution": "$D=b^2-4ac=(5)^2-4(-2)(1)=33$.",
+  "id": "MATH-QE-1086"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Word problems",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The product of a boy's age now and his age 2 years later is 168. Find his present age.",
+  "options": [
+   "$14$",
+   "$12$",
+   "$\\dfrac{1}{12}$",
+   "$24$"
+  ],
+  "answer": "B",
+  "solution": "$x(x+2)=168$ gives $x=12$ years.",
+  "id": "MATH-QE-1087"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $x^{2}-4x+2=0$ are",
+  "options": [
+   "rational and unequal",
+   "irrational and unequal",
+   "complex (non-real) conjugates",
+   "real and equal"
+  ],
+  "answer": "B",
+  "solution": "$D=-4^2-4(1)(2)=8$, so the roots are irrational and unequal.",
+  "id": "MATH-QE-1088"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Conditions on roots",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "If $x=4$ is a root of $x^2+kx+8=0$, find $k$.",
+  "options": [
+   "$-6$",
+   "$-3$",
+   "$-5$",
+   "$-4$"
+  ],
+  "answer": "A",
+  "solution": "Substitute: $16+4k+8=0$, so $k=-6$.",
+  "id": "MATH-QE-1089"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Conditions on roots",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "If $x=-2$ is a root of $x^2+kx-2=0$, find $k$.",
+  "options": [
+   "$\\dfrac{1}{2}$",
+   "$1$",
+   "$-2$",
+   "$4$"
+  ],
+  "answer": "B",
+  "solution": "Substitute: $4+-2k+-2=0$, so $k=1$.",
+  "id": "MATH-QE-1090"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic equations concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The graph of $y=ax^2+bx+c$ with $a>0$ opens",
+  "options": [
+   "downward",
+   "upward",
+   "to the left",
+   "to the right"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is upward.",
+  "id": "MATH-QE-1091"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $3x^{2}+7=0$ are",
+  "options": [
+   "rational and unequal",
+   "real and distinct",
+   "complex (non-real) conjugates",
+   "real and equal"
+  ],
+  "answer": "C",
+  "solution": "$D=0^2-4(3)(7)=-84$, so the roots are complex (non-real) conjugates.",
+  "id": "MATH-QE-1092"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Discriminant",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the discriminant of $5x^{2}-8x+4=0$.",
+  "options": [
+   "$-13$",
+   "$-8$",
+   "$-14$",
+   "$-16$"
+  ],
+  "answer": "D",
+  "solution": "$D=b^2-4ac=(-8)^2-4(5)(4)=-16$.",
+  "id": "MATH-QE-1093"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "The minimum value of $ax^2+bx+c$ ($a>0$) is",
+  "options": [
+   "$-\\dfrac{b}{2a}$",
+   "$c-\\dfrac{b}{2a}$",
+   "$\\dfrac{b^2-4ac}{4a}$",
+   "$\\dfrac{4ac-b^2}{4a}$"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is $\\dfrac{4ac-b^2}{4a}$.",
+  "id": "MATH-QE-1094"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Forming equations",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Which quadratic equation has roots $0$ and $-7$?",
+  "options": [
+   "$x^{2}+7x+1=0$",
+   "$x^{2}+8x=0$",
+   "$x^{2}-7x=0$",
+   "$x^{2}+7x=0$"
+  ],
+  "answer": "D",
+  "solution": "$x^2-(\\text{sum})x+(\\text{product})=0$ with sum $-7$ and product $0$ gives $x^{2}+7x=0$.",
+  "id": "MATH-QE-1095"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Sum and product of roots",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "If $\\alpha,\\beta$ are the roots of $3x^{2}-4x-6=0$, find $\\dfrac1\\alpha+\\dfrac1\\beta$.",
+  "options": [
+   "$\\dfrac{1}{3}$",
+   "$-\\dfrac{3}{2}$",
+   "$-\\dfrac{2}{3}$",
+   "$\\dfrac{2}{3}$"
+  ],
+  "answer": "C",
+  "solution": "$\\dfrac{\\alpha+\\beta}{\\alpha\\beta}=-\\dfrac{2}{3}$.",
+  "id": "MATH-QE-1096"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic formula",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Using the quadratic formula, the solutions of $2x^{2}-4x-3=0$ are",
+  "options": [
+   "$x=\\dfrac{2\\pm\\sqrt{11}}{2}$",
+   "$x=\\dfrac{2\\pm\\sqrt{10}}{3}$",
+   "$x=\\dfrac{2\\pm\\sqrt{10}}{2}$",
+   "$x=2\\pm\\sqrt{10}$"
+  ],
+  "answer": "C",
+  "solution": "$D=40$, so $x=\\dfrac{4\\pm\\sqrt{40}}{4}$, which simplifies to $\\dfrac{2\\pm\\sqrt{10}}{2}$.",
+  "id": "MATH-QE-1097"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Discriminant",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the discriminant of $-2x^{2}-9x+5=0$.",
+  "options": [
+   "$122$",
+   "$121$",
+   "$118$",
+   "$120$"
+  ],
+  "answer": "B",
+  "solution": "$D=b^2-4ac=(-9)^2-4(-2)(5)=121$.",
+  "id": "MATH-QE-1098"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic equations concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "If the discriminant $b^2-4ac<0$, the roots are",
+  "options": [
+   "rational",
+   "real and equal",
+   "real and distinct",
+   "complex conjugates"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is complex conjugates.",
+  "id": "MATH-QE-1099"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Sum and product of roots",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "If $\\alpha,\\beta$ are the roots of $2x^{2}-2x-8=0$, find $(\\alpha-\\beta)^2$.",
+  "options": [
+   "$\\dfrac{1}{17}$",
+   "$17$",
+   "$18$",
+   "$-3$"
+  ],
+  "answer": "B",
+  "solution": "$(\\alpha-\\beta)^2=(\\alpha+\\beta)^2-4\\alpha\\beta=17$.",
+  "id": "MATH-QE-1100"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Forming equations",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Which quadratic equation has roots $8$ and $7$?",
+  "options": [
+   "$x^{2}+15x-56=0$",
+   "$x^{2}-15x+56=0$",
+   "$x^{2}+15x+56=0$",
+   "$x^{2}-15x+57=0$"
+  ],
+  "answer": "B",
+  "solution": "$x^2-(\\text{sum})x+(\\text{product})=0$ with sum $15$ and product $56$ gives $x^{2}-15x+56=0$.",
+  "id": "MATH-QE-1101"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Word problems",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The product of a boy's age now and his age 2 years later is 120. Find his present age.",
+  "options": [
+   "$5$",
+   "$20$",
+   "$10$",
+   "$9$"
+  ],
+  "answer": "C",
+  "solution": "$x(x+2)=120$ gives $x=10$ years.",
+  "id": "MATH-QE-1102"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Forming equations",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Which quadratic equation has roots $2$ and $3$?",
+  "options": [
+   "$x^{2}+5x-6=0$",
+   "$x^{2}-5x+6=0$",
+   "$x^{2}-4x+6=0$",
+   "$x^{2}-5x-6=0$"
+  ],
+  "answer": "B",
+  "solution": "$x^2-(\\text{sum})x+(\\text{product})=0$ with sum $5$ and product $6$ gives $x^{2}-5x+6=0$.",
+  "id": "MATH-QE-1103"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Sum and product of roots",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "If $\\alpha,\\beta$ are the roots of $5x^{2}+7x-8=0$, find $\\dfrac1\\alpha+\\dfrac1\\beta$.",
+  "options": [
+   "$\\dfrac{7}{8}$",
+   "$-\\dfrac{7}{8}$",
+   "$-3$",
+   "$\\dfrac{15}{8}$"
+  ],
+  "answer": "A",
+  "solution": "$\\dfrac{\\alpha+\\beta}{\\alpha\\beta}=\\dfrac{7}{8}$.",
+  "id": "MATH-QE-1104"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic formula",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Using the quadratic formula, the solutions of $2x^{2}+8x-4=0$ are",
+  "options": [
+   "$x=-2\\pm\\sqrt{2}$",
+   "$x=-2\\pm\\sqrt{6}$",
+   "$x=\\dfrac{-4\\pm5}{2}$",
+   "$x=-2\\pm\\sqrt{5}$"
+  ],
+  "answer": "B",
+  "solution": "$D=96$, so $x=\\dfrac{-8\\pm\\sqrt{96}}{4}$, which simplifies to $-2\\pm\\sqrt{6}$.",
+  "id": "MATH-QE-1105"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Solving quadratic equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $x^{2}-15x+54=0$.",
+  "options": [
+   "$x=6,\\ -9$",
+   "$x=6,\\ 9$",
+   "$x=-6,\\ -9$",
+   "$x=-6,\\ 9$"
+  ],
+  "answer": "B",
+  "solution": "Factorise: $(x-6)(x-9)=0$, so $x=6,\\ 9$.",
+  "id": "MATH-QE-1106"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $3x^{2}-6x-8=0$ are",
+  "options": [
+   "irrational and unequal",
+   "complex (non-real) conjugates",
+   "rational and unequal",
+   "real and equal"
+  ],
+  "answer": "A",
+  "solution": "$D=-6^2-4(3)(-8)=132$, so the roots are irrational and unequal.",
+  "id": "MATH-QE-1107"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic equations concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The graph of $y=ax^2+bx+c$ touches the $x$-axis at exactly one point when",
+  "options": [
+   "$b^2-4ac=0$",
+   "$b^2-4ac>0$",
+   "$b^2-4ac<0$",
+   "$c=0$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $b^2-4ac=0$.",
+  "id": "MATH-QE-1108"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic inequalities",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $x^{2}+3x-18<0$.",
+  "options": [
+   "$-3<x<6$",
+   "$x<-6$",
+   "$-6<x<3$",
+   "$x<-6\\ \\text{or}\\ x>3$"
+  ],
+  "answer": "C",
+  "solution": "Roots are $-6$ and $3$. The parabola opens upward, so it is negative between the roots.",
+  "id": "MATH-QE-1109"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic formula",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Using the quadratic formula, the solutions of $x^{2}+4x-1=0$ are",
+  "options": [
+   "$x=-4\\pm2\\sqrt{5}$",
+   "$x=\\dfrac{-2\\pm\\sqrt{5}}{2}$",
+   "$x=\\dfrac{-4\\pm3\\sqrt{2}}{2}$",
+   "$x=-2\\pm\\sqrt{5}$"
+  ],
+  "answer": "D",
+  "solution": "$D=20$, so $x=\\dfrac{-4\\pm\\sqrt{20}}{2}$, which simplifies to $-2\\pm\\sqrt{5}$.",
+  "id": "MATH-QE-1110"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Sum and product of roots",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "If $\\alpha,\\beta$ are the roots of $5x^{2}+x+9=0$, find $\\alpha^2+\\beta^2$.",
+  "options": [
+   "$-\\dfrac{89}{25}$",
+   "$-\\dfrac{9}{25}$",
+   "$-\\dfrac{25}{89}$",
+   "$\\dfrac{91}{25}$"
+  ],
+  "answer": "A",
+  "solution": "$\\alpha^2+\\beta^2=(\\alpha+\\beta)^2-2\\alpha\\beta=-\\dfrac{89}{25}$.",
+  "id": "MATH-QE-1111"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $2x^{2}-8x-5=0$ are",
+  "options": [
+   "irrational and unequal",
+   "complex (non-real) conjugates",
+   "real and equal",
+   "rational and unequal"
+  ],
+  "answer": "A",
+  "solution": "$D=-8^2-4(2)(-5)=104$, so the roots are irrational and unequal.",
+  "id": "MATH-QE-1112"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Sum and product of roots",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "If $\\alpha,\\beta$ are the roots of $2x^{2}-4=0$, find $\\alpha^2+\\beta^2$.",
+  "options": [
+   "$5$",
+   "$-2$",
+   "$4$",
+   "$\\dfrac{1}{4}$"
+  ],
+  "answer": "C",
+  "solution": "$\\alpha^2+\\beta^2=(\\alpha+\\beta)^2-2\\alpha\\beta=4$.",
+  "id": "MATH-QE-1113"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Word problems",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A stone thrown upward reaches height $h=20t-5t^2$ metres after $t$ seconds. At what time does it return to the ground?",
+  "options": [
+   "$4$",
+   "$-4$",
+   "$5$",
+   "$2$"
+  ],
+  "answer": "A",
+  "solution": "$h=0$: $t(20-5t)=0$ gives $t=4$ s.",
+  "id": "MATH-QE-1114"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic equations concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The roots of $ax^2+bx+c=0$ are equal in magnitude but opposite in sign when",
+  "options": [
+   "$c=0$",
+   "$b=0$",
+   "$a=0$",
+   "$a=c$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $b=0$.",
+  "id": "MATH-QE-1115"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Solving quadratic equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $x^{2}-6x-16=0$.",
+  "options": [
+   "$x=-2,\\ 8$",
+   "$x=8,\\ 2$",
+   "$x=-8,\\ -2$",
+   "$x=-8,\\ 2$"
+  ],
+  "answer": "A",
+  "solution": "Factorise: $(x-8)(x--2)=0$, so $x=8,\\ -2$.",
+  "id": "MATH-QE-1116"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Solving quadratic equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $x^{2}-7x+6=0$.",
+  "options": [
+   "$x=6,\\ 2$",
+   "$x=-6,\\ -1$",
+   "$x=7,\\ 1$",
+   "$x=1,\\ 6$"
+  ],
+  "answer": "D",
+  "solution": "Factorise: $(x-6)(x-1)=0$, so $x=6,\\ 1$.",
+  "id": "MATH-QE-1117"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $2x^{2}+6x-7=0$ are",
+  "options": [
+   "real and equal",
+   "complex (non-real) conjugates",
+   "rational and unequal",
+   "irrational and unequal"
+  ],
+  "answer": "D",
+  "solution": "$D=6^2-4(2)(-7)=92$, so the roots are irrational and unequal.",
+  "id": "MATH-QE-1118"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic equations concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A quadratic equation has one root zero when",
+  "options": [
+   "$a=0$",
+   "$b=0$",
+   "$c=0$",
+   "$b^2=4ac$"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is $c=0$.",
+  "id": "MATH-QE-1119"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Word problems",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A stone thrown upward reaches height $h=60t-5t^2$ metres after $t$ seconds. At what time does it return to the ground?",
+  "options": [
+   "$9$",
+   "$11$",
+   "$12$",
+   "$14$"
+  ],
+  "answer": "C",
+  "solution": "$h=0$: $t(60-5t)=0$ gives $t=12$ s.",
+  "id": "MATH-QE-1120"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Forming equations",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Which quadratic equation has roots $-8$ and $-2$?",
+  "options": [
+   "$x^{2}+10x+16=0$",
+   "$x^{2}-10x+16=0$",
+   "$x^{2}+11x+16=0$",
+   "$x^{2}+10x-16=0$"
+  ],
+  "answer": "A",
+  "solution": "$x^2-(\\text{sum})x+(\\text{product})=0$ with sum $-10$ and product $16$ gives $x^{2}+10x+16=0$.",
+  "id": "MATH-QE-1121"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Solving quadratic equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $x^{2}-5x-36=0$.",
+  "options": [
+   "$x=-4,\\ 10$",
+   "$x=-4,\\ -9$",
+   "$x=4,\\ 9$",
+   "$x=-4,\\ 9$"
+  ],
+  "answer": "D",
+  "solution": "Factorise: $(x--4)(x-9)=0$, so $x=-4,\\ 9$.",
+  "id": "MATH-QE-1122"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Word problems",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The sum of two positive numbers is 14 and their product is 45. Find the smaller number.",
+  "options": [
+   "$5$",
+   "$4$",
+   "$15$",
+   "$10$"
+  ],
+  "answer": "A",
+  "solution": "The numbers are roots of $x^2-14x+45=0$, namely $5$ and $9$.",
+  "id": "MATH-QE-1123"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Sum and product of roots",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "If $\\alpha,\\beta$ are the roots of $4x^{2}-8x-6=0$, find $(\\alpha-\\beta)^2$.",
+  "options": [
+   "$\\dfrac{1}{2}$",
+   "$10$",
+   "$-10$",
+   "$1$"
+  ],
+  "answer": "B",
+  "solution": "$(\\alpha-\\beta)^2=(\\alpha+\\beta)^2-4\\alpha\\beta=10$.",
+  "id": "MATH-QE-1124"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Forming equations",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Which quadratic equation has roots $7$ and $-2$?",
+  "options": [
+   "$x^{2}-5x-13=0$",
+   "$x^{2}-4x-14=0$",
+   "$x^{2}-5x-14=0$",
+   "$x^{2}+5x+14=0$"
+  ],
+  "answer": "C",
+  "solution": "$x^2-(\\text{sum})x+(\\text{product})=0$ with sum $5$ and product $-14$ gives $x^{2}-5x-14=0$.",
+  "id": "MATH-QE-1125"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Conditions on roots",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "If the sum of the roots of $x^2+kx+7=0$ is $-2$, find $k$.",
+  "options": [
+   "$1$",
+   "$2$",
+   "$-2$",
+   "$4$"
+  ],
+  "answer": "B",
+  "solution": "Sum $=-k=-2$, so $k=2$.",
+  "id": "MATH-QE-1126"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Forming equations",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Which quadratic equation has roots $-1$ and $6$?",
+  "options": [
+   "$x^{2}-5x-5=0$",
+   "$x^{2}-5x+6=0$",
+   "$x^{2}+5x+6=0$",
+   "$x^{2}-5x-6=0$"
+  ],
+  "answer": "D",
+  "solution": "$x^2-(\\text{sum})x+(\\text{product})=0$ with sum $5$ and product $-6$ gives $x^{2}-5x-6=0$.",
+  "id": "MATH-QE-1127"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Sum and product of roots",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "If $\\alpha,\\beta$ are the roots of $3x^{2}+9x+5=0$, find the sum of the roots.",
+  "options": [
+   "$-\\dfrac{4}{3}$",
+   "$\\dfrac{37}{3}$",
+   "$-3$",
+   "$-2$"
+  ],
+  "answer": "C",
+  "solution": "Sum $=-\\dfrac ba=-3$.",
+  "id": "MATH-QE-1128"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic inequalities",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $x^{2}+13x+42<0$.",
+  "options": [
+   "$-7<x<-6$",
+   "$x<-7\\ \\text{or}\\ x>-6$",
+   "$6<x<7$",
+   "$x>-6$"
+  ],
+  "answer": "A",
+  "solution": "Roots are $-7$ and $-6$. The parabola opens upward, so it is negative between the roots.",
+  "id": "MATH-QE-1129"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Solving quadratic equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $x^{2}-8x+12=0$.",
+  "options": [
+   "$x=2,\\ 7$",
+   "$x=-2,\\ -6$",
+   "$x=2,\\ 6$",
+   "$x=2,\\ -6$"
+  ],
+  "answer": "C",
+  "solution": "Factorise: $(x-2)(x-6)=0$, so $x=2,\\ 6$.",
+  "id": "MATH-QE-1130"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic formulae",
+  "difficulty": "easy",
+  "style": "Formula / identity",
+  "question": "$\\alpha^3+\\beta^3$ equals",
+  "options": [
+   "$(\\alpha+\\beta)^3-\\alpha\\beta$",
+   "$(\\alpha+\\beta)^3-3\\alpha\\beta(\\alpha+\\beta)$",
+   "$(\\alpha-\\beta)^3$",
+   "$(\\alpha+\\beta)^3+3\\alpha\\beta(\\alpha+\\beta)$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $(\\alpha+\\beta)^3-3\\alpha\\beta(\\alpha+\\beta)$.",
+  "id": "MATH-QE-1131"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Discriminant",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Find the discriminant of $x^{2}+x-8=0$.",
+  "options": [
+   "$31$",
+   "$33$",
+   "$99$",
+   "$35$"
+  ],
+  "answer": "B",
+  "solution": "$D=b^2-4ac=(1)^2-4(1)(-8)=33$.",
+  "id": "MATH-QE-1132"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Word problems",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "The length of a rectangle exceeds its width by 4 cm and its area is 221 cm$^2$. Find the width.",
+  "options": [
+   "$15$",
+   "$13$",
+   "$39$",
+   "$16$"
+  ],
+  "answer": "B",
+  "solution": "$w(w+4)=221$ gives $w=13$ cm.",
+  "id": "MATH-QE-1133"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Word problems",
+  "difficulty": "medium",
+  "style": "Applied / word problem",
+  "question": "A stone thrown upward reaches height $h=80t-5t^2$ metres after $t$ seconds. At what time does it return to the ground?",
+  "options": [
+   "$18$",
+   "$17$",
+   "$16$",
+   "$48$"
+  ],
+  "answer": "C",
+  "solution": "$h=0$: $t(80-5t)=0$ gives $t=16$ s.",
+  "id": "MATH-QE-1134"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $3x^{2}+4x-2=0$ are",
+  "options": [
+   "complex (non-real) conjugates",
+   "rational and unequal",
+   "real and equal",
+   "irrational and unequal"
+  ],
+  "answer": "D",
+  "solution": "$D=4^2-4(3)(-2)=40$, so the roots are irrational and unequal.",
+  "id": "MATH-QE-1135"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic formula",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Using the quadratic formula, the solutions of $2x^{2}-8x-4=0$ are",
+  "options": [
+   "$x=\\dfrac{4\\pm2\\sqrt{6}}{3}$",
+   "$x=4\\pm2\\sqrt{6}$",
+   "$x=2\\pm\\sqrt{6}$",
+   "$x=2\\pm\\sqrt{5}$"
+  ],
+  "answer": "C",
+  "solution": "$D=96$, so $x=\\dfrac{8\\pm\\sqrt{96}}{4}$, which simplifies to $2\\pm\\sqrt{6}$.",
+  "id": "MATH-QE-1136"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Solving quadratic equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $3x^{2}-31x+36=0$.",
+  "options": [
+   "$x=\\dfrac{4}{3},\\ 9$",
+   "$x=-\\dfrac{4}{3},\\ 9$",
+   "$x=\\dfrac{4}{3},\\ 10$",
+   "$x=\\dfrac{7}{3},\\ 9$"
+  ],
+  "answer": "A",
+  "solution": "Factorise: $3\\,(x-\\dfrac{4}{3})(x-9)=0$, so $x=\\dfrac{4}{3},\\ 9$.",
+  "id": "MATH-QE-1137"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $x^{2}+8x+6=0$ are",
+  "options": [
+   "real and equal",
+   "irrational and unequal",
+   "complex (non-real) conjugates",
+   "rational and unequal"
+  ],
+  "answer": "B",
+  "solution": "$D=8^2-4(1)(6)=40$, so the roots are irrational and unequal.",
+  "id": "MATH-QE-1138"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $x^{2}+3x-6=0$ are",
+  "options": [
+   "rational and unequal",
+   "complex (non-real) conjugates",
+   "real and equal",
+   "irrational and unequal"
+  ],
+  "answer": "D",
+  "solution": "$D=3^2-4(1)(-6)=33$, so the roots are irrational and unequal.",
+  "id": "MATH-QE-1139"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic formula",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Using the quadratic formula, the solutions of $x^{2}-6x-8=0$ are",
+  "options": [
+   "$x=-3\\pm\\sqrt{17}$",
+   "$x=3\\pm\\sqrt{17}$",
+   "$x=3\\pm1$",
+   "$x=3\\pm\\sqrt{13}$"
+  ],
+  "answer": "B",
+  "solution": "$D=68$, so $x=\\dfrac{6\\pm\\sqrt{68}}{2}$, which simplifies to $3\\pm\\sqrt{17}$.",
+  "id": "MATH-QE-1140"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic inequalities",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Solve the inequality $x^{2}-4x+3<0$.",
+  "options": [
+   "$x<1$",
+   "$1<x<3$",
+   "$-3<x<-1$",
+   "$x<1\\ \\text{or}\\ x>3$"
+  ],
+  "answer": "B",
+  "solution": "Roots are $1$ and $3$. The parabola opens upward, so it is negative between the roots.",
+  "id": "MATH-QE-1141"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Solving quadratic equations",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "Solve $x^{2}-12x+27=0$.",
+  "options": [
+   "$x=4,\\ 9$",
+   "$x=3,\\ 10$",
+   "$x=3,\\ 9$",
+   "$x=3,\\ -9$"
+  ],
+  "answer": "C",
+  "solution": "Factorise: $(x-3)(x-9)=0$, so $x=3,\\ 9$.",
+  "id": "MATH-QE-1142"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Forming equations",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Which quadratic equation has roots $-2$ and $-3$?",
+  "options": [
+   "$x^{2}+5x+6=0$",
+   "$x^{2}-5x+6=0$",
+   "$x^{2}+6x+6=0$",
+   "$x^{2}+5x+7=0$"
+  ],
+  "answer": "A",
+  "solution": "$x^2-(\\text{sum})x+(\\text{product})=0$ with sum $-5$ and product $6$ gives $x^{2}+5x+6=0$.",
+  "id": "MATH-QE-1143"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $2x^{2}+2x-6=0$ are",
+  "options": [
+   "irrational and unequal",
+   "rational and unequal",
+   "complex (non-real) conjugates",
+   "real and equal"
+  ],
+  "answer": "A",
+  "solution": "$D=2^2-4(2)(-6)=52$, so the roots are irrational and unequal.",
+  "id": "MATH-QE-1144"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $2x^{2}+3=0$ are",
+  "options": [
+   "real and distinct",
+   "rational and unequal",
+   "complex (non-real) conjugates",
+   "real and equal"
+  ],
+  "answer": "C",
+  "solution": "$D=0^2-4(2)(3)=-24$, so the roots are complex (non-real) conjugates.",
+  "id": "MATH-QE-1145"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Forming equations",
+  "difficulty": "medium",
+  "style": "Formula / identity",
+  "question": "Which quadratic equation has roots $-5$ and $-8$?",
+  "options": [
+   "$x^{2}+13x-40=0$",
+   "$x^{2}+13x+40=0$",
+   "$x^{2}+14x+40=0$",
+   "$x^{2}+13x+41=0$"
+  ],
+  "answer": "B",
+  "solution": "$x^2-(\\text{sum})x+(\\text{product})=0$ with sum $-13$ and product $40$ gives $x^{2}+13x+40=0$.",
+  "id": "MATH-QE-1146"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $2x^{2}+6x=0$ are",
+  "options": [
+   "complex (non-real) conjugates",
+   "rational and unequal",
+   "real and equal",
+   "irrational and unequal"
+  ],
+  "answer": "B",
+  "solution": "$D=6^2-4(2)(0)=36$, so the roots are rational and unequal.",
+  "id": "MATH-QE-1147"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic equations concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The cube roots of unity satisfy the quadratic equation",
+  "options": [
+   "$x^2+x+1=0$ (for the non-real roots)",
+   "$x^2-x+1=0$",
+   "$x^2-1=0$",
+   "$x^2+1=0$"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is $x^2+x+1=0$ (for the non-real roots).",
+  "id": "MATH-QE-1148"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Nature of roots",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "The roots of $x^{2}+3x-4=0$ are",
+  "options": [
+   "real and equal",
+   "irrational and unequal",
+   "complex (non-real) conjugates",
+   "rational and unequal"
+  ],
+  "answer": "D",
+  "solution": "$D=3^2-4(1)(-4)=25$, so the roots are rational and unequal.",
+  "id": "MATH-QE-1149"
+ },
+ {
+  "topic": "Quadratic Equations",
+  "subtopic": "Quadratic equations concepts",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A quadratic equation whose roots are reciprocals of each other has",
+  "options": [
+   "$c=0$",
+   "$c=a$",
+   "$c=-a$",
+   "$b=0$"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is $c=a$.",
+  "id": "MATH-QE-1150"
+ }
+]

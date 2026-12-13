@@ -1,0 +1,1922 @@
+[
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "EM waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Electromagnetic waves are",
+  "options": [
+   "stationary",
+   "longitudinal",
+   "mechanical",
+   "transverse"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is transverse.",
+  "id": "PHY-OE-1001"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optical fibre / TIR",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "Light travels along a glass optical fibre of refractive index 2.0 surrounded by air. What is the smallest angle of incidence at the wall of the fibre for total internal reflection?",
+  "options": [
+   "15°",
+   "30°",
+   "3°",
+   "60°"
+  ],
+  "answer": "B",
+  "solution": "sin θc = 1/n ⇒ θc = 30°.",
+  "id": "PHY-OE-1002"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optical fibre / TIR",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "Light travels along a glass optical fibre of refractive index 1.45 surrounded by air. What is the smallest angle of incidence at the wall of the fibre for total internal reflection?",
+  "options": [
+   "63.2°",
+   "46.4°",
+   "43.6°",
+   "21.8°"
+  ],
+  "answer": "C",
+  "solution": "sin θc = 1/n ⇒ θc = 43.6°.",
+  "id": "PHY-OE-1003"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "Light of fixed speed has f = c/λ. If the wavelength is tripled with all other quantities held constant, what happens to the frequency?",
+  "options": [
+   "It becomes one-ninth of its value",
+   "It becomes one-third of its value",
+   "It triples",
+   "It remains unchanged"
+  ],
+  "answer": "B",
+  "solution": "frequency ∝ (wavelength)^(-1), so changing the wavelength by a factor 3 changes the frequency by 3^(-1) = 1/3.",
+  "id": "PHY-OE-1004"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "EM waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Electromagnetic waves travel in vacuum with a speed of about",
+  "options": [
+   "340 m/s",
+   "3 × 10¹⁰ m/s",
+   "3 × 10⁶ m/s",
+   "3 × 10⁸ m/s"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is 3 × 10⁸ m/s.",
+  "id": "PHY-OE-1005"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "lens and mirror formula",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An object is placed 30 cm in front of a convex lens of focal length 12 cm. At what distance from it is the real image formed?",
+  "options": [
+   "40 cm",
+   "20 cm",
+   "8.57 cm",
+   "20.6 cm"
+  ],
+  "answer": "B",
+  "solution": "1/v = 1/f − 1/u ⇒ v = 20 cm.",
+  "id": "PHY-OE-1006"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "EM waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following electromagnetic waves has the highest frequency?",
+  "options": [
+   "Infrared",
+   "X-rays",
+   "Ultraviolet",
+   "Gamma rays"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is Gamma rays.",
+  "id": "PHY-OE-1007"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "physical and geometrical optics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A concave lens always forms",
+  "options": [
+   "a virtual, erect and diminished image",
+   "an image at infinity",
+   "a magnified real image",
+   "a real, inverted image"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is a virtual, erect and diminished image.",
+  "id": "PHY-OE-1008"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optics quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of intensity of radiation?",
+  "options": [
+   "dioptre (D)",
+   "W/m²",
+   "no unit",
+   "Hz"
+  ],
+  "answer": "B",
+  "solution": "Intensity of radiation has SI unit W/m².",
+  "id": "PHY-OE-1009"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "EM waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Radio waves are reflected by the",
+  "options": [
+   "stratosphere",
+   "ionosphere",
+   "ozone layer",
+   "troposphere only"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is ionosphere.",
+  "id": "PHY-OE-1010"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optics quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in dioptre (D)?",
+  "options": [
+   "power of a lens",
+   "refractive index",
+   "magnification",
+   "intensity of radiation"
+  ],
+  "answer": "A",
+  "solution": "The SI unit of power of a lens is dioptre (D).",
+  "id": "PHY-OE-1011"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "physical and geometrical optics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In Young's double-slit experiment, if the slit separation is reduced, the fringe spacing",
+  "options": [
+   "remains the same",
+   "decreases",
+   "increases",
+   "becomes zero"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is increases.",
+  "id": "PHY-OE-1012"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "applied optics",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A student sees a fringe pattern on a screen with monochromatic light and two narrow slits. Replacing the light with one of a longer wavelength makes the fringes",
+  "options": [
+   "wider apart",
+   "closer together",
+   "disappear",
+   "unchanged"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is wider apart.",
+  "id": "PHY-OE-1013"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optics quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in W/m²?",
+  "options": [
+   "frequency",
+   "intensity of radiation",
+   "wavelength",
+   "magnification"
+  ],
+  "answer": "B",
+  "solution": "The SI unit of intensity of radiation is W/m².",
+  "id": "PHY-OE-1014"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "grating",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "Light of wavelength 400 nm falls normally on a diffraction grating with 600 lines per mm. At what angle is the order n = 1 maximum observed?",
+  "options": [
+   "13.9°",
+   "28.7°",
+   "6.89°",
+   "16.5°"
+  ],
+  "answer": "A",
+  "solution": "d = 1/600 mm = 1670 nm; sinθ = nλ/d = 0.24, θ = 13.9°.",
+  "id": "PHY-OE-1015"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "In a Young's double-slit set-up, the fringe spacing is Δy = λL/d. If the slit separation is reduced to one-third with all other quantities held constant, what happens to the fringe spacing?",
+  "options": [
+   "It becomes six times as large",
+   "It becomes one-third of its value",
+   "It triples",
+   "It remains unchanged"
+  ],
+  "answer": "C",
+  "solution": "fringe spacing ∝ (slit separation)^(-1), so changing the slit separation by a factor 1/3 changes the fringe spacing by 1/3^(-1) = 3.",
+  "id": "PHY-OE-1016"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "physical and geometrical optics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A convex lens is also called a",
+  "options": [
+   "converging lens",
+   "cylindrical lens",
+   "diverging lens",
+   "plane lens"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is converging lens.",
+  "id": "PHY-OE-1017"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optics quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "What are the dimensions of magnification?",
+  "options": [
+   "dimensionless",
+   "L",
+   "L⁻¹",
+   "MT⁻³"
+  ],
+  "answer": "A",
+  "solution": "Dimensions of magnification: dimensionless.",
+  "id": "PHY-OE-1018"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "lens and mirror formula",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An object is placed 20 cm in front of a convex lens of focal length 12 cm. At what distance from it is the real image formed?",
+  "options": [
+   "32 cm",
+   "19.5 cm",
+   "7.5 cm",
+   "30 cm"
+  ],
+  "answer": "D",
+  "solution": "1/v = 1/f − 1/u ⇒ v = 30 cm.",
+  "id": "PHY-OE-1019"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "c = fλ",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "An infrared device operates at a wavelength of 500 nm. What is the period of the electromagnetic wave it emits? (Speed of light c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "6.0×10¹⁴ s",
+   "1.67×10⁻¹² s",
+   "1.67×10⁻¹⁸ s",
+   "1.67×10⁻¹⁵ s"
+  ],
+  "answer": "D",
+  "solution": "T = λ/c = 500×10⁻⁹/3×10⁸ = 1.67×10⁻¹⁵ s.",
+  "id": "PHY-OE-1020"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "physical and geometrical optics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The focal length of a plane mirror is",
+  "options": [
+   "infinite",
+   "one metre",
+   "zero",
+   "equal to its radius"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is infinite.",
+  "id": "PHY-OE-1021"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A light wave travels at v = c/n. If the refractive index is tripled with all other quantities held constant, what happens to the speed of light in the medium?",
+  "options": [
+   "It remains unchanged",
+   "It becomes one-ninth of its value",
+   "It becomes one-third of its value",
+   "It triples"
+  ],
+  "answer": "C",
+  "solution": "speed of light in the medium ∝ (refractive index)^(-1), so changing the refractive index by a factor 3 changes the speed of light in the medium by 3^(-1) = 1/3.",
+  "id": "PHY-OE-1022"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "applied optics",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A driver's wing mirror gives a wide field of view because it is",
+  "options": [
+   "concave",
+   "convex",
+   "cylindrical",
+   "plane"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is convex.",
+  "id": "PHY-OE-1023"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "c = fλ",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "An infrared device operates at a wavelength of 550 nm. What is the period of the electromagnetic wave it emits? (Speed of light c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "1.83×10⁻¹⁵ s",
+   "5.45×10¹⁴ s",
+   "1.83×10⁻¹⁸ s",
+   "1.83×10⁻¹² s"
+  ],
+  "answer": "A",
+  "solution": "T = λ/c = 550×10⁻⁹/3×10⁸ = 1.83×10⁻¹⁵ s.",
+  "id": "PHY-OE-1024"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "applied optics",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A dentist's mirror and a shaving mirror enlarge the image because they are",
+  "options": [
+   "prisms",
+   "convex mirrors",
+   "plane mirrors",
+   "concave mirrors"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is concave mirrors.",
+  "id": "PHY-OE-1025"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "lens and mirror formula",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An object is placed 60 cm in front of a convex lens of focal length 15 cm. What is the magnitude of the magnification of the real image?",
+  "options": [
+   "0.667",
+   "0.333",
+   "4",
+   "3"
+  ],
+  "answer": "B",
+  "solution": "v = 20 cm; |m| = v/u = 0.333.",
+  "id": "PHY-OE-1026"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "refraction",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "The refractive index of a transparent material is 1.2. What is the speed of light in it? (c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "3.0×10⁸ m/s",
+   "2.08×10⁸ m/s",
+   "2.5×10⁸ m/s",
+   "1.25×10⁸ m/s"
+  ],
+  "answer": "C",
+  "solution": "v = c/n = 3×10⁸/1.2 = 2.5×10⁸ m/s.",
+  "id": "PHY-OE-1027"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "double-slit fringe spacing",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In Young's double-slit experiment, light of wavelength 600 nm is used with a slit separation of 0.4 mm and a screen 3 m away. What is the fringe spacing on the screen?",
+  "options": [
+   "1.8 mm",
+   "4.5 mm",
+   "2.25 mm",
+   "0.0045 mm"
+  ],
+  "answer": "B",
+  "solution": "Δy = λL/d = 600×10⁻⁹×3/(0.4×10⁻³) = 4.5 mm.",
+  "id": "PHY-OE-1028"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "physical and geometrical optics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In Young's experiment the fringe spacing is",
+  "options": [
+   "λL/d",
+   "Ld/λ",
+   "λd/L",
+   "λ/Ld"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is λL/d.",
+  "id": "PHY-OE-1029"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "double-slit fringe spacing",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In Young's double-slit experiment, light of wavelength 600 nm is used with a slit separation of 0.25 mm and a screen 3 m away. What is the fringe spacing on the screen?",
+  "options": [
+   "3.6 mm",
+   "7.2 mm",
+   "14.4 mm",
+   "0.0072 mm"
+  ],
+  "answer": "B",
+  "solution": "Δy = λL/d = 600×10⁻⁹×3/(0.25×10⁻³) = 7.2 mm.",
+  "id": "PHY-OE-1030"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "physical and geometrical optics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "When white light passes through a prism, the colour deviated most is",
+  "options": [
+   "yellow",
+   "red",
+   "green",
+   "violet"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is violet.",
+  "id": "PHY-OE-1031"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "physical and geometrical optics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The power of a convex lens is",
+  "options": [
+   "positive",
+   "zero",
+   "imaginary",
+   "negative"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is positive.",
+  "id": "PHY-OE-1032"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optics quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of power of a lens?",
+  "options": [
+   "W/m²",
+   "m",
+   "no unit",
+   "dioptre (D)"
+  ],
+  "answer": "D",
+  "solution": "Power of a lens has SI unit dioptre (D).",
+  "id": "PHY-OE-1033"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "EM waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which colour of visible light has the highest frequency?",
+  "options": [
+   "Yellow",
+   "Violet",
+   "Red",
+   "Green"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is Violet.",
+  "id": "PHY-OE-1034"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "physical and geometrical optics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A diffraction grating produces a spectrum because",
+  "options": [
+   "different wavelengths are diffracted at different angles",
+   "light is polarised",
+   "light is refracted",
+   "light is absorbed"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is different wavelengths are diffracted at different angles.",
+  "id": "PHY-OE-1035"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "lens and mirror formula",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An object is placed 20 cm in front of a concave mirror of focal length 10 cm. At what distance from it is the real image formed?",
+  "options": [
+   "40 cm",
+   "6.67 cm",
+   "16.7 cm",
+   "20 cm"
+  ],
+  "answer": "D",
+  "solution": "1/v = 1/f − 1/u ⇒ v = 20 cm.",
+  "id": "PHY-OE-1036"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optics quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "What are the dimensions of power of a lens?",
+  "options": [
+   "L",
+   "T⁻¹",
+   "MT⁻³",
+   "L⁻¹"
+  ],
+  "answer": "D",
+  "solution": "Dimensions of power of a lens: L⁻¹.",
+  "id": "PHY-OE-1037"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "EM waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Gamma rays are produced by",
+  "options": [
+   "electrons in a metal",
+   "nuclear transitions",
+   "microwave ovens",
+   "vibrating strings"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is nuclear transitions.",
+  "id": "PHY-OE-1038"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "EM waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "In an electromagnetic wave the electric and magnetic fields are",
+  "options": [
+   "at 45° to each other",
+   "parallel to each other",
+   "parallel to the direction of propagation",
+   "perpendicular to each other and to the direction of propagation"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is perpendicular to each other and to the direction of propagation.",
+  "id": "PHY-OE-1039"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "c = fλ",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "An infrared device operates at a wavelength of 650 nm. What is the period of the electromagnetic wave it emits? (Speed of light c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "2.17×10⁻¹² s",
+   "4.62×10¹⁴ s",
+   "2.17×10⁻¹⁵ s",
+   "1.95×10⁻¹ s"
+  ],
+  "answer": "C",
+  "solution": "T = λ/c = 650×10⁻⁹/3×10⁸ = 2.17×10⁻¹⁵ s.",
+  "id": "PHY-OE-1040"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "double-slit fringe spacing",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In Young's double-slit experiment, light of wavelength 450 nm is used with a slit separation of 0.25 mm and a screen 1.5 m away. What is the fringe spacing on the screen?",
+  "options": [
+   "1.35 mm",
+   "0.0027 mm",
+   "0.675 mm",
+   "2.7 mm"
+  ],
+  "answer": "D",
+  "solution": "Δy = λL/d = 450×10⁻⁹×1.5/(0.25×10⁻³) = 2.7 mm.",
+  "id": "PHY-OE-1041"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "EM waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Electromagnetic waves were first predicted theoretically by",
+  "options": [
+   "Maxwell",
+   "Hertz",
+   "Faraday",
+   "Newton"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is Maxwell.",
+  "id": "PHY-OE-1042"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A light wave travels at v = c/n. If the refractive index is doubled with all other quantities held constant, what happens to the speed of light in the medium?",
+  "options": [
+   "It is halved",
+   "It becomes one-quarter of its value",
+   "It remains unchanged",
+   "It doubles"
+  ],
+  "answer": "A",
+  "solution": "speed of light in the medium ∝ (refractive index)^(-1), so changing the refractive index by a factor 2 changes the speed of light in the medium by 2^(-1) = 1/2.",
+  "id": "PHY-OE-1043"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "EM waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is used to detect infrared radiation?",
+  "options": [
+   "Mass spectrograph",
+   "Geiger counter",
+   "Thermopile",
+   "Cloud chamber"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is Thermopile.",
+  "id": "PHY-OE-1044"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "wavelength from frequency",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A radio transmitter operates at 100 MHz. What is the wavelength of the waves it emits? (Speed of light c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "3 m",
+   "0.03 m",
+   "0.333 m",
+   "3000 m"
+  ],
+  "answer": "A",
+  "solution": "λ = c/f = 3 m.",
+  "id": "PHY-OE-1045"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "applied optics",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "Sunscreen protects skin mainly by absorbing",
+  "options": [
+   "radio waves",
+   "gamma rays",
+   "infrared radiation",
+   "ultraviolet radiation"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is ultraviolet radiation.",
+  "id": "PHY-OE-1046"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "EM waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "When light passes from air into glass, its",
+  "options": [
+   "frequency increases",
+   "speed increases",
+   "frequency decreases",
+   "speed decreases and wavelength decreases, frequency unchanged"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is speed decreases and wavelength decreases, frequency unchanged.",
+  "id": "PHY-OE-1047"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optics quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the frequency?",
+  "options": [
+   "f = λ/c",
+   "f = c/λ²",
+   "f = c/λ",
+   "f = cλ"
+  ],
+  "answer": "C",
+  "solution": "Frequency = f = c/λ.",
+  "id": "PHY-OE-1048"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "refraction",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A ray of light in air strikes a glass-like surface of refractive index 1.5 at an angle of incidence of 60°. What is the angle of refraction?",
+  "options": [
+   "48°",
+   "54.7°",
+   "70.5°",
+   "35.3°"
+  ],
+  "answer": "D",
+  "solution": "sin r = sin i / n = 0.577, so r = 35.3°.",
+  "id": "PHY-OE-1049"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "EM wave fields",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In an electromagnetic wave in vacuum the magnetic field amplitude is 5 × 10⁻⁷ T. What is the electric field amplitude? (c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "37.5 V/m",
+   "150000 V/m",
+   "15 V/m",
+   "150 V/m"
+  ],
+  "answer": "D",
+  "solution": "E = cB = 3×10⁸ × 5×10⁻⁷ = 150 V/m.",
+  "id": "PHY-OE-1050"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "physical and geometrical optics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Total internal reflection is used in",
+  "options": [
+   "pinhole cameras only",
+   "plane mirrors",
+   "simple microscopes only",
+   "optical fibres"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is optical fibres.",
+  "id": "PHY-OE-1051"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optics quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the intensity of radiation?",
+  "options": [
+   "I = P/A",
+   "I = PA",
+   "I = A/P",
+   "I = P/A²"
+  ],
+  "answer": "A",
+  "solution": "Intensity of radiation = I = P/A.",
+  "id": "PHY-OE-1052"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "physical and geometrical optics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The central bright fringe in Young's experiment is formed where the path difference is",
+  "options": [
+   "λ/2",
+   "zero",
+   "2λ",
+   "λ/4"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is zero.",
+  "id": "PHY-OE-1053"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "double-slit fringe spacing",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In Young's double-slit experiment, light of wavelength 650 nm is used with a slit separation of 0.5 mm and a screen 1.5 m away. What is the fringe spacing on the screen?",
+  "options": [
+   "1.95 mm",
+   "3.9 mm",
+   "0.00195 mm",
+   "0.975 mm"
+  ],
+  "answer": "A",
+  "solution": "Δy = λL/d = 650×10⁻⁹×1.5/(0.5×10⁻³) = 1.95 mm.",
+  "id": "PHY-OE-1054"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "physical and geometrical optics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A person with myopia (short sight) is corrected by using",
+  "options": [
+   "a convex lens",
+   "a cylindrical lens",
+   "a plane mirror",
+   "a concave lens"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is a concave lens.",
+  "id": "PHY-OE-1055"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "applied optics",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A CD shows rainbow colours when tilted because the tracks act as",
+  "options": [
+   "a diffraction grating",
+   "a polariser",
+   "a mirror",
+   "a prism"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is a diffraction grating.",
+  "id": "PHY-OE-1056"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "EM waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following does NOT belong to the electromagnetic spectrum?",
+  "options": [
+   "Radio waves",
+   "X-rays",
+   "Gamma rays",
+   "Sound waves"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is Sound waves.",
+  "id": "PHY-OE-1057"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A light wave travels at v = c/n. If the refractive index is quadrupled with all other quantities held constant, what happens to the speed of light in the medium?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It becomes one-sixteenth of its value",
+   "It is halved",
+   "It remains unchanged"
+  ],
+  "answer": "A",
+  "solution": "speed of light in the medium ∝ (refractive index)^(-1), so changing the refractive index by a factor 4 changes the speed of light in the medium by 4^(-1) = 1/4.",
+  "id": "PHY-OE-1058"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "EM waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The energy carried by an electromagnetic wave is shared between",
+  "options": [
+   "neither field",
+   "electric and magnetic fields",
+   "electric field only",
+   "magnetic field only"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is electric and magnetic fields.",
+  "id": "PHY-OE-1059"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optics quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the power of a lens?",
+  "options": [
+   "P = f",
+   "P = f²",
+   "P = 1/f",
+   "P = 1/f²"
+  ],
+  "answer": "C",
+  "solution": "Power of a lens = P = 1/f.",
+  "id": "PHY-OE-1060"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "physical and geometrical optics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A student performs Young's double-slit experiment with green light, then replaces it with red light keeping everything else constant. The fringe spacing",
+  "options": [
+   "increases, with the central maximum unchanged in position",
+   "doubles and shifts by half a fringe",
+   "remains the same",
+   "decreases and the central maximum shifts"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is increases, with the central maximum unchanged in position.",
+  "id": "PHY-OE-1061"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "physical and geometrical optics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The focal length of a spherical mirror equals",
+  "options": [
+   "twice its radius",
+   "one-third of its radius",
+   "its radius of curvature",
+   "half its radius of curvature"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is half its radius of curvature.",
+  "id": "PHY-OE-1062"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "lens and mirror formula",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An object is placed 60 cm in front of a convex lens of focal length 12 cm. What is the magnitude of the magnification of the real image?",
+  "options": [
+   "0.25",
+   "5",
+   "1.25",
+   "0.5"
+  ],
+  "answer": "A",
+  "solution": "v = 15 cm; |m| = v/u = 0.25.",
+  "id": "PHY-OE-1063"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "physical and geometrical optics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Two sources produce sustained interference only if they are",
+  "options": [
+   "coherent",
+   "of different amplitudes",
+   "incoherent",
+   "of different frequencies"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is coherent.",
+  "id": "PHY-OE-1064"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "Malus' law",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Plane polarised light of intensity 20 W/m² passes through an analyser whose axis makes 30° with the polarisation direction. What is the transmitted intensity?",
+  "options": [
+   "5 W/m²",
+   "17.3 W/m²",
+   "10 W/m²",
+   "15 W/m²"
+  ],
+  "answer": "D",
+  "solution": "Malus' law: I = I₀cos²θ = 15 W/m².",
+  "id": "PHY-OE-1065"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optical fibre / TIR",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "Light travels along a glass optical fibre of refractive index 1.6 surrounded by air. What is the smallest angle of incidence at the wall of the fibre for total internal reflection?",
+  "options": [
+   "38.7°",
+   "51.3°",
+   "61.9°",
+   "19.3°"
+  ],
+  "answer": "A",
+  "solution": "sin θc = 1/n ⇒ θc = 38.7°.",
+  "id": "PHY-OE-1066"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "refraction",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A ray of light in air strikes a glass-like surface of refractive index 1.33 at an angle of incidence of 30°. What is the angle of refraction?",
+  "options": [
+   "67.9°",
+   "22.1°",
+   "41.7°",
+   "39.9°"
+  ],
+  "answer": "B",
+  "solution": "sin r = sin i / n = 0.376, so r = 22.1°.",
+  "id": "PHY-OE-1067"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optics quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the refractive index?",
+  "options": [
+   "n = cv",
+   "n = c/v",
+   "n = c/v²",
+   "n = v/c"
+  ],
+  "answer": "B",
+  "solution": "Refractive index = n = c/v.",
+  "id": "PHY-OE-1068"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "EM waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Microwaves are used in",
+  "options": [
+   "photography only",
+   "x-ray imaging",
+   "sterilising instruments only",
+   "radar and cooking"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is radar and cooking.",
+  "id": "PHY-OE-1069"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "applied optics",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A mobile phone communicates using",
+  "options": [
+   "ultraviolet rays",
+   "gamma rays",
+   "microwaves",
+   "X-rays"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is microwaves.",
+  "id": "PHY-OE-1070"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "physical and geometrical optics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Polarising sunglasses reduce glare from a wet horizontal road because they mainly block",
+  "options": [
+   "all polarisations equally",
+   "circularly polarised light only",
+   "horizontally polarised light",
+   "vertically polarised light"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is horizontally polarised light.",
+  "id": "PHY-OE-1071"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "Malus' law",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Plane polarised light of intensity 40 W/m² passes through an analyser whose axis makes 30° with the polarisation direction. What is the transmitted intensity?",
+  "options": [
+   "10 W/m²",
+   "30 W/m²",
+   "20 W/m²",
+   "34.6 W/m²"
+  ],
+  "answer": "B",
+  "solution": "Malus' law: I = I₀cos²θ = 30 W/m².",
+  "id": "PHY-OE-1072"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "EM wave fields",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In an electromagnetic wave in vacuum the magnetic field amplitude is 1 × 10⁻⁷ T. What is the electric field amplitude? (c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "30 V/m",
+   "30000 V/m",
+   "3 V/m",
+   "10 V/m"
+  ],
+  "answer": "A",
+  "solution": "E = cB = 3×10⁸ × 1×10⁻⁷ = 30 V/m.",
+  "id": "PHY-OE-1073"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "lens and mirror formula",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An object is placed 60 cm in front of a convex lens of focal length 15 cm. At what distance from it is the real image formed?",
+  "options": [
+   "27 cm",
+   "20 cm",
+   "12 cm",
+   "75 cm"
+  ],
+  "answer": "B",
+  "solution": "1/v = 1/f − 1/u ⇒ v = 20 cm.",
+  "id": "PHY-OE-1074"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A thin lens has power P = 1/f. If the focal length is reduced to one-third with all other quantities held constant, what happens to the power?",
+  "options": [
+   "It triples",
+   "It becomes six times as large",
+   "It becomes nine times as large",
+   "It remains unchanged"
+  ],
+  "answer": "A",
+  "solution": "power ∝ (focal length)^(-1), so changing the focal length by a factor 1/3 changes the power by 1/3^(-1) = 3.",
+  "id": "PHY-OE-1075"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "EM wave fields",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In an electromagnetic wave in vacuum the magnetic field amplitude is 8 × 10⁻⁷ T. What is the electric field amplitude? (c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "2.4 V/m",
+   "24 V/m",
+   "240000 V/m",
+   "240 V/m"
+  ],
+  "answer": "D",
+  "solution": "E = cB = 3×10⁸ × 8×10⁻⁷ = 240 V/m.",
+  "id": "PHY-OE-1076"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "physical and geometrical optics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A laser beam is",
+  "options": [
+   "incoherent and monochromatic",
+   "incoherent and white",
+   "coherent and monochromatic",
+   "coherent and white"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is coherent and monochromatic.",
+  "id": "PHY-OE-1077"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "wavelength from frequency",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A radio transmitter operates at 900 GHz. What is the wavelength of the waves it emits? (Speed of light c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "3.0×10³ m",
+   "2.7×10²⁰ m",
+   "3.33×10⁻¹ m",
+   "3.33×10⁻⁴ m"
+  ],
+  "answer": "D",
+  "solution": "λ = c/f = 3.33×10⁻⁴ m.",
+  "id": "PHY-OE-1078"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optics quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the magnification?",
+  "options": [
+   "m = uv",
+   "m = u/v",
+   "m = v/f",
+   "m = v/u (magnitude)"
+  ],
+  "answer": "D",
+  "solution": "Magnification = m = v/u (magnitude).",
+  "id": "PHY-OE-1079"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "In a Young's double-slit set-up, the fringe spacing is Δy = λL/d. If the wavelength is reduced to one-quarter with all other quantities held constant, what happens to the fringe spacing?",
+  "options": [
+   "It remains unchanged",
+   "It becomes one-eighth of its value",
+   "It becomes one-quarter of its value",
+   "It becomes one-sixteenth of its value"
+  ],
+  "answer": "C",
+  "solution": "fringe spacing ∝ (wavelength)^(1), so changing the wavelength by a factor 1/4 changes the fringe spacing by 1/4^(1) = 1/4.",
+  "id": "PHY-OE-1080"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "wavelength from frequency",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A radio transmitter operates at 2400 GHz. What is the wavelength of the waves it emits? (Speed of light c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "7.2×10²⁰ m",
+   "1.25×10⁻⁴ m",
+   "1.25×10⁻⁶ m",
+   "8.0×10³ m"
+  ],
+  "answer": "B",
+  "solution": "λ = c/f = 1.25×10⁻⁴ m.",
+  "id": "PHY-OE-1081"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "refraction",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A ray of light in air strikes a glass-like surface of refractive index 2.0 at an angle of incidence of 60°. What is the angle of refraction?",
+  "options": [
+   "30°",
+   "25.7°",
+   "51.3°",
+   "36°"
+  ],
+  "answer": "B",
+  "solution": "sin r = sin i / n = 0.433, so r = 25.7°.",
+  "id": "PHY-OE-1082"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "physical and geometrical optics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A convex mirror is used as a rear-view mirror because it",
+  "options": [
+   "forms real images",
+   "magnifies images",
+   "forms inverted images",
+   "gives a wider field of view"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is gives a wider field of view.",
+  "id": "PHY-OE-1083"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "lens and mirror formula",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "An object is placed 40 cm in front of a convex lens of focal length 10 cm. At what distance from it is the real image formed?",
+  "options": [
+   "30 cm",
+   "18 cm",
+   "26.7 cm",
+   "13.3 cm"
+  ],
+  "answer": "D",
+  "solution": "1/v = 1/f − 1/u ⇒ v = 13.3 cm.",
+  "id": "PHY-OE-1084"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "In a Young's double-slit set-up, the fringe spacing is Δy = λL/d. If the screen distance is reduced to one-third with all other quantities held constant, what happens to the fringe spacing?",
+  "options": [
+   "It remains unchanged",
+   "It triples",
+   "It becomes one-ninth of its value",
+   "It becomes one-third of its value"
+  ],
+  "answer": "D",
+  "solution": "fringe spacing ∝ (screen distance)^(1), so changing the screen distance by a factor 1/3 changes the fringe spacing by 1/3^(1) = 1/3.",
+  "id": "PHY-OE-1085"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "double-slit fringe spacing",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In Young's double-slit experiment, light of wavelength 500 nm is used with a slit separation of 0.5 mm and a screen 2 m away. What is the fringe spacing on the screen?",
+  "options": [
+   "0.002 mm",
+   "4 mm",
+   "2 mm",
+   "1 mm"
+  ],
+  "answer": "C",
+  "solution": "Δy = λL/d = 500×10⁻⁹×2/(0.5×10⁻³) = 2 mm.",
+  "id": "PHY-OE-1086"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "EM waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which colour of visible light has the longest wavelength?",
+  "options": [
+   "Red",
+   "Blue",
+   "Green",
+   "Violet"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is Red.",
+  "id": "PHY-OE-1087"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "EM waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following electromagnetic waves has the longest wavelength?",
+  "options": [
+   "Visible light",
+   "Radio waves",
+   "Microwaves",
+   "X-rays"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is Radio waves.",
+  "id": "PHY-OE-1088"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optics quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of frequency?",
+  "options": [
+   "m",
+   "W/m²",
+   "Hz",
+   "dioptre (D)"
+  ],
+  "answer": "C",
+  "solution": "Frequency has SI unit Hz.",
+  "id": "PHY-OE-1089"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "power of lens",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "What is the power of a lens whose focal length is 100 cm?",
+  "options": [
+   "2 D",
+   "0.5 D",
+   "1 D",
+   "10000 D"
+  ],
+  "answer": "C",
+  "solution": "P = 1/f(m) = 100/100 = 1 D.",
+  "id": "PHY-OE-1090"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "refraction",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "The refractive index of a transparent material is 2.0. What is the speed of light in it? (c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "7.5×10⁷ m/s",
+   "3.0×10⁸ m/s",
+   "1.5×10⁸ m/s",
+   "6.0×10⁸ m/s"
+  ],
+  "answer": "C",
+  "solution": "v = c/n = 3×10⁸/2.0 = 1.5×10⁸ m/s.",
+  "id": "PHY-OE-1091"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "EM waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Ultraviolet radiation is dangerous because it",
+  "options": [
+   "has very long wavelength",
+   "is not absorbed",
+   "has low energy photons",
+   "can damage living cells and skin"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is can damage living cells and skin.",
+  "id": "PHY-OE-1092"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "EM waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The ratio E/B for an electromagnetic wave in vacuum equals",
+  "options": [
+   "c²",
+   "zero",
+   "c",
+   "1/c"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is c.",
+  "id": "PHY-OE-1093"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "applied optics",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "Why does the sky appear blue on a clear day?",
+  "options": [
+   "Sunlight is blue",
+   "Air absorbs red light only",
+   "Shorter wavelengths are scattered more strongly by air molecules",
+   "Longer wavelengths are scattered more"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is Shorter wavelengths are scattered more strongly by air molecules.",
+  "id": "PHY-OE-1094"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "applied optics",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A security scanner that detects hidden metal objects in luggage commonly uses",
+  "options": [
+   "ultraviolet",
+   "radio waves only",
+   "X-rays",
+   "sound"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is X-rays.",
+  "id": "PHY-OE-1095"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "EM waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "X-rays are used in medicine for",
+  "options": [
+   "cooking",
+   "communicating",
+   "heating tissue gently",
+   "imaging bones"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is imaging bones.",
+  "id": "PHY-OE-1096"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "applied optics",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A remote control for a television uses",
+  "options": [
+   "infrared radiation",
+   "microwaves",
+   "X-rays",
+   "ultraviolet radiation"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is infrared radiation.",
+  "id": "PHY-OE-1097"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "physical and geometrical optics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Lasers are produced by",
+  "options": [
+   "radioactive decay",
+   "stimulated emission",
+   "spontaneous emission only",
+   "thermal emission"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is stimulated emission.",
+  "id": "PHY-OE-1098"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "c = fλ",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "An infrared device operates at a wavelength of 850 nm. What is the period of the electromagnetic wave it emits? (Speed of light c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "2.83×10⁻¹⁵ s",
+   "2.83×10⁻¹² s",
+   "2.55×10² s",
+   "3.53×10¹⁴ s"
+  ],
+  "answer": "A",
+  "solution": "T = λ/c = 850×10⁻⁹/3×10⁸ = 2.83×10⁻¹⁵ s.",
+  "id": "PHY-OE-1099"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "EM waves",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Arranged in order of increasing frequency, the correct sequence is",
+  "options": [
+   "radio, infrared, microwave, visible, X-ray",
+   "radio, microwave, infrared, visible, ultraviolet, X-ray, gamma",
+   "gamma, X-ray, ultraviolet, visible, infrared, microwave, radio",
+   "visible, infrared, radio, X-ray, gamma"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is radio, microwave, infrared, visible, ultraviolet, X-ray, gamma.",
+  "id": "PHY-OE-1100"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "c = fλ",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "An infrared device operates at a wavelength of 750 nm. What is the period of the electromagnetic wave it emits? (Speed of light c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "2.25×10⁻¹ s",
+   "4.0×10¹⁴ s",
+   "2.5×10⁻¹² s",
+   "2.5×10⁻¹⁵ s"
+  ],
+  "answer": "D",
+  "solution": "T = λ/c = 750×10⁻⁹/3×10⁸ = 2.5×10⁻¹⁵ s.",
+  "id": "PHY-OE-1101"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optics scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A thin lens has power P = 1/f. If the focal length is reduced to one-quarter with all other quantities held constant, what happens to the power?",
+  "options": [
+   "It becomes four times as large",
+   "It becomes sixteen times as large",
+   "It remains unchanged",
+   "It becomes one-quarter of its value"
+  ],
+  "answer": "A",
+  "solution": "power ∝ (focal length)^(-1), so changing the focal length by a factor 1/4 changes the power by 1/4^(-1) = 4.",
+  "id": "PHY-OE-1102"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "applied optics",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A diamond sparkles because its high refractive index gives",
+  "options": [
+   "no dispersion",
+   "no refraction",
+   "a small critical angle and much total internal reflection",
+   "a large critical angle"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is a small critical angle and much total internal reflection.",
+  "id": "PHY-OE-1103"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "physical and geometrical optics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Light is totally internally reflected when",
+  "options": [
+   "it passes from a denser to a rarer medium at an angle greater than the critical angle",
+   "it is refracted at 90°",
+   "the angle of incidence is zero",
+   "it passes from a rarer to a denser medium"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is it passes from a denser to a rarer medium at an angle greater than the critical angle.",
+  "id": "PHY-OE-1104"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optics quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in Hz?",
+  "options": [
+   "wavelength",
+   "refractive index",
+   "frequency",
+   "intensity of radiation"
+  ],
+  "answer": "C",
+  "solution": "The SI unit of frequency is Hz.",
+  "id": "PHY-OE-1105"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "power of lens",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "What is the power of a lens whose focal length is 10 cm?",
+  "options": [
+   "20 D",
+   "10 D",
+   "1000 D",
+   "5 D"
+  ],
+  "answer": "B",
+  "solution": "P = 1/f(m) = 100/10 = 10 D.",
+  "id": "PHY-OE-1106"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "physical and geometrical optics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "A concave mirror is used as a shaving mirror because it forms",
+  "options": [
+   "an inverted image",
+   "a diminished image",
+   "a real image",
+   "an enlarged, erect, virtual image when the face is close"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is an enlarged, erect, virtual image when the face is close.",
+  "id": "PHY-OE-1107"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "c = fλ",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A light source emits light of wavelength 750 nm. What is the frequency of this light? (Speed of light c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "2.5×10⁻¹⁵ Hz",
+   "4.0×10¹¹ Hz",
+   "4.0×10¹⁴ Hz",
+   "2.25×10² Hz"
+  ],
+  "answer": "C",
+  "solution": "f = c/λ = 3×10⁸/(750×10⁻⁹) = 4.0×10¹⁴ Hz.",
+  "id": "PHY-OE-1108"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optical fibre / TIR",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "Light travels along a glass optical fibre of refractive index 1.5 surrounded by air. What is the smallest angle of incidence at the wall of the fibre for total internal reflection?",
+  "options": [
+   "48.2°",
+   "41.8°",
+   "62.7°",
+   "20.9°"
+  ],
+  "answer": "B",
+  "solution": "sin θc = 1/n ⇒ θc = 41.8°.",
+  "id": "PHY-OE-1109"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "double-slit fringe spacing",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "In Young's double-slit experiment, light of wavelength 500 nm is used with a slit separation of 0.2 mm and a screen 2.5 m away. What is the fringe spacing on the screen?",
+  "options": [
+   "1.25 mm",
+   "12.5 mm",
+   "6.25 mm",
+   "0.00625 mm"
+  ],
+  "answer": "C",
+  "solution": "Δy = λL/d = 500×10⁻⁹×2.5/(0.2×10⁻³) = 6.25 mm.",
+  "id": "PHY-OE-1110"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "optics quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the wavelength?",
+  "options": [
+   "λ = c/f",
+   "λ = f/c",
+   "λ = cf",
+   "λ = c/f²"
+  ],
+  "answer": "A",
+  "solution": "Wavelength = λ = c/f.",
+  "id": "PHY-OE-1111"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "grating",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "Light of wavelength 500 nm falls normally on a diffraction grating with 600 lines per mm. At what angle is the order n = 2 maximum observed?",
+  "options": [
+   "8.63°",
+   "34°",
+   "18.4°",
+   "36.9°"
+  ],
+  "answer": "D",
+  "solution": "d = 1/600 mm = 1670 nm; sinθ = nλ/d = 0.6, θ = 36.9°.",
+  "id": "PHY-OE-1112"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "Malus' law",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "Plane polarised light of intensity 100 W/m² passes through an analyser whose axis makes 30° with the polarisation direction. What is the transmitted intensity?",
+  "options": [
+   "86.6 W/m²",
+   "75 W/m²",
+   "50 W/m²",
+   "25 W/m²"
+  ],
+  "answer": "B",
+  "solution": "Malus' law: I = I₀cos²θ = 75 W/m².",
+  "id": "PHY-OE-1113"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "physical and geometrical optics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The SI unit of power of a lens is the",
+  "options": [
+   "watt",
+   "dioptre",
+   "lux",
+   "metre"
+  ],
+  "answer": "B",
+  "solution": "Standard result: the correct option is dioptre.",
+  "id": "PHY-OE-1114"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "physical and geometrical optics",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The critical angle depends on",
+  "options": [
+   "the intensity of light",
+   "the colour of the container",
+   "the thickness of the medium",
+   "the refractive indices of the two media"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is the refractive indices of the two media.",
+  "id": "PHY-OE-1115"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "applied optics",
+  "difficulty": "medium",
+  "style": "Applied / scenario",
+  "question": "A swimming pool appears shallower than it really is because of",
+  "options": [
+   "refraction of light",
+   "reflection",
+   "polarisation",
+   "diffraction"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is refraction of light.",
+  "id": "PHY-OE-1116"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "wavelength from frequency",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A radio transmitter operates at 90 GHz. What is the wavelength of the waves it emits? (Speed of light c = 3.00 × 10⁸ m/s.)",
+  "options": [
+   "2.7×10¹⁹ m",
+   "3.0×10² m",
+   "3.33×10⁻⁵ m",
+   "3.33×10⁻³ m"
+  ],
+  "answer": "D",
+  "solution": "λ = c/f = 3.33×10⁻³ m.",
+  "id": "PHY-OE-1117"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "grating",
+  "difficulty": "hard",
+  "style": "Numerical calculation",
+  "question": "Light of wavelength 550 nm falls normally on a diffraction grating with 400 lines per mm. At what angle is the order n = 1 maximum observed?",
+  "options": [
+   "26.1°",
+   "15.4°",
+   "6.35°",
+   "12.7°"
+  ],
+  "answer": "D",
+  "solution": "d = 1/400 mm = 2500 nm; sinθ = nλ/d = 0.22, θ = 12.7°.",
+  "id": "PHY-OE-1118"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "refraction",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A ray of light in air strikes a glass-like surface of refractive index 1.5 at an angle of incidence of 45°. What is the angle of refraction?",
+  "options": [
+   "56.3°",
+   "36°",
+   "28.1°",
+   "67.5°"
+  ],
+  "answer": "C",
+  "solution": "sin r = sin i / n = 0.471, so r = 28.1°.",
+  "id": "PHY-OE-1119"
+ },
+ {
+  "topic": "Optics & EM Waves",
+  "subtopic": "power of lens",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "What is the power of a lens whose focal length is 25 cm?",
+  "options": [
+   "2500 D",
+   "4 D",
+   "8 D",
+   "0.25 D"
+  ],
+  "answer": "B",
+  "solution": "P = 1/f(m) = 100/25 = 4 D.",
+  "id": "PHY-OE-1120"
+ }
+]

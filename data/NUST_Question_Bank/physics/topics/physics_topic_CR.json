@@ -1,0 +1,482 @@
+[
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "angular momentum conservation",
+  "difficulty": "hard",
+  "style": "Applied / scenario",
+  "question": "A skater spinning at 4 rad/s with a moment of inertia of 5 kg·m² pulls in her arms so that the moment of inertia becomes 1 kg·m². What is her new angular speed?",
+  "options": [
+   "0.8 rad/s",
+   "10 rad/s",
+   "8 rad/s",
+   "20 rad/s"
+  ],
+  "answer": "D",
+  "solution": "I₁ω₁ = I₂ω₂ ⇒ ω₂ = 20 rad/s.",
+  "id": "PHY-CR-1001"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "period and frequency",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A particle moves uniformly in a circle of radius 0.5 m at 6.28 m/s. What is its time period? (Use π = 3.14.)",
+  "options": [
+   "0.5 s",
+   "0.25 s",
+   "1 s",
+   "0.0796 s"
+  ],
+  "answer": "A",
+  "solution": "T = 2πr/v = 2×3.14×0.5/6.28 = 0.5 s.",
+  "id": "PHY-CR-1002"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "v = ωr",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A particle moves in a circle of radius 1 m with a linear speed of 20 m/s. What is its angular speed?",
+  "options": [
+   "21 rad/s",
+   "10 rad/s",
+   "0.05 rad/s",
+   "20 rad/s"
+  ],
+  "answer": "D",
+  "solution": "ω = v/r = 20 rad/s.",
+  "id": "PHY-CR-1003"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "circular motion scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A body moves in a circle at angular speed ω. If the radius is increased ten-fold with all other quantities held constant, what happens to the linear speed?",
+  "options": [
+   "It becomes five times as large",
+   "It becomes one-tenth of its value",
+   "It remains unchanged",
+   "It becomes ten times as large"
+  ],
+  "answer": "D",
+  "solution": "linear speed ∝ (radius)^(1), so changing the radius by a factor 10 changes the linear speed by 10^(1) = 10.",
+  "id": "PHY-CR-1004"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "centripetal acceleration and force",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 2 kg body moves in a horizontal circle of radius 100 m at a constant speed of 30 m/s. What centripetal force acts on it?",
+  "options": [
+   "9 N",
+   "18 N",
+   "6000 N",
+   "180000 N"
+  ],
+  "answer": "B",
+  "solution": "F = mv²/r = 18 N.",
+  "id": "PHY-CR-1005"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "centripetal acceleration and force",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 1 kg body moves in a horizontal circle of radius 5 m at a constant speed of 5 m/s. What centripetal force acts on it?",
+  "options": [
+   "5 N",
+   "125 N",
+   "1 N",
+   "25 N"
+  ],
+  "answer": "A",
+  "solution": "F = mv²/r = 5 N.",
+  "id": "PHY-CR-1006"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "rotational quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "What are the dimensions of torque?",
+  "options": [
+   "ML²",
+   "ML²T⁻¹",
+   "LT⁻²",
+   "ML²T⁻²"
+  ],
+  "answer": "D",
+  "solution": "Dimensions of torque: ML²T⁻².",
+  "id": "PHY-CR-1007"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "circular motion",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "The time period of uniform circular motion is the time",
+  "options": [
+   "per radian",
+   "for half a revolution",
+   "per metre",
+   "for one complete revolution"
+  ],
+  "answer": "D",
+  "solution": "Standard result: the correct option is for one complete revolution.",
+  "id": "PHY-CR-1008"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "rotational quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the angular acceleration?",
+  "options": [
+   "α = ωΔt",
+   "α = Δω/Δt²",
+   "α = Δω/Δt",
+   "α = Δt/Δω"
+  ],
+  "answer": "C",
+  "solution": "Angular acceleration = α = Δω/Δt.",
+  "id": "PHY-CR-1009"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "rotational quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following is a scalar quantity?",
+  "options": [
+   "angular momentum",
+   "moment of inertia",
+   "angular velocity",
+   "angular acceleration"
+  ],
+  "answer": "B",
+  "solution": "Moment of inertia has magnitude only.",
+  "id": "PHY-CR-1010"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "torque and rotation",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A force of 5 N is applied perpendicular to a spanner at a distance of 1 m from the nut. What torque is produced?",
+  "options": [
+   "0.2 N·m",
+   "6 N·m",
+   "5 N·m",
+   "10 N·m"
+  ],
+  "answer": "C",
+  "solution": "τ = Fr = 5 N·m.",
+  "id": "PHY-CR-1011"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "v = ωr",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A point at a distance of 2 m from the axis of a rotating disc moves with an angular speed of 3 rad/s. What is its linear speed?",
+  "options": [
+   "6 m/s",
+   "0.667 m/s",
+   "1.5 m/s",
+   "5 m/s"
+  ],
+  "answer": "A",
+  "solution": "v = ωr = 6 m/s.",
+  "id": "PHY-CR-1012"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "circular motion",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Torque on a body is the rotational analogue of",
+  "options": [
+   "velocity",
+   "mass",
+   "force",
+   "momentum"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is force.",
+  "id": "PHY-CR-1013"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "rotational quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the moment of inertia?",
+  "options": [
+   "I = Σmr²",
+   "I = Σmr",
+   "I = Σm²r",
+   "I = Σm/r²"
+  ],
+  "answer": "A",
+  "solution": "Moment of inertia = I = Σmr².",
+  "id": "PHY-CR-1014"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "rotational quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the angular velocity?",
+  "options": [
+   "ω = r/v",
+   "ω = v/r²",
+   "ω = v/r",
+   "ω = vr"
+  ],
+  "answer": "C",
+  "solution": "Angular velocity = ω = v/r.",
+  "id": "PHY-CR-1015"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "rotational quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in kg·m²/s?",
+  "options": [
+   "angular acceleration",
+   "angular momentum",
+   "torque",
+   "centripetal acceleration"
+  ],
+  "answer": "B",
+  "solution": "The SI unit of angular momentum is kg·m²/s.",
+  "id": "PHY-CR-1016"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "angular momentum conservation",
+  "difficulty": "hard",
+  "style": "Applied / scenario",
+  "question": "A skater spinning at 2 rad/s with a moment of inertia of 8 kg·m² pulls in her arms so that the moment of inertia becomes 4 kg·m². What is her new angular speed?",
+  "options": [
+   "64 rad/s",
+   "4 rad/s",
+   "2 rad/s",
+   "6 rad/s"
+  ],
+  "answer": "B",
+  "solution": "I₁ω₁ = I₂ω₂ ⇒ ω₂ = 4 rad/s.",
+  "id": "PHY-CR-1017"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "rotational quantities",
+  "difficulty": "medium",
+  "style": "Formula / expression",
+  "question": "Which expression correctly gives the torque?",
+  "options": [
+   "τ = r/F",
+   "τ = rF sinθ",
+   "τ = F/r",
+   "τ = rF cosθ"
+  ],
+  "answer": "B",
+  "solution": "Torque = τ = rF sinθ.",
+  "id": "PHY-CR-1018"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "rotational quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Which of the following quantities is measured in m/s²?",
+  "options": [
+   "angular velocity",
+   "angular momentum",
+   "torque",
+   "centripetal acceleration"
+  ],
+  "answer": "D",
+  "solution": "The SI unit of centripetal acceleration is m/s².",
+  "id": "PHY-CR-1019"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "circular motion",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Angular displacement is measured in",
+  "options": [
+   "radians",
+   "degrees per second",
+   "metres",
+   "newtons"
+  ],
+  "answer": "A",
+  "solution": "Standard result: the correct option is radians.",
+  "id": "PHY-CR-1020"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "rpm conversion",
+  "difficulty": "easy",
+  "style": "Numerical calculation",
+  "question": "A wheel rotates at 300 revolutions per minute. What is its angular speed in rad/s? (Use π = 3.14.)",
+  "options": [
+   "5 rad/s",
+   "1880 rad/s",
+   "942 rad/s",
+   "31.4 rad/s"
+  ],
+  "answer": "D",
+  "solution": "ω = 2πn/60 = 2×3.14×300/60 = 31.4 rad/s.",
+  "id": "PHY-CR-1021"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "circular motion scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A body moves uniformly in a circle. If the angular speed is halved with all other quantities held constant, what happens to the centripetal acceleration?",
+  "options": [
+   "It becomes one-eighth of its value",
+   "It becomes one-quarter of its value",
+   "It becomes one-sixteenth of its value",
+   "It becomes four times as large"
+  ],
+  "answer": "B",
+  "solution": "centripetal acceleration ∝ (angular speed)^(2), so changing the angular speed by a factor 1/2 changes the centripetal acceleration by 1/2^(2) = 1/4.",
+  "id": "PHY-CR-1022"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "max speed on a curve",
+  "difficulty": "hard",
+  "style": "Applied / scenario",
+  "question": "A car rounds a flat circular bend of radius 40 m. The coefficient of friction between the tyres and road is 0.4. What is the maximum speed at which it can turn without skidding? (Use g = 9.8 m/s².)",
+  "options": [
+   "12.5 m/s",
+   "17.7 m/s",
+   "25 m/s",
+   "19.8 m/s"
+  ],
+  "answer": "A",
+  "solution": "μmg = mv²/r ⇒ v = √(μgr) = 12.5 m/s.",
+  "id": "PHY-CR-1023"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "circular motion scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A body moves uniformly in a circle. If the radius is halved with all other quantities held constant, what happens to the centripetal acceleration?",
+  "options": [
+   "It is halved",
+   "It doubles",
+   "It becomes one-quarter of its value",
+   "It remains unchanged"
+  ],
+  "answer": "A",
+  "solution": "centripetal acceleration ∝ (radius)^(1), so changing the radius by a factor 1/2 changes the centripetal acceleration by 1/2^(1) = 1/2.",
+  "id": "PHY-CR-1024"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "torque and rotation",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A torque of 20 N·m acts on a wheel whose moment of inertia is 5 kg·m². What is its angular acceleration?",
+  "options": [
+   "4 rad/s²",
+   "0.25 rad/s²",
+   "100 rad/s²",
+   "25 rad/s²"
+  ],
+  "answer": "A",
+  "solution": "α = τ/I = 4 rad/s².",
+  "id": "PHY-CR-1025"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "centripetal acceleration and force",
+  "difficulty": "medium",
+  "style": "Numerical calculation",
+  "question": "A 5 kg body moves in a horizontal circle of radius 2 m at a constant speed of 2 m/s. What centripetal force acts on it?",
+  "options": [
+   "10 N",
+   "40 N",
+   "5 N",
+   "20 N"
+  ],
+  "answer": "A",
+  "solution": "F = mv²/r = 10 N.",
+  "id": "PHY-CR-1026"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "rotational quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of angular momentum?",
+  "options": [
+   "m/s²",
+   "N·m",
+   "rad/s",
+   "kg·m²/s"
+  ],
+  "answer": "D",
+  "solution": "Angular momentum has SI unit kg·m²/s.",
+  "id": "PHY-CR-1027"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "rotational quantities",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "What is the SI unit of centripetal acceleration?",
+  "options": [
+   "rad/s",
+   "m/s²",
+   "kg·m²",
+   "N·m"
+  ],
+  "answer": "B",
+  "solution": "Centripetal acceleration has SI unit m/s².",
+  "id": "PHY-CR-1028"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "circular motion scaling",
+  "difficulty": "medium",
+  "style": "Concept / definition",
+  "question": "A body moves in a circle with centripetal force F = mv²/r. If the speed is quadrupled with all other quantities held constant, what happens to the centripetal force?",
+  "options": [
+   "It becomes one-quarter of its value",
+   "It remains unchanged",
+   "It becomes sixteen times as large",
+   "It becomes one-sixteenth of its value"
+  ],
+  "answer": "C",
+  "solution": "centripetal force ∝ (speed)^(2), so changing the speed by a factor 4 changes the centripetal force by 4^(2) = 16.",
+  "id": "PHY-CR-1029"
+ },
+ {
+  "topic": "Circular & Rotational Motion",
+  "subtopic": "circular motion",
+  "difficulty": "easy",
+  "style": "Concept / definition",
+  "question": "Centripetal force is",
+  "options": [
+   "a force acting along the tangent",
+   "a force that increases speed",
+   "the net inward force needed to keep circular motion",
+   "an additional force acting outward"
+  ],
+  "answer": "C",
+  "solution": "Standard result: the correct option is the net inward force needed to keep circular motion.",
+  "id": "PHY-CR-1030"
+ }
+]

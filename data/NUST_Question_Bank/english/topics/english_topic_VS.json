@@ -1,0 +1,4952 @@
+[
+ {
+  "id": "ENG-VS-1001",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does 'pragmatic' mean?",
+  "options": [
+   "Doubtful about whether something is true",
+   "Unrealistic and impractical",
+   "Only average; not very good",
+   "Dealing with things in a practical way"
+  ],
+  "answer": "D",
+  "solution": "'pragmatic' means dealing with things in a practical way."
+ },
+ {
+  "id": "ENG-VS-1002",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does the word 'hostile' mean?",
+  "options": [
+   "Friendly and welcoming",
+   "Extremely large in area",
+   "Unfriendly and ready to oppose",
+   "Refusing to change one's mind"
+  ],
+  "answer": "C",
+  "solution": "'hostile' means unfriendly and ready to oppose."
+ },
+ {
+  "id": "ENG-VS-1003",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "The word 'vanish' most nearly means:",
+  "options": [
+   "To make louder or greater",
+   "To feel deep sorrow for a loss",
+   "To appear",
+   "To disappear suddenly"
+  ],
+  "answer": "D",
+  "solution": "'vanish' means to disappear suddenly."
+ },
+ {
+  "id": "ENG-VS-1004",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does 'impartial' mean?",
+  "options": [
+   "Treating all sides equally; fair",
+   "Able to move quickly and easily",
+   "Favouring one side",
+   "Modest and not proud"
+  ],
+  "answer": "A",
+  "solution": "'impartial' means treating all sides equally; fair."
+ },
+ {
+  "id": "ENG-VS-1005",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "hard",
+  "question": "What does the word 'hypocrisy' mean?",
+  "options": [
+   "Honest and sincere behaviour",
+   "Pretending to have virtues one does not have",
+   "A polite expression of praise",
+   "A strong desire to achieve something"
+  ],
+  "answer": "B",
+  "solution": "'hypocrisy' means pretending to have virtues one does not have."
+ },
+ {
+  "id": "ENG-VS-1006",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "The word 'persevere' most nearly means:",
+  "options": [
+   "To give up easily",
+   "To keep trying despite difficulty",
+   "To clear of blame or suspicion",
+   "To openly refuse to obey"
+  ],
+  "answer": "B",
+  "solution": "'persevere' means to keep trying despite difficulty."
+ },
+ {
+  "id": "ENG-VS-1007",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "What does 'sturdy' mean?",
+  "options": [
+   "Weak and easily broken",
+   "Widely known and admired",
+   "Full of eager enthusiasm for a cause",
+   "Strongly built and durable"
+  ],
+  "answer": "D",
+  "solution": "'sturdy' means strongly built and durable."
+ },
+ {
+  "id": "ENG-VS-1008",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does the word 'futile' mean?",
+  "options": [
+   "Done on purpose",
+   "Very skilled at something",
+   "Pointless because it cannot succeed",
+   "Useful and successful"
+  ],
+  "answer": "C",
+  "solution": "'futile' means pointless because it cannot succeed."
+ },
+ {
+  "id": "ENG-VS-1009",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "The word 'chronic' most nearly means:",
+  "options": [
+   "Enough for a purpose",
+   "Lasting for a short time",
+   "Very poor",
+   "Lasting for a long time"
+  ],
+  "answer": "D",
+  "solution": "'chronic' means lasting for a long time."
+ },
+ {
+  "id": "ENG-VS-1010",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does 'procrastinate' mean?",
+  "options": [
+   "To understand after careful thought",
+   "To come out and become visible",
+   "To delay doing something",
+   "To do something promptly"
+  ],
+  "answer": "C",
+  "solution": "'procrastinate' means to delay doing something."
+ },
+ {
+  "id": "ENG-VS-1011",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does the word 'adversity' mean?",
+  "options": [
+   "Good fortune and success",
+   "A modest view of oneself",
+   "The quality of being clear",
+   "Difficulty or misfortune"
+  ],
+  "answer": "D",
+  "solution": "'adversity' means difficulty or misfortune."
+ },
+ {
+  "id": "ENG-VS-1012",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "The word 'ornate' most nearly means:",
+  "options": [
+   "Suggesting that something bad will happen",
+   "Easily fooled or persuaded",
+   "Plain and undecorated",
+   "Heavily decorated"
+  ],
+  "answer": "D",
+  "solution": "'ornate' means heavily decorated."
+ },
+ {
+  "id": "ENG-VS-1013",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does 'stagnant' mean?",
+  "options": [
+   "Flowing and fresh",
+   "Acting without thinking about the danger",
+   "Not flowing or moving; stale",
+   "Very skilled at something"
+  ],
+  "answer": "C",
+  "solution": "'stagnant' means not flowing or moving; stale."
+ },
+ {
+  "id": "ENG-VS-1014",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "What does the word 'rival' mean?",
+  "options": [
+   "A modest view of oneself",
+   "A partner or supporter",
+   "Disagreement between people",
+   "A person competing with another"
+  ],
+  "answer": "D",
+  "solution": "'rival' means a person competing with another."
+ },
+ {
+  "id": "ENG-VS-1015",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "The word 'arrogant' most nearly means:",
+  "options": [
+   "Having an exaggerated sense of one's own importance",
+   "Modest and humble",
+   "Logical and consistent",
+   "Producing a great deal"
+  ],
+  "answer": "A",
+  "solution": "'arrogant' means having an exaggerated sense of one's own importance."
+ },
+ {
+  "id": "ENG-VS-1016",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does 'deficit' mean?",
+  "options": [
+   "The amount by which something is too small",
+   "Lack of courage",
+   "A complete and humiliating failure",
+   "An amount that is more than needed"
+  ],
+  "answer": "A",
+  "solution": "'deficit' means the amount by which something is too small."
+ },
+ {
+  "id": "ENG-VS-1017",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "hard",
+  "question": "What does the word 'contemptuous' mean?",
+  "options": [
+   "Shining brightly",
+   "Only average; not very good",
+   "Showing respect and admiration",
+   "Showing a lack of respect"
+  ],
+  "answer": "D",
+  "solution": "'contemptuous' means showing a lack of respect."
+ },
+ {
+  "id": "ENG-VS-1018",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "The word 'retain' most nearly means:",
+  "options": [
+   "To delay doing something",
+   "To stay longer than needed",
+   "To continue to have; to keep",
+   "To give up or lose"
+  ],
+  "answer": "C",
+  "solution": "'retain' means to continue to have; to keep."
+ },
+ {
+  "id": "ENG-VS-1019",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does 'spurious' mean?",
+  "options": [
+   "Not clearly expressed or understood",
+   "Not genuine; false",
+   "Having many small, complex parts",
+   "Genuine and real"
+  ],
+  "answer": "B",
+  "solution": "'spurious' means not genuine; false."
+ },
+ {
+  "id": "ENG-VS-1020",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "What does the word 'tedious' mean?",
+  "options": [
+   "Boring because it is long or slow",
+   "Belonging to a very distant past",
+   "Not clearly expressed or understood",
+   "Interesting and exciting"
+  ],
+  "answer": "A",
+  "solution": "'tedious' means boring because it is long or slow."
+ },
+ {
+  "id": "ENG-VS-1021",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "The word 'modest' most nearly means:",
+  "options": [
+   "Boastful and proud",
+   "Not boastful about one's abilities",
+   "Bad-tempered and silent",
+   "Able to produce plenty of crops"
+  ],
+  "answer": "B",
+  "solution": "'modest' means not boastful about one's abilities."
+ },
+ {
+  "id": "ENG-VS-1022",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "What does 'courtesy' mean?",
+  "options": [
+   "Rude behaviour",
+   "A strong desire to achieve something",
+   "Something that blocks progress",
+   "Polite behaviour"
+  ],
+  "answer": "D",
+  "solution": "'courtesy' means polite behaviour."
+ },
+ {
+  "id": "ENG-VS-1023",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does the word 'eccentric' mean?",
+  "options": [
+   "Normal and conventional",
+   "Widely known and admired",
+   "Unusual and slightly strange in behaviour",
+   "Sudden and unexpected"
+  ],
+  "answer": "C",
+  "solution": "'eccentric' means unusual and slightly strange in behaviour."
+ },
+ {
+  "id": "ENG-VS-1024",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "The word 'augment' most nearly means:",
+  "options": [
+   "To make greater in size or amount",
+   "To refuse to accept",
+   "To officially put an end to",
+   "To make smaller"
+  ],
+  "answer": "A",
+  "solution": "'augment' means to make greater in size or amount."
+ },
+ {
+  "id": "ENG-VS-1025",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "What does 'fragile' mean?",
+  "options": [
+   "Belonging to a very distant past",
+   "Strong and hard to break",
+   "Not allowing light to pass through",
+   "Easily broken or damaged"
+  ],
+  "answer": "D",
+  "solution": "'fragile' means easily broken or damaged."
+ },
+ {
+  "id": "ENG-VS-1026",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does the word 'hostility' mean?",
+  "options": [
+   "Skill in dealing with people without offending",
+   "A shortage of something",
+   "Unfriendly or aggressive feeling",
+   "Friendly feeling"
+  ],
+  "answer": "C",
+  "solution": "'hostility' means unfriendly or aggressive feeling."
+ },
+ {
+  "id": "ENG-VS-1027",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "The word 'contradict' most nearly means:",
+  "options": [
+   "To agree with",
+   "To stay longer than needed",
+   "To come out and become visible",
+   "To say the opposite of what was said"
+  ],
+  "answer": "D",
+  "solution": "'contradict' means to say the opposite of what was said."
+ },
+ {
+  "id": "ENG-VS-1028",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "What does 'compliment' mean?",
+  "options": [
+   "Feeling sympathy for the suffering of others",
+   "A polite expression of praise",
+   "A rude remark",
+   "A strong desire to achieve something"
+  ],
+  "answer": "B",
+  "solution": "'compliment' means a polite expression of praise."
+ },
+ {
+  "id": "ENG-VS-1029",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does the word 'curtail' mean?",
+  "options": [
+   "To cause anger or a strong reaction",
+   "To cut short or reduce",
+   "To make practical use of",
+   "To extend or prolong"
+  ],
+  "answer": "B",
+  "solution": "'curtail' means to cut short or reduce."
+ },
+ {
+  "id": "ENG-VS-1030",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "The word 'elevate' most nearly means:",
+  "options": [
+   "To make something happen sooner",
+   "To lower",
+   "To examine very closely",
+   "To raise to a higher level"
+  ],
+  "answer": "D",
+  "solution": "'elevate' means to raise to a higher level."
+ },
+ {
+  "id": "ENG-VS-1031",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does 'deter' mean?",
+  "options": [
+   "To cause anger or a strong reaction",
+   "To encourage to act",
+   "To discourage from acting",
+   "To make known or visible"
+  ],
+  "answer": "C",
+  "solution": "'deter' means to discourage from acting."
+ },
+ {
+  "id": "ENG-VS-1032",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does the word 'jovial' mean?",
+  "options": [
+   "Cheerful and friendly",
+   "Easily seen or noticed",
+   "Gloomy and serious",
+   "Concerned only with what is on the surface"
+  ],
+  "answer": "A",
+  "solution": "'jovial' means cheerful and friendly."
+ },
+ {
+  "id": "ENG-VS-1033",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "The word 'prudent' most nearly means:",
+  "options": [
+   "Wise and careful in making decisions",
+   "Lasting for a long time",
+   "Foolish and careless",
+   "Honest and not pretending"
+  ],
+  "answer": "A",
+  "solution": "'prudent' means wise and careful in making decisions."
+ },
+ {
+  "id": "ENG-VS-1034",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does 'arid' mean?",
+  "options": [
+   "Real and able to be touched",
+   "Wet and well watered",
+   "Very dry with little rain",
+   "Dull because it never changes"
+  ],
+  "answer": "C",
+  "solution": "'arid' means very dry with little rain."
+ },
+ {
+  "id": "ENG-VS-1035",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does the word 'flourish' mean?",
+  "options": [
+   "To force someone to do something",
+   "To accept willingly and eagerly",
+   "To fail or decline",
+   "To grow or develop well"
+  ],
+  "answer": "D",
+  "solution": "'flourish' means to grow or develop well."
+ },
+ {
+  "id": "ENG-VS-1036",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "The word 'reckless' most nearly means:",
+  "options": [
+   "Acting without thinking about the danger",
+   "Very high",
+   "Very poor",
+   "Careful about danger"
+  ],
+  "answer": "A",
+  "solution": "'reckless' means acting without thinking about the danger."
+ },
+ {
+  "id": "ENG-VS-1037",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "What does 'trivial' mean?",
+  "options": [
+   "Very important",
+   "Having sharp judgement; clever",
+   "Of little value or importance",
+   "Existing in large quantities"
+  ],
+  "answer": "C",
+  "solution": "'trivial' means of little value or importance."
+ },
+ {
+  "id": "ENG-VS-1038",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "What does the word 'famine' mean?",
+  "options": [
+   "An extreme shortage of food",
+   "A plentiful supply of food",
+   "Polite behaviour",
+   "A polite expression of praise"
+  ],
+  "answer": "A",
+  "solution": "'famine' means an extreme shortage of food."
+ },
+ {
+  "id": "ENG-VS-1039",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "The word 'pompous' most nearly means:",
+  "options": [
+   "Simple and unassuming",
+   "Very dry with little rain",
+   "Unwilling and hesitant",
+   "Showing too much self-importance"
+  ],
+  "answer": "D",
+  "solution": "'pompous' means showing too much self-importance."
+ },
+ {
+  "id": "ENG-VS-1040",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does 'wary' mean?",
+  "options": [
+   "Careless about danger",
+   "Hopeful about the future",
+   "Showing disrespect and rudeness",
+   "Cautious about possible dangers"
+  ],
+  "answer": "D",
+  "solution": "'wary' means cautious about possible dangers."
+ },
+ {
+  "id": "ENG-VS-1041",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does the word 'compassionate' mean?",
+  "options": [
+   "Feeling sympathy for the suffering of others",
+   "Pretending to have virtues one does not have",
+   "Cruel and without pity",
+   "Lack of courage"
+  ],
+  "answer": "A",
+  "solution": "'compassionate' means feeling sympathy for the suffering of others."
+ },
+ {
+  "id": "ENG-VS-1042",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "The word 'obstacle' most nearly means:",
+  "options": [
+   "Great wealth",
+   "Excessive pride in one's own looks or abilities",
+   "Something that blocks progress",
+   "Something that helps progress"
+  ],
+  "answer": "C",
+  "solution": "'obstacle' means something that blocks progress."
+ },
+ {
+  "id": "ENG-VS-1043",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "hard",
+  "question": "What does 'latent' mean?",
+  "options": [
+   "Unfriendly and ready to oppose",
+   "Visible and fully developed",
+   "Present but not yet visible or active",
+   "No longer in use; out of date"
+  ],
+  "answer": "C",
+  "solution": "'latent' means present but not yet visible or active."
+ },
+ {
+  "id": "ENG-VS-1044",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "What does the word 'comply' mean?",
+  "options": [
+   "To refuse to obey",
+   "To act in accordance with a rule",
+   "To collect and keep a large store secretly",
+   "To make something happen sooner"
+  ],
+  "answer": "B",
+  "solution": "'comply' means to act in accordance with a rule."
+ },
+ {
+  "id": "ENG-VS-1045",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "The word 'solitude' most nearly means:",
+  "options": [
+   "The state of being in company",
+   "The state of being alone",
+   "Great speed in acting",
+   "A person competing with another"
+  ],
+  "answer": "B",
+  "solution": "'solitude' means the state of being alone."
+ },
+ {
+  "id": "ENG-VS-1046",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does 'allocate' mean?",
+  "options": [
+   "To keep back",
+   "To strengthen or support",
+   "To fill up again",
+   "To give out for a particular purpose"
+  ],
+  "answer": "D",
+  "solution": "'allocate' means to give out for a particular purpose."
+ },
+ {
+  "id": "ENG-VS-1047",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "What does the word 'generosity' mean?",
+  "options": [
+   "Unwillingness to give",
+   "Unfriendly or aggressive feeling",
+   "Courage in facing pain or difficulty",
+   "Willingness to give freely"
+  ],
+  "answer": "D",
+  "solution": "'generosity' means willingness to give freely."
+ },
+ {
+  "id": "ENG-VS-1048",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "The word 'ambition' most nearly means:",
+  "options": [
+   "Lack of desire to achieve",
+   "A strong desire to achieve something",
+   "A polite expression of praise",
+   "A person competing with another"
+  ],
+  "answer": "B",
+  "solution": "'ambition' means a strong desire to achieve something."
+ },
+ {
+  "id": "ENG-VS-1049",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does 'inept' mean?",
+  "options": [
+   "Clumsy and lacking skill",
+   "Skilled and capable",
+   "Not revealing one's thoughts easily",
+   "Full of energy and life"
+  ],
+  "answer": "A",
+  "solution": "'inept' means clumsy and lacking skill."
+ },
+ {
+  "id": "ENG-VS-1050",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does the word 'hospitable' mean?",
+  "options": [
+   "Unfriendly to guests",
+   "Plain and strict, without luxury",
+   "Stiff and not able to bend",
+   "Friendly and welcoming to guests"
+  ],
+  "answer": "D",
+  "solution": "'hospitable' means friendly and welcoming to guests."
+ },
+ {
+  "id": "ENG-VS-1051",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "The word 'vanity' most nearly means:",
+  "options": [
+   "Permission to do something",
+   "A person or country that gives support",
+   "Excessive pride in one's own looks or abilities",
+   "Modest view of oneself"
+  ],
+  "answer": "C",
+  "solution": "'vanity' means excessive pride in one's own looks or abilities."
+ },
+ {
+  "id": "ENG-VS-1052",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does 'sullen' mean?",
+  "options": [
+   "Bad-tempered and silent",
+   "Cheerful and talkative",
+   "Quiet, gentle and easily imposed on",
+   "Not allowing light to pass through"
+  ],
+  "answer": "A",
+  "solution": "'sullen' means bad-tempered and silent."
+ },
+ {
+  "id": "ENG-VS-1053",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does the word 'vigilant' mean?",
+  "options": [
+   "Keeping careful watch for danger",
+   "Extremely important; decisive",
+   "Inattentive and careless",
+   "Bright, clear and strongly felt"
+  ],
+  "answer": "A",
+  "solution": "'vigilant' means keeping careful watch for danger."
+ },
+ {
+  "id": "ENG-VS-1054",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "The word 'bolster' most nearly means:",
+  "options": [
+   "To strengthen or support",
+   "To keep trying despite difficulty",
+   "To weaken",
+   "To fill up again"
+  ],
+  "answer": "A",
+  "solution": "'bolster' means to strengthen or support."
+ },
+ {
+  "id": "ENG-VS-1055",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does 'fiasco' mean?",
+  "options": [
+   "A complete and humiliating failure",
+   "The desire to harm others",
+   "A person competing with another",
+   "A great success"
+  ],
+  "answer": "A",
+  "solution": "'fiasco' means a complete and humiliating failure."
+ },
+ {
+  "id": "ENG-VS-1056",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "hard",
+  "question": "What does the word 'relinquish' mean?",
+  "options": [
+   "To give up or let go of",
+   "To discourage from acting",
+   "To keep or hold on to",
+   "To make something happen sooner"
+  ],
+  "answer": "A",
+  "solution": "'relinquish' means to give up or let go of."
+ },
+ {
+  "id": "ENG-VS-1057",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "The word 'insolent' most nearly means:",
+  "options": [
+   "Showing disrespect and rudeness",
+   "Not genuine; false",
+   "Polite and respectful",
+   "Sudden and unexpected"
+  ],
+  "answer": "A",
+  "solution": "'insolent' means showing disrespect and rudeness."
+ },
+ {
+  "id": "ENG-VS-1058",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does 'imminent' mean?",
+  "options": [
+   "Far off in the future",
+   "About to happen very soon",
+   "Hardworking and careful in effort",
+   "Extremely careful about small details"
+  ],
+  "answer": "B",
+  "solution": "'imminent' means about to happen very soon."
+ },
+ {
+  "id": "ENG-VS-1059",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does the word 'zeal' mean?",
+  "options": [
+   "Lack of interest",
+   "Excessive pride in one's own looks or abilities",
+   "Great energy and enthusiasm",
+   "Pretending to have virtues one does not have"
+  ],
+  "answer": "C",
+  "solution": "'zeal' means great energy and enthusiasm."
+ },
+ {
+  "id": "ENG-VS-1060",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "The word 'refrain' most nearly means:",
+  "options": [
+   "To go ahead and do something",
+   "To make louder or greater",
+   "To force someone to do something",
+   "To hold oneself back from doing something"
+  ],
+  "answer": "D",
+  "solution": "'refrain' means to hold oneself back from doing something."
+ },
+ {
+  "id": "ENG-VS-1061",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does 'profound' mean?",
+  "options": [
+   "Shallow and lacking depth",
+   "Very deep, intense or insightful",
+   "Having great power or effect",
+   "Lacking physical strength"
+  ],
+  "answer": "B",
+  "solution": "'profound' means very deep, intense or insightful."
+ },
+ {
+  "id": "ENG-VS-1062",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does the word 'solemn' mean?",
+  "options": [
+   "Clumsy and lacking skill",
+   "Completely obvious, often shamelessly so",
+   "Cheerful and playful",
+   "Serious and dignified"
+  ],
+  "answer": "D",
+  "solution": "'solemn' means serious and dignified."
+ },
+ {
+  "id": "ENG-VS-1063",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "hard",
+  "question": "The word 'austere' most nearly means:",
+  "options": [
+   "Suggesting that something bad will happen",
+   "Rich and comfortable",
+   "Not flowing or moving; stale",
+   "Plain and strict, without luxury"
+  ],
+  "answer": "D",
+  "solution": "'austere' means plain and strict, without luxury."
+ },
+ {
+  "id": "ENG-VS-1064",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "What does 'diminish' mean?",
+  "options": [
+   "To weaken gradually",
+   "To become or make smaller",
+   "To put an end to by force or hold back",
+   "To become or make larger"
+  ],
+  "answer": "B",
+  "solution": "'diminish' means to become or make smaller."
+ },
+ {
+  "id": "ENG-VS-1065",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "What does the word 'radiant' mean?",
+  "options": [
+   "Extremely careful about small details",
+   "Dull and dim",
+   "Refusing to change one's mind",
+   "Shining brightly"
+  ],
+  "answer": "D",
+  "solution": "'radiant' means shining brightly."
+ },
+ {
+  "id": "ENG-VS-1066",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "The word 'emerge' most nearly means:",
+  "options": [
+   "To go out of sight",
+   "To collect and keep a large store secretly",
+   "To gradually become smaller",
+   "To come out and become visible"
+  ],
+  "answer": "D",
+  "solution": "'emerge' means to come out and become visible."
+ },
+ {
+  "id": "ENG-VS-1067",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does 'frantic' mean?",
+  "options": [
+   "Doubtful about whether something is true",
+   "Calm and under control",
+   "Wild with worry or fear",
+   "Careful and tactful in speech or action"
+  ],
+  "answer": "C",
+  "solution": "'frantic' means wild with worry or fear."
+ },
+ {
+  "id": "ENG-VS-1068",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does the word 'mediocre' mean?",
+  "options": [
+   "Only average; not very good",
+   "Extremely good",
+   "Lasting for a very short time",
+   "Not boastful about one's abilities"
+  ],
+  "answer": "A",
+  "solution": "'mediocre' means only average; not very good."
+ },
+ {
+  "id": "ENG-VS-1069",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "The word 'revoke' most nearly means:",
+  "options": [
+   "To officially approve",
+   "To officially cancel",
+   "To accept willingly and eagerly",
+   "To examine very closely"
+  ],
+  "answer": "B",
+  "solution": "'revoke' means to officially cancel."
+ },
+ {
+  "id": "ENG-VS-1070",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "What does 'ancient' mean?",
+  "options": [
+   "Belonging to a very distant past",
+   "Full of frantic activity",
+   "Real and able to be touched",
+   "Belonging to the present"
+  ],
+  "answer": "A",
+  "solution": "'ancient' means belonging to a very distant past."
+ },
+ {
+  "id": "ENG-VS-1071",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "What does the word 'vague' mean?",
+  "options": [
+   "Stubbornly refusing to change one's mind",
+   "Not clearly expressed or understood",
+   "Clearly expressed and easy to understand",
+   "Clear and exact"
+  ],
+  "answer": "B",
+  "solution": "'vague' means not clearly expressed or understood."
+ },
+ {
+  "id": "ENG-VS-1072",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "The word 'hazardous' most nearly means:",
+  "options": [
+   "Safe and secure",
+   "Strong and healthy",
+   "No longer in use; out of date",
+   "Involving danger or risk"
+  ],
+  "answer": "D",
+  "solution": "'hazardous' means involving danger or risk."
+ },
+ {
+  "id": "ENG-VS-1073",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does 'feasible' mean?",
+  "options": [
+   "Existing in large quantities",
+   "Possible and likely to work",
+   "Impossible to carry out",
+   "Faithful to a person or cause"
+  ],
+  "answer": "B",
+  "solution": "'feasible' means possible and likely to work."
+ },
+ {
+  "id": "ENG-VS-1074",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does the word 'abolish' mean?",
+  "options": [
+   "To come out and become visible",
+   "To officially start",
+   "To officially put an end to",
+   "To examine very closely"
+  ],
+  "answer": "C",
+  "solution": "'abolish' means to officially put an end to."
+ },
+ {
+  "id": "ENG-VS-1075",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "The word 'frugal' most nearly means:",
+  "options": [
+   "Done naturally without planning",
+   "Full of frantic activity",
+   "Careless about spending money",
+   "Careful about spending money"
+  ],
+  "answer": "D",
+  "solution": "'frugal' means careful about spending money."
+ },
+ {
+  "id": "ENG-VS-1076",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does 'amplify' mean?",
+  "options": [
+   "To waste foolishly",
+   "To make a bad situation worse",
+   "To make quieter or smaller",
+   "To make louder or greater"
+  ],
+  "answer": "D",
+  "solution": "'amplify' means to make louder or greater."
+ },
+ {
+  "id": "ENG-VS-1077",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "hard",
+  "question": "What does the word 'judicious' mean?",
+  "options": [
+   "Unable to produce crops or fruit",
+   "Concerned only with what is on the surface",
+   "Showing good judgement and sense",
+   "Showing poor judgement"
+  ],
+  "answer": "C",
+  "solution": "'judicious' means showing good judgement and sense."
+ },
+ {
+  "id": "ENG-VS-1078",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "The word 'obstinate' most nearly means:",
+  "options": [
+   "No longer in use; out of date",
+   "Serious and dignified",
+   "Stubbornly refusing to change one's mind",
+   "Willing to change one's mind"
+  ],
+  "answer": "C",
+  "solution": "'obstinate' means stubbornly refusing to change one's mind."
+ },
+ {
+  "id": "ENG-VS-1079",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "What does 'conceal' mean?",
+  "options": [
+   "To refuse to accept",
+   "To become or make smaller",
+   "To keep hidden",
+   "To make known"
+  ],
+  "answer": "C",
+  "solution": "'conceal' means to keep hidden."
+ },
+ {
+  "id": "ENG-VS-1080",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does the word 'adamant' mean?",
+  "options": [
+   "Extremely small",
+   "Willing to change one's mind",
+   "Refusing to change one's mind",
+   "Not genuine; false"
+  ],
+  "answer": "C",
+  "solution": "'adamant' means refusing to change one's mind."
+ },
+ {
+  "id": "ENG-VS-1081",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "The word 'eminent' most nearly means:",
+  "options": [
+   "Easily broken or damaged",
+   "Unknown and unimportant",
+   "Famous and respected in a field",
+   "Using few words, sometimes rudely short"
+  ],
+  "answer": "C",
+  "solution": "'eminent' means famous and respected in a field."
+ },
+ {
+  "id": "ENG-VS-1082",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does 'negligent' mean?",
+  "options": [
+   "Failing to take proper care",
+   "Inspiring fear or respect because of great strength",
+   "Closely connected to the matter at hand",
+   "Taking proper care"
+  ],
+  "answer": "A",
+  "solution": "'negligent' means failing to take proper care."
+ },
+ {
+  "id": "ENG-VS-1083",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does the word 'evade' mean?",
+  "options": [
+   "To delay doing something",
+   "To avoid or escape from",
+   "To face directly",
+   "To hold back or restrain"
+  ],
+  "answer": "B",
+  "solution": "'evade' means to avoid or escape from."
+ },
+ {
+  "id": "ENG-VS-1084",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "The word 'lofty' most nearly means:",
+  "options": [
+   "Very low",
+   "Dealing with things in a practical way",
+   "Very high",
+   "Slow-moving and lacking energy"
+  ],
+  "answer": "C",
+  "solution": "'lofty' means very high."
+ },
+ {
+  "id": "ENG-VS-1085",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "hard",
+  "question": "What does 'exacerbate' mean?",
+  "options": [
+   "To praise formally",
+   "To make a bad situation worse",
+   "To improve the quality of",
+   "To improve a situation"
+  ],
+  "answer": "B",
+  "solution": "'exacerbate' means to make a bad situation worse."
+ },
+ {
+  "id": "ENG-VS-1086",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does the word 'adept' mean?",
+  "options": [
+   "Unskilled and clumsy",
+   "Very skilled at something",
+   "Arriving or happening at the agreed time",
+   "Bright, clear and strongly felt"
+  ],
+  "answer": "B",
+  "solution": "'adept' means very skilled at something."
+ },
+ {
+  "id": "ENG-VS-1087",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "The word 'deplete' most nearly means:",
+  "options": [
+   "To fill up again",
+   "To give out for a particular purpose",
+   "To become less intense",
+   "To use up or reduce greatly"
+  ],
+  "answer": "D",
+  "solution": "'deplete' means to use up or reduce greatly."
+ },
+ {
+  "id": "ENG-VS-1088",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does 'endorse' mean?",
+  "options": [
+   "To oppose publicly",
+   "To gain or obtain",
+   "To become or make smaller",
+   "To give public support or approval"
+  ],
+  "answer": "D",
+  "solution": "'endorse' means to give public support or approval."
+ },
+ {
+  "id": "ENG-VS-1089",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does the word 'commend' mean?",
+  "options": [
+   "To collect and keep a large store secretly",
+   "To continue to have; to keep",
+   "To criticise",
+   "To praise formally"
+  ],
+  "answer": "D",
+  "solution": "'commend' means to praise formally."
+ },
+ {
+  "id": "ENG-VS-1090",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "The word 'squander' most nearly means:",
+  "options": [
+   "To waste foolishly",
+   "To make a process easier",
+   "To save carefully",
+   "To come out and become visible"
+  ],
+  "answer": "A",
+  "solution": "'squander' means to waste foolishly."
+ },
+ {
+  "id": "ENG-VS-1091",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "hard",
+  "question": "What does 'abate' mean?",
+  "options": [
+   "To become less intense",
+   "To become more intense",
+   "To keep hidden",
+   "To cut short or reduce"
+  ],
+  "answer": "A",
+  "solution": "'abate' means to become less intense."
+ },
+ {
+  "id": "ENG-VS-1092",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "hard",
+  "question": "What does the word 'ubiquitous' mean?",
+  "options": [
+   "Strong and healthy",
+   "Rare and found in few places",
+   "Not allowing light to pass through",
+   "Found everywhere at the same time"
+  ],
+  "answer": "D",
+  "solution": "'ubiquitous' means found everywhere at the same time."
+ },
+ {
+  "id": "ENG-VS-1093",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "The word 'potent' most nearly means:",
+  "options": [
+   "Required by law or rule",
+   "Having little power",
+   "Having great power or effect",
+   "Of little value or importance"
+  ],
+  "answer": "C",
+  "solution": "'potent' means having great power or effect."
+ },
+ {
+  "id": "ENG-VS-1094",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does 'resolute' mean?",
+  "options": [
+   "Firmly determined",
+   "Uncertain and hesitant",
+   "Hard but easily broken",
+   "Open to more than one meaning"
+  ],
+  "answer": "A",
+  "solution": "'resolute' means firmly determined."
+ },
+ {
+  "id": "ENG-VS-1095",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "What does the word 'reveal' mean?",
+  "options": [
+   "To make known or visible",
+   "To stay longer than needed",
+   "To fill up again",
+   "To keep hidden"
+  ],
+  "answer": "A",
+  "solution": "'reveal' means to make known or visible."
+ },
+ {
+  "id": "ENG-VS-1096",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "The word 'lucid' most nearly means:",
+  "options": [
+   "Clearly expressed and easy to understand",
+   "Confusing and hard to follow",
+   "Logical and consistent",
+   "Inspiring fear or respect because of great strength"
+  ],
+  "answer": "A",
+  "solution": "'lucid' means clearly expressed and easy to understand."
+ },
+ {
+  "id": "ENG-VS-1097",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "hard",
+  "question": "What does 'fathom' mean?",
+  "options": [
+   "To make known or visible",
+   "To fail to understand",
+   "To make practical use of",
+   "To understand after careful thought"
+  ],
+  "answer": "D",
+  "solution": "'fathom' means to understand after careful thought."
+ },
+ {
+  "id": "ENG-VS-1098",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "What does the word 'mourn' mean?",
+  "options": [
+   "To celebrate",
+   "To improve the quality of",
+   "To have a strong desire for",
+   "To feel deep sorrow for a loss"
+  ],
+  "answer": "D",
+  "solution": "'mourn' means to feel deep sorrow for a loss."
+ },
+ {
+  "id": "ENG-VS-1099",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "The word 'cowardice' most nearly means:",
+  "options": [
+   "Lack of courage",
+   "Courage in the face of danger",
+   "A strong desire to achieve something",
+   "An extreme shortage of food"
+  ],
+  "answer": "A",
+  "solution": "'cowardice' means lack of courage."
+ },
+ {
+  "id": "ENG-VS-1100",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "What does 'vivid' mean?",
+  "options": [
+   "Dull and faint",
+   "Bright, clear and strongly felt",
+   "Too small in amount",
+   "Famous and respected in a field"
+  ],
+  "answer": "B",
+  "solution": "'vivid' means bright, clear and strongly felt."
+ },
+ {
+  "id": "ENG-VS-1101",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does the word 'barren' mean?",
+  "options": [
+   "Rich and productive",
+   "Hopeful about the future",
+   "Unable to produce crops or fruit",
+   "Lasting for a long time"
+  ],
+  "answer": "C",
+  "solution": "'barren' means unable to produce crops or fruit."
+ },
+ {
+  "id": "ENG-VS-1102",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "The word 'deviate' most nearly means:",
+  "options": [
+   "To openly refuse to obey",
+   "To turn away from a standard course",
+   "To put an end to by force or hold back",
+   "To follow a standard course"
+  ],
+  "answer": "B",
+  "solution": "'deviate' means to turn away from a standard course."
+ },
+ {
+  "id": "ENG-VS-1103",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does 'ardent' mean?",
+  "options": [
+   "No longer in use; out of date",
+   "Full of frantic activity",
+   "Full of passion and enthusiasm",
+   "Lacking passion"
+  ],
+  "answer": "C",
+  "solution": "'ardent' means full of passion and enthusiasm."
+ },
+ {
+  "id": "ENG-VS-1104",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does the word 'callous' mean?",
+  "options": [
+   "Kind and caring",
+   "An extreme shortage of food",
+   "Showing no concern for the feelings of others",
+   "A modest view of oneself"
+  ],
+  "answer": "C",
+  "solution": "'callous' means showing no concern for the feelings of others."
+ },
+ {
+  "id": "ENG-VS-1105",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "The word 'benign' most nearly means:",
+  "options": [
+   "Showing a willingness to take bold risks",
+   "Gentle and harmless",
+   "Harmful and dangerous",
+   "Showing disrespect and rudeness"
+  ],
+  "answer": "B",
+  "solution": "'benign' means gentle and harmless."
+ },
+ {
+  "id": "ENG-VS-1106",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "What does 'humid' mean?",
+  "options": [
+   "Not genuine; false",
+   "Damp and moist in the air",
+   "Likely to change suddenly",
+   "Dry and without moisture"
+  ],
+  "answer": "B",
+  "solution": "'humid' means damp and moist in the air."
+ },
+ {
+  "id": "ENG-VS-1107",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "What does the word 'dubious' mean?",
+  "options": [
+   "Very poor",
+   "Clever in a sly or deceitful way",
+   "Certain and trustworthy",
+   "Doubtful and not to be relied upon"
+  ],
+  "answer": "D",
+  "solution": "'dubious' means doubtful and not to be relied upon."
+ },
+ {
+  "id": "ENG-VS-1108",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "medium",
+  "question": "The word 'indigenous' most nearly means:",
+  "options": [
+   "Coming from another country",
+   "Originally belonging to a place",
+   "Concerned only with what is on the surface",
+   "Having plenty of room"
+  ],
+  "answer": "B",
+  "solution": "'indigenous' means originally belonging to a place."
+ },
+ {
+  "id": "ENG-VS-1109",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "What does 'novice' mean?",
+  "options": [
+   "The quality of being thankful",
+   "A person highly skilled in an activity",
+   "A person new to a skill or activity",
+   "Courage in facing pain or difficulty"
+  ],
+  "answer": "C",
+  "solution": "'novice' means a person new to a skill or activity."
+ },
+ {
+  "id": "ENG-VS-1110",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning",
+  "difficulty": "easy",
+  "question": "What does the word 'triumph' mean?",
+  "options": [
+   "A great victory or achievement",
+   "Difficulty or misfortune",
+   "A defeat",
+   "A person competing with another"
+  ],
+  "answer": "A",
+  "solution": "'triumph' means a great victory or achievement."
+ },
+ {
+  "id": "ENG-VS-1111",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Which word is a synonym for 'exemplary'?",
+  "options": [
+   "Deplorable",
+   "Flawed",
+   "Poor",
+   "Ideal"
+  ],
+  "answer": "D",
+  "solution": "'exemplary' means serving as an excellent model, so 'ideal' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1112",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Choose the word closest in meaning to 'reprimand'.",
+  "options": [
+   "Commend",
+   "Reward",
+   "Scold",
+   "Praise"
+  ],
+  "answer": "C",
+  "solution": "'reprimand' means to scold formally, so 'scold' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1113",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Select the synonym of 'vacant'.",
+  "options": [
+   "Filled",
+   "Full",
+   "Occupied",
+   "Empty"
+  ],
+  "answer": "D",
+  "solution": "'vacant' means empty and not occupied, so 'empty' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1114",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Identify the word most similar in meaning to 'intricate'.",
+  "options": [
+   "Straightforward",
+   "Complex",
+   "Plain",
+   "Simple"
+  ],
+  "answer": "B",
+  "solution": "'intricate' means having many small, complex parts, so 'complex' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1115",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Which word is a synonym for 'tranquil'?",
+  "options": [
+   "Turbulent",
+   "Stormy",
+   "Agitated",
+   "Serene"
+  ],
+  "answer": "D",
+  "solution": "'tranquil' means calm and free from disturbance, so 'serene' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1116",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Choose the word closest in meaning to 'superb'.",
+  "options": [
+   "Terrible",
+   "Awful",
+   "Dreadful",
+   "Excellent"
+  ],
+  "answer": "D",
+  "solution": "'superb' means of excellent quality, so 'excellent' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1117",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Select the synonym of 'mitigate'.",
+  "options": [
+   "Aggravate",
+   "Reduce",
+   "Intensify",
+   "Worsen"
+  ],
+  "answer": "B",
+  "solution": "'mitigate' means to make less severe or harmful, so 'reduce' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1118",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Identify the word most similar in meaning to 'serene'.",
+  "options": [
+   "Disturbed",
+   "Calm",
+   "Troubled",
+   "Agitated"
+  ],
+  "answer": "B",
+  "solution": "'serene' means calm and peaceful, so 'calm' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1119",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Which word is a synonym for 'relevant'?",
+  "options": [
+   "Inapplicable",
+   "Irrelevant",
+   "Related",
+   "Unrelated"
+  ],
+  "answer": "C",
+  "solution": "'relevant' means closely connected to the matter at hand, so 'related' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1120",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Choose the word closest in meaning to 'spacious'.",
+  "options": [
+   "Roomy",
+   "Narrow",
+   "Confined",
+   "Cramped"
+  ],
+  "answer": "A",
+  "solution": "'spacious' means having plenty of room, so 'roomy' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1121",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "hard",
+  "question": "Select the synonym of 'reticent'.",
+  "options": [
+   "Expressive",
+   "Talkative",
+   "Reserved",
+   "Outspoken"
+  ],
+  "answer": "C",
+  "solution": "'reticent' means not revealing one's thoughts easily, so 'reserved' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1122",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Identify the word most similar in meaning to 'shrewd'.",
+  "options": [
+   "Foolish",
+   "Naive",
+   "Dull",
+   "Clever"
+  ],
+  "answer": "D",
+  "solution": "'shrewd' means having sharp judgement; clever, so 'clever' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1123",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Which word is a synonym for 'deliberate'?",
+  "options": [
+   "Intentional",
+   "Unintended",
+   "Unplanned",
+   "Accidental"
+  ],
+  "answer": "A",
+  "solution": "'deliberate' means done on purpose, so 'intentional' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1124",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Choose the word closest in meaning to 'vanish'.",
+  "options": [
+   "Materialise",
+   "Disappear",
+   "Emerge",
+   "Appear"
+  ],
+  "answer": "B",
+  "solution": "'vanish' means to disappear suddenly, so 'disappear' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1125",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Select the synonym of 'punctual'.",
+  "options": [
+   "Prompt",
+   "Tardy",
+   "Late",
+   "Delayed"
+  ],
+  "answer": "A",
+  "solution": "'punctual' means arriving or happening at the agreed time, so 'prompt' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1126",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Identify the word most similar in meaning to 'renowned'.",
+  "options": [
+   "Famous",
+   "Unknown",
+   "Obscure",
+   "Anonymous"
+  ],
+  "answer": "A",
+  "solution": "'renowned' means widely known and admired, so 'famous' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1127",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Which word is a synonym for 'pliable'?",
+  "options": [
+   "Inflexible",
+   "Stiff",
+   "Flexible",
+   "Rigid"
+  ],
+  "answer": "C",
+  "solution": "'pliable' means easily bent or shaped, so 'flexible' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1128",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Choose the word closest in meaning to 'timid'.",
+  "options": [
+   "Shy",
+   "Bold",
+   "Confident",
+   "Fearless"
+  ],
+  "answer": "A",
+  "solution": "'timid' means shy and lacking courage, so 'shy' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1129",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Select the synonym of 'diligent'.",
+  "options": [
+   "Lazy",
+   "Idle",
+   "Indolent",
+   "Industrious"
+  ],
+  "answer": "D",
+  "solution": "'diligent' means hardworking and careful in effort, so 'industrious' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1130",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Identify the word most similar in meaning to 'hectic'.",
+  "options": [
+   "Busy",
+   "Quiet",
+   "Calm",
+   "Relaxed"
+  ],
+  "answer": "A",
+  "solution": "'hectic' means full of frantic activity, so 'busy' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1131",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Which word is a synonym for 'suppress'?",
+  "options": [
+   "Release",
+   "Encourage",
+   "Stifle",
+   "Express"
+  ],
+  "answer": "C",
+  "solution": "'suppress' means to put an end to by force or hold back, so 'stifle' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1132",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Choose the word closest in meaning to 'apathetic'.",
+  "options": [
+   "Eager",
+   "Enthusiastic",
+   "Indifferent",
+   "Concerned"
+  ],
+  "answer": "C",
+  "solution": "'apathetic' means showing no interest or concern, so 'indifferent' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1133",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Select the synonym of 'clarity'.",
+  "options": [
+   "Obscurity",
+   "Confusion",
+   "Clearness",
+   "Vagueness"
+  ],
+  "answer": "C",
+  "solution": "'clarity' means the quality of being clear, so 'clearness' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1134",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Identify the word most similar in meaning to 'shun'.",
+  "options": [
+   "Embrace",
+   "Avoid",
+   "Seek",
+   "Welcome"
+  ],
+  "answer": "B",
+  "solution": "'shun' means to deliberately avoid, so 'avoid' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1135",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Which word is a synonym for 'mandatory'?",
+  "options": [
+   "Optional",
+   "Compulsory",
+   "Voluntary",
+   "Elective"
+  ],
+  "answer": "B",
+  "solution": "'mandatory' means required by law or rule, so 'compulsory' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1136",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Choose the word closest in meaning to 'futile'.",
+  "options": [
+   "Useless",
+   "Useful",
+   "Productive",
+   "Fruitful"
+  ],
+  "answer": "A",
+  "solution": "'futile' means pointless because it cannot succeed, so 'useless' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1137",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Select the synonym of 'impetuous'.",
+  "options": [
+   "Impulsive",
+   "Cautious",
+   "Careful",
+   "Deliberate"
+  ],
+  "answer": "A",
+  "solution": "'impetuous' means acting quickly without thinking, so 'impulsive' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1138",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Identify the word most similar in meaning to 'cordial'.",
+  "options": [
+   "Cold",
+   "Warm",
+   "Unfriendly",
+   "Hostile"
+  ],
+  "answer": "B",
+  "solution": "'cordial' means warm and friendly in manner, so 'warm' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1139",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Which word is a synonym for 'notorious'?",
+  "options": [
+   "Respected",
+   "Infamous",
+   "Honoured",
+   "Reputable"
+  ],
+  "answer": "B",
+  "solution": "'notorious' means famous for something bad, so 'infamous' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1140",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "hard",
+  "question": "Choose the word closest in meaning to 'ephemeral'.",
+  "options": [
+   "Permanent",
+   "Enduring",
+   "Fleeting",
+   "Lasting"
+  ],
+  "answer": "C",
+  "solution": "'ephemeral' means lasting for a very short time, so 'fleeting' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1141",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Select the synonym of 'rival'.",
+  "options": [
+   "Competitor",
+   "Ally",
+   "Friend",
+   "Partner"
+  ],
+  "answer": "A",
+  "solution": "'rival' means a person competing with another, so 'competitor' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1142",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Identify the word most similar in meaning to 'dormant'.",
+  "options": [
+   "Awake",
+   "Active",
+   "Alert",
+   "Inactive"
+  ],
+  "answer": "D",
+  "solution": "'dormant' means temporarily inactive, as if asleep, so 'inactive' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1143",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Which word is a synonym for 'impoverished'?",
+  "options": [
+   "Poor",
+   "Wealthy",
+   "Affluent",
+   "Rich"
+  ],
+  "answer": "A",
+  "solution": "'impoverished' means very poor, so 'poor' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1144",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Choose the word closest in meaning to 'malice'.",
+  "options": [
+   "Goodwill",
+   "Spite",
+   "Benevolence",
+   "Kindness"
+  ],
+  "answer": "B",
+  "solution": "'malice' means the desire to harm others, so 'spite' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1145",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Select the synonym of 'discreet'.",
+  "options": [
+   "Tactless",
+   "Indiscreet",
+   "Careful",
+   "Careless"
+  ],
+  "answer": "C",
+  "solution": "'discreet' means careful and tactful in speech or action, so 'careful' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1146",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Identify the word most similar in meaning to 'eloquent'.",
+  "options": [
+   "Halting",
+   "Hesitant",
+   "Inarticulate",
+   "Articulate"
+  ],
+  "answer": "D",
+  "solution": "'eloquent' means fluent and persuasive in speaking, so 'articulate' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1147",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Which word is a synonym for 'scarcity'?",
+  "options": [
+   "Surplus",
+   "Shortage",
+   "Abundance",
+   "Plenty"
+  ],
+  "answer": "B",
+  "solution": "'scarcity' means a shortage of something, so 'shortage' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1148",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Choose the word closest in meaning to 'ornate'.",
+  "options": [
+   "Plain",
+   "Simple",
+   "Unadorned",
+   "Decorated"
+  ],
+  "answer": "D",
+  "solution": "'ornate' means heavily decorated, so 'decorated' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1149",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Select the synonym of 'facilitate'.",
+  "options": [
+   "Ease",
+   "Hinder",
+   "Hamper",
+   "Obstruct"
+  ],
+  "answer": "A",
+  "solution": "'facilitate' means to make a process easier, so 'ease' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1150",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Identify the word most similar in meaning to 'terse'.",
+  "options": [
+   "Wordy",
+   "Lengthy",
+   "Brief",
+   "Verbose"
+  ],
+  "answer": "C",
+  "solution": "'terse' means using few words, sometimes rudely short, so 'brief' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1151",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Which word is a synonym for 'inhibit'?",
+  "options": [
+   "Free",
+   "Encourage",
+   "Restrain",
+   "Allow"
+  ],
+  "answer": "C",
+  "solution": "'inhibit' means to hold back or restrain, so 'restrain' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1152",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Choose the word closest in meaning to 'vigorous'.",
+  "options": [
+   "Energetic",
+   "Weak",
+   "Feeble",
+   "Languid"
+  ],
+  "answer": "A",
+  "solution": "'vigorous' means strong, healthy and full of energy, so 'energetic' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1153",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Select the synonym of 'gloomy'.",
+  "options": [
+   "Bright",
+   "Cheerful",
+   "Dismal",
+   "Joyful"
+  ],
+  "answer": "C",
+  "solution": "'gloomy' means dark and depressing; lacking hope, so 'dismal' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1154",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Identify the word most similar in meaning to 'opaque'.",
+  "options": [
+   "Transparent",
+   "Cloudy",
+   "Clear",
+   "Sheer"
+  ],
+  "answer": "B",
+  "solution": "'opaque' means not allowing light to pass through, so 'cloudy' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1155",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Which word is a synonym for 'zealous'?",
+  "options": [
+   "Indifferent",
+   "Unconcerned",
+   "Lukewarm",
+   "Enthusiastic"
+  ],
+  "answer": "D",
+  "solution": "'zealous' means full of eager enthusiasm for a cause, so 'enthusiastic' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1156",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Choose the word closest in meaning to 'feeble'.",
+  "options": [
+   "Strong",
+   "Mighty",
+   "Powerful",
+   "Weak"
+  ],
+  "answer": "D",
+  "solution": "'feeble' means lacking physical strength, so 'weak' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1157",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Select the synonym of 'audacious'.",
+  "options": [
+   "Timid",
+   "Bold",
+   "Cautious",
+   "Fearful"
+  ],
+  "answer": "B",
+  "solution": "'audacious' means showing a willingness to take bold risks, so 'bold' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1158",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Identify the word most similar in meaning to 'content'.",
+  "options": [
+   "Dissatisfied",
+   "Unhappy",
+   "Discontented",
+   "Satisfied"
+  ],
+  "answer": "D",
+  "solution": "'content' means happy and satisfied with what one has, so 'satisfied' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1159",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Which word is a synonym for 'coherent'?",
+  "options": [
+   "Incoherent",
+   "Logical",
+   "Disjointed",
+   "Illogical"
+  ],
+  "answer": "B",
+  "solution": "'coherent' means logical and consistent, so 'logical' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1160",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Choose the word closest in meaning to 'vibrant'.",
+  "options": [
+   "Dull",
+   "Lively",
+   "Drab",
+   "Lifeless"
+  ],
+  "answer": "B",
+  "solution": "'vibrant' means full of energy and life, so 'lively' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1161",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Select the synonym of 'fortitude'.",
+  "options": [
+   "Courage",
+   "Weakness",
+   "Timidity",
+   "Cowardice"
+  ],
+  "answer": "A",
+  "solution": "'fortitude' means courage in facing pain or difficulty, so 'courage' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1162",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Identify the word most similar in meaning to 'intrepid'.",
+  "options": [
+   "Fearless",
+   "Fearful",
+   "Cowardly",
+   "Timid"
+  ],
+  "answer": "A",
+  "solution": "'intrepid' means fearless and adventurous, so 'fearless' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1163",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "hard",
+  "question": "Which word is a synonym for 'hypocrisy'?",
+  "options": [
+   "Genuineness",
+   "Sincerity",
+   "Insincerity",
+   "Honesty"
+  ],
+  "answer": "C",
+  "solution": "'hypocrisy' means pretending to have virtues one does not have, so 'insincerity' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1164",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Choose the word closest in meaning to 'undermine'.",
+  "options": [
+   "Weaken",
+   "Reinforce",
+   "Support",
+   "Strengthen"
+  ],
+  "answer": "A",
+  "solution": "'undermine' means to weaken gradually, so 'weaken' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1165",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Select the synonym of 'ambiguous'.",
+  "options": [
+   "Clear",
+   "Definite",
+   "Vague",
+   "Explicit"
+  ],
+  "answer": "C",
+  "solution": "'ambiguous' means open to more than one meaning, so 'vague' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1166",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Identify the word most similar in meaning to 'gullible'.",
+  "options": [
+   "Suspicious",
+   "Credulous",
+   "Shrewd",
+   "Skeptical"
+  ],
+  "answer": "B",
+  "solution": "'gullible' means easily fooled or persuaded, so 'credulous' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1167",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Which word is a synonym for 'conspicuous'?",
+  "options": [
+   "Concealed",
+   "Noticeable",
+   "Unnoticeable",
+   "Hidden"
+  ],
+  "answer": "B",
+  "solution": "'conspicuous' means easily seen or noticed, so 'noticeable' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1168",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Choose the word closest in meaning to 'spontaneous'.",
+  "options": [
+   "Planned",
+   "Unplanned",
+   "Rehearsed",
+   "Deliberate"
+  ],
+  "answer": "B",
+  "solution": "'spontaneous' means done naturally without planning, so 'unplanned' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1169",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Select the synonym of 'mimic'.",
+  "options": [
+   "Originate",
+   "Invent",
+   "Create",
+   "Imitate"
+  ],
+  "answer": "D",
+  "solution": "'mimic' means to imitate closely, so 'imitate' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1170",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Identify the word most similar in meaning to 'embrace'.",
+  "options": [
+   "Refuse",
+   "Shun",
+   "Reject",
+   "Accept"
+  ],
+  "answer": "D",
+  "solution": "'embrace' means to accept willingly and eagerly, so 'accept' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1171",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Which word is a synonym for 'loyal'?",
+  "options": [
+   "Unfaithful",
+   "Treacherous",
+   "Faithful",
+   "Disloyal"
+  ],
+  "answer": "C",
+  "solution": "'loyal' means faithful to a person or cause, so 'faithful' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1172",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Choose the word closest in meaning to 'meagre'.",
+  "options": [
+   "Scanty",
+   "Generous",
+   "Abundant",
+   "Ample"
+  ],
+  "answer": "A",
+  "solution": "'meagre' means too small in amount, so 'scanty' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1173",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Select the synonym of 'gratitude'.",
+  "options": [
+   "Ingratitude",
+   "Indifference",
+   "Thanklessness",
+   "Thankfulness"
+  ],
+  "answer": "D",
+  "solution": "'gratitude' means the quality of being thankful, so 'thankfulness' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1174",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Identify the word most similar in meaning to 'tact'.",
+  "options": [
+   "Insensitivity",
+   "Diplomacy",
+   "Rudeness",
+   "Bluntness"
+  ],
+  "answer": "B",
+  "solution": "'tact' means skill in dealing with people without offending, so 'diplomacy' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1175",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Which word is a synonym for 'fervent'?",
+  "options": [
+   "Passionate",
+   "Detached",
+   "Indifferent",
+   "Cool"
+  ],
+  "answer": "A",
+  "solution": "'fervent' means showing strong and sincere feeling, so 'passionate' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1176",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Choose the word closest in meaning to 'sufficient'.",
+  "options": [
+   "Insufficient",
+   "Enough",
+   "Scant",
+   "Inadequate"
+  ],
+  "answer": "B",
+  "solution": "'sufficient' means enough for a purpose, so 'enough' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1177",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Select the synonym of 'prosperity'.",
+  "options": [
+   "Poverty",
+   "Success",
+   "Hardship",
+   "Failure"
+  ],
+  "answer": "B",
+  "solution": "'prosperity' means the state of being successful and wealthy, so 'success' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1178",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "hard",
+  "question": "Identify the word most similar in meaning to 'stoic'.",
+  "options": [
+   "Expressive",
+   "Calm",
+   "Excitable",
+   "Emotional"
+  ],
+  "answer": "B",
+  "solution": "'stoic' means bearing hardship without showing emotion, so 'calm' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1179",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Which word is a synonym for 'crude'?",
+  "options": [
+   "Polite",
+   "Rough",
+   "Polished",
+   "Refined"
+  ],
+  "answer": "B",
+  "solution": "'crude' means rough and lacking skill or manners, so 'rough' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1180",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Choose the word closest in meaning to 'robust'.",
+  "options": [
+   "Frail",
+   "Weak",
+   "Strong",
+   "Feeble"
+  ],
+  "answer": "C",
+  "solution": "'robust' means strong and healthy, so 'strong' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1181",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Select the synonym of 'sincere'.",
+  "options": [
+   "Insincere",
+   "Deceitful",
+   "False",
+   "Genuine"
+  ],
+  "answer": "D",
+  "solution": "'sincere' means honest and not pretending, so 'genuine' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1182",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Identify the word most similar in meaning to 'cunning'.",
+  "options": [
+   "Naive",
+   "Sly",
+   "Straightforward",
+   "Honest"
+  ],
+  "answer": "B",
+  "solution": "'cunning' means clever in a sly or deceitful way, so 'sly' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1183",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Which word is a synonym for 'prolific'?",
+  "options": [
+   "Productive",
+   "Unfruitful",
+   "Barren",
+   "Unproductive"
+  ],
+  "answer": "A",
+  "solution": "'prolific' means producing a great deal, so 'productive' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1184",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Choose the word closest in meaning to 'impartial'.",
+  "options": [
+   "Prejudiced",
+   "Biased",
+   "Partial",
+   "Unbiased"
+  ],
+  "answer": "D",
+  "solution": "'impartial' means treating all sides equally; fair, so 'unbiased' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1185",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Select the synonym of 'meek'.",
+  "options": [
+   "Assertive",
+   "Bold",
+   "Gentle",
+   "Aggressive"
+  ],
+  "answer": "C",
+  "solution": "'meek' means quiet, gentle and easily imposed on, so 'gentle' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1186",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Identify the word most similar in meaning to 'genuine'.",
+  "options": [
+   "Real",
+   "False",
+   "Counterfeit",
+   "Fake"
+  ],
+  "answer": "A",
+  "solution": "'genuine' means truly what it is said to be, so 'real' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1187",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Which word is a synonym for 'haste'?",
+  "options": [
+   "Hurry",
+   "Patience",
+   "Delay",
+   "Slowness"
+  ],
+  "answer": "A",
+  "solution": "'haste' means great speed in acting, so 'hurry' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1188",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Choose the word closest in meaning to 'resilient'.",
+  "options": [
+   "Fragile",
+   "Vulnerable",
+   "Weak",
+   "Tough"
+  ],
+  "answer": "D",
+  "solution": "'resilient' means able to recover quickly from difficulties, so 'tough' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1189",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Select the synonym of 'auspicious'.",
+  "options": [
+   "Unfavourable",
+   "Unlucky",
+   "Favourable",
+   "Ominous"
+  ],
+  "answer": "C",
+  "solution": "'auspicious' means showing signs of future success, so 'favourable' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1190",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Identify the word most similar in meaning to 'hostile'.",
+  "options": [
+   "Friendly",
+   "Unfriendly",
+   "Welcoming",
+   "Amiable"
+  ],
+  "answer": "B",
+  "solution": "'hostile' means unfriendly and ready to oppose, so 'unfriendly' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1191",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Which word is a synonym for 'rigid'?",
+  "options": [
+   "Supple",
+   "Flexible",
+   "Pliable",
+   "Stiff"
+  ],
+  "answer": "D",
+  "solution": "'rigid' means stiff and not able to bend, so 'stiff' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1192",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Choose the word closest in meaning to 'acquire'.",
+  "options": [
+   "Obtain",
+   "Lose",
+   "Surrender",
+   "Forfeit"
+  ],
+  "answer": "A",
+  "solution": "'acquire' means to gain or obtain, so 'obtain' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1193",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Select the synonym of 'colossal'.",
+  "options": [
+   "Minute",
+   "Tiny",
+   "Huge",
+   "Small"
+  ],
+  "answer": "C",
+  "solution": "'colossal' means extremely large, so 'huge' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1194",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Identify the word most similar in meaning to 'volatile'.",
+  "options": [
+   "Steady",
+   "Stable",
+   "Constant",
+   "Unstable"
+  ],
+  "answer": "D",
+  "solution": "'volatile' means likely to change suddenly, so 'unstable' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1195",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Which word is a synonym for 'skeptical'?",
+  "options": [
+   "Trusting",
+   "Convinced",
+   "Doubtful",
+   "Certain"
+  ],
+  "answer": "C",
+  "solution": "'skeptical' means doubtful about whether something is true, so 'doubtful' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1196",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Choose the word closest in meaning to 'pragmatic'.",
+  "options": [
+   "Practical",
+   "Unrealistic",
+   "Impractical",
+   "Idealistic"
+  ],
+  "answer": "A",
+  "solution": "'pragmatic' means dealing with things in a practical way, so 'practical' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1197",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Select the synonym of 'lethal'.",
+  "options": [
+   "Deadly",
+   "Safe",
+   "Harmless",
+   "Benign"
+  ],
+  "answer": "A",
+  "solution": "'lethal' means able to cause death, so 'deadly' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1198",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Identify the word most similar in meaning to 'fertile'.",
+  "options": [
+   "Productive",
+   "Sterile",
+   "Infertile",
+   "Barren"
+  ],
+  "answer": "A",
+  "solution": "'fertile' means able to produce plenty of crops, so 'productive' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1199",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Which word is a synonym for 'adversity'?",
+  "options": [
+   "Success",
+   "Hardship",
+   "Prosperity",
+   "Fortune"
+  ],
+  "answer": "B",
+  "solution": "'adversity' means difficulty or misfortune, so 'hardship' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1200",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Choose the word closest in meaning to 'brittle'.",
+  "options": [
+   "Tough",
+   "Flexible",
+   "Fragile",
+   "Elastic"
+  ],
+  "answer": "C",
+  "solution": "'brittle' means hard but easily broken, so 'fragile' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1201",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Select the synonym of 'condemn'.",
+  "options": [
+   "Commend",
+   "Criticise",
+   "Approve",
+   "Praise"
+  ],
+  "answer": "B",
+  "solution": "'condemn' means to express strong disapproval of, so 'criticise' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1202",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Identify the word most similar in meaning to 'vast'.",
+  "options": [
+   "Tiny",
+   "Huge",
+   "Limited",
+   "Small"
+  ],
+  "answer": "B",
+  "solution": "'vast' means extremely large in area, so 'huge' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1203",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Which word is a synonym for 'utilize'?",
+  "options": [
+   "Use",
+   "Neglect",
+   "Waste",
+   "Discard"
+  ],
+  "answer": "A",
+  "solution": "'utilize' means to make practical use of, so 'use' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1204",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Choose the word closest in meaning to 'hinder'.",
+  "options": [
+   "Obstruct",
+   "Assist",
+   "Aid",
+   "Help"
+  ],
+  "answer": "A",
+  "solution": "'hinder' means to make progress difficult, so 'obstruct' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1205",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Select the synonym of 'naive'.",
+  "options": [
+   "Worldly",
+   "Experienced",
+   "Sophisticated",
+   "Innocent"
+  ],
+  "answer": "D",
+  "solution": "'naive' means lacking experience or worldly wisdom, so 'innocent' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1206",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Identify the word most similar in meaning to 'linger'.",
+  "options": [
+   "Hurry",
+   "Leave",
+   "Stay",
+   "Depart"
+  ],
+  "answer": "C",
+  "solution": "'linger' means to stay longer than needed, so 'stay' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1207",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Which word is a synonym for 'gracious'?",
+  "options": [
+   "Rude",
+   "Discourteous",
+   "Kind",
+   "Impolite"
+  ],
+  "answer": "C",
+  "solution": "'gracious' means polite, kind and pleasant, so 'kind' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1208",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Choose the word closest in meaning to 'abundant'.",
+  "options": [
+   "Plentiful",
+   "Meagre",
+   "Scarce",
+   "Sparse"
+  ],
+  "answer": "A",
+  "solution": "'abundant' means existing in large quantities, so 'plentiful' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1209",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Select the synonym of 'provoke'.",
+  "options": [
+   "Irritate",
+   "Soothe",
+   "Pacify",
+   "Calm"
+  ],
+  "answer": "A",
+  "solution": "'provoke' means to cause anger or a strong reaction, so 'irritate' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1210",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Identify the word most similar in meaning to 'formidable'.",
+  "options": [
+   "Weak",
+   "Easy",
+   "Harmless",
+   "Powerful"
+  ],
+  "answer": "D",
+  "solution": "'formidable' means inspiring fear or respect because of great strength, so 'powerful' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1211",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Which word is a synonym for 'coarse'?",
+  "options": [
+   "Soft",
+   "Fine",
+   "Rough",
+   "Smooth"
+  ],
+  "answer": "C",
+  "solution": "'coarse' means rough in texture or manner, so 'rough' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1212",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "hard",
+  "question": "Choose the word closest in meaning to 'expedite'.",
+  "options": [
+   "Slow",
+   "Hinder",
+   "Accelerate",
+   "Delay"
+  ],
+  "answer": "C",
+  "solution": "'expedite' means to make a process happen faster, so 'accelerate' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1213",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Select the synonym of 'abrupt'.",
+  "options": [
+   "Smooth",
+   "Sudden",
+   "Gentle",
+   "Gradual"
+  ],
+  "answer": "B",
+  "solution": "'abrupt' means sudden and unexpected, so 'sudden' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1214",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Identify the word most similar in meaning to 'copious'.",
+  "options": [
+   "Plentiful",
+   "Scarce",
+   "Sparse",
+   "Meagre"
+  ],
+  "answer": "A",
+  "solution": "'copious' means existing in large amounts, so 'plentiful' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1215",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Which word is a synonym for 'stagnant'?",
+  "options": [
+   "Flowing",
+   "Active",
+   "Fresh",
+   "Still"
+  ],
+  "answer": "D",
+  "solution": "'stagnant' means not flowing or moving; stale, so 'still' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1216",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Choose the word closest in meaning to 'inevitable'.",
+  "options": [
+   "Avoidable",
+   "Preventable",
+   "Unavoidable",
+   "Uncertain"
+  ],
+  "answer": "C",
+  "solution": "'inevitable' means certain to happen and impossible to avoid, so 'unavoidable' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1217",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "easy",
+  "question": "Select the synonym of 'persevere'.",
+  "options": [
+   "Surrender",
+   "Quit",
+   "Yield",
+   "Persist"
+  ],
+  "answer": "D",
+  "solution": "'persevere' means to keep trying despite difficulty, so 'persist' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1218",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Identify the word most similar in meaning to 'versatile'.",
+  "options": [
+   "Adaptable",
+   "Limited",
+   "Inflexible",
+   "Rigid"
+  ],
+  "answer": "A",
+  "solution": "'versatile' means able to adapt to many different uses, so 'adaptable' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1219",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Which word is a synonym for 'tangible'?",
+  "options": [
+   "Intangible",
+   "Touchable",
+   "Imaginary",
+   "Abstract"
+  ],
+  "answer": "B",
+  "solution": "'tangible' means real and able to be touched, so 'touchable' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1220",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Synonym",
+  "difficulty": "medium",
+  "question": "Choose the word closest in meaning to 'ominous'.",
+  "options": [
+   "Favourable",
+   "Hopeful",
+   "Threatening",
+   "Promising"
+  ],
+  "answer": "C",
+  "solution": "'ominous' means suggesting that something bad will happen, so 'threatening' is closest in meaning; the other options are its opposites."
+ },
+ {
+  "id": "ENG-VS-1221",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'dwindle'? 'Food supplies began to dwindle.'",
+  "options": [
+   "Increase",
+   "Grow",
+   "Decline",
+   "Swell"
+  ],
+  "answer": "C",
+  "solution": "Here 'dwindle' means to gradually become smaller, so 'decline' fits best."
+ },
+ {
+  "id": "ENG-VS-1222",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'gregarious' in the sentence: 'She is a gregarious person who loves parties.'?",
+  "options": [
+   "Solitary",
+   "Shy",
+   "Friendly",
+   "Reserved"
+  ],
+  "answer": "C",
+  "solution": "Here 'gregarious' means fond of company; sociable, so 'friendly' fits best."
+ },
+ {
+  "id": "ENG-VS-1223",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "In the sentence below, which word is closest in meaning to 'anxious'? 'He felt anxious before the interview.'",
+  "options": [
+   "Relaxed",
+   "Nervous",
+   "Carefree",
+   "Calm"
+  ],
+  "answer": "B",
+  "solution": "Here 'anxious' means worried and uneasy, so 'nervous' fits best."
+ },
+ {
+  "id": "ENG-VS-1224",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "Which word best describes the meaning of 'sturdy' in the sentence: 'They built a sturdy shelter against the storm.'?",
+  "options": [
+   "Weak",
+   "Flimsy",
+   "Fragile",
+   "Durable"
+  ],
+  "answer": "D",
+  "solution": "Here 'sturdy' means strongly built and durable, so 'durable' fits best."
+ },
+ {
+  "id": "ENG-VS-1225",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'transparent'? 'The vase was made of transparent glass.'",
+  "options": [
+   "Opaque",
+   "Murky",
+   "Cloudy",
+   "Sheer"
+  ],
+  "answer": "D",
+  "solution": "Here 'transparent' means clear enough to see through, so 'sheer' fits best."
+ },
+ {
+  "id": "ENG-VS-1226",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "Which word best describes the meaning of 'optimistic' in the sentence: 'She is optimistic about her results.'?",
+  "options": [
+   "Pessimistic",
+   "Hopeless",
+   "Confident",
+   "Gloomy"
+  ],
+  "answer": "C",
+  "solution": "Here 'optimistic' means hopeful about the future, so 'confident' fits best."
+ },
+ {
+  "id": "ENG-VS-1227",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'scrutinize'? 'The auditor will scrutinize every account.'",
+  "options": [
+   "Ignore",
+   "Neglect",
+   "Overlook",
+   "Inspect"
+  ],
+  "answer": "D",
+  "solution": "Here 'scrutinize' means to examine very closely, so 'inspect' fits best."
+ },
+ {
+  "id": "ENG-VS-1228",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'blatant' in the sentence: 'It was a blatant lie.'?",
+  "options": [
+   "Glaring",
+   "Discreet",
+   "Subtle",
+   "Hidden"
+  ],
+  "answer": "A",
+  "solution": "Here 'blatant' means completely obvious, often shamelessly so, so 'glaring' fits best."
+ },
+ {
+  "id": "ENG-VS-1229",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'sparse'? 'The desert has sparse vegetation.'",
+  "options": [
+   "Dense",
+   "Thick",
+   "Scanty",
+   "Abundant"
+  ],
+  "answer": "C",
+  "solution": "Here 'sparse' means thinly scattered; not dense, so 'scanty' fits best."
+ },
+ {
+  "id": "ENG-VS-1230",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'compel' in the sentence: 'Hunger can compel a person to steal.'?",
+  "options": [
+   "Permit",
+   "Release",
+   "Pressure",
+   "Allow"
+  ],
+  "answer": "C",
+  "solution": "Here 'compel' means to force someone to do something, so 'pressure' fits best."
+ },
+ {
+  "id": "ENG-VS-1231",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "In the sentence below, which word is closest in meaning to 'crucial'? 'Teamwork is crucial to our success.'",
+  "options": [
+   "Minor",
+   "Essential",
+   "Trivial",
+   "Unimportant"
+  ],
+  "answer": "B",
+  "solution": "Here 'crucial' means extremely important; decisive, so 'essential' fits best."
+ },
+ {
+  "id": "ENG-VS-1232",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'integrity' in the sentence: 'A judge must act with integrity.'?",
+  "options": [
+   "Dishonesty",
+   "Principle",
+   "Corruption",
+   "Deceit"
+  ],
+  "answer": "B",
+  "solution": "Here 'integrity' means honesty and strong moral principles, so 'principle' fits best."
+ },
+ {
+  "id": "ENG-VS-1233",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'hoard'? 'Squirrels hoard nuts for the winter.'",
+  "options": [
+   "Distribute",
+   "Stockpile",
+   "Share",
+   "Spend"
+  ],
+  "answer": "B",
+  "solution": "Here 'hoard' means to collect and keep a large store secretly, so 'stockpile' fits best."
+ },
+ {
+  "id": "ENG-VS-1234",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'lucrative' in the sentence: 'He left teaching for a more lucrative career.'?",
+  "options": [
+   "Fruitless",
+   "Worthless",
+   "Unprofitable",
+   "Gainful"
+  ],
+  "answer": "D",
+  "solution": "Here 'lucrative' means producing a great deal of profit, so 'gainful' fits best."
+ },
+ {
+  "id": "ENG-VS-1235",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'obsolete'? 'Typewriters have become obsolete.'",
+  "options": [
+   "Current",
+   "Outmoded",
+   "Modern",
+   "Fashionable"
+  ],
+  "answer": "B",
+  "solution": "Here 'obsolete' means no longer in use; out of date, so 'outmoded' fits best."
+ },
+ {
+  "id": "ENG-VS-1236",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'tenacious' in the sentence: 'The tenacious lawyer never gave up the case.'?",
+  "options": [
+   "Resolute",
+   "Yielding",
+   "Irresolute",
+   "Weak"
+  ],
+  "answer": "A",
+  "solution": "Here 'tenacious' means holding firmly to a goal; persistent, so 'resolute' fits best."
+ },
+ {
+  "id": "ENG-VS-1237",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'mundane'? 'He was tired of his mundane daily routine.'",
+  "options": [
+   "Routine",
+   "Exciting",
+   "Unusual",
+   "Extraordinary"
+  ],
+  "answer": "A",
+  "solution": "Here 'mundane' means ordinary and lacking excitement, so 'routine' fits best."
+ },
+ {
+  "id": "ENG-VS-1238",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'amiable' in the sentence: 'Our neighbour is an amiable person.'?",
+  "options": [
+   "Hostile",
+   "Surly",
+   "Genial",
+   "Unfriendly"
+  ],
+  "answer": "C",
+  "solution": "Here 'amiable' means friendly and pleasant, so 'genial' fits best."
+ },
+ {
+  "id": "ENG-VS-1239",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "In the sentence below, which word is closest in meaning to 'reject'? 'The committee will reject the proposal.'",
+  "options": [
+   "Accept",
+   "Welcome",
+   "Decline",
+   "Approve"
+  ],
+  "answer": "C",
+  "solution": "Here 'reject' means to refuse to accept, so 'decline' fits best."
+ },
+ {
+  "id": "ENG-VS-1240",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "Which word best describes the meaning of 'arrogant' in the sentence: 'His arrogant attitude annoyed his colleagues.'?",
+  "options": [
+   "Overbearing",
+   "Meek",
+   "Modest",
+   "Humble"
+  ],
+  "answer": "A",
+  "solution": "Here 'arrogant' means having an exaggerated sense of one's own importance, so 'overbearing' fits best."
+ },
+ {
+  "id": "ENG-VS-1241",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'pacify'? 'The mother tried to pacify the crying baby.'",
+  "options": [
+   "Anger",
+   "Soothe",
+   "Provoke",
+   "Agitate"
+  ],
+  "answer": "B",
+  "solution": "Here 'pacify' means to calm and quieten, so 'soothe' fits best."
+ },
+ {
+  "id": "ENG-VS-1242",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "Which word best describes the meaning of 'scarce' in the sentence: 'Fresh water is scarce in the desert.'?",
+  "options": [
+   "Abundant",
+   "Meagre",
+   "Plentiful",
+   "Ample"
+  ],
+  "answer": "B",
+  "solution": "Here 'scarce' means hard to find because there is too little, so 'meagre' fits best."
+ },
+ {
+  "id": "ENG-VS-1243",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "In the sentence below, which word is closest in meaning to 'enhance'? 'Good lighting can enhance a room.'",
+  "options": [
+   "Diminish",
+   "Reduce",
+   "Weaken",
+   "Boost"
+  ],
+  "answer": "D",
+  "solution": "Here 'enhance' means to improve the quality of, so 'boost' fits best."
+ },
+ {
+  "id": "ENG-VS-1244",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'meticulous' in the sentence: 'The engineer was meticulous in checking every measurement.'?",
+  "options": [
+   "Painstaking",
+   "Careless",
+   "Negligent",
+   "Sloppy"
+  ],
+  "answer": "A",
+  "solution": "Here 'meticulous' means extremely careful about small details, so 'painstaking' fits best."
+ },
+ {
+  "id": "ENG-VS-1245",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "In the sentence below, which word is closest in meaning to 'humble'? 'Despite his success, he remained humble.'",
+  "options": [
+   "Boastful",
+   "Meek",
+   "Proud",
+   "Arrogant"
+  ],
+  "answer": "B",
+  "solution": "Here 'humble' means modest and not proud, so 'meek' fits best."
+ },
+ {
+  "id": "ENG-VS-1246",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "Which word best describes the meaning of 'agile' in the sentence: 'The agile gymnast leapt across the beam.'?",
+  "options": [
+   "Lithe",
+   "Slow",
+   "Clumsy",
+   "Stiff"
+  ],
+  "answer": "A",
+  "solution": "Here 'agile' means able to move quickly and easily, so 'lithe' fits best."
+ },
+ {
+  "id": "ENG-VS-1247",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'consent'? 'The minor needs a parent's consent.'",
+  "options": [
+   "Denial",
+   "Objection",
+   "Refusal",
+   "Approval"
+  ],
+  "answer": "D",
+  "solution": "Here 'consent' means permission to do something, so 'approval' fits best."
+ },
+ {
+  "id": "ENG-VS-1248",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'diminutive' in the sentence: 'The diminutive puppy fitted in my palm.'?",
+  "options": [
+   "Giant",
+   "Enormous",
+   "Miniature",
+   "Huge"
+  ],
+  "answer": "C",
+  "solution": "Here 'diminutive' means extremely small, so 'miniature' fits best."
+ },
+ {
+  "id": "ENG-VS-1249",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'affluence'? 'The new houses showed the town's affluence.'",
+  "options": [
+   "Hardship",
+   "Poverty",
+   "Riches",
+   "Need"
+  ],
+  "answer": "C",
+  "solution": "Here 'affluence' means great wealth, so 'riches' fits best."
+ },
+ {
+  "id": "ENG-VS-1250",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'discord' in the sentence: 'Money problems caused discord in the family.'?",
+  "options": [
+   "Agreement",
+   "Peace",
+   "Harmony",
+   "Strife"
+  ],
+  "answer": "D",
+  "solution": "Here 'discord' means disagreement between people, so 'strife' fits best."
+ },
+ {
+  "id": "ENG-VS-1251",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'sluggish'? 'The economy remained sluggish for years.'",
+  "options": [
+   "Active",
+   "Inactive",
+   "Lively",
+   "Energetic"
+  ],
+  "answer": "B",
+  "solution": "Here 'sluggish' means slow-moving and lacking energy, so 'inactive' fits best."
+ },
+ {
+  "id": "ENG-VS-1252",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'candid' in the sentence: 'She gave a candid answer about her mistakes.'?",
+  "options": [
+   "Evasive",
+   "Deceitful",
+   "Guarded",
+   "Sincere"
+  ],
+  "answer": "D",
+  "solution": "Here 'candid' means honest and straightforward in speech, so 'sincere' fits best."
+ },
+ {
+  "id": "ENG-VS-1253",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'lenient'? 'The judge was lenient with the first-time offender.'",
+  "options": [
+   "Harsh",
+   "Strict",
+   "Tolerant",
+   "Severe"
+  ],
+  "answer": "C",
+  "solution": "Here 'lenient' means not strict; showing mercy in punishment, so 'tolerant' fits best."
+ },
+ {
+  "id": "ENG-VS-1254",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'yearn' in the sentence: 'She continued to yearn for her homeland.'?",
+  "options": [
+   "Reject",
+   "Detest",
+   "Desire",
+   "Dislike"
+  ],
+  "answer": "C",
+  "solution": "Here 'yearn' means to have a strong desire for, so 'desire' fits best."
+ },
+ {
+  "id": "ENG-VS-1255",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'subtle'? 'There is a subtle difference between the two shades.'",
+  "options": [
+   "Blatant",
+   "Obvious",
+   "Glaring",
+   "Understated"
+  ],
+  "answer": "D",
+  "solution": "Here 'subtle' means delicate and not obvious, so 'understated' fits best."
+ },
+ {
+  "id": "ENG-VS-1256",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "Which word best describes the meaning of 'ally' in the sentence: 'Britain was an ally of France in the war.'?",
+  "options": [
+   "Rival",
+   "Opponent",
+   "Supporter",
+   "Enemy"
+  ],
+  "answer": "C",
+  "solution": "Here 'ally' means a person or country that gives support, so 'supporter' fits best."
+ },
+ {
+  "id": "ENG-VS-1257",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'procrastinate'? 'Do not procrastinate until the night before the exam.'",
+  "options": [
+   "Postpone",
+   "Proceed",
+   "Advance",
+   "Hasten"
+  ],
+  "answer": "A",
+  "solution": "Here 'procrastinate' means to delay doing something, so 'postpone' fits best."
+ },
+ {
+  "id": "ENG-VS-1258",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'superficial' in the sentence: 'He has only a superficial knowledge of the subject.'?",
+  "options": [
+   "External",
+   "Thorough",
+   "Deep",
+   "Profound"
+  ],
+  "answer": "A",
+  "solution": "Here 'superficial' means concerned only with what is on the surface, so 'external' fits best."
+ },
+ {
+  "id": "ENG-VS-1259",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "In the sentence below, which word is closest in meaning to 'novel'? 'She proposed a novel solution to the problem.'",
+  "options": [
+   "Original",
+   "Ordinary",
+   "Familiar",
+   "Old"
+  ],
+  "answer": "A",
+  "solution": "Here 'novel' means new and different from anything before, so 'original' fits best."
+ },
+ {
+  "id": "ENG-VS-1260",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'chronic' in the sentence: 'He suffers from chronic back pain.'?",
+  "options": [
+   "Temporary",
+   "Constant",
+   "Occasional",
+   "Brief"
+  ],
+  "answer": "B",
+  "solution": "Here 'chronic' means lasting for a long time, so 'constant' fits best."
+ },
+ {
+  "id": "ENG-VS-1261",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "In the sentence below, which word is closest in meaning to 'defy'? 'Few dared to defy the king.'",
+  "options": [
+   "Comply",
+   "Submit",
+   "Disobey",
+   "Obey"
+  ],
+  "answer": "C",
+  "solution": "Here 'defy' means to openly refuse to obey, so 'disobey' fits best."
+ },
+ {
+  "id": "ENG-VS-1262",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'humility' in the sentence: 'The winner accepted the prize with humility.'?",
+  "options": [
+   "Arrogance",
+   "Humbleness",
+   "Pride",
+   "Conceit"
+  ],
+  "answer": "B",
+  "solution": "Here 'humility' means a modest view of oneself, so 'humbleness' fits best."
+ },
+ {
+  "id": "ENG-VS-1263",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "In the sentence below, which word is closest in meaning to 'hasty'? 'Do not make a hasty decision.'",
+  "options": [
+   "Deliberate",
+   "Slow",
+   "Careful",
+   "Rushed"
+  ],
+  "answer": "D",
+  "solution": "Here 'hasty' means done too quickly without care, so 'rushed' fits best."
+ },
+ {
+  "id": "ENG-VS-1264",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'hasten' in the sentence: 'Medicine can hasten recovery.'?",
+  "options": [
+   "Retard",
+   "Accelerate",
+   "Delay",
+   "Slow"
+  ],
+  "answer": "B",
+  "solution": "Here 'hasten' means to make something happen sooner, so 'accelerate' fits best."
+ },
+ {
+  "id": "ENG-VS-1265",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'replenish'? 'Farmers replenish the soil with fertiliser.'",
+  "options": [
+   "Exhaust",
+   "Drain",
+   "Deplete",
+   "Restock"
+  ],
+  "answer": "D",
+  "solution": "Here 'replenish' means to fill up again, so 'restock' fits best."
+ },
+ {
+  "id": "ENG-VS-1266",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "hard",
+  "question": "Which word best describes the meaning of 'vindicate' in the sentence: 'The new evidence will vindicate the accused.'?",
+  "options": [
+   "Blame",
+   "Justify",
+   "Accuse",
+   "Condemn"
+  ],
+  "answer": "B",
+  "solution": "Here 'vindicate' means to clear of blame or suspicion, so 'justify' fits best."
+ },
+ {
+  "id": "ENG-VS-1267",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'gallant'? 'The gallant soldier saved his friend.'",
+  "options": [
+   "Fearful",
+   "Cowardly",
+   "Craven",
+   "Heroic"
+  ],
+  "answer": "D",
+  "solution": "Here 'gallant' means brave and honourable, so 'heroic' fits best."
+ },
+ {
+  "id": "ENG-VS-1268",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'monotonous' in the sentence: 'The speaker's monotonous voice put us to sleep.'?",
+  "options": [
+   "Varied",
+   "Unvarying",
+   "Lively",
+   "Interesting"
+  ],
+  "answer": "B",
+  "solution": "Here 'monotonous' means dull because it never changes, so 'unvarying' fits best."
+ },
+ {
+  "id": "ENG-VS-1269",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "In the sentence below, which word is closest in meaning to 'hilarious'? 'The comedian told a hilarious story.'",
+  "options": [
+   "Amusing",
+   "Solemn",
+   "Sad",
+   "Serious"
+  ],
+  "answer": "A",
+  "solution": "Here 'hilarious' means extremely funny, so 'amusing' fits best."
+ },
+ {
+  "id": "ENG-VS-1270",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "Which word best describes the meaning of 'reluctant' in the sentence: 'He was reluctant to share his notes.'?",
+  "options": [
+   "Keen",
+   "Eager",
+   "Willing",
+   "Loath"
+  ],
+  "answer": "D",
+  "solution": "Here 'reluctant' means unwilling and hesitant, so 'loath' fits best."
+ },
+ {
+  "id": "ENG-VS-1271",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'jovial'? 'The host was a jovial man who loved company.'",
+  "options": [
+   "Serious",
+   "Gloomy",
+   "Glum",
+   "Merry"
+  ],
+  "answer": "D",
+  "solution": "Here 'jovial' means cheerful and friendly, so 'merry' fits best."
+ },
+ {
+  "id": "ENG-VS-1272",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'squander' in the sentence: 'Do not squander your time on trivial things.'?",
+  "options": [
+   "Preserve",
+   "Fritter",
+   "Save",
+   "Conserve"
+  ],
+  "answer": "B",
+  "solution": "Here 'squander' means to waste foolishly, so 'fritter' fits best."
+ },
+ {
+  "id": "ENG-VS-1273",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'deficit'? 'The country is facing a trade deficit.'",
+  "options": [
+   "Profit",
+   "Shortage",
+   "Excess",
+   "Surplus"
+  ],
+  "answer": "B",
+  "solution": "Here 'deficit' means the amount by which something is too small, so 'shortage' fits best."
+ },
+ {
+  "id": "ENG-VS-1274",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "Which word best describes the meaning of 'diminish' in the sentence: 'Pain will diminish with rest.'?",
+  "options": [
+   "Lessen",
+   "Expand",
+   "Increase",
+   "Enlarge"
+  ],
+  "answer": "A",
+  "solution": "Here 'diminish' means to become or make smaller, so 'lessen' fits best."
+ },
+ {
+  "id": "ENG-VS-1275",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'feasible'? 'The engineer said the plan was feasible.'",
+  "options": [
+   "Impractical",
+   "Unworkable",
+   "Workable",
+   "Impossible"
+  ],
+  "answer": "C",
+  "solution": "Here 'feasible' means possible and likely to work, so 'workable' fits best."
+ },
+ {
+  "id": "ENG-VS-1276",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'vigilant' in the sentence: 'The guards remained vigilant all night.'?",
+  "options": [
+   "Attentive",
+   "Negligent",
+   "Careless",
+   "Inattentive"
+  ],
+  "answer": "A",
+  "solution": "Here 'vigilant' means keeping careful watch for danger, so 'attentive' fits best."
+ },
+ {
+  "id": "ENG-VS-1277",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'callous'? 'His callous remark hurt the grieving family.'",
+  "options": [
+   "Caring",
+   "Compassionate",
+   "Unfeeling",
+   "Kind"
+  ],
+  "answer": "C",
+  "solution": "Here 'callous' means showing no concern for the feelings of others, so 'unfeeling' fits best."
+ },
+ {
+  "id": "ENG-VS-1278",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'commend' in the sentence: 'The principal will commend the winners.'?",
+  "options": [
+   "Compliment",
+   "Criticise",
+   "Blame",
+   "Condemn"
+  ],
+  "answer": "A",
+  "solution": "Here 'commend' means to praise formally, so 'compliment' fits best."
+ },
+ {
+  "id": "ENG-VS-1279",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "hard",
+  "question": "In the sentence below, which word is closest in meaning to 'ubiquitous'? 'Mobile phones have become ubiquitous in modern life.'",
+  "options": [
+   "Uncommon",
+   "Rare",
+   "Widespread",
+   "Scarce"
+  ],
+  "answer": "C",
+  "solution": "Here 'ubiquitous' means found everywhere at the same time, so 'widespread' fits best."
+ },
+ {
+  "id": "ENG-VS-1280",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'indigenous' in the sentence: 'The kiwi is indigenous to New Zealand.'?",
+  "options": [
+   "Imported",
+   "Original",
+   "Foreign",
+   "Alien"
+  ],
+  "answer": "B",
+  "solution": "Here 'indigenous' means originally belonging to a place, so 'original' fits best."
+ },
+ {
+  "id": "ENG-VS-1281",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'insolent'? 'The insolent student argued with the teacher.'",
+  "options": [
+   "Impudent",
+   "Respectful",
+   "Courteous",
+   "Polite"
+  ],
+  "answer": "A",
+  "solution": "Here 'insolent' means showing disrespect and rudeness, so 'impudent' fits best."
+ },
+ {
+  "id": "ENG-VS-1282",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "Which word best describes the meaning of 'elevate' in the sentence: 'The new law aims to elevate the status of teachers.'?",
+  "options": [
+   "Promote",
+   "Lower",
+   "Drop",
+   "Demote"
+  ],
+  "answer": "A",
+  "solution": "Here 'elevate' means to raise to a higher level, so 'promote' fits best."
+ },
+ {
+  "id": "ENG-VS-1283",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "In the sentence below, which word is closest in meaning to 'emerge'? 'The sun began to emerge from behind the clouds.'",
+  "options": [
+   "Surface",
+   "Vanish",
+   "Retreat",
+   "Disappear"
+  ],
+  "answer": "A",
+  "solution": "Here 'emerge' means to come out and become visible, so 'surface' fits best."
+ },
+ {
+  "id": "ENG-VS-1284",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "Which word best describes the meaning of 'famine' in the sentence: 'The drought brought famine to the region.'?",
+  "options": [
+   "Feast",
+   "Scarcity",
+   "Plenty",
+   "Abundance"
+  ],
+  "answer": "B",
+  "solution": "Here 'famine' means an extreme shortage of food, so 'scarcity' fits best."
+ },
+ {
+  "id": "ENG-VS-1285",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "hard",
+  "question": "In the sentence below, which word is closest in meaning to 'latent'? 'The test revealed a latent talent for music.'",
+  "options": [
+   "Apparent",
+   "Obvious",
+   "Concealed",
+   "Visible"
+  ],
+  "answer": "C",
+  "solution": "Here 'latent' means present but not yet visible or active, so 'concealed' fits best."
+ },
+ {
+  "id": "ENG-VS-1286",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "Which word best describes the meaning of 'comply' in the sentence: 'All drivers must comply with traffic rules.'?",
+  "options": [
+   "Submit",
+   "Disobey",
+   "Resist",
+   "Defy"
+  ],
+  "answer": "A",
+  "solution": "Here 'comply' means to act in accordance with a rule, so 'submit' fits best."
+ },
+ {
+  "id": "ENG-VS-1287",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'abolish'? 'Many countries chose to abolish slavery.'",
+  "options": [
+   "Cancel",
+   "Introduce",
+   "Establish",
+   "Create"
+  ],
+  "answer": "A",
+  "solution": "Here 'abolish' means to officially put an end to, so 'cancel' fits best."
+ },
+ {
+  "id": "ENG-VS-1288",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'augment' in the sentence: 'He took a job to augment his income.'?",
+  "options": [
+   "Enlarge",
+   "Shrink",
+   "Reduce",
+   "Decrease"
+  ],
+  "answer": "A",
+  "solution": "Here 'augment' means to make greater in size or amount, so 'enlarge' fits best."
+ },
+ {
+  "id": "ENG-VS-1289",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'zeal'? 'She worked with great zeal for the cause.'",
+  "options": [
+   "Boredom",
+   "Indifference",
+   "Passion",
+   "Apathy"
+  ],
+  "answer": "C",
+  "solution": "Here 'zeal' means great energy and enthusiasm, so 'passion' fits best."
+ },
+ {
+  "id": "ENG-VS-1290",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'contradict' in the sentence: 'His actions contradict his promises.'?",
+  "options": [
+   "Confirm",
+   "Dispute",
+   "Agree",
+   "Support"
+  ],
+  "answer": "B",
+  "solution": "Here 'contradict' means to say the opposite of what was said, so 'dispute' fits best."
+ },
+ {
+  "id": "ENG-VS-1291",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'endorse'? 'Famous players endorse the sports brand.'",
+  "options": [
+   "Approve",
+   "Reject",
+   "Disapprove",
+   "Oppose"
+  ],
+  "answer": "A",
+  "solution": "Here 'endorse' means to give public support or approval, so 'approve' fits best."
+ },
+ {
+  "id": "ENG-VS-1292",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'adamant' in the sentence: 'She was adamant that she would not leave.'?",
+  "options": [
+   "Unshakable",
+   "Yielding",
+   "Wavering",
+   "Flexible"
+  ],
+  "answer": "A",
+  "solution": "Here 'adamant' means refusing to change one's mind, so 'unshakable' fits best."
+ },
+ {
+  "id": "ENG-VS-1293",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'mediocre'? 'The film received mediocre reviews.'",
+  "options": [
+   "Outstanding",
+   "Ordinary",
+   "Exceptional",
+   "Excellent"
+  ],
+  "answer": "B",
+  "solution": "Here 'mediocre' means only average; not very good, so 'ordinary' fits best."
+ },
+ {
+  "id": "ENG-VS-1294",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "Which word best describes the meaning of 'retain' in the sentence: 'You must retain the receipt as proof of purchase.'?",
+  "options": [
+   "Release",
+   "Lose",
+   "Preserve",
+   "Discard"
+  ],
+  "answer": "C",
+  "solution": "Here 'retain' means to continue to have; to keep, so 'preserve' fits best."
+ },
+ {
+  "id": "ENG-VS-1295",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "In the sentence below, which word is closest in meaning to 'frugal'? 'A frugal family saves every month.'",
+  "options": [
+   "Economical",
+   "Wasteful",
+   "Extravagant",
+   "Spendthrift"
+  ],
+  "answer": "A",
+  "solution": "Here 'frugal' means careful about spending money, so 'economical' fits best."
+ },
+ {
+  "id": "ENG-VS-1296",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'spurious' in the sentence: 'The report was based on spurious data.'?",
+  "options": [
+   "Bogus",
+   "Authentic",
+   "Genuine",
+   "Real"
+  ],
+  "answer": "A",
+  "solution": "Here 'spurious' means not genuine; false, so 'bogus' fits best."
+ },
+ {
+  "id": "ENG-VS-1297",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'frantic'? 'The frantic search for the lost child continued.'",
+  "options": [
+   "Relaxed",
+   "Desperate",
+   "Composed",
+   "Calm"
+  ],
+  "answer": "B",
+  "solution": "Here 'frantic' means wild with worry or fear, so 'desperate' fits best."
+ },
+ {
+  "id": "ENG-VS-1298",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "hard",
+  "question": "Which word best describes the meaning of 'relinquish' in the sentence: 'The king refused to relinquish his throne.'?",
+  "options": [
+   "Hold",
+   "Keep",
+   "Retain",
+   "Yield"
+  ],
+  "answer": "D",
+  "solution": "Here 'relinquish' means to give up or let go of, so 'yield' fits best."
+ },
+ {
+  "id": "ENG-VS-1299",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "hard",
+  "question": "In the sentence below, which word is closest in meaning to 'abate'? 'We waited for the storm to abate.'",
+  "options": [
+   "Escalate",
+   "Subside",
+   "Increase",
+   "Intensify"
+  ],
+  "answer": "B",
+  "solution": "Here 'abate' means to become less intense, so 'subside' fits best."
+ },
+ {
+  "id": "ENG-VS-1300",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "Which word best describes the meaning of 'vivid' in the sentence: 'She gave a vivid description of the festival.'?",
+  "options": [
+   "Faint",
+   "Lively",
+   "Pale",
+   "Dull"
+  ],
+  "answer": "B",
+  "solution": "Here 'vivid' means bright, clear and strongly felt, so 'lively' fits best."
+ },
+ {
+  "id": "ENG-VS-1301",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "In the sentence below, which word is closest in meaning to 'triumph'? 'The final win was a triumph for the whole team.'",
+  "options": [
+   "Defeat",
+   "Loss",
+   "Failure",
+   "Success"
+  ],
+  "answer": "D",
+  "solution": "Here 'triumph' means a great victory or achievement, so 'success' fits best."
+ },
+ {
+  "id": "ENG-VS-1302",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'hospitable' in the sentence: 'The villagers were warm and hospitable.'?",
+  "options": [
+   "Unfriendly",
+   "Unwelcoming",
+   "Cold",
+   "Generous"
+  ],
+  "answer": "D",
+  "solution": "Here 'hospitable' means friendly and welcoming to guests, so 'generous' fits best."
+ },
+ {
+  "id": "ENG-VS-1303",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'negligent'? 'The negligent driver caused the crash.'",
+  "options": [
+   "Careful",
+   "Attentive",
+   "Diligent",
+   "Neglectful"
+  ],
+  "answer": "D",
+  "solution": "Here 'negligent' means failing to take proper care, so 'neglectful' fits best."
+ },
+ {
+  "id": "ENG-VS-1304",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'fiasco' in the sentence: 'The school play turned into a fiasco.'?",
+  "options": [
+   "Achievement",
+   "Success",
+   "Triumph",
+   "Flop"
+  ],
+  "answer": "D",
+  "solution": "Here 'fiasco' means a complete and humiliating failure, so 'flop' fits best."
+ },
+ {
+  "id": "ENG-VS-1305",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "hard",
+  "question": "In the sentence below, which word is closest in meaning to 'contemptuous'? 'She gave him a contemptuous look.'",
+  "options": [
+   "Reverent",
+   "Disdainful",
+   "Admiring",
+   "Respectful"
+  ],
+  "answer": "B",
+  "solution": "Here 'contemptuous' means showing a lack of respect, so 'disdainful' fits best."
+ },
+ {
+  "id": "ENG-VS-1306",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'deviate' in the sentence: 'Pilots must not deviate from the flight path.'?",
+  "options": [
+   "Follow",
+   "Conform",
+   "Digress",
+   "Adhere"
+  ],
+  "answer": "C",
+  "solution": "Here 'deviate' means to turn away from a standard course, so 'digress' fits best."
+ },
+ {
+  "id": "ENG-VS-1307",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "In the sentence below, which word is closest in meaning to 'trivial'? 'Do not argue over such a trivial matter.'",
+  "options": [
+   "Important",
+   "Major",
+   "Significant",
+   "Petty"
+  ],
+  "answer": "D",
+  "solution": "Here 'trivial' means of little value or importance, so 'petty' fits best."
+ },
+ {
+  "id": "ENG-VS-1308",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "Which word best describes the meaning of 'vague' in the sentence: 'He gave only a vague idea of his plans.'?",
+  "options": [
+   "Clear",
+   "Indistinct",
+   "Precise",
+   "Definite"
+  ],
+  "answer": "B",
+  "solution": "Here 'vague' means not clearly expressed or understood, so 'indistinct' fits best."
+ },
+ {
+  "id": "ENG-VS-1309",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "In the sentence below, which word is closest in meaning to 'humid'? 'Karachi can be hot and humid in summer.'",
+  "options": [
+   "Parched",
+   "Dry",
+   "Moist",
+   "Arid"
+  ],
+  "answer": "C",
+  "solution": "Here 'humid' means damp and moist in the air, so 'moist' fits best."
+ },
+ {
+  "id": "ENG-VS-1310",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'flourish' in the sentence: 'Small businesses can flourish in a stable economy.'?",
+  "options": [
+   "Fail",
+   "Blossom",
+   "Decline",
+   "Wither"
+  ],
+  "answer": "B",
+  "solution": "Here 'flourish' means to grow or develop well, so 'blossom' fits best."
+ },
+ {
+  "id": "ENG-VS-1311",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'solemn'? 'The president gave a solemn speech at the memorial.'",
+  "options": [
+   "Lighthearted",
+   "Playful",
+   "Grave",
+   "Cheerful"
+  ],
+  "answer": "C",
+  "solution": "Here 'solemn' means serious and dignified, so 'grave' fits best."
+ },
+ {
+  "id": "ENG-VS-1312",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "Which word best describes the meaning of 'tedious' in the sentence: 'Copying the data by hand was a tedious task.'?",
+  "options": [
+   "Engaging",
+   "Interesting",
+   "Wearisome",
+   "Exciting"
+  ],
+  "answer": "C",
+  "solution": "Here 'tedious' means boring because it is long or slow, so 'wearisome' fits best."
+ },
+ {
+  "id": "ENG-VS-1313",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'pompous'? 'The pompous official lectured everyone.'",
+  "options": [
+   "Humble",
+   "Unassuming",
+   "Modest",
+   "Conceited"
+  ],
+  "answer": "D",
+  "solution": "Here 'pompous' means showing too much self-importance, so 'conceited' fits best."
+ },
+ {
+  "id": "ENG-VS-1314",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "Which word best describes the meaning of 'generosity' in the sentence: 'The donor's generosity saved the hospital.'?",
+  "options": [
+   "Greed",
+   "Stinginess",
+   "Selfishness",
+   "Liberality"
+  ],
+  "answer": "D",
+  "solution": "Here 'generosity' means willingness to give freely, so 'liberality' fits best."
+ },
+ {
+  "id": "ENG-VS-1315",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'prudent'? 'It is prudent to save money for emergencies.'",
+  "options": [
+   "Foolish",
+   "Rash",
+   "Careful",
+   "Reckless"
+  ],
+  "answer": "C",
+  "solution": "Here 'prudent' means wise and careful in making decisions, so 'careful' fits best."
+ },
+ {
+  "id": "ENG-VS-1316",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'evade' in the sentence: 'The suspect tried to evade the police.'?",
+  "options": [
+   "Meet",
+   "Face",
+   "Escape",
+   "Confront"
+  ],
+  "answer": "C",
+  "solution": "Here 'evade' means to avoid or escape from, so 'escape' fits best."
+ },
+ {
+  "id": "ENG-VS-1317",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'curtail'? 'Budget cuts will curtail the programme.'",
+  "options": [
+   "Shorten",
+   "Extend",
+   "Lengthen",
+   "Prolong"
+  ],
+  "answer": "A",
+  "solution": "Here 'curtail' means to cut short or reduce, so 'shorten' fits best."
+ },
+ {
+  "id": "ENG-VS-1318",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'adept' in the sentence: 'She is adept at solving puzzles.'?",
+  "options": [
+   "Clumsy",
+   "Unskilled",
+   "Inept",
+   "Expert"
+  ],
+  "answer": "D",
+  "solution": "Here 'adept' means very skilled at something, so 'expert' fits best."
+ },
+ {
+  "id": "ENG-VS-1319",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'obstinate'? 'The obstinate mule would not move.'",
+  "options": [
+   "Yielding",
+   "Headstrong",
+   "Flexible",
+   "Compliant"
+  ],
+  "answer": "B",
+  "solution": "Here 'obstinate' means stubbornly refusing to change one's mind, so 'headstrong' fits best."
+ },
+ {
+  "id": "ENG-VS-1320",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "Which word best describes the meaning of 'reveal' in the sentence: 'The report will reveal the truth.'?",
+  "options": [
+   "Cover",
+   "Conceal",
+   "Hide",
+   "Show"
+  ],
+  "answer": "D",
+  "solution": "Here 'reveal' means to make known or visible, so 'show' fits best."
+ },
+ {
+  "id": "ENG-VS-1321",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'profound'? 'The book had a profound effect on her thinking.'",
+  "options": [
+   "Shallow",
+   "Intense",
+   "Trivial",
+   "Superficial"
+  ],
+  "answer": "B",
+  "solution": "Here 'profound' means very deep, intense or insightful, so 'intense' fits best."
+ },
+ {
+  "id": "ENG-VS-1322",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'benign' in the sentence: 'The doctor said the tumour was benign.'?",
+  "options": [
+   "Harmful",
+   "Malignant",
+   "Kind",
+   "Dangerous"
+  ],
+  "answer": "C",
+  "solution": "Here 'benign' means gentle and harmless, so 'kind' fits best."
+ },
+ {
+  "id": "ENG-VS-1323",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'eccentric'? 'The eccentric professor wore two different socks.'",
+  "options": [
+   "Ordinary",
+   "Conventional",
+   "Normal",
+   "Peculiar"
+  ],
+  "answer": "D",
+  "solution": "Here 'eccentric' means unusual and slightly strange in behaviour, so 'peculiar' fits best."
+ },
+ {
+  "id": "ENG-VS-1324",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "hard",
+  "question": "Which word best describes the meaning of 'judicious' in the sentence: 'The manager made a judicious choice.'?",
+  "options": [
+   "Prudent",
+   "Careless",
+   "Unwise",
+   "Foolish"
+  ],
+  "answer": "A",
+  "solution": "Here 'judicious' means showing good judgement and sense, so 'prudent' fits best."
+ },
+ {
+  "id": "ENG-VS-1325",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "In the sentence below, which word is closest in meaning to 'conceal'? 'He tried to conceal his disappointment.'",
+  "options": [
+   "Show",
+   "Reveal",
+   "Cover",
+   "Expose"
+  ],
+  "answer": "C",
+  "solution": "Here 'conceal' means to keep hidden, so 'cover' fits best."
+ },
+ {
+  "id": "ENG-VS-1326",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "Which word best describes the meaning of 'novice' in the sentence: 'The novice made several mistakes.'?",
+  "options": [
+   "Veteran",
+   "Newcomer",
+   "Expert",
+   "Professional"
+  ],
+  "answer": "B",
+  "solution": "Here 'novice' means a person new to a skill or activity, so 'newcomer' fits best."
+ },
+ {
+  "id": "ENG-VS-1327",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'inept'? 'He was inept at fixing machines.'",
+  "options": [
+   "Incompetent",
+   "Competent",
+   "Skilled",
+   "Adept"
+  ],
+  "answer": "A",
+  "solution": "Here 'inept' means clumsy and lacking skill, so 'incompetent' fits best."
+ },
+ {
+  "id": "ENG-VS-1328",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "easy",
+  "question": "Which word best describes the meaning of 'cowardice' in the sentence: 'He was ashamed of his cowardice during the crisis.'?",
+  "options": [
+   "Bravery",
+   "Valour",
+   "Spinelessness",
+   "Courage"
+  ],
+  "answer": "C",
+  "solution": "Here 'cowardice' means lack of courage, so 'spinelessness' fits best."
+ },
+ {
+  "id": "ENG-VS-1329",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "In the sentence below, which word is closest in meaning to 'ardent'? 'He is an ardent supporter of the team.'",
+  "options": [
+   "Indifferent",
+   "Enthusiastic",
+   "Apathetic",
+   "Cold"
+  ],
+  "answer": "B",
+  "solution": "Here 'ardent' means full of passion and enthusiasm, so 'enthusiastic' fits best."
+ },
+ {
+  "id": "ENG-VS-1330",
+  "topic": "Vocabulary: Meaning & Synonyms",
+  "subtopic": "Meaning in context",
+  "difficulty": "medium",
+  "question": "Which word best describes the meaning of 'barren' in the sentence: 'Years of drought left the land barren.'?",
+  "options": [
+   "Productive",
+   "Desolate",
+   "Fruitful",
+   "Fertile"
+  ],
+  "answer": "B",
+  "solution": "Here 'barren' means unable to produce crops or fruit, so 'desolate' fits best."
+ }
+]

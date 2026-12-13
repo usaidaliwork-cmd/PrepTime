@@ -1,0 +1,169 @@
+{
+ "sample_size": 100,
+ "note": "Weights come from your 100 sample screenshots; topic tags are mine. Refine as more questions arrive.",
+ "topics": {
+  "Trigonometry": {
+   "count": 21,
+   "percent": 21.0,
+   "styles": {
+    "Concept / definition": 12,
+    "Numerical calculation": 6,
+    "Formula / identity": 3
+   }
+  },
+  "Number Systems & Complex Numbers": {
+   "count": 8,
+   "percent": 8.0,
+   "styles": {
+    "Applied / word problem": 2,
+    "Concept / definition": 5,
+    "Numerical calculation": 1
+   }
+  },
+  "Differential Calculus": {
+   "count": 8,
+   "percent": 8.0,
+   "styles": {
+    "Formula / identity": 1,
+    "Numerical calculation": 5,
+    "Applied / word problem": 2
+   }
+  },
+  "Analytic Geometry": {
+   "count": 8,
+   "percent": 8.0,
+   "styles": {
+    "Concept / definition": 5,
+    "Numerical calculation": 2,
+    "Applied / word problem": 1
+   }
+  },
+  "Functions & Graphs": {
+   "count": 8,
+   "percent": 8.0,
+   "styles": {
+    "Formula / identity": 4,
+    "Numerical calculation": 1,
+    "Concept / definition": 3
+   }
+  },
+  "Sequences & Series": {
+   "count": 7,
+   "percent": 7.0,
+   "styles": {
+    "Numerical calculation": 2,
+    "Formula / identity": 2,
+    "Concept / definition": 3
+   }
+  },
+  "Matrices & Determinants": {
+   "count": 7,
+   "percent": 7.0,
+   "styles": {
+    "Concept / definition": 5,
+    "Formula / identity": 2
+   }
+  },
+  "Other (Algebra)": {
+   "count": 7,
+   "percent": 7.0,
+   "styles": {
+    "Concept / definition": 4,
+    "Applied / word problem": 3
+   }
+  },
+  "Mathematical Induction & Binomial Theorem": {
+   "count": 7,
+   "percent": 7.0,
+   "styles": {
+    "Formula / identity": 1,
+    "Concept / definition": 5,
+    "Numerical calculation": 1
+   }
+  },
+  "Integral Calculus": {
+   "count": 6,
+   "percent": 6.0,
+   "styles": {
+    "Numerical calculation": 2,
+    "Applied / word problem": 1,
+    "Formula / identity": 2,
+    "Concept / definition": 1
+   }
+  },
+  "Quadratic Equations": {
+   "count": 5,
+   "percent": 5.0,
+   "styles": {
+    "Concept / definition": 3,
+    "Formula / identity": 2
+   }
+  },
+  "Permutations, Combinations & Probability": {
+   "count": 3,
+   "percent": 3.0,
+   "styles": {
+    "Concept / definition": 1,
+    "Numerical calculation": 1,
+    "Applied / word problem": 1
+   }
+  },
+  "Vectors": {
+   "count": 3,
+   "percent": 3.0,
+   "styles": {
+    "Concept / definition": 1,
+    "Formula / identity": 1,
+    "Numerical calculation": 1
+   }
+  },
+  "Other (Logic)": {
+   "count": 2,
+   "percent": 2.0,
+   "styles": {
+    "Applied / word problem": 1,
+    "Numerical calculation": 1
+   }
+  }
+ },
+ "overall_styles": {
+  "Applied / word problem": 11,
+  "Concept / definition": 48,
+  "Numerical calculation": 23,
+  "Formula / identity": 18
+ },
+ "mock_blueprint": {
+  "100_questions": {
+   "Number Systems & Complex Numbers": 8,
+   "Trigonometry": 21,
+   "Sequences & Series": 7,
+   "Integral Calculus": 6,
+   "Matrices & Determinants": 7,
+   "Differential Calculus": 8,
+   "Analytic Geometry": 8,
+   "Quadratic Equations": 5,
+   "Functions & Graphs": 8,
+   "Other (Algebra)": 7,
+   "Mathematical Induction & Binomial Theorem": 7,
+   "Permutations, Combinations & Probability": 3,
+   "Vectors": 3,
+   "Other (Logic)": 2
+  },
+  "200_questions": {
+   "Number Systems & Complex Numbers": 16,
+   "Trigonometry": 42,
+   "Sequences & Series": 14,
+   "Integral Calculus": 12,
+   "Matrices & Determinants": 14,
+   "Differential Calculus": 16,
+   "Analytic Geometry": 16,
+   "Quadratic Equations": 10,
+   "Functions & Graphs": 16,
+   "Other (Algebra)": 14,
+   "Mathematical Induction & Binomial Theorem": 14,
+   "Permutations, Combinations & Probability": 6,
+   "Vectors": 6,
+   "Other (Logic)": 4
+  }
+ }
+}
