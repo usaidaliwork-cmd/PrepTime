@@ -108,6 +108,19 @@ Add sensible indexes (e.g. on questions by subject, topic and difficulty; attemp
 - **Import (Phase 3):** `npm run import:questions` validates the three bank files and prints a report (dry run); `npm run import:questions -- --apply` imports them through the `import_question_batch` database function (service role only, one transaction per batch). Re-running is safe: unchanged questions are skipped (compared by `questions.content_hash`), changed ones become a new version, and questions whose current version has `source = 'admin'` (edited in the admin panel) are never overwritten. Topic weights from the `*_weightage.json` files go into `topics.default_weight` (normalised to 100 per subject). New subjects are added with one line in `scripts/import-questions.ts`. Validation logic lives in `src/features/admin/import/questions.ts` for reuse by the admin bulk import.
 - **Tests:** `npm test` runs the migrations in an in-memory Postgres (PGlite) and checks every rule; `npm run test:security` runs the student A/B checks against the real Supabase project.
 
+**As built (Phase 4, authentication):**
+- **Page guard:** `src/proxy.ts` (Next 16's name for middleware) sends logged-out visitors on `/dashboard`, `/settings`, `/admin`, `/tests`, `/results`, `/history` and `/progress` to `/login?next=…`, and logged-in users away from `/login`, `/signup` and `/forgot-password`. It also answers a real 404 on `/admin` for anyone who is not an admin. Every page and server action checks the user again on the server (`src/features/auth/session.ts`: `requireUser`, `requireAdmin`); the proxy is only the first gate. The list of protected paths is in `src/features/auth/paths.ts`.
+- **Redirects:** `?next=` only ever accepts a path on this site (`safeNextPath`), so login links can't send people elsewhere.
+- **Email links** use Supabase's `token_hash` style and go to `/auth/confirm` (works even if the email is opened on another device). Templates to paste into Supabase → Authentication → Emails:
+  - Confirm signup: `{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=email&next=/dashboard`
+  - Reset password: `{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=recovery&next=/reset-password`
+  - Supabase URL Configuration: Site URL = the site address; Redirect URLs include `<site>/**`.
+- **Google:** `/auth/callback` finishes Google sign-in. The button is hidden until `NEXT_PUBLIC_GOOGLE_AUTH_ENABLED=true` in `.env.local` (after Google is set up in Supabase).
+- **Settings page:** change name, change password (asks for the current one), delete account (type DELETE; removes the auth user, and the database deletes all their data by cascade).
+- Error messages never reveal whether an email is registered. Rate limits are Supabase Auth's built-in ones for now; app-level limits come in Phase 8.
+- Code that reads cookies runs inside `<Suspense>` and calls `connection()` first (required by `cacheComponents`).
+- **Making an admin:** `update profiles set role = 'admin' where id = (select id from auth.users where email = '…');` in the Supabase SQL editor.
+
 ## 5. Security requirements (non-negotiable)
 
 1. **Row Level Security ON for every table**, with explicit policies:
