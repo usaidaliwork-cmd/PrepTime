@@ -12,7 +12,8 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "test:security": "vitest run --config vitest.security.config.mts",
-    "db:push": "supabase db push"
+    "db:push": "supabase db push",
+    "import:questions": "node --env-file-if-exists=.env.local scripts/import-questions.ts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",
@@ -38,5 +39,6 @@
   },
   "engines": {
     "node": ">=20.9"
-  }
+  },
+  "type": "module"
 }

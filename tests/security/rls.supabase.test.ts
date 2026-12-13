@@ -124,6 +124,15 @@ describe.skipIf(!configured)("Supabase RLS (live project)", () => {
     expect((await clientB.from("question_keys").select("*")).data ?? []).toEqual([]);
   });
 
+  it("a student cannot browse the question bank or run the importer", async () => {
+    const { data } = await clientA.from("questions").select("id").neq("id", questionId).limit(5);
+    expect(data ?? []).toEqual([]);
+    const rpc = await clientA.rpc("import_question_batch", { p_subject_id: randomUUID(), p_questions: [] });
+    expect(rpc.error).not.toBeNull();
+    const weights = await anon.rpc("set_topic_weights", { p_subject_id: randomUUID(), p_weights: {} });
+    expect(weights.error).not.toBeNull();
+  });
+
   it("a student cannot promote themselves to admin", async () => {
     await clientA.from("profiles").update({ role: "admin" }).eq("id", userA);
     const { data } = await server.from("profiles").select("role").eq("id", userA).single();

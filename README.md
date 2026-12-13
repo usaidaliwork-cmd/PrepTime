@@ -25,6 +25,10 @@ Then open http://localhost:3000.
 | `npm run typecheck` | Check TypeScript types |
 | `npm test` | Run unit tests (Vitest) |
 | `npm run test:e2e` | Run browser tests (Playwright) |
+| `npm run test:security` | Security test against the real Supabase project |
+| `npm run import:questions` | Check the question bank and print a report (changes nothing) |
+| `npm run import:questions -- --apply` | Import the question bank into Supabase (safe to re-run) |
+| `npx supabase db push --remote` | Apply new database migrations to Supabase |
 
 ## Folder layout
 

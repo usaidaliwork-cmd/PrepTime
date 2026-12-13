@@ -52,3 +52,6 @@ next-env.d.ts
 # supabase local files
 supabase/.temp/
 supabase/.branches/
+
+# import reports
+/scripts/output/
