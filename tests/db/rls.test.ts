@@ -175,10 +175,7 @@ describe("answers and the question bank are protected", () => {
         tx.query("insert into public.settings (key, value, is_public) values ('payments_enabled_x', 'true', true)"),
       ),
     ).rejects.toThrow(DENIED);
-    const affected = await asUser(db, studentA, async (tx) =>
-      (await tx.query("update public.test_templates set duration_minutes = 1")).affectedRows,
-    );
-    expect(affected).toBe(0);
+    await expect(asUser(db, studentA, (tx) => tx.query("update public.test_templates set duration_minutes = 1"))).rejects.toThrow(DENIED);
   });
 });
 
@@ -202,21 +199,21 @@ describe("roles", () => {
     expect(res.rows[0].role).toBe("student");
   });
 
-  it("an admin can read keys and all attempts, and write questions", async () => {
+  it("an admin can read keys and all attempts, and changes questions only through the audited functions", async () => {
     await asUser(db, admin, async (tx) => {
       expect(count((await tx.query("select 1 from public.question_keys")).rows)).toBe(2);
       expect(count((await tx.query("select 1 from public.attempts")).rows)).toBe(1);
-      const r = await tx.query("update public.questions set is_active = false where id = $1", [questionNotInAttempt]);
-      expect(r.affectedRows).toBe(1);
+      const ext = (await tx.query<{ e: string }>("select external_id as e from public.questions where id = $1", [questionNotInAttempt])).rows[0].e;
+      await tx.query("select public.admin_set_question_active($1, false)", [ext]);
+      expect((await tx.query("select 1 from public.admin_audit_log where action = 'question.deactivate'")).rows).toHaveLength(1);
     });
   });
 
-  it("an admin can write an audit entry in their own name", async () => {
-    const affected = await asUser(db, admin, async (tx) =>
-      (await tx.query("insert into public.admin_audit_log (admin_id, action, target) values ($1, 'test', 'x')", [admin]))
-        .affectedRows,
-    );
-    expect(affected).toBe(1);
+  it("an admin cannot write tables or the audit log directly (Phase 7)", async () => {
+    await expect(asUser(db, admin, (tx) => tx.query("update public.questions set is_active = false where id = $1", [questionNotInAttempt]))).rejects.toThrow(DENIED);
+    await expect(
+      asUser(db, admin, (tx) => tx.query("insert into public.admin_audit_log (admin_id, action, target) values ($1, 'test', 'x')", [admin])),
+    ).rejects.toThrow(DENIED);
   });
 
   it("the server's service role can read and write every table", async () => {

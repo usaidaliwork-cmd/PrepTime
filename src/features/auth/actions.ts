@@ -56,6 +56,10 @@ export async function signUpAction(_prev: FormState, formData: FormData): Promis
   if (!parsed.success) return { fieldErrors: fieldErrorsOf(parsed.error), values };
 
   const supabase = await createSupabaseServerClient();
+  // Admin switch (Settings). It closes this form; Supabase Auth has its own switch for a full stop.
+  const { data: flag } = await supabase.from("settings").select("value").eq("key", "signups_enabled").maybeSingle();
+  if (flag?.value === false) return { message: "New sign-ups are closed for now. Please try again later.", values };
+
   const { error } = await supabase.auth.signUp({
     email: parsed.data.email,
     password: parsed.data.password,

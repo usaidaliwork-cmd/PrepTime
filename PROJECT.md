@@ -180,6 +180,35 @@ Add sensible indexes (e.g. on questions by subject, topic and difficulty; attemp
   - `/dashboard`: score chart (plain SVG, with a table view), recent tests, the three weakest topics with practice buttons.
 - Dates are shown in Pakistan time.
 
+**As built (Phase 7, admin panel):** see `supabase/migrations/20261213000007_admin.sql` and `src/features/admin/`.
+- **Every admin change goes through an audited database function** (`admin_save_question`, `admin_set_question_active`, `admin_move_questions`, `admin_import_preview`, `admin_import_questions`, `admin_create_topic`, `admin_update_topic`, `admin_merge_topics`, `admin_move_subtopic`, `admin_save_template`, `admin_delete_template`, `admin_set_setting`, `admin_stats`). Each one:
+  - checks the admin role itself;
+  - writes `admin_audit_log` in the same transaction.
+
+  Admins can no longer write the content tables or the log directly, so no change can skip the log. Reads still use row-level security. Every admin page and server action also calls `requireAdmin()`, and the proxy answers 404 on `/admin/*` for everyone else.
+- **Questions** (`/admin/questions`):
+  - search by ID or text; filter by subject, topic, subtopic, difficulty and status; 50 per page;
+  - tick questions to move them to another topic.
+
+  The editor shows a live preview with maths. Saving an edit makes a new version (old attempts keep the old one); saving with no change makes nothing. New questions get the next free `<CODE>-ADM-0001` ID unless one is typed. Deactivating hides a question from new tests without a new version. The edit page shows versions and how students answered (A–D picks).
+- **Bulk import** (`/admin/import`): JSON in the bank's format, or CSV with columns `id, topic, subtopic, difficulty, style, question, option_a…option_d, answer, solution`. The browser reads the file and sends it in batches of 500, which keeps each request small (the maths bank is 1.4 MB). The server validates each batch with the same code as the command-line importer. A dry-run report comes first: new / changed / unchanged / skipped-because-edited-here, new topics, errors and warnings.
+- **Topics** (`/admin/topics`):
+  - **Rename or change weight:** the tests that name the topic are updated too.
+  - **Merge:** moves every version of its questions, students' topic stats (rows of the same attempt are combined), template weights and the topic weight; the merged topic is removed.
+  - **Move a whole subtopic** to another topic (with an optional new name): the fix for labels like "geometry scaling". Moves change the current version only, so tests already taken keep their old labels.
+- **Tests** (`/admin/templates`):
+  - builder for sections (subject, count, all or chosen topics, default/equal or custom topic weights, easy/medium/hard %), time, marking (wrong answers 0 or negative), published, free or paid;
+  - paid needs a product, so for now tests stay free until payments exist;
+  - deleting keeps students' past results.
+- **Settings** (`/admin/settings`): existing keys only, and a value keeps its type. `signups_enabled` = false now closes the sign-up form. To stop every new account, including Google, also turn off sign-ups in Supabase → Authentication.
+- **Overview** (`/admin`):
+  - users, tests and questions;
+  - tests started per day (last 30 days, Pakistan time);
+  - hardest questions;
+  - **possible wrong answer keys**: 10 or more answers, and under 25% correct or 50% or more picking the same wrong option;
+  - the last 20 admin changes.
+- **Still by SQL:** making someone an admin (see Phase 4). Adding a new subject: run the importer with one more line in `scripts/import-questions.ts`.
+
 ## 5. Security requirements (non-negotiable)
 
 1. **Row Level Security ON for every table**, with explicit policies:
