@@ -135,7 +135,7 @@ Add sensible indexes (e.g. on questions by subject, topic and difficulty; attemp
 - **Resume:** starting a test you already have open resumes it. At most 10 open tests per student.
 - **Topic practice:** 5–50 questions, at 54 seconds per question (the real test's pace), with difficulty mixed/easy/medium/hard. It is stored with no template (`template_id` null, code `PRACTICE`).
 - **Answers** are sent as the option's place on screen (0–3) and mapped back to the real option in the database, so the page never learns which original option is which. `get_attempt` never includes answers or solutions.
-- **Time:** `ends_at` is set by the database. Saves later than `ends_at` plus `answer_save_grace_seconds` (10) are refused. Overdue attempts are graded as `expired` whenever the student next loads a page. `expire_overdue_attempts()` (service role only) can also be run on a schedule; we'll set that up in Phase 9.
+- **Time:** `ends_at` is set by the database. Saves later than `ends_at` plus `answer_save_grace_seconds` (10) are refused. Overdue attempts are graded as `expired` whenever the student next loads a page. `expire_overdue_attempts()` (service role only) also runs every minute for everyone (pg_cron, Phase 9).
 - **Grading** happens once, in `_grade_attempt`. It uses the snapshot's marking scheme (negative marking supported) and stores `result_summary`, which has:
   - totals;
   - a breakdown per section and per topic → subtopic, with time;
@@ -246,7 +246,7 @@ Add sensible indexes (e.g. on questions by subject, topic and difficulty; attemp
   | Change password | 10 per 15 min per student |
 
   Emails are stored only as hashes. Requests from this computer to localhost skip the per-address limit (development and tests). If the limit check itself fails, the request is allowed. Supabase Auth's own limits apply on top.
-- **Overdue tests** ("check on next request"): history, dashboard, progress and the tests list first close and grade the student's own tests whose time ran out (`expire_my_overdue_attempts`). The scheduled job for everyone is still Phase 9.
+- **Overdue tests** ("check on next request"): history, dashboard, progress and the tests list first close and grade the student's own tests whose time ran out (`expire_my_overdue_attempts`). Since Phase 9, a scheduled job also closes them for everyone every minute.
 - **Pages:**
   - `error.tsx` ("Something went wrong", try again; technical details stay in the server log);
   - `global-error.tsx`;
@@ -279,7 +279,7 @@ Add sensible indexes (e.g. on questions by subject, topic and difficulty; attemp
     - the Auth rate limits;
     - sign-ups switched off there when they must really stop.
 
-**As built (Phase 9, deploy), in progress:** the code side is ready; the account steps are in `docs/launch-checklist.md`.
+**As built (Phase 9, deploy), approved 14 Dec 2026:** the site is live; the account steps are recorded in `docs/launch-checklist.md`. Sentry, Supabase Pro and a custom domain are deferred by choice.
 - **Decisions (13 Dec 2026):**
   - launch on the free `.vercel.app` address first and add a domain later;
   - backups: Supabase Pro plus a free nightly copy;
@@ -302,9 +302,9 @@ Add sensible indexes (e.g. on questions by subject, topic and difficulty; attemp
 - **Live (14 Dec 2026):**
   - The site is at https://prep-time-zeta.vercel.app.
   - The Supabase email templates use `token_hash` links (`/auth/confirm?token_hash=…&type=email|recovery`).
-  - Emails are sent through the Gmail account prep.time.pk.
+  - Emails are sent through the Gmail account prep.time.pk, with sender name "Preptime".
   - Sentry is not set up yet.
-  - The nightly backup runs, with the CLI pinned to 3.6.0 because "latest" hit GitHub's rate limit.
+  - The nightly backup runs, with the CLI pinned to 3.6.0 because "latest" hit GitHub's rate limit. The first manual run (14 Dec) succeeded.
   - `E2E_BASE_URL=<address> npx playwright test tests/e2e/main-flow.spec.ts` runs the browser test against the live site.
 
 **After Phase 9 (14 Dec 2026), the look and retention work:**
