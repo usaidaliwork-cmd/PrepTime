@@ -1,5 +1,6 @@
 import "server-only";
 import { notFound, redirect } from "next/navigation";
+import { isDayKey } from "@/features/engagement/days";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 
 /**
@@ -15,6 +16,8 @@ export type CurrentUser = {
   emailVerified: boolean;
   /** true if the user can sign in with a password (not Google-only) */
   hasPassword: boolean;
+  /** the NET date the student chose ("YYYY-MM-DD", Pakistan time), or null */
+  netDate: string | null;
 };
 
 /** The logged-in user, or null. Asks Supabase Auth, so the answer is authoritative. */
@@ -39,6 +42,7 @@ export async function getCurrentUser(): Promise<CurrentUser | null> {
     role: profile?.role === "admin" ? "admin" : "student",
     emailVerified: Boolean(user.email_confirmed_at),
     hasPassword: providers.includes("email"),
+    netDate: isDayKey(user.user_metadata?.net_date) ? user.user_metadata.net_date : null,
   };
 }
 

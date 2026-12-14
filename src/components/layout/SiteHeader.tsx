@@ -8,12 +8,12 @@ import { siteConfig } from "@/lib/site";
 export function SiteHeader() {
   return (
     <header className="sticky top-0 z-20 border-b border-line bg-surface/95 backdrop-blur">
-      <div className="mx-auto flex h-14 max-w-5xl items-center justify-between px-4">
+      <div className="mx-auto flex h-14 max-w-5xl items-center justify-between gap-2 px-3 sm:px-4">
         <Link href="/" aria-label={`${siteConfig.name} home`} className="flex items-center gap-2 font-bold text-ink">
-          <span aria-hidden className="grid size-8 place-items-center rounded-lg bg-brand-700 text-sm text-white">
+          <span aria-hidden className="grid size-8 place-items-center rounded-lg bg-gradient-to-br from-brand-800 to-brand-700 text-sm text-white shadow-sm">
             {siteConfig.shortName}
           </span>
-          <span className="hidden sm:inline">{siteConfig.name}</span>
+          <span>{siteConfig.name}</span>
         </Link>
         {/* The login state is read per request, so it streams in; the rest of the header is static. */}
         <Suspense fallback={<div className="h-10 w-40" aria-hidden />}>
@@ -29,34 +29,34 @@ async function HeaderNav() {
   if (!user) {
     return (
       <nav className="flex items-center gap-2">
-        <ButtonLink href="/login" variant="ghost">
+        <ButtonLink href="/login" variant="ghost" size="nav">
           Log in
         </ButtonLink>
-        <ButtonLink href="/signup">Sign up</ButtonLink>
+        <ButtonLink href="/signup" size="nav">Sign up</ButtonLink>
       </nav>
     );
   }
   return (
-    <nav className="flex items-center gap-1 sm:gap-2">
-      <ButtonLink href="/dashboard" variant="ghost">
+    <nav className="flex items-center gap-0.5 sm:gap-2">
+      <ButtonLink href="/dashboard" variant="ghost" size="nav">
         Dashboard
       </ButtonLink>
-      <ButtonLink href="/tests" variant="ghost">
+      <ButtonLink href="/tests" variant="ghost" size="nav">
         Tests
       </ButtonLink>
-      <ButtonLink href="/progress" variant="ghost" className="hidden md:inline-flex">
+      <ButtonLink href="/progress" variant="ghost" size="nav" className="hidden md:inline-flex">
         Progress
       </ButtonLink>
-      <ButtonLink href="/settings" variant="ghost" className="hidden sm:inline-flex">
+      <ButtonLink href="/settings" variant="ghost" size="nav" className="hidden sm:inline-flex">
         Settings
       </ButtonLink>
       {user.role === "admin" ? (
-        <ButtonLink href="/admin" variant="ghost" className="hidden sm:inline-flex">
+        <ButtonLink href="/admin" variant="ghost" size="nav" className="hidden sm:inline-flex">
           Admin
         </ButtonLink>
       ) : null}
       <form action={signOutAction}>
-        <button type="submit" className={buttonClasses("secondary")}>
+        <button type="submit" className={buttonClasses("secondary", "nav")}>
           Log out
         </button>
       </form>

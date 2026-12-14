@@ -10,6 +10,12 @@ import { PracticeTopicButton } from "@/features/results/components/PracticeTopic
 import { ProgressChart } from "@/features/results/components/ProgressChart";
 import { formatShortDate } from "@/features/results/format";
 import { getTopicProgress, listFinishedAttempts, listHistory } from "@/features/results/queries";
+import { CountdownCard, StreakCard, TodayCard } from "@/features/engagement/components/Cards";
+import { countdownFor } from "@/features/engagement/countdown";
+import { dayKey } from "@/features/engagement/days";
+import { getAnsweredByDay, listCatalogueTopics } from "@/features/engagement/queries";
+import { computeStreak } from "@/features/engagement/streak";
+import { pickTodayTopic } from "@/features/engagement/today";
 
 export const metadata: Metadata = { title: "Dashboard" };
 
@@ -18,6 +24,9 @@ export default function DashboardPage() {
     <div className="mx-auto max-w-5xl px-4 py-8">
       <Suspense fallback={<div className="h-8 w-64 animate-pulse rounded bg-line" />}>
         <Greeting />
+      </Suspense>
+      <Suspense fallback={<div className="mt-6 h-56 animate-pulse rounded-card bg-line" />}>
+        <DailyHabit />
       </Suspense>
       <Suspense fallback={<div className="mt-6 h-80 animate-pulse rounded-card bg-line" />}>
         <Overview />
@@ -30,6 +39,32 @@ async function Greeting() {
   const user = await requireUser("/dashboard");
   const first = user.fullName.split(" ")[0] || "there";
   return <h1 className="text-2xl font-bold">Welcome, {first}</h1>;
+}
+
+/** Today’s practice, the streak and the NET countdown. */
+async function DailyHabit() {
+  const user = await requireUser("/dashboard");
+  const today = dayKey(new Date());
+  const [answered, progress, catalogue] = await Promise.all([getAnsweredByDay(today), getTopicProgress(), listCatalogueTopics()]);
+  const streak = computeStreak(answered, today);
+  const pick = pickTodayTopic(
+    catalogue,
+    progress.topics.map((t) => ({
+      topicId: t.topicId,
+      attempted: t.stat.attempted,
+      accuracy: percent(t.stat.correct, t.stat.attempted),
+      weak: topicStatus(t.stat.attempted, t.stat.correct) === "weak",
+    })),
+  );
+  return (
+    <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+      <div className="md:col-span-2 lg:col-span-1">
+        <TodayCard pick={pick} streak={streak} />
+      </div>
+      <StreakCard streak={streak} />
+      <CountdownCard countdown={countdownFor(user.netDate, today)} today={today} />
+    </div>
+  );
 }
 
 async function Overview() {

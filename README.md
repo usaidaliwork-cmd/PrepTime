@@ -1,4 +1,4 @@
-# NET Prep Practice
+# Preptime
 
 Practice website for the NUST Entry Test (Engineering). The full specification is in [PROJECT.md](PROJECT.md).
 

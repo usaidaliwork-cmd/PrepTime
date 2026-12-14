@@ -1,10 +1,11 @@
 import type { ComponentProps } from "react";
 
-type Tone = "default" | "brand";
+type Tone = "default" | "brand" | "soft";
 
 const tones: Record<Tone, string> = {
   default: "border-line bg-surface text-ink",
   brand: "border-brand-800 bg-brand-700 text-white",
+  soft: "border-brand-200 bg-brand-50 text-ink",
 };
 
 export function Card({

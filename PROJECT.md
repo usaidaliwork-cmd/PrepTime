@@ -299,6 +299,25 @@ Add sensible indexes (e.g. on questions by subject, topic and difficulty; attemp
   - It needs the `SUPABASE_DB_URL` secret.
   - Restore steps are in `docs/backup-and-restore.md`.
 - **Emails:** Supabase's built-in sender only reaches members of the Supabase team. Until there is a domain, send through a dedicated Gmail account with an app password; after that, use Resend.
+- **Live (14 Dec 2026):**
+  - The site is at https://prep-time-zeta.vercel.app.
+  - The Supabase email templates use `token_hash` links (`/auth/confirm?token_hash=…&type=email|recovery`).
+  - Emails are sent through the Gmail account prep.time.pk.
+  - Sentry is not set up yet.
+  - The nightly backup runs, with the CLI pinned to 3.6.0 because "latest" hit GitHub's rate limit.
+  - `E2E_BASE_URL=<address> npx playwright test tests/e2e/main-flow.spec.ts` runs the browser test against the live site.
+
+**After Phase 9 (14 Dec 2026), the look and retention work:**
+- **Name:** the site is called **Preptime** (`src/lib/site.ts`; logo badge "PT"). The home page says "Totally free until August 2027" and no longer shows question or topic counts.
+- **Home page:**
+  - a faint campus photo behind the top section (`src/assets/campus.webp`, 58 KB);
+  - coloured feature icons, a "How it works" strip, and a decorative dashboard preview on desktop.
+- **Login and sign-up pages:** the same faint photo behind them.
+- **Dashboard daily-habit cards** (`src/features/engagement`):
+  - **Today's practice:** 10 questions. The topic is the weakest topic; if none is weak, the biggest topic not yet tried; otherwise the lowest-scoring topic.
+  - **Streak:** a day counts at 10 answered questions in finished tests, using Pakistan time. One missed day in any 7 days becomes a rest day; two misses in a row end the streak.
+  - **NET countdown:** the student's date is stored in their auth `user_metadata.net_date`, so it needed no database change.
+- **Header:** the name shows on phones too, with compact `nav` buttons that fit at 360 px.
 
 ## 6. The test engine
 

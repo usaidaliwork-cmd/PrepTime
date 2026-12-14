@@ -71,7 +71,7 @@ Supabase's built-in sender delivers **only to members of your Supabase team**, s
    - **Port:** `465`
    - **Username:** the Gmail address
    - **Password:** the app password. Type it into this field only.
-   - **Sender name:** NET Prep Practice
+   - **Sender name:** Preptime
    - **Sender email:** the Gmail address
 5. Under **Authentication → Rate Limits**, set "emails per hour" to **100**. Gmail allows about 500 a day.
 
