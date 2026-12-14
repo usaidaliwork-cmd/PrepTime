@@ -318,6 +318,11 @@ Add sensible indexes (e.g. on questions by subject, topic and difficulty; attemp
   - **Streak:** a day counts at 10 answered questions in finished tests, using Pakistan time. One missed day in any 7 days becomes a rest day; two misses in a row end the streak.
   - **NET countdown:** the student's date is stored in their auth `user_metadata.net_date`, so it needed no database change.
 - **Header:** the name shows on phones too, with compact `nav` buttons that fit at 360 px.
+- **NUST aggregate calculator** (`/aggregate-calculator`, public, `src/features/aggregate`):
+  - formula: NET 75% + HSSC 15% + SSC 10% (weights in `calc.ts`);
+  - shows the NET score needed for a target aggregate, and warns below the 60% SSC/HSSC minimum;
+  - works entirely in the browser; nothing is sent or saved;
+  - linked from the header (tablet and up), footer, home page and dashboard.
 
 ## 6. The test engine
 

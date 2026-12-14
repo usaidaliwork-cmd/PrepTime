@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import type { ReactNode } from "react";
 import campus from "@/assets/campus.webp";
 import { ButtonLink } from "@/components/ui/Button";
@@ -102,6 +103,25 @@ export default function HomePage() {
             </div>
           ))}
         </div>
+      </section>
+
+      {/* ---------- Aggregate calculator ---------- */}
+      <section className="mx-auto max-w-5xl px-4 pb-12">
+        <Link
+          href="/aggregate-calculator"
+          className="group flex items-center gap-4 rounded-card border border-accent-400 bg-accent-400/10 p-5 shadow-card transition hover:bg-accent-400/20"
+        >
+          <span aria-hidden className="grid size-12 shrink-0 place-items-center rounded-xl bg-accent-400 text-ink">
+            <CalculatorIcon />
+          </span>
+          <span className="min-w-0">
+            <span className="block font-semibold text-ink">NUST aggregate calculator</span>
+            <span className="block text-sm text-muted">See your aggregate and the NET score you need for your target. Free, no sign-up.</span>
+          </span>
+          <span aria-hidden className="ml-auto text-xl text-ink transition group-hover:translate-x-1 motion-reduce:transform-none">
+            →
+          </span>
+        </Link>
       </section>
 
       {/* ---------- How it works ---------- */}
@@ -210,6 +230,15 @@ function ChartIcon() {
   return (
     <svg viewBox="0 0 24 24" className="size-6" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
       <path d="M4 20V10M10 20V4M16 20v-7M22 20H2" />
+    </svg>
+  );
+}
+
+function CalculatorIcon() {
+  return (
+    <svg viewBox="0 0 24 24" className="size-6" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
+      <rect x="5" y="3" width="14" height="18" rx="2" />
+      <path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01" />
     </svg>
   );
 }

@@ -127,9 +127,12 @@ async function Overview() {
       <Card>
         <h2 className="font-semibold">Start a test</h2>
         <p className="mt-1 text-sm text-muted">Full mocks, subject tests and topic practice, timed like the real test.</p>
-        <ButtonLink href="/tests" className="mt-4">
-          Choose a test
-        </ButtonLink>
+        <div className="mt-4 flex flex-wrap items-center gap-3">
+          <ButtonLink href="/tests">Choose a test</ButtonLink>
+          <Link href="/aggregate-calculator" className="text-sm font-semibold text-brand-700 hover:underline">
+            Aggregate calculator
+          </Link>
+        </div>
       </Card>
 
       <Card>

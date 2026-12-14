@@ -9,7 +9,10 @@ export function SiteFooter() {
           © {siteConfig.copyrightYear} {siteConfig.name}. Independent practice site, not affiliated
           with NUST.
         </p>
-        <nav className="flex gap-4">
+        <nav className="flex flex-wrap gap-x-4 gap-y-2">
+          <Link href="/aggregate-calculator" className="hover:text-ink">
+            Aggregate calculator
+          </Link>
           <Link href="/about" className="hover:text-ink">
             About
           </Link>
