@@ -308,7 +308,7 @@ Add sensible indexes (e.g. on questions by subject, topic and difficulty; attemp
   - `preptime.pk` was registered at PKNIC on 15 Dec 2026 and expires on 15 Dec 2028; renew it in November 2028.
   - PKNIC nameserver set #521529 points the domain to `ns1.vercel-dns.com` and `ns2.vercel-dns.com`, so Vercel handles its DNS.
   - The site's main address is https://www.preptime.pk; `preptime.pk` forwards to it (308).
-  - The old address https://prep-time-zeta.vercel.app still works.
+  - The old address https://prep-time-zeta.vercel.app now forwards to www.preptime.pk (308), and the rest of the link is kept.
   - Supabase Site URL: `https://www.preptime.pk`.
   - Supabase Redirect URLs: the new `https://www.preptime.pk/**` and `https://preptime.pk/**` were added, and the old `.vercel.app` ones were kept so links in emails already sent still work.
   - `NEXT_PUBLIC_SITE_URL` is not set, so email links follow Vercel's production domain.
