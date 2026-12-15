@@ -302,7 +302,7 @@ Add sensible indexes (e.g. on questions by subject, topic and difficulty; attemp
 - **Live (14 Dec 2026):**
   - The site is at https://prep-time-zeta.vercel.app.
   - The Supabase email templates use `token_hash` links (`/auth/confirm?token_hash=…&type=email|recovery`).
-  - Emails are sent through the Gmail account prep.time.pk, with sender name "Preptime".
+  - Emails were sent through the Gmail account prep.time.pk, with sender name "Preptime"; since 15 Dec 2026 they go through Resend (see "Domain").
   - Sentry is not set up yet.
 - **Domain (15 Dec 2026):**
   - `preptime.pk` was registered at PKNIC on 15 Dec 2026 and expires on 15 Dec 2028; renew it in November 2028.
@@ -312,7 +312,10 @@ Add sensible indexes (e.g. on questions by subject, topic and difficulty; attemp
   - Supabase Site URL: `https://www.preptime.pk`.
   - Supabase Redirect URLs: the new `https://www.preptime.pk/**` and `https://preptime.pk/**` were added, and the old `.vercel.app` ones were kept so links in emails already sent still work.
   - `NEXT_PUBLIC_SITE_URL` is not set, so email links follow Vercel's production domain.
-  - Emails still go through Gmail. Resend from the domain is a later step.
+  - Emails go through Resend's free plan (100 a day, 3,000 a month), from `Preptime <noreply@preptime.pk>`. Tested with a password reset on 15 Dec 2026, which reached the inbox.
+  - Resend region: Tokyo. Its DNS records were added to Vercel DNS with "Auto configure", which installed Resend as an app on the Vercel team.
+  - Supabase SMTP settings: host `smtp.resend.com`, port 465, username `resend`. The password is a Resend API key with sending access to `preptime.pk` only; it lives only in Supabase.
+  - The Gmail account prep.time.pk is no longer used for sending.
   - The nightly backup runs, with the CLI pinned to 3.6.0 because "latest" hit GitHub's rate limit. The first manual run (14 Dec) succeeded.
   - `E2E_BASE_URL=<address> npx playwright test tests/e2e/main-flow.spec.ts` runs the browser test against the live site.
 

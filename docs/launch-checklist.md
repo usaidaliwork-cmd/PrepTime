@@ -123,6 +123,6 @@ Claude then checks the live site:
   1. ✅ In Vercel, opened **Settings → Domains → Add** and added `preptime.pk`. Vercel added `www.preptime.pk` as the main address.
   2. ✅ In PKNIC, created a nameserver set (`ns1.vercel-dns.com`, `ns2.vercel-dns.com`) and assigned it to the domain.
   3. ✅ Updated the Supabase Site URL and Redirect URLs (step 4).
-  4. Still to do: switch emails to Resend (step 5).
+  4. ✅ Switched emails to Resend (step 5): Supabase SMTP now uses `smtp.resend.com`, port 465, username `resend`, sender `noreply@preptime.pk`.
   5. Renew the domain at PKNIC before **15 Dec 2028**.
 - **Before taking payments:** Vercel's free Hobby plan is for non-commercial use, so move to Vercel Pro ($20/month).
