@@ -119,9 +119,10 @@ Claude then checks the live site:
 
 ## Later
 
-- **Your own domain:**
-  1. In Vercel, open **Settings → Domains → Add**.
-  2. Change the two DNS records Vercel shows, at the shop you bought the domain from.
-  3. Update the Supabase Site URL and Redirect URLs (step 4).
-  4. Switch emails to Resend (step 5).
+- **Your own domain:** done on 15 Dec 2026 with `preptime.pk`; the details are in `PROJECT.md`.
+  1. ✅ In Vercel, opened **Settings → Domains → Add** and added `preptime.pk`. Vercel added `www.preptime.pk` as the main address.
+  2. ✅ In PKNIC, created a nameserver set (`ns1.vercel-dns.com`, `ns2.vercel-dns.com`) and assigned it to the domain.
+  3. ✅ Updated the Supabase Site URL and Redirect URLs (step 4).
+  4. Still to do: switch emails to Resend (step 5).
+  5. Renew the domain at PKNIC before **15 Dec 2028**.
 - **Before taking payments:** Vercel's free Hobby plan is for non-commercial use, so move to Vercel Pro ($20/month).

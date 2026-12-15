@@ -304,6 +304,15 @@ Add sensible indexes (e.g. on questions by subject, topic and difficulty; attemp
   - The Supabase email templates use `token_hash` links (`/auth/confirm?token_hash=…&type=email|recovery`).
   - Emails are sent through the Gmail account prep.time.pk, with sender name "Preptime".
   - Sentry is not set up yet.
+- **Domain (15 Dec 2026):**
+  - `preptime.pk` was registered at PKNIC on 15 Dec 2026 and expires on 15 Dec 2028; renew it in November 2028.
+  - PKNIC nameserver set #521529 points the domain to `ns1.vercel-dns.com` and `ns2.vercel-dns.com`, so Vercel handles its DNS.
+  - The site's main address is https://www.preptime.pk; `preptime.pk` forwards to it (308).
+  - The old address https://prep-time-zeta.vercel.app still works.
+  - Supabase Site URL: `https://www.preptime.pk`.
+  - Supabase Redirect URLs: the new `https://www.preptime.pk/**` and `https://preptime.pk/**` were added, and the old `.vercel.app` ones were kept so links in emails already sent still work.
+  - `NEXT_PUBLIC_SITE_URL` is not set, so email links follow Vercel's production domain.
+  - Emails still go through Gmail. Resend from the domain is a later step.
   - The nightly backup runs, with the CLI pinned to 3.6.0 because "latest" hit GitHub's rate limit. The first manual run (14 Dec) succeeded.
   - `E2E_BASE_URL=<address> npx playwright test tests/e2e/main-flow.spec.ts` runs the browser test against the live site.
 
