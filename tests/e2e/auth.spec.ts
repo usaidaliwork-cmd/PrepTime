@@ -88,7 +88,9 @@ test.describe("account lifecycle", () => {
       await page.goto("/login");
       await expect(page).toHaveURL(/\/dashboard$/);
 
-      // Log out, then the dashboard is locked again
+      // Log out (inside the menu on phones), then the dashboard is locked again
+      const menu = page.getByRole("button", { name: "Open menu" });
+      if (await menu.isVisible()) await menu.click();
       await page.getByRole("button", { name: "Log out" }).click();
       await expect(page).toHaveURL(/\/$/);
       await page.goto("/dashboard");
