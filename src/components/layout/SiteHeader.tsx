@@ -29,6 +29,9 @@ async function HeaderNav() {
   if (!user) {
     return (
       <nav className="flex items-center gap-2">
+        <ButtonLink href="/study-guide" variant="ghost" size="nav" className="hidden md:inline-flex">
+          Study guide
+        </ButtonLink>
         <ButtonLink href="/aggregate-calculator" variant="ghost" size="nav" className="hidden sm:inline-flex">
           Aggregate calculator
         </ButtonLink>
@@ -49,6 +52,9 @@ async function HeaderNav() {
       </ButtonLink>
       <ButtonLink href="/progress" variant="ghost" size="nav" className="hidden md:inline-flex">
         Progress
+      </ButtonLink>
+      <ButtonLink href="/study-guide" variant="ghost" size="nav" className="hidden lg:inline-flex">
+        Study guide
       </ButtonLink>
       <ButtonLink href="/aggregate-calculator" variant="ghost" size="nav" className="hidden lg:inline-flex">
         Aggregate

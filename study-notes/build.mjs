@@ -157,3 +157,9 @@ execFileSync(chrome, [
   pathToFileURL(html).href,
 ], { stdio: "ignore" });
 console.log("wrote", out, fs.statSync(out).size, "bytes");
+
+// The site serves this copy at /downloads/preptime-formula-guide.pdf (the /study-guide page).
+const site = path.resolve("public/downloads/preptime-formula-guide.pdf");
+fs.mkdirSync(path.dirname(site), { recursive: true });
+fs.copyFileSync(out, site);
+console.log("copied to", site);
