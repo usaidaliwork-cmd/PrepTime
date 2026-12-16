@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#065f46"/>
+      <stop offset="1" stop-color="#047857"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#g)"/>
+  <!-- "PT" drawn as shapes (no font needed) -->
+  <path fill="#fff" fill-rule="evenodd" d="M11.5 18H24.5a8.5 8.5 0 0 1 0 17H18.5V46H11.5ZM18.5 24V29H24.5a2.5 2.5 0 0 0 0-5Z"/>
+  <path fill="#fff" d="M35.5 18H52.5V24H47V46H41V24H35.5Z"/>
+</svg>
