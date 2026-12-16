@@ -1,0 +1,194 @@
+[
+  {
+    "id": "MATH-CS-2001",
+    "topic": "Conic Sections",
+    "subtopic": "Circle: tangent length",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Find the length of the tangent drawn from the point $(5,3)$ to the circle $x^2+y^2-4x+2y-4=0$.",
+    "options": [
+      "$16$",
+      "$4$",
+      "$2\\sqrt{5}$",
+      "$6$"
+    ],
+    "answer": "B",
+    "solution": "For a circle $S=0$, the tangent length from $(x_1,y_1)$ is $\\sqrt{S_1}$.\n$S_1=5^2+3^2-4(5)+2(3)-4=25+9-20+6-4=16$.\nLength $=\\sqrt{16}=4$."
+  },
+  {
+    "id": "MATH-CS-2002",
+    "topic": "Conic Sections",
+    "subtopic": "Circle touching both axes",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A circle in the first quadrant touches both coordinate axes and passes through $(1,2)$. What is the sum of all possible radii?",
+    "options": [
+      "$6$",
+      "$5$",
+      "$1$",
+      "$4$"
+    ],
+    "answer": "A",
+    "solution": "A circle touching both axes in the first quadrant has centre $(r,r)$ and radius $r$: $(x-r)^2+(y-r)^2=r^2$.\nPut $(1,2)$: $(1-r)^2+(2-r)^2=r^2 \\Rightarrow r^2-6r+5=0$.\nSo $r=1$ or $r=5$, and the sum is $6$ (no need to solve: sum of roots $=6$)."
+  },
+  {
+    "id": "MATH-CS-2003",
+    "topic": "Conic Sections",
+    "subtopic": "Parabola: focal distance",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A point $P$ in the first quadrant lies on the parabola $y^2=12x$ at a distance of $7$ units from its focus. Find the $y$-coordinate of $P$.",
+    "options": [
+      "$2\\sqrt{3}$",
+      "$6$",
+      "$\\sqrt{84}$",
+      "$4\\sqrt{3}$"
+    ],
+    "answer": "D",
+    "solution": "$y^2=4ax$ with $4a=12$, so $a=3$ and the focus is $(3,0)$.\nFor any point on the parabola, distance to focus $=$ distance to directrix $= x+a$.\n$x+3=7 \\Rightarrow x=4$, then $y^2=12(4)=48$, so $y=4\\sqrt{3}$."
+  },
+  {
+    "id": "MATH-CS-2004",
+    "topic": "Conic Sections",
+    "subtopic": "Ellipse from eccentricity and directrices",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "An ellipse centred at the origin with its major axis along the $x$-axis has eccentricity $\\dfrac12$, and the distance between its directrices is $16$. Its equation is",
+    "options": [
+      "$\\dfrac{x^2}{64}+\\dfrac{y^2}{48}=1$",
+      "$\\dfrac{x^2}{16}+\\dfrac{y^2}{4}=1$",
+      "$\\dfrac{x^2}{16}+\\dfrac{y^2}{12}=1$",
+      "$\\dfrac{x^2}{12}+\\dfrac{y^2}{16}=1$"
+    ],
+    "answer": "C",
+    "solution": "Directrices are $x=\\pm\\dfrac{a}{e}$, so the distance between them is $\\dfrac{2a}{e}=16$.\nWith $e=\\dfrac12$: $4a=16 \\Rightarrow a=4$.\n$b^2=a^2(1-e^2)=16\\left(1-\\dfrac14\\right)=12$.\nEquation: $\\dfrac{x^2}{16}+\\dfrac{y^2}{12}=1$."
+  },
+  {
+    "id": "MATH-CS-2005",
+    "topic": "Conic Sections",
+    "subtopic": "Hyperbola: latus rectum",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "The hyperbola $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$ has a conjugate axis of length $6$ and eccentricity $\\dfrac54$. Find the length of its latus rectum.",
+    "options": [
+      "$\\dfrac94$",
+      "$\\dfrac92$",
+      "$8$",
+      "$\\dfrac{32}{3}$"
+    ],
+    "answer": "B",
+    "solution": "Conjugate axis $2b=6 \\Rightarrow b=3$.\n$e^2=1+\\dfrac{b^2}{a^2} \\Rightarrow \\dfrac{25}{16}=1+\\dfrac{9}{a^2} \\Rightarrow a^2=16,\\ a=4$.\nLatus rectum $=\\dfrac{2b^2}{a}=\\dfrac{2(9)}{4}=\\dfrac92$."
+  },
+  {
+    "id": "MATH-CS-2006",
+    "topic": "Conic Sections",
+    "subtopic": "Ellipse: completing the square",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "The centre of the conic $x^2+4y^2-2x+16y+13=0$ is",
+    "options": [
+      "$(1,-2)$",
+      "$(-1,2)$",
+      "$(1,2)$",
+      "$(2,-1)$"
+    ],
+    "answer": "A",
+    "solution": "Complete the squares: $(x^2-2x+1)+4(y^2+4y+4)=-13+1+16$.\nSo $(x-1)^2+4(y+2)^2=4$, i.e. $\\dfrac{(x-1)^2}{4}+\\dfrac{(y+2)^2}{1}=1$, an ellipse.\nCentre $=(1,-2)$."
+  },
+  {
+    "id": "MATH-CS-2007",
+    "topic": "Conic Sections",
+    "subtopic": "Parabola: condition of tangency",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "The line $y=mx+2$ is a tangent to the parabola $y^2=8x$. Find $m$.",
+    "options": [
+      "$2$",
+      "$\\dfrac12$",
+      "$-1$",
+      "$1$"
+    ],
+    "answer": "D",
+    "solution": "$y=mx+c$ touches $y^2=4ax$ when $c=\\dfrac{a}{m}$.\nHere $4a=8$, so $a=2$, and $c=2$.\n$2=\\dfrac{2}{m} \\Rightarrow m=1$."
+  },
+  {
+    "id": "MATH-CS-2008",
+    "topic": "Conic Sections",
+    "subtopic": "Ellipse: condition of tangency",
+    "difficulty": "hard",
+    "style": "Formula application",
+    "question": "For which values of $c$ does the line $y=x+c$ touch the ellipse $\\dfrac{x^2}{9}+\\dfrac{y^2}{16}=1$?",
+    "options": [
+      "$\\pm 7$",
+      "$\\pm\\sqrt{7}$",
+      "$\\pm 5$",
+      "$\\pm 4$"
+    ],
+    "answer": "C",
+    "solution": "$y=mx+c$ touches $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$ when $c^2=a^2m^2+b^2$.\nHere $a^2=9$, $b^2=16$, $m=1$: $c^2=9+16=25$.\nSo $c=\\pm5$. (Trap: $\\pm\\sqrt7$ comes from subtracting instead of adding.)"
+  },
+  {
+    "id": "MATH-CS-2009",
+    "topic": "Conic Sections",
+    "subtopic": "Circle: length of chord",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the length of the chord that the line $x+y=1$ cuts from the circle $x^2+y^2=9$.",
+    "options": [
+      "$\\sqrt{17}$",
+      "$\\sqrt{34}$",
+      "$2\\sqrt{17}$",
+      "$3\\sqrt{2}$"
+    ],
+    "answer": "B",
+    "solution": "Distance from the centre $(0,0)$ to the line: $d=\\dfrac{|0+0-1|}{\\sqrt{1^2+1^2}}=\\dfrac{1}{\\sqrt2}$.\nHalf-chord $=\\sqrt{r^2-d^2}=\\sqrt{9-\\dfrac12}=\\sqrt{\\dfrac{17}{2}}$.\nChord $=2\\sqrt{\\dfrac{17}{2}}=\\sqrt{34}$."
+  },
+  {
+    "id": "MATH-CS-2010",
+    "topic": "Conic Sections",
+    "subtopic": "Two circles: common tangents",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "How many common tangents do the circles $x^2+y^2=16$ and $x^2+y^2-6x-8y+16=0$ have?",
+    "options": [
+      "$2$",
+      "$1$",
+      "$3$",
+      "$4$"
+    ],
+    "answer": "A",
+    "solution": "First circle: centre $(0,0)$, $r_1=4$. Second: centre $(3,4)$, $r_2=\\sqrt{9+16-16}=3$.\nDistance between centres $d=5$.\n$|r_1-r_2|=1<d=5<r_1+r_2=7$, so the circles cut at two points and have exactly $2$ common tangents."
+  },
+  {
+    "id": "MATH-CS-2011",
+    "topic": "Conic Sections",
+    "subtopic": "Parabola: shifted vertex and focus",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "The focus of the parabola $y^2-4y-8x+20=0$ is",
+    "options": [
+      "$(2,4)$",
+      "$(0,2)$",
+      "$(2,2)$",
+      "$(4,2)$"
+    ],
+    "answer": "D",
+    "solution": "Complete the square in $y$: $(y-2)^2=8x-16=8(x-2)$.\nThis is $Y^2=4aX$ with $Y=y-2$, $X=x-2$ and $4a=8$, so $a=2$.\nVertex $(2,2)$; the focus is $a=2$ units to the right: $(4,2)$. (Trap: $(2,2)$ is the vertex.)"
+  },
+  {
+    "id": "MATH-CS-2012",
+    "topic": "Conic Sections",
+    "subtopic": "Hyperbola: foci and directrices",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "For a hyperbola, the distance between the foci is twice the distance between the directrices. Its eccentricity is",
+    "options": [
+      "$2$",
+      "$\\sqrt3$",
+      "$\\sqrt2$",
+      "$\\dfrac{1}{\\sqrt2}$"
+    ],
+    "answer": "C",
+    "solution": "Distance between foci $=2ae$; distance between directrices $=\\dfrac{2a}{e}$.\n$2ae=2\\cdot\\dfrac{2a}{e} \\Rightarrow e^2=2 \\Rightarrow e=\\sqrt2$.\n($\\dfrac{1}{\\sqrt2}$ is impossible: a hyperbola always has $e>1$.)"
+  }
+]

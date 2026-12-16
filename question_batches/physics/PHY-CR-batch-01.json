@@ -1,0 +1,482 @@
+[
+  {
+    "id": "PHY-CR-2001",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "angular displacement",
+    "difficulty": "easy",
+    "style": "Numerical calculation",
+    "question": "A wheel makes 3 complete revolutions. Through what angle, in radians, has it turned?",
+    "options": [
+      "3π rad",
+      "6π rad",
+      "3 rad",
+      "1080 rad"
+    ],
+    "answer": "B",
+    "solution": "One revolution = 2π rad.\n3 revolutions = 3 × 2π = 6π rad. (1080 is the answer in degrees, not radians.)"
+  },
+  {
+    "id": "PHY-CR-2002",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "arc length",
+    "difficulty": "easy",
+    "style": "Numerical calculation",
+    "question": "A point on a circle of radius 0.5 m turns through an angle of 4 rad. What distance does it travel along the circle?",
+    "options": [
+      "2 m",
+      "8 m",
+      "0.125 m",
+      "4.5 m"
+    ],
+    "answer": "A",
+    "solution": "Arc length s = rθ (θ in radians).\ns = 0.5 × 4 = 2 m."
+  },
+  {
+    "id": "PHY-CR-2003",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "angular kinematics",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A wheel starts from rest with a constant angular acceleration of 2 rad/s². Through what angle does it turn in the first 5 s?",
+    "options": [
+      "50 rad",
+      "10 rad",
+      "12.5 rad",
+      "25 rad"
+    ],
+    "answer": "D",
+    "solution": "θ = ω₀t + ½αt², with ω₀ = 0.\nθ = ½ × 2 × 5² = 25 rad.\n(10 is ω in rad/s after 5 s, not the angle.)"
+  },
+  {
+    "id": "PHY-CR-2004",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "angular kinematics",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "A fan turning at 20 rad/s is switched off and stops uniformly in 4 s. Through what angle does it turn while stopping?",
+    "options": [
+      "80 rad",
+      "20 rad",
+      "40 rad",
+      "5 rad"
+    ],
+    "answer": "C",
+    "solution": "With uniform deceleration, average ω = (20 + 0)/2 = 10 rad/s.\nθ = average ω × t = 10 × 4 = 40 rad.\n(α = −5 rad/s²; 80 rad forgets to average.)"
+  },
+  {
+    "id": "PHY-CR-2005",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "tangential acceleration",
+    "difficulty": "easy",
+    "style": "Numerical calculation",
+    "question": "A wheel has an angular acceleration of 10 rad/s². What is the tangential acceleration of a point 0.2 m from its axis?",
+    "options": [
+      "50 m/s²",
+      "2 m/s²",
+      "0.02 m/s²",
+      "20 m/s²"
+    ],
+    "answer": "B",
+    "solution": "Tangential acceleration is linked to angular acceleration by a_t = rα.\na_t = 0.2 × 10 = 2 m/s²."
+  },
+  {
+    "id": "PHY-CR-2006",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "total acceleration in circular motion",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "At one instant a point 1 m from the axis of a wheel has angular speed 2 rad/s and angular acceleration 3 rad/s². What is the magnitude of its total acceleration?",
+    "options": [
+      "5 m/s²",
+      "7 m/s²",
+      "1 m/s²",
+      "4 m/s²"
+    ],
+    "answer": "A",
+    "solution": "Centripetal: a_c = ω²r = 2² × 1 = 4 m/s² (towards the centre).\nTangential: a_t = αr = 3 × 1 = 3 m/s² (along the path).\nThey are perpendicular, so a = √(4² + 3²) = 5 m/s². (7 adds them as if parallel.)"
+  },
+  {
+    "id": "PHY-CR-2007",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "rotational kinetic energy",
+    "difficulty": "easy",
+    "style": "Numerical calculation",
+    "question": "A flywheel with moment of inertia 2 kg·m² rotates at 3 rad/s. What is its rotational kinetic energy?",
+    "options": [
+      "18 J",
+      "6 J",
+      "3 J",
+      "9 J"
+    ],
+    "answer": "D",
+    "solution": "KE_rot = ½Iω².\nKE_rot = ½ × 2 × 3² = 9 J."
+  },
+  {
+    "id": "PHY-CR-2008",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "moment of inertia",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "What is the moment of inertia of a thin ring of mass 2 kg and radius 0.5 m about its central axis (perpendicular to its plane)?",
+    "options": [
+      "0.25 kg·m²",
+      "1 kg·m²",
+      "0.5 kg·m²",
+      "2 kg·m²"
+    ],
+    "answer": "C",
+    "solution": "All the mass of a thin ring is at distance R from the axis, so I = MR².\nI = 2 × 0.5² = 0.5 kg·m². (0.25 would be ½MR², the formula for a disc.)"
+  },
+  {
+    "id": "PHY-CR-2009",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "moment of inertia",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "What is the moment of inertia of a uniform solid disc of mass 4 kg and radius 0.5 m about its central axis?",
+    "options": [
+      "1 kg·m²",
+      "0.5 kg·m²",
+      "0.25 kg·m²",
+      "2 kg·m²"
+    ],
+    "answer": "B",
+    "solution": "For a solid disc about its central axis, I = ½MR².\nI = ½ × 4 × 0.5² = 0.5 kg·m². (1 kg·m² uses MR², the ring formula.)"
+  },
+  {
+    "id": "PHY-CR-2010",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "rolling motion",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A uniform solid disc rolls without slipping. What fraction of its total kinetic energy is rotational?",
+    "options": [
+      "1/3",
+      "1/2",
+      "2/3",
+      "1/4"
+    ],
+    "answer": "A",
+    "solution": "Translational KE = ½mv².\nRotational KE = ½Iω² = ½(½mr²)(v/r)² = ¼mv².\nTotal = ¾mv², so the rotational fraction = (¼)/(¾) = 1/3."
+  },
+  {
+    "id": "PHY-CR-2011",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "rolling motion",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A thin hoop of mass 2 kg rolls without slipping at 3 m/s. What is its total kinetic energy?",
+    "options": [
+      "9 J",
+      "13.5 J",
+      "36 J",
+      "18 J"
+    ],
+    "answer": "D",
+    "solution": "Translational KE = ½mv² = ½ × 2 × 9 = 9 J.\nFor a hoop I = mr² and ω = v/r, so rotational KE = ½mr²(v/r)² = ½mv² = 9 J.\nTotal = 9 + 9 = 18 J. (9 J counts only the translational part.)"
+  },
+  {
+    "id": "PHY-CR-2012",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "rolling down an incline",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "A solid sphere, a solid disc and a thin hoop are released together from rest at the top of the same incline and roll without slipping. Which reaches the bottom first?",
+    "options": [
+      "the solid disc",
+      "the hoop",
+      "the solid sphere",
+      "all reach together"
+    ],
+    "answer": "C",
+    "solution": "Each loses the same mgh per kg, but a larger share goes into rotation when I/(mr²) is larger.\nI/(mr²): sphere 2/5, disc 1/2, hoop 1.\nThe sphere puts the most energy into translation, so it is fastest; the hoop is slowest. Mass and radius do not matter."
+  },
+  {
+    "id": "PHY-CR-2013",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "rolling down an incline",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A solid cylinder starts from rest and rolls without slipping down a slope through a vertical height of 1.2 m. What is its speed at the bottom? (g = 10 m/s²)",
+    "options": [
+      "√24 m/s",
+      "4 m/s",
+      "2√2 m/s",
+      "6 m/s"
+    ],
+    "answer": "B",
+    "solution": "mgh = ½mv² + ½Iω² with I = ½mr² and ω = v/r, so mgh = ¾mv².\nv = √(4gh/3) = √(4 × 10 × 1.2 / 3) = √16 = 4 m/s.\n(√24 m/s = √(2gh) is the answer for sliding without friction.)"
+  },
+  {
+    "id": "PHY-CR-2014",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "angular momentum",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 0.2 kg particle moves at 5 m/s in a circle of radius 2 m. What is its angular momentum about the centre?",
+    "options": [
+      "2 kg·m²/s",
+      "0.5 kg·m²/s",
+      "20 kg·m²/s",
+      "1 kg·m²/s"
+    ],
+    "answer": "A",
+    "solution": "For a particle moving in a circle, L = mvr.\nL = 0.2 × 5 × 2 = 2 kg·m²/s."
+  },
+  {
+    "id": "PHY-CR-2015",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "angular momentum conservation",
+    "difficulty": "hard",
+    "style": "Ratio / proportion",
+    "question": "A planet's farthest distance from the Sun is twice its nearest distance. What is the ratio of its speed at the nearest point to its speed at the farthest point?",
+    "options": [
+      "1/2",
+      "4",
+      "√2",
+      "2"
+    ],
+    "answer": "D",
+    "solution": "Gravity acts along the line to the Sun, so it exerts no torque: angular momentum is conserved.\nAt the nearest and farthest points the velocity is perpendicular to r, so mv₁r₁ = mv₂r₂.\nv₁/v₂ = r₂/r₁ = 2. The planet moves faster when nearer."
+  },
+  {
+    "id": "PHY-CR-2016",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "torque and angular momentum",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The angular momentum of a rotating wheel increases steadily from 2 kg·m²/s to 10 kg·m²/s in 4 s. What torque acts on it?",
+    "options": [
+      "8 N·m",
+      "0.5 N·m",
+      "2 N·m",
+      "3 N·m"
+    ],
+    "answer": "C",
+    "solution": "Torque = rate of change of angular momentum: τ = ΔL/Δt.\nτ = (10 − 2)/4 = 2 N·m."
+  },
+  {
+    "id": "PHY-CR-2017",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "vertical circle",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A stone is whirled in a vertical circle on a string of length 0.9 m. What is the minimum speed it must have at the top so that the string stays taut? (g = 10 m/s²)",
+    "options": [
+      "9 m/s",
+      "3 m/s",
+      "√45 m/s",
+      "√18 m/s"
+    ],
+    "answer": "B",
+    "solution": "At the top, tension and weight both point to the centre: T + mg = mv²/r.\nThe minimum speed is when T = 0: mg = mv²/r, so v = √(gr).\nv = √(10 × 0.9) = 3 m/s. (√45 m/s = √(5gr) is the minimum speed needed at the bottom.)"
+  },
+  {
+    "id": "PHY-CR-2018",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "vertical circle",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A 0.5 kg ball on a 1 m string moves in a vertical circle. At the lowest point its speed is 4 m/s. What is the tension in the string there? (g = 10 m/s²)",
+    "options": [
+      "13 N",
+      "8 N",
+      "3 N",
+      "5 N"
+    ],
+    "answer": "A",
+    "solution": "At the bottom, tension points up (to the centre) and weight points down:\nT − mg = mv²/r ⟹ T = mg + mv²/r.\nT = 0.5 × 10 + 0.5 × 16/1 = 5 + 8 = 13 N.\n(3 N would be T at the top of a circle with the same speed: mv²/r − mg.)"
+  },
+  {
+    "id": "PHY-CR-2019",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "orbital velocity",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Estimate the orbital speed of a satellite orbiting just above the Earth's surface. (g = 10 m/s², R = 6.4 × 10⁶ m)",
+    "options": [
+      "11.2 km/s",
+      "3 km/s",
+      "80 km/s",
+      "8 km/s"
+    ],
+    "answer": "D",
+    "solution": "Gravity provides the centripetal force: mg = mv²/R, so v = √(gR).\nv = √(10 × 6.4 × 10⁶) = √(6.4 × 10⁷) = 8 × 10³ m/s = 8 km/s.\n(11.2 km/s is the escape speed, which is √2 times larger.)"
+  },
+  {
+    "id": "PHY-CR-2020",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "satellite period",
+    "difficulty": "hard",
+    "style": "Ratio / proportion",
+    "question": "A satellite is moved to a circular orbit whose radius is 4 times larger. Its orbital period becomes",
+    "options": [
+      "4 times",
+      "16 times",
+      "8 times",
+      "2 times"
+    ],
+    "answer": "C",
+    "solution": "From GMm/r² = mω²r: T² ∝ r³ (Kepler's third law), so T ∝ r^(3/2).\nr becomes 4 times: T becomes 4^(3/2) = (√4)³ = 8 times."
+  },
+  {
+    "id": "PHY-CR-2021",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "orbital velocity",
+    "difficulty": "hard",
+    "style": "Ratio / proportion",
+    "question": "A satellite orbits at speed v in a circular orbit of radius r. What would its orbital speed be at radius 4r?",
+    "options": [
+      "v/4",
+      "v/2",
+      "2v",
+      "v"
+    ],
+    "answer": "B",
+    "solution": "GMm/r² = mv²/r gives v = √(GM/r), so v ∝ 1/√r.\nAt 4r: v' = v/√4 = v/2. Satellites farther out move more slowly."
+  },
+  {
+    "id": "PHY-CR-2022",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "geostationary satellites",
+    "difficulty": "easy",
+    "style": "Formula recall",
+    "question": "The orbital period of a geostationary satellite is",
+    "options": [
+      "24 hours",
+      "12 hours",
+      "1 hour",
+      "27.3 days"
+    ],
+    "answer": "A",
+    "solution": "A geostationary satellite stays above the same point on the equator, so it must turn with the Earth: one revolution in 24 hours (strictly, one sidereal day, about 23 h 56 min).\n27.3 days is the Moon's orbital period."
+  },
+  {
+    "id": "PHY-CR-2023",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "weightlessness",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "An astronaut in an orbiting spacecraft feels weightless because",
+    "options": [
+      "there is no gravity at that height",
+      "the Moon's gravity cancels the Earth's",
+      "air pressure in the cabin is zero",
+      "she and the spacecraft fall freely towards the Earth with the same acceleration"
+    ],
+    "answer": "D",
+    "solution": "Gravity at a typical orbit is still about 90% of its surface value; it supplies the centripetal force.\nThe astronaut and the spacecraft are both in free fall with the same acceleration, so the floor pushes on her with no force. She feels weightless although her weight is not zero."
+  },
+  {
+    "id": "PHY-CR-2024",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "artificial gravity",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A ring-shaped space station of radius 250 m rotates to give its crew an artificial gravity of 10 m/s² at the rim. What angular speed is needed?",
+    "options": [
+      "0.04 rad/s",
+      "5 rad/s",
+      "0.2 rad/s",
+      "25 rad/s"
+    ],
+    "answer": "C",
+    "solution": "The floor must give the centripetal acceleration ω²r = g.\nω = √(g/r) = √(10/250) = √0.04 = 0.2 rad/s.\n(0.04 forgets the square root.)"
+  },
+  {
+    "id": "PHY-CR-2025",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "centripetal force",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 1000 kg car rounds a curve of radius 50 m at 20 m/s. What centripetal force is needed?",
+    "options": [
+      "400 N",
+      "8000 N",
+      "20000 N",
+      "16000 N"
+    ],
+    "answer": "B",
+    "solution": "F = mv²/r.\nF = 1000 × 20² / 50 = 1000 × 400 / 50 = 8000 N."
+  },
+  {
+    "id": "PHY-CR-2026",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "banking of roads",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A road curve of radius 40 m is to be banked so that cars at 20 m/s need no friction. What is the angle of banking? (g = 10 m/s²)",
+    "options": [
+      "45°",
+      "30°",
+      "60°",
+      "26.6°"
+    ],
+    "answer": "A",
+    "solution": "On a frictionless banked road, the horizontal part of the normal force gives the centripetal force: tan θ = v²/(rg).\ntan θ = 20² / (40 × 10) = 400/400 = 1, so θ = 45°."
+  },
+  {
+    "id": "PHY-CR-2027",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "uniform circular motion",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "In uniform circular motion, which of these stays constant?",
+    "options": [
+      "velocity",
+      "acceleration",
+      "linear momentum",
+      "speed"
+    ],
+    "answer": "D",
+    "solution": "The speed is constant, but the direction of motion keeps changing, so velocity and linear momentum change.\nThe acceleration has constant size but always points to the centre, so its direction changes too. Only the speed (a scalar) is constant."
+  },
+  {
+    "id": "PHY-CR-2028",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "work by centripetal force",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "A body moves once around a circle of radius r under a centripetal force F. How much work does this force do?",
+    "options": [
+      "2πrF",
+      "πrF",
+      "zero",
+      "Fr"
+    ],
+    "answer": "C",
+    "solution": "The centripetal force always points to the centre, at 90° to the motion.\nW = Fd cos 90° = 0 at every instant, so the work done is zero (the speed does not change)."
+  },
+  {
+    "id": "PHY-CR-2029",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "period and frequency",
+    "difficulty": "easy",
+    "style": "Numerical calculation",
+    "question": "A wheel turns at 120 revolutions per minute. What is its time period?",
+    "options": [
+      "2 s",
+      "0.5 s",
+      "120 s",
+      "4π s"
+    ],
+    "answer": "B",
+    "solution": "Frequency f = 120 rev / 60 s = 2 Hz.\nPeriod T = 1/f = 0.5 s.\n(2 is the frequency; 4π rad/s is the angular speed.)"
+  },
+  {
+    "id": "PHY-CR-2030",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "angular momentum conservation",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A disc (I = 2 kg·m²) spins at 10 rad/s about a vertical axis. An identical disc at rest is dropped onto it, on the same axis, and they spin together. How much kinetic energy is lost?",
+    "options": [
+      "50 J",
+      "0 J",
+      "25 J",
+      "75 J"
+    ],
+    "answer": "A",
+    "solution": "No external torque, so angular momentum is conserved: 2 × 10 = (2 + 2)ω ⟹ ω = 5 rad/s.\nKE before = ½ × 2 × 10² = 100 J. KE after = ½ × 4 × 5² = 50 J.\nLoss = 50 J (turned into heat by friction between the discs). Angular momentum is conserved, kinetic energy is not."
+  }
+]

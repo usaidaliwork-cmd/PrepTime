@@ -13,7 +13,9 @@
     "test:e2e": "playwright test",
     "test:security": "vitest run --config vitest.security.config.mts",
     "db:push": "supabase db push",
-    "import:questions": "node --env-file-if-exists=.env.local scripts/import-questions.ts"
+    "import:questions": "node --env-file-if-exists=.env.local scripts/import-questions.ts",
+    "import:batch": "node --env-file-if-exists=.env.local scripts/import-batch.ts",
+    "check:batch": "node question_batches/check.mjs"
   },
   "dependencies": {
     "@sentry/nextjs": "^11.27.0",

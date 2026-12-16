@@ -74,6 +74,12 @@ Facts about the data:
 - `website/index.html` is an old prototype that embeds all answers in the page. Do NOT reuse that approach. You may look at it for UI ideas only.
 - Chemistry, IQ and other tests (e.g. ECAT) will be added later in the same JSON format, so nothing may assume only these three subjects exist.
 
+**Changes after launch (16 Dec 2026)**, from `reports/NET Maths and Physics analysis.md`:
+- **Mock topic mix (migration `…12_net_topic_weights.sql`):** full mocks, half mocks and subject tests no longer follow the `*_weightage.json` files. Maths per 100: Trigonometry 15, Straight Lines 6, Conic Sections 9, Differential 8, Integral 8, Functions 7, Sequences 6, Number Systems 5, Matrices 5, P&C/Probability 5, Vectors 5, Quadratics 4, Algebra 4, Binomial 4, Matric Basics 4, Linear Programming 3, Logic 2. Physics per 60: Waves 7, Modern 6, Electrostatics 5, Current 5, Magnetism & EMI 5, Kinematics 4, Dynamics 4, Work & Energy 4, Optics 4, Heat & Thermodynamics 4, Rotational 3, Vectors & Measurements 3, Electronics & Solid State 3, AC 2, Fluid Dynamics 1. Weights are relative; topics with no questions are skipped.
+- **Topics (migration `…13_topic_restructure.sql`):** "Analytic Geometry" became "Straight Lines" (164) and "Conic Sections" (76, incl. circles). "Fluids & Thermal Physics" became "Fluid Dynamics" (26) and "Heat & Thermodynamics" (34). "Solid State" was merged into "Electronics & Solid State". New empty topics: "Linear Programming", "Matric Basics".
+- **Do not re-run `npm run import:questions` on the original bank:** it would re-create the old topic names. It also no longer resets topic weights unless `--with-weights` is passed.
+- **New questions** go in `question_batches/` (see its README), are checked by a script, and are imported through Admin → Import.
+
 ## 4. Database design
 
 Create these tables with SQL migrations (in `supabase/migrations/`). Adjust names if needed, but keep the ideas.

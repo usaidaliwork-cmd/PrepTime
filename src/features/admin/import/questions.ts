@@ -7,7 +7,7 @@
  * Only relative imports here: the command-line script runs this file directly with Node.
  */
 import { createHash } from "node:crypto";
-import { z } from "@/lib/zod";
+import { z } from "../../../lib/zod.ts";
 
 export const ANSWER_LETTERS = ["A", "B", "C", "D"] as const;
 

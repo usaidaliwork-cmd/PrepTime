@@ -1,0 +1,482 @@
+[
+  {
+    "id": "PHY-HT-2001",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "work done by a gas",
+    "difficulty": "easy",
+    "style": "Numerical calculation",
+    "question": "A gas expands at a constant pressure of 2 × 10⁵ Pa from 0.01 m³ to 0.03 m³. How much work does the gas do?",
+    "options": [
+      "2000 J",
+      "4000 J",
+      "6000 J",
+      "400 J"
+    ],
+    "answer": "B",
+    "solution": "At constant pressure, W = PΔV.\nΔV = 0.03 − 0.01 = 0.02 m³.\nW = 2 × 10⁵ × 0.02 = 4000 J."
+  },
+  {
+    "id": "PHY-HT-2002",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "first law of thermodynamics",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "500 J of heat is supplied to a gas and its internal energy increases by 200 J. How much work does the gas do on its surroundings?",
+    "options": [
+      "300 J",
+      "700 J",
+      "200 J",
+      "500 J"
+    ],
+    "answer": "A",
+    "solution": "First law: Q = ΔU + W.\nW = Q − ΔU = 500 − 200 = 300 J (done by the gas)."
+  },
+  {
+    "id": "PHY-HT-2003",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "isothermal process",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "During an isothermal expansion an ideal gas does 800 J of work. How much heat does it absorb?",
+    "options": [
+      "0 J",
+      "−800 J",
+      "1600 J",
+      "800 J"
+    ],
+    "answer": "D",
+    "solution": "The internal energy of an ideal gas depends only on temperature. Isothermal means T is constant, so ΔU = 0.\nQ = ΔU + W = 0 + 800 = 800 J."
+  },
+  {
+    "id": "PHY-HT-2004",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "adiabatic process",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "In an adiabatic compression, 300 J of work is done on a gas. Which statement is correct?",
+    "options": [
+      "ΔU = −300 J and the temperature falls",
+      "ΔU = 0 and the temperature is unchanged",
+      "ΔU = +300 J and the temperature rises",
+      "ΔU = +300 J and the temperature is unchanged"
+    ],
+    "answer": "C",
+    "solution": "Adiabatic: Q = 0. Work done on the gas means W (by the gas) = −300 J.\nQ = ΔU + W ⟹ 0 = ΔU − 300 ⟹ ΔU = +300 J.\nInternal energy rises, so the temperature rises (this is why a bicycle pump gets warm)."
+  },
+  {
+    "id": "PHY-HT-2005",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "Carnot engine",
+    "difficulty": "medium",
+    "style": "Reverse / find the parameter",
+    "question": "A Carnot engine has an efficiency of 25% and its sink is at 300 K. What is the temperature of its source?",
+    "options": [
+      "375 K",
+      "400 K",
+      "1200 K",
+      "225 K"
+    ],
+    "answer": "B",
+    "solution": "η = 1 − T₂/T₁.\n0.25 = 1 − 300/T₁ ⟹ 300/T₁ = 0.75 ⟹ T₁ = 400 K."
+  },
+  {
+    "id": "PHY-HT-2006",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "Carnot engine",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A Carnot engine with its source at 500 K has an efficiency of 40%. Keeping the sink temperature fixed, how must the source temperature change to raise the efficiency to 50%?",
+    "options": [
+      "increase it by 100 K",
+      "increase it by 50 K",
+      "increase it by 125 K",
+      "decrease it by 100 K"
+    ],
+    "answer": "A",
+    "solution": "Sink: 0.40 = 1 − T₂/500 ⟹ T₂ = 300 K.\nNew source: 0.50 = 1 − 300/T₁ ⟹ T₁ = 600 K.\nThe source must rise from 500 K to 600 K, an increase of 100 K."
+  },
+  {
+    "id": "PHY-HT-2007",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "Carnot engine",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A Carnot engine with its source at 500 K has an efficiency of 40%. Keeping the source temperature fixed, how must the sink temperature change to raise the efficiency to 50%?",
+    "options": [
+      "lower it by 100 K",
+      "raise it by 50 K",
+      "lower it by 30 K",
+      "lower it by 50 K"
+    ],
+    "answer": "D",
+    "solution": "Sink now: 0.40 = 1 − T₂/500 ⟹ T₂ = 300 K.\nFor 50%: T₂ = 0.5 × 500 = 250 K.\nThe sink must be lowered by 50 K."
+  },
+  {
+    "id": "PHY-HT-2008",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "molar specific heats",
+    "difficulty": "easy",
+    "style": "Formula recall",
+    "question": "For an ideal gas, the difference between the molar specific heats Cp − Cv equals",
+    "options": [
+      "R/2",
+      "2R",
+      "R",
+      "zero"
+    ],
+    "answer": "C",
+    "solution": "At constant pressure the gas also does work (nRΔT for n moles), so it needs more heat than at constant volume.\nPer mole: Cp − Cv = R (about 8.3 J mol⁻¹ K⁻¹)."
+  },
+  {
+    "id": "PHY-HT-2009",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "kinetic theory: rms speed",
+    "difficulty": "medium",
+    "style": "Ratio / proportion",
+    "question": "The absolute temperature of a gas is raised from 300 K to 1200 K. The rms speed of its molecules",
+    "options": [
+      "becomes four times",
+      "doubles",
+      "halves",
+      "does not change"
+    ],
+    "answer": "B",
+    "solution": "v_rms = √(3RT/M), so v_rms ∝ √T.\nT becomes 4 times, so v_rms becomes √4 = 2 times."
+  },
+  {
+    "id": "PHY-HT-2010",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "kinetic theory: rms speed",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "The rms speed of the molecules of a gas at 27 °C is v. At what temperature will it be 2v?",
+    "options": [
+      "927 °C",
+      "108 °C",
+      "1200 °C",
+      "54 °C"
+    ],
+    "answer": "A",
+    "solution": "v_rms ∝ √T, with T in kelvin. 27 °C = 300 K.\nDoubling v_rms needs 4 times the absolute temperature: 4 × 300 = 1200 K.\n1200 K = 1200 − 273 = 927 °C. (Traps: 108 °C multiplies the Celsius value; 1200 °C forgets to convert back.)"
+  },
+  {
+    "id": "PHY-HT-2011",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "kinetic theory: kinetic energy",
+    "difficulty": "easy",
+    "style": "Ratio / proportion",
+    "question": "If the absolute temperature of an ideal gas is doubled, the average translational kinetic energy of its molecules",
+    "options": [
+      "increases √2 times",
+      "becomes four times",
+      "does not change",
+      "doubles"
+    ],
+    "answer": "D",
+    "solution": "Average translational KE per molecule = (3/2)kT, which is directly proportional to T.\nDoubling T doubles the average KE. (The rms speed increases √2 times.)"
+  },
+  {
+    "id": "PHY-HT-2012",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "kinetic theory: pressure",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A gas has density 1.5 kg/m³ and the rms speed of its molecules is 400 m/s. What pressure does it exert?",
+    "options": [
+      "2.4 × 10⁵ Pa",
+      "2 × 10⁴ Pa",
+      "8 × 10⁴ Pa",
+      "4 × 10⁴ Pa"
+    ],
+    "answer": "C",
+    "solution": "From kinetic theory, P = (1/3)ρ⟨v²⟩.\n⟨v²⟩ = 400² = 1.6 × 10⁵ m²/s².\nP = (1/3) × 1.5 × 1.6 × 10⁵ = 8 × 10⁴ Pa. (2.4 × 10⁵ Pa forgets the 1/3.)"
+  },
+  {
+    "id": "PHY-HT-2013",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "ideal gas equation",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "2 mol of an ideal gas at 300 K occupy 0.0249 m³. What is its pressure? (R = 8.3 J mol⁻¹ K⁻¹)",
+    "options": [
+      "1.0 × 10⁵ Pa",
+      "2.0 × 10⁵ Pa",
+      "4.0 × 10⁵ Pa",
+      "2.0 × 10³ Pa"
+    ],
+    "answer": "B",
+    "solution": "PV = nRT ⟹ P = nRT/V.\nnRT = 2 × 8.3 × 300 = 4980 J.\nP = 4980 / 0.0249 = 2.0 × 10⁵ Pa."
+  },
+  {
+    "id": "PHY-HT-2014",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "internal energy",
+    "difficulty": "easy",
+    "style": "Conceptual",
+    "question": "The internal energy of a fixed mass of an ideal gas depends only on its",
+    "options": [
+      "temperature",
+      "volume",
+      "pressure",
+      "container shape"
+    ],
+    "answer": "A",
+    "solution": "An ideal gas has no forces between molecules, so it has no potential energy.\nIts internal energy is just the kinetic energy of the molecules, which depends only on temperature."
+  },
+  {
+    "id": "PHY-HT-2015",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "molar specific heats",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How much heat is needed to raise the temperature of 2 mol of a monatomic ideal gas by 10 K at constant volume? (Cv = 3R/2, R = 8.3 J mol⁻¹ K⁻¹)",
+    "options": [
+      "415 J",
+      "166 J",
+      "83 J",
+      "249 J"
+    ],
+    "answer": "D",
+    "solution": "At constant volume, Q = nCvΔT.\nQ = 2 × (3/2 × 8.3) × 10 = 2 × 12.45 × 10 = 249 J.\n(415 J would be at constant pressure, using Cp = 5R/2.)"
+  },
+  {
+    "id": "PHY-HT-2016",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "work at constant pressure",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "2 mol of an ideal gas are heated at constant pressure so that the temperature rises by 10 K. How much work does the gas do? (R = 8.3 J mol⁻¹ K⁻¹)",
+    "options": [
+      "249 J",
+      "415 J",
+      "166 J",
+      "83 J"
+    ],
+    "answer": "C",
+    "solution": "At constant pressure, W = PΔV, and from PV = nRT, PΔV = nRΔT.\nW = 2 × 8.3 × 10 = 166 J.\n(This is exactly the extra heat needed at constant pressure: n(Cp − Cv)ΔT = nRΔT.)"
+  },
+  {
+    "id": "PHY-HT-2017",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "thermodynamic processes",
+    "difficulty": "easy",
+    "style": "Conceptual",
+    "question": "In which process does a system exchange no heat with its surroundings?",
+    "options": [
+      "isothermal",
+      "adiabatic",
+      "isobaric",
+      "isochoric"
+    ],
+    "answer": "B",
+    "solution": "Adiabatic means Q = 0.\nIsothermal: constant temperature. Isobaric: constant pressure. Isochoric: constant volume."
+  },
+  {
+    "id": "PHY-HT-2018",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "isochoric process",
+    "difficulty": "easy",
+    "style": "Conceptual",
+    "question": "When a gas is heated at constant volume, the heat supplied goes entirely into",
+    "options": [
+      "increasing its internal energy",
+      "doing work on the surroundings",
+      "both internal energy and work equally",
+      "neither; it is lost"
+    ],
+    "answer": "A",
+    "solution": "At constant volume ΔV = 0, so W = PΔV = 0.\nFirst law: Q = ΔU + 0, so all the heat increases the internal energy."
+  },
+  {
+    "id": "PHY-HT-2019",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "entropy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "1000 J of heat is added reversibly to a system at a constant 400 K. What is its change in entropy?",
+    "options": [
+      "0.4 J/K",
+      "400 J/K",
+      "4 × 10⁵ J/K",
+      "2.5 J/K"
+    ],
+    "answer": "D",
+    "solution": "ΔS = ΔQ/T (temperature in kelvin).\nΔS = 1000/400 = 2.5 J/K."
+  },
+  {
+    "id": "PHY-HT-2020",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "entropy",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "0.5 kg of ice melts at 0 °C. What is its change in entropy? (Latent heat of fusion = 3.36 × 10⁵ J/kg)",
+    "options": [
+      "about 1230 J/K",
+      "zero, because the temperature does not change",
+      "about 615 J/K",
+      "about 6150 J/K"
+    ],
+    "answer": "C",
+    "solution": "Heat absorbed: Q = mL = 0.5 × 3.36 × 10⁵ = 1.68 × 10⁵ J.\nT = 0 °C = 273 K.\nΔS = Q/T = 1.68 × 10⁵ / 273 ≈ 615 J/K.\n(Trap: entropy still increases at constant temperature, because heat flows in.)"
+  },
+  {
+    "id": "PHY-HT-2021",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "second law of thermodynamics",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "Which statement follows from the second law of thermodynamics?",
+    "options": [
+      "Energy can neither be created nor destroyed",
+      "No engine working in a cycle can convert all the heat it absorbs into work",
+      "The internal energy of an ideal gas depends only on temperature",
+      "Heat flows spontaneously from a cold body to a hot body"
+    ],
+    "answer": "B",
+    "solution": "Kelvin's statement of the second law: some heat must always be rejected to a colder sink, so no cyclic engine is 100% efficient.\n'Energy can neither be created nor destroyed' is the first law. Spontaneous heat flow is from hot to cold, not the reverse."
+  },
+  {
+    "id": "PHY-HT-2022",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "heat engine efficiency",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In each cycle a heat engine absorbs 1000 J from the source and rejects 600 J to the sink. Its efficiency is",
+    "options": [
+      "40%",
+      "60%",
+      "25%",
+      "167%"
+    ],
+    "answer": "A",
+    "solution": "Work per cycle W = Q₁ − Q₂ = 1000 − 600 = 400 J.\nη = W/Q₁ = 400/1000 = 40%."
+  },
+  {
+    "id": "PHY-HT-2023",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "Carnot engine",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A Carnot engine works between 127 °C and 27 °C. Its efficiency is",
+    "options": [
+      "79%",
+      "21%",
+      "75%",
+      "25%"
+    ],
+    "answer": "D",
+    "solution": "Use kelvin: T₁ = 127 + 273 = 400 K, T₂ = 27 + 273 = 300 K.\nη = 1 − T₂/T₁ = 1 − 300/400 = 25%.\n(Trap: 1 − 27/127 ≈ 79% uses Celsius.)"
+  },
+  {
+    "id": "PHY-HT-2024",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "Boyle's law graphs",
+    "difficulty": "medium",
+    "style": "Graph interpretation",
+    "question": "For a fixed mass of gas at constant temperature, a graph of pressure P against 1/V is",
+    "options": [
+      "a hyperbola",
+      "a horizontal straight line",
+      "a straight line through the origin",
+      "a parabola"
+    ],
+    "answer": "C",
+    "solution": "Boyle's law: PV = constant, so P = constant × (1/V).\nP is directly proportional to 1/V: a straight line through the origin.\n(P against V is a hyperbola.)"
+  },
+  {
+    "id": "PHY-HT-2025",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "temperature scales",
+    "difficulty": "easy",
+    "style": "Numerical calculation",
+    "question": "At what temperature do the Celsius and Fahrenheit scales show the same reading?",
+    "options": [
+      "0°",
+      "−40°",
+      "40°",
+      "−32°"
+    ],
+    "answer": "B",
+    "solution": "F = (9/5)C + 32. Put F = C = x:\nx = (9/5)x + 32 ⟹ −(4/5)x = 32 ⟹ x = −40."
+  },
+  {
+    "id": "PHY-HT-2026",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "work done by a gas",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Gas in a cylinder at a constant pressure of 1 × 10⁵ Pa pushes a piston of area 0.02 m² outward through 0.1 m. How much work does the gas do?",
+    "options": [
+      "200 J",
+      "2000 J",
+      "20 J",
+      "2 × 10⁶ J"
+    ],
+    "answer": "A",
+    "solution": "Force on the piston F = PA = 1 × 10⁵ × 0.02 = 2000 N.\nW = F × d = 2000 × 0.1 = 200 J.\n(Equivalently W = PΔV with ΔV = 0.02 × 0.1 = 0.002 m³.)"
+  },
+  {
+    "id": "PHY-HT-2027",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "kinetic theory: rms speed",
+    "difficulty": "hard",
+    "style": "Ratio / proportion",
+    "question": "At the same temperature, the ratio of the rms speed of hydrogen molecules (M = 2 g/mol) to that of oxygen molecules (M = 32 g/mol) is",
+    "options": [
+      "1 : 4",
+      "16 : 1",
+      "1 : 16",
+      "4 : 1"
+    ],
+    "answer": "D",
+    "solution": "v_rms = √(3RT/M), so at the same T, v_rms ∝ 1/√M.\nv_H / v_O = √(32/2) = √16 = 4, i.e. 4 : 1.\n(16 : 1 forgets the square root; lighter molecules move faster, so not 1 : 4.)"
+  },
+  {
+    "id": "PHY-HT-2028",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "P–V diagrams",
+    "difficulty": "medium",
+    "style": "Graph interpretation",
+    "question": "A gas is taken around a closed cycle on a P–V diagram. The net work done by the gas in one cycle equals",
+    "options": [
+      "zero, because it returns to its initial state",
+      "the area under the expansion curve only",
+      "the area enclosed by the loop",
+      "the product of the maximum pressure and maximum volume"
+    ],
+    "answer": "C",
+    "solution": "Work is the area under a P–V curve. Over a cycle, the expansion area minus the compression area leaves the area enclosed by the loop.\nInternal energy returns to its starting value (ΔU = 0 over a cycle), but the work does not have to be zero."
+  },
+  {
+    "id": "PHY-HT-2029",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "first law of thermodynamics",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A gas absorbs 1000 J of heat while expanding from 2 L to 6 L at a constant pressure of 1.5 × 10⁵ Pa. What is the change in its internal energy?",
+    "options": [
+      "1600 J",
+      "400 J",
+      "600 J",
+      "−400 J"
+    ],
+    "answer": "B",
+    "solution": "ΔV = 6 − 2 = 4 L = 4 × 10⁻³ m³.\nW = PΔV = 1.5 × 10⁵ × 4 × 10⁻³ = 600 J (done by the gas).\nΔU = Q − W = 1000 − 600 = 400 J. (Trap: forgetting to convert litres to m³.)"
+  },
+  {
+    "id": "PHY-HT-2030",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "thermal expansion",
+    "difficulty": "easy",
+    "style": "Numerical calculation",
+    "question": "A 2 m metal rod (α = 1.2 × 10⁻⁵ K⁻¹) is heated through 50 K. By how much does it expand?",
+    "options": [
+      "1.2 mm",
+      "0.6 mm",
+      "12 mm",
+      "2.4 mm"
+    ],
+    "answer": "A",
+    "solution": "ΔL = αLΔT = 1.2 × 10⁻⁵ × 2 × 50 = 1.2 × 10⁻³ m.\n1.2 × 10⁻³ m = 1.2 mm."
+  }
+]

@@ -4,6 +4,9 @@
  *   npm run import:questions              dry run: validate and print the report, change nothing
  *   npm run import:questions -- --apply   validate, then import into the database
  *   add --subject=physics                 to import one subject only
+ *   add --with-weights                    to also reset topic mock weights from the
+ *                                         weightage files (off by default: the NET-aligned
+ *                                         weights come from migration 20261216000012)
  *
  * Safe to re-run: unchanged questions are skipped, changed ones become a new
  * version (old attempts keep the old version), and questions edited in the
@@ -34,6 +37,7 @@ const BATCH_SIZE = 250;
 
 const args = process.argv.slice(2);
 const apply = args.includes("--apply");
+const withWeights = args.includes("--with-weights");
 const onlySubject = args.find((a) => a.startsWith("--subject="))?.split("=")[1];
 
 function readJson(path: string): unknown {
@@ -150,7 +154,7 @@ for (const plan of plans) {
       (totals.protected.length ? `, ${totals.protected.length} skipped because edited in admin panel` : ""),
   );
 
-  if (Object.keys(weights).length) {
+  if (withWeights && Object.keys(weights).length) {
     const { data: unmatched, error } = await db.rpc("set_topic_weights", { p_subject_id: row.id, p_weights: weights });
     if (error) {
       console.error(`  ${subject.name}: could not set topic weights: ${error.message}`);
