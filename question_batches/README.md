@@ -83,14 +83,15 @@ Live counts on 16 Dec 2026. Every topic target from the report is now met:
 | Vectors (Maths) | 150 | 150 |
 | Heat & Thermodynamics | 120 | 120 |
 
-Hard questions: Maths 450 of 3,688 (12%, target ~450). Physics 290 of 2,176 (13%, target ~270).
+Hard questions: Maths 450 of 3,686 active (12%, target ~450). Physics 290 of 2,176 (13%, target ~270).
 
 ### Step-by-step solutions (see `rewrites/README.md`)
 
 - Hard, one-line solutions: all rewritten (Physics 90, Maths 125).
-- Medium Maths: all rewritten except two (`rewrites/templates*.mjs` for the common patterns,
+- Medium Maths: all rewritten (`rewrites/templates*.mjs` for the common patterns,
   `rewrites/hand/math-*.json` for the rest). MATH-OL-1052 and MATH-OL-1057 (the Sara/Omar and
-  Sara/Hina truth-teller puzzles) were left alone: as worded, no answer is consistent with
-  their own premise, so they need fixing or retiring first.
+  Sara/Hina truth-teller puzzles) were deactivated on 16 Dec 2026 instead: each is a liar
+  paradox with no consistent answer. They stay in the database (old results keep working)
+  and can be switched back on from the admin page if they are ever reworded.
 - Medium Physics: all 644 rewritten by hand (`rewrites/hand/phy-NN.json`).
 - Easy: not planned (most easy questions are one-step recall).
