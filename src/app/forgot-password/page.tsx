@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { noIndex } from "@/lib/seo";
 import Link from "next/link";
 import { AuthShell } from "@/features/auth/components/AuthShell";
 import { ForgotPasswordForm } from "@/features/auth/components/forms";
 
-export const metadata: Metadata = { title: "Forgot password" };
+export const metadata: Metadata = { title: "Forgot password", robots: noIndex };
 
 export default function ForgotPasswordPage() {
   return (

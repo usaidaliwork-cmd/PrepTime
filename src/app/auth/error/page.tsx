@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { noIndex } from "@/lib/seo";
 import Link from "next/link";
 import { AuthShell } from "@/features/auth/components/AuthShell";
 
-export const metadata: Metadata = { title: "Link problem" };
+export const metadata: Metadata = { title: "Link problem", robots: noIndex };
 
 export default function AuthErrorPage() {
   return (

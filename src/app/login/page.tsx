@@ -7,7 +7,7 @@ import { LoginForm } from "@/features/auth/components/forms";
 import { FormSkeleton } from "@/features/auth/components/FormSkeleton";
 import { safeNextPath } from "@/features/auth/paths";
 
-export const metadata: Metadata = { title: "Log in" };
+export const metadata: Metadata = { title: "Log in", alternates: { canonical: "/login" } };
 
 export default function LoginPage({ searchParams }: PageProps<"/login">) {
   return (

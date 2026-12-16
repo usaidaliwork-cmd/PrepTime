@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { noIndex } from "@/lib/seo";
 import Link from "next/link";
 import { AuthShell } from "@/features/auth/components/AuthShell";
 import { ResendVerificationForm } from "@/features/auth/components/forms";
 
-export const metadata: Metadata = { title: "Verify your email" };
+export const metadata: Metadata = { title: "Verify your email", robots: noIndex };
 
 export default function VerifyEmailPage() {
   return (

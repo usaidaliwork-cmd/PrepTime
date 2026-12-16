@@ -1,14 +1,16 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { ButtonLink, buttonClasses } from "@/components/ui/Button";
 
 /** The PDF lives in public/downloads; study-notes/build.mjs rebuilds and copies it there. */
 const PDF_PATH = "/downloads/preptime-formula-guide.pdf";
 
-export const metadata: Metadata = {
-  title: "Formula & Topic Guide (free PDF)",
+export const metadata = pageMetadata({
+  title: "NET Maths & Physics Formulas: Free PDF Guide",
   description:
-    "Free printable guide for engineering entry-test prep: key Maths and Physics formulas, English rules and tips, with every topic rated by importance.",
-};
+    "Free printable formula sheet for NET Engineering prep: key Maths and Physics formulas, English rules and tips, with every topic rated by importance.",
+  path: "/study-guide",
+  image: "/study-guide/opengraph-image",
+});
 
 const SUBJECTS = [
   {

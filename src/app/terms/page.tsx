@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { TextPage } from "@/components/layout/TextPage";
 import { siteConfig } from "@/lib/site";
 
-export const metadata: Metadata = { title: "Terms" };
+export const metadata: Metadata = pageMetadata({ title: "Terms", description: "The terms of use for Preptime, an independent NET practice site.", path: "/terms" });
 
 export default function TermsPage() {
   return (

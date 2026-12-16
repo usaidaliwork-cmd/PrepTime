@@ -3,6 +3,13 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import campus from "@/assets/campus.webp";
 import { ButtonLink } from "@/components/ui/Button";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  description:
+    "Free NET mock tests for NUST Engineering: 200 MCQs in 180 minutes on a computer-based-test style screen, topic-wise Maths, Physics and English practice, and step-by-step solutions.",
+  path: "/",
+});
 
 const features: { title: string; body: string; icon: ReactNode; tint: string }[] = [
   {

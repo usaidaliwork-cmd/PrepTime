@@ -1,12 +1,14 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { ButtonLink } from "@/components/ui/Button";
 import { AggregateCalculator } from "@/features/aggregate/AggregateCalculator";
 
-export const metadata: Metadata = {
-  title: "NUST Aggregate Calculator",
+export const metadata = pageMetadata({
+  title: "NUST Aggregate Calculator 2027",
   description:
     "Calculate your NUST aggregate (NET 75%, FSc 15%, Matric 10%) and the NET score you need for your target. Free, instant, no sign-up.",
-};
+  path: "/aggregate-calculator",
+  image: "/aggregate-calculator/opengraph-image",
+});
 
 export default function AggregateCalculatorPage() {
   return (

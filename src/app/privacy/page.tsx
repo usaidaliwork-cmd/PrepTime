@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { TextPage } from "@/components/layout/TextPage";
 import { siteConfig } from "@/lib/site";
 
-export const metadata: Metadata = { title: "Privacy" };
+export const metadata: Metadata = pageMetadata({ title: "Privacy", description: "How Preptime collects, uses and protects your data.", path: "/privacy" });
 
 export default function PrivacyPage() {
   return (

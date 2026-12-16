@@ -1,8 +1,13 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { TextPage } from "@/components/layout/TextPage";
 import { siteConfig } from "@/lib/site";
 
-export const metadata: Metadata = { title: "About", description: siteConfig.description };
+export const metadata: Metadata = pageMetadata({
+  title: "About",
+  description: "Preptime is an independent, free practice site for the NUST Entry Test (NET) Engineering: timed mocks, topic practice and worked solutions.",
+  path: "/about",
+});
 
 export default function AboutPage() {
   return (

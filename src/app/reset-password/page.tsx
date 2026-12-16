@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { noIndex } from "@/lib/seo";
 import Link from "next/link";
 import { Suspense } from "react";
 import { AuthShell } from "@/features/auth/components/AuthShell";
@@ -6,7 +7,7 @@ import { FormSkeleton } from "@/features/auth/components/FormSkeleton";
 import { ResetPasswordForm } from "@/features/auth/components/forms";
 import { getCurrentUser } from "@/features/auth/session";
 
-export const metadata: Metadata = { title: "Choose a new password" };
+export const metadata: Metadata = { title: "Choose a new password", robots: noIndex };
 
 export default function ResetPasswordPage() {
   return (
