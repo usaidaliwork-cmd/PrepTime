@@ -1,0 +1,482 @@
+[
+  {
+    "id": "MATH-IC-2001",
+    "topic": "Integral Calculus",
+    "subtopic": "Power rule",
+    "difficulty": "easy",
+    "style": "Formula application",
+    "question": "Evaluate $\\displaystyle\\int x^3\\,dx$.",
+    "options": [
+      "$3x^2+C$",
+      "$\\dfrac{x^4}{4}+C$",
+      "$\\dfrac{x^3}{3}+C$",
+      "$4x^4+C$"
+    ],
+    "answer": "B",
+    "solution": "Power rule: $\\displaystyle\\int x^n\\,dx=\\dfrac{x^{n+1}}{n+1}+C$ for $n\\ne-1$.\nWith $n=3$: $\\dfrac{x^4}{4}+C$. ($3x^2$ is the derivative, not the integral.)"
+  },
+  {
+    "id": "MATH-IC-2002",
+    "topic": "Integral Calculus",
+    "subtopic": "Standard integrals",
+    "difficulty": "easy",
+    "style": "Formula recall",
+    "question": "Evaluate $\\displaystyle\\int \\dfrac{1}{x}\\,dx$ (for $x\\ne0$).",
+    "options": [
+      "$\\ln|x|+C$",
+      "$-\\dfrac{1}{x^2}+C$",
+      "$\\dfrac{x^0}{0}+C$",
+      "$x\\ln x+C$"
+    ],
+    "answer": "A",
+    "solution": "The power rule fails for $n=-1$ (it would divide by zero).\nSince $\\dfrac{d}{dx}\\ln|x|=\\dfrac1x$, we get $\\displaystyle\\int\\dfrac1x\\,dx=\\ln|x|+C$."
+  },
+  {
+    "id": "MATH-IC-2003",
+    "topic": "Integral Calculus",
+    "subtopic": "Linear substitution",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "Evaluate $\\displaystyle\\int (2x+3)^4\\,dx$.",
+    "options": [
+      "$\\dfrac{(2x+3)^5}{5}+C$",
+      "$8(2x+3)^3+C$",
+      "$\\dfrac{2(2x+3)^5}{5}+C$",
+      "$\\dfrac{(2x+3)^5}{10}+C$"
+    ],
+    "answer": "D",
+    "solution": "For $\\displaystyle\\int (ax+b)^n\\,dx=\\dfrac{(ax+b)^{n+1}}{a(n+1)}+C$.\nHere $a=2$, $n=4$: $\\dfrac{(2x+3)^5}{2\\cdot5}=\\dfrac{(2x+3)^5}{10}+C$. (Trap: forgetting to divide by $a=2$.)"
+  },
+  {
+    "id": "MATH-IC-2004",
+    "topic": "Integral Calculus",
+    "subtopic": "Integration by substitution",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int x\\,e^{x^2}\\,dx$.",
+    "options": [
+      "$e^{x^2}+C$",
+      "$2e^{x^2}+C$",
+      "$\\dfrac12e^{x^2}+C$",
+      "$\\dfrac{x^2}{2}e^{x^2}+C$"
+    ],
+    "answer": "C",
+    "solution": "Let $u=x^2$, so $du=2x\\,dx$ and $x\\,dx=\\dfrac12du$.\n$\\displaystyle\\int e^u\\cdot\\dfrac12\\,du=\\dfrac12e^u+C=\\dfrac12e^{x^2}+C$."
+  },
+  {
+    "id": "MATH-IC-2005",
+    "topic": "Integral Calculus",
+    "subtopic": "Integration by parts",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int x\\,e^{x}\\,dx$.",
+    "options": [
+      "$e^x(x+1)+C$",
+      "$e^x(x-1)+C$",
+      "$\\dfrac{x^2}{2}e^x+C$",
+      "$xe^x+C$"
+    ],
+    "answer": "B",
+    "solution": "By parts with $u=x$, $dv=e^x\\,dx$: $du=dx$, $v=e^x$.\n$\\displaystyle\\int xe^x\\,dx=xe^x-\\int e^x\\,dx=xe^x-e^x+C=e^x(x-1)+C$.\nCheck: $\\dfrac{d}{dx}[e^x(x-1)]=e^x(x-1)+e^x=xe^x$ ✓."
+  },
+  {
+    "id": "MATH-IC-2006",
+    "topic": "Integral Calculus",
+    "subtopic": "Integration by parts",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int \\ln x\\,dx$.",
+    "options": [
+      "$x\\ln x-x+C$",
+      "$\\dfrac1x+C$",
+      "$x\\ln x+C$",
+      "$\\dfrac{(\\ln x)^2}{2}+C$"
+    ],
+    "answer": "A",
+    "solution": "Write it as $\\displaystyle\\int \\ln x\\cdot1\\,dx$ and use parts with $u=\\ln x$, $dv=dx$: $du=\\dfrac1x\\,dx$, $v=x$.\n$=x\\ln x-\\displaystyle\\int x\\cdot\\dfrac1x\\,dx=x\\ln x-x+C$."
+  },
+  {
+    "id": "MATH-IC-2007",
+    "topic": "Integral Calculus",
+    "subtopic": "Integration by parts",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int x\\cos x\\,dx$.",
+    "options": [
+      "$x\\sin x-\\cos x+C$",
+      "$-x\\sin x+\\cos x+C$",
+      "$\\dfrac{x^2}{2}\\sin x+C$",
+      "$x\\sin x+\\cos x+C$"
+    ],
+    "answer": "D",
+    "solution": "Parts with $u=x$, $dv=\\cos x\\,dx$: $du=dx$, $v=\\sin x$.\n$=x\\sin x-\\displaystyle\\int\\sin x\\,dx=x\\sin x-(-\\cos x)+C=x\\sin x+\\cos x+C$.\n(Trap: the sign of $\\displaystyle\\int\\sin x\\,dx=-\\cos x$.)"
+  },
+  {
+    "id": "MATH-IC-2008",
+    "topic": "Integral Calculus",
+    "subtopic": "Standard integrals",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "Evaluate $\\displaystyle\\int \\tan x\\,dx$.",
+    "options": [
+      "$\\sec^2x+C$",
+      "$\\ln|\\cos x|+C$",
+      "$\\ln|\\sec x|+C$",
+      "$-\\ln|\\sec x|+C$"
+    ],
+    "answer": "C",
+    "solution": "$\\tan x=\\dfrac{\\sin x}{\\cos x}$. Let $u=\\cos x$, $du=-\\sin x\\,dx$.\n$\\displaystyle\\int\\dfrac{\\sin x}{\\cos x}dx=-\\int\\dfrac{du}{u}=-\\ln|\\cos x|+C=\\ln|\\sec x|+C$."
+  },
+  {
+    "id": "MATH-IC-2009",
+    "topic": "Integral Calculus",
+    "subtopic": "Partial fractions",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int \\dfrac{dx}{x^2-1}$.",
+    "options": [
+      "$\\dfrac12\\ln\\left|\\dfrac{x+1}{x-1}\\right|+C$",
+      "$\\dfrac12\\ln\\left|\\dfrac{x-1}{x+1}\\right|+C$",
+      "$\\ln|x^2-1|+C$",
+      "$\\tan^{-1}x+C$"
+    ],
+    "answer": "B",
+    "solution": "Partial fractions: $\\dfrac{1}{x^2-1}=\\dfrac{1}{(x-1)(x+1)}=\\dfrac12\\left(\\dfrac{1}{x-1}-\\dfrac{1}{x+1}\\right)$.\nIntegrate: $\\dfrac12\\left(\\ln|x-1|-\\ln|x+1|\\right)+C=\\dfrac12\\ln\\left|\\dfrac{x-1}{x+1}\\right|+C$."
+  },
+  {
+    "id": "MATH-IC-2010",
+    "topic": "Integral Calculus",
+    "subtopic": "Integrals of the form f'/f",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "Evaluate $\\displaystyle\\int \\dfrac{2x+1}{x^2+x+5}\\,dx$.",
+    "options": [
+      "$\\ln|x^2+x+5|+C$",
+      "$\\dfrac{1}{x^2+x+5}+C$",
+      "$(2x+1)\\ln|x^2+x+5|+C$",
+      "$\\tan^{-1}(x^2+x+5)+C$"
+    ],
+    "answer": "A",
+    "solution": "The numerator is the derivative of the denominator: $\\dfrac{d}{dx}(x^2+x+5)=2x+1$.\n$\\displaystyle\\int\\dfrac{f'(x)}{f(x)}dx=\\ln|f(x)|+C$, so the answer is $\\ln|x^2+x+5|+C$."
+  },
+  {
+    "id": "MATH-IC-2011",
+    "topic": "Integral Calculus",
+    "subtopic": "Trigonometric integrals",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int \\sin^2x\\,dx$.",
+    "options": [
+      "$\\dfrac{\\sin^3x}{3}+C$",
+      "$\\dfrac{x}{2}+\\dfrac{\\sin2x}{4}+C$",
+      "$-\\dfrac{\\cos^2x}{2}+C$",
+      "$\\dfrac{x}{2}-\\dfrac{\\sin2x}{4}+C$"
+    ],
+    "answer": "D",
+    "solution": "Use $\\sin^2x=\\dfrac{1-\\cos2x}{2}$.\n$\\displaystyle\\int\\dfrac{1-\\cos2x}{2}dx=\\dfrac{x}{2}-\\dfrac{\\sin2x}{4}+C$.\n(The $+$ version is $\\displaystyle\\int\\cos^2x\\,dx$; $\\dfrac{\\sin^3x}{3}$ wrongly treats $\\sin x$ like $x$.)"
+  },
+  {
+    "id": "MATH-IC-2012",
+    "topic": "Integral Calculus",
+    "subtopic": "Definite integrals",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "Evaluate $\\displaystyle\\int_0^1\\dfrac{dx}{1+x^2}$.",
+    "options": [
+      "$\\dfrac{\\pi}{2}$",
+      "$\\ln2$",
+      "$\\dfrac{\\pi}{4}$",
+      "$1$"
+    ],
+    "answer": "C",
+    "solution": "$\\displaystyle\\int\\dfrac{dx}{1+x^2}=\\tan^{-1}x$.\n$\\left[\\tan^{-1}x\\right]_0^1=\\tan^{-1}1-\\tan^{-1}0=\\dfrac{\\pi}{4}-0=\\dfrac{\\pi}{4}$."
+  },
+  {
+    "id": "MATH-IC-2013",
+    "topic": "Integral Calculus",
+    "subtopic": "Definite integrals",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Evaluate $\\displaystyle\\int_0^{\\pi}\\sin x\\,dx$.",
+    "options": [
+      "$0$",
+      "$2$",
+      "$1$",
+      "$-2$"
+    ],
+    "answer": "B",
+    "solution": "$\\left[-\\cos x\\right]_0^{\\pi}=-\\cos\\pi-(-\\cos0)=-(-1)+1=2$.\n(Trap: $0$ comes from mixing up the signs; $\\sin x\\ge0$ on $[0,\\pi]$, so the answer must be positive.)"
+  },
+  {
+    "id": "MATH-IC-2014",
+    "topic": "Integral Calculus",
+    "subtopic": "Odd functions",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "Evaluate $\\displaystyle\\int_{-1}^{1}x^3\\cos x\\,dx$.",
+    "options": [
+      "$0$",
+      "$2\\cos1$",
+      "$\\sin1$",
+      "$\\dfrac12$"
+    ],
+    "answer": "A",
+    "solution": "Let $f(x)=x^3\\cos x$. Then $f(-x)=(-x)^3\\cos(-x)=-x^3\\cos x=-f(x)$, so $f$ is odd.\nThe integral of an odd function over $[-a,a]$ is $0$: the areas on each side cancel. No integration is needed."
+  },
+  {
+    "id": "MATH-IC-2015",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int_0^{\\pi/2}\\dfrac{\\sin x}{\\sin x+\\cos x}\\,dx$.",
+    "options": [
+      "$\\dfrac{\\pi}{2}$",
+      "$1$",
+      "$\\ln2$",
+      "$\\dfrac{\\pi}{4}$"
+    ],
+    "answer": "D",
+    "solution": "Call it $I$. Using $\\displaystyle\\int_0^a f(x)\\,dx=\\int_0^a f(a-x)\\,dx$ with $a=\\dfrac{\\pi}{2}$: $I=\\displaystyle\\int_0^{\\pi/2}\\dfrac{\\cos x}{\\cos x+\\sin x}dx$.\nAdd the two forms: $2I=\\displaystyle\\int_0^{\\pi/2}1\\,dx=\\dfrac{\\pi}{2}$, so $I=\\dfrac{\\pi}{4}$."
+  },
+  {
+    "id": "MATH-IC-2016",
+    "topic": "Integral Calculus",
+    "subtopic": "Definite integrals",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Evaluate $\\displaystyle\\int_1^e\\dfrac{1}{x}\\,dx$.",
+    "options": [
+      "$e$",
+      "$e-1$",
+      "$1$",
+      "$0$"
+    ],
+    "answer": "C",
+    "solution": "$\\left[\\ln x\\right]_1^e=\\ln e-\\ln1=1-0=1$."
+  },
+  {
+    "id": "MATH-IC-2017",
+    "topic": "Integral Calculus",
+    "subtopic": "Definite integrals",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "Evaluate $\\displaystyle\\int_0^2 3x^2\\,dx$.",
+    "options": [
+      "$12$",
+      "$8$",
+      "$6$",
+      "$24$"
+    ],
+    "answer": "B",
+    "solution": "$\\displaystyle\\int 3x^2\\,dx=x^3$.\n$\\left[x^3\\right]_0^2=8-0=8$."
+  },
+  {
+    "id": "MATH-IC-2018",
+    "topic": "Integral Calculus",
+    "subtopic": "Area between curves",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the area enclosed between the curves $y=x$ and $y=x^2$.",
+    "options": [
+      "$\\dfrac16$",
+      "$\\dfrac13$",
+      "$\\dfrac12$",
+      "$\\dfrac56$"
+    ],
+    "answer": "A",
+    "solution": "They meet where $x=x^2$: $x=0$ and $x=1$. On $(0,1)$, $x>x^2$.\nArea $=\\displaystyle\\int_0^1(x-x^2)\\,dx=\\left[\\dfrac{x^2}{2}-\\dfrac{x^3}{3}\\right]_0^1=\\dfrac12-\\dfrac13=\\dfrac16$."
+  },
+  {
+    "id": "MATH-IC-2019",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Find the area between $y=x^2$, the $x$-axis and the lines $x=0$, $x=3$.",
+    "options": [
+      "$27$",
+      "$3$",
+      "$6$",
+      "$9$"
+    ],
+    "answer": "D",
+    "solution": "Area $=\\displaystyle\\int_0^3x^2\\,dx=\\left[\\dfrac{x^3}{3}\\right]_0^3=\\dfrac{27}{3}=9$."
+  },
+  {
+    "id": "MATH-IC-2020",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the area enclosed by the parabola $y=4-x^2$ and the $x$-axis.",
+    "options": [
+      "$\\dfrac{16}{3}$",
+      "$8$",
+      "$\\dfrac{32}{3}$",
+      "$16$"
+    ],
+    "answer": "C",
+    "solution": "The curve meets the $x$-axis where $4-x^2=0$: $x=\\pm2$.\nArea $=\\displaystyle\\int_{-2}^{2}(4-x^2)\\,dx=\\left[4x-\\dfrac{x^3}{3}\\right]_{-2}^{2}=\\left(8-\\dfrac83\\right)-\\left(-8+\\dfrac83\\right)=\\dfrac{32}{3}$.\n($\\dfrac{16}{3}$ is only the half from $0$ to $2$.)"
+  },
+  {
+    "id": "MATH-IC-2021",
+    "topic": "Integral Calculus",
+    "subtopic": "Integrals of the form e^x(f+f')",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int e^x(\\sin x+\\cos x)\\,dx$.",
+    "options": [
+      "$e^x\\cos x+C$",
+      "$e^x\\sin x+C$",
+      "$e^x(\\sin x-\\cos x)+C$",
+      "$e^x(\\sin x+\\cos x)+C$"
+    ],
+    "answer": "B",
+    "solution": "Use $\\displaystyle\\int e^x\\big(f(x)+f'(x)\\big)dx=e^xf(x)+C$.\nWith $f(x)=\\sin x$, $f'(x)=\\cos x$, so the answer is $e^x\\sin x+C$.\nCheck: $\\dfrac{d}{dx}(e^x\\sin x)=e^x\\sin x+e^x\\cos x$ ✓."
+  },
+  {
+    "id": "MATH-IC-2022",
+    "topic": "Integral Calculus",
+    "subtopic": "Standard integrals",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "Evaluate $\\displaystyle\\int\\cos3x\\,dx$.",
+    "options": [
+      "$\\dfrac{\\sin3x}{3}+C$",
+      "$3\\sin3x+C$",
+      "$-\\dfrac{\\sin3x}{3}+C$",
+      "$\\sin3x+C$"
+    ],
+    "answer": "A",
+    "solution": "$\\displaystyle\\int\\cos ax\\,dx=\\dfrac{\\sin ax}{a}+C$.\nWith $a=3$: $\\dfrac{\\sin3x}{3}+C$. (Check by differentiating: $\\dfrac{3\\cos3x}{3}=\\cos3x$ ✓.)"
+  },
+  {
+    "id": "MATH-IC-2023",
+    "topic": "Integral Calculus",
+    "subtopic": "Definite integrals by substitution",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int_0^1\\dfrac{x}{1+x^2}\\,dx$.",
+    "options": [
+      "$\\ln2$",
+      "$\\dfrac{\\pi}{4}$",
+      "$\\dfrac12$",
+      "$\\dfrac12\\ln2$"
+    ],
+    "answer": "D",
+    "solution": "The numerator is half the derivative of $1+x^2$: $\\displaystyle\\int\\dfrac{x}{1+x^2}dx=\\dfrac12\\ln(1+x^2)$.\n$\\dfrac12\\left[\\ln(1+x^2)\\right]_0^1=\\dfrac12(\\ln2-\\ln1)=\\dfrac12\\ln2$."
+  },
+  {
+    "id": "MATH-IC-2024",
+    "topic": "Integral Calculus",
+    "subtopic": "Inverse trigonometric integrals",
+    "difficulty": "medium",
+    "style": "Formula recall",
+    "question": "Evaluate $\\displaystyle\\int\\dfrac{dx}{\\sqrt{1-x^2}}$.",
+    "options": [
+      "$\\tan^{-1}x+C$",
+      "$\\sqrt{1-x^2}+C$",
+      "$\\sin^{-1}x+C$",
+      "$\\ln\\left|x+\\sqrt{1-x^2}\\right|+C$"
+    ],
+    "answer": "C",
+    "solution": "Since $\\dfrac{d}{dx}\\sin^{-1}x=\\dfrac{1}{\\sqrt{1-x^2}}$, the integral is $\\sin^{-1}x+C$.\n($\\tan^{-1}x$ goes with $\\dfrac{1}{1+x^2}$.)"
+  },
+  {
+    "id": "MATH-IC-2025",
+    "topic": "Integral Calculus",
+    "subtopic": "Trigonometric integrals",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int_0^{\\pi/4}\\tan^2x\\,dx$.",
+    "options": [
+      "$\\dfrac{\\pi}{4}$",
+      "$1-\\dfrac{\\pi}{4}$",
+      "$1$",
+      "$\\dfrac{\\pi}{4}-1$"
+    ],
+    "answer": "B",
+    "solution": "Use $\\tan^2x=\\sec^2x-1$.\n$\\displaystyle\\int_0^{\\pi/4}(\\sec^2x-1)\\,dx=\\left[\\tan x-x\\right]_0^{\\pi/4}=\\left(1-\\dfrac{\\pi}{4}\\right)-0=1-\\dfrac{\\pi}{4}$.\n($\\dfrac{\\pi}{4}-1$ is negative, but $\\tan^2x\\ge0$.)"
+  },
+  {
+    "id": "MATH-IC-2026",
+    "topic": "Integral Calculus",
+    "subtopic": "Finding a limit of integration",
+    "difficulty": "medium",
+    "style": "Reverse / find the parameter",
+    "question": "If $\\displaystyle\\int_0^k 2x\\,dx=9$ and $k>0$, find $k$.",
+    "options": [
+      "$3$",
+      "$9$",
+      "$\\dfrac92$",
+      "$81$"
+    ],
+    "answer": "A",
+    "solution": "$\\left[x^2\\right]_0^k=k^2=9$.\n$k>0$, so $k=3$."
+  },
+  {
+    "id": "MATH-IC-2027",
+    "topic": "Integral Calculus",
+    "subtopic": "Integrals with absolute value",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int_0^2|x-1|\\,dx$.",
+    "options": [
+      "$0$",
+      "$2$",
+      "$\\dfrac12$",
+      "$1$"
+    ],
+    "answer": "D",
+    "solution": "Split at $x=1$, where $x-1$ changes sign:\n$\\displaystyle\\int_0^1(1-x)\\,dx+\\int_1^2(x-1)\\,dx=\\dfrac12+\\dfrac12=1$.\n(Trap: $0$ comes from ignoring the absolute value; the graph is two triangles of area $\\dfrac12$.)"
+  },
+  {
+    "id": "MATH-IC-2028",
+    "topic": "Integral Calculus",
+    "subtopic": "Expanding before integrating",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int\\left(x+\\dfrac1x\\right)^2dx$.",
+    "options": [
+      "$\\dfrac13\\left(x+\\dfrac1x\\right)^3+C$",
+      "$\\dfrac{x^3}{3}+2x+\\dfrac1x+C$",
+      "$\\dfrac{x^3}{3}+2x-\\dfrac1x+C$",
+      "$\\dfrac{x^3}{3}-\\dfrac1x+C$"
+    ],
+    "answer": "C",
+    "solution": "Expand first: $\\left(x+\\dfrac1x\\right)^2=x^2+2+\\dfrac{1}{x^2}$.\nIntegrate each term: $\\dfrac{x^3}{3}+2x-\\dfrac1x+C$ (since $\\displaystyle\\int x^{-2}dx=-x^{-1}$).\n(The power rule cannot be applied to the bracket directly.)"
+  },
+  {
+    "id": "MATH-IC-2029",
+    "topic": "Integral Calculus",
+    "subtopic": "Integration as anti-differentiation",
+    "difficulty": "medium",
+    "style": "Reverse / find the parameter",
+    "question": "If $\\displaystyle\\int f(x)\\,dx=x^2e^x+C$, then $f(x)$ equals",
+    "options": [
+      "$2xe^x$",
+      "$e^x(x^2+2x)$",
+      "$x^2e^x$",
+      "$e^x(x^2-2x)$"
+    ],
+    "answer": "B",
+    "solution": "Integration and differentiation undo each other, so $f(x)=\\dfrac{d}{dx}(x^2e^x)$.\nProduct rule: $2xe^x+x^2e^x=e^x(x^2+2x)$."
+  },
+  {
+    "id": "MATH-IC-2030",
+    "topic": "Integral Calculus",
+    "subtopic": "Integration by substitution",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int\\sin x\\cos x\\,dx$.",
+    "options": [
+      "$\\dfrac{\\sin^2x}{2}+C$",
+      "$\\dfrac{\\cos^2x}{2}+C$",
+      "$\\dfrac{\\sin2x}{2}+C$",
+      "$-\\dfrac{\\sin^2x}{2}+C$"
+    ],
+    "answer": "A",
+    "solution": "Let $u=\\sin x$, so $du=\\cos x\\,dx$.\n$\\displaystyle\\int u\\,du=\\dfrac{u^2}{2}+C=\\dfrac{\\sin^2x}{2}+C$.\n(Check: $\\dfrac{d}{dx}\\dfrac{\\sin^2x}{2}=\\sin x\\cos x$ ✓. $\\dfrac{\\cos^2x}{2}$ differentiates to $-\\sin x\\cos x$.)"
+  }
+]

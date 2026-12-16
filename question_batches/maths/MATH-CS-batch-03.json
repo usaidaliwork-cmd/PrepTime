@@ -1,0 +1,482 @@
+[
+  {
+    "id": "MATH-CS-2043",
+    "topic": "Conic Sections",
+    "subtopic": "Circle: area",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "Find the area enclosed by the circle $x^2+y^2-6x+8y=0$.",
+    "options": [
+      "$5\\pi$",
+      "$25\\pi$",
+      "$100\\pi$",
+      "$10\\pi$"
+    ],
+    "answer": "B",
+    "solution": "Here $g=-3$, $f=4$, $c=0$, so $r=\\sqrt{g^2+f^2-c}=\\sqrt{9+16}=5$.\nArea $=\\pi r^2=25\\pi$. ($10\\pi$ is the circumference.)"
+  },
+  {
+    "id": "MATH-CS-2044",
+    "topic": "Conic Sections",
+    "subtopic": "Parabola: focus",
+    "difficulty": "easy",
+    "style": "Formula application",
+    "question": "The focus of the parabola $x^2=-8y$ is",
+    "options": [
+      "$(0,-2)$",
+      "$(0,2)$",
+      "$(-2,0)$",
+      "$(0,-8)$"
+    ],
+    "answer": "A",
+    "solution": "Compare with $x^2=-4ay$ (opens downward): $4a=8$, so $a=2$.\nThe focus is $(0,-a)=(0,-2)$."
+  },
+  {
+    "id": "MATH-CS-2045",
+    "topic": "Conic Sections",
+    "subtopic": "Parabola: directrix",
+    "difficulty": "easy",
+    "style": "Formula application",
+    "question": "The directrix of the parabola $x^2=-8y$ is",
+    "options": [
+      "$y=-2$",
+      "$x=2$",
+      "$y=8$",
+      "$y=2$"
+    ],
+    "answer": "D",
+    "solution": "$x^2=-4ay$ with $a=2$ opens downward, so the focus is $(0,-2)$.\nThe directrix is on the other side of the vertex: $y=a$, i.e. $y=2$."
+  },
+  {
+    "id": "MATH-CS-2046",
+    "topic": "Conic Sections",
+    "subtopic": "Ellipse: auxiliary circle",
+    "difficulty": "easy",
+    "style": "Formula recall",
+    "question": "The auxiliary circle of the ellipse $\\dfrac{x^2}{16}+\\dfrac{y^2}{9}=1$ is",
+    "options": [
+      "$x^2+y^2=9$",
+      "$x^2+y^2=25$",
+      "$x^2+y^2=16$",
+      "$x^2+y^2=7$"
+    ],
+    "answer": "C",
+    "solution": "The auxiliary circle has the major axis as its diameter: centre $(0,0)$, radius $a$.\nHere $a=4$, so it is $x^2+y^2=16$."
+  },
+  {
+    "id": "MATH-CS-2047",
+    "topic": "Conic Sections",
+    "subtopic": "Hyperbola: foci",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "Find the distance between the foci of the hyperbola $\\dfrac{x^2}{16}-\\dfrac{y^2}{9}=1$.",
+    "options": [
+      "$2\\sqrt7$",
+      "$10$",
+      "$8$",
+      "$6$"
+    ],
+    "answer": "B",
+    "solution": "For a hyperbola $c^2=a^2+b^2=16+9=25$, so $c=5$.\nThe foci are $(\\pm5,0)$, a distance $2c=10$ apart. ($2\\sqrt7$ uses the ellipse rule $c^2=a^2-b^2$.)"
+  },
+  {
+    "id": "MATH-CS-2048",
+    "topic": "Conic Sections",
+    "subtopic": "Ellipse: area",
+    "difficulty": "easy",
+    "style": "Formula application",
+    "question": "Find the area enclosed by the ellipse $\\dfrac{x^2}{16}+\\dfrac{y^2}{9}=1$.",
+    "options": [
+      "$12\\pi$",
+      "$25\\pi$",
+      "$7\\pi$",
+      "$48\\pi$"
+    ],
+    "answer": "A",
+    "solution": "The area of an ellipse is $\\pi ab$.\nHere $a=4$ and $b=3$, so the area is $12\\pi$."
+  },
+  {
+    "id": "MATH-CS-2049",
+    "topic": "Conic Sections",
+    "subtopic": "Parabola: parametric form",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "The point with parameter $t=2$ on the parabola $y^2=8x$ is",
+    "options": [
+      "$(4,8)$",
+      "$(8,4)$",
+      "$(16,8)$",
+      "$(8,8)$"
+    ],
+    "answer": "D",
+    "solution": "For $y^2=4ax$ the parametric point is $(at^2,\\,2at)$. Here $4a=8$, so $a=2$.\nWith $t=2$: $(2\\cdot4,\\ 2\\cdot2\\cdot2)=(8,8)$. Check: $8^2=64=8\\cdot8$ ✓."
+  },
+  {
+    "id": "MATH-CS-2050",
+    "topic": "Conic Sections",
+    "subtopic": "Circle: normal",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "The equation of the normal to the circle $x^2+y^2=25$ at the point $(3,4)$ is",
+    "options": [
+      "$3x+4y=25$",
+      "$3x-4y=0$",
+      "$4x-3y=0$",
+      "$4x+3y=24$"
+    ],
+    "answer": "C",
+    "solution": "Every normal to a circle passes through its centre, here $(0,0)$.\nThe line through $(0,0)$ and $(3,4)$ has slope $\\dfrac43$: $y=\\dfrac43x$, i.e. $4x-3y=0$.\n($3x+4y=25$ is the tangent.)"
+  },
+  {
+    "id": "MATH-CS-2051",
+    "topic": "Conic Sections",
+    "subtopic": "Circle: line and circle",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "The line $3x+4y=25$ and the circle $x^2+y^2=25$:",
+    "options": [
+      "the line cuts the circle at two points",
+      "the line touches the circle",
+      "the line does not meet the circle",
+      "the line passes through the centre"
+    ],
+    "answer": "B",
+    "solution": "Distance from the centre $(0,0)$ to the line $=\\dfrac{|0+0-25|}{\\sqrt{9+16}}=\\dfrac{25}{5}=5$.\nThis equals the radius $5$, so the line is a tangent."
+  },
+  {
+    "id": "MATH-CS-2052",
+    "topic": "Conic Sections",
+    "subtopic": "Parabola: point of contact",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "The line $y=x+1$ touches the parabola $y^2=4x$. Find the point of contact.",
+    "options": [
+      "$(1,2)$",
+      "$(2,1)$",
+      "$(1,-2)$",
+      "$(4,4)$"
+    ],
+    "answer": "A",
+    "solution": "Substitute $x=y-1$: $y^2=4y-4$, so $(y-2)^2=0$ and $y=2$ (a double root, as a tangent should give).\nThen $x=1$: the point is $(1,2)$. (Formula: $\\left(\\dfrac{a}{m^2},\\dfrac{2a}{m}\\right)$ with $a=m=1$.)"
+  },
+  {
+    "id": "MATH-CS-2053",
+    "topic": "Conic Sections",
+    "subtopic": "Ellipse: axes",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Find the length of the major axis of the ellipse $4x^2+9y^2=36$.",
+    "options": [
+      "$4$",
+      "$3$",
+      "$9$",
+      "$6$"
+    ],
+    "answer": "D",
+    "solution": "Divide by $36$: $\\dfrac{x^2}{9}+\\dfrac{y^2}{4}=1$, so $a=3$, $b=2$.\nMajor axis $=2a=6$. ($3$ is only the semi-major axis.)"
+  },
+  {
+    "id": "MATH-CS-2054",
+    "topic": "Conic Sections",
+    "subtopic": "Hyperbola: axes",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Find the length of the conjugate axis of the hyperbola $9x^2-16y^2=144$.",
+    "options": [
+      "$8$",
+      "$10$",
+      "$6$",
+      "$3$"
+    ],
+    "answer": "C",
+    "solution": "Divide by $144$: $\\dfrac{x^2}{16}-\\dfrac{y^2}{9}=1$, so $a=4$, $b=3$.\nConjugate axis $=2b=6$. ($8=2a$ is the transverse axis.)"
+  },
+  {
+    "id": "MATH-CS-2055",
+    "topic": "Conic Sections",
+    "subtopic": "Ellipse: parametric form",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "The point $(3\\cos\\theta,\\ 2\\sin\\theta)$, as $\\theta$ varies, traces the curve",
+    "options": [
+      "$\\dfrac{x^2}{4}+\\dfrac{y^2}{9}=1$",
+      "$\\dfrac{x^2}{9}+\\dfrac{y^2}{4}=1$",
+      "$x^2+y^2=13$",
+      "$\\dfrac{x^2}{9}-\\dfrac{y^2}{4}=1$"
+    ],
+    "answer": "B",
+    "solution": "$\\cos\\theta=\\dfrac{x}{3}$ and $\\sin\\theta=\\dfrac{y}{2}$.\nSince $\\cos^2\\theta+\\sin^2\\theta=1$: $\\dfrac{x^2}{9}+\\dfrac{y^2}{4}=1$, an ellipse."
+  },
+  {
+    "id": "MATH-CS-2056",
+    "topic": "Conic Sections",
+    "subtopic": "Circle touching an axis",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "Find the equation of the circle with centre $(2,-3)$ that touches the $x$-axis.",
+    "options": [
+      "$(x-2)^2+(y+3)^2=9$",
+      "$(x-2)^2+(y+3)^2=4$",
+      "$(x-2)^2+(y+3)^2=13$",
+      "$(x+2)^2+(y-3)^2=9$"
+    ],
+    "answer": "A",
+    "solution": "If a circle touches the $x$-axis, its radius equals the distance from the centre to that axis, which is $|y|=3$.\nSo $(x-2)^2+(y+3)^2=9$. (Radius $2$ would make it touch the $y$-axis instead.)"
+  },
+  {
+    "id": "MATH-CS-2057",
+    "topic": "Conic Sections",
+    "subtopic": "Circle: reflection",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "The circle $x^2+y^2-4x-6y+9=0$ is reflected in the $x$-axis. The equation of the reflected circle is",
+    "options": [
+      "$x^2+y^2+4x-6y+9=0$",
+      "$x^2+y^2+4x+6y+9=0$",
+      "$x^2+y^2-4x-6y-9=0$",
+      "$x^2+y^2-4x+6y+9=0$"
+    ],
+    "answer": "D",
+    "solution": "Reflecting in the $x$-axis replaces $y$ by $-y$: $x^2+y^2-4x+6y+9=0$.\n(The centre moves from $(2,3)$ to $(2,-3)$; the radius $2$ stays the same.)"
+  },
+  {
+    "id": "MATH-CS-2058",
+    "topic": "Conic Sections",
+    "subtopic": "Circle: chord with given midpoint",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the equation of the chord of the circle $x^2+y^2=25$ whose midpoint is $(1,2)$.",
+    "options": [
+      "$2x+y=4$",
+      "$x-2y+3=0$",
+      "$x+2y=5$",
+      "$x+2y=25$"
+    ],
+    "answer": "C",
+    "solution": "The line from the centre to the midpoint of a chord is perpendicular to the chord.\nSlope from $(0,0)$ to $(1,2)$ is $2$, so the chord has slope $-\\dfrac12$: $y-2=-\\dfrac12(x-1)$, i.e. $x+2y=5$."
+  },
+  {
+    "id": "MATH-CS-2059",
+    "topic": "Conic Sections",
+    "subtopic": "Circle: chord of contact",
+    "difficulty": "hard",
+    "style": "Formula application",
+    "question": "Tangents are drawn from $(4,2)$ to the circle $x^2+y^2=10$. Find the equation of the chord joining the points of contact.",
+    "options": [
+      "$2x+y=10$",
+      "$2x+y=5$",
+      "$x+2y=5$",
+      "$4x+2y=20$"
+    ],
+    "answer": "B",
+    "solution": "The chord of contact from $(x_1,y_1)$ to $x^2+y^2=r^2$ is $xx_1+yy_1=r^2$.\n$4x+2y=10$, i.e. $2x+y=5$. (Check: $(4,2)$ is outside, since $16+4>10$.)"
+  },
+  {
+    "id": "MATH-CS-2060",
+    "topic": "Conic Sections",
+    "subtopic": "Circle: intercept on an axis",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the length of the chord cut off on the $y$-axis by the circle $x^2+y^2-4x-10y+16=0$.",
+    "options": [
+      "$6$",
+      "$3$",
+      "$2\\sqrt5$",
+      "$10$"
+    ],
+    "answer": "A",
+    "solution": "Put $x=0$: $y^2-10y+16=0$, so $(y-2)(y-8)=0$ and $y=2$ or $8$.\nLength $=8-2=6$. (Formula: $2\\sqrt{f^2-c}=2\\sqrt{25-16}=6$.)"
+  },
+  {
+    "id": "MATH-CS-2061",
+    "topic": "Conic Sections",
+    "subtopic": "Circle and the axes",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "The circle $x^2+y^2-6x-8y+9=0$",
+    "options": [
+      "touches both axes",
+      "cuts both axes at two points each",
+      "touches the $y$-axis and cuts the $x$-axis at two points",
+      "touches the $x$-axis and cuts the $y$-axis at two points"
+    ],
+    "answer": "D",
+    "solution": "$y=0$: $x^2-6x+9=(x-3)^2=0$, a double root, so it touches the $x$-axis at $(3,0)$.\n$x=0$: $y^2-8y+9=0$ has discriminant $64-36>0$, two roots, so it cuts the $y$-axis twice.\n(Centre $(3,4)$, radius $4$: distance to the $x$-axis is $4=r$, to the $y$-axis is $3<r$.)"
+  },
+  {
+    "id": "MATH-CS-2062",
+    "topic": "Conic Sections",
+    "subtopic": "Circle: angle between tangents",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the angle between the two tangents drawn from the origin to the circle $x^2+y^2-8x+12=0$.",
+    "options": [
+      "$30^\\circ$",
+      "$90^\\circ$",
+      "$60^\\circ$",
+      "$45^\\circ$"
+    ],
+    "answer": "C",
+    "solution": "Centre $(4,0)$, radius $\\sqrt{16-12}=2$; the origin is at distance $d=4$ from the centre.\nEach tangent makes angle $\\alpha$ with the line to the centre where $\\sin\\alpha=\\dfrac{r}{d}=\\dfrac12$, so $\\alpha=30^\\circ$.\nAngle between the tangents $=2\\alpha=60^\\circ$."
+  },
+  {
+    "id": "MATH-CS-2063",
+    "topic": "Conic Sections",
+    "subtopic": "Orthogonal circles",
+    "difficulty": "hard",
+    "style": "Reverse / find the parameter",
+    "question": "For what value of $k$ do the circles $x^2+y^2-4x+2y+k=0$ and $x^2+y^2+2x+4y-3=0$ cut each other at right angles?",
+    "options": [
+      "$-3$",
+      "$3$",
+      "$0$",
+      "$5$"
+    ],
+    "answer": "B",
+    "solution": "Two circles are orthogonal when $2g_1g_2+2f_1f_2=c_1+c_2$.\n$g_1=-2, f_1=1, c_1=k$; $g_2=1, f_2=2, c_2=-3$.\n$2(-2)(1)+2(1)(2)=0=k-3$, so $k=3$."
+  },
+  {
+    "id": "MATH-CS-2064",
+    "topic": "Conic Sections",
+    "subtopic": "Ellipse: director circle",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "Two perpendicular tangents to the ellipse $\\dfrac{x^2}{16}+\\dfrac{y^2}{9}=1$ meet at $P$. The locus of $P$ is",
+    "options": [
+      "$x^2+y^2=25$",
+      "$x^2+y^2=16$",
+      "$x^2+y^2=7$",
+      "$x^2+y^2=9$"
+    ],
+    "answer": "A",
+    "solution": "Perpendicular tangents of $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$ meet on the director circle $x^2+y^2=a^2+b^2$.\nHere $16+9=25$: $x^2+y^2=25$. (Example: the tangents $x=4$ and $y=3$ meet at $(4,3)$, and $16+9=25$ ✓.)"
+  },
+  {
+    "id": "MATH-CS-2065",
+    "topic": "Conic Sections",
+    "subtopic": "Locus: ellipse",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A point moves so that the sum of its distances from $(3,0)$ and $(-3,0)$ is always $10$. Its locus is",
+    "options": [
+      "$\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$",
+      "$\\dfrac{x^2}{16}+\\dfrac{y^2}{25}=1$",
+      "$\\dfrac{x^2}{100}+\\dfrac{y^2}{91}=1$",
+      "$\\dfrac{x^2}{25}+\\dfrac{y^2}{16}=1$"
+    ],
+    "answer": "D",
+    "solution": "A constant sum of distances from two fixed points gives an ellipse with those points as foci.\n$2a=10$ so $a=5$; $c=3$; $b^2=a^2-c^2=25-9=16$.\nLocus: $\\dfrac{x^2}{25}+\\dfrac{y^2}{16}=1$."
+  },
+  {
+    "id": "MATH-CS-2066",
+    "topic": "Conic Sections",
+    "subtopic": "Locus: hyperbola",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A point moves so that the difference of its distances from $(5,0)$ and $(-5,0)$ is always $6$. Its locus is",
+    "options": [
+      "$\\dfrac{x^2}{9}+\\dfrac{y^2}{16}=1$",
+      "$\\dfrac{x^2}{16}-\\dfrac{y^2}{9}=1$",
+      "$\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1$",
+      "$\\dfrac{x^2}{9}-\\dfrac{y^2}{25}=1$"
+    ],
+    "answer": "C",
+    "solution": "A constant difference of distances from two fixed points gives a hyperbola with those points as foci.\n$2a=6$ so $a=3$; $c=5$; $b^2=c^2-a^2=25-9=16$.\nLocus: $\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1$."
+  },
+  {
+    "id": "MATH-CS-2067",
+    "topic": "Conic Sections",
+    "subtopic": "Parabola: normal",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the equation of the normal to the parabola $y^2=4x$ at the point $(1,2)$.",
+    "options": [
+      "$x-y+1=0$",
+      "$x+y=3$",
+      "$x+y=1$",
+      "$2x+y=4$"
+    ],
+    "answer": "B",
+    "solution": "Differentiate: $2y\\,y'=4$, so at $(1,2)$ the tangent slope is $y'=\\dfrac{2}{y}=1$.\nNormal slope $=-1$: $y-2=-(x-1)$, i.e. $x+y=3$.\n($x-y+1=0$ is the tangent.)"
+  },
+  {
+    "id": "MATH-CS-2068",
+    "topic": "Conic Sections",
+    "subtopic": "Parabola: area",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the area enclosed by the parabola $y^2=4x$ and its latus rectum.",
+    "options": [
+      "$\\dfrac83$",
+      "$\\dfrac43$",
+      "$4$",
+      "$\\dfrac23$"
+    ],
+    "answer": "A",
+    "solution": "For $y^2=4x$, $a=1$ and the latus rectum is the line $x=1$.\nArea $=2\\displaystyle\\int_0^1 2\\sqrt{x}\\,dx=4\\left[\\dfrac23x^{3/2}\\right]_0^1=\\dfrac83$.\n($\\dfrac43$ is only the half above the $x$-axis.)"
+  },
+  {
+    "id": "MATH-CS-2069",
+    "topic": "Conic Sections",
+    "subtopic": "Family of circles",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the circle that passes through the origin and through the points where the line $x+y=1$ meets the circle $x^2+y^2=9$.",
+    "options": [
+      "$x^2+y^2+9x+9y=0$",
+      "$x^2+y^2-x-y=0$",
+      "$x^2+y^2-9x-9y+9=0$",
+      "$x^2+y^2-9x-9y=0$"
+    ],
+    "answer": "D",
+    "solution": "Every circle through those intersection points has the form $x^2+y^2-9+\\lambda(x+y-1)=0$.\nThrough the origin: $-9-\\lambda=0$, so $\\lambda=-9$.\nCircle: $x^2+y^2-9-9x-9y+9=0$, i.e. $x^2+y^2-9x-9y=0$."
+  },
+  {
+    "id": "MATH-CS-2070",
+    "topic": "Conic Sections",
+    "subtopic": "Ellipse from e and foci",
+    "difficulty": "hard",
+    "style": "Reverse / find the parameter",
+    "question": "An ellipse has its foci at $(\\pm2,0)$ and eccentricity $\\dfrac12$. Its equation is",
+    "options": [
+      "$\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$",
+      "$\\dfrac{x^2}{16}+\\dfrac{y^2}{4}=1$",
+      "$\\dfrac{x^2}{16}+\\dfrac{y^2}{12}=1$",
+      "$\\dfrac{x^2}{12}+\\dfrac{y^2}{16}=1$"
+    ],
+    "answer": "C",
+    "solution": "$c=ae$: $2=a\\cdot\\dfrac12$, so $a=4$.\n$b^2=a^2-c^2=16-4=12$.\nEquation: $\\dfrac{x^2}{16}+\\dfrac{y^2}{12}=1$. ($\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$ has foci $(\\pm1,0)$.)"
+  },
+  {
+    "id": "MATH-CS-2071",
+    "topic": "Conic Sections",
+    "subtopic": "Hyperbola from e and foci",
+    "difficulty": "hard",
+    "style": "Reverse / find the parameter",
+    "question": "A hyperbola has its foci at $(\\pm4,0)$ and eccentricity $2$. Its equation is",
+    "options": [
+      "$\\dfrac{x^2}{12}-\\dfrac{y^2}{4}=1$",
+      "$\\dfrac{x^2}{4}-\\dfrac{y^2}{12}=1$",
+      "$\\dfrac{x^2}{4}+\\dfrac{y^2}{12}=1$",
+      "$\\dfrac{x^2}{16}-\\dfrac{y^2}{48}=1$"
+    ],
+    "answer": "B",
+    "solution": "$c=ae$: $4=2a$, so $a=2$.\nFor a hyperbola $b^2=c^2-a^2=16-4=12$.\nEquation: $\\dfrac{x^2}{4}-\\dfrac{y^2}{12}=1$."
+  },
+  {
+    "id": "MATH-CS-2072",
+    "topic": "Conic Sections",
+    "subtopic": "Circle: point circle",
+    "difficulty": "medium",
+    "style": "Reverse / find the parameter",
+    "question": "For what value of $k$ does $x^2+y^2+4x-6y+k=0$ represent a point circle (a circle of radius zero)?",
+    "options": [
+      "$13$",
+      "$-13$",
+      "$0$",
+      "$5$"
+    ],
+    "answer": "A",
+    "solution": "Radius $=\\sqrt{g^2+f^2-c}=\\sqrt{4+9-k}$.\nRadius zero means $13-k=0$, so $k=13$ (the 'circle' is just the point $(-2,3)$)."
+  }
+]
