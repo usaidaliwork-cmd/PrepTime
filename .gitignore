@@ -55,3 +55,6 @@ supabase/.branches/
 
 # import reports
 /scripts/output/
+
+# Marketing content (posts, reels, captions): kept on this laptop only, never committed or pushed.
+/marketing/
