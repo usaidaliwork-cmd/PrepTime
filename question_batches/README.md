@@ -88,7 +88,9 @@ Hard questions: Maths 450 of 3,688 (12%, target ~450). Physics 290 of 2,176 (13%
 ### Step-by-step solutions (see `rewrites/README.md`)
 
 - Hard, one-line solutions: all rewritten (Physics 90, Maths 125).
-- Medium Maths: 340 of 1,064 rewritten (the common question patterns, by `rewrites/templates*.mjs`).
-  About 724 left, to be written by hand in `rewrites/MATH-medium-NN.hand.json`.
-- Medium Physics: 644 left, to be written by hand.
+- Medium Maths: all rewritten except two (`rewrites/templates*.mjs` for the common patterns,
+  `rewrites/hand/math-*.json` for the rest). MATH-OL-1052 and MATH-OL-1057 (the Sara/Omar and
+  Sara/Hina truth-teller puzzles) were left alone: as worded, no answer is consistent with
+  their own premise, so they need fixing or retiring first.
+- Medium Physics: all 644 rewritten by hand (`rewrites/hand/phy-NN.json`).
 - Easy: not planned (most easy questions are one-step recall).

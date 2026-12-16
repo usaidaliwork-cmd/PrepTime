@@ -1,8 +1,13 @@
 {
   "MATH-TR-1147": "The height is opposite the angle and the distance is adjacent, so $\\tan30^\\circ=\\dfrac{h}{3}$.\n$h=3\\tan30^\\circ=3\\times\\dfrac{1}{\\sqrt{3}}=\\sqrt{3}\\text{ m}$.",
+  "MATH-TR-1148": "$a\\sin x+b\\cos x$ can be written as $R\\sin(x+\\alpha)$ with $R=\\sqrt{a^2+b^2}$, so it runs from $-R$ to $R$.\n$R=\\sqrt{400+441}=\\sqrt{841}=29$, so the maximum is $29$.",
   "MATH-TR-1151": "Convert the angle to radians: $270^\\circ=\\dfrac{3\\pi}{2}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times529\\times\\dfrac{3\\pi}{2}=\\dfrac{1587\\pi}{4}\\text{ cm}^2$.",
+  "MATH-TR-1153": "$\\cos\\,3x$ takes every value from $-1$ to $1$, so $-4\\cos\\,3x$ runs from $-4$ to $4$.\nAdding $1$: $y$ runs from $-3$ to $5$: the minimum is $-3$.",
   "MATH-TR-1159": "Area of a triangle from two sides and the angle between them: $\\Delta=\\dfrac12ab\\sin C$.\n$\\Delta=\\dfrac12\\times13\\times9\\times\\dfrac{\\sqrt{3}}{2}=\\dfrac{117\\sqrt{3}}{4}\\text{ cm}^2$.",
+  "MATH-TR-1163": "From $\\cos2\\theta=2\\cos^2\\theta-1$, solve for $\\cos^2\\theta$.\n$2\\cos^2\\theta=1+\\cos2\\theta$, so $\\cos^2\\theta=\\dfrac{1+\\cos2\\theta}{2}$. (With a minus sign it is $\\sin^2\\theta$.)",
   "MATH-TR-1166": "Arc length uses the angle in radians: $45^\\circ=45\\times\\dfrac{\\pi}{180}=\\dfrac{\\pi}{4}$.\n$l=r\\theta=21\\times\\dfrac{\\pi}{4}=\\dfrac{21\\pi}{4}\\text{ cm}$.",
+  "MATH-TR-1167": "Sum-to-product: $\\sin C+\\sin D=2\\sin\\dfrac{C+D}{2}\\cos\\dfrac{C-D}{2}$.\nCheck with $C=D=90^\\circ$: left $=2$; right $=2\\sin90^\\circ\\cos0^\\circ=2$.",
+  "MATH-TR-1169": "$\\sin\\,x$ takes every value from $-1$ to $1$, so $-3\\sin\\,x$ runs from $-3$ to $3$.\nAdding $1$: $y$ runs from $-2$ to $4$: the minimum is $-2$.",
   "MATH-TR-1170": "Arc length uses the angle in radians: $30^\\circ=30\\times\\dfrac{\\pi}{180}=\\dfrac{\\pi}{6}$.\n$l=r\\theta=13\\times\\dfrac{\\pi}{6}=\\dfrac{13\\pi}{6}\\text{ cm}$.",
   "MATH-TR-1171": "The height is opposite the angle and the distance is adjacent, so $\\tan60^\\circ=\\dfrac{h}{60}$.\n$h=60\\tan60^\\circ=60\\times\\sqrt{3}=60\\sqrt{3}\\text{ m}$.",
   "MATH-TR-1174": "Convert the angle to radians: $120^\\circ=\\dfrac{2\\pi}{3}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times324\\times\\dfrac{2\\pi}{3}=108\\pi\\text{ cm}^2$.",
@@ -10,7 +15,13 @@
   "MATH-TR-1179": "The height is opposite the angle and the distance is adjacent, so $\\tan30^\\circ=\\dfrac{h}{60}$.\n$h=60\\tan30^\\circ=60\\times\\dfrac{1}{\\sqrt{3}}=20\\sqrt{3}\\text{ m}$.",
   "MATH-TR-1184": "Area of a triangle from two sides and the angle between them: $\\Delta=\\dfrac12ab\\sin C$.\n$\\Delta=\\dfrac12\\times9\\times14\\times\\dfrac{\\sqrt{2}}{2}=\\dfrac{63\\sqrt{2}}{2}\\text{ cm}^2$.",
   "MATH-TR-1185": "Convert the angle to radians: $150^\\circ=\\dfrac{5\\pi}{6}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times144\\times\\dfrac{5\\pi}{6}=60\\pi\\text{ cm}^2$.",
+  "MATH-TR-1186": "$\\cos\\theta$ repeats every $2\\pi$, so $\\cos(bx)$ repeats every $\\dfrac{2\\pi}{|b|}$ (the amplitude and the shift do not matter).\nHere $b=\\dfrac{1}{2}$, so the period is $\\dfrac{2\\pi}{\\dfrac{1}{2}}=4\\pi$.",
+  "MATH-TR-1188": "Divide by 2: $\\cos\\theta=-1$.\n$\\cos\\theta$ is the $x$-coordinate on the unit circle, which is $-1$ only at $(-1,0)$, so $\\theta=180^\\circ$.",
+  "MATH-TR-1192": "$a\\sin x+b\\cos x$ can be written as $R\\sin(x+\\alpha)$ with $R=\\sqrt{a^2+b^2}$, so it runs from $-R$ to $R$.\n$R=\\sqrt{441+400}=\\sqrt{841}=29$, so the minimum is $-29$.",
   "MATH-TR-1193": "Convert the angle to radians: $270^\\circ=\\dfrac{3\\pi}{2}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times16\\times\\dfrac{3\\pi}{2}=12\\pi\\text{ cm}^2$.",
   "MATH-TR-1195": "The pole, its shadow and the sun's ray form a right triangle, with the angle $30^\\circ$ at the tip of the shadow.\n$\\tan30^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{30}{\\tan30^\\circ}=\\dfrac{30}{\\dfrac{1}{\\sqrt{3}}}=30\\sqrt{3}\\text{ m}$.",
-  "MATH-TR-1196": "The string is the hypotenuse and the height is opposite the angle: $\\sin60^\\circ=\\dfrac{30}{L}$.\n$L=\\dfrac{30}{\\sin60^\\circ}=\\dfrac{30}{\\dfrac{\\sqrt{3}}{2}}=20\\sqrt{3}\\text{ m}$."
+  "MATH-TR-1196": "The string is the hypotenuse and the height is opposite the angle: $\\sin60^\\circ=\\dfrac{30}{L}$.\n$L=\\dfrac{30}{\\sin60^\\circ}=\\dfrac{30}{\\dfrac{\\sqrt{3}}{2}}=20\\sqrt{3}\\text{ m}$.",
+  "MATH-TR-1198": "Write $\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}$.\n$\\cos\\theta\\times\\dfrac{\\sin\\theta}{\\cos\\theta}=\\sin\\theta$.",
+  "MATH-TR-1199": "Expand: $(\\sin\\theta+\\cos\\theta)^2=\\sin^2\\theta+2\\sin\\theta\\cos\\theta+\\cos^2\\theta$.\nSubtracting $2\\sin\\theta\\cos\\theta$ leaves $\\sin^2\\theta+\\cos^2\\theta=1$.",
+  "MATH-TR-1202": "Sum-to-product: $\\cos C+\\cos D=2\\cos\\dfrac{C+D}{2}\\cos\\dfrac{C-D}{2}$.\nCheck with $C=D=0$: left $=2$; right $=2\\cos0\\cos0=2$."
 }

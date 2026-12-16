@@ -1,5 +1,101 @@
 [
   {
+    "id": "MATH-BT-1020",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Binomial approximations",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The number of ways of choosing a subset of any size from 4 distinct objects equals the sum of the binomial coefficients $\\binom{4}{0}+\\cdots+\\binom{4}{4}$. Find it.",
+    "options": [
+      "$19$",
+      "$48$",
+      "$13$",
+      "$16$"
+    ],
+    "answer": "D",
+    "solution": "Each of the 4 objects is either in the subset or not: $2$ choices each, so $2^{4}$ subsets in all.\nCounting by size instead gives $\\binom{4}{0}+\\cdots+\\binom{4}{4}$, so this sum is $2^{4}=16$."
+  },
+  {
+    "id": "MATH-BT-1023",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Binomial expansion",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Expand $(3x+2)^{3}$.",
+    "options": [
+      "$27x^{3}+54x^{2}+36x+8$",
+      "$27x^{3}+36x+8$",
+      "$27x^{3}+54x^{2}+18x+8$",
+      "$27x^{3}+56x^{2}+36x+8$"
+    ],
+    "answer": "A",
+    "solution": "Binomial theorem: $(A+B)^{3}=\\sum_{k=0}^{3}\\binom{3}{k}A^{3-k}B^k$, with $A=3x$, $B=2$ and coefficients 1, 3, 3, 1.\n$1(3x)^{3}(2)^{0}+3(3x)^{2}(2)^{1}+3(3x)^{1}(2)^{2}+1(3x)^{0}(2)^{3}=27x^{3}+54x^{2}+36x+8$."
+  },
+  {
+    "id": "MATH-BT-1025",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Principle of mathematical induction",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "To prove $P(n):\\ 1^3+2^3+\\cdots+n^3=\\left[\\dfrac{n(n+1)}{2}\\right]^2$ by induction, the base case $P(1)$ requires showing both sides equal",
+    "options": [
+      "$0$",
+      "$1$",
+      "$\\dfrac{1}{2}$",
+      "$2$"
+    ],
+    "answer": "B",
+    "solution": "Put $n=1$. The left side is $1^3=1$.\nThe right side is $\\left[\\dfrac{1\\cdot2}{2}\\right]^2=1$. Both sides equal $1$."
+  },
+  {
+    "id": "MATH-BT-1029",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Binomial expansion",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Expand $(x-1)^{4}$.",
+    "options": [
+      "$x^{4}-4x^{3}+6x^{2}-4x+1$",
+      "$x^{4}-4x^{3}+6x^{2}+4x+1$",
+      "$2x^{4}-4x^{3}+6x^{2}-4x+1$",
+      "$-4x^{4}+6x^{3}-4x^{2}+x$"
+    ],
+    "answer": "A",
+    "solution": "Binomial theorem: $(A+B)^{4}=\\sum_{k=0}^{4}\\binom{4}{k}A^{4-k}B^k$, with $A=x$, $B=-1$ and coefficients 1, 4, 6, 4, 1.\n$1(x)^{4}(-1)^{0}+4(x)^{3}(-1)^{1}+6(x)^{2}(-1)^{2}+4(x)^{1}(-1)^{3}+1(x)^{0}(-1)^{4}=x^{4}-4x^{3}+6x^{2}-4x+1$."
+  },
+  {
+    "id": "MATH-BT-1030",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Principle of mathematical induction",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "To prove $P(n):\\ 1^2+2^2+\\cdots+n^2=\\dfrac{n(n+1)(2n+1)}{6}$ by induction, the base case $P(1)$ requires showing both sides equal",
+    "options": [
+      "$-2$",
+      "$0$",
+      "$1$",
+      "$-1$"
+    ],
+    "answer": "C",
+    "solution": "Put $n=1$. The left side is $1^2=1$.\nThe right side is $\\dfrac{1\\cdot2\\cdot3}{6}=1$. Both sides equal $1$."
+  },
+  {
+    "id": "MATH-BT-1032",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Principle of mathematical induction",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Using the result $2+4+6+\\cdots+2n=n(n+1)$, find the value for $n=7$.",
+    "options": [
+      "$59$",
+      "$56$",
+      "$28$",
+      "$54$"
+    ],
+    "answer": "B",
+    "solution": "The formula gives the sum directly; substitute $n=7$ into $n(n+1)$.\n$7(7+1)=56$."
+  },
+  {
     "id": "MATH-BT-1036",
     "topic": "Mathematical Induction & Binomial Theorem",
     "subtopic": "Binomial approximations",
@@ -32,6 +128,150 @@
     "solution": "Write $1.02=1+0.02$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.02)^{10}\\approx1+10(0.02)=1.2=\\dfrac{6}{5}$."
   },
   {
+    "id": "MATH-BT-1040",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Principle of mathematical induction",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Using the result $1+2+3+\\cdots+n=\\dfrac{n(n+1)}{2}$, find the value for $n=4$.",
+    "options": [
+      "$6$",
+      "$8$",
+      "$13$",
+      "$10$"
+    ],
+    "answer": "D",
+    "solution": "The formula gives the sum directly; substitute $n=4$ into $\\dfrac{n(n+1)}{2}$.\n$\\dfrac{4(4+1)}{2}=10$."
+  },
+  {
+    "id": "MATH-BT-1042",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Principle of mathematical induction",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "To prove $P(n):\\ 2+4+6+\\cdots+2n=n(n+1)$ by induction, the base case $P(1)$ requires showing both sides equal",
+    "options": [
+      "$6$",
+      "$2$",
+      "$-1$",
+      "$-2$"
+    ],
+    "answer": "B",
+    "solution": "Put $n=1$. The left side has one term: $2$.\nThe right side is $1(1+1)=2$. Both sides equal $2$."
+  },
+  {
+    "id": "MATH-BT-1043",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Binomial expansion",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Expand $(3x-1)^{3}$.",
+    "options": [
+      "$27x^{3}-27x^{2}+9x+1$",
+      "$27x^{3}-\\dfrac{27}{2}x^{2}+9x-1$",
+      "$27x^{3}-27x^{2}+9x-1$",
+      "$-27x^{3}+9x^{2}-x$"
+    ],
+    "answer": "C",
+    "solution": "Binomial theorem: $(A+B)^{3}=\\sum_{k=0}^{3}\\binom{3}{k}A^{3-k}B^k$, with $A=3x$, $B=-1$ and coefficients 1, 3, 3, 1.\n$1(3x)^{3}(-1)^{0}+3(3x)^{2}(-1)^{1}+3(3x)^{1}(-1)^{2}+1(3x)^{0}(-1)^{3}=27x^{3}-27x^{2}+9x-1$."
+  },
+  {
+    "id": "MATH-BT-1046",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Binomial expansion",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Expand $(2x-2)^{4}$.",
+    "options": [
+      "$16x^{4}-64x^{3}+96x^{2}-64x+16$",
+      "$16x^{4}-64x^{3}+96x^{2}-64x+14$",
+      "$8x^{4}-64x^{3}+96x^{2}-64x+16$",
+      "$16x^{4}+64x^{3}+96x^{2}-64x+16$"
+    ],
+    "answer": "A",
+    "solution": "Binomial theorem: $(A+B)^{4}=\\sum_{k=0}^{4}\\binom{4}{k}A^{4-k}B^k$, with $A=2x$, $B=-2$ and coefficients 1, 4, 6, 4, 1.\n$1(2x)^{4}(-2)^{0}+4(2x)^{3}(-2)^{1}+6(2x)^{2}(-2)^{2}+4(2x)^{1}(-2)^{3}+1(2x)^{0}(-2)^{4}=16x^{4}-64x^{3}+96x^{2}-64x+16$."
+  },
+  {
+    "id": "MATH-BT-1047",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Binomial expansion",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Expand $(x-1)^{3}$.",
+    "options": [
+      "$-3x^{2}+3x-1$",
+      "$x^{3}-3x^{2}+\\dfrac{3}{2}x-1$",
+      "$x^{3}-\\dfrac{3}{2}x^{2}+3x-1$",
+      "$x^{3}-3x^{2}+3x-1$"
+    ],
+    "answer": "D",
+    "solution": "Binomial theorem: $(A+B)^{3}=\\sum_{k=0}^{3}\\binom{3}{k}A^{3-k}B^k$, with $A=x$, $B=-1$ and coefficients 1, 3, 3, 1.\n$1(x)^{3}(-1)^{0}+3(x)^{2}(-1)^{1}+3(x)^{1}(-1)^{2}+1(x)^{0}(-1)^{3}=x^{3}-3x^{2}+3x-1$."
+  },
+  {
+    "id": "MATH-BT-1048",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Principle of mathematical induction",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Using the result $1+2+3+\\cdots+n=\\dfrac{n(n+1)}{2}$, find the value for $n=5$.",
+    "options": [
+      "$\\dfrac{1}{15}$",
+      "$15$",
+      "$\\dfrac{15}{2}$",
+      "$30$"
+    ],
+    "answer": "B",
+    "solution": "The formula gives the sum directly; substitute $n=5$ into $\\dfrac{n(n+1)}{2}$.\n$\\dfrac{5(5+1)}{2}=15$."
+  },
+  {
+    "id": "MATH-BT-1049",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Binomial expansion",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Expand $(2x-2)^{3}$.",
+    "options": [
+      "$8x^{3}-24x^{2}+24x-8$",
+      "$4x^{3}-24x^{2}+24x-8$",
+      "$8x^{3}-24x^{2}+24x+8$",
+      "$8x^{3}+24x^{2}+24x-8$"
+    ],
+    "answer": "A",
+    "solution": "Binomial theorem: $(A+B)^{3}=\\sum_{k=0}^{3}\\binom{3}{k}A^{3-k}B^k$, with $A=2x$, $B=-2$ and coefficients 1, 3, 3, 1.\n$1(2x)^{3}(-2)^{0}+3(2x)^{2}(-2)^{1}+3(2x)^{1}(-2)^{2}+1(2x)^{0}(-2)^{3}=8x^{3}-24x^{2}+24x-8$."
+  },
+  {
+    "id": "MATH-BT-1050",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Principle of mathematical induction",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Using the result $1+2+3+\\cdots+n=\\dfrac{n(n+1)}{2}$, find the value for $n=7$.",
+    "options": [
+      "$30$",
+      "$56$",
+      "$28$",
+      "$-28$"
+    ],
+    "answer": "C",
+    "solution": "The formula gives the sum directly; substitute $n=7$ into $\\dfrac{n(n+1)}{2}$.\n$\\dfrac{7(7+1)}{2}=28$."
+  },
+  {
+    "id": "MATH-BT-1054",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Principle of mathematical induction",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Using the result $1+2+3+\\cdots+n=\\dfrac{n(n+1)}{2}$, find the value for $n=9$.",
+    "options": [
+      "$43$",
+      "$45$",
+      "$48$",
+      "$135$"
+    ],
+    "answer": "B",
+    "solution": "The formula gives the sum directly; substitute $n=9$ into $\\dfrac{n(n+1)}{2}$.\n$\\dfrac{9(9+1)}{2}=45$."
+  },
+  {
     "id": "MATH-BT-1070",
     "topic": "Mathematical Induction & Binomial Theorem",
     "subtopic": "Binomial approximations",
@@ -46,5 +286,117 @@
     ],
     "answer": "C",
     "solution": "Write $1.03=1+0.03$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.03)^{10}\\approx1+10(0.03)=1.3=\\dfrac{13}{10}$."
+  },
+  {
+    "id": "MATH-BT-1073",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Binomial approximations",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The number of terms in the expansion of $(1+x)^{10}$ is",
+    "options": [
+      "$\\dfrac{11}{2}$",
+      "$14$",
+      "$\\dfrac{1}{11}$",
+      "$11$"
+    ],
+    "answer": "D",
+    "solution": "$(1+x)^n$ has terms $\\binom n0,\\binom n1x,\\dots,\\binom nnx^n$: powers $0$ to $n$, so $n+1$ terms.\nWith $n=10$: $11$ terms."
+  },
+  {
+    "id": "MATH-BT-1074",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Binomial expansion",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Expand $(x+3)^{4}$.",
+    "options": [
+      "$x^{4}+11x^{3}+54x^{2}+108x+81$",
+      "$12x^{4}+54x^{3}+108x^{2}+81x$",
+      "$x^{4}+12x^{3}+54x^{2}+108x+81$",
+      "$x^{4}+108x^{3}+54x^{2}+12x+81$"
+    ],
+    "answer": "C",
+    "solution": "Binomial theorem: $(A+B)^{4}=\\sum_{k=0}^{4}\\binom{4}{k}A^{4-k}B^k$, with $A=x$, $B=3$ and coefficients 1, 4, 6, 4, 1.\n$1(x)^{4}(3)^{0}+4(x)^{3}(3)^{1}+6(x)^{2}(3)^{2}+4(x)^{1}(3)^{3}+1(x)^{0}(3)^{4}=x^{4}+12x^{3}+54x^{2}+108x+81$."
+  },
+  {
+    "id": "MATH-BT-1075",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Binomial expansion",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Expand $(x+1)^{4}$.",
+    "options": [
+      "$x^{4}+4x^{3}+6x^{2}+3x+1$",
+      "$x^{4}+4x^{3}+7x^{2}+4x+1$",
+      "$x^{4}+4x^{3}+6x^{2}+4x+1$",
+      "$x^{4}+4x^{3}+6x^{2}+4x+\\dfrac{1}{2}$"
+    ],
+    "answer": "C",
+    "solution": "Binomial theorem: $(A+B)^{4}=\\sum_{k=0}^{4}\\binom{4}{k}A^{4-k}B^k$, with $A=x$, $B=1$ and coefficients 1, 4, 6, 4, 1.\n$1(x)^{4}(1)^{0}+4(x)^{3}(1)^{1}+6(x)^{2}(1)^{2}+4(x)^{1}(1)^{3}+1(x)^{0}(1)^{4}=x^{4}+4x^{3}+6x^{2}+4x+1$."
+  },
+  {
+    "id": "MATH-BT-1076",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Principle of mathematical induction",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "In proving $P(n):\\ 2+4+6+\\cdots+2n=n(n+1)$ by induction, assuming $P(k)$, the right-hand side to be established for $P(k+1)$ is",
+    "options": [
+      "$(k+1)(k+2)$",
+      "$k(k+1)+1$",
+      "$\\dfrac{k(k+1)}{2}+(k+1)$",
+      "$(k+1)k(k+1)$"
+    ],
+    "answer": "A",
+    "solution": "$P(k+1)$ is the statement with $n$ replaced by $k+1$ everywhere.\nThe right side $n(n+1)$ becomes $(k+1)(k+2)$."
+  },
+  {
+    "id": "MATH-BT-1078",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Binomial approximations",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The number of ways of choosing a subset of any size from 3 distinct objects equals the sum of the binomial coefficients $\\binom{3}{0}+\\cdots+\\binom{3}{3}$. Find it.",
+    "options": [
+      "$8$",
+      "$24$",
+      "$11$",
+      "$5$"
+    ],
+    "answer": "A",
+    "solution": "Each of the 3 objects is either in the subset or not: $2$ choices each, so $2^{3}$ subsets in all.\nCounting by size instead gives $\\binom{3}{0}+\\cdots+\\binom{3}{3}$, so this sum is $2^{3}=8$."
+  },
+  {
+    "id": "MATH-BT-1080",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Binomial expansion",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Expand $(3x-2)^{3}$.",
+    "options": [
+      "$27x^{3}-54x^{2}+35x-8$",
+      "$27x^{3}-54x^{2}-36x-8$",
+      "$27x^{3}-54x^{2}+36x-8$",
+      "$27x^{3}-54x^{2}+36x-4$"
+    ],
+    "answer": "C",
+    "solution": "Binomial theorem: $(A+B)^{3}=\\sum_{k=0}^{3}\\binom{3}{k}A^{3-k}B^k$, with $A=3x$, $B=-2$ and coefficients 1, 3, 3, 1.\n$1(3x)^{3}(-2)^{0}+3(3x)^{2}(-2)^{1}+3(3x)^{1}(-2)^{2}+1(3x)^{0}(-2)^{3}=27x^{3}-54x^{2}+36x-8$."
+  },
+  {
+    "id": "MATH-BT-1085",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Binomial expansion",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Expand $(2x-1)^{4}$.",
+    "options": [
+      "$-32x^{4}+24x^{3}-8x^{2}+x$",
+      "$16x^{4}-32x^{3}+24x^{2}-8x+1$",
+      "$16x^{4}-32x^{3}+24x^{2}+1$",
+      "$16x^{4}-32x^{3}+24x^{2}+8x+1$"
+    ],
+    "answer": "B",
+    "solution": "Binomial theorem: $(A+B)^{4}=\\sum_{k=0}^{4}\\binom{4}{k}A^{4-k}B^k$, with $A=2x$, $B=-1$ and coefficients 1, 4, 6, 4, 1.\n$1(2x)^{4}(-1)^{0}+4(2x)^{3}(-1)^{1}+6(2x)^{2}(-1)^{2}+4(2x)^{1}(-1)^{3}+1(2x)^{0}(-1)^{4}=16x^{4}-32x^{3}+24x^{2}-8x+1$."
   }
 ]

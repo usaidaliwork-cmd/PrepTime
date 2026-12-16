@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-MN-1146",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "time dilation and length contraction",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A rod of proper length 20 m moves lengthwise at 0.6c relative to an observer. What length does the observer measure?",
+    "options": [
+      "12.8 m",
+      "12 m",
+      "16 m",
+      "20 m"
+    ],
+    "answer": "C",
+    "solution": "Length contraction: L = L₀√(1 − v²/c²).\nv²/c² = 0.36, so √(1 − 0.36) = √0.64 = 0.8.\nL = 20 × 0.8 = 16 m."
+  },
+  {
+    "id": "PHY-MN-1147",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "time dilation and length contraction",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A rod of proper length 50 m moves lengthwise at 0.8c relative to an observer. What length does the observer measure?",
+    "options": [
+      "18 m",
+      "30 m",
+      "83.3 m",
+      "40 m"
+    ],
+    "answer": "B",
+    "solution": "Length contraction: L = L₀√(1 − v²/c²).\nv²/c² = 0.64, so √0.36 = 0.6.\nL = 50 × 0.6 = 30 m."
+  },
+  {
+    "id": "PHY-MN-1150",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "mass-energy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What energy is equivalent to a mass of 9.11×10⁻³¹ kg? (c = 3.00 × 10⁸ m/s.)",
+    "options": [
+      "2.73×10⁻²² J",
+      "1.64×10⁻¹³ J",
+      "2.46×10⁻⁵ J",
+      "8.2×10⁻¹⁴ J"
+    ],
+    "answer": "D",
+    "solution": "Mass–energy equivalence: E = mc².\nE = 9.11 × 10⁻³¹ × 9 × 10¹⁶ = 82 × 10⁻¹⁵ ≈ 8.2 × 10⁻¹⁴ J (the electron's rest energy, about 0.51 MeV)."
+  },
+  {
+    "id": "PHY-MN-1151",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "photon energy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the energy, in electron-volts, of a photon of wavelength 500 nm? (h = 6.63 × 10⁻³⁴ J·s, c = 3.00 × 10⁸ m/s, 1 eV = 1.6 × 10⁻¹⁹ J.)",
+    "options": [
+      "3.98 eV",
+      "2.49 eV",
+      "4.97 eV",
+      "1.24 eV"
+    ],
+    "answer": "B",
+    "solution": "E = hc/λ = 1.989 × 10⁻²⁵/(500 × 10⁻⁹) ≈ 3.98 × 10⁻¹⁹ J.\nIn eV: 3.98 × 10⁻¹⁹/(1.6 × 10⁻¹⁹) ≈ 2.49 eV. (Shortcut: 1240/500 ≈ 2.48.)"
+  },
+  {
+    "id": "PHY-MN-1153",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "modern physics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the work function?",
+    "options": [
+      "φ = f₀/h",
+      "φ = hf₀",
+      "φ = h/f₀",
+      "φ = hf₀²"
+    ],
+    "answer": "B",
+    "solution": "The work function is the least energy that frees an electron, which is the energy of a photon at the threshold frequency.\nφ = hf₀."
+  },
+  {
+    "id": "PHY-MN-1162",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "photon energy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the energy, in electron-volts, of a photon of wavelength 600 nm? (h = 6.63 × 10⁻³⁴ J·s, c = 3.00 × 10⁸ m/s, 1 eV = 1.6 × 10⁻¹⁹ J.)",
+    "options": [
+      "3.31 eV",
+      "2.07 eV",
+      "1.04 eV",
+      "4.14 eV"
+    ],
+    "answer": "B",
+    "solution": "E = hc/λ = 1.989 × 10⁻²⁵/(600 × 10⁻⁹) ≈ 3.32 × 10⁻¹⁹ J.\nIn eV: 3.32 × 10⁻¹⁹/(1.6 × 10⁻¹⁹) ≈ 2.07 eV."
+  },
+  {
+    "id": "PHY-MN-1164",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "radioactive decay",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A radioactive sample has a half-life of 5 years. How long does it take for its activity to fall to 1/32 of its initial value?",
+    "options": [
+      "25 years",
+      "160 years",
+      "10 years",
+      "1 years"
+    ],
+    "answer": "A",
+    "solution": "1/32 = (1/2)⁵, so the activity has halved 5 times: 5 half-lives.\nt = 5 × 5 = 25 years."
+  },
+  {
+    "id": "PHY-MN-1167",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "photoelectric effect",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Light of photon energy 4.0 eV is incident on a metal of work function 2.0 eV. What stopping potential is needed to stop the fastest photoelectrons?",
+    "options": [
+      "1.33 V",
+      "2 V",
+      "4 V",
+      "6 V"
+    ],
+    "answer": "B",
+    "solution": "The stopping potential removes the maximum kinetic energy: eV_s = hf − φ.\neV_s = 4.0 − 2.0 = 2.0 eV, so V_s = 2 V."
+  },
+  {
+    "id": "PHY-MN-1168",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "de Broglie wavelength",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the de Broglie wavelength of an electron moving at 1.0×10⁷ m/s? (h = 6.63 × 10⁻³⁴ J·s, m = 9.11 × 10⁻³¹ kg.)",
+    "options": [
+      "6.04×10⁻⁵⁷ m",
+      "7.28×10⁻¹¹ m",
+      "3.64×10⁻¹¹ m",
+      "7.28×10⁻¹⁸ m"
+    ],
+    "answer": "B",
+    "solution": "de Broglie wavelength: λ = h/(mv).\nmv = 9.11 × 10⁻³¹ × 1.0 × 10⁷ = 9.11 × 10⁻²⁴ kg·m/s.\nλ = 6.63 × 10⁻³⁴/(9.11 × 10⁻²⁴) ≈ 7.28 × 10⁻¹¹ m."
+  },
+  {
+    "id": "PHY-MN-1169",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "time dilation and length contraction",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A rod of proper length 10 m moves lengthwise at 0.6c relative to an observer. What length does the observer measure?",
+    "options": [
+      "10 m",
+      "8 m",
+      "12.5 m",
+      "6.4 m"
+    ],
+    "answer": "B",
+    "solution": "Length contraction: L = L₀√(1 − v²/c²).\nv²/c² = 0.36, so √0.64 = 0.8.\nL = 10 × 0.8 = 8 m."
+  },
+  {
+    "id": "PHY-MN-1173",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "modern physics formulas extra",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression gives the energy of the nth Bohr level of hydrogen?",
+    "options": [
+      "13.6n eV",
+      "−13.6n² eV",
+      "−13.6/n eV",
+      "−13.6/n² eV"
+    ],
+    "answer": "D",
+    "solution": "Bohr's model gives the electron's total energy in level n as E_n = −13.6/n² eV.\nIt is negative because the electron is bound; n = 1 gives −13.6 eV, the ground state."
+  },
+  {
+    "id": "PHY-MN-1177",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "radiation dose",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A tissue receives an absorbed dose of 5 Gy of radiation with a relative biological effectiveness (RBE) of 10. What is the equivalent dose?",
+    "options": [
+      "50 Sv",
+      "2 Sv",
+      "15 Sv",
+      "500 Sv"
+    ],
+    "answer": "A",
+    "solution": "Equivalent dose (Sv) = absorbed dose (Gy) × RBE.\n5 × 10 = 50 Sv."
+  },
+  {
+    "id": "PHY-MN-1178",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "time dilation and length contraction",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A rod of proper length 10 m moves lengthwise at 0.866c relative to an observer. What length does the observer measure?",
+    "options": [
+      "8.66 m",
+      "20 m",
+      "2.5 m",
+      "5 m"
+    ],
+    "answer": "D",
+    "solution": "Length contraction: L = L₀√(1 − v²/c²).\nv²/c² = 0.866² = 0.75, so √0.25 = 0.5.\nL = 10 × 0.5 = 5 m."
+  },
+  {
+    "id": "PHY-MN-1179",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "photon energy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the energy, in electron-volts, of a photon of wavelength 400 nm? (h = 6.63 × 10⁻³⁴ J·s, c = 3.00 × 10⁸ m/s, 1 eV = 1.6 × 10⁻¹⁹ J.)",
+    "options": [
+      "3.11 eV",
+      "6.22 eV",
+      "4.97 eV",
+      "1.55 eV"
+    ],
+    "answer": "A",
+    "solution": "E = hc/λ = 1.989 × 10⁻²⁵/(400 × 10⁻⁹) ≈ 4.97 × 10⁻¹⁹ J.\nIn eV: 4.97 × 10⁻¹⁹/(1.6 × 10⁻¹⁹) ≈ 3.11 eV."
+  },
+  {
+    "id": "PHY-MN-1180",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "radioactive decay",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A radioactive sample has a half-life of 12 years. How long does it take for its activity to fall to 1/16 of its initial value?",
+    "options": [
+      "180 years",
+      "3 years",
+      "192 years",
+      "48 years"
+    ],
+    "answer": "D",
+    "solution": "1/16 = (1/2)⁴, so 4 half-lives are needed.\nt = 4 × 12 = 48 years."
+  },
+  {
+    "id": "PHY-MN-1181",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "time dilation and length contraction",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A rod of proper length 100 m moves lengthwise at 0.6c relative to an observer. What length does the observer measure?",
+    "options": [
+      "80 m",
+      "100 m",
+      "60 m",
+      "64 m"
+    ],
+    "answer": "A",
+    "solution": "Length contraction: L = L₀√(1 − v²/c²).\nv²/c² = 0.36, so √0.64 = 0.8.\nL = 100 × 0.8 = 80 m."
+  },
+  {
+    "id": "PHY-MN-1182",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "radioactive decay",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A radioisotope has a half-life of 5730 years. What percentage of the original nuclei remains after 28650 years?",
+    "options": [
+      "96.9%",
+      "32%",
+      "3.12%",
+      "10%"
+    ],
+    "answer": "C",
+    "solution": "Number of half-lives: 28650/5730 = 5.\nRemaining fraction = (1/2)⁵ = 1/32 ≈ 3.12%."
+  },
+  {
+    "id": "PHY-MN-1184",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "modern physics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the activity of a radioactive source?",
+    "options": [
+      "A = λN",
+      "A = λ/N",
+      "A = λN²",
+      "A = N/λ"
+    ],
+    "answer": "A",
+    "solution": "Activity is the number of decays per second. Each nucleus decays with probability λ per second, so N nuclei give λN decays per second.\nA = λN."
+  },
+  {
+    "id": "PHY-MN-1187",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "modern physics formulas extra",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The de Broglie wavelength in terms of kinetic energy K of a particle of mass m is",
+    "options": [
+      "√(2mK)/h",
+      "h/√(2mK)",
+      "h√(2mK)",
+      "h/(2mK)"
+    ],
+    "answer": "B",
+    "solution": "λ = h/p, and kinetic energy K = p²/(2m), so p = √(2mK).\nTherefore λ = h/√(2mK)."
+  },
+  {
+    "id": "PHY-MN-1192",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "radiation dose",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A tissue receives an absorbed dose of 0.1 Gy of radiation with a relative biological effectiveness (RBE) of 5. What is the equivalent dose?",
+    "options": [
+      "5 Sv",
+      "0.5 Sv",
+      "0.02 Sv",
+      "50 Sv"
+    ],
+    "answer": "B",
+    "solution": "Equivalent dose (Sv) = absorbed dose (Gy) × RBE.\n0.1 × 5 = 0.5 Sv."
+  },
+  {
+    "id": "PHY-MN-1195",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "photoelectric effect",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The work function of a metal is 2.0 eV. What is its threshold frequency? (h = 6.63 × 10⁻³⁴ J·s, 1 eV = 1.6 × 10⁻¹⁹ J.)",
+    "options": [
+      "9.65×10¹⁴ Hz",
+      "2.07×10⁻¹⁵ Hz",
+      "3.02×10³³ Hz",
+      "4.83×10¹⁴ Hz"
+    ],
+    "answer": "D",
+    "solution": "At threshold, φ = hf₀, so f₀ = φ/h. First change eV to joules: 2.0 × 1.6 × 10⁻¹⁹ = 3.2 × 10⁻¹⁹ J.\nf₀ = 3.2 × 10⁻¹⁹/(6.63 × 10⁻³⁴) ≈ 4.83 × 10¹⁴ Hz."
+  },
+  {
+    "id": "PHY-MN-1197",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "modern physics formulas extra",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The time dilation relation is",
+    "options": [
+      "Δt = Δt₀/√(1 − v²/c²)",
+      "Δt = Δt₀ v/c",
+      "Δt = Δt₀√(1 − v²/c²)",
+      "Δt = Δt₀(1 − v²/c²)"
+    ],
+    "answer": "A",
+    "solution": "A moving clock runs slow, so the interval Δt measured by the observer is longer than the proper time Δt₀.\nΔt = Δt₀/√(1 − v²/c²) = γΔt₀."
+  },
+  {
+    "id": "PHY-MN-1202",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "modern physics formulas extra",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Einstein's mass–energy relation is",
+    "options": [
+      "E = ½mc²",
+      "E = mc²",
+      "E = mc",
+      "E = m²c"
+    ],
+    "answer": "B",
+    "solution": "Einstein showed that mass and energy are equivalent, with c² as the conversion factor.\nE = mc² (the ½ in ½mv² belongs to kinetic energy, not here)."
+  },
+  {
+    "id": "PHY-MN-1204",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "modern physics formulas extra",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The expression for radioactive decay is",
+    "options": [
+      "N = N₀/λt",
+      "N = N₀e^(λt)",
+      "N = N₀λt",
+      "N = N₀e^(−λt)"
+    ],
+    "answer": "D",
+    "solution": "The decay rate is proportional to the number left: dN/dt = −λN.\nSolving gives exponential decay: N = N₀e^(−λt)."
+  },
+  {
+    "id": "PHY-MN-1207",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "de Broglie wavelength",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the de Broglie wavelength of a 0.5 kg object moving at 5 m/s? (h = 6.63 × 10⁻³⁴ J·s.)",
+    "options": [
+      "1.66×10⁻³³ m",
+      "2.65×10⁻⁴⁴ m",
+      "5.3×10⁻³⁴ m",
+      "2.65×10⁻³⁴ m"
+    ],
+    "answer": "D",
+    "solution": "de Broglie wavelength: λ = h/(mv).\nmv = 0.5 × 5 = 2.5 kg·m/s, so λ = 6.63 × 10⁻³⁴/2.5 ≈ 2.65 × 10⁻³⁴ m.\n(So small that everyday objects show no wave behaviour.)"
+  }
+]

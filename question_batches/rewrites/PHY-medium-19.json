@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-OE-1036",
+    "topic": "Optics & EM Waves",
+    "subtopic": "lens and mirror formula",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An object is placed 20 cm in front of a concave mirror of focal length 10 cm. At what distance from it is the real image formed?",
+    "options": [
+      "40 cm",
+      "6.67 cm",
+      "16.7 cm",
+      "20 cm"
+    ],
+    "answer": "D",
+    "solution": "Mirror formula (real-is-positive): 1/f = 1/u + 1/v, so 1/v = 1/f − 1/u.\n1/v = 1/10 − 1/20 = 2/20 − 1/20 = 1/20, so v = 20 cm. (An object at 2f has its image at 2f.)"
+  },
+  {
+    "id": "PHY-OE-1037",
+    "topic": "Optics & EM Waves",
+    "subtopic": "optics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of power of a lens?",
+    "options": [
+      "L",
+      "T⁻¹",
+      "MT⁻³",
+      "L⁻¹"
+    ],
+    "answer": "D",
+    "solution": "Power of a lens is P = 1/f, and f is a length.\n[P] = L⁻¹ (unit dioptre = m⁻¹)."
+  },
+  {
+    "id": "PHY-OE-1041",
+    "topic": "Optics & EM Waves",
+    "subtopic": "double-slit fringe spacing",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In Young's double-slit experiment, light of wavelength 450 nm is used with a slit separation of 0.25 mm and a screen 1.5 m away. What is the fringe spacing on the screen?",
+    "options": [
+      "1.35 mm",
+      "0.0027 mm",
+      "0.675 mm",
+      "2.7 mm"
+    ],
+    "answer": "D",
+    "solution": "Fringe spacing: Δy = λL/d.\nΔy = 450 × 10⁻⁹ × 1.5/(0.25 × 10⁻³) = 6.75 × 10⁻⁷/(2.5 × 10⁻⁴) = 2.7 × 10⁻³ m = 2.7 mm."
+  },
+  {
+    "id": "PHY-OE-1046",
+    "topic": "Optics & EM Waves",
+    "subtopic": "applied optics",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "Sunscreen protects skin mainly by absorbing",
+    "options": [
+      "radio waves",
+      "gamma rays",
+      "infrared radiation",
+      "ultraviolet radiation"
+    ],
+    "answer": "D",
+    "solution": "Sunburn and skin damage are caused by the ultraviolet part of sunlight.\nSunscreen contains substances that absorb (or scatter) ultraviolet radiation before it reaches the skin."
+  },
+  {
+    "id": "PHY-OE-1048",
+    "topic": "Optics & EM Waves",
+    "subtopic": "optics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the frequency?",
+    "options": [
+      "f = λ/c",
+      "f = c/λ²",
+      "f = c/λ",
+      "f = cλ"
+    ],
+    "answer": "C",
+    "solution": "For any wave, speed = frequency × wavelength: c = fλ.\nSo f = c/λ."
+  },
+  {
+    "id": "PHY-OE-1049",
+    "topic": "Optics & EM Waves",
+    "subtopic": "refraction",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A ray of light in air strikes a glass-like surface of refractive index 1.5 at an angle of incidence of 60°. What is the angle of refraction?",
+    "options": [
+      "48°",
+      "54.7°",
+      "70.5°",
+      "35.3°"
+    ],
+    "answer": "D",
+    "solution": "Snell's law: sin i = n sin r, so sin r = sin i/n.\nsin r = sin60°/1.5 = 0.866/1.5 ≈ 0.577, so r ≈ 35.3°."
+  },
+  {
+    "id": "PHY-OE-1050",
+    "topic": "Optics & EM Waves",
+    "subtopic": "EM wave fields",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In an electromagnetic wave in vacuum the magnetic field amplitude is 5 × 10⁻⁷ T. What is the electric field amplitude? (c = 3.00 × 10⁸ m/s.)",
+    "options": [
+      "37.5 V/m",
+      "150000 V/m",
+      "15 V/m",
+      "150 V/m"
+    ],
+    "answer": "D",
+    "solution": "In an electromagnetic wave in vacuum the field amplitudes are linked by E = cB.\nE = 3 × 10⁸ × 5 × 10⁻⁷ = 15 × 10¹ = 150 V/m."
+  },
+  {
+    "id": "PHY-OE-1052",
+    "topic": "Optics & EM Waves",
+    "subtopic": "optics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the intensity of radiation?",
+    "options": [
+      "I = P/A",
+      "I = PA",
+      "I = A/P",
+      "I = P/A²"
+    ],
+    "answer": "A",
+    "solution": "Intensity is the power falling on each unit area at right angles to the radiation.\nI = P/A (unit W/m²)."
+  },
+  {
+    "id": "PHY-OE-1054",
+    "topic": "Optics & EM Waves",
+    "subtopic": "double-slit fringe spacing",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In Young's double-slit experiment, light of wavelength 650 nm is used with a slit separation of 0.5 mm and a screen 1.5 m away. What is the fringe spacing on the screen?",
+    "options": [
+      "1.95 mm",
+      "3.9 mm",
+      "0.00195 mm",
+      "0.975 mm"
+    ],
+    "answer": "A",
+    "solution": "Fringe spacing: Δy = λL/d.\nΔy = 650 × 10⁻⁹ × 1.5/(0.5 × 10⁻³) = 9.75 × 10⁻⁷/(5 × 10⁻⁴) = 1.95 × 10⁻³ m = 1.95 mm."
+  },
+  {
+    "id": "PHY-OE-1056",
+    "topic": "Optics & EM Waves",
+    "subtopic": "applied optics",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A CD shows rainbow colours when tilted because the tracks act as",
+    "options": [
+      "a diffraction grating",
+      "a polariser",
+      "a mirror",
+      "a prism"
+    ],
+    "answer": "A",
+    "solution": "A CD's tracks are closely and evenly spaced lines, which diffract light like a reflection grating.\nEach wavelength is reinforced at a different angle, so white light splits into rainbow colours."
+  },
+  {
+    "id": "PHY-OE-1060",
+    "topic": "Optics & EM Waves",
+    "subtopic": "optics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the power of a lens?",
+    "options": [
+      "P = f",
+      "P = f²",
+      "P = 1/f",
+      "P = 1/f²"
+    ],
+    "answer": "C",
+    "solution": "A lens with a shorter focal length bends light more strongly.\nSo its power is P = 1/f (in dioptres when f is in metres)."
+  },
+  {
+    "id": "PHY-OE-1063",
+    "topic": "Optics & EM Waves",
+    "subtopic": "lens and mirror formula",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An object is placed 60 cm in front of a convex lens of focal length 12 cm. What is the magnitude of the magnification of the real image?",
+    "options": [
+      "0.25",
+      "5",
+      "1.25",
+      "0.5"
+    ],
+    "answer": "A",
+    "solution": "Lens formula: 1/v = 1/12 − 1/60 = 5/60 − 1/60 = 4/60 = 1/15, so v = 15 cm.\n|m| = v/u = 15/60 = 0.25."
+  },
+  {
+    "id": "PHY-OE-1065",
+    "topic": "Optics & EM Waves",
+    "subtopic": "Malus' law",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Plane polarised light of intensity 20 W/m² passes through an analyser whose axis makes 30° with the polarisation direction. What is the transmitted intensity?",
+    "options": [
+      "5 W/m²",
+      "17.3 W/m²",
+      "10 W/m²",
+      "15 W/m²"
+    ],
+    "answer": "D",
+    "solution": "Malus's law: I = I₀ cos²θ.\ncos30° = √3/2, so cos²30° = 3/4. I = 20 × 3/4 = 15 W/m²."
+  },
+  {
+    "id": "PHY-OE-1066",
+    "topic": "Optics & EM Waves",
+    "subtopic": "optical fibre / TIR",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "Light travels along a glass optical fibre of refractive index 1.6 surrounded by air. What is the smallest angle of incidence at the wall of the fibre for total internal reflection?",
+    "options": [
+      "38.7°",
+      "51.3°",
+      "61.9°",
+      "19.3°"
+    ],
+    "answer": "A",
+    "solution": "Total internal reflection needs an angle above the critical angle, where sin θc = 1/n.\nsin θc = 1/1.6 = 0.625, so θc ≈ 38.7°."
+  },
+  {
+    "id": "PHY-OE-1067",
+    "topic": "Optics & EM Waves",
+    "subtopic": "refraction",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A ray of light in air strikes a glass-like surface of refractive index 1.33 at an angle of incidence of 30°. What is the angle of refraction?",
+    "options": [
+      "67.9°",
+      "22.1°",
+      "41.7°",
+      "39.9°"
+    ],
+    "answer": "B",
+    "solution": "Snell's law: sin r = sin i/n.\nsin r = sin30°/1.33 = 0.5/1.33 ≈ 0.376, so r ≈ 22.1°."
+  },
+  {
+    "id": "PHY-OE-1068",
+    "topic": "Optics & EM Waves",
+    "subtopic": "optics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the refractive index?",
+    "options": [
+      "n = cv",
+      "n = c/v",
+      "n = c/v²",
+      "n = v/c"
+    ],
+    "answer": "B",
+    "solution": "Refractive index compares the speed of light in vacuum with its speed in the material.\nn = c/v, which is always at least 1."
+  },
+  {
+    "id": "PHY-OE-1070",
+    "topic": "Optics & EM Waves",
+    "subtopic": "applied optics",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A mobile phone communicates using",
+    "options": [
+      "ultraviolet rays",
+      "gamma rays",
+      "microwaves",
+      "X-rays"
+    ],
+    "answer": "C",
+    "solution": "Mobile phones use radio waves of about 1 to 3 GHz, which are in the microwave band.\nUltraviolet, X-rays and gamma rays are ionising and are not used for communication."
+  },
+  {
+    "id": "PHY-OE-1072",
+    "topic": "Optics & EM Waves",
+    "subtopic": "Malus' law",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Plane polarised light of intensity 40 W/m² passes through an analyser whose axis makes 30° with the polarisation direction. What is the transmitted intensity?",
+    "options": [
+      "10 W/m²",
+      "30 W/m²",
+      "20 W/m²",
+      "34.6 W/m²"
+    ],
+    "answer": "B",
+    "solution": "Malus's law: I = I₀ cos²θ.\ncos²30° = 3/4, so I = 40 × 3/4 = 30 W/m².\n(34.6 W/m² uses cos θ instead of cos²θ.)"
+  },
+  {
+    "id": "PHY-OE-1073",
+    "topic": "Optics & EM Waves",
+    "subtopic": "EM wave fields",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In an electromagnetic wave in vacuum the magnetic field amplitude is 1 × 10⁻⁷ T. What is the electric field amplitude? (c = 3.00 × 10⁸ m/s.)",
+    "options": [
+      "30 V/m",
+      "30000 V/m",
+      "3 V/m",
+      "10 V/m"
+    ],
+    "answer": "A",
+    "solution": "In an electromagnetic wave in vacuum, E = cB.\nE = 3 × 10⁸ × 1 × 10⁻⁷ = 30 V/m."
+  },
+  {
+    "id": "PHY-OE-1074",
+    "topic": "Optics & EM Waves",
+    "subtopic": "lens and mirror formula",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An object is placed 60 cm in front of a convex lens of focal length 15 cm. At what distance from it is the real image formed?",
+    "options": [
+      "27 cm",
+      "20 cm",
+      "12 cm",
+      "75 cm"
+    ],
+    "answer": "B",
+    "solution": "Lens formula: 1/v = 1/f − 1/u.\n1/v = 1/15 − 1/60 = 4/60 − 1/60 = 3/60 = 1/20, so v = 20 cm."
+  },
+  {
+    "id": "PHY-OE-1076",
+    "topic": "Optics & EM Waves",
+    "subtopic": "EM wave fields",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In an electromagnetic wave in vacuum the magnetic field amplitude is 8 × 10⁻⁷ T. What is the electric field amplitude? (c = 3.00 × 10⁸ m/s.)",
+    "options": [
+      "2.4 V/m",
+      "24 V/m",
+      "240000 V/m",
+      "240 V/m"
+    ],
+    "answer": "D",
+    "solution": "In an electromagnetic wave in vacuum, E = cB.\nE = 3 × 10⁸ × 8 × 10⁻⁷ = 24 × 10¹ = 240 V/m."
+  },
+  {
+    "id": "PHY-OE-1079",
+    "topic": "Optics & EM Waves",
+    "subtopic": "optics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the magnification?",
+    "options": [
+      "m = uv",
+      "m = u/v",
+      "m = v/f",
+      "m = v/u (magnitude)"
+    ],
+    "answer": "D",
+    "solution": "By similar triangles, image height ÷ object height = image distance ÷ object distance.\nSo |m| = v/u."
+  },
+  {
+    "id": "PHY-OE-1082",
+    "topic": "Optics & EM Waves",
+    "subtopic": "refraction",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A ray of light in air strikes a glass-like surface of refractive index 2.0 at an angle of incidence of 60°. What is the angle of refraction?",
+    "options": [
+      "30°",
+      "25.7°",
+      "51.3°",
+      "36°"
+    ],
+    "answer": "B",
+    "solution": "Snell's law: sin r = sin i/n.\nsin r = sin60°/2.0 = 0.866/2 = 0.433, so r ≈ 25.7°.\n(30° wrongly halves the angle instead of its sine.)"
+  },
+  {
+    "id": "PHY-OE-1084",
+    "topic": "Optics & EM Waves",
+    "subtopic": "lens and mirror formula",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An object is placed 40 cm in front of a convex lens of focal length 10 cm. At what distance from it is the real image formed?",
+    "options": [
+      "30 cm",
+      "18 cm",
+      "26.7 cm",
+      "13.3 cm"
+    ],
+    "answer": "D",
+    "solution": "Lens formula: 1/v = 1/f − 1/u.\n1/v = 1/10 − 1/40 = 4/40 − 1/40 = 3/40, so v = 40/3 ≈ 13.3 cm."
+  },
+  {
+    "id": "PHY-OE-1086",
+    "topic": "Optics & EM Waves",
+    "subtopic": "double-slit fringe spacing",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In Young's double-slit experiment, light of wavelength 500 nm is used with a slit separation of 0.5 mm and a screen 2 m away. What is the fringe spacing on the screen?",
+    "options": [
+      "0.002 mm",
+      "4 mm",
+      "2 mm",
+      "1 mm"
+    ],
+    "answer": "C",
+    "solution": "Fringe spacing: Δy = λL/d.\nΔy = 500 × 10⁻⁹ × 2/(0.5 × 10⁻³) = 1 × 10⁻⁶/(5 × 10⁻⁴) = 2 × 10⁻³ m = 2 mm."
+  }
+]

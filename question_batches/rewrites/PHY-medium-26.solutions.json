@@ -1,0 +1,21 @@
+{
+  "PHY-WE-1051": "Work = force × distance, and force has dimensions MLT⁻².\n[W] = MLT⁻² × L = ML²T⁻² (unit joule).",
+  "PHY-WE-1054": "Elastic potential energy is energy, so it has the same dimensions as work.\n[U] = ML²T⁻² (check: ½kx² gives N/m × m² = N·m = J).",
+  "PHY-WE-1062": "Lifting a mass m through height h needs a force mg acting over a distance h.\nThe work done is stored as PE = mgh.",
+  "PHY-WE-1065": "Work done is the area under a force–displacement graph.\nTriangle: ½ × 6 × 50 = 150 J; rectangle: 50 × 3 = 150 J. Total = 150 + 150 = 300 J.",
+  "PHY-WE-1072": "The spring's stored energy becomes the block's kinetic energy: ½kx² = ½mv².\nv = x√(k/m) = 0.2 × √(500/4) = 0.2 × √125 ≈ 0.2 × 11.2 = 2.24 m/s.",
+  "PHY-WE-1078": "Elastic potential energy: U = ½kx².\nU = ½ × 50 × 0.02² = 25 × 0.0004 = 0.01 J.",
+  "PHY-WE-1081": "Efficiency is useful output divided by input, both measured in the same unit (J or W).\nA ratio of like quantities is dimensionless.",
+  "PHY-WE-1084": "Work done is the area under a force–displacement graph.\nTriangle: ½ × 6 × 40 = 120 J; rectangle: 40 × 3 = 120 J. Total = 120 + 120 = 240 J.",
+  "PHY-WE-1088": "Useful output = efficiency × input.\nOutput = 0.25 × 800 = 200 W (the other 600 W is wasted, mostly as heat).",
+  "PHY-WE-1089": "Minimum power = work done against gravity ÷ time = mgh/t.\nP = 1000 × 9.8 × 10/10 = 9800 W.",
+  "PHY-WE-1093": "Work–energy theorem: the net work equals the change in kinetic energy.\nThe body loses all its KE: ½ × 5 × 2² = ½ × 5 × 4 = 10 J.",
+  "PHY-WE-1097": "Efficiency tells what fraction of the energy put in comes out as useful energy.\nEfficiency = useful output energy ÷ input energy (often × 100%).",
+  "PHY-WE-1107": "Minimum power = mgh/t.\nP = 500 × 9.8 × 10/50 = 49000/50 = 980 W.",
+  "PHY-WE-1108": "Work–energy theorem: the net work equals the change in kinetic energy.\nThe body loses all its KE: ½ × 2 × 20² = ½ × 2 × 400 = 400 J.",
+  "PHY-WE-1110": "Stretching a spring needs a force that rises from 0 to kx, so the average force is ½kx.\nWork = average force × x = ½kx², and that is the stored energy: U = ½kx².",
+  "PHY-WE-1112": "Efficiency = output ÷ input, so input = output ÷ efficiency.\nInput = 180/0.90 = 200 W.",
+  "PHY-WE-1113": "Work–energy theorem: the net work equals the change in kinetic energy.\nThe body loses all its KE: ½ × 10 × 10² = ½ × 10 × 100 = 500 J.",
+  "PHY-WE-1117": "The spring's stored energy becomes kinetic energy: ½kx² = ½mv².\nv = x√(k/m) = 0.3 × √(50/4) = 0.3 × √12.5 ≈ 0.3 × 3.54 = 1.06 m/s.",
+  "PHY-WE-1119": "Work done is the area under a force–displacement graph.\nTriangle: ½ × 5 × 40 = 100 J; rectangle: 40 × 2 = 80 J. Total = 100 + 80 = 180 J."
+}

@@ -32,6 +32,22 @@
     "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $-3$, $-1$, $\\dfrac{1}{3}$, $2$.\nOnly $r=\\dfrac{1}{3}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
   },
   {
+    "id": "MATH-SS-1102",
+    "topic": "Sequences & Series",
+    "subtopic": "Means",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the arithmetic mean of 18 and 23.",
+    "options": [
+      "$\\dfrac{47}{2}$",
+      "$\\dfrac{41}{2}$",
+      "$\\dfrac{2}{41}$",
+      "$\\dfrac{123}{2}$"
+    ],
+    "answer": "B",
+    "solution": "The arithmetic mean of two numbers is half their sum: $AM=\\dfrac{a+b}{2}$.\n$AM=\\dfrac{18+23}{2}=\\dfrac{41}{2}$."
+  },
+  {
     "id": "MATH-SS-1103",
     "topic": "Sequences & Series",
     "subtopic": "Sigma notation",
@@ -64,6 +80,22 @@
     "solution": "Use $\\sum_{k=1}^{n}k^2=\\dfrac{n(n+1)(2n+1)}{6}$ with $n=28$.\n$\\dfrac{28\\cdot29\\cdot57}{6}=\\dfrac{46284}{6}=7714$."
   },
   {
+    "id": "MATH-SS-1105",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{14}k^3$.",
+    "options": [
+      "$\\dfrac{11025}{2}$",
+      "$11028$",
+      "$11025$",
+      "$11024$"
+    ],
+    "answer": "C",
+    "solution": "Use $\\sum_{k=1}^{n}k^3=\\left(\\dfrac{n(n+1)}{2}\\right)^2$ with $n=14$.\n$\\dfrac{14\\cdot15}{2}=105$, and $105^2=11025$."
+  },
+  {
     "id": "MATH-SS-1106",
     "topic": "Sequences & Series",
     "subtopic": "Convergence of series",
@@ -78,6 +110,86 @@
     ],
     "answer": "D",
     "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $\\dfrac{5}{2}$, $-1$, $3$, $\\dfrac{1}{3}$.\nOnly $r=\\dfrac{1}{3}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1107",
+    "topic": "Sequences & Series",
+    "subtopic": "Arithmetic progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In an arithmetic progression the 11th term is 42 and the common difference is 4. Find the first term.",
+    "options": [
+      "$2$",
+      "$6$",
+      "$4$",
+      "$\\dfrac{1}{2}$"
+    ],
+    "answer": "A",
+    "solution": "Use $a_n=a+(n-1)d$ with $n=11$, $a_{11}=42$, $d=4$.\n$42=a+10\\times4$, so $a=42-40=2$."
+  },
+  {
+    "id": "MATH-SS-1108",
+    "topic": "Sequences & Series",
+    "subtopic": "Infinite geometric series",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the sum to infinity of the series $10+\\dfrac{10}{3}+\\dfrac{10}{9}+\\cdots$",
+    "options": [
+      "$30$",
+      "$\\dfrac{15}{2}$",
+      "$\\dfrac{40}{3}$",
+      "$15$"
+    ],
+    "answer": "D",
+    "solution": "Here $a=10$ and each term is a third of the one before, so $r=\\dfrac13$ ($|r|<1$, so the sum exists).\n$S_\\infty=\\dfrac{a}{1-r}=\\dfrac{10}{2/3}=15$."
+  },
+  {
+    "id": "MATH-SS-1110",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Logs are stacked so that the bottom row has 16 logs and each row above has one fewer, up to a single log on top. How many logs are there in total?",
+    "options": [
+      "$\\dfrac{1}{136}$",
+      "$408$",
+      "$136$",
+      "$134$"
+    ],
+    "answer": "C",
+    "solution": "The rows hold $16,15,\\ldots,1$ logs, so the total is $1+2+\\cdots+16$.\n$\\dfrac{n(n+1)}{2}=\\dfrac{16\\cdot17}{2}=136$."
+  },
+  {
+    "id": "MATH-SS-1112",
+    "topic": "Sequences & Series",
+    "subtopic": "Infinite geometric series",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the sum to infinity of the series $11+\\dfrac{11}{3}+\\dfrac{11}{9}+\\cdots$",
+    "options": [
+      "$\\dfrac{33}{2}$",
+      "$\\dfrac{22}{3}$",
+      "$\\dfrac{33}{4}$",
+      "$\\dfrac{44}{3}$"
+    ],
+    "answer": "A",
+    "solution": "Here $a=11$ and $r=\\dfrac13$, so the sum to infinity exists.\n$S_\\infty=\\dfrac{a}{1-r}=\\dfrac{11}{2/3}=\\dfrac{33}{2}$."
+  },
+  {
+    "id": "MATH-SS-1113",
+    "topic": "Sequences & Series",
+    "subtopic": "Infinite geometric series",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the sum to infinity of the series $2-\\dfrac{2}{3}+\\dfrac{2}{9}+\\cdots$",
+    "options": [
+      "$\\dfrac{8}{3}$",
+      "$\\dfrac{3}{2}$",
+      "$3$",
+      "$\\dfrac{4}{3}$"
+    ],
+    "answer": "B",
+    "solution": "Here $a=2$ and $r=\\dfrac{-2/3}{2}=-\\dfrac13$ (the signs alternate), and $|r|<1$.\n$S_\\infty=\\dfrac{a}{1-r}=\\dfrac{2}{1+\\frac13}=\\dfrac{2}{4/3}=\\dfrac32$."
   },
   {
     "id": "MATH-SS-1114",
@@ -96,6 +208,22 @@
     "solution": "Use $\\sum_{k=1}^{n}k=\\dfrac{n(n+1)}{2}$ with $n=30$.\n$\\dfrac{30\\cdot31}{2}=465$."
   },
   {
+    "id": "MATH-SS-1115",
+    "topic": "Sequences & Series",
+    "subtopic": "Arithmetic progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In an arithmetic progression the 11th term is 39 and the common difference is 3. Find the first term.",
+    "options": [
+      "$10$",
+      "$6$",
+      "$7$",
+      "$9$"
+    ],
+    "answer": "D",
+    "solution": "Use $a_n=a+(n-1)d$ with $n=11$, $a_{11}=39$, $d=3$.\n$39=a+10\\times3$, so $a=39-30=9$."
+  },
+  {
     "id": "MATH-SS-1116",
     "topic": "Sequences & Series",
     "subtopic": "Convergence of series",
@@ -112,6 +240,22 @@
     "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $3$, $-1$, $\\dfrac{3}{2}$, $-\\dfrac{1}{2}$.\nOnly $r=-\\dfrac{1}{2}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
   },
   {
+    "id": "MATH-SS-1120",
+    "topic": "Sequences & Series",
+    "subtopic": "Sequences",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A sequence is defined by $a_1=4$ and $a_{n+1}=3a_n-1$. Find $a_5$.",
+    "options": [
+      "$284$",
+      "$281$",
+      "$286$",
+      "$142$"
+    ],
+    "answer": "A",
+    "solution": "Apply $a_{n+1}=3a_n-1$ one step at a time, starting from $a_1=4$.\n$a_2=3(4)-1=11$, $a_3=3(11)-1=32$, $a_4=3(32)-1=95$, $a_5=3(95)-1=284$."
+  },
+  {
     "id": "MATH-SS-1121",
     "topic": "Sequences & Series",
     "subtopic": "Convergence of series",
@@ -126,6 +270,38 @@
     ],
     "answer": "B",
     "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $-1$, $\\dfrac{1}{4}$, $2$, $3$.\nOnly $r=\\dfrac{1}{4}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1122",
+    "topic": "Sequences & Series",
+    "subtopic": "Arithmetic progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How many terms are there in the arithmetic progression $10,11,12,\\ldots,21$?",
+    "options": [
+      "$12$",
+      "$15$",
+      "$-12$",
+      "$13$"
+    ],
+    "answer": "A",
+    "solution": "Here $a=10$, $d=1$ and the last term is $21$.\n$21=10+(n-1)(1)$, so $n-1=11$ and $n=12$. (Counting $10$ to $21$ includes both ends.)"
+  },
+  {
+    "id": "MATH-SS-1126",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A person's starting monthly salary is Rs. 25000 and increases by Rs. 500 every year. What is the monthly salary in year 8?",
+    "options": [
+      "$28500$",
+      "$28499$",
+      "$28503$",
+      "$57000$"
+    ],
+    "answer": "A",
+    "solution": "The salaries form an AP with $a=25000$ and $d=500$; year 8 is the 8th term.\n$a_8=a+7d=25000+7\\times500=28500$."
   },
   {
     "id": "MATH-SS-1129",
@@ -158,6 +334,22 @@
     ],
     "answer": "D",
     "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $-2$, $3$, $1$, $\\dfrac{1}{2}$.\nOnly $r=\\dfrac{1}{2}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1133",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A bacterial culture doubles every hour. If it starts with 1000 bacteria, how many are there after 4 hours?",
+    "options": [
+      "$16001$",
+      "$15998$",
+      "$16002$",
+      "$16000$"
+    ],
+    "answer": "D",
+    "solution": "Doubling every hour multiplies by 2 each hour, so after $n$ hours there are $1000\\cdot2^n$.\nAfter 4 hours: $1000\\times2^4=1000\\times16=16000$."
   },
   {
     "id": "MATH-SS-1135",

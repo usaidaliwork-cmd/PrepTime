@@ -1,4 +1,27 @@
 {
+  "MATH-AG-1181": "The centre is the midpoint of any diameter.\n$\\left(\\dfrac{-4+2}{2},\\dfrac{1+9}{2}\\right)=(-1,5)$.",
+  "MATH-AG-1183": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=-5$, $m_2=\\dfrac{1}{5}$.\n$a_1a_2+b_1b_2=5(1)+1(-5)=0$ (i.e. $m_1m_2=-1$), so they are perpendicular.",
+  "MATH-AG-1184": "$a^2=169$, $b^2=25$, with the larger under $x^2$, so the foci lie on the $x$-axis.\n$c^2=a^2-b^2=144$, so $c=12$: the foci are $(12,0)$ and $(-12,0)$.",
+  "MATH-AG-1188": "Compare $x^2=32y$ with $x^2=4ay$: $4a=32$, so $a=8$.\nThe directrix of $x^2=4ay$ is $y=-a$, i.e. $y=-8$.",
+  "MATH-AG-1190": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=-5$, $m_2=-2$.\nThe slopes differ and $a_1a_2+b_1b_2=33\\ne0$, so they are neither parallel nor perpendicular.",
   "MATH-AG-1191": "Section formula for ratio $m:n=2:5$: $P=\\left(\\dfrac{mx_2+nx_1}{m+n},\\dfrac{my_2+ny_1}{m+n}\\right)$.\n$x=\\dfrac{2(0)+5(0)}{7}=0$, $y=\\dfrac{2(8)+5(3)}{7}=\\dfrac{31}{7}$.\nSo $P=(0,\\dfrac{31}{7})$.",
-  "MATH-BT-1007": "Write $1.02=1+0.02$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.02)^{4}\\approx1+4(0.02)=1.08=\\dfrac{27}{25}$."
+  "MATH-AG-1193": "Compare $y^2=-4x$ with $y^2=4ax$: $4a=-4$, so $a=-1$.\nThe directrix of $y^2=4ax$ is $x=-a$, i.e. $x=1$.",
+  "MATH-AG-1198": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=1$, $m_2=\\text{undefined (vertical)}$.\nThe slopes differ and $a_1a_2+b_1b_2=6\\ne0$, so they are neither parallel nor perpendicular.",
+  "MATH-AG-1203": "The centre is the midpoint of any diameter.\n$\\left(\\dfrac{2+2}{2},\\dfrac{-5+5}{2}\\right)=(2,0)$.",
+  "MATH-AG-1207": "Centre-radius form: $(x+1)^2+(y+5)^2=8^2$.\nExpand: $x^2+2x+1+y^2+10y+25=64$, so $x^2+y^2+2x+10y-38=0$.",
+  "MATH-AG-1211": "Centre-radius form: $(x-4)^2+(y-5)^2=6^2$.\nExpand: $x^2-8x+16+y^2-10y+25=36$, so $x^2+y^2-8x-10y+5=0$.",
+  "MATH-AG-1215": "Collinear points lie on one line, so the slopes must agree. Slope of the first two: $\\dfrac{7-2}{6-1}=1$.\nThen $\\dfrac{k-2}{-2-1}=1$ gives $k-2=1\\times(-3)=-3$, so $k=-1$.",
+  "MATH-AG-1219": "$m=\\dfrac{y_2-y_1}{x_2-x_1}$ (rise over run).\n$m=\\dfrac{6-3}{5-3}=\\dfrac{3}{2}=\\dfrac{3}{2}$.",
+  "MATH-AG-1220": "Area $=\\dfrac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|$.\n$=\\dfrac12|-3(6-4)-5(4+6)+2(-6-6)|=\\dfrac12|-6-50-24|=\\dfrac{80}{2}=40$.",
+  "MATH-AG-1224": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=5$, $m_2=5$.\nThe slopes are equal (and the lines are not the same), so they are parallel.",
+  "MATH-AG-1227": "Collinear points lie on one line, so the slopes must agree. Slope of the first two: $\\dfrac{5-2}{-1-2}=-1$.\nThen $\\dfrac{k-2}{6-2}=-1$ gives $k-2=-1\\times4=-4$, so $k=-2$.",
+  "MATH-AG-1229": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=-\\dfrac{5}{3}$, $m_2=\\dfrac{3}{5}$.\n$a_1a_2+b_1b_2=5(3)+3(-5)=0$ (i.e. $m_1m_2=-1$), so they are perpendicular.",
+  "MATH-AG-1236": "$d=\\dfrac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}$ with $a=7$, $b=24$, $c=6$.\nTop: $|7(1)+24(5)+6|=133$. Bottom: $\\sqrt{49+576}=25$. So $d=\\dfrac{133}{25}$.",
+  "MATH-AG-1239": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=\\dfrac{5}{2}$, $m_2=-\\dfrac{2}{5}$.\n$a_1a_2+b_1b_2=5(-2)+(-2)(-5)=0$ (i.e. $m_1m_2=-1$), so they are perpendicular.",
+  "MATH-AG-1240": "$m=\\dfrac{y_2-y_1}{x_2-x_1}$ (rise over run).\n$m=\\dfrac{7-5}{-3-(-4)}=\\dfrac{2}{1}=2$.",
+  "MATH-BT-1007": "Write $1.02=1+0.02$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.02)^{4}\\approx1+4(0.02)=1.08=\\dfrac{27}{25}$.",
+  "MATH-BT-1011": "The formula gives the sum directly; substitute $n=10$ into $\\dfrac{n(n+1)}{2}$.\n$\\dfrac{10(10+1)}{2}=55$.",
+  "MATH-BT-1012": "Put $n=1$. The left side has one term: $1$.\nThe right side is $\\dfrac{1(1+1)}{2}=1$. Both sides equal $1$.",
+  "MATH-BT-1015": "The formula gives the sum directly; substitute $n=8$ into $\\dfrac{n(n+1)(2n+1)}{6}$.\n$\\dfrac{8(8+1)(2(8)+1)}{6}=204$.",
+  "MATH-BT-1016": "Each of the 5 objects is either in the subset or not: $2$ choices each, so $2^{5}$ subsets in all.\nCounting by size instead gives $\\binom{5}{0}+\\cdots+\\binom{5}{5}$, so this sum is $2^{5}=32$."
 }

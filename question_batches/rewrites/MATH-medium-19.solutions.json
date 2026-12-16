@@ -1,8 +1,27 @@
 {
+  "MATH-MD-1011": "Multiplying an $n\\times n$ matrix by $k$ multiplies each of its $n$ rows by $k$, so $|kA|=k^n|A|$.\n$|3A|=3^{3}(-3)=27\\times(-3)=-81$.",
+  "MATH-MD-1015": "$D=\\begin{vmatrix}4&4\\\\4&-4\\end{vmatrix}=4(-4)-(4)(4)=-32$.\n$D_x=\\begin{vmatrix}24&4\\\\-8&-4\\end{vmatrix}=24(-4)-(4)(-8)=-64$, so $x=\\dfrac{D_x}{D}=\\dfrac{-64}{-32}=2$.",
+  "MATH-MD-1016": "$D=\\begin{vmatrix}5&1\\\\4&-4\\end{vmatrix}=5(-4)-(1)(4)=-24$.\n$D_y=\\begin{vmatrix}5&2\\\\4&16\\end{vmatrix}=5(16)-(2)(4)=72$, so $y=\\dfrac{D_y}{D}=\\dfrac{72}{-24}=-3$.",
   "MATH-MD-1024": "A matrix is singular when its determinant is zero.\n$|A|=k-(2)(3)=k-6=0$, so $k=6$.",
+  "MATH-MD-1026": "The determinant of a product is the product of the determinants: $|AB|=|A|\\,|B|$.\n$|AB|=3\\times4=12$.",
+  "MATH-MD-1027": "Multiplying an $n\\times n$ matrix by $k$ multiplies each of its $n$ rows by $k$, so $|kA|=k^n|A|$.\n$|-2A|=(-2)^{2}(-3)=4\\times(-3)=-12$.",
+  "MATH-MD-1028": "The entry in row 2, column 1 of $AB$ is row 2 of $A$ times column 1 of $B$, term by term, added.\n$0(-1)+(-2)(-3)+2(3)=0+6+6=12$.",
+  "MATH-MD-1030": "Each entry is a row of $A$ times a column of $B$.\nRow 1: $(-2)(-1)+4(-2)=-6$, $(-2)(3)+4(3)=6$. Row 2: $0(-1)+(-2)(-2)=4$, $0(3)+(-2)(3)=-6$.\nSo $AB=\\begin{pmatrix}-6&6\\\\4&-6\\end{pmatrix}$.",
+  "MATH-MD-1031": "The entry in row 2, column 2 of $AB$ is row 2 of $A$ times column 2 of $B$, term by term, added.\n$1(-1)+1(-2)+2(3)=(-1)+(-2)+6=3$.",
+  "MATH-MD-1032": "The entry in row 1, column 2 of $AB$ is row 1 of $A$ times column 2 of $B$, term by term, added.\n$(-3)(1)+(-3)(3)+2(-2)=(-3)+(-9)+(-4)=-16$.",
+  "MATH-MD-1035": "$D=\\begin{vmatrix}2&4\\\\1&-1\\end{vmatrix}=2(-1)-(4)(1)=-6$.\n$D_y=\\begin{vmatrix}2&-16\\\\1&1\\end{vmatrix}=2(1)-(-16)(1)=18$, so $y=\\dfrac{D_y}{D}=\\dfrac{18}{-6}=-3$.",
+  "MATH-MD-1037": "$AA^{-1}=I$, so $|A|\\,|A^{-1}|=|I|=1$.\n$|A^{-1}|=\\dfrac{1}{|A|}=-\\dfrac{1}{2}$.",
+  "MATH-MD-1039": "$D=\\begin{vmatrix}1&3\\\\2&-5\\end{vmatrix}=1(-5)-(3)(2)=-11$.\n$D_x=\\begin{vmatrix}8&3\\\\5&-5\\end{vmatrix}=8(-5)-(3)(5)=-55$, so $x=\\dfrac{D_x}{D}=\\dfrac{-55}{-11}=5$.",
+  "MATH-MD-1046": "The determinant of a product is the product of the determinants: $|AB|=|A|\\,|B|$.\n$|AB|=-3\\times3=-9$.",
+  "MATH-MD-1047": "Transposing swaps rows and columns, and a determinant can be expanded along a row or a column with the same result.\nSo $|A^T|=|A|=-2$.",
+  "MATH-MD-1048": "$D=\\begin{vmatrix}1&3\\\\2&-4\\end{vmatrix}=1(-4)-(3)(2)=-10$.\n$D_y=\\begin{vmatrix}1&16\\\\2&-8\\end{vmatrix}=1(-8)-(16)(2)=-40$, so $y=\\dfrac{D_y}{D}=\\dfrac{-40}{-10}=4$.",
   "MATH-MD-1050": "A matrix is singular when its determinant is zero.\n$|A|=2k-(3)(1)=2k-3=0$, so $k=\\dfrac{3}{2}$.",
   "MATH-MD-1056": "A matrix is singular when its determinant is zero.\n$|A|=4k-(6)(5)=4k-30=0$, so $k=\\dfrac{15}{2}$.",
+  "MATH-MD-1060": "The determinant of a product is the product of the determinants: $|AB|=|A|\\,|B|$.\n$|AB|=5\\times4=20$.",
+  "MATH-MD-1061": "Each entry is a row of $A$ times a column of $B$.\nRow 1: $3(4)+(-1)(3)=9$, $3(1)+(-1)(-2)=5$. Row 2: $4(4)+(-2)(3)=10$, $4(1)+(-2)(-2)=8$.\nSo $AB=\\begin{pmatrix}9&5\\\\10&8\\end{pmatrix}$.",
   "MATH-MD-1062": "Expand along the first row: $5(4\\cdot2-(-4)\\cdot5)-4(1\\cdot2-(-4)\\cdot2)+(-1)(1\\cdot5-4\\cdot2)$.\n$=5(28)-4(10)+(-1)(-3)=140-40+3=103$.",
   "MATH-MD-1065": "A matrix is singular when its determinant is zero.\n$|A|=k-(3)(4)=k-12=0$, so $k=12$.",
-  "MATH-MD-1077": "Expand along the first row: $(-1)(-3\\cdot(-1)-2\\cdot1)-(-2)(5\\cdot(-1)-2\\cdot2)+4(5\\cdot1-(-3)\\cdot2)$.\n$=(-1)(1)-(-2)(-9)+4(11)=-1-18+44=25$."
+  "MATH-MD-1069": "$AA^{-1}=I$, so $|A|\\,|A^{-1}|=|I|=1$.\n$|A^{-1}|=\\dfrac{1}{|A|}=\\dfrac{1}{2}$.",
+  "MATH-MD-1077": "Expand along the first row: $(-1)(-3\\cdot(-1)-2\\cdot1)-(-2)(5\\cdot(-1)-2\\cdot2)+4(5\\cdot1-(-3)\\cdot2)$.\n$=(-1)(1)-(-2)(-9)+4(11)=-1-18+44=25$.",
+  "MATH-MD-1083": "$D=\\begin{vmatrix}1&4\\\\2&-4\\end{vmatrix}=1(-4)-(4)(2)=-12$.\n$D_y=\\begin{vmatrix}1&16\\\\2&-28\\end{vmatrix}=1(-28)-(16)(2)=-60$, so $y=\\dfrac{D_y}{D}=\\dfrac{-60}{-12}=5$."
 }

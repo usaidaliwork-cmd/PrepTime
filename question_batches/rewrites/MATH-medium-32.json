@@ -1,5 +1,37 @@
 [
   {
+    "id": "MATH-SS-1138",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{29}k^3$.",
+    "options": [
+      "$189226$",
+      "$\\dfrac{189225}{2}$",
+      "$189222$",
+      "$189225$"
+    ],
+    "answer": "D",
+    "solution": "Use $\\sum_{k=1}^{n}k^3=\\left(\\dfrac{n(n+1)}{2}\\right)^2$ with $n=29$.\n$\\dfrac{29\\cdot30}{2}=435$, and $435^2=189225$."
+  },
+  {
+    "id": "MATH-SS-1139",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{16}k^3$.",
+    "options": [
+      "$18495$",
+      "$18499$",
+      "$55488$",
+      "$18496$"
+    ],
+    "answer": "D",
+    "solution": "Use $\\sum_{k=1}^{n}k^3=\\left(\\dfrac{n(n+1)}{2}\\right)^2$ with $n=16$.\n$\\dfrac{16\\cdot17}{2}=136$, and $136^2=18496$."
+  },
+  {
     "id": "MATH-SS-1140",
     "topic": "Sequences & Series",
     "subtopic": "Convergence of series",
@@ -14,6 +46,22 @@
     ],
     "answer": "A",
     "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $\\dfrac{1}{4}$, $-3$, $2$, $-2$.\nOnly $r=\\dfrac{1}{4}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1146",
+    "topic": "Sequences & Series",
+    "subtopic": "Arithmetic progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How many terms are there in the arithmetic progression $6,5,4,\\ldots,-27$?",
+    "options": [
+      "$\\dfrac{1}{34}$",
+      "$36$",
+      "$102$",
+      "$34$"
+    ],
+    "answer": "D",
+    "solution": "Here $a=6$, $d=5-6=-1$ and the last term $l=-27$.\nFrom $l=a+(n-1)d$: $-27=6-(n-1)$, so $n-1=33$ and $n=34$."
   },
   {
     "id": "MATH-SS-1148",
@@ -96,6 +144,22 @@
     "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $\\dfrac{1}{3}$, $2$, $3$, $-1$.\nOnly $r=\\dfrac{1}{3}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
   },
   {
+    "id": "MATH-SS-1155",
+    "topic": "Sequences & Series",
+    "subtopic": "Means",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If 3 arithmetic means are inserted between 15 and 27, find the first mean.",
+    "options": [
+      "$9$",
+      "$18$",
+      "$19$",
+      "$15$"
+    ],
+    "answer": "B",
+    "solution": "Inserting 3 means gives 5 terms: $15,\\ \\_,\\ \\_,\\ \\_,\\ 27$, so $27=15+4d$.\n$d=\\dfrac{12}{4}=3$, so the first mean is $15+3=18$."
+  },
+  {
     "id": "MATH-SS-1156",
     "topic": "Sequences & Series",
     "subtopic": "Applications of sequences",
@@ -144,6 +208,22 @@
     "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $\\dfrac{3}{2}$, $\\dfrac{1}{2}$, $2$, $-3$.\nOnly $r=\\dfrac{1}{2}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
   },
   {
+    "id": "MATH-SS-1163",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Logs are stacked so that the bottom row has 12 logs and each row above has one fewer, up to a single log on top. How many logs are there in total?",
+    "options": [
+      "$39$",
+      "$156$",
+      "$78$",
+      "$77$"
+    ],
+    "answer": "C",
+    "solution": "The rows hold $12,11,\\ldots,1$ logs, so the total is $1+2+\\cdots+12$.\n$\\dfrac{n(n+1)}{2}=\\dfrac{12\\cdot13}{2}=78$."
+  },
+  {
     "id": "MATH-SS-1166",
     "topic": "Sequences & Series",
     "subtopic": "Convergence of series",
@@ -176,6 +256,22 @@
     "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $-3$, $2$, $\\dfrac{3}{2}$, $\\dfrac{1}{2}$.\nOnly $r=\\dfrac{1}{2}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
   },
   {
+    "id": "MATH-SS-1170",
+    "topic": "Sequences & Series",
+    "subtopic": "Arithmetic progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In an arithmetic progression the 13th term is 28 and the common difference is 2. Find the first term.",
+    "options": [
+      "$8$",
+      "$4$",
+      "$3$",
+      "$-4$"
+    ],
+    "answer": "B",
+    "solution": "Use $a_n=a+(n-1)d$ with $n=13$, $a_{13}=28$, $d=2$.\n$28=a+12\\times2$, so $a=28-24=4$."
+  },
+  {
     "id": "MATH-SS-1171",
     "topic": "Sequences & Series",
     "subtopic": "Convergence of series",
@@ -190,6 +286,38 @@
     ],
     "answer": "B",
     "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $-2$, $-\\dfrac{1}{3}$, $\\dfrac{5}{2}$, $-1$.\nOnly $r=-\\dfrac{1}{3}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1172",
+    "topic": "Sequences & Series",
+    "subtopic": "Infinite geometric series",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the sum to infinity of the series $12+\\dfrac{12}{5}+\\dfrac{12}{25}+\\cdots$",
+    "options": [
+      "$10$",
+      "$15$",
+      "$60$",
+      "$\\dfrac{72}{5}$"
+    ],
+    "answer": "B",
+    "solution": "Each term is $\\dfrac15$ of the one before, so $a=12$ and $r=\\dfrac15$; since $|r|<1$ the sum exists.\n$S_\\infty=\\dfrac{a}{1-r}=\\dfrac{12}{4/5}=12\\times\\dfrac54=15$."
+  },
+  {
+    "id": "MATH-SS-1174",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Logs are stacked so that the bottom row has 15 logs and each row above has one fewer, up to a single log on top. How many logs are there in total?",
+    "options": [
+      "$-120$",
+      "$\\dfrac{1}{120}$",
+      "$60$",
+      "$120$"
+    ],
+    "answer": "D",
+    "solution": "The rows hold $15,14,\\ldots,1$ logs, so the total is $1+2+\\cdots+15$.\n$\\dfrac{n(n+1)}{2}=\\dfrac{15\\cdot16}{2}=120$."
   },
   {
     "id": "MATH-SS-1175",
@@ -222,6 +350,22 @@
     ],
     "answer": "B",
     "solution": "Split the sum: $\\sum(2k-2)=2\\sum k-2\\cdot n$, with $\\sum_{k=1}^{13}k=\\dfrac{13\\cdot14}{2}=91$.\n$2(91)-2(13)=182-26=156$."
+  },
+  {
+    "id": "MATH-SS-1179",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{15}k^3$.",
+    "options": [
+      "$14399$",
+      "$14400$",
+      "$14403$",
+      "$14397$"
+    ],
+    "answer": "B",
+    "solution": "Use $\\sum_{k=1}^{n}k^3=\\left(\\dfrac{n(n+1)}{2}\\right)^2$ with $n=15$.\n$\\dfrac{15\\cdot16}{2}=120$, and $120^2=14400$."
   },
   {
     "id": "MATH-SS-1181",

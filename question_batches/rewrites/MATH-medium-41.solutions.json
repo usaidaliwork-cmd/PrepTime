@@ -1,14 +1,27 @@
 {
   "MATH-TR-1480": "The height is opposite the angle and the distance is adjacent, so $\\tan30^\\circ=\\dfrac{h}{12}$.\n$h=12\\tan30^\\circ=12\\times\\dfrac{1}{\\sqrt{3}}=4\\sqrt{3}\\text{ m}$.",
+  "MATH-TR-1481": "$1-\\sin^2\\theta=\\cos^2\\theta$.\nSo $\\dfrac{\\cos^2\\theta}{\\cos\\theta}=\\cos\\theta$.",
   "MATH-TR-1485": "Area of a triangle from two sides and the angle between them: $\\Delta=\\dfrac12ab\\sin C$.\n$\\Delta=\\dfrac12\\times8\\times13\\times\\dfrac{\\sqrt{3}}{2}=26\\sqrt{3}\\text{ cm}^2$.",
+  "MATH-TR-1488": "$\\tan(A-B)=\\dfrac{\\tan A-\\tan B}{1+\\tan A\\tan B}$.\nTop: $\\dfrac{3}{5}-\\dfrac{5}{4}=-\\dfrac{13}{20}$. Bottom: $1+\\dfrac{3}{4}=\\dfrac{7}{4}$.\nSo $\\tan(A-B)=-\\dfrac{13}{35}$.",
+  "MATH-TR-1489": "$a\\sin x+b\\cos x$ can be written as $R\\sin(x+\\alpha)$ with $R=\\sqrt{a^2+b^2}$, so it runs from $-R$ to $R$.\n$R=\\sqrt{576+49}=\\sqrt{625}=25$, so the maximum is $25$.",
   "MATH-TR-1494": "Arc length uses the angle in radians: $60^\\circ=60\\times\\dfrac{\\pi}{180}=\\dfrac{\\pi}{3}$.\n$l=r\\theta=4\\times\\dfrac{\\pi}{3}=\\dfrac{4\\pi}{3}\\text{ cm}$.",
   "MATH-TR-1495": "The height is opposite the angle and the distance is adjacent, so $\\tan60^\\circ=\\dfrac{h}{12}$.\n$h=12\\tan60^\\circ=12\\times\\sqrt{3}=12\\sqrt{3}\\text{ m}$.",
   "MATH-TR-1497": "The string is the hypotenuse and the height is opposite the angle: $\\sin60^\\circ=\\dfrac{40}{L}$.\n$L=\\dfrac{40}{\\sin60^\\circ}=\\dfrac{40}{\\dfrac{\\sqrt{3}}{2}}=\\dfrac{80\\sqrt{3}}{3}\\text{ m}$.",
+  "MATH-TR-1499": "$\\cos\\theta$ repeats every $2\\pi$, so $\\cos(bx)$ repeats every $\\dfrac{2\\pi}{|b|}$ (the amplitude and the shift do not matter).\nHere $b=2$, so the period is $\\dfrac{2\\pi}{2}=\\pi$.",
+  "MATH-TR-1500": "$\\sin\\theta$ repeats every $2\\pi$, so $\\sin(bx)$ repeats every $\\dfrac{2\\pi}{|b|}$ (the amplitude and the shift do not matter).\nHere $b=3$, so the period is $\\dfrac{2\\pi}{3}=\\dfrac{2\\pi}{3}$.",
+  "MATH-TR-1503": "$\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}$.\nTop: $\\dfrac{2}{3}+\\dfrac{1}{5}=\\dfrac{13}{15}$. Bottom: $1-\\dfrac{2}{15}=\\dfrac{13}{15}$.\nSo $\\tan(A+B)=1$.",
+  "MATH-TR-1508": "$\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}$.\nTop: $\\dfrac{1}{2}+\\dfrac{5}{6}=\\dfrac{4}{3}$. Bottom: $1-\\dfrac{5}{12}=\\dfrac{7}{12}$.\nSo $\\tan(A+B)=\\dfrac{16}{7}$.",
   "MATH-TR-1513": "Semi-perimeter $s=\\dfrac{14+30+40}{2}=42$.\n$\\Delta=\\sqrt{s(s-a)(s-b)(s-c)}=\\sqrt{42\\cdot28\\cdot12\\cdot2}=\\sqrt{28224}=168\\text{ cm}^2$.",
+  "MATH-TR-1517": "The subtraction formula is $\\cos(A-B)=\\cos A\\cos B+\\sin A\\sin B$ (cosine formulas flip the sign).\nCheck with $A=B$: $\\cos0=1=\\cos^2A+\\sin^2A$.",
   "MATH-TR-1518": "Arc length uses the angle in radians: $90^\\circ=90\\times\\dfrac{\\pi}{180}=\\dfrac{\\pi}{2}$.\n$l=r\\theta=13\\times\\dfrac{\\pi}{2}=\\dfrac{13\\pi}{2}\\text{ cm}$.",
+  "MATH-TR-1519": "Start from $\\cos2\\theta=\\cos^2\\theta-\\sin^2\\theta$ and replace $\\cos^2\\theta$ with $1-\\sin^2\\theta$.\n$\\cos2\\theta=1-\\sin^2\\theta-\\sin^2\\theta=1-2\\sin^2\\theta$.",
   "MATH-TR-1521": "Use the law of cosines for the angle: $\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}$.\n$\\cos C=\\dfrac{9+25-49}{2(3)(5)}=\\dfrac{-15}{30}=-\\dfrac{1}{2}$.\nSo $C=120^\\circ$.",
+  "MATH-TR-1528": "$\\sin\\theta$ repeats every $2\\pi$, so $\\sin(bx)$ repeats every $\\dfrac{2\\pi}{|b|}$ (the amplitude and the shift do not matter).\nHere $b=4$, so the period is $\\dfrac{2\\pi}{4}=\\dfrac{\\pi}{2}$.",
   "MATH-TR-1531": "Law of sines: $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}$, so $b=\\dfrac{a\\sin B}{\\sin A}$.\n$b=\\dfrac{2\\times\\dfrac{\\sqrt{3}}{2}}{\\dfrac{1}{2}}=2\\sqrt{3}\\text{ cm}$.",
   "MATH-TR-1539": "Arc length uses the angle in radians: $60^\\circ=60\\times\\dfrac{\\pi}{180}=\\dfrac{\\pi}{3}$.\n$l=r\\theta=18\\times\\dfrac{\\pi}{3}=6\\pi\\text{ cm}$.",
   "MATH-TR-1545": "Semi-perimeter $s=\\dfrac{8+29+35}{2}=36$.\n$\\Delta=\\sqrt{s(s-a)(s-b)(s-c)}=\\sqrt{36\\cdot28\\cdot7\\cdot1}=\\sqrt{7056}=84\\text{ cm}^2$.",
-  "MATH-TR-1551": "The pole, its shadow and the sun's ray form a right triangle, with the angle $30^\\circ$ at the tip of the shadow.\n$\\tan30^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{12}{\\tan30^\\circ}=\\dfrac{12}{\\dfrac{1}{\\sqrt{3}}}=12\\sqrt{3}\\text{ m}$."
+  "MATH-TR-1547": "Sum-to-product: $\\sin C-\\sin D=2\\cos\\dfrac{C+D}{2}\\sin\\dfrac{C-D}{2}$.\nCheck with $C=90^\\circ$, $D=-90^\\circ$: left $=2$; right $=2\\cos0\\sin90^\\circ=2$.",
+  "MATH-TR-1549": "$1+\\tan^2\\theta=\\sec^2\\theta=\\dfrac{1}{\\cos^2\\theta}$.\nSo the expression is $\\dfrac{1}{\\cos^2\\theta}\\times\\cos^2\\theta=1$.",
+  "MATH-TR-1551": "The pole, its shadow and the sun's ray form a right triangle, with the angle $30^\\circ$ at the tip of the shadow.\n$\\tan30^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{12}{\\tan30^\\circ}=\\dfrac{12}{\\dfrac{1}{\\sqrt{3}}}=12\\sqrt{3}\\text{ m}$.",
+  "MATH-TR-1554": "Put $B=A=\\theta$ in $\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B$.\n$\\sin2\\theta=\\sin\\theta\\cos\\theta+\\cos\\theta\\sin\\theta=2\\sin\\theta\\cos\\theta$."
 }

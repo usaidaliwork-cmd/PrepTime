@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-PR-1034",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Selections",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the number of diagonals of a polygon with 9 sides.",
+    "options": [
+      "$81$",
+      "$27$",
+      "$\\dfrac{1}{27}$",
+      "$28$"
+    ],
+    "answer": "B",
+    "solution": "Any 2 of the $9$ vertices give a line segment: $\\binom{9}{2}=36$. Of these, $9$ are sides.\nDiagonals $=36-9=27$ (the formula $\\dfrac{n(n-3)}{2}$)."
+  },
+  {
+    "id": "MATH-PR-1037",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Probability rules",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $P(A)=\\dfrac{1}{2}$, $P(B)=\\dfrac{2}{5}$ and $P(A\\cap B)=\\dfrac{3}{10}$, find $P(A\\cup B)$.",
+    "options": [
+      "$\\dfrac{3}{5}$",
+      "$\\dfrac{6}{5}$",
+      "$\\dfrac{9}{10}$",
+      "$\\dfrac{1}{5}$"
+    ],
+    "answer": "A",
+    "solution": "Addition rule: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$ (the overlap is counted in both, so take it off once).\n$\\dfrac{1}{2}+\\dfrac{2}{5}-\\dfrac{3}{10}=\\dfrac{3}{5}$."
+  },
+  {
+    "id": "MATH-PR-1038",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Probability",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A card is drawn from a well-shuffled pack of 52 cards. Find the probability that it is a red card.",
+    "options": [
+      "$\\dfrac{5}{2}$",
+      "$\\dfrac{1}{2}$",
+      "$1$",
+      "$-\\dfrac{5}{2}$"
+    ],
+    "answer": "B",
+    "solution": "A pack has 52 equally likely cards, of which 26 (hearts and diamonds) are red.\n$P(\\text{red})=\\dfrac{26}{52}=\\dfrac12$."
+  },
+  {
+    "id": "MATH-PR-1039",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Probability",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "If the probability that an event occurs is $\\dfrac{9}{10}$, find the probability that it does not occur.",
+    "options": [
+      "$\\dfrac{1}{20}$",
+      "$\\dfrac{21}{10}$",
+      "$\\dfrac{1}{10}$",
+      "$-\\dfrac{9}{10}$"
+    ],
+    "answer": "C",
+    "solution": "An event either happens or it does not, so the two probabilities add to 1: $P(\\bar A)=1-P(A)$.\n$P(\\bar A)=1-\\dfrac{9}{10}=\\dfrac{1}{10}$."
+  },
+  {
+    "id": "MATH-PR-1041",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Selections",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "There are 9 people at a party and each shakes hands with every other person once. How many handshakes occur?",
+    "options": [
+      "$36$",
+      "$33$",
+      "$39$",
+      "$38$"
+    ],
+    "answer": "A",
+    "solution": "Each handshake is a choice of 2 people out of 9, order not mattering.\n$\\binom{9}{2}=\\dfrac{9\\times8}{2}=36$."
+  },
+  {
+    "id": "MATH-PR-1043",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Arrangements",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In how many ways can the letters of the word ISLAMABAD be arranged?",
+    "options": [
+      "$60479$",
+      "$-60480$",
+      "$60480$",
+      "$60482$"
+    ],
+    "answer": "C",
+    "solution": "ISLAMABAD has 9 letters, with A appearing 3 times and the rest different.\nSwapping the A's gives the same word, so divide by $3!$: $\\dfrac{9!}{3!}=\\dfrac{362880}{6}=60480$."
+  },
+  {
+    "id": "MATH-PR-1044",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Arrangements",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In how many ways can 7 different books be arranged on a shelf?",
+    "options": [
+      "$5040$",
+      "$\\dfrac{1}{5040}$",
+      "$5038$",
+      "$-5040$"
+    ],
+    "answer": "A",
+    "solution": "The first place has $7$ choices, the next $6$, and so on down to 1.\n$7!=7\\times6\\times5\\times4\\times3\\times2\\times1=5040$."
+  },
+  {
+    "id": "MATH-PR-1046",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Selections",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A committee of 2 men and 3 women is to be formed from 7 men and 4 women. In how many ways can this be done?",
+    "options": [
+      "$87$",
+      "$84$",
+      "$83$",
+      "$168$"
+    ],
+    "answer": "B",
+    "solution": "Choose the men and the women separately, then multiply (each choice of men goes with each choice of women).\n$\\binom{7}{2}\\times\\binom{4}{3}=21\\times4=84$."
+  },
+  {
+    "id": "MATH-PR-1047",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Probability rules",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $P(A)=\\dfrac{1}{2}$, $P(B)=\\dfrac{3}{10}$ and $P(A\\cap B)=\\dfrac{3}{10}$, find $P(A\\cup B)$.",
+    "options": [
+      "$\\dfrac{11}{10}$",
+      "$\\dfrac{3}{20}$",
+      "$\\dfrac{4}{5}$",
+      "$\\dfrac{1}{2}$"
+    ],
+    "answer": "D",
+    "solution": "Addition rule: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$ (the overlap is counted in both, so take it off once).\n$\\dfrac{1}{2}+\\dfrac{3}{10}-\\dfrac{3}{10}=\\dfrac{1}{2}$."
+  },
+  {
+    "id": "MATH-PR-1049",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Selections",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A committee of 3 men and 2 women is to be formed from 8 men and 4 women. In how many ways can this be done?",
+    "options": [
+      "$-336$",
+      "$333$",
+      "$334$",
+      "$336$"
+    ],
+    "answer": "D",
+    "solution": "Choose the men and the women separately, then multiply (each choice of men goes with each choice of women).\n$\\binom{8}{3}\\times\\binom{4}{2}=56\\times6=336$."
+  },
+  {
+    "id": "MATH-PR-1051",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Arrangements",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How many 3-digit numbers can be formed from the digits $1$ to $4$ without repetition?",
+    "options": [
+      "$12$",
+      "$24$",
+      "$25$",
+      "$-24$"
+    ],
+    "answer": "B",
+    "solution": "Without repetition: 4 choices for the hundreds digit, then 3 for the tens, then 2 for the units.\n$4\\times3\\times2=24$ (this is ${}^{4}P_{3}$)."
+  },
+  {
+    "id": "MATH-PR-1052",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Arrangements",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In how many ways can 7 people be seated around a circular table?",
+    "options": [
+      "$5040$",
+      "$720$",
+      "$719$",
+      "$-720$"
+    ],
+    "answer": "B",
+    "solution": "Around a table only the positions relative to each other matter, so fix one person's seat and arrange the rest.\nThe other $6$ can be arranged in $(7-1)!=6!=720$ ways."
+  },
+  {
+    "id": "MATH-PR-1054",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Selections",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "There are 11 people at a party and each shakes hands with every other person once. How many handshakes occur?",
+    "options": [
+      "$55$",
+      "$-55$",
+      "$53$",
+      "$54$"
+    ],
+    "answer": "A",
+    "solution": "Each handshake is a choice of 2 people out of 11, order not mattering.\n$\\binom{11}{2}=\\dfrac{11\\times10}{2}=55$."
+  },
+  {
+    "id": "MATH-PR-1055",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Arrangements",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In how many ways can 5 different books be arranged on a shelf?",
+    "options": [
+      "$119$",
+      "$120$",
+      "$\\dfrac{1}{120}$",
+      "$118$"
+    ],
+    "answer": "B",
+    "solution": "The first place has $5$ choices, the next $4$, and so on down to 1.\n$5!=5\\times4\\times3\\times2\\times1=120$."
+  },
+  {
+    "id": "MATH-PR-1056",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Selections",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "There are 7 people at a party and each shakes hands with every other person once. How many handshakes occur?",
+    "options": [
+      "$63$",
+      "$-21$",
+      "$21$",
+      "$20$"
+    ],
+    "answer": "C",
+    "solution": "Each handshake is a choice of 2 people out of 7, order not mattering.\n$\\binom{7}{2}=\\dfrac{7\\times6}{2}=21$."
+  },
+  {
+    "id": "MATH-PR-1058",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Arrangements",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In how many ways can 5 people be seated around a circular table?",
+    "options": [
+      "$22$",
+      "$24$",
+      "$12$",
+      "$120$"
+    ],
+    "answer": "B",
+    "solution": "Around a table only the positions relative to each other matter, so fix one person's seat and arrange the rest.\nThe other $4$ can be arranged in $(5-1)!=4!=24$ ways."
+  },
+  {
+    "id": "MATH-PR-1059",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Selections",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the number of diagonals of a polygon with 6 sides.",
+    "options": [
+      "$15$",
+      "$9$",
+      "$11$",
+      "$18$"
+    ],
+    "answer": "B",
+    "solution": "Any 2 of the $6$ vertices give a line segment: $\\binom{6}{2}=15$. Of these, $6$ are sides.\nDiagonals $=15-6=9$ (the formula $\\dfrac{n(n-3)}{2}$)."
+  },
+  {
+    "id": "MATH-PR-1064",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Arrangements",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How many 2-digit codes can be formed using the digits $1$ to $5$ if repetition is allowed?",
+    "options": [
+      "$26$",
+      "$25$",
+      "$-25$",
+      "$27$"
+    ],
+    "answer": "B",
+    "solution": "With repetition allowed, each of the 2 places can be any of the 5 digits.\n$5\\times5=5^2=25$."
+  },
+  {
+    "id": "MATH-PR-1067",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Probability rules",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $P(A)=\\dfrac{3}{5}$, $P(B)=\\dfrac{3}{5}$ and $P(A\\cap B)=\\dfrac{2}{5}$, find $P(A\\cup B)$.",
+    "options": [
+      "$\\dfrac{6}{5}$",
+      "$\\dfrac{4}{5}$",
+      "$\\dfrac{9}{25}$",
+      "$\\dfrac{1}{5}$"
+    ],
+    "answer": "B",
+    "solution": "Addition rule: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$ (the overlap is counted in both, so take it off once).\n$\\dfrac{3}{5}+\\dfrac{3}{5}-\\dfrac{2}{5}=\\dfrac{4}{5}$."
+  },
+  {
+    "id": "MATH-PR-1069",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Selections",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the number of diagonals of a polygon with 7 sides.",
+    "options": [
+      "$\\dfrac{1}{14}$",
+      "$16$",
+      "$42$",
+      "$14$"
+    ],
+    "answer": "D",
+    "solution": "Any 2 of the $7$ vertices give a line segment: $\\binom{7}{2}=21$. Of these, $7$ are sides.\nDiagonals $=21-7=14$ (the formula $\\dfrac{n(n-3)}{2}$)."
+  },
+  {
+    "id": "MATH-PR-1071",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Selections",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A committee of 1 men and 1 women is to be formed from 7 men and 5 women. In how many ways can this be done?",
+    "options": [
+      "$34$",
+      "$35$",
+      "$\\dfrac{35}{2}$",
+      "$\\dfrac{1}{35}$"
+    ],
+    "answer": "B",
+    "solution": "Choose the men and the women separately, then multiply (each choice of men goes with each choice of women).\n$\\binom{7}{1}\\times\\binom{5}{1}=7\\times5=35$."
+  },
+  {
+    "id": "MATH-PR-1073",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Probability rules",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $P(A)=\\dfrac{2}{5}$, $P(B)=\\dfrac{2}{5}$ and $P(A\\cap B)=\\dfrac{1}{10}$, find $P(A\\cup B)$.",
+    "options": [
+      "$\\dfrac{7}{10}$",
+      "$\\dfrac{4}{5}$",
+      "$\\dfrac{3}{10}$",
+      "$\\dfrac{4}{25}$"
+    ],
+    "answer": "A",
+    "solution": "Addition rule: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$ (the overlap is counted in both, so take it off once).\n$\\dfrac{2}{5}+\\dfrac{2}{5}-\\dfrac{1}{10}=\\dfrac{7}{10}$."
+  },
+  {
+    "id": "MATH-PR-1075",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Probability",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Two independent events $A$ and $B$ have $P(A)=\\dfrac{1}{5}$ and $P(B)=\\dfrac{3}{10}$. Find $P(A\\cap B)$.",
+    "options": [
+      "$\\dfrac{3}{50}$",
+      "$-\\dfrac{47}{50}$",
+      "$-\\dfrac{97}{50}$",
+      "$-\\dfrac{3}{50}$"
+    ],
+    "answer": "A",
+    "solution": "For independent events the probability of both is the product: $P(A\\cap B)=P(A)P(B)$.\n$\\dfrac15\\times\\dfrac{3}{10}=\\dfrac{3}{50}$."
+  },
+  {
+    "id": "MATH-PR-1082",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Selections",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A committee of 2 men and 1 women is to be formed from 5 men and 6 women. In how many ways can this be done?",
+    "options": [
+      "$60$",
+      "$165$",
+      "$63$",
+      "$58$"
+    ],
+    "answer": "A",
+    "solution": "Choose the men and the women separately, then multiply (each choice of men goes with each choice of women).\n$\\binom{5}{2}\\times\\binom{6}{1}=10\\times6=60$."
+  },
+  {
+    "id": "MATH-PR-1086",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Selections",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the number of diagonals of a polygon with 10 sides.",
+    "options": [
+      "$35$",
+      "$33$",
+      "$37$",
+      "$32$"
+    ],
+    "answer": "A",
+    "solution": "Any 2 of the $10$ vertices give a line segment: $\\binom{10}{2}=45$. Of these, $10$ are sides.\nDiagonals $=45-10=35$ (the formula $\\dfrac{n(n-3)}{2}$)."
+  }
+]

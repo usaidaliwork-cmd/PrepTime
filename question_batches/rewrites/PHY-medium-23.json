@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-SS-1011",
+    "topic": "Electronics & Solid State",
+    "subtopic": "applied solid state",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "Pure silicon is made more conductive for use in a chip by",
+    "options": [
+      "melting it",
+      "coating it with plastic",
+      "doping it with impurity atoms",
+      "cooling it to absolute zero"
+    ],
+    "answer": "C",
+    "solution": "Pure silicon has very few free charge carriers at room temperature.\nAdding tiny amounts of impurity atoms (doping) supplies extra electrons (n-type, e.g. phosphorus) or holes (p-type, e.g. boron), so it conducts much better."
+  },
+  {
+    "id": "PHY-SS-1014",
+    "topic": "Electronics & Solid State",
+    "subtopic": "unit cell",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the approximate packing fraction of a body-centred cubic structure (as a percentage)?",
+    "options": [
+      "78%",
+      "68%",
+      "100%",
+      "34%"
+    ],
+    "answer": "B",
+    "solution": "A bcc cell holds 2 atoms, and they touch along the body diagonal: 4r = a√3.\nPacking fraction = 2 × (4/3)πr³ ÷ a³ = √3π/8 ≈ 0.68, i.e. about 68%."
+  },
+  {
+    "id": "PHY-SS-1018",
+    "topic": "Electronics & Solid State",
+    "subtopic": "solid state formulas",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Bragg's law for X-ray diffraction from crystal planes is",
+    "options": [
+      "d = 2nλ sinθ",
+      "d sinθ = nλ",
+      "2d cosθ = nλ",
+      "2d sinθ = nλ"
+    ],
+    "answer": "D",
+    "solution": "Rays reflected from neighbouring planes a distance d apart have a path difference of 2d sinθ.\nThey reinforce when this is a whole number of wavelengths: 2d sinθ = nλ."
+  },
+  {
+    "id": "PHY-SS-1020",
+    "topic": "Electronics & Solid State",
+    "subtopic": "applied solid state",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A thermistor made from a semiconductor is used in a digital thermometer because its resistance",
+    "options": [
+      "depends only on pressure",
+      "is zero",
+      "changes sharply with temperature",
+      "stays constant"
+    ],
+    "answer": "C",
+    "solution": "In a semiconductor, heating frees many more charge carriers, so the resistance falls sharply as temperature rises.\nThat large, steady change makes a thermistor a sensitive temperature sensor."
+  },
+  {
+    "id": "PHY-SS-1023",
+    "topic": "Electronics & Solid State",
+    "subtopic": "solid state formulas",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The density of a cubic crystal with z atoms per cell, molar mass M and edge a is",
+    "options": [
+      "N_A/(zMa³)",
+      "zM/(N_A a³)",
+      "zMa³/N_A",
+      "M N_A/(z a³)"
+    ],
+    "answer": "B",
+    "solution": "Mass of one cell = z atoms × (M/N_A) per atom; volume of the cell = a³.\nDensity = mass/volume = zM/(N_A a³)."
+  },
+  {
+    "id": "PHY-SS-1027",
+    "topic": "Electronics & Solid State",
+    "subtopic": "band gap and photon",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A semiconductor has an energy band gap of 1.4 eV. What is the longest wavelength of light that can excite an electron across the gap? (hc = 1240 eV·nm.)",
+    "options": [
+      "443 nm",
+      "868 nm",
+      "886 nm",
+      "1770 nm"
+    ],
+    "answer": "C",
+    "solution": "The longest wavelength that can cross the gap has photon energy exactly E_g: λ = hc/E_g.\nλ = 1240/1.4 ≈ 886 nm."
+  },
+  {
+    "id": "PHY-VM-1002",
+    "topic": "Vectors & Measurements",
+    "subtopic": "displacement problem",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A cyclist rides 3 m east and then 4 m north. What is the magnitude of the total displacement from the starting point?",
+    "options": [
+      "12 m",
+      "7 m",
+      "5 m",
+      "1 m"
+    ],
+    "answer": "C",
+    "solution": "East and north are at right angles, so use Pythagoras.\nd = √(3² + 4²) = √(9 + 16) = √25 = 5 m.\n(7 m is the distance travelled, not the displacement.)"
+  },
+  {
+    "id": "PHY-VM-1003",
+    "topic": "Vectors & Measurements",
+    "subtopic": "cross product magnitude",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Two vectors of magnitudes 6 and 3 have an angle of 30° between them. What is the magnitude of their cross product A × B?",
+    "options": [
+      "36",
+      "9",
+      "15.6",
+      "18"
+    ],
+    "answer": "B",
+    "solution": "Magnitude of a cross product: |A × B| = AB sinθ.\n|A × B| = 6 × 3 × sin30° = 18 × 0.5 = 9."
+  },
+  {
+    "id": "PHY-VM-1004",
+    "topic": "Vectors & Measurements",
+    "subtopic": "dot product",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If A = (0i + 5j + 3k) and B = (-3i + 5j + 0k), what is A·B?",
+    "options": [
+      "10",
+      "23",
+      "25",
+      "75"
+    ],
+    "answer": "C",
+    "solution": "Dot product: A·B = AxBx + AyBy + AzBz.\nA·B = 0 × (−3) + 5 × 5 + 3 × 0 = 0 + 25 + 0 = 25."
+  },
+  {
+    "id": "PHY-VM-1005",
+    "topic": "Vectors & Measurements",
+    "subtopic": "cross product magnitude",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Two vectors of magnitudes 4 and 9 have an angle of 150° between them. What is the magnitude of their cross product A × B?",
+    "options": [
+      "72",
+      "18",
+      "36",
+      "13"
+    ],
+    "answer": "B",
+    "solution": "Magnitude of a cross product: |A × B| = AB sinθ.\nsin150° = sin30° = 0.5, so |A × B| = 4 × 9 × 0.5 = 18."
+  },
+  {
+    "id": "PHY-VM-1011",
+    "topic": "Vectors & Measurements",
+    "subtopic": "units and dimensions",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the momentum?",
+    "options": [
+      "p = ma",
+      "p = mv",
+      "p = mv²",
+      "p = m/v"
+    ],
+    "answer": "B",
+    "solution": "Momentum is the product of mass and velocity.\np = mv, a vector in the direction of the velocity (unit kg·m/s)."
+  },
+  {
+    "id": "PHY-VM-1015",
+    "topic": "Vectors & Measurements",
+    "subtopic": "units and dimensions",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of area?",
+    "options": [
+      "ML⁻³",
+      "L²",
+      "T",
+      "J"
+    ],
+    "answer": "B",
+    "solution": "Area is length × length (for example, length × breadth of a rectangle).\n[A] = L × L = L² (unit m²)."
+  },
+  {
+    "id": "PHY-VM-1021",
+    "topic": "Vectors & Measurements",
+    "subtopic": "river crossing",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A boat heads straight across a 120 m wide river at 12 m/s relative to the water while the river flows at 5 m/s. How long does the crossing take?",
+    "options": [
+      "1440 s",
+      "9.23 s",
+      "10 s",
+      "24 s"
+    ],
+    "answer": "C",
+    "solution": "Only the velocity across the river carries the boat to the far bank; the current just carries it downstream.\nt = width/cross speed = 120/12 = 10 s."
+  },
+  {
+    "id": "PHY-VM-1022",
+    "topic": "Vectors & Measurements",
+    "subtopic": "screw gauge / vernier",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A screw gauge has a pitch of 1.0 mm and 100 divisions on its circular scale. The main scale reads 7.0 mm and the circular scale reading is 76. Assuming no zero error, what is the diameter of the wire?",
+    "options": [
+      "7.76 mm",
+      "83.0 mm",
+      "7.0 mm",
+      "14.6 mm"
+    ],
+    "answer": "A",
+    "solution": "Least count = pitch/number of divisions = 1.0/100 = 0.01 mm.\nReading = main scale + circular reading × least count = 7.0 + 76 × 0.01 = 7.0 + 0.76 = 7.76 mm."
+  },
+  {
+    "id": "PHY-VM-1023",
+    "topic": "Vectors & Measurements",
+    "subtopic": "resultant at an angle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Two forces of 8 N and 10 N act at the same point with an angle of 90° between them. What is the magnitude of their resultant?",
+    "options": [
+      "2 N",
+      "80 N",
+      "18 N",
+      "12.8 N"
+    ],
+    "answer": "D",
+    "solution": "At 90° the forces are perpendicular, so the resultant is R = √(A² + B²).\nR = √(8² + 10²) = √(64 + 100) = √164 ≈ 12.8 N."
+  },
+  {
+    "id": "PHY-VM-1027",
+    "topic": "Vectors & Measurements",
+    "subtopic": "components",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A force of 40 N acts at 45° above the horizontal. What is its vertical component?",
+    "options": [
+      "28.3 N",
+      "20 N",
+      "40 N",
+      "56.6 N"
+    ],
+    "answer": "A",
+    "solution": "The vertical component is the side opposite the angle: F_y = F sinθ.\nF_y = 40 × sin45° = 40 × 0.707 ≈ 28.3 N."
+  },
+  {
+    "id": "PHY-VM-1030",
+    "topic": "Vectors & Measurements",
+    "subtopic": "simplest radical form",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A particle's position vector in a plane is r = (8i + 8j) m. What is the magnitude of this vector in simplest radical form?",
+    "options": [
+      "8√2 m",
+      "16 m",
+      "√16 m",
+      "8 m"
+    ],
+    "answer": "A",
+    "solution": "|r| = √(x² + y²) = √(8² + 8²) = √128.\n√128 = √(64 × 2) = 8√2 m."
+  },
+  {
+    "id": "PHY-VM-1032",
+    "topic": "Vectors & Measurements",
+    "subtopic": "units and dimensions",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the work?",
+    "options": [
+      "W = Fd cosθ",
+      "W = F/d",
+      "W = Fd sinθ",
+      "W = F cosθ / d"
+    ],
+    "answer": "A",
+    "solution": "Only the component of the force along the displacement, F cosθ, does work.\nW = Fd cosθ (= F·d)."
+  },
+  {
+    "id": "PHY-VM-1035",
+    "topic": "Vectors & Measurements",
+    "subtopic": "resultant at an angle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Two forces of 3 N and 4 N act at the same point with an angle of 180° between them. What is the magnitude of their resultant?",
+    "options": [
+      "1 N",
+      "12 N",
+      "7 N",
+      "5 N"
+    ],
+    "answer": "A",
+    "solution": "At 180° the forces point in opposite directions, so the resultant is their difference.\nR = √(9 + 16 + 2 × 3 × 4 × (−1)) = √(25 − 24) = 1 N."
+  },
+  {
+    "id": "PHY-VM-1036",
+    "topic": "Vectors & Measurements",
+    "subtopic": "resultant of perpendicular vectors",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Vector U has a magnitude of 8.0 m along the positive x-axis and vector V has a magnitude of 13.0 m along the positive y-axis. What is the magnitude of R = U + V?",
+    "options": [
+      "233.0 m",
+      "21.0 m",
+      "104.0 m",
+      "15.26 m"
+    ],
+    "answer": "D",
+    "solution": "U and V are perpendicular, so R = √(U² + V²).\nR = √(8² + 13²) = √(64 + 169) = √233 ≈ 15.26 m."
+  },
+  {
+    "id": "PHY-VM-1037",
+    "topic": "Vectors & Measurements",
+    "subtopic": "displacement problem",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A hiker walks 5 m east and then 12 m north. What is the magnitude of the total displacement from the starting point?",
+    "options": [
+      "169 m",
+      "60 m",
+      "13 m",
+      "17 m"
+    ],
+    "answer": "C",
+    "solution": "East and north are at right angles, so use Pythagoras.\nd = √(5² + 12²) = √(25 + 144) = √169 = 13 m."
+  },
+  {
+    "id": "PHY-VM-1042",
+    "topic": "Vectors & Measurements",
+    "subtopic": "displacement problem",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A ship sails 3 km east and then 4 km north. What is the magnitude of the total displacement from the starting point?",
+    "options": [
+      "25 km",
+      "5 km",
+      "12 km",
+      "1 km"
+    ],
+    "answer": "B",
+    "solution": "East and north are at right angles, so use Pythagoras.\nd = √(3² + 4²) = √25 = 5 km."
+  },
+  {
+    "id": "PHY-VM-1043",
+    "topic": "Vectors & Measurements",
+    "subtopic": "river crossing",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A boat heads straight across a river at 8 m/s relative to the water while the river flows at 6 m/s. What is the speed of the boat relative to the bank?",
+    "options": [
+      "10 m/s",
+      "100 m/s",
+      "2 m/s",
+      "48 m/s"
+    ],
+    "answer": "A",
+    "solution": "The boat's own velocity (across) and the current (downstream) are perpendicular.\nv = √(8² + 6²) = √(64 + 36) = √100 = 10 m/s."
+  },
+  {
+    "id": "PHY-VM-1044",
+    "topic": "Vectors & Measurements",
+    "subtopic": "combined uncertainty",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A rectangle has length (20.0 ± 0.1) cm and width (10.0 ± 0.05) cm. What is the percentage uncertainty in its area?",
+    "options": [
+      "0.25%",
+      "2%",
+      "0.5%",
+      "1%"
+    ],
+    "answer": "D",
+    "solution": "For a product, the percentage uncertainties add.\nLength: 0.1/20 = 0.5%; width: 0.05/10 = 0.5%. Area: 0.5% + 0.5% = 1%."
+  },
+  {
+    "id": "PHY-VM-1045",
+    "topic": "Vectors & Measurements",
+    "subtopic": "resultant of perpendicular vectors",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Vector U has a magnitude of 14.0 m along the positive x-axis and vector V has a magnitude of 5.0 m along the positive y-axis. What is the magnitude of R = U + V?",
+    "options": [
+      "14.87 m",
+      "9.0 m",
+      "19.0 m",
+      "70.0 m"
+    ],
+    "answer": "A",
+    "solution": "U and V are perpendicular, so R = √(U² + V²).\nR = √(14² + 5²) = √(196 + 25) = √221 ≈ 14.87 m."
+  }
+]

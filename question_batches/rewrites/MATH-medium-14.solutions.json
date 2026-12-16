@@ -1,8 +1,27 @@
 {
+  "MATH-FG-1131": "$f(x)=2x+1$ is a straight line with non-zero slope, so it is not bounded above or below.\nAny value $y$ is reached at $x=\\dfrac{y-(+1)}{2}$: the range is $\\mathbb{R}$.",
+  "MATH-FG-1133": "$\\dfrac1x$ takes every real value except $0$ (it is never zero).\nSo $\\dfrac1x+9$ takes every value except $9$: range $=\\mathbb{R}\\setminus\\{9\\}$.",
+  "MATH-FG-1136": "$|x-2|>9$ means the distance from $x$ to $2$ is more than $9$: $x-2>9$ or $x-2<-9$.\nSo $x>11$ or $x<-7$.",
+  "MATH-FG-1138": "As $x\\to\\pm\\infty$, the fraction $\\dfrac{1}{x-3}\\to0$.\nSo $y\\to5$, and the horizontal asymptote is $y=5$.",
+  "MATH-FG-1140": "Work from the inside: first $g(-3)$, then $f$ of that result.\n$g(-3)=2(-3)+1=-5$, and $f(-5)=-2(-5)-5=5$.",
   "MATH-FG-1143": "A piecewise function uses the rule whose condition the input satisfies. Since $0<1$, use the first rule, $x^2$.\n$f(0)=0^2=0$.",
   "MATH-FG-1145": "A piecewise function uses the rule whose condition the input satisfies. Since $-1\\ge-1$, use the second rule, $3x+4$.\n$f(-1)=3(-1)+4=1$.",
+  "MATH-FG-1146": "Work from the inside: first $f(2)$, then $g$ of that result.\n$f(2)=(2)^{2}=4$, and $g(4)=(4)+3=7$.",
+  "MATH-FG-1150": "Let the distance be $x$ km: $30+10x=90$.\n$10x=60$, so $x=\\dfrac{60}{10}=6$ km.",
+  "MATH-FG-1152": "As $x\\to\\pm\\infty$, the fraction $\\dfrac{1}{x-1}\\to0$.\nSo $y\\to5$, and the horizontal asymptote is $y=5$.",
+  "MATH-FG-1154": "$|x-4|=5$ means $x$ is at distance $5$ from $4$: $x-4=5$ or $x-4=-5$.\nSo $x=9$ or $x=-1$.",
+  "MATH-FG-1155": "Write $y=3x-5$ and solve for $x$: $3x=y+5$, so $x=\\dfrac{y+5}{3}$.\nSwap the letters: $f^{-1}(x)=\\dfrac{x+5}{3}$. (Check: $f\\left(\\dfrac{x+5}{3}\\right)=x+5-5=x$.)",
+  "MATH-FG-1157": "$|x|\\ge0$, with $|x|=0$ at $x=0$, and $|x|$ can be as large as we like.\nSo $|x|-8$ takes every value from $-8$ upward: range $=[-8,\\infty)$.",
   "MATH-FG-1158": "A piecewise function uses the rule whose condition the input satisfies. Since $-4<-1$, use the first rule, $x^2$.\n$f(-4)=(-4)^2=16$.",
+  "MATH-FG-1161": "$|x-2|=6$ means $x$ is at distance $6$ from $2$: $x-2=6$ or $x-2=-6$.\nSo $x=8$ or $x=-4$.",
+  "MATH-FG-1162": "$x^2\\ge0$, equal to $0$ at $x=0$ and as large as we like otherwise.\nSo $x^2+1\\ge1$: range $=[1,\\infty)$.",
   "MATH-FG-1166": "A piecewise function uses the rule whose condition the input satisfies. Since $0\\ge-1$, use the second rule, $3x+2$.\n$f(0)=3(0)+2=2$.",
+  "MATH-FG-1168": "$|x-3|<9$ means $-9<x-3<9$ (within $9$ of $3$).\nAdd $3$ throughout: $-6<x<12$.",
   "MATH-FG-1169": "Since $x^2\\ge0$, $5-x^2\\le5$, with equality at $x=0$.\nAs $|x|$ grows, $f(x)$ falls without limit, so the range is $(-\\infty,5]$.",
-  "MATH-FG-1174": "A piecewise function uses the rule whose condition the input satisfies. Since $-3<-2$, use the first rule, $x^2$.\n$f(-3)=(-3)^2=9$."
+  "MATH-FG-1170": "Substitute $C=15$: $F=\\dfrac95(15)+32$.\n$\\dfrac95\\times15=27$, so $F=27+32=59$.",
+  "MATH-FG-1171": "The cost is a fixed part, Rs. 433, plus Rs. 4 for each item.\n$C(21)=433+4\\times21=433+84=517$ rupees.",
+  "MATH-FG-1174": "A piecewise function uses the rule whose condition the input satisfies. Since $-3<-2$, use the first rule, $x^2$.\n$f(-3)=(-3)^2=9$.",
+  "MATH-FG-1176": "The cost is a fixed part, Rs. 609, plus Rs. 6 for each item.\n$C(14)=609+6\\times14=609+84=693$ rupees.",
+  "MATH-FG-1177": "$(g\\circ f)(x)=g(f(x))$: replace $x$ in $g$ by $f(x)=-2x-4$.\n$g(-2x-4)=(-2x-4)-3=-2x-7$.",
+  "MATH-FG-1179": "$|x-1|<2$ means $-2<x-1<2$ (within $2$ of $1$).\nAdd $1$ throughout: $-1<x<3$."
 }

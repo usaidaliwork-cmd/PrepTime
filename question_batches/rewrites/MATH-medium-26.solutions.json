@@ -1,1 +1,27 @@
-{}
+{
+  "MATH-PR-1034": "Any 2 of the $9$ vertices give a line segment: $\\binom{9}{2}=36$. Of these, $9$ are sides.\nDiagonals $=36-9=27$ (the formula $\\dfrac{n(n-3)}{2}$).",
+  "MATH-PR-1037": "Addition rule: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$ (the overlap is counted in both, so take it off once).\n$\\dfrac{1}{2}+\\dfrac{2}{5}-\\dfrac{3}{10}=\\dfrac{3}{5}$.",
+  "MATH-PR-1038": "A pack has 52 equally likely cards, of which 26 (hearts and diamonds) are red.\n$P(\\text{red})=\\dfrac{26}{52}=\\dfrac12$.",
+  "MATH-PR-1039": "An event either happens or it does not, so the two probabilities add to 1: $P(\\bar A)=1-P(A)$.\n$P(\\bar A)=1-\\dfrac{9}{10}=\\dfrac{1}{10}$.",
+  "MATH-PR-1041": "Each handshake is a choice of 2 people out of 9, order not mattering.\n$\\binom{9}{2}=\\dfrac{9\\times8}{2}=36$.",
+  "MATH-PR-1043": "ISLAMABAD has 9 letters, with A appearing 3 times and the rest different.\nSwapping the A's gives the same word, so divide by $3!$: $\\dfrac{9!}{3!}=\\dfrac{362880}{6}=60480$.",
+  "MATH-PR-1044": "The first place has $7$ choices, the next $6$, and so on down to 1.\n$7!=7\\times6\\times5\\times4\\times3\\times2\\times1=5040$.",
+  "MATH-PR-1046": "Choose the men and the women separately, then multiply (each choice of men goes with each choice of women).\n$\\binom{7}{2}\\times\\binom{4}{3}=21\\times4=84$.",
+  "MATH-PR-1047": "Addition rule: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$ (the overlap is counted in both, so take it off once).\n$\\dfrac{1}{2}+\\dfrac{3}{10}-\\dfrac{3}{10}=\\dfrac{1}{2}$.",
+  "MATH-PR-1049": "Choose the men and the women separately, then multiply (each choice of men goes with each choice of women).\n$\\binom{8}{3}\\times\\binom{4}{2}=56\\times6=336$.",
+  "MATH-PR-1051": "Without repetition: 4 choices for the hundreds digit, then 3 for the tens, then 2 for the units.\n$4\\times3\\times2=24$ (this is ${}^{4}P_{3}$).",
+  "MATH-PR-1052": "Around a table only the positions relative to each other matter, so fix one person's seat and arrange the rest.\nThe other $6$ can be arranged in $(7-1)!=6!=720$ ways.",
+  "MATH-PR-1054": "Each handshake is a choice of 2 people out of 11, order not mattering.\n$\\binom{11}{2}=\\dfrac{11\\times10}{2}=55$.",
+  "MATH-PR-1055": "The first place has $5$ choices, the next $4$, and so on down to 1.\n$5!=5\\times4\\times3\\times2\\times1=120$.",
+  "MATH-PR-1056": "Each handshake is a choice of 2 people out of 7, order not mattering.\n$\\binom{7}{2}=\\dfrac{7\\times6}{2}=21$.",
+  "MATH-PR-1058": "Around a table only the positions relative to each other matter, so fix one person's seat and arrange the rest.\nThe other $4$ can be arranged in $(5-1)!=4!=24$ ways.",
+  "MATH-PR-1059": "Any 2 of the $6$ vertices give a line segment: $\\binom{6}{2}=15$. Of these, $6$ are sides.\nDiagonals $=15-6=9$ (the formula $\\dfrac{n(n-3)}{2}$).",
+  "MATH-PR-1064": "With repetition allowed, each of the 2 places can be any of the 5 digits.\n$5\\times5=5^2=25$.",
+  "MATH-PR-1067": "Addition rule: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$ (the overlap is counted in both, so take it off once).\n$\\dfrac{3}{5}+\\dfrac{3}{5}-\\dfrac{2}{5}=\\dfrac{4}{5}$.",
+  "MATH-PR-1069": "Any 2 of the $7$ vertices give a line segment: $\\binom{7}{2}=21$. Of these, $7$ are sides.\nDiagonals $=21-7=14$ (the formula $\\dfrac{n(n-3)}{2}$).",
+  "MATH-PR-1071": "Choose the men and the women separately, then multiply (each choice of men goes with each choice of women).\n$\\binom{7}{1}\\times\\binom{5}{1}=7\\times5=35$.",
+  "MATH-PR-1073": "Addition rule: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$ (the overlap is counted in both, so take it off once).\n$\\dfrac{2}{5}+\\dfrac{2}{5}-\\dfrac{1}{10}=\\dfrac{7}{10}$.",
+  "MATH-PR-1075": "For independent events the probability of both is the product: $P(A\\cap B)=P(A)P(B)$.\n$\\dfrac15\\times\\dfrac{3}{10}=\\dfrac{3}{50}$.",
+  "MATH-PR-1082": "Choose the men and the women separately, then multiply (each choice of men goes with each choice of women).\n$\\binom{5}{2}\\times\\binom{6}{1}=10\\times6=60$.",
+  "MATH-PR-1086": "Any 2 of the $10$ vertices give a line segment: $\\binom{10}{2}=45$. Of these, $10$ are sides.\nDiagonals $=45-10=35$ (the formula $\\dfrac{n(n-3)}{2}$)."
+}

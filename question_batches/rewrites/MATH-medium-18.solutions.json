@@ -1,11 +1,27 @@
 {
+  "MATH-IC-1119": "Velocity is the integral of acceleration: $v=\\int 6\\,dt=6t+C$. Starting from rest, $v=0$ at $t=0$, so $C=0$.\nAt $t=5$: $v=6\\times5=30$ m/s.",
   "MATH-IC-1122": "Integration is linear: $\\int[f-g]\\,dx=\\int f\\,dx-\\int g\\,dx$ over the same limits.\nSo the answer is $8-3=5$.",
+  "MATH-IC-1123": "A constant factor can be taken outside an integral: $\\int 8f(x)\\,dx=8\\int f(x)\\,dx$ over the same limits.\nSo the answer is $8\\times8=64$.",
+  "MATH-IC-1124": "Antiderivative: $F(x)=2x^{2}-4x$ (raise each power by one and divide by the new power).\n$F(3)-F(0)=6-0=6$.",
+  "MATH-IC-1126": "Power rule: $\\int x^{1}\\,dx=\\dfrac{x^{2}}{2}$.\n$\\left[\\dfrac{x^{2}}{2}\\right]_0^{4}=\\dfrac{16}{2}-0=8$.",
   "MATH-IC-1127": "Swapping the limits of a definite integral changes its sign: $\\int_{7}^{1}f(x)dx=-\\int_{1}^{7}f(x)dx$.\nSo the answer is $-(3)=-3$.",
+  "MATH-IC-1130": "Distance is the integral of velocity (here $v\\ge0$): $s=\\int_0^{3}8t\\,dt=\\left[4t^2\\right]_0^{3}$.\n$s=4\\times9=36$ m.",
+  "MATH-IC-1133": "The curve is above the $x$-axis for $x>0$, so the area is $\\displaystyle\\int_0^{2}x^{3}\\,dx=\\left[\\dfrac{x^{4}}{4}\\right]_0^{2}$.\n$=\\dfrac{2^{4}}{4}=\\dfrac{16}{4}=4$ square units.",
   "MATH-IC-1136": "Adjacent intervals add: $\\int_{0}^{6}f\\,dx=\\int_{0}^{4}f\\,dx+\\int_{4}^{6}f\\,dx$.\nSo the answer is $4+3=7$.",
+  "MATH-IC-1139": "The curve is above the $x$-axis for $x>0$, so the area is $\\displaystyle\\int_0^{4}x^{2}\\,dx=\\left[\\dfrac{x^{3}}{3}\\right]_0^{4}$.\n$=\\dfrac{4^{3}}{3}=\\dfrac{64}{3}=\\dfrac{64}{3}$ square units.",
   "MATH-IC-1141": "Swapping the limits of a definite integral changes its sign: $\\int_{5}^{0}f(x)dx=-\\int_{0}^{5}f(x)dx$.\nSo the answer is $-(3)=-3$.",
   "MATH-IC-1142": "Integration is linear: $\\int[f-g]\\,dx=\\int f\\,dx-\\int g\\,dx$ over the same limits.\nSo the answer is $6-3=3$.",
+  "MATH-IC-1143": "The curve is above the $x$-axis for $x>0$, so the area is $\\displaystyle\\int_0^{1}x^{3}\\,dx=\\left[\\dfrac{x^{4}}{4}\\right]_0^{1}$.\n$=\\dfrac{1^{4}}{4}=\\dfrac{1}{4}=\\dfrac{1}{4}$ square units.",
+  "MATH-IC-1148": "Antiderivative: $F(x)=2x^{2}+5x$ (raise each power by one and divide by the new power).\n$F(3)-F(1)=33-7=26$.",
   "MATH-IC-1149": "Swapping the limits of a definite integral changes its sign: $\\int_{7}^{1}f(x)dx=-\\int_{1}^{7}f(x)dx$.\nSo the answer is $-(8)=-8$.",
   "MATH-IC-1151": "Swapping the limits of a definite integral changes its sign: $\\int_{7}^{1}f(x)dx=-\\int_{1}^{7}f(x)dx$.\nSo the answer is $-(7)=-7$.",
+  "MATH-IC-1153": "Antiderivative: $F(x)=2x^{2}-x$ (raise each power by one and divide by the new power).\n$F(3)-F(0)=15-0=15$.",
   "MATH-IC-1164": "Adjacent intervals add: $\\int_{6}^{8}f\\,dx=\\int_{6}^{7}f\\,dx+\\int_{7}^{8}f\\,dx$.\nSo the answer is $9+3=12$.",
-  "MATH-IC-1178": "Integration is linear: $\\int[f-g]\\,dx=\\int f\\,dx-\\int g\\,dx$ over the same limits.\nSo the answer is $7-7=0$."
+  "MATH-IC-1167": "$\\int\\sin6x\\,dx=-\\dfrac{\\cos6x}{6}$. At $x=\\dfrac{\\pi}{6}$, $6x=\\pi$.\n$\\left[-\\dfrac{\\cos6x}{6}\\right]_0^{\\pi/6}=-\\dfrac{\\cos\\pi}{6}+\\dfrac{\\cos0}{6}=\\dfrac16+\\dfrac16=\\dfrac13$.",
+  "MATH-IC-1168": "The antiderivative of $\\dfrac1x$ is $\\ln x$ (for $x>0$).\n$[\\ln x]_1^{6}=\\ln 6-\\ln1=\\ln 6-0=\\ln 6$.",
+  "MATH-IC-1169": "The curve is above the $x$-axis for $x>0$, so the area is $\\displaystyle\\int_0^{2}x^{2}\\,dx=\\left[\\dfrac{x^{3}}{3}\\right]_0^{2}$.\n$=\\dfrac{2^{3}}{3}=\\dfrac{8}{3}=\\dfrac{8}{3}$ square units.",
+  "MATH-IC-1178": "Integration is linear: $\\int[f-g]\\,dx=\\int f\\,dx-\\int g\\,dx$ over the same limits.\nSo the answer is $7-7=0$.",
+  "MATH-MD-1002": "$D=\\begin{vmatrix}1&1\\\\4&-2\\end{vmatrix}=1(-2)-(1)(4)=-6$.\n$D_x=\\begin{vmatrix}6&1\\\\-6&-2\\end{vmatrix}=6(-2)-(1)(-6)=-6$, so $x=\\dfrac{D_x}{D}=\\dfrac{-6}{-6}=1$.",
+  "MATH-MD-1003": "$D=\\begin{vmatrix}5&2\\\\4&-1\\end{vmatrix}=5(-1)-(2)(4)=-13$.\n$D_x=\\begin{vmatrix}-12&2\\\\-20&-1\\end{vmatrix}=(-12)(-1)-(2)(-20)=52$, so $x=\\dfrac{D_x}{D}=\\dfrac{52}{-13}=-4$.",
+  "MATH-MD-1005": "$AA^{-1}=I$, so $|A|\\,|A^{-1}|=|I|=1$.\n$|A^{-1}|=\\dfrac{1}{|A|}=\\dfrac{1}{4}$."
 }

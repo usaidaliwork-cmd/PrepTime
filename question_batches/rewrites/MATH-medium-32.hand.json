@@ -1,0 +1,11 @@
+{
+  "MATH-SS-1138": "Use $\\sum_{k=1}^{n}k^3=\\left(\\dfrac{n(n+1)}{2}\\right)^2$ with $n=29$.\n$\\dfrac{29\\cdot30}{2}=435$, and $435^2=189225$.",
+  "MATH-SS-1139": "Use $\\sum_{k=1}^{n}k^3=\\left(\\dfrac{n(n+1)}{2}\\right)^2$ with $n=16$.\n$\\dfrac{16\\cdot17}{2}=136$, and $136^2=18496$.",
+  "MATH-SS-1146": "Here $a=6$, $d=5-6=-1$ and the last term $l=-27$.\nFrom $l=a+(n-1)d$: $-27=6-(n-1)$, so $n-1=33$ and $n=34$.",
+  "MATH-SS-1155": "Inserting 3 means gives 5 terms: $15,\\ \\_,\\ \\_,\\ \\_,\\ 27$, so $27=15+4d$.\n$d=\\dfrac{12}{4}=3$, so the first mean is $15+3=18$.",
+  "MATH-SS-1163": "The rows hold $12,11,\\ldots,1$ logs, so the total is $1+2+\\cdots+12$.\n$\\dfrac{n(n+1)}{2}=\\dfrac{12\\cdot13}{2}=78$.",
+  "MATH-SS-1170": "Use $a_n=a+(n-1)d$ with $n=13$, $a_{13}=28$, $d=2$.\n$28=a+12\\times2$, so $a=28-24=4$.",
+  "MATH-SS-1172": "Each term is $\\dfrac15$ of the one before, so $a=12$ and $r=\\dfrac15$; since $|r|<1$ the sum exists.\n$S_\\infty=\\dfrac{a}{1-r}=\\dfrac{12}{4/5}=12\\times\\dfrac54=15$.",
+  "MATH-SS-1174": "The rows hold $15,14,\\ldots,1$ logs, so the total is $1+2+\\cdots+15$.\n$\\dfrac{n(n+1)}{2}=\\dfrac{15\\cdot16}{2}=120$.",
+  "MATH-SS-1179": "Use $\\sum_{k=1}^{n}k^3=\\left(\\dfrac{n(n+1)}{2}\\right)^2$ with $n=15$.\n$\\dfrac{15\\cdot16}{2}=120$, and $120^2=14400$."
+}

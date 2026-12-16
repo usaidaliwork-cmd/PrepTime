@@ -1,5 +1,149 @@
 [
   {
+    "id": "MATH-FG-1026",
+    "topic": "Functions & Graphs",
+    "subtopic": "Inverse functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the inverse of the function $f(x)=3x+8$.",
+    "options": [
+      "$f^{-1}(x)=\\dfrac{x-8}{-3}$",
+      "$f^{-1}(x)=\\dfrac{x+8}{3}$",
+      "$f^{-1}(x)=3x-8$",
+      "$f^{-1}(x)=\\dfrac{x-8}{3}$"
+    ],
+    "answer": "D",
+    "solution": "Write $y=3x+8$ and solve for $x$: $3x=y-8$, so $x=\\dfrac{y-8}{3}$.\nSwap the letters: $f^{-1}(x)=\\dfrac{x-8}{3}$. (Check: $f\\left(\\dfrac{x-8}{3}\\right)=x-8+8=x$.)"
+  },
+  {
+    "id": "MATH-FG-1028",
+    "topic": "Functions & Graphs",
+    "subtopic": "Absolute value equations and inequalities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Solve $|x-8|>8$.",
+    "options": [
+      "$x<0\\text{ or }x>16$",
+      "$x<-16\\text{ or }x>0$",
+      "$x<0$",
+      "$x>16$"
+    ],
+    "answer": "A",
+    "solution": "$|x-8|>8$ means the distance from $x$ to $8$ is more than $8$: $x-8>8$ or $x-8<-8$.\nSo $x>16$ or $x<0$."
+  },
+  {
+    "id": "MATH-FG-1029",
+    "topic": "Functions & Graphs",
+    "subtopic": "Asymptotes",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the vertical asymptote of $y=\\dfrac{1}{x-5}+2$.",
+    "options": [
+      "$x=-5$",
+      "$x=2$",
+      "$x=5$",
+      "$y=5$"
+    ],
+    "answer": "C",
+    "solution": "A vertical asymptote is where the denominator is zero (and the top is not): $x-5=0$.\nSo $x=5$; near it, $y$ grows without limit."
+  },
+  {
+    "id": "MATH-FG-1031",
+    "topic": "Functions & Graphs",
+    "subtopic": "Composition of functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $f(x)=x^{2}$ and $g(x)=x+1$, find $(f\\circ g)(1)$.",
+    "options": [
+      "$-4$",
+      "$5$",
+      "$8$",
+      "$4$"
+    ],
+    "answer": "D",
+    "solution": "Work from the inside: first $g(1)$, then $f$ of that result.\n$g(1)=(1)+1=2$, and $f(2)=(2)^{2}=4$."
+  },
+  {
+    "id": "MATH-FG-1032",
+    "topic": "Functions & Graphs",
+    "subtopic": "Composition of functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $f(x)=-2x+2$ and $g(x)=-2x-2$, find $(f\\circ g)(x)$.",
+    "options": [
+      "$4x+7$",
+      "$4x+6$",
+      "$4x-6$",
+      "$4x$"
+    ],
+    "answer": "B",
+    "solution": "$(f\\circ g)(x)=f(g(x))$: replace $x$ in $f$ by $g(x)=-2x-2$.\n$f(-2x-2)=-2(-2x-2)+2=4x+6$."
+  },
+  {
+    "id": "MATH-FG-1035",
+    "topic": "Functions & Graphs",
+    "subtopic": "Absolute value equations and inequalities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Solve $|x-5|<4$.",
+    "options": [
+      "$1<x<9$",
+      "$2<x<10$",
+      "$x<9$",
+      "$x<1\\text{ or }x>9$"
+    ],
+    "answer": "A",
+    "solution": "$|x-5|<4$ means $-4<x-5<4$ (within $4$ of $5$).\nAdd $5$ throughout: $1<x<9$."
+  },
+  {
+    "id": "MATH-FG-1036",
+    "topic": "Functions & Graphs",
+    "subtopic": "Composition of functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $f(x)=x^{2}$ and $g(x)=x+2$, find $(f\\circ g)(3)$.",
+    "options": [
+      "$26$",
+      "$25$",
+      "$\\dfrac{1}{25}$",
+      "$75$"
+    ],
+    "answer": "B",
+    "solution": "Work from the inside: first $g(3)$, then $f$ of that result.\n$g(3)=(3)+2=5$, and $f(5)=(5)^{2}=25$."
+  },
+  {
+    "id": "MATH-FG-1038",
+    "topic": "Functions & Graphs",
+    "subtopic": "Inverse functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the inverse of the function $f(x)=2x-6$.",
+    "options": [
+      "$f^{-1}(x)=\\dfrac{2}{x-6}$",
+      "$f^{-1}(x)=\\dfrac{x+6}{2}$",
+      "$f^{-1}(x)=\\dfrac{x+6}{-2}$",
+      "$f^{-1}(x)=\\dfrac{x-6}{2}$"
+    ],
+    "answer": "B",
+    "solution": "Write $y=2x-6$ and solve for $x$: $2x=y+6$, so $x=\\dfrac{y+6}{2}$.\nSwap the letters: $f^{-1}(x)=\\dfrac{x+6}{2}$. (Check: $f\\left(\\dfrac{x+6}{2}\\right)=x+6-6=x$.)"
+  },
+  {
+    "id": "MATH-FG-1041",
+    "topic": "Functions & Graphs",
+    "subtopic": "Absolute value equations and inequalities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Solve $|x-9|<3$.",
+    "options": [
+      "$7<x<13$",
+      "$-12<x<-6$",
+      "$6<x<12$",
+      "$x<6\\text{ or }x>12$"
+    ],
+    "answer": "C",
+    "solution": "$|x-9|<3$ means $-3<x-9<3$ (within $3$ of $9$).\nAdd $9$ throughout: $6<x<12$."
+  },
+  {
     "id": "MATH-FG-1042",
     "topic": "Functions & Graphs",
     "subtopic": "Piecewise and absolute value functions",
@@ -14,6 +158,22 @@
     ],
     "answer": "B",
     "solution": "A piecewise function uses the rule whose condition the input satisfies. Since $0<1$, use the first rule, $x^2$.\n$f(0)=0^2=0$."
+  },
+  {
+    "id": "MATH-FG-1043",
+    "topic": "Functions & Graphs",
+    "subtopic": "Composition of functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $f(x)=x^{2}$ and $g(x)=x+5$, find $(f\\circ g)(3)$.",
+    "options": [
+      "$\\dfrac{1}{64}$",
+      "$14$",
+      "$62$",
+      "$64$"
+    ],
+    "answer": "D",
+    "solution": "Work from the inside: first $g(3)$, then $f$ of that result.\n$g(3)=(3)+5=8$, and $f(8)=(8)^{2}=64$."
   },
   {
     "id": "MATH-FG-1044",
@@ -32,6 +192,22 @@
     "solution": "A piecewise function uses the rule whose condition the input satisfies. Since $0\\ge0$, use the second rule, $2x+3$.\n$f(0)=2(0)+3=3$."
   },
   {
+    "id": "MATH-FG-1045",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A taxi charges a fixed fare of Rs. 60 plus Rs. 10 per kilometre. What is the fare for a 20 km trip?",
+    "options": [
+      "$263$",
+      "$257$",
+      "$260$",
+      "$200$"
+    ],
+    "answer": "C",
+    "solution": "Fare $=$ fixed part $+$ rate $\\times$ distance.\n$60+10\\times20=60+200=260$ rupees."
+  },
+  {
     "id": "MATH-FG-1048",
     "topic": "Functions & Graphs",
     "subtopic": "Applications of functions",
@@ -46,6 +222,22 @@
     ],
     "answer": "D",
     "solution": "After a 25% discount the price is $2000\\times\\dfrac{3}{4}=1500$.\nAdding 10% tax multiplies by $\\dfrac{11}{10}$: $1500\\times\\dfrac{11}{10}=1650$ rupees.\n(The two percentages are applied one after the other, not added.)"
+  },
+  {
+    "id": "MATH-FG-1049",
+    "topic": "Functions & Graphs",
+    "subtopic": "Asymptotes",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the vertical asymptote of $y=\\dfrac{1}{x-2}+5$.",
+    "options": [
+      "$x=5$",
+      "$y=2$",
+      "$x=-2$",
+      "$x=2$"
+    ],
+    "answer": "D",
+    "solution": "A vertical asymptote is where the denominator is zero (and the top is not): $x-2=0$.\nSo $x=2$; near it, $y$ grows without limit."
   },
   {
     "id": "MATH-FG-1051",
@@ -64,6 +256,22 @@
     "solution": "A piecewise function uses the rule whose condition the input satisfies. Since $3\\ge0$, use the second rule, $6x+5$.\n$f(3)=6(3)+5=23$."
   },
   {
+    "id": "MATH-FG-1053",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=2x+2$.",
+    "options": [
+      "$[0,\\infty)$",
+      "$\\mathbb{R}\\setminus\\{2\\}$",
+      "$\\mathbb{R}$",
+      "$(-\\infty,2]$"
+    ],
+    "answer": "C",
+    "solution": "$f(x)=2x+2$ is a straight line with non-zero slope, so it is not bounded above or below.\nAny value $y$ is reached at $x=\\dfrac{y-(+2)}{2}$: the range is $\\mathbb{R}$."
+  },
+  {
     "id": "MATH-FG-1054",
     "topic": "Functions & Graphs",
     "subtopic": "Applications of functions",
@@ -78,6 +286,22 @@
     ],
     "answer": "D",
     "solution": "After a 10% discount the price is $4000\\times\\dfrac{9}{10}=3600$.\nAdding 5% tax multiplies by $\\dfrac{21}{20}$: $3600\\times\\dfrac{21}{20}=3780$ rupees.\n(The two percentages are applied one after the other, not added.)"
+  },
+  {
+    "id": "MATH-FG-1056",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The Fahrenheit temperature is given by $F=\\dfrac95C+32$. Find $C$ when $F=95$.",
+    "options": [
+      "$105$",
+      "$35$",
+      "$70$",
+      "$33$"
+    ],
+    "answer": "B",
+    "solution": "Rearrange: $F-32=\\dfrac95C$, so $C=\\dfrac59(F-32)$.\n$C=\\dfrac59(95-32)=\\dfrac59\\times63=35$."
   },
   {
     "id": "MATH-FG-1058",
@@ -96,6 +320,54 @@
     "solution": "Since $x^2\\ge0$, $8-x^2\\le8$, with equality at $x=0$.\nAs $|x|$ grows, $f(x)$ falls without limit, so the range is $(-\\infty,8]$."
   },
   {
+    "id": "MATH-FG-1059",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=\\dfrac{1}{x}+5$.",
+    "options": [
+      "$\\mathbb{R}\\setminus\\{5\\}$",
+      "$(5,\\infty)$",
+      "$\\mathbb{R}\\setminus\\{0\\}$",
+      "$\\mathbb{R}$"
+    ],
+    "answer": "A",
+    "solution": "$\\dfrac1x$ takes every real value except $0$ (it is never zero).\nSo $\\dfrac1x+5$ takes every value except $5$: range $=\\mathbb{R}\\setminus\\{5\\}$."
+  },
+  {
+    "id": "MATH-FG-1062",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The Fahrenheit temperature is given by $F=\\dfrac95C+32$. Find $C$ when $F=86$.",
+    "options": [
+      "$\\dfrac{934}{5}$",
+      "$\\dfrac{1}{30}$",
+      "$30$",
+      "$33$"
+    ],
+    "answer": "C",
+    "solution": "Rearrange: $F-32=\\dfrac95C$, so $C=\\dfrac59(F-32)$.\n$C=\\dfrac59(86-32)=\\dfrac59\\times54=30$."
+  },
+  {
+    "id": "MATH-FG-1068",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The Fahrenheit temperature is given by $F=\\dfrac95C+32$. Find $F$ when $C=100$.",
+    "options": [
+      "$209$",
+      "$212$",
+      "$106$",
+      "$215$"
+    ],
+    "answer": "B",
+    "solution": "Substitute $C=100$: $F=\\dfrac95(100)+32$.\n$\\dfrac95\\times100=180$, so $F=180+32=212$."
+  },
+  {
     "id": "MATH-FG-1070",
     "topic": "Functions & Graphs",
     "subtopic": "Applications of functions",
@@ -110,5 +382,21 @@
     ],
     "answer": "A",
     "solution": "After a 10% discount the price is $1000\\times\\dfrac{9}{10}=900$.\nAdding 10% tax multiplies by $\\dfrac{11}{10}$: $900\\times\\dfrac{11}{10}=990$ rupees.\n(The two percentages are applied one after the other, not added.)"
+  },
+  {
+    "id": "MATH-FG-1071",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The side of a square at time $t$ is $s=t+2$ cm. Find the area of the square at $t=1$.",
+    "options": [
+      "$27$",
+      "$9$",
+      "$\\dfrac{9}{2}$",
+      "$-9$"
+    ],
+    "answer": "B",
+    "solution": "At $t=1$ the side is $s=1+2=3$ cm.\nArea $A=s^2=3^2=9$ cm$^2$."
   }
 ]

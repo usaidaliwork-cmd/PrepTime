@@ -1,0 +1,19 @@
+{
+  "MATH-TR-1102": "Use the double-angle forms $\\sin\\theta=2\\sin\\dfrac{\\theta}{2}\\cos\\dfrac{\\theta}{2}$ and $1+\\cos\\theta=2\\cos^2\\dfrac{\\theta}{2}$.\nDividing: $\\dfrac{\\sin\\theta}{1+\\cos\\theta}=\\dfrac{2\\sin\\frac{\\theta}{2}\\cos\\frac{\\theta}{2}}{2\\cos^2\\frac{\\theta}{2}}=\\tan\\dfrac{\\theta}{2}$.",
+  "MATH-TR-1107": "The subtraction formula is $\\tan(A-B)=\\dfrac{\\tan A-\\tan B}{1+\\tan A\\tan B}$: the sign on top matches the bracket, the sign below is the opposite.\nCheck with $A=B$: the top is $0$, giving $\\tan0=0$. (With $-$ below it is wrong; with $+$ on top it is $\\tan(A+B)$.)",
+  "MATH-TR-1112": "On the unit circle $\\cos\\theta$ is the $x$-coordinate, and it equals $1$ only at the point $(1,0)$.\nIn $[0^\\circ,360^\\circ)$ that is $\\theta=0^\\circ$. ($\\cos180^\\circ=-1$, and $\\cos45^\\circ$, $\\cos135^\\circ$ are $\\pm\\dfrac{\\sqrt2}{2}$.)",
+  "MATH-TR-1122": "Write $\\csc\\theta=\\dfrac{1}{\\sin\\theta}$.\n$\\cos\\theta\\times\\dfrac{1}{\\sin\\theta}=\\dfrac{\\cos\\theta}{\\sin\\theta}=\\cot\\theta$.",
+  "MATH-TR-1134": "The principal value of $\\tan^{-1}$ lies in $\\left(-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)$.\n$\\tan\\dfrac{\\pi}{3}=\\tan60^\\circ=\\sqrt3$, and $\\dfrac{\\pi}{3}$ is in that range, so $\\tan^{-1}\\sqrt3=\\dfrac{\\pi}{3}$.",
+  "MATH-TR-1163": "From $\\cos2\\theta=2\\cos^2\\theta-1$, solve for $\\cos^2\\theta$.\n$2\\cos^2\\theta=1+\\cos2\\theta$, so $\\cos^2\\theta=\\dfrac{1+\\cos2\\theta}{2}$. (With a minus sign it is $\\sin^2\\theta$.)",
+  "MATH-TR-1167": "Sum-to-product: $\\sin C+\\sin D=2\\sin\\dfrac{C+D}{2}\\cos\\dfrac{C-D}{2}$.\nCheck with $C=D=90^\\circ$: left $=2$; right $=2\\sin90^\\circ\\cos0^\\circ=2$.",
+  "MATH-TR-1188": "Divide by 2: $\\cos\\theta=-1$.\n$\\cos\\theta$ is the $x$-coordinate on the unit circle, which is $-1$ only at $(-1,0)$, so $\\theta=180^\\circ$.",
+  "MATH-TR-1198": "Write $\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}$.\n$\\cos\\theta\\times\\dfrac{\\sin\\theta}{\\cos\\theta}=\\sin\\theta$.",
+  "MATH-TR-1199": "Expand: $(\\sin\\theta+\\cos\\theta)^2=\\sin^2\\theta+2\\sin\\theta\\cos\\theta+\\cos^2\\theta$.\nSubtracting $2\\sin\\theta\\cos\\theta$ leaves $\\sin^2\\theta+\\cos^2\\theta=1$.",
+  "MATH-TR-1202": "Sum-to-product: $\\cos C+\\cos D=2\\cos\\dfrac{C+D}{2}\\cos\\dfrac{C-D}{2}$.\nCheck with $C=D=0$: left $=2$; right $=2\\cos0\\cos0=2$.",
+  "MATH-TR-1204": "Write both as reciprocals: $\\sec\\theta=\\dfrac{1}{\\cos\\theta}$, $\\csc\\theta=\\dfrac{1}{\\sin\\theta}$.\n$\\dfrac{1/\\cos\\theta}{1/\\sin\\theta}=\\dfrac{\\sin\\theta}{\\cos\\theta}=\\tan\\theta$.",
+  "MATH-TR-1216": "The principal value of $\\cot^{-1}$ lies in $(0,\\pi)$.\n$\\cot\\dfrac{\\pi}{2}=\\dfrac{\\cos90^\\circ}{\\sin90^\\circ}=\\dfrac{0}{1}=0$, so $\\cot^{-1}0=\\dfrac{\\pi}{2}$.",
+  "MATH-TR-1239": "The principal value of $\\cos^{-1}$ lies in $[0,\\pi]$.\n$\\cos0=1$ and $0$ is in that range, so $\\cos^{-1}1=0$.",
+  "MATH-TR-1240": "From $\\cos2\\theta=1-2\\sin^2\\theta$, solve for $\\sin^2\\theta$.\n$2\\sin^2\\theta=1-\\cos2\\theta$, so $\\sin^2\\theta=\\dfrac{1-\\cos2\\theta}{2}$.",
+  "MATH-TR-1253": "$1-\\sin^2\\theta=\\cos^2\\theta$ and $\\sec^2\\theta=\\dfrac{1}{\\cos^2\\theta}$.\nSo the expression is $\\cos^2\\theta\\times\\dfrac{1}{\\cos^2\\theta}=1$.",
+  "MATH-TR-1258": "Divide $\\sin^2\\theta+\\cos^2\\theta=1$ by $\\cos^2\\theta$: $\\tan^2\\theta+1=\\sec^2\\theta$.\nSo $\\sec^2\\theta-\\tan^2\\theta=1$."
+}

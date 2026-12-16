@@ -1,0 +1,11 @@
+{
+  "MATH-PR-1038": "A pack has 52 equally likely cards, of which 26 (hearts and diamonds) are red.\n$P(\\text{red})=\\dfrac{26}{52}=\\dfrac12$.",
+  "MATH-PR-1039": "An event either happens or it does not, so the two probabilities add to 1: $P(\\bar A)=1-P(A)$.\n$P(\\bar A)=1-\\dfrac{9}{10}=\\dfrac{1}{10}$.",
+  "MATH-PR-1043": "ISLAMABAD has 9 letters, with A appearing 3 times and the rest different.\nSwapping the A's gives the same word, so divide by $3!$: $\\dfrac{9!}{3!}=\\dfrac{362880}{6}=60480$.",
+  "MATH-PR-1051": "Without repetition: 4 choices for the hundreds digit, then 3 for the tens, then 2 for the units.\n$4\\times3\\times2=24$ (this is ${}^{4}P_{3}$).",
+  "MATH-PR-1064": "With repetition allowed, each of the 2 places can be any of the 5 digits.\n$5\\times5=5^2=25$.",
+  "MATH-PR-1075": "For independent events the probability of both is the product: $P(A\\cap B)=P(A)P(B)$.\n$\\dfrac15\\times\\dfrac{3}{10}=\\dfrac{3}{50}$.",
+  "MATH-QE-1008": "Let the integers be $n$ and $n+1$: $n(n+1)=210$, so $n^2+n-210=0$.\n$(n-14)(n+15)=0$; $n$ is positive, so $n=14$ and the larger integer is $15$ (check: $14\\times15=210$).",
+  "MATH-QE-1037": "With the path, the garden becomes $(8+2x)$ by $(11+2x)$, since the path adds $x$ on each side.\n$(8+2x)(11+2x)=130$ gives $4x^2+38x+88=130$, so $2x^2+19x-21=0$, i.e. $(x-1)(2x+21)=0$.\n$x$ is positive, so $x=1$ m (check: $10\\times13=130$).",
+  "MATH-QE-1041": "With the path, the garden becomes $(8+2x)$ by $(11+2x)$, since the path adds $x$ on each side.\n$(8+2x)(11+2x)=238$ gives $4x^2+38x+88=238$, so $2x^2+19x-75=0$, i.e. $(x-3)(2x+25)=0$.\n$x$ is positive, so $x=3$ m (check: $14\\times17=238$)."
+}

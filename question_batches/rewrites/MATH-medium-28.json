@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-QE-1071",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $3x^{2}+x+7=0$ are",
+    "options": [
+      "rational and unequal",
+      "real and distinct",
+      "complex (non-real) conjugates",
+      "real and equal"
+    ],
+    "answer": "C",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=3$, $b=1$, $c=7$.\n$D=1^2-4(3)(7)=-83$: $D<0$, so there is no real square root. The roots are complex (non-real) conjugates."
+  },
+  {
+    "id": "MATH-QE-1072",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $x^{2}+2x+8=0$ are",
+    "options": [
+      "complex (non-real) conjugates",
+      "real and equal",
+      "rational and unequal",
+      "real and distinct"
+    ],
+    "answer": "A",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=1$, $b=2$, $c=8$.\n$D=2^2-4(1)(8)=-28$: $D<0$, so there is no real square root. The roots are complex (non-real) conjugates."
+  },
+  {
+    "id": "MATH-QE-1075",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $3x^{2}-4x+4=0$ are",
+    "options": [
+      "real and equal",
+      "real and distinct",
+      "rational and unequal",
+      "complex (non-real) conjugates"
+    ],
+    "answer": "D",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=3$, $b=-4$, $c=4$.\n$D=(-4)^2-4(3)(4)=-32$: $D<0$, so there is no real square root. The roots are complex (non-real) conjugates."
+  },
+  {
+    "id": "MATH-QE-1081",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $2x^{2}+4x-5=0$ are",
+    "options": [
+      "rational and unequal",
+      "irrational and unequal",
+      "complex (non-real) conjugates",
+      "real and equal"
+    ],
+    "answer": "B",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=2$, $b=4$, $c=-5$.\n$D=4^2-4(2)(-5)=56$: $D>0$ but not a perfect square, so $\\sqrt D$ is irrational. The roots are irrational and unequal."
+  },
+  {
+    "id": "MATH-QE-1085",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $x^{2}+x-4=0$ are",
+    "options": [
+      "rational and unequal",
+      "complex (non-real) conjugates",
+      "irrational and unequal",
+      "real and equal"
+    ],
+    "answer": "C",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=1$, $b=1$, $c=-4$.\n$D=1^2-4(1)(-4)=17$: $D>0$ but not a perfect square, so $\\sqrt D$ is irrational. The roots are irrational and unequal."
+  },
+  {
+    "id": "MATH-QE-1087",
+    "topic": "Quadratic Equations",
+    "subtopic": "Word problems",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The product of a boy's age now and his age 2 years later is 168. Find his present age.",
+    "options": [
+      "$14$",
+      "$12$",
+      "$\\dfrac{1}{12}$",
+      "$24$"
+    ],
+    "answer": "B",
+    "solution": "Let his age now be $x$: $x(x+2)=168$, so $x^2+2x-168=0$.\n$(x-12)(x+14)=0$, and an age is positive, so $x=12$ years (check: $12\\times14=168$)."
+  },
+  {
+    "id": "MATH-QE-1088",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $x^{2}-4x+2=0$ are",
+    "options": [
+      "rational and unequal",
+      "irrational and unequal",
+      "complex (non-real) conjugates",
+      "real and equal"
+    ],
+    "answer": "B",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=1$, $b=-4$, $c=2$.\n$D=(-4)^2-4(1)(2)=8$: $D>0$ but not a perfect square, so $\\sqrt D$ is irrational. The roots are irrational and unequal."
+  },
+  {
+    "id": "MATH-QE-1092",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $3x^{2}+7=0$ are",
+    "options": [
+      "rational and unequal",
+      "real and distinct",
+      "complex (non-real) conjugates",
+      "real and equal"
+    ],
+    "answer": "C",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=3$, $b=0$, $c=7$.\n$D=0^2-4(3)(7)=-84$: $D<0$, so there is no real square root. The roots are complex (non-real) conjugates."
+  },
+  {
+    "id": "MATH-QE-1102",
+    "topic": "Quadratic Equations",
+    "subtopic": "Word problems",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The product of a boy's age now and his age 2 years later is 120. Find his present age.",
+    "options": [
+      "$5$",
+      "$20$",
+      "$10$",
+      "$9$"
+    ],
+    "answer": "C",
+    "solution": "Let his age now be $x$: $x(x+2)=120$, so $x^2+2x-120=0$.\n$(x-10)(x+12)=0$, and an age is positive, so $x=10$ years (check: $10\\times12=120$)."
+  },
+  {
+    "id": "MATH-QE-1105",
+    "topic": "Quadratic Equations",
+    "subtopic": "Quadratic formula",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Using the quadratic formula, the solutions of $2x^{2}+8x-4=0$ are",
+    "options": [
+      "$x=-2\\pm\\sqrt{2}$",
+      "$x=-2\\pm\\sqrt{6}$",
+      "$x=\\dfrac{-4\\pm5}{2}$",
+      "$x=-2\\pm\\sqrt{5}$"
+    ],
+    "answer": "B",
+    "solution": "$x=\\dfrac{-b\\pm\\sqrt{b^2-4ac}}{2a}$ with $a=2$, $b=8$, $c=-4$: $b^2-4ac=64-4(2)(-4)=96$.\n$x=\\dfrac{-8\\pm\\sqrt{96}}{4}$, and $\\sqrt{96}=4\\sqrt{6}$. Dividing through: $x=-2\\pm\\sqrt{6}$."
+  },
+  {
+    "id": "MATH-QE-1107",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $3x^{2}-6x-8=0$ are",
+    "options": [
+      "irrational and unequal",
+      "complex (non-real) conjugates",
+      "rational and unequal",
+      "real and equal"
+    ],
+    "answer": "A",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=3$, $b=-6$, $c=-8$.\n$D=(-6)^2-4(3)(-8)=132$: $D>0$ but not a perfect square, so $\\sqrt D$ is irrational. The roots are irrational and unequal."
+  },
+  {
+    "id": "MATH-QE-1110",
+    "topic": "Quadratic Equations",
+    "subtopic": "Quadratic formula",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Using the quadratic formula, the solutions of $x^{2}+4x-1=0$ are",
+    "options": [
+      "$x=-4\\pm2\\sqrt{5}$",
+      "$x=\\dfrac{-2\\pm\\sqrt{5}}{2}$",
+      "$x=\\dfrac{-4\\pm3\\sqrt{2}}{2}$",
+      "$x=-2\\pm\\sqrt{5}$"
+    ],
+    "answer": "D",
+    "solution": "$x=\\dfrac{-b\\pm\\sqrt{b^2-4ac}}{2a}$ with $a=1$, $b=4$, $c=-1$: $b^2-4ac=16-4(1)(-1)=20$.\n$x=\\dfrac{-4\\pm\\sqrt{20}}{2}$, and $\\sqrt{20}=2\\sqrt{5}$. Dividing through: $x=-2\\pm\\sqrt{5}$."
+  },
+  {
+    "id": "MATH-QE-1112",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $2x^{2}-8x-5=0$ are",
+    "options": [
+      "irrational and unequal",
+      "complex (non-real) conjugates",
+      "real and equal",
+      "rational and unequal"
+    ],
+    "answer": "A",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=2$, $b=-8$, $c=-5$.\n$D=(-8)^2-4(2)(-5)=104$: $D>0$ but not a perfect square, so $\\sqrt D$ is irrational. The roots are irrational and unequal."
+  },
+  {
+    "id": "MATH-QE-1114",
+    "topic": "Quadratic Equations",
+    "subtopic": "Word problems",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A stone thrown upward reaches height $h=20t-5t^2$ metres after $t$ seconds. At what time does it return to the ground?",
+    "options": [
+      "$4$",
+      "$-4$",
+      "$5$",
+      "$2$"
+    ],
+    "answer": "A",
+    "solution": "On the ground $h=0$: $20t-5t^2=0$, so $t(20-5t)=0$.\n$t=0$ is the moment of throwing; the other root, $t=\\dfrac{20}{5}=4$ s, is when it lands."
+  },
+  {
+    "id": "MATH-QE-1118",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $2x^{2}+6x-7=0$ are",
+    "options": [
+      "real and equal",
+      "complex (non-real) conjugates",
+      "rational and unequal",
+      "irrational and unequal"
+    ],
+    "answer": "D",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=2$, $b=6$, $c=-7$.\n$D=6^2-4(2)(-7)=92$: $D>0$ but not a perfect square, so $\\sqrt D$ is irrational. The roots are irrational and unequal."
+  },
+  {
+    "id": "MATH-QE-1120",
+    "topic": "Quadratic Equations",
+    "subtopic": "Word problems",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A stone thrown upward reaches height $h=60t-5t^2$ metres after $t$ seconds. At what time does it return to the ground?",
+    "options": [
+      "$9$",
+      "$11$",
+      "$12$",
+      "$14$"
+    ],
+    "answer": "C",
+    "solution": "On the ground $h=0$: $60t-5t^2=0$, so $t(60-5t)=0$.\n$t=0$ is the moment of throwing; the other root, $t=\\dfrac{60}{5}=12$ s, is when it lands."
+  },
+  {
+    "id": "MATH-QE-1123",
+    "topic": "Quadratic Equations",
+    "subtopic": "Word problems",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The sum of two positive numbers is 14 and their product is 45. Find the smaller number.",
+    "options": [
+      "$5$",
+      "$4$",
+      "$15$",
+      "$10$"
+    ],
+    "answer": "A",
+    "solution": "Two numbers with sum $14$ and product $45$ are the roots of $x^2-14x+45=0$.\n$(x-5)(x-9)=0$, so the numbers are $5$ and $9$; the smaller is $5$."
+  },
+  {
+    "id": "MATH-QE-1133",
+    "topic": "Quadratic Equations",
+    "subtopic": "Word problems",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The length of a rectangle exceeds its width by 4 cm and its area is 221 cm$^2$. Find the width.",
+    "options": [
+      "$15$",
+      "$13$",
+      "$39$",
+      "$16$"
+    ],
+    "answer": "B",
+    "solution": "Let the width be $w$; the length is $w+4$, so $w(w+4)=221$, i.e. $w^2+4w-221=0$.\nThis factors as $(w-13)(w+17)=0$. A width is positive, so $w=13$ cm (check: $13\\times17=221$)."
+  },
+  {
+    "id": "MATH-QE-1134",
+    "topic": "Quadratic Equations",
+    "subtopic": "Word problems",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A stone thrown upward reaches height $h=80t-5t^2$ metres after $t$ seconds. At what time does it return to the ground?",
+    "options": [
+      "$18$",
+      "$17$",
+      "$16$",
+      "$48$"
+    ],
+    "answer": "C",
+    "solution": "On the ground $h=0$: $80t-5t^2=0$, so $t(80-5t)=0$.\n$t=0$ is the moment of throwing; the other root, $t=\\dfrac{80}{5}=16$ s, is when it lands."
+  },
+  {
+    "id": "MATH-QE-1135",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $3x^{2}+4x-2=0$ are",
+    "options": [
+      "complex (non-real) conjugates",
+      "rational and unequal",
+      "real and equal",
+      "irrational and unequal"
+    ],
+    "answer": "D",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=3$, $b=4$, $c=-2$.\n$D=4^2-4(3)(-2)=40$: $D>0$ but not a perfect square, so $\\sqrt D$ is irrational. The roots are irrational and unequal."
+  },
+  {
+    "id": "MATH-QE-1136",
+    "topic": "Quadratic Equations",
+    "subtopic": "Quadratic formula",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Using the quadratic formula, the solutions of $2x^{2}-8x-4=0$ are",
+    "options": [
+      "$x=\\dfrac{4\\pm2\\sqrt{6}}{3}$",
+      "$x=4\\pm2\\sqrt{6}$",
+      "$x=2\\pm\\sqrt{6}$",
+      "$x=2\\pm\\sqrt{5}$"
+    ],
+    "answer": "C",
+    "solution": "$x=\\dfrac{-b\\pm\\sqrt{b^2-4ac}}{2a}$ with $a=2$, $b=-8$, $c=-4$: $b^2-4ac=64-4(2)(-4)=96$.\n$x=\\dfrac{8\\pm\\sqrt{96}}{4}$, and $\\sqrt{96}=4\\sqrt{6}$. Dividing through: $x=2\\pm\\sqrt{6}$."
+  },
+  {
+    "id": "MATH-QE-1138",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $x^{2}+8x+6=0$ are",
+    "options": [
+      "real and equal",
+      "irrational and unequal",
+      "complex (non-real) conjugates",
+      "rational and unequal"
+    ],
+    "answer": "B",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=1$, $b=8$, $c=6$.\n$D=8^2-4(1)(6)=40$: $D>0$ but not a perfect square, so $\\sqrt D$ is irrational. The roots are irrational and unequal."
+  },
+  {
+    "id": "MATH-QE-1139",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $x^{2}+3x-6=0$ are",
+    "options": [
+      "rational and unequal",
+      "complex (non-real) conjugates",
+      "real and equal",
+      "irrational and unequal"
+    ],
+    "answer": "D",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=1$, $b=3$, $c=-6$.\n$D=3^2-4(1)(-6)=33$: $D>0$ but not a perfect square, so $\\sqrt D$ is irrational. The roots are irrational and unequal."
+  },
+  {
+    "id": "MATH-QE-1140",
+    "topic": "Quadratic Equations",
+    "subtopic": "Quadratic formula",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Using the quadratic formula, the solutions of $x^{2}-6x-8=0$ are",
+    "options": [
+      "$x=-3\\pm\\sqrt{17}$",
+      "$x=3\\pm\\sqrt{17}$",
+      "$x=3\\pm1$",
+      "$x=3\\pm\\sqrt{13}$"
+    ],
+    "answer": "B",
+    "solution": "$x=\\dfrac{-b\\pm\\sqrt{b^2-4ac}}{2a}$ with $a=1$, $b=-6$, $c=-8$: $b^2-4ac=36-4(1)(-8)=68$.\n$x=\\dfrac{6\\pm\\sqrt{68}}{2}$, and $\\sqrt{68}=2\\sqrt{17}$. Dividing through: $x=3\\pm\\sqrt{17}$."
+  },
+  {
+    "id": "MATH-QE-1144",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $2x^{2}+2x-6=0$ are",
+    "options": [
+      "irrational and unequal",
+      "rational and unequal",
+      "complex (non-real) conjugates",
+      "real and equal"
+    ],
+    "answer": "A",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=2$, $b=2$, $c=-6$.\n$D=2^2-4(2)(-6)=52$: $D>0$ but not a perfect square, so $\\sqrt D$ is irrational. The roots are irrational and unequal."
+  }
+]

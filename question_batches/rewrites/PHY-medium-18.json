@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-MN-1212",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "de Broglie wavelength",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the de Broglie wavelength of a 1 kg object moving at 1 m/s? (h = 6.63 × 10⁻³⁴ J·s.)",
+    "options": [
+      "6.63×10⁻³⁴ m",
+      "1.33×10⁻³³ m",
+      "6.63×10⁻²⁴ m",
+      "6.63×10⁻⁴⁴ m"
+    ],
+    "answer": "A",
+    "solution": "de Broglie wavelength: λ = h/(mv).\nmv = 1 × 1 = 1 kg·m/s, so λ = 6.63 × 10⁻³⁴/1 = 6.63 × 10⁻³⁴ m."
+  },
+  {
+    "id": "PHY-MN-1214",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "photoelectric effect",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The work function of a metal is 2.5 eV. What is its threshold frequency? (h = 6.63 × 10⁻³⁴ J·s, 1 eV = 1.6 × 10⁻¹⁹ J.)",
+    "options": [
+      "2.65×10⁻⁵² Hz",
+      "3.77×10³³ Hz",
+      "6.03×10¹⁴ Hz",
+      "1.66×10⁻¹⁵ Hz"
+    ],
+    "answer": "C",
+    "solution": "At threshold, φ = hf₀, so f₀ = φ/h. In joules: φ = 2.5 × 1.6 × 10⁻¹⁹ = 4.0 × 10⁻¹⁹ J.\nf₀ = 4.0 × 10⁻¹⁹/(6.63 × 10⁻³⁴) ≈ 6.03 × 10¹⁴ Hz."
+  },
+  {
+    "id": "PHY-MN-1215",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "modern physics formulas extra",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The Heisenberg uncertainty relation is",
+    "options": [
+      "Δx/Δp ≥ h",
+      "ΔxΔp ≤ h/4π",
+      "ΔxΔp = h",
+      "ΔxΔp ≥ h/4π"
+    ],
+    "answer": "D",
+    "solution": "Position and momentum cannot both be known exactly: the product of their uncertainties has a minimum.\nΔxΔp ≥ h/4π (= ħ/2). The sign is ≥, never ≤ or =."
+  },
+  {
+    "id": "PHY-MN-1223",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "photoelectric effect",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Photons of energy 5.0 eV fall on a metal surface with a work function of 2.5 eV. What is the maximum kinetic energy of the emitted electrons?",
+    "options": [
+      "5 eV",
+      "7.5 eV",
+      "12.5 eV",
+      "2.5 eV"
+    ],
+    "answer": "D",
+    "solution": "Einstein's photoelectric equation: KE_max = hf − φ.\nKE_max = 5.0 − 2.5 = 2.5 eV."
+  },
+  {
+    "id": "PHY-MN-1224",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "de Broglie wavelength",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A particle has a momentum of 3.3×10⁻²⁴ kg·m/s. What is its de Broglie wavelength? (h = 6.63 × 10⁻³⁴ J·s.)",
+    "options": [
+      "2.01×10⁻¹⁰ m",
+      "4.02×10⁻¹⁰ m",
+      "2.01×10⁻⁷ m",
+      "1.0×10⁻¹⁰ m"
+    ],
+    "answer": "A",
+    "solution": "de Broglie wavelength: λ = h/p.\nλ = 6.63 × 10⁻³⁴/(3.3 × 10⁻²⁴) ≈ 2.01 × 10⁻¹⁰ m."
+  },
+  {
+    "id": "PHY-MN-1226",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "radioactive decay",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A radioactive isotope has a half-life of 5730 years. What is its decay constant? (ln 2 = 0.693.)",
+    "options": [
+      "8.27×10³ per year",
+      "2.42×10⁻⁴ per year",
+      "1.75×10⁻⁴ per year",
+      "1.21×10⁻⁴ per year"
+    ],
+    "answer": "D",
+    "solution": "Decay constant: λ = 0.693/T½.\nλ = 0.693/5730 ≈ 1.21 × 10⁻⁴ per year."
+  },
+  {
+    "id": "PHY-MN-1227",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "radioactive decay",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A radioisotope has a half-life of 8 years. What percentage of the original nuclei remains after 32 years?",
+    "options": [
+      "25%",
+      "16%",
+      "12.5%",
+      "6.25%"
+    ],
+    "answer": "D",
+    "solution": "Number of half-lives: 32/8 = 4.\nRemaining fraction = (1/2)⁴ = 1/16 = 6.25%."
+  },
+  {
+    "id": "PHY-MN-1228",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "modern physics formulas extra",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression gives the minimum wavelength of X-rays produced by an accelerating voltage V?",
+    "options": [
+      "hc/eV",
+      "hcV/e",
+      "h/eV",
+      "eV/hc"
+    ],
+    "answer": "A",
+    "solution": "The shortest wavelength comes when an electron gives all its energy eV to a single photon: eV = hc/λ_min.\nSo λ_min = hc/(eV)."
+  },
+  {
+    "id": "PHY-MN-1232",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "photoelectric effect",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The work function of a metal is 1.9 eV. What is its threshold frequency? (h = 6.63 × 10⁻³⁴ J·s, 1 eV = 1.6 × 10⁻¹⁹ J.)",
+    "options": [
+      "2.02×10⁻⁵² Hz",
+      "2.87×10³³ Hz",
+      "4.59×10¹⁴ Hz",
+      "9.17×10¹⁴ Hz"
+    ],
+    "answer": "C",
+    "solution": "At threshold, φ = hf₀, so f₀ = φ/h. In joules: φ = 1.9 × 1.6 × 10⁻¹⁹ = 3.04 × 10⁻¹⁹ J.\nf₀ = 3.04 × 10⁻¹⁹/(6.63 × 10⁻³⁴) ≈ 4.59 × 10¹⁴ Hz."
+  },
+  {
+    "id": "PHY-MN-1236",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "radioactive decay",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A radioactive isotope has a half-life of 8 years. What is its decay constant? (ln 2 = 0.693.)",
+    "options": [
+      "5.54 per year",
+      "11.5 per year",
+      "0.0866 per year",
+      "0.173 per year"
+    ],
+    "answer": "C",
+    "solution": "Decay constant: λ = 0.693/T½.\nλ = 0.693/8 ≈ 0.0866 per year."
+  },
+  {
+    "id": "PHY-MN-1237",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "time dilation and length contraction",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A rod of proper length 20 m moves lengthwise at 0.866c relative to an observer. What length does the observer measure?",
+    "options": [
+      "40 m",
+      "5 m",
+      "10 m",
+      "20 m"
+    ],
+    "answer": "C",
+    "solution": "Length contraction: L = L₀√(1 − v²/c²).\nv²/c² = 0.866² = 0.75, so √0.25 = 0.5.\nL = 20 × 0.5 = 10 m."
+  },
+  {
+    "id": "PHY-MN-1239",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "radioactive decay",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A radioactive isotope has a half-life of 5 years. What is its decay constant? (ln 2 = 0.693.)",
+    "options": [
+      "3.46 per year",
+      "7.22 per year",
+      "0.277 per year",
+      "0.139 per year"
+    ],
+    "answer": "D",
+    "solution": "Decay constant and half-life are linked by λ = ln 2/T½ = 0.693/T½.\nλ = 0.693/5 ≈ 0.139 per year."
+  },
+  {
+    "id": "PHY-MN-1240",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "photon energy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the energy of a photon of frequency 4.0×10¹⁴ Hz? (h = 6.63 × 10⁻³⁴ J·s.)",
+    "options": [
+      "2.65×10⁻¹⁹ J",
+      "6.03×10⁴⁷ J",
+      "1.66×10⁻⁴⁸ J",
+      "1.66 J"
+    ],
+    "answer": "A",
+    "solution": "Photon energy: E = hf.\nE = 6.63 × 10⁻³⁴ × 4.0 × 10¹⁴ = 26.5 × 10⁻²⁰ ≈ 2.65 × 10⁻¹⁹ J."
+  },
+  {
+    "id": "PHY-OE-1002",
+    "topic": "Optics & EM Waves",
+    "subtopic": "optical fibre / TIR",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "Light travels along a glass optical fibre of refractive index 2.0 surrounded by air. What is the smallest angle of incidence at the wall of the fibre for total internal reflection?",
+    "options": [
+      "15°",
+      "30°",
+      "3°",
+      "60°"
+    ],
+    "answer": "B",
+    "solution": "Total internal reflection needs an angle of incidence above the critical angle, where sin θc = 1/n.\nsin θc = 1/2.0 = 0.5, so θc = 30°."
+  },
+  {
+    "id": "PHY-OE-1003",
+    "topic": "Optics & EM Waves",
+    "subtopic": "optical fibre / TIR",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "Light travels along a glass optical fibre of refractive index 1.45 surrounded by air. What is the smallest angle of incidence at the wall of the fibre for total internal reflection?",
+    "options": [
+      "63.2°",
+      "46.4°",
+      "43.6°",
+      "21.8°"
+    ],
+    "answer": "C",
+    "solution": "Total internal reflection needs an angle of incidence above the critical angle, where sin θc = 1/n.\nsin θc = 1/1.45 ≈ 0.690, so θc ≈ 43.6°."
+  },
+  {
+    "id": "PHY-OE-1006",
+    "topic": "Optics & EM Waves",
+    "subtopic": "lens and mirror formula",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An object is placed 30 cm in front of a convex lens of focal length 12 cm. At what distance from it is the real image formed?",
+    "options": [
+      "40 cm",
+      "20 cm",
+      "8.57 cm",
+      "20.6 cm"
+    ],
+    "answer": "B",
+    "solution": "Lens formula (real-is-positive): 1/f = 1/u + 1/v, so 1/v = 1/f − 1/u.\n1/v = 1/12 − 1/30 = 5/60 − 2/60 = 3/60 = 1/20, so v = 20 cm."
+  },
+  {
+    "id": "PHY-OE-1013",
+    "topic": "Optics & EM Waves",
+    "subtopic": "applied optics",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A student sees a fringe pattern on a screen with monochromatic light and two narrow slits. Replacing the light with one of a longer wavelength makes the fringes",
+    "options": [
+      "wider apart",
+      "closer together",
+      "disappear",
+      "unchanged"
+    ],
+    "answer": "A",
+    "solution": "Fringe spacing in Young's experiment: Δy = λL/d.\nWith L and d unchanged, a longer wavelength gives a larger Δy: the fringes move wider apart."
+  },
+  {
+    "id": "PHY-OE-1018",
+    "topic": "Optics & EM Waves",
+    "subtopic": "optics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of magnification?",
+    "options": [
+      "dimensionless",
+      "L",
+      "L⁻¹",
+      "MT⁻³"
+    ],
+    "answer": "A",
+    "solution": "Magnification is a ratio of two lengths: image size ÷ object size (or v/u).\nLength ÷ length has no dimensions: magnification is dimensionless."
+  },
+  {
+    "id": "PHY-OE-1019",
+    "topic": "Optics & EM Waves",
+    "subtopic": "lens and mirror formula",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An object is placed 20 cm in front of a convex lens of focal length 12 cm. At what distance from it is the real image formed?",
+    "options": [
+      "32 cm",
+      "19.5 cm",
+      "7.5 cm",
+      "30 cm"
+    ],
+    "answer": "D",
+    "solution": "Lens formula: 1/v = 1/f − 1/u.\n1/v = 1/12 − 1/20 = 5/60 − 3/60 = 2/60 = 1/30, so v = 30 cm."
+  },
+  {
+    "id": "PHY-OE-1023",
+    "topic": "Optics & EM Waves",
+    "subtopic": "applied optics",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A driver's wing mirror gives a wide field of view because it is",
+    "options": [
+      "concave",
+      "convex",
+      "cylindrical",
+      "plane"
+    ],
+    "answer": "B",
+    "solution": "A convex mirror always gives an upright, diminished, virtual image.\nBecause the image is smaller, a much wider area behind the car fits in the mirror."
+  },
+  {
+    "id": "PHY-OE-1025",
+    "topic": "Optics & EM Waves",
+    "subtopic": "applied optics",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A dentist's mirror and a shaving mirror enlarge the image because they are",
+    "options": [
+      "prisms",
+      "convex mirrors",
+      "plane mirrors",
+      "concave mirrors"
+    ],
+    "answer": "D",
+    "solution": "With the object closer than the focal point, a concave mirror gives an upright, magnified, virtual image.\nSo dentist's and shaving mirrors are concave."
+  },
+  {
+    "id": "PHY-OE-1026",
+    "topic": "Optics & EM Waves",
+    "subtopic": "lens and mirror formula",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An object is placed 60 cm in front of a convex lens of focal length 15 cm. What is the magnitude of the magnification of the real image?",
+    "options": [
+      "0.667",
+      "0.333",
+      "4",
+      "3"
+    ],
+    "answer": "B",
+    "solution": "Lens formula: 1/v = 1/15 − 1/60 = 4/60 − 1/60 = 3/60 = 1/20, so v = 20 cm.\nMagnification |m| = v/u = 20/60 = 1/3 ≈ 0.333."
+  },
+  {
+    "id": "PHY-OE-1027",
+    "topic": "Optics & EM Waves",
+    "subtopic": "refraction",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The refractive index of a transparent material is 1.2. What is the speed of light in it? (c = 3.00 × 10⁸ m/s.)",
+    "options": [
+      "3.0×10⁸ m/s",
+      "2.08×10⁸ m/s",
+      "2.5×10⁸ m/s",
+      "1.25×10⁸ m/s"
+    ],
+    "answer": "C",
+    "solution": "Refractive index n = c/v, so v = c/n.\nv = 3.00 × 10⁸/1.2 = 2.5 × 10⁸ m/s."
+  },
+  {
+    "id": "PHY-OE-1028",
+    "topic": "Optics & EM Waves",
+    "subtopic": "double-slit fringe spacing",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In Young's double-slit experiment, light of wavelength 600 nm is used with a slit separation of 0.4 mm and a screen 3 m away. What is the fringe spacing on the screen?",
+    "options": [
+      "1.8 mm",
+      "4.5 mm",
+      "2.25 mm",
+      "0.0045 mm"
+    ],
+    "answer": "B",
+    "solution": "Fringe spacing: Δy = λL/d.\nΔy = 600 × 10⁻⁹ × 3/(0.4 × 10⁻³) = 1.8 × 10⁻⁶/(4 × 10⁻⁴) = 4.5 × 10⁻³ m = 4.5 mm."
+  },
+  {
+    "id": "PHY-OE-1030",
+    "topic": "Optics & EM Waves",
+    "subtopic": "double-slit fringe spacing",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In Young's double-slit experiment, light of wavelength 600 nm is used with a slit separation of 0.25 mm and a screen 3 m away. What is the fringe spacing on the screen?",
+    "options": [
+      "3.6 mm",
+      "7.2 mm",
+      "14.4 mm",
+      "0.0072 mm"
+    ],
+    "answer": "B",
+    "solution": "Fringe spacing: Δy = λL/d.\nΔy = 600 × 10⁻⁹ × 3/(0.25 × 10⁻³) = 1.8 × 10⁻⁶/(2.5 × 10⁻⁴) = 7.2 × 10⁻³ m = 7.2 mm."
+  }
+]

@@ -1,11 +1,27 @@
 {
+  "MATH-FG-1231": "Write $y=2x+2$ and solve for $x$: $2x=y-2$, so $x=\\dfrac{y-2}{2}$.\nSwap the names of the variables: $f^{-1}(x)=\\dfrac{x-2}{2}$. (Check: $f\\left(\\dfrac{x-2}{2}\\right)=x-2+2=x$.)",
+  "MATH-FG-1234": "The $y$-intercept is where the graph meets the $y$-axis, i.e. where $x=0$.\nAt $x=0$ the $x^2$ and $x$ terms vanish, leaving $y=45$.",
+  "MATH-FG-1236": "$\\sqrt x$ is defined for $x\\ge0$ and takes every value from $0$ upward.\nAdding $5$: the range is $[5,\\infty)$.",
+  "MATH-FG-1237": "Fare $=$ fixed part $+$ rate $\\times$ distance.\n$50+15\\times19=50+285=335$ rupees.",
   "MATH-IC-1001": "Swapping the limits of a definite integral changes its sign: $\\int_{8}^{6}f(x)dx=-\\int_{6}^{8}f(x)dx$.\nSo the answer is $-(9)=-9$.",
+  "MATH-IC-1003": "The antiderivative of $\\dfrac1x$ is $\\ln x$ (for $x>0$).\n$[\\ln x]_1^{4}=\\ln 4-\\ln1=\\ln 4-0=\\ln 4$.",
   "MATH-IC-1004": "Swapping the limits of a definite integral changes its sign: $\\int_{8}^{4}f(x)dx=-\\int_{4}^{8}f(x)dx$.\nSo the answer is $-(4)=-4$.",
+  "MATH-IC-1012": "Distance is the integral of velocity (here $v\\ge0$): $s=\\int_0^{5}8t\\,dt=\\left[4t^2\\right]_0^{5}$.\n$s=4\\times25=100$ m.",
   "MATH-IC-1013": "Adjacent intervals add: $\\int_{6}^{8}f\\,dx=\\int_{6}^{7}f\\,dx+\\int_{7}^{8}f\\,dx$.\nSo the answer is $5+3=8$.",
+  "MATH-IC-1015": "Total variable cost is the integral of marginal cost: $\\int_0^{6}(8x+17)\\,dx=\\left[4x^2+17x\\right]_0^{6}$.\n$=4(36)+17(6)=144+102=246$ rupees.",
+  "MATH-IC-1018": "The curve is above the $x$-axis for $x>0$, so the area is $\\displaystyle\\int_0^{5}x^{3}\\,dx=\\left[\\dfrac{x^{4}}{4}\\right]_0^{5}$.\n$=\\dfrac{5^{4}}{4}=\\dfrac{625}{4}=\\dfrac{625}{4}$ square units.",
   "MATH-IC-1019": "Integration is linear: $\\int[f-g]\\,dx=\\int f\\,dx-\\int g\\,dx$ over the same limits.\nSo the answer is $9-4=5$.",
+  "MATH-IC-1020": "A constant factor can be taken outside an integral: $\\int 4f(x)\\,dx=4\\int f(x)\\,dx$ over the same limits.\nSo the answer is $4\\times4=16$.",
+  "MATH-IC-1022": "Velocity is the integral of acceleration: $v=\\int 4\\,dt=4t+C$. Starting from rest, $v=0$ at $t=0$, so $C=0$.\nAt $t=5$: $v=4\\times5=20$ m/s.",
   "MATH-IC-1026": "Swapping the limits of a definite integral changes its sign: $\\int_{8}^{3}f(x)dx=-\\int_{3}^{8}f(x)dx$.\nSo the answer is $-(4)=-4$.",
   "MATH-IC-1030": "Integration is linear: $\\int[f-g]\\,dx=\\int f\\,dx-\\int g\\,dx$ over the same limits.\nSo the answer is $3-5=-2$.",
+  "MATH-IC-1036": "The antiderivative of $\\dfrac1x$ is $\\ln x$ (for $x>0$).\n$[\\ln x]_1^{2}=\\ln 2-\\ln1=\\ln 2-0=\\ln 2$.",
+  "MATH-IC-1038": "Distance is the integral of velocity (here $v\\ge0$): $s=\\int_0^{2}8t\\,dt=\\left[4t^2\\right]_0^{2}$.\n$s=4\\times4=16$ m.",
   "MATH-IC-1041": "Swapping the limits of a definite integral changes its sign: $\\int_{6}^{0}f(x)dx=-\\int_{0}^{6}f(x)dx$.\nSo the answer is $-(9)=-9$.",
+  "MATH-IC-1042": "Velocity is the integral of acceleration: $v=\\int 3\\,dt=3t+C$. Starting from rest, $v=0$ at $t=0$, so $C=0$.\nAt $t=5$: $v=3\\times5=15$ m/s.",
   "MATH-IC-1043": "Integration is linear: $\\int[f-g]\\,dx=\\int f\\,dx-\\int g\\,dx$ over the same limits.\nSo the answer is $5-8=-3$.",
-  "MATH-IC-1044": "Swapping the limits of a definite integral changes its sign: $\\int_{8}^{1}f(x)dx=-\\int_{1}^{8}f(x)dx$.\nSo the answer is $-(9)=-9$."
+  "MATH-IC-1044": "Swapping the limits of a definite integral changes its sign: $\\int_{8}^{1}f(x)dx=-\\int_{1}^{8}f(x)dx$.\nSo the answer is $-(9)=-9$.",
+  "MATH-IC-1053": "Velocity is the integral of acceleration: $v=\\int 5\\,dt=5t+C$. Starting from rest, $v=0$ at $t=0$, so $C=0$.\nAt $t=4$: $v=5\\times4=20$ m/s.",
+  "MATH-IC-1054": "Power rule: $\\int x^{1}\\,dx=\\dfrac{x^{2}}{2}$.\n$\\left[\\dfrac{x^{2}}{2}\\right]_0^{2}=\\dfrac{4}{2}-0=2$.",
+  "MATH-IC-1055": "The antiderivative of $\\cos x$ is $\\sin x$.\n$[\\sin x]_0^{\\pi/2}=\\sin\\dfrac{\\pi}{2}-\\sin0=1-0=1$."
 }

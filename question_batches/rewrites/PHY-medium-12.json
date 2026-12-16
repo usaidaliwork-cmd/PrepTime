@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-KN-1040",
+    "topic": "Kinematics",
+    "subtopic": "v² = u² + 2as",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A car starts at 4 m/s and accelerates uniformly at 6 m/s² over a distance of 20 m. What is its final speed?",
+    "options": [
+      "32 m/s",
+      "124 m/s",
+      "256 m/s",
+      "16 m/s"
+    ],
+    "answer": "D",
+    "solution": "Use v² = u² + 2as (no time given).\nv² = 4² + 2 × 6 × 20 = 16 + 240 = 256, so v = √256 = 16 m/s."
+  },
+  {
+    "id": "PHY-KN-1041",
+    "topic": "Kinematics",
+    "subtopic": "s = ut + ½at²",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A cyclist with an initial speed of 10 m/s accelerates uniformly at 2 m/s² for 6 s. How far does the cyclist travel in this time?",
+    "options": [
+      "132 m",
+      "96 m",
+      "46 m",
+      "60 m"
+    ],
+    "answer": "B",
+    "solution": "Use s = ut + ½at².\ns = 10 × 6 + ½ × 2 × 6² = 60 + 36 = 96 m."
+  },
+  {
+    "id": "PHY-KN-1046",
+    "topic": "Kinematics",
+    "subtopic": "v² = u² + 2as",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A car starts at 10 m/s and accelerates uniformly at 5 m/s² over a distance of 100 m. What is its final speed?",
+    "options": [
+      "510 m/s",
+      "22.4 m/s",
+      "33.2 m/s",
+      "1100 m/s"
+    ],
+    "answer": "C",
+    "solution": "Use v² = u² + 2as (no time given).\nv² = 10² + 2 × 5 × 100 = 100 + 1000 = 1100, so v = √1100 ≈ 33.2 m/s."
+  },
+  {
+    "id": "PHY-KN-1047",
+    "topic": "Kinematics",
+    "subtopic": "free fall",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A stone is dropped from rest from a height of 45 m. Ignoring air resistance, what is its speed just before hitting the ground? (Use g = 9.8 m/s².)",
+    "options": [
+      "29.7 m/s",
+      "441 m/s",
+      "2.14 m/s",
+      "14.8 m/s"
+    ],
+    "answer": "A",
+    "solution": "Falling from rest: v² = 2gh.\nv = √(2 × 9.8 × 45) = √882 ≈ 29.7 m/s."
+  },
+  {
+    "id": "PHY-KN-1048",
+    "topic": "Kinematics",
+    "subtopic": "average speed",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A car covers the first half of a journey at 40 km/h and the second half (the same distance) at 60 km/h. What is its average speed for the whole journey?",
+    "options": [
+      "50 km/h",
+      "49 km/h",
+      "24 km/h",
+      "48 km/h"
+    ],
+    "answer": "D",
+    "solution": "Let each half be d. Time = d/40 + d/60 = 3d/120 + 2d/120 = 5d/120 = d/24.\nAverage speed = 2d ÷ (d/24) = 48 km/h (not 50, the simple average)."
+  },
+  {
+    "id": "PHY-KN-1055",
+    "topic": "Kinematics",
+    "subtopic": "s = ut + ½at²",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A cyclist with an initial speed of 0 m/s accelerates uniformly at 1 m/s² for 2 s. How far does the cyclist travel in this time?",
+    "options": [
+      "1 m",
+      "0.02 m",
+      "2 m",
+      "4 m"
+    ],
+    "answer": "C",
+    "solution": "Use s = ut + ½at², with u = 0.\ns = 0 + ½ × 1 × 2² = ½ × 4 = 2 m."
+  },
+  {
+    "id": "PHY-KN-1060",
+    "topic": "Kinematics",
+    "subtopic": "vertical throw",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A ball is thrown vertically upward with a speed of 40 m/s. What maximum height does it reach? (Use g = 9.8 m/s².)",
+    "options": [
+      "163 m",
+      "40.8 m",
+      "7840 m",
+      "81.6 m"
+    ],
+    "answer": "D",
+    "solution": "At the top v = 0, so H = u²/(2g).\nH = 40²/(2 × 9.8) = 1600/19.6 ≈ 81.6 m."
+  },
+  {
+    "id": "PHY-KN-1062",
+    "topic": "Kinematics",
+    "subtopic": "s = ut + ½at²",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A cyclist with an initial speed of 2 m/s accelerates uniformly at 3 m/s² for 3 s. How far does the cyclist travel in this time?",
+    "options": [
+      "15.5 m",
+      "19.5 m",
+      "33 m",
+      "6 m"
+    ],
+    "answer": "B",
+    "solution": "Use s = ut + ½at².\ns = 2 × 3 + ½ × 3 × 3² = 6 + 13.5 = 19.5 m."
+  },
+  {
+    "id": "PHY-KN-1063",
+    "topic": "Kinematics",
+    "subtopic": "vertical throw",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A ball is thrown vertically upward with a speed of 20 m/s. What maximum height does it reach? (Use g = 9.8 m/s².)",
+    "options": [
+      "1960 m",
+      "40.8 m",
+      "20.4 m",
+      "10.2 m"
+    ],
+    "answer": "C",
+    "solution": "At the top v = 0, so H = u²/(2g).\nH = 20²/(2 × 9.8) = 400/19.6 ≈ 20.4 m."
+  },
+  {
+    "id": "PHY-KN-1065",
+    "topic": "Kinematics",
+    "subtopic": "meeting time",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "Two cars 100 m apart move towards each other at 30 m/s and 15 m/s. After how long do they meet?",
+    "options": [
+      "2.22 s",
+      "6.67 s",
+      "3.33 s",
+      "4.44 s"
+    ],
+    "answer": "A",
+    "solution": "Moving towards each other, the gap closes at the sum of the speeds: 30 + 15 = 45 m/s.\nt = 100/45 ≈ 2.22 s."
+  },
+  {
+    "id": "PHY-KN-1066",
+    "topic": "Kinematics",
+    "subtopic": "v-t graph",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A velocity–time graph shows a body's velocity rising uniformly from 0 to 12 m/s in 10 s and then staying constant for another 10 s. What is the total distance travelled?",
+    "options": [
+      "240 m",
+      "180 m",
+      "120 m",
+      "60 m"
+    ],
+    "answer": "B",
+    "solution": "Distance is the area under a velocity–time graph.\nTriangle: ½ × 10 × 12 = 60 m; rectangle: 12 × 10 = 120 m. Total = 60 + 120 = 180 m."
+  },
+  {
+    "id": "PHY-KN-1070",
+    "topic": "Kinematics",
+    "subtopic": "free fall",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A stone is dropped from rest from a height of 10 m. Ignoring air resistance, what is its speed just before hitting the ground? (Use g = 9.8 m/s².)",
+    "options": [
+      "14 m/s",
+      "7 m/s",
+      "98 m/s",
+      "196 m/s"
+    ],
+    "answer": "A",
+    "solution": "Falling from rest: v² = 2gh.\nv = √(2 × 9.8 × 10) = √196 = 14 m/s."
+  },
+  {
+    "id": "PHY-KN-1071",
+    "topic": "Kinematics",
+    "subtopic": "horizontal projection",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A ball rolls off a horizontal table-top that is 20 m high with a horizontal speed of 4 m/s. How far from the base of the table does it land? (Use g = 9.8 m/s².)",
+    "options": [
+      "16.2 m",
+      "20 m",
+      "5.71 m",
+      "8.08 m"
+    ],
+    "answer": "D",
+    "solution": "Vertical fall from rest: t = √(2h/g) = √(40/9.8) = √4.08 ≈ 2.02 s.\nThe horizontal speed stays 4 m/s: R = 4 × 2.02 ≈ 8.08 m."
+  },
+  {
+    "id": "PHY-KN-1072",
+    "topic": "Kinematics",
+    "subtopic": "horizontal projection",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A ball rolls off a horizontal table-top that is 80 m high with a horizontal speed of 4 m/s. How long is it in the air? (Use g = 9.8 m/s².)",
+    "options": [
+      "16.3 s",
+      "0.408 s",
+      "8.16 s",
+      "4.04 s"
+    ],
+    "answer": "D",
+    "solution": "The horizontal speed does not affect the vertical motion, which is a fall from rest: h = ½gt².\nt = √(2h/g) = √(160/9.8) = √16.3 ≈ 4.04 s."
+  },
+  {
+    "id": "PHY-KN-1074",
+    "topic": "Kinematics",
+    "subtopic": "v-t graph",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A velocity–time graph shows a body's velocity rising uniformly from 0 to 30 m/s in 6 s and then staying constant for another 3 s. What is the total distance travelled?",
+    "options": [
+      "270 m",
+      "180 m",
+      "135 m",
+      "90 m"
+    ],
+    "answer": "B",
+    "solution": "Distance is the area under a velocity–time graph.\nTriangle: ½ × 6 × 30 = 90 m; rectangle: 30 × 3 = 90 m. Total = 90 + 90 = 180 m."
+  },
+  {
+    "id": "PHY-KN-1076",
+    "topic": "Kinematics",
+    "subtopic": "vertical throw",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A ball is thrown vertically upward with a speed of 30 m/s. What maximum height does it reach? (Use g = 9.8 m/s².)",
+    "options": [
+      "91.8 m",
+      "45.9 m",
+      "4410 m",
+      "23 m"
+    ],
+    "answer": "B",
+    "solution": "At the top v = 0, so H = u²/(2g).\nH = 30²/(2 × 9.8) = 900/19.6 ≈ 45.9 m."
+  },
+  {
+    "id": "PHY-KN-1079",
+    "topic": "Kinematics",
+    "subtopic": "kinematic quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the acceleration?",
+    "options": [
+      "a = t/v",
+      "a = dv/dt",
+      "a = v/t²",
+      "a = v·t"
+    ],
+    "answer": "B",
+    "solution": "Acceleration is the rate of change of velocity.\na = dv/dt (the slope of a velocity–time graph)."
+  },
+  {
+    "id": "PHY-KN-1080",
+    "topic": "Kinematics",
+    "subtopic": "braking",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A car travelling at 10 m/s brakes with a constant deceleration of 5 m/s². What distance does it travel before stopping?",
+    "options": [
+      "2 m",
+      "20 m",
+      "10 m",
+      "25 m"
+    ],
+    "answer": "C",
+    "solution": "Final speed 0: 0 = u² − 2as, so s = u²/(2a).\ns = 10²/(2 × 5) = 100/10 = 10 m."
+  },
+  {
+    "id": "PHY-KN-1081",
+    "topic": "Kinematics",
+    "subtopic": "kinematic quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the jerk?",
+    "options": [
+      "j = dv/dt",
+      "j = a/t²",
+      "j = a·t",
+      "j = da/dt"
+    ],
+    "answer": "D",
+    "solution": "Jerk is the next step after acceleration: the rate of change of acceleration.\nj = da/dt (unit m/s³)."
+  },
+  {
+    "id": "PHY-KN-1086",
+    "topic": "Kinematics",
+    "subtopic": "meeting time",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "Two cars 450 m apart move towards each other at 30 m/s and 30 m/s. After how long do they meet?",
+    "options": [
+      "7.5 s",
+      "15 s",
+      "11.2 s",
+      "2.5 s"
+    ],
+    "answer": "A",
+    "solution": "Moving towards each other, the gap closes at the sum of the speeds: 30 + 30 = 60 m/s.\nt = 450/60 = 7.5 s."
+  },
+  {
+    "id": "PHY-KN-1087",
+    "topic": "Kinematics",
+    "subtopic": "kinematic quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the velocity?",
+    "options": [
+      "v = ds/dt",
+      "v = t/s",
+      "v = s/t²",
+      "v = s·t"
+    ],
+    "answer": "A",
+    "solution": "Velocity is the rate of change of displacement.\nv = ds/dt (the slope of a displacement–time graph)."
+  },
+  {
+    "id": "PHY-KN-1090",
+    "topic": "Kinematics",
+    "subtopic": "vertical throw",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A stone is thrown vertically upward with a speed of 40 m/s and returns to the thrower's hand. What is the total time of flight? (Use g = 9.8 m/s².)",
+    "options": [
+      "4.08 s",
+      "8.16 s",
+      "2.04 s",
+      "163 s"
+    ],
+    "answer": "B",
+    "solution": "Time to the top: v = u − gt gives t = u/g. The way down takes the same time.\nT = 2u/g = 2 × 40/9.8 = 80/9.8 ≈ 8.16 s."
+  },
+  {
+    "id": "PHY-ME-1001",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "flux and Faraday's law",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A conducting rod of length 0.2 m moves at 20 m/s in a uniform magnetic field of 1 T. The rod, velocity and field are mutually perpendicular. What is the induced emf?",
+    "options": [
+      "8 V",
+      "0.01 V",
+      "4 V",
+      "0.25 V"
+    ],
+    "answer": "C",
+    "solution": "Motional emf when rod, velocity and field are all perpendicular: ε = BLv.\nε = 1 × 0.2 × 20 = 4 V."
+  },
+  {
+    "id": "PHY-ME-1003",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "field of a wire/solenoid/loop",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A long solenoid has 2000 turns per metre and carries a current of 2 A. What is the magnetic field inside it? (μ₀ = 4π × 10⁻⁷ T·m/A.)",
+    "options": [
+      "1.26×10⁻⁹ T",
+      "1.58×10⁻² T",
+      "1.01×10⁻² T",
+      "5.03×10⁻³ T"
+    ],
+    "answer": "D",
+    "solution": "Field inside a long solenoid: B = μ₀nI, with n the turns per metre.\nB = 4π × 10⁻⁷ × 2000 × 2 = 4π × 4 × 10⁻⁴ = 16π × 10⁻⁴ ≈ 5.03 × 10⁻³ T."
+  },
+  {
+    "id": "PHY-ME-1005",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "velocity selector",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In a velocity selector, an electric field of 1.0×10⁵ V/m and a perpendicular magnetic field of 0.1 T are applied. What speed do the undeflected charges have?",
+    "options": [
+      "1.0×10⁴ m/s",
+      "5.0×10⁵ m/s",
+      "1.0×10⁶ m/s",
+      "2.0×10⁶ m/s"
+    ],
+    "answer": "C",
+    "solution": "A charge passes undeflected when the electric and magnetic forces balance: qE = qvB.\nv = E/B = 1.0 × 10⁵/0.1 = 1.0 × 10⁶ m/s (the same for any charge or mass)."
+  }
+]

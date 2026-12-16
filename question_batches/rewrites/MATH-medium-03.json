@@ -1,5 +1,245 @@
 [
   {
+    "id": "MATH-AG-1118",
+    "topic": "Conic Sections",
+    "subtopic": "Parabola",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the length of the latus rectum of the parabola $x^2=-16y$.",
+    "options": [
+      "$48$",
+      "$8$",
+      "$19$",
+      "$16$"
+    ],
+    "answer": "D",
+    "solution": "Compare $x^2=-16y$ with $x^2=4ay$: $4a=-16$, so $a=-4$.\nThe latus rectum has length $|4a|=16$."
+  },
+  {
+    "id": "MATH-AG-1124",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $5x+3y+5=0$ and $10x+6y-6=0$ are",
+    "options": [
+      "neither parallel nor perpendicular",
+      "parallel",
+      "perpendicular",
+      "coincident"
+    ],
+    "answer": "B",
+    "solution": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=-\\dfrac{5}{3}$, $m_2=-\\dfrac{5}{3}$.\nThe slopes are equal (and the lines are not the same), so they are parallel."
+  },
+  {
+    "id": "MATH-AG-1131",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $5x+y+8=0$ and $6x+3y-9=0$ are",
+    "options": [
+      "perpendicular",
+      "parallel",
+      "neither parallel nor perpendicular",
+      "coincident"
+    ],
+    "answer": "C",
+    "solution": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=-5$, $m_2=-2$.\nThe slopes differ and $a_1a_2+b_1b_2=33\\ne0$, so they are neither parallel nor perpendicular."
+  },
+  {
+    "id": "MATH-AG-1133",
+    "topic": "Conic Sections",
+    "subtopic": "Ellipse and hyperbola",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the foci of the ellipse $\\dfrac{x^2}{289}+\\dfrac{y^2}{64}=1$.",
+    "options": [
+      "$(0,15)\\text{ and }(0,-15)$",
+      "$(17,0)\\text{ and }(-17,0)$",
+      "$(15,0)\\text{ and }(-15,0)$",
+      "$(8,0)\\text{ and }(-8,0)$"
+    ],
+    "answer": "C",
+    "solution": "$a^2=289$, $b^2=64$, with the larger under $x^2$, so the foci lie on the $x$-axis.\n$c^2=a^2-b^2=225$, so $c=15$: the foci are $(15,0)$ and $(-15,0)$."
+  },
+  {
+    "id": "MATH-AG-1135",
+    "topic": "Straight Lines",
+    "subtopic": "Angle between lines",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find $\\tan\\theta$ for the acute angle $\\theta$ between lines with slopes $-1$ and $-2$.",
+    "options": [
+      "$\\dfrac{4}{3}$",
+      "$\\dfrac{1}{3}$",
+      "$3$",
+      "$1$"
+    ],
+    "answer": "B",
+    "solution": "For slopes $m_1,m_2$: $\\tan\\theta=\\left|\\dfrac{m_1-m_2}{1+m_1m_2}\\right|$.\n$\\left|\\dfrac{-1-(-2)}{1+(-1)(-2)}\\right|=\\dfrac13$."
+  },
+  {
+    "id": "MATH-AG-1137",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $3x+y-4=0$ and $x-3y-3=0$ are",
+    "options": [
+      "perpendicular",
+      "coincident",
+      "parallel",
+      "neither parallel nor perpendicular"
+    ],
+    "answer": "A",
+    "solution": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=-3$, $m_2=\\dfrac{1}{3}$.\n$a_1a_2+b_1b_2=3(1)+1(-3)=0$ (i.e. $m_1m_2=-1$), so they are perpendicular."
+  },
+  {
+    "id": "MATH-AG-1140",
+    "topic": "Straight Lines",
+    "subtopic": "Distance from a point to a line",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the distance of the point $(0,0)$ from the line $-8x-15y-2=0$.",
+    "options": [
+      "$2$",
+      "$\\dfrac{2}{289}$",
+      "$\\dfrac{2}{17}$",
+      "$\\dfrac{2}{23}$"
+    ],
+    "answer": "C",
+    "solution": "$d=\\dfrac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}$ with $a=-8$, $b=-15$, $c=-2$.\nTop: $|-8(0)+(-15)(0)-2|=2$. Bottom: $\\sqrt{64+225}=17$. So $d=\\dfrac{2}{17}$."
+  },
+  {
+    "id": "MATH-AG-1141",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $2x-4y=0$ and $3x-2y+7=0$ are",
+    "options": [
+      "perpendicular",
+      "coincident",
+      "parallel",
+      "neither parallel nor perpendicular"
+    ],
+    "answer": "D",
+    "solution": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=\\dfrac{1}{2}$, $m_2=\\dfrac{3}{2}$.\nThe slopes differ and $a_1a_2+b_1b_2=14\\ne0$, so they are neither parallel nor perpendicular."
+  },
+  {
+    "id": "MATH-AG-1142",
+    "topic": "Conic Sections",
+    "subtopic": "Circles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the equation of the circle with centre $(1,2)$ and radius $5$.",
+    "options": [
+      "$x^2+y^2-2x-4y=0$",
+      "$x^2+y^2+2x+4y-20=0$",
+      "$x^2+y^2-2x-4y-20=0$",
+      "$x^2+y^2-2x-4y+30=0$"
+    ],
+    "answer": "C",
+    "solution": "Centre-radius form: $(x-1)^2+(y-2)^2=5^2$.\nExpand: $x^2-2x+1+y^2-4y+4=25$, so $x^2+y^2-2x-4y-20=0$."
+  },
+  {
+    "id": "MATH-AG-1143",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $x+3y=0$ and $3x-y-4=0$ are",
+    "options": [
+      "coincident",
+      "parallel",
+      "neither parallel nor perpendicular",
+      "perpendicular"
+    ],
+    "answer": "D",
+    "solution": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=-\\dfrac{1}{3}$, $m_2=3$.\n$a_1a_2+b_1b_2=1(3)+3(-1)=0$ (i.e. $m_1m_2=-1$), so they are perpendicular."
+  },
+  {
+    "id": "MATH-AG-1144",
+    "topic": "Straight Lines",
+    "subtopic": "Centroid and area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the area of the triangle with vertices $(-1,0)$, $(5,-4)$ and $(2,-6)$.",
+    "options": [
+      "$25$",
+      "$24$",
+      "$12$",
+      "$6$"
+    ],
+    "answer": "C",
+    "solution": "Area $=\\dfrac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|$.\n$=\\dfrac12|-1(-4+6)+5(-6-0)+2(0+4)|=\\dfrac12|-2-30+8|=\\dfrac{24}{2}=12$."
+  },
+  {
+    "id": "MATH-AG-1145",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $3x-4y-1=0$ and $4x-2y-3=0$ are",
+    "options": [
+      "neither parallel nor perpendicular",
+      "parallel",
+      "perpendicular",
+      "coincident"
+    ],
+    "answer": "A",
+    "solution": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=\\dfrac{3}{4}$, $m_2=2$.\nThe slopes differ and $a_1a_2+b_1b_2=20\\ne0$, so they are neither parallel nor perpendicular."
+  },
+  {
+    "id": "MATH-AG-1147",
+    "topic": "Conic Sections",
+    "subtopic": "Circles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the radius of the circle $x^2+y^2+10x-6y-2=0$.",
+    "options": [
+      "$4$",
+      "$18$",
+      "$3$",
+      "$6$"
+    ],
+    "answer": "D",
+    "solution": "Compare with $x^2+y^2+2gx+2fy+c=0$: $g=5$, $f=-3$, $c=-2$.\n$r=\\sqrt{g^2+f^2-c}=\\sqrt{25+9+2}=\\sqrt{36}=6$."
+  },
+  {
+    "id": "MATH-AG-1148",
+    "topic": "Conic Sections",
+    "subtopic": "Ellipse and hyperbola",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the eccentricity of the hyperbola $\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1$.",
+    "options": [
+      "$\\dfrac{5}{4}$",
+      "$\\dfrac{5}{3}$",
+      "$\\dfrac{3}{5}$",
+      "$\\dfrac{4}{3}$"
+    ],
+    "answer": "B",
+    "solution": "$a^2=9$, $b^2=16$. For a hyperbola $c^2=a^2+b^2=25$, so $c=5$ and $a=3$.\n$e=\\dfrac ca=\\dfrac53$."
+  },
+  {
+    "id": "MATH-AG-1152",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $2x+2y-9=0$ and $3x+4y-2=0$ are",
+    "options": [
+      "perpendicular",
+      "coincident",
+      "parallel",
+      "neither parallel nor perpendicular"
+    ],
+    "answer": "D",
+    "solution": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=-1$, $m_2=-\\dfrac{3}{4}$.\nThe slopes differ and $a_1a_2+b_1b_2=14\\ne0$, so they are neither parallel nor perpendicular."
+  },
+  {
     "id": "MATH-AG-1155",
     "topic": "Straight Lines",
     "subtopic": "Section formula",
@@ -16,6 +256,70 @@
     "solution": "Section formula for ratio $m:n=4:2$: $P=\\left(\\dfrac{mx_2+nx_1}{m+n},\\dfrac{my_2+ny_1}{m+n}\\right)$.\n$x=\\dfrac{4(2)+2(5)}{6}=3$, $y=\\dfrac{4(-6)+2(2)}{6}=-\\dfrac{10}{3}$.\nSo $P=(3,-\\dfrac{10}{3})$."
   },
   {
+    "id": "MATH-AG-1156",
+    "topic": "Straight Lines",
+    "subtopic": "Collinearity",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If the points $(4,3)$, $(-4,-5)$ and $(0,k)$ are collinear, find $k$.",
+    "options": [
+      "$2$",
+      "$-2$",
+      "$-1$",
+      "$-4$"
+    ],
+    "answer": "C",
+    "solution": "Collinear points lie on one line, so the slopes must agree. Slope of the first two: $\\dfrac{-5-3}{-4-4}=1$.\nThen $\\dfrac{k-3}{0-4}=1$ gives $k-3=1\\times(-4)=-4$, so $k=-1$."
+  },
+  {
+    "id": "MATH-AG-1157",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $4x-2y-5=0$ and $8x-4y+1=0$ are",
+    "options": [
+      "perpendicular",
+      "coincident",
+      "parallel",
+      "neither parallel nor perpendicular"
+    ],
+    "answer": "C",
+    "solution": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=2$, $m_2=2$.\nThe slopes are equal (and the lines are not the same), so they are parallel."
+  },
+  {
+    "id": "MATH-AG-1160",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $5x-4y+2=0$ and $6x-2y+5=0$ are",
+    "options": [
+      "neither parallel nor perpendicular",
+      "coincident",
+      "perpendicular",
+      "parallel"
+    ],
+    "answer": "A",
+    "solution": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=\\dfrac{5}{4}$, $m_2=3$.\nThe slopes differ and $a_1a_2+b_1b_2=38\\ne0$, so they are neither parallel nor perpendicular."
+  },
+  {
+    "id": "MATH-AG-1161",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $3x-2y+7=0$ and $4x+7=0$ are",
+    "options": [
+      "perpendicular",
+      "coincident",
+      "neither parallel nor perpendicular",
+      "parallel"
+    ],
+    "answer": "C",
+    "solution": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=\\dfrac{3}{2}$, $m_2=\\text{undefined (vertical)}$.\nThe slopes differ and $a_1a_2+b_1b_2=12\\ne0$, so they are neither parallel nor perpendicular."
+  },
+  {
     "id": "MATH-AG-1163",
     "topic": "Straight Lines",
     "subtopic": "Section formula",
@@ -30,5 +334,69 @@
     ],
     "answer": "B",
     "solution": "Section formula for ratio $m:n=1:4$: $P=\\left(\\dfrac{mx_2+nx_1}{m+n},\\dfrac{my_2+ny_1}{m+n}\\right)$.\n$x=\\dfrac{1(8)+4(-8)}{5}=-\\dfrac{24}{5}$, $y=\\dfrac{1(-3)+4(-3)}{5}=-3$.\nSo $P=(-\\dfrac{24}{5},-3)$."
+  },
+  {
+    "id": "MATH-AG-1164",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $3x+y-8=0$ and $4x+3y+3=0$ are",
+    "options": [
+      "parallel",
+      "coincident",
+      "neither parallel nor perpendicular",
+      "perpendicular"
+    ],
+    "answer": "C",
+    "solution": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=-3$, $m_2=-\\dfrac{4}{3}$.\nThe slopes differ and $a_1a_2+b_1b_2=15\\ne0$, so they are neither parallel nor perpendicular."
+  },
+  {
+    "id": "MATH-AG-1166",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $5x-4y+7=0$ and $-4x-5y-4=0$ are",
+    "options": [
+      "perpendicular",
+      "neither parallel nor perpendicular",
+      "parallel",
+      "coincident"
+    ],
+    "answer": "A",
+    "solution": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=\\dfrac{5}{4}$, $m_2=-\\dfrac{4}{5}$.\n$a_1a_2+b_1b_2=5(-4)+(-4)(-5)=0$ (i.e. $m_1m_2=-1$), so they are perpendicular."
+  },
+  {
+    "id": "MATH-AG-1175",
+    "topic": "Conic Sections",
+    "subtopic": "Parabola",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the focus of the parabola $y^2=20x$.",
+    "options": [
+      "$(10,0)$",
+      "$(5,0)$",
+      "$(-5,0)$",
+      "$(0,5)$"
+    ],
+    "answer": "B",
+    "solution": "Compare $y^2=20x$ with $y^2=4ax$: $4a=20$, so $a=5$.\nThe focus of $y^2=4ax$ is $(a,0)=(5,0)$."
+  },
+  {
+    "id": "MATH-AG-1180",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $2x+2y+5=0$ and $4x+4y-5=0$ are",
+    "options": [
+      "parallel",
+      "coincident",
+      "neither parallel nor perpendicular",
+      "perpendicular"
+    ],
+    "answer": "A",
+    "solution": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=-1$, $m_2=-1$.\nThe slopes are equal (and the lines are not the same), so they are parallel."
   }
 ]

@@ -1,0 +1,11 @@
+{
+  "MATH-FG-1187": "$(f\\circ g)(x)=f(g(x))$: put $g(x)=-2x-4$ in place of $x$ in $f$.\n$f(-2x-4)=3(-2x-4)-4=-6x-12-4=-6x-16$.",
+  "MATH-FG-1205": "$|A|>9$ means $A>9$ or $A<-9$, with $A=x-9$.\n$x-9>9$ gives $x>18$; $x-9<-9$ gives $x<0$. So $x<0$ or $x>18$.",
+  "MATH-FG-1209": "$(g\\circ f)(x)=g(f(x))$: put $f(x)=-x$ in place of $x$ in $g$.\n$g(-x)=-x+4$.",
+  "MATH-FG-1219": "Substitute $x=3$ in the top and the bottom.\n$f(3)=\\dfrac{3+2}{3+1}=\\dfrac54$.",
+  "MATH-FG-1229": "Work from the inside out. First $g(3)=-2(3)-4=-10$.\nThen $f(-10)=2(-10)-2=-22$.",
+  "MATH-FG-1231": "Write $y=2x+2$ and solve for $x$: $2x=y-2$, so $x=\\dfrac{y-2}{2}$.\nSwap the names of the variables: $f^{-1}(x)=\\dfrac{x-2}{2}$. (Check: $f\\left(\\dfrac{x-2}{2}\\right)=x-2+2=x$.)",
+  "MATH-IC-1055": "The antiderivative of $\\cos x$ is $\\sin x$.\n$[\\sin x]_0^{\\pi/2}=\\sin\\dfrac{\\pi}{2}-\\sin0=1-0=1$.",
+  "MATH-IC-1058": "$\\int e^{4x}dx=\\dfrac{e^{4x}}{4}$, so $\\int 12e^{4x}dx=3e^{4x}$.\n$\\left[3e^{4x}\\right]_0^1=3e^4-3e^0=3(e^4-1)$.",
+  "MATH-IC-1167": "$\\int\\sin6x\\,dx=-\\dfrac{\\cos6x}{6}$. At $x=\\dfrac{\\pi}{6}$, $6x=\\pi$.\n$\\left[-\\dfrac{\\cos6x}{6}\\right]_0^{\\pi/6}=-\\dfrac{\\cos\\pi}{6}+\\dfrac{\\cos0}{6}=\\dfrac16+\\dfrac16=\\dfrac13$."
+}

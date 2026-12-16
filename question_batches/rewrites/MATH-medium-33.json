@@ -48,6 +48,22 @@
     "solution": "Split the sum: $\\sum(2k-1)=2\\sum k-1\\cdot n$, with $\\sum_{k=1}^{15}k=\\dfrac{15\\cdot16}{2}=120$.\n$2(120)-1(15)=240-15=225$."
   },
   {
+    "id": "MATH-SS-1190",
+    "topic": "Sequences & Series",
+    "subtopic": "Sequences",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A sequence is defined by $a_1=2$ and $a_{n+1}=3a_n-1$. Find $a_5$.",
+    "options": [
+      "$122$",
+      "$244$",
+      "$61$",
+      "$124$"
+    ],
+    "answer": "A",
+    "solution": "Apply $a_{n+1}=3a_n-1$ one step at a time, starting from $a_1=2$.\n$a_2=3(2)-1=5$, $a_3=3(5)-1=14$, $a_4=3(14)-1=41$, $a_5=3(41)-1=122$."
+  },
+  {
     "id": "MATH-SS-1191",
     "topic": "Sequences & Series",
     "subtopic": "Applications of sequences",
@@ -62,6 +78,22 @@
     ],
     "answer": "A",
     "solution": "The ball falls 6 m, then each bounce goes up and comes down the same height.\nHeights of the bounces: $6\\cdot\\dfrac{1}{2}, 6\\cdot(\\dfrac{1}{2})^2,\\ldots$, a geometric series with sum $\\dfrac{6\\cdot\\dfrac{1}{2}}{1-\\dfrac{1}{2}}=6$.\nTotal $=6+2\\times6=18$ m."
+  },
+  {
+    "id": "MATH-SS-1193",
+    "topic": "Sequences & Series",
+    "subtopic": "Arithmetic progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How many terms are there in the arithmetic progression $1,6,11,\\ldots,191$?",
+    "options": [
+      "$39$",
+      "$42$",
+      "$\\dfrac{1}{39}$",
+      "$117$"
+    ],
+    "answer": "A",
+    "solution": "Here $a=1$, $d=5$ and the last term is $191$.\n$191=1+(n-1)5$, so $n-1=\\dfrac{190}{5}=38$ and $n=39$."
   },
   {
     "id": "MATH-SS-1194",
@@ -80,6 +112,102 @@
     "solution": "Use $\\sum_{k=1}^{n}k=\\dfrac{n(n+1)}{2}$ with $n=22$.\n$\\dfrac{22\\cdot23}{2}=253$."
   },
   {
+    "id": "MATH-SS-1196",
+    "topic": "Sequences & Series",
+    "subtopic": "Arithmetic progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How many terms are there in the arithmetic progression $-1,-2,-3,\\ldots,-32$?",
+    "options": [
+      "$30$",
+      "$33$",
+      "$32$",
+      "$64$"
+    ],
+    "answer": "C",
+    "solution": "Here $a=-1$, $d=-1$ and the last term is $-32$.\n$-32=-1+(n-1)(-1)$, so $n-1=31$ and $n=32$."
+  },
+  {
+    "id": "MATH-SS-1199",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Ali saves Rs. 100 in the first month, and each following month he saves Rs. 100 more than the previous month. How much has he saved in 10 months?",
+    "options": [
+      "$-5500$",
+      "$5500$",
+      "$5499$",
+      "$16500$"
+    ],
+    "answer": "B",
+    "solution": "The monthly savings $100,200,300,\\ldots$ form an AP with $a=100$, $d=100$, $n=10$.\n$S_{10}=\\dfrac{10}{2}[2(100)+9(100)]=5\\times1100=5500$."
+  },
+  {
+    "id": "MATH-SS-1200",
+    "topic": "Sequences & Series",
+    "subtopic": "Arithmetic progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The sum of the first 18 terms of an arithmetic progression is 279 and its first term is 7. Find the common difference.",
+    "options": [
+      "$0$",
+      "$3$",
+      "$-2$",
+      "$1$"
+    ],
+    "answer": "D",
+    "solution": "Use $S_n=\\dfrac n2[2a+(n-1)d]$ with $n=18$, $a=7$, $S_{18}=279$.\n$279=9(14+17d)$, so $14+17d=31$, $17d=17$ and $d=1$."
+  },
+  {
+    "id": "MATH-SS-1201",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The first row of a theatre has 15 seats and each next row has 2 more seats than the previous one. How many seats are there in 9 rows?",
+    "options": [
+      "$208$",
+      "$207$",
+      "$210$",
+      "$-207$"
+    ],
+    "answer": "B",
+    "solution": "The rows $15,17,19,\\ldots$ form an AP with $a=15$, $d=2$, $n=9$.\n$S_9=\\dfrac92[2(15)+8(2)]=\\dfrac92\\times46=207$."
+  },
+  {
+    "id": "MATH-SS-1202",
+    "topic": "Sequences & Series",
+    "subtopic": "Means",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the harmonic mean of 3 and 6.",
+    "options": [
+      "$1$",
+      "$4$",
+      "$6$",
+      "$2$"
+    ],
+    "answer": "B",
+    "solution": "The harmonic mean of $a$ and $b$ is $HM=\\dfrac{2ab}{a+b}$.\n$HM=\\dfrac{2\\cdot3\\cdot6}{3+6}=\\dfrac{36}{9}=4$."
+  },
+  {
+    "id": "MATH-SS-1207",
+    "topic": "Sequences & Series",
+    "subtopic": "Infinite geometric series",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the sum to infinity of the series $7+\\dfrac{7}{3}+\\dfrac{7}{9}+\\cdots$",
+    "options": [
+      "$\\dfrac{21}{2}$",
+      "$\\dfrac{21}{4}$",
+      "$\\dfrac{28}{3}$",
+      "$21$"
+    ],
+    "answer": "A",
+    "solution": "Here $a=7$ and $r=\\dfrac13$, so the sum to infinity exists.\n$S_\\infty=\\dfrac{a}{1-r}=\\dfrac{7}{2/3}=\\dfrac{21}{2}$."
+  },
+  {
     "id": "MATH-SS-1208",
     "topic": "Sequences & Series",
     "subtopic": "Convergence of series",
@@ -94,6 +222,22 @@
     ],
     "answer": "A",
     "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $\\dfrac{1}{3}$, $2$, $\\dfrac{5}{2}$, $3$.\nOnly $r=\\dfrac{1}{3}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1210",
+    "topic": "Sequences & Series",
+    "subtopic": "Geometric progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the sum of the first 4 terms of the geometric progression $6,-12,24,-48,\\ldots$",
+    "options": [
+      "$-33$",
+      "$-90$",
+      "$-31$",
+      "$-30$"
+    ],
+    "answer": "D",
+    "solution": "Here $a=6$ and $r=\\dfrac{-12}{6}=-2$, $n=4$.\n$S_4=\\dfrac{a(r^n-1)}{r-1}=\\dfrac{6((-2)^4-1)}{-2-1}=\\dfrac{6\\times15}{-3}=-30$. (Check: $6-12+24-48=-30$.)"
   },
   {
     "id": "MATH-TR-1001",
@@ -144,6 +288,22 @@
     "solution": "Arc length uses the angle in radians: $120^\\circ=120\\times\\dfrac{\\pi}{180}=\\dfrac{2\\pi}{3}$.\n$l=r\\theta=24\\times\\dfrac{2\\pi}{3}=16\\pi\\text{ cm}$."
   },
   {
+    "id": "MATH-TR-1007",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the amplitude of $y=5\\sin\\,3x+2$?",
+    "options": [
+      "$-5$",
+      "$5$",
+      "$\\dfrac{5}{2}$",
+      "$4$"
+    ],
+    "answer": "B",
+    "solution": "For $y=a\\sin bx+c$ the amplitude is $|a|$: the factor inside changes only the period and $c$ only shifts the graph up or down.\nHere $a=5$, so the amplitude is $|5|=5$."
+  },
+  {
     "id": "MATH-TR-1008",
     "topic": "Trigonometry",
     "subtopic": "Heights and distances",
@@ -160,6 +320,22 @@
     "solution": "The pole, its shadow and the sun's ray form a right triangle, with the angle $30^\\circ$ at the tip of the shadow.\n$\\tan30^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{15}{\\tan30^\\circ}=\\dfrac{15}{\\dfrac{1}{\\sqrt{3}}}=15\\sqrt{3}\\text{ m}$."
   },
   {
+    "id": "MATH-TR-1009",
+    "topic": "Trigonometry",
+    "subtopic": "Inverse functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the principal value of $\\tan^{-1}\\left(0\\right)$.",
+    "options": [
+      "$0$",
+      "$\\dfrac{2\\pi}{3}$",
+      "$\\dfrac{\\pi}{6}$",
+      "$\\dfrac{\\pi}{2}$"
+    ],
+    "answer": "A",
+    "solution": "The principal value of $\\tan^{-1}$ lies in $\\left(-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)$.\n$\\tan0=0$ and $0$ is in that range, so $\\tan^{-1}0=0$."
+  },
+  {
     "id": "MATH-TR-1010",
     "topic": "Trigonometry",
     "subtopic": "Arc length and sector area",
@@ -174,6 +350,38 @@
     ],
     "answer": "A",
     "solution": "Convert the angle to radians: $60^\\circ=\\dfrac{\\pi}{3}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times441\\times\\dfrac{\\pi}{3}=\\dfrac{147\\pi}{2}\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1015",
+    "topic": "Trigonometry",
+    "subtopic": "Inverse functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the principal value of $\\cot^{-1}\\left(1\\right)$.",
+    "options": [
+      "$\\dfrac{3\\pi}{4}$",
+      "$\\dfrac{\\pi}{4}$",
+      "$\\dfrac{\\pi}{6}$",
+      "$\\dfrac{2\\pi}{3}$"
+    ],
+    "answer": "B",
+    "solution": "The principal value of $\\cot^{-1}$ lies in $(0,\\pi)$.\n$\\cot\\dfrac{\\pi}{4}=\\dfrac{\\cos45^\\circ}{\\sin45^\\circ}=1$, so $\\cot^{-1}1=\\dfrac{\\pi}{4}$."
+  },
+  {
+    "id": "MATH-TR-1016",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the amplitude of $y=3\\sin\\,x+1$?",
+    "options": [
+      "$1$",
+      "$-3$",
+      "$3$",
+      "$0$"
+    ],
+    "answer": "C",
+    "solution": "For $y=a\\sin bx+c$ the amplitude is $|a|$: the factor inside changes only the period and $c$ only shifts the graph up or down.\nHere $a=3$, so the amplitude is $|3|=3$."
   },
   {
     "id": "MATH-TR-1020",

@@ -16,6 +16,22 @@
     "solution": "Area of a triangle from two sides and the angle between them: $\\Delta=\\dfrac12ab\\sin C$.\n$\\Delta=\\dfrac12\\times7\\times5\\times1=\\dfrac{35}{2}\\text{ cm}^2$."
   },
   {
+    "id": "MATH-TR-1022",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the minimum value of $y=5\\sin\\,4x-1$?",
+    "options": [
+      "$-8$",
+      "$-9$",
+      "$-6$",
+      "$4$"
+    ],
+    "answer": "C",
+    "solution": "$\\sin4x$ takes every value from $-1$ to $1$, so $5\\sin4x$ runs from $-5$ to $5$.\nSubtracting 1: $y$ runs from $-6$ to $4$, so the minimum is $-6$."
+  },
+  {
     "id": "MATH-TR-1023",
     "topic": "Trigonometry",
     "subtopic": "Area of triangle",
@@ -46,6 +62,70 @@
     ],
     "answer": "A",
     "solution": "The string is the hypotenuse and the height is opposite the angle: $\\sin60^\\circ=\\dfrac{50}{L}$.\n$L=\\dfrac{50}{\\sin60^\\circ}=\\dfrac{50}{\\dfrac{\\sqrt{3}}{2}}=\\dfrac{100\\sqrt{3}}{3}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1027",
+    "topic": "Trigonometry",
+    "subtopic": "Compound & multiple angles",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Which of the following equals $\\sin(A+B)$?",
+    "options": [
+      "$\\sin A\\cos B-\\cos A\\sin B$",
+      "$\\cos A\\cos B-\\sin A\\sin B$",
+      "$\\sin A\\cos B+\\cos A\\sin B$",
+      "$\\sin A\\sin B+\\cos A\\cos B$"
+    ],
+    "answer": "C",
+    "solution": "The addition formula is $\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B$.\nCheck with $A=B=45^\\circ$: $\\dfrac12+\\dfrac12=1=\\sin90^\\circ$. (With a minus sign it is $\\sin(A-B)$; the other two are cosine formulas.)"
+  },
+  {
+    "id": "MATH-TR-1033",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the maximum value of $21\\sin x+20\\cos x$.",
+    "options": [
+      "$841$",
+      "$41$",
+      "$21$",
+      "$29$"
+    ],
+    "answer": "D",
+    "solution": "$a\\sin x+b\\cos x$ can be written as $R\\sin(x+\\alpha)$ with $R=\\sqrt{a^2+b^2}$, so its maximum is $R$.\n$R=\\sqrt{21^2+20^2}=\\sqrt{441+400}=\\sqrt{841}=29$."
+  },
+  {
+    "id": "MATH-TR-1034",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the amplitude of $y=-2\\cos\\,4x-2$?",
+    "options": [
+      "$6$",
+      "$0$",
+      "$3$",
+      "$2$"
+    ],
+    "answer": "D",
+    "solution": "For $y=a\\cos bx+c$ the amplitude is $|a|$; the shift $c$ and the factor $b$ do not change it.\nHere $a=-2$, so the amplitude is $|-2|=2$."
+  },
+  {
+    "id": "MATH-TR-1036",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Simplify $\\dfrac{\\sin\\theta}{\\tan\\theta}$.",
+    "options": [
+      "$\\csc^2\\theta$",
+      "$\\tan\\theta$",
+      "$\\cos\\theta$",
+      "$\\csc\\theta$"
+    ],
+    "answer": "C",
+    "solution": "Write $\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}$.\n$\\dfrac{\\sin\\theta}{\\sin\\theta/\\cos\\theta}=\\sin\\theta\\times\\dfrac{\\cos\\theta}{\\sin\\theta}=\\cos\\theta$."
   },
   {
     "id": "MATH-TR-1038",
@@ -144,6 +224,38 @@
     "solution": "Use the law of cosines for the angle: $\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}$.\n$\\cos C=\\dfrac{49+64-169}{2(7)(8)}=\\dfrac{-56}{112}=-\\dfrac{1}{2}$.\nSo $C=120^\\circ$."
   },
   {
+    "id": "MATH-TR-1052",
+    "topic": "Trigonometry",
+    "subtopic": "Compound angles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $\\tan A=\\dfrac{1}{2}$ and $\\tan B=\\dfrac{2}{7}$, find $\\tan(A-B)$.",
+    "options": [
+      "$\\dfrac{11}{16}$",
+      "$-\\dfrac{3}{16}$",
+      "$\\dfrac{1}{4}$",
+      "$\\dfrac{3}{16}$"
+    ],
+    "answer": "D",
+    "solution": "$\\tan(A-B)=\\dfrac{\\tan A-\\tan B}{1+\\tan A\\tan B}$.\nTop: $\\dfrac12-\\dfrac27=\\dfrac{3}{14}$. Bottom: $1+\\dfrac17=\\dfrac87$.\n$\\dfrac{3}{14}\\div\\dfrac87=\\dfrac{3}{14}\\times\\dfrac78=\\dfrac{3}{16}$."
+  },
+  {
+    "id": "MATH-TR-1053",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the amplitude of $y=4\\cos\\,\\dfrac{x}{3}-1$?",
+    "options": [
+      "$4$",
+      "$6$",
+      "$-4$",
+      "$8$"
+    ],
+    "answer": "A",
+    "solution": "For $y=a\\cos bx+c$ the amplitude is $|a|$; the $\\dfrac{x}{3}$ changes only the period and the $-1$ only shifts the graph.\nHere $a=4$, so the amplitude is $4$."
+  },
+  {
     "id": "MATH-TR-1055",
     "topic": "Trigonometry",
     "subtopic": "Heights and distances",
@@ -192,6 +304,22 @@
     "solution": "Arc length uses the angle in radians: $90^\\circ=90\\times\\dfrac{\\pi}{180}=\\dfrac{\\pi}{2}$.\n$l=r\\theta=6\\times\\dfrac{\\pi}{2}=3\\pi\\text{ cm}$."
   },
   {
+    "id": "MATH-TR-1059",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Simplify $\\cot^2\\theta-\\cos^2\\theta$.",
+    "options": [
+      "$\\sec\\theta$",
+      "$\\cot^2\\theta\\cos^2\\theta$",
+      "$\\tan\\theta$",
+      "$2$"
+    ],
+    "answer": "B",
+    "solution": "Write $\\cot^2\\theta=\\dfrac{\\cos^2\\theta}{\\sin^2\\theta}$ and take out $\\cos^2\\theta$: $\\cos^2\\theta\\left(\\dfrac{1}{\\sin^2\\theta}-1\\right)$.\n$\\dfrac{1-\\sin^2\\theta}{\\sin^2\\theta}=\\dfrac{\\cos^2\\theta}{\\sin^2\\theta}=\\cot^2\\theta$, so the result is $\\cot^2\\theta\\cos^2\\theta$."
+  },
+  {
     "id": "MATH-TR-1060",
     "topic": "Trigonometry",
     "subtopic": "Solution of triangles",
@@ -222,6 +350,22 @@
     ],
     "answer": "B",
     "solution": "Use the law of cosines for the angle: $\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}$.\n$\\cos C=\\dfrac{196+256-676}{2(14)(16)}=\\dfrac{-224}{448}=-\\dfrac{1}{2}$.\nSo $C=120^\\circ$."
+  },
+  {
+    "id": "MATH-TR-1066",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the maximum value of $y=-3\\cos\\,3x+3$?",
+    "options": [
+      "$6$",
+      "$5$",
+      "$3$",
+      "$0$"
+    ],
+    "answer": "A",
+    "solution": "$\\cos3x$ runs from $-1$ to $1$, so $-3\\cos3x$ runs from $-3$ to $3$.\nAdding 3: $y$ runs from $0$ to $6$, so the maximum is $6$ (when $\\cos3x=-1$)."
   },
   {
     "id": "MATH-TR-1068",

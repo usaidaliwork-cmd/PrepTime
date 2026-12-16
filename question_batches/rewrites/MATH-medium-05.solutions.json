@@ -1,5 +1,27 @@
 {
+  "MATH-BT-1020": "Each of the 4 objects is either in the subset or not: $2$ choices each, so $2^{4}$ subsets in all.\nCounting by size instead gives $\\binom{4}{0}+\\cdots+\\binom{4}{4}$, so this sum is $2^{4}=16$.",
+  "MATH-BT-1023": "Binomial theorem: $(A+B)^{3}=\\sum_{k=0}^{3}\\binom{3}{k}A^{3-k}B^k$, with $A=3x$, $B=2$ and coefficients 1, 3, 3, 1.\n$1(3x)^{3}(2)^{0}+3(3x)^{2}(2)^{1}+3(3x)^{1}(2)^{2}+1(3x)^{0}(2)^{3}=27x^{3}+54x^{2}+36x+8$.",
+  "MATH-BT-1025": "Put $n=1$. The left side is $1^3=1$.\nThe right side is $\\left[\\dfrac{1\\cdot2}{2}\\right]^2=1$. Both sides equal $1$.",
+  "MATH-BT-1029": "Binomial theorem: $(A+B)^{4}=\\sum_{k=0}^{4}\\binom{4}{k}A^{4-k}B^k$, with $A=x$, $B=-1$ and coefficients 1, 4, 6, 4, 1.\n$1(x)^{4}(-1)^{0}+4(x)^{3}(-1)^{1}+6(x)^{2}(-1)^{2}+4(x)^{1}(-1)^{3}+1(x)^{0}(-1)^{4}=x^{4}-4x^{3}+6x^{2}-4x+1$.",
+  "MATH-BT-1030": "Put $n=1$. The left side is $1^2=1$.\nThe right side is $\\dfrac{1\\cdot2\\cdot3}{6}=1$. Both sides equal $1$.",
+  "MATH-BT-1032": "The formula gives the sum directly; substitute $n=7$ into $n(n+1)$.\n$7(7+1)=56$.",
   "MATH-BT-1036": "Write $1.02=1+0.02$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.02)^{8}\\approx1+8(0.02)=1.16=\\dfrac{29}{25}$.",
   "MATH-BT-1038": "Write $1.02=1+0.02$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.02)^{10}\\approx1+10(0.02)=1.2=\\dfrac{6}{5}$.",
-  "MATH-BT-1070": "Write $1.03=1+0.03$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.03)^{10}\\approx1+10(0.03)=1.3=\\dfrac{13}{10}$."
+  "MATH-BT-1040": "The formula gives the sum directly; substitute $n=4$ into $\\dfrac{n(n+1)}{2}$.\n$\\dfrac{4(4+1)}{2}=10$.",
+  "MATH-BT-1042": "Put $n=1$. The left side has one term: $2$.\nThe right side is $1(1+1)=2$. Both sides equal $2$.",
+  "MATH-BT-1043": "Binomial theorem: $(A+B)^{3}=\\sum_{k=0}^{3}\\binom{3}{k}A^{3-k}B^k$, with $A=3x$, $B=-1$ and coefficients 1, 3, 3, 1.\n$1(3x)^{3}(-1)^{0}+3(3x)^{2}(-1)^{1}+3(3x)^{1}(-1)^{2}+1(3x)^{0}(-1)^{3}=27x^{3}-27x^{2}+9x-1$.",
+  "MATH-BT-1046": "Binomial theorem: $(A+B)^{4}=\\sum_{k=0}^{4}\\binom{4}{k}A^{4-k}B^k$, with $A=2x$, $B=-2$ and coefficients 1, 4, 6, 4, 1.\n$1(2x)^{4}(-2)^{0}+4(2x)^{3}(-2)^{1}+6(2x)^{2}(-2)^{2}+4(2x)^{1}(-2)^{3}+1(2x)^{0}(-2)^{4}=16x^{4}-64x^{3}+96x^{2}-64x+16$.",
+  "MATH-BT-1047": "Binomial theorem: $(A+B)^{3}=\\sum_{k=0}^{3}\\binom{3}{k}A^{3-k}B^k$, with $A=x$, $B=-1$ and coefficients 1, 3, 3, 1.\n$1(x)^{3}(-1)^{0}+3(x)^{2}(-1)^{1}+3(x)^{1}(-1)^{2}+1(x)^{0}(-1)^{3}=x^{3}-3x^{2}+3x-1$.",
+  "MATH-BT-1048": "The formula gives the sum directly; substitute $n=5$ into $\\dfrac{n(n+1)}{2}$.\n$\\dfrac{5(5+1)}{2}=15$.",
+  "MATH-BT-1049": "Binomial theorem: $(A+B)^{3}=\\sum_{k=0}^{3}\\binom{3}{k}A^{3-k}B^k$, with $A=2x$, $B=-2$ and coefficients 1, 3, 3, 1.\n$1(2x)^{3}(-2)^{0}+3(2x)^{2}(-2)^{1}+3(2x)^{1}(-2)^{2}+1(2x)^{0}(-2)^{3}=8x^{3}-24x^{2}+24x-8$.",
+  "MATH-BT-1050": "The formula gives the sum directly; substitute $n=7$ into $\\dfrac{n(n+1)}{2}$.\n$\\dfrac{7(7+1)}{2}=28$.",
+  "MATH-BT-1054": "The formula gives the sum directly; substitute $n=9$ into $\\dfrac{n(n+1)}{2}$.\n$\\dfrac{9(9+1)}{2}=45$.",
+  "MATH-BT-1070": "Write $1.03=1+0.03$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.03)^{10}\\approx1+10(0.03)=1.3=\\dfrac{13}{10}$.",
+  "MATH-BT-1073": "$(1+x)^n$ has terms $\\binom n0,\\binom n1x,\\dots,\\binom nnx^n$: powers $0$ to $n$, so $n+1$ terms.\nWith $n=10$: $11$ terms.",
+  "MATH-BT-1074": "Binomial theorem: $(A+B)^{4}=\\sum_{k=0}^{4}\\binom{4}{k}A^{4-k}B^k$, with $A=x$, $B=3$ and coefficients 1, 4, 6, 4, 1.\n$1(x)^{4}(3)^{0}+4(x)^{3}(3)^{1}+6(x)^{2}(3)^{2}+4(x)^{1}(3)^{3}+1(x)^{0}(3)^{4}=x^{4}+12x^{3}+54x^{2}+108x+81$.",
+  "MATH-BT-1075": "Binomial theorem: $(A+B)^{4}=\\sum_{k=0}^{4}\\binom{4}{k}A^{4-k}B^k$, with $A=x$, $B=1$ and coefficients 1, 4, 6, 4, 1.\n$1(x)^{4}(1)^{0}+4(x)^{3}(1)^{1}+6(x)^{2}(1)^{2}+4(x)^{1}(1)^{3}+1(x)^{0}(1)^{4}=x^{4}+4x^{3}+6x^{2}+4x+1$.",
+  "MATH-BT-1076": "$P(k+1)$ is the statement with $n$ replaced by $k+1$ everywhere.\nThe right side $n(n+1)$ becomes $(k+1)(k+2)$.",
+  "MATH-BT-1078": "Each of the 3 objects is either in the subset or not: $2$ choices each, so $2^{3}$ subsets in all.\nCounting by size instead gives $\\binom{3}{0}+\\cdots+\\binom{3}{3}$, so this sum is $2^{3}=8$.",
+  "MATH-BT-1080": "Binomial theorem: $(A+B)^{3}=\\sum_{k=0}^{3}\\binom{3}{k}A^{3-k}B^k$, with $A=3x$, $B=-2$ and coefficients 1, 3, 3, 1.\n$1(3x)^{3}(-2)^{0}+3(3x)^{2}(-2)^{1}+3(3x)^{1}(-2)^{2}+1(3x)^{0}(-2)^{3}=27x^{3}-54x^{2}+36x-8$.",
+  "MATH-BT-1085": "Binomial theorem: $(A+B)^{4}=\\sum_{k=0}^{4}\\binom{4}{k}A^{4-k}B^k$, with $A=2x$, $B=-1$ and coefficients 1, 4, 6, 4, 1.\n$1(2x)^{4}(-1)^{0}+4(2x)^{3}(-1)^{1}+6(2x)^{2}(-1)^{2}+4(2x)^{1}(-1)^{3}+1(2x)^{0}(-1)^{4}=16x^{4}-32x^{3}+24x^{2}-8x+1$."
 }

@@ -32,6 +32,22 @@
     "solution": "Semi-perimeter $s=\\dfrac{19+20+37}{2}=38$.\n$\\Delta=\\sqrt{s(s-a)(s-b)(s-c)}=\\sqrt{38\\cdot19\\cdot18\\cdot1}=\\sqrt{12996}=114\\text{ cm}^2$."
   },
   {
+    "id": "MATH-TR-1337",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the maximum value of $y=-3\\cos\\,\\dfrac{x}{2}-1$?",
+    "options": [
+      "$5$",
+      "$-2$",
+      "$\\dfrac{1}{2}$",
+      "$2$"
+    ],
+    "answer": "D",
+    "solution": "$\\cos\\,\\dfrac{x}{2}$ takes every value from $-1$ to $1$, so $-3\\cos\\,\\dfrac{x}{2}$ runs from $-3$ to $3$.\nSubtracting $1$: $y$ runs from $-4$ to $2$: the maximum is $2$."
+  },
+  {
     "id": "MATH-TR-1339",
     "topic": "Trigonometry",
     "subtopic": "Area of triangle",
@@ -48,6 +64,22 @@
     "solution": "Semi-perimeter $s=\\dfrac{7+15+20}{2}=21$.\n$\\Delta=\\sqrt{s(s-a)(s-b)(s-c)}=\\sqrt{21\\cdot14\\cdot6\\cdot1}=\\sqrt{1764}=42\\text{ cm}^2$."
   },
   {
+    "id": "MATH-TR-1342",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the maximum value of $y=-2\\sin\\,4x+2$?",
+    "options": [
+      "$7$",
+      "$\\dfrac{1}{4}$",
+      "$4$",
+      "$3$"
+    ],
+    "answer": "C",
+    "solution": "$\\sin\\,4x$ takes every value from $-1$ to $1$, so $-2\\sin\\,4x$ runs from $-2$ to $2$.\nAdding $2$: $y$ runs from $0$ to $4$: the maximum is $4$."
+  },
+  {
     "id": "MATH-TR-1352",
     "topic": "Trigonometry",
     "subtopic": "Solution of triangles",
@@ -62,6 +94,38 @@
     ],
     "answer": "A",
     "solution": "Law of sines: $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}$, so $b=\\dfrac{a\\sin B}{\\sin A}$.\n$b=\\dfrac{12\\times\\dfrac{\\sqrt{3}}{2}}{\\dfrac{\\sqrt{2}}{2}}=6\\sqrt{6}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1356",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric equations",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Which of the following angles is a solution of $\\sin\\theta=-1$ in the interval $[0^\\circ,360^\\circ)$?",
+    "options": [
+      "$60^\\circ$",
+      "$270^\\circ$",
+      "$225^\\circ$",
+      "$330^\\circ$"
+    ],
+    "answer": "B",
+    "solution": "On the unit circle $\\sin\\theta$ is the $y$-coordinate; it is $-1$ only at the bottom point $(0,-1)$.\nThat point is at $\\theta=270^\\circ$."
+  },
+  {
+    "id": "MATH-TR-1357",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Simplify $(\\sin\\theta-\\cos\\theta)^2+2\\sin\\theta\\cos\\theta$.",
+    "options": [
+      "$2$",
+      "$1$",
+      "$\\cot\\theta$",
+      "$\\sec^2\\theta$"
+    ],
+    "answer": "B",
+    "solution": "Expand: $(\\sin\\theta-\\cos\\theta)^2=\\sin^2\\theta-2\\sin\\theta\\cos\\theta+\\cos^2\\theta$.\nAdding $2\\sin\\theta\\cos\\theta$ leaves $\\sin^2\\theta+\\cos^2\\theta=1$."
   },
   {
     "id": "MATH-TR-1360",
@@ -144,6 +208,38 @@
     "solution": "Convert the angle to radians: $135^\\circ=\\dfrac{3\\pi}{4}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times289\\times\\dfrac{3\\pi}{4}=\\dfrac{867\\pi}{8}\\text{ cm}^2$."
   },
   {
+    "id": "MATH-TR-1370",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Simplify $\\dfrac{1-\\cos^2\\theta}{\\sin\\theta}$.",
+    "options": [
+      "$\\sin^2\\theta$",
+      "$\\sin\\theta$",
+      "$\\cot\\theta$",
+      "$\\csc^2\\theta$"
+    ],
+    "answer": "B",
+    "solution": "$1-\\cos^2\\theta=\\sin^2\\theta$.\nSo $\\dfrac{\\sin^2\\theta}{\\sin\\theta}=\\sin\\theta$."
+  },
+  {
+    "id": "MATH-TR-1371",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the maximum value of $40\\sin x+9\\cos x$.",
+    "options": [
+      "$41$",
+      "$40$",
+      "$31$",
+      "$-41$"
+    ],
+    "answer": "A",
+    "solution": "$a\\sin x+b\\cos x$ can be written as $R\\sin(x+\\alpha)$ with $R=\\sqrt{a^2+b^2}$, so it runs from $-R$ to $R$.\n$R=\\sqrt{1600+81}=\\sqrt{1681}=41$, so the maximum is $41$."
+  },
+  {
     "id": "MATH-TR-1374",
     "topic": "Trigonometry",
     "subtopic": "Heights and distances",
@@ -160,6 +256,22 @@
     "solution": "The pole, its shadow and the sun's ray form a right triangle, with the angle $60^\\circ$ at the tip of the shadow.\n$\\tan60^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{15}{\\tan60^\\circ}=\\dfrac{15}{\\sqrt{3}}=5\\sqrt{3}\\text{ m}$."
   },
   {
+    "id": "MATH-TR-1377",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Simplify $\\dfrac{1}{1-\\sin\\theta}+\\dfrac{1}{1+\\sin\\theta}$.",
+    "options": [
+      "$2\\csc\\theta$",
+      "$1$",
+      "$2\\sec^2\\theta$",
+      "$\\sin\\theta$"
+    ],
+    "answer": "C",
+    "solution": "Common denominator $(1-\\sin\\theta)(1+\\sin\\theta)=1-\\sin^2\\theta=\\cos^2\\theta$.\nTop: $(1+\\sin\\theta)+(1-\\sin\\theta)=2$, so the sum is $\\dfrac{2}{\\cos^2\\theta}=2\\sec^2\\theta$."
+  },
+  {
     "id": "MATH-TR-1384",
     "topic": "Trigonometry",
     "subtopic": "Heights and distances",
@@ -174,6 +286,38 @@
     ],
     "answer": "A",
     "solution": "The height is opposite the angle and the distance is adjacent, so $\\tan30^\\circ=\\dfrac{h}{18}$.\n$h=18\\tan30^\\circ=18\\times\\dfrac{1}{\\sqrt{3}}=6\\sqrt{3}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1386",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Simplify $\\dfrac{\\sin\\theta}{1+\\cos\\theta}+\\dfrac{1+\\cos\\theta}{\\sin\\theta}$.",
+    "options": [
+      "$\\sec^2\\theta$",
+      "$2\\sec\\theta$",
+      "$\\sin\\theta$",
+      "$2\\csc\\theta$"
+    ],
+    "answer": "D",
+    "solution": "Common denominator $\\sin\\theta(1+\\cos\\theta)$. Top: $\\sin^2\\theta+(1+\\cos\\theta)^2=\\sin^2\\theta+1+2\\cos\\theta+\\cos^2\\theta=2+2\\cos\\theta$.\nSo the sum is $\\dfrac{2(1+\\cos\\theta)}{\\sin\\theta(1+\\cos\\theta)}=\\dfrac{2}{\\sin\\theta}=2\\csc\\theta$."
+  },
+  {
+    "id": "MATH-TR-1388",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the maximum value of $y=-3\\sin\\,4x+2$?",
+    "options": [
+      "$4$",
+      "$5$",
+      "$6$",
+      "$15$"
+    ],
+    "answer": "B",
+    "solution": "$\\sin\\,4x$ takes every value from $-1$ to $1$, so $-3\\sin\\,4x$ runs from $-3$ to $3$.\nAdding $2$: $y$ runs from $-1$ to $5$: the maximum is $5$."
   },
   {
     "id": "MATH-TR-1390",
@@ -222,6 +366,22 @@
     ],
     "answer": "D",
     "solution": "Law of sines: $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}$, so $b=\\dfrac{a\\sin B}{\\sin A}$.\n$b=\\dfrac{7\\times\\dfrac{\\sqrt{3}}{2}}{\\dfrac{\\sqrt{2}}{2}}=\\dfrac{7\\sqrt{6}}{2}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1398",
+    "topic": "Trigonometry",
+    "subtopic": "Compound & multiple angles",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Which of the following equals $2\\cos A\\cos B$?",
+    "options": [
+      "$\\cos(A+B)-\\cos(A-B)$",
+      "$\\sin(A+B)+\\sin(A-B)$",
+      "$\\cos(A-B)-\\cos(A+B)$",
+      "$\\cos(A+B)+\\cos(A-B)$"
+    ],
+    "answer": "D",
+    "solution": "Add the formulas $\\cos(A+B)=\\cos A\\cos B-\\sin A\\sin B$ and $\\cos(A-B)=\\cos A\\cos B+\\sin A\\sin B$.\nThe sine terms cancel: $\\cos(A+B)+\\cos(A-B)=2\\cos A\\cos B$."
   },
   {
     "id": "MATH-TR-1405",

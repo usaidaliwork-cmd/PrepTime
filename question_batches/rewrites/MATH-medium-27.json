@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-PR-1090",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Arrangements",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In how many ways can 4 people be seated around a circular table?",
+    "options": [
+      "$12$",
+      "$18$",
+      "$6$",
+      "$8$"
+    ],
+    "answer": "C",
+    "solution": "Around a table only the positions relative to each other matter, so fix one person's seat and arrange the rest.\nThe other $3$ can be arranged in $(4-1)!=3!=6$ ways."
+  },
+  {
+    "id": "MATH-QE-1003",
+    "topic": "Quadratic Equations",
+    "subtopic": "Quadratic formula",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Using the quadratic formula, the solutions of $x^{2}+8x-4=0$ are",
+    "options": [
+      "$x=-8\\pm4\\sqrt{5}$",
+      "$x=-4\\pm2\\sqrt{5}$",
+      "$x=4\\pm2\\sqrt{5}$",
+      "$x=-4\\pm3\\sqrt{2}$"
+    ],
+    "answer": "B",
+    "solution": "$x=\\dfrac{-b\\pm\\sqrt{b^2-4ac}}{2a}$ with $a=1$, $b=8$, $c=-4$: $b^2-4ac=64-4(1)(-4)=80$.\n$x=\\dfrac{-8\\pm\\sqrt{80}}{2}$, and $\\sqrt{80}=4\\sqrt{5}$. Dividing through: $x=-4\\pm2\\sqrt{5}$."
+  },
+  {
+    "id": "MATH-QE-1005",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $2x^{2}+2x+7=0$ are",
+    "options": [
+      "rational and unequal",
+      "real and distinct",
+      "real and equal",
+      "complex (non-real) conjugates"
+    ],
+    "answer": "D",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=2$, $b=2$, $c=7$.\n$D=2^2-4(2)(7)=-52$: $D<0$, so there is no real square root. The roots are complex (non-real) conjugates."
+  },
+  {
+    "id": "MATH-QE-1006",
+    "topic": "Quadratic Equations",
+    "subtopic": "Word problems",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The length of a rectangle exceeds its width by 7 cm and its area is 228 cm$^2$. Find the width.",
+    "options": [
+      "$15$",
+      "$6$",
+      "$12$",
+      "$14$"
+    ],
+    "answer": "C",
+    "solution": "Let the width be $w$; the length is $w+7$, so $w(w+7)=228$, i.e. $w^2+7w-228=0$.\nThis factors as $(w-12)(w+19)=0$. A width is positive, so $w=12$ cm (check: $12\\times19=228$)."
+  },
+  {
+    "id": "MATH-QE-1008",
+    "topic": "Quadratic Equations",
+    "subtopic": "Word problems",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The product of two consecutive positive integers is 210. Find the larger integer.",
+    "options": [
+      "$-15$",
+      "$30$",
+      "$17$",
+      "$15$"
+    ],
+    "answer": "D",
+    "solution": "Let the integers be $n$ and $n+1$: $n(n+1)=210$, so $n^2+n-210=0$.\n$(n-14)(n+15)=0$; $n$ is positive, so $n=14$ and the larger integer is $15$ (check: $14\\times15=210$)."
+  },
+  {
+    "id": "MATH-QE-1013",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $x^{2}+5x-8=0$ are",
+    "options": [
+      "complex (non-real) conjugates",
+      "rational and unequal",
+      "irrational and unequal",
+      "real and equal"
+    ],
+    "answer": "C",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=1$, $b=5$, $c=-8$.\n$D=5^2-4(1)(-8)=57$: $D>0$ but not a perfect square, so $\\sqrt D$ is irrational. The roots are irrational and unequal."
+  },
+  {
+    "id": "MATH-QE-1014",
+    "topic": "Quadratic Equations",
+    "subtopic": "Word problems",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The product of a boy's age now and his age 2 years later is 24. Find his present age.",
+    "options": [
+      "$8$",
+      "$-4$",
+      "$\\dfrac{1}{4}$",
+      "$4$"
+    ],
+    "answer": "D",
+    "solution": "Let his age now be $x$: $x(x+2)=24$, so $x^2+2x-24=0$.\n$(x-4)(x+6)=0$, and an age is positive, so $x=4$ years (check: $4\\times6=24$)."
+  },
+  {
+    "id": "MATH-QE-1016",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $x^{2}+4x+4=0$ are",
+    "options": [
+      "real and equal",
+      "rational and unequal",
+      "complex (non-real) conjugates",
+      "real and distinct"
+    ],
+    "answer": "A",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=1$, $b=4$, $c=4$.\n$D=4^2-4(1)(4)=0$: $D=0$, so both roots are $-\\dfrac{b}{2a}$. The roots are real and equal."
+  },
+  {
+    "id": "MATH-QE-1022",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $2x^{2}-2x+5=0$ are",
+    "options": [
+      "complex (non-real) conjugates",
+      "real and distinct",
+      "rational and unequal",
+      "real and equal"
+    ],
+    "answer": "A",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=2$, $b=-2$, $c=5$.\n$D=(-2)^2-4(2)(5)=-36$: $D<0$, so there is no real square root. The roots are complex (non-real) conjugates."
+  },
+  {
+    "id": "MATH-QE-1024",
+    "topic": "Quadratic Equations",
+    "subtopic": "Word problems",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The length of a rectangle exceeds its width by 4 cm and its area is 192 cm$^2$. Find the width.",
+    "options": [
+      "$36$",
+      "$\\dfrac{1}{12}$",
+      "$12$",
+      "$9$"
+    ],
+    "answer": "C",
+    "solution": "Let the width be $w$; the length is $w+4$, so $w(w+4)=192$, i.e. $w^2+4w-192=0$.\nThis factors as $(w-12)(w+16)=0$. A width is positive, so $w=12$ cm (check: $12\\times16=192$)."
+  },
+  {
+    "id": "MATH-QE-1027",
+    "topic": "Quadratic Equations",
+    "subtopic": "Word problems",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The sum of two positive numbers is 14 and their product is 13. Find the smaller number.",
+    "options": [
+      "$1$",
+      "$2$",
+      "$0$",
+      "$4$"
+    ],
+    "answer": "A",
+    "solution": "Two numbers with sum $14$ and product $13$ are the roots of $x^2-14x+13=0$.\n$(x-1)(x-13)=0$, so the numbers are $1$ and $13$; the smaller is $1$."
+  },
+  {
+    "id": "MATH-QE-1031",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $3x^{2}+4x-3=0$ are",
+    "options": [
+      "complex (non-real) conjugates",
+      "irrational and unequal",
+      "rational and unequal",
+      "real and equal"
+    ],
+    "answer": "B",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=3$, $b=4$, $c=-3$.\n$D=4^2-4(3)(-3)=52$: $D>0$ but not a perfect square, so $\\sqrt D$ is irrational. The roots are irrational and unequal."
+  },
+  {
+    "id": "MATH-QE-1037",
+    "topic": "Quadratic Equations",
+    "subtopic": "Word problems",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A rectangular garden is 8 m by 11 m. A path of uniform width $x$ m is built around it and the new total area is 130 m$^2$. Find $x$.",
+    "options": [
+      "$\\dfrac{1}{2}$",
+      "$0$",
+      "$3$",
+      "$1$"
+    ],
+    "answer": "D",
+    "solution": "With the path, the garden becomes $(8+2x)$ by $(11+2x)$, since the path adds $x$ on each side.\n$(8+2x)(11+2x)=130$ gives $4x^2+38x+88=130$, so $2x^2+19x-21=0$, i.e. $(x-1)(2x+21)=0$.\n$x$ is positive, so $x=1$ m (check: $10\\times13=130$)."
+  },
+  {
+    "id": "MATH-QE-1039",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $3x^{2}-7x+3=0$ are",
+    "options": [
+      "complex (non-real) conjugates",
+      "rational and unequal",
+      "real and equal",
+      "irrational and unequal"
+    ],
+    "answer": "D",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=3$, $b=-7$, $c=3$.\n$D=(-7)^2-4(3)(3)=13$: $D>0$ but not a perfect square, so $\\sqrt D$ is irrational. The roots are irrational and unequal."
+  },
+  {
+    "id": "MATH-QE-1041",
+    "topic": "Quadratic Equations",
+    "subtopic": "Word problems",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A rectangular garden is 8 m by 11 m. A path of uniform width $x$ m is built around it and the new total area is 238 m$^2$. Find $x$.",
+    "options": [
+      "$5$",
+      "$2$",
+      "$3$",
+      "$6$"
+    ],
+    "answer": "C",
+    "solution": "With the path, the garden becomes $(8+2x)$ by $(11+2x)$, since the path adds $x$ on each side.\n$(8+2x)(11+2x)=238$ gives $4x^2+38x+88=238$, so $2x^2+19x-75=0$, i.e. $(x-3)(2x+25)=0$.\n$x$ is positive, so $x=3$ m (check: $14\\times17=238$)."
+  },
+  {
+    "id": "MATH-QE-1042",
+    "topic": "Quadratic Equations",
+    "subtopic": "Word problems",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The length of a rectangle exceeds its width by 1 cm and its area is 240 cm$^2$. Find the width.",
+    "options": [
+      "$-15$",
+      "$\\dfrac{15}{2}$",
+      "$15$",
+      "$45$"
+    ],
+    "answer": "C",
+    "solution": "Let the width be $w$; the length is $w+1$, so $w(w+1)=240$, i.e. $w^2+1w-240=0$.\nThis factors as $(w-15)(w+16)=0$. A width is positive, so $w=15$ cm (check: $15\\times16=240$)."
+  },
+  {
+    "id": "MATH-QE-1046",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $x^{2}-5=0$ are",
+    "options": [
+      "real and equal",
+      "rational and unequal",
+      "complex (non-real) conjugates",
+      "irrational and unequal"
+    ],
+    "answer": "D",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=1$, $b=0$, $c=-5$.\n$D=0^2-4(1)(-5)=20$: $D>0$ but not a perfect square, so $\\sqrt D$ is irrational. The roots are irrational and unequal."
+  },
+  {
+    "id": "MATH-QE-1049",
+    "topic": "Quadratic Equations",
+    "subtopic": "Word problems",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The length of a rectangle exceeds its width by 6 cm and its area is 280 cm$^2$. Find the width.",
+    "options": [
+      "$14$",
+      "$12$",
+      "$7$",
+      "$28$"
+    ],
+    "answer": "A",
+    "solution": "Let the width be $w$; the length is $w+6$, so $w(w+6)=280$, i.e. $w^2+6w-280=0$.\nThis factors as $(w-14)(w+20)=0$. A width is positive, so $w=14$ cm (check: $14\\times20=280$)."
+  },
+  {
+    "id": "MATH-QE-1055",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $3x^{2}-4x+2=0$ are",
+    "options": [
+      "rational and unequal",
+      "real and distinct",
+      "real and equal",
+      "complex (non-real) conjugates"
+    ],
+    "answer": "D",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=3$, $b=-4$, $c=2$.\n$D=(-4)^2-4(3)(2)=-8$: $D<0$, so there is no real square root. The roots are complex (non-real) conjugates."
+  },
+  {
+    "id": "MATH-QE-1058",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $3x^{2}-1=0$ are",
+    "options": [
+      "real and equal",
+      "rational and unequal",
+      "complex (non-real) conjugates",
+      "irrational and unequal"
+    ],
+    "answer": "D",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=3$, $b=0$, $c=-1$.\n$D=0^2-4(3)(-1)=12$: $D>0$ but not a perfect square, so $\\sqrt D$ is irrational. The roots are irrational and unequal."
+  },
+  {
+    "id": "MATH-QE-1060",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $x^{2}+5x-7=0$ are",
+    "options": [
+      "rational and unequal",
+      "complex (non-real) conjugates",
+      "irrational and unequal",
+      "real and equal"
+    ],
+    "answer": "C",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=1$, $b=5$, $c=-7$.\n$D=5^2-4(1)(-7)=53$: $D>0$ but not a perfect square, so $\\sqrt D$ is irrational. The roots are irrational and unequal."
+  },
+  {
+    "id": "MATH-QE-1062",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $3x^{2}-x=0$ are",
+    "options": [
+      "rational and unequal",
+      "real and equal",
+      "irrational and unequal",
+      "complex (non-real) conjugates"
+    ],
+    "answer": "A",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=3$, $b=-1$, $c=0$.\n$D=(-1)^2-4(3)(0)=1$: $D>0$ and a perfect square ($1^2$), so the roots are different fractions. The roots are rational and unequal."
+  },
+  {
+    "id": "MATH-QE-1065",
+    "topic": "Quadratic Equations",
+    "subtopic": "Word problems",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A stone thrown upward reaches height $h=40t-5t^2$ metres after $t$ seconds. At what time does it return to the ground?",
+    "options": [
+      "$8$",
+      "$24$",
+      "$7$",
+      "$11$"
+    ],
+    "answer": "A",
+    "solution": "On the ground $h=0$: $40t-5t^2=0$, so $t(40-5t)=0$.\n$t=0$ is the moment of throwing; the other root, $t=\\dfrac{40}{5}=8$ s, is when it lands."
+  },
+  {
+    "id": "MATH-QE-1066",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $3x^{2}-2x+8=0$ are",
+    "options": [
+      "rational and unequal",
+      "complex (non-real) conjugates",
+      "real and equal",
+      "real and distinct"
+    ],
+    "answer": "B",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=3$, $b=-2$, $c=8$.\n$D=(-2)^2-4(3)(8)=-92$: $D<0$, so there is no real square root. The roots are complex (non-real) conjugates."
+  },
+  {
+    "id": "MATH-QE-1068",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $3x^{2}+2x+5=0$ are",
+    "options": [
+      "real and distinct",
+      "complex (non-real) conjugates",
+      "real and equal",
+      "rational and unequal"
+    ],
+    "answer": "B",
+    "solution": "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=3$, $b=2$, $c=5$.\n$D=2^2-4(3)(5)=-56$: $D<0$, so there is no real square root. The roots are complex (non-real) conjugates."
+  }
+]

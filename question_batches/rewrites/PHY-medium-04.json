@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-CE-1134",
+    "topic": "Current Electricity",
+    "subtopic": "current electricity quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of potential difference?",
+    "options": [
+      "L⁻²A",
+      "ML²T⁻³A⁻¹",
+      "ML²T⁻³",
+      "ML²T⁻³A⁻²"
+    ],
+    "answer": "B",
+    "solution": "V = W/Q = P/I. Power has dimensions ML²T⁻³, and current is A.\nSo [V] = ML²T⁻³ ÷ A = ML²T⁻³A⁻¹.\n(ML²T⁻³A⁻² is resistance, V/I.)"
+  },
+  {
+    "id": "PHY-CE-1135",
+    "topic": "Current Electricity",
+    "subtopic": "current electricity quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the resistivity?",
+    "options": [
+      "ρ = R/AL",
+      "ρ = RL/A",
+      "ρ = RA/L",
+      "ρ = L/RA"
+    ],
+    "answer": "C",
+    "solution": "Start from R = ρL/A and make ρ the subject: multiply both sides by A and divide by L.\nρ = RA/L (unit Ω·m)."
+  },
+  {
+    "id": "PHY-CE-1139",
+    "topic": "Current Electricity",
+    "subtopic": "emf and internal resistance",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A battery of emf 3 V and internal resistance 1 Ω is connected to a 10 Ω resistor. What current flows?",
+    "options": [
+      "0.3 A",
+      "33 A",
+      "0.333 A",
+      "0.273 A"
+    ],
+    "answer": "D",
+    "solution": "The current flows through the external and internal resistance in series: I = E/(R + r).\nI = 3/(10 + 1) = 3/11 ≈ 0.273 A.\n(0.3 A ignores the internal resistance.)"
+  },
+  {
+    "id": "PHY-CE-1141",
+    "topic": "Current Electricity",
+    "subtopic": "current in branches",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Resistors of 4 Ω and 4 Ω are connected in parallel across a 6 V battery. What total current is drawn from the battery?",
+    "options": [
+      "1.5 A",
+      "0.75 A",
+      "0.375 A",
+      "3 A"
+    ],
+    "answer": "D",
+    "solution": "In parallel each resistor has the full 6 V across it.\nEach current is 6/4 = 1.5 A, so the total is 1.5 + 1.5 = 3 A.\n(0.75 A wrongly uses the series total of 8 Ω.)"
+  },
+  {
+    "id": "PHY-CE-1144",
+    "topic": "Current Electricity",
+    "subtopic": "current in branches",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Resistors of 6 Ω and 12 Ω are connected in parallel across a 24 V battery. What total current is drawn from the battery?",
+    "options": [
+      "1.33 A",
+      "2 A",
+      "6 A",
+      "0.333 A"
+    ],
+    "answer": "C",
+    "solution": "In parallel each resistor has the full 24 V across it.\nI₁ = 24/6 = 4 A and I₂ = 24/12 = 2 A, so I = 4 + 2 = 6 A.\n(1.33 A wrongly uses the series total of 18 Ω.)"
+  },
+  {
+    "id": "PHY-CE-1145",
+    "topic": "Current Electricity",
+    "subtopic": "current electricity quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the resistance?",
+    "options": [
+      "R = I/V",
+      "R = V/I²",
+      "R = VI",
+      "R = V/I"
+    ],
+    "answer": "D",
+    "solution": "Ohm's law: V = IR, so the resistance is the voltage per unit current.\nR = V/I (1 Ω = 1 V/A)."
+  },
+  {
+    "id": "PHY-CE-1150",
+    "topic": "Current Electricity",
+    "subtopic": "current electricity quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of conductance?",
+    "options": [
+      "ML²T⁻²",
+      "A",
+      "L⁻²A",
+      "M⁻¹L⁻²T³A²"
+    ],
+    "answer": "D",
+    "solution": "Conductance is G = 1/R. Resistance has dimensions ML²T⁻³A⁻².\nTaking the reciprocal flips every power: [G] = M⁻¹L⁻²T³A²."
+  },
+  {
+    "id": "PHY-CE-1151",
+    "topic": "Current Electricity",
+    "subtopic": "current electricity quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the current density?",
+    "options": [
+      "J = A/I",
+      "J = I/A²",
+      "J = IA",
+      "J = I/A"
+    ],
+    "answer": "D",
+    "solution": "Current density is the current per unit cross-sectional area.\nJ = I/A (unit A/m²)."
+  },
+  {
+    "id": "PHY-CE-1154",
+    "topic": "Current Electricity",
+    "subtopic": "resistivity",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the resistance of a tungsten wire of length 10 m and cross-sectional area 0.5 mm²? (Resistivity of tungsten = 5.6×10⁻⁸ Ω·m.)",
+    "options": [
+      "1.12 Ω",
+      "1120 Ω",
+      "0.747 Ω",
+      "0.00112 Ω"
+    ],
+    "answer": "A",
+    "solution": "R = ρL/A, with A = 0.5 mm² = 0.5 × 10⁻⁶ m².\nR = 5.6 × 10⁻⁸ × 10/(0.5 × 10⁻⁶) = 5.6 × 10⁻⁷/(5 × 10⁻⁷) = 1.12 Ω."
+  },
+  {
+    "id": "PHY-CE-1155",
+    "topic": "Current Electricity",
+    "subtopic": "current in branches",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Resistors of 6 Ω and 6 Ω are connected in parallel across a 36 V battery. What total current is drawn from the battery?",
+    "options": [
+      "1 A",
+      "6 A",
+      "3 A",
+      "12 A"
+    ],
+    "answer": "D",
+    "solution": "In parallel each resistor has the full 36 V across it.\nEach current is 36/6 = 6 A, so the total is 6 + 6 = 12 A."
+  },
+  {
+    "id": "PHY-CE-1157",
+    "topic": "Current Electricity",
+    "subtopic": "cells in series and parallel",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "2 identical cells, each of emf 2 V and internal resistance 0.2 Ω, are connected in series. What is the total emf?",
+    "options": [
+      "4 V",
+      "20 V",
+      "1 V",
+      "4.2 V"
+    ],
+    "answer": "A",
+    "solution": "In series the emfs of the cells add.\nE_total = nE = 2 × 2 = 4 V.\n(The internal resistance, 0.4 Ω in total, does not add to the emf.)"
+  },
+  {
+    "id": "PHY-CE-1160",
+    "topic": "Current Electricity",
+    "subtopic": "electrical power",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A power cable with a resistance of 0.5 Ω carries a current of 100 A. If it is replaced by an ideal superconducting cable (zero resistance), how much power is saved?",
+    "options": [
+      "50 W",
+      "20000 W",
+      "10000 W",
+      "5000 W"
+    ],
+    "answer": "D",
+    "solution": "Power lost as heat in the cable is P = I²R; a superconducting cable loses none, so all of it is saved.\nP = 100² × 0.5 = 10000 × 0.5 = 5000 W."
+  },
+  {
+    "id": "PHY-CE-1161",
+    "topic": "Current Electricity",
+    "subtopic": "temperature coefficient",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A copper-like wire has a resistance of 100 Ω at 0 °C and a temperature coefficient of resistance of 0.0039 K⁻¹. What is its resistance at 50 °C?",
+    "options": [
+      "80.5 Ω",
+      "150 Ω",
+      "120 Ω",
+      "19.5 Ω"
+    ],
+    "answer": "C",
+    "solution": "Resistance rises linearly with temperature: R = R₀(1 + αΔT).\nαΔT = 0.0039 × 50 = 0.195, so R = 100 × 1.195 = 119.5 ≈ 120 Ω."
+  },
+  {
+    "id": "PHY-CE-1162",
+    "topic": "Current Electricity",
+    "subtopic": "heating effect",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "An immersion heater rated 500 W is used to heat 1 kg of water through 60 K. Assuming all the heat goes into the water (c = 4200 J/kg·K), how long does it take?",
+    "options": [
+      "252 s",
+      "0.00198 s",
+      "504 s",
+      "0.12 s"
+    ],
+    "answer": "C",
+    "solution": "Energy supplied equals the heat taken by the water: Pt = mcΔT.\nmcΔT = 1 × 4200 × 60 = 252000 J.\nt = 252000/500 = 504 s."
+  },
+  {
+    "id": "PHY-CE-1171",
+    "topic": "Current Electricity",
+    "subtopic": "series and parallel resistors",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Resistors of 6 Ω and 10 Ω are connected in series. What is their equivalent resistance?",
+    "options": [
+      "60 Ω",
+      "8 Ω",
+      "3.75 Ω",
+      "16 Ω"
+    ],
+    "answer": "D",
+    "solution": "In series, resistances add.\nR = 6 + 10 = 16 Ω.\n(3.75 Ω is the parallel value.)"
+  },
+  {
+    "id": "PHY-CE-1174",
+    "topic": "Current Electricity",
+    "subtopic": "electrical power",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A current of 2 A flows through a 10 Ω resistor. What power is dissipated in it?",
+    "options": [
+      "40 W",
+      "0.4 W",
+      "200 W",
+      "20 W"
+    ],
+    "answer": "A",
+    "solution": "With current and resistance known, use P = I²R.\nP = 2² × 10 = 4 × 10 = 40 W.\n(20 W uses I instead of I².)"
+  },
+  {
+    "id": "PHY-CE-1177",
+    "topic": "Current Electricity",
+    "subtopic": "RC time constant",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A 2 kΩ resistor is connected in series with a 1 µF capacitor. What is the time constant of the circuit?",
+    "options": [
+      "2.0 s",
+      "2.0×10⁻⁶ s",
+      "2.0×10⁻³ s",
+      "2.0×10⁹ s"
+    ],
+    "answer": "C",
+    "solution": "The time constant of an RC circuit is τ = RC.\nτ = 2 × 10³ × 1 × 10⁻⁶ = 2 × 10⁻³ s."
+  },
+  {
+    "id": "PHY-CE-1181",
+    "topic": "Current Electricity",
+    "subtopic": "current electricity quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of resistivity?",
+    "options": [
+      "ML²T⁻³",
+      "ML²T⁻³A⁻¹",
+      "M⁻¹L⁻²T³A²",
+      "ML³T⁻³A⁻²"
+    ],
+    "answer": "D",
+    "solution": "From R = ρL/A, ρ = RA/L. Resistance is ML²T⁻³A⁻², area is L², length is L.\n[ρ] = ML²T⁻³A⁻² × L² ÷ L = ML³T⁻³A⁻²."
+  },
+  {
+    "id": "PHY-CE-1190",
+    "topic": "Current Electricity",
+    "subtopic": "temperature coefficient",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A copper-like wire has a resistance of 10 Ω at 0 °C and a temperature coefficient of resistance of 0.004 K⁻¹. What is its resistance at 100 °C?",
+    "options": [
+      "10 Ω",
+      "14 Ω",
+      "4 Ω",
+      "110 Ω"
+    ],
+    "answer": "B",
+    "solution": "Resistance rises linearly with temperature: R = R₀(1 + αΔT).\nαΔT = 0.004 × 100 = 0.4, so R = 10 × 1.4 = 14 Ω."
+  },
+  {
+    "id": "PHY-CE-1195",
+    "topic": "Current Electricity",
+    "subtopic": "electrical power",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A heater designed to operate at 1000 W from a 240 V outlet is connected to a 360 V outlet. Assuming its resistance remains constant, what power does it dissipate?",
+    "options": [
+      "2250 W",
+      "444 W",
+      "3380 W",
+      "1500 W"
+    ],
+    "answer": "A",
+    "solution": "The resistance stays the same, so P = V²/R grows as V².\nThe voltage rises by 360/240 = 3/2, so P' = 1000 × (3/2)² = 1000 × 9/4 = 2250 W."
+  },
+  {
+    "id": "PHY-CE-1196",
+    "topic": "Current Electricity",
+    "subtopic": "series and parallel resistors",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Resistors of 20 Ω and 10 Ω are connected in parallel. What is their equivalent resistance?",
+    "options": [
+      "30 Ω",
+      "0.15 Ω",
+      "15 Ω",
+      "6.67 Ω"
+    ],
+    "answer": "D",
+    "solution": "In parallel: R = R₁R₂/(R₁ + R₂).\nR = (20 × 10)/(20 + 10) = 200/30 ≈ 6.67 Ω."
+  },
+  {
+    "id": "PHY-CE-1199",
+    "topic": "Current Electricity",
+    "subtopic": "emf and internal resistance",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A cell of emf 6 V and internal resistance 0.5 Ω is short-circuited. What is the short-circuit current?",
+    "options": [
+      "12 A",
+      "3 A",
+      "6.5 A",
+      "0.0833 A"
+    ],
+    "answer": "A",
+    "solution": "Short circuit means the external resistance is zero, so only the internal resistance limits the current.\nI = E/r = 6/0.5 = 12 A."
+  },
+  {
+    "id": "PHY-CE-1200",
+    "topic": "Current Electricity",
+    "subtopic": "heating effect",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A heater coil of resistance 50 Ω carries a current of 2 A for 30 s. How much heat is produced?",
+    "options": [
+      "120 J",
+      "3000 J",
+      "6.67 J",
+      "6000 J"
+    ],
+    "answer": "D",
+    "solution": "Joule heating: H = I²Rt.\nH = 2² × 50 × 30 = 4 × 1500 = 6000 J.\n(3000 J uses I instead of I².)"
+  },
+  {
+    "id": "PHY-CE-1201",
+    "topic": "Current Electricity",
+    "subtopic": "current electricity quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the electric current?",
+    "options": [
+      "I = Q/t",
+      "I = Q/t²",
+      "I = Qt",
+      "I = t/Q"
+    ],
+    "answer": "A",
+    "solution": "Current is the rate of flow of charge.\nI = Q/t (1 A = 1 C/s)."
+  },
+  {
+    "id": "PHY-CE-1202",
+    "topic": "Current Electricity",
+    "subtopic": "resistivity",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the resistance of a copper wire of length 2 m and cross-sectional area 4 mm²? (Resistivity of copper = 1.7×10⁻⁸ Ω·m.)",
+    "options": [
+      "8.5×10⁻³ Ω",
+      "8.5 Ω",
+      "8.5×10⁻⁹ Ω",
+      "8.5×10⁻⁶ Ω"
+    ],
+    "answer": "A",
+    "solution": "R = ρL/A, with A = 4 mm² = 4 × 10⁻⁶ m².\nR = 1.7 × 10⁻⁸ × 2/(4 × 10⁻⁶) = 3.4 × 10⁻⁸/(4 × 10⁻⁶) = 0.85 × 10⁻² = 8.5 × 10⁻³ Ω."
+  }
+]

@@ -1,12 +1,27 @@
 {
+  "MATH-IC-1056": "Antiderivative: $F(x)=\\dfrac{3}{2}x^{2}$ (raise each power by one and divide by the new power).\n$F(4)-F(2)=24-6=18$.",
+  "MATH-IC-1058": "$\\int e^{4x}dx=\\dfrac{e^{4x}}{4}$, so $\\int 12e^{4x}dx=3e^{4x}$.\n$\\left[3e^{4x}\\right]_0^1=3e^4-3e^0=3(e^4-1)$.",
   "MATH-IC-1059": "Integration is linear: $\\int[f-g]\\,dx=\\int f\\,dx-\\int g\\,dx$ over the same limits.\nSo the answer is $2-5=-3$.",
+  "MATH-IC-1060": "Velocity is the integral of acceleration: $v=\\int 8\\,dt=8t+C$. Starting from rest, $v=0$ at $t=0$, so $C=0$.\nAt $t=4$: $v=8\\times4=32$ m/s.",
+  "MATH-IC-1061": "Antiderivative: $F(x)=\\dfrac{1}{2}x^{2}+3x$ (raise each power by one and divide by the new power).\n$F(2)-F(0)=8-0=8$.",
   "MATH-IC-1066": "Adjacent intervals add: $\\int_{1}^{6}f\\,dx=\\int_{1}^{4}f\\,dx+\\int_{4}^{6}f\\,dx$.\nSo the answer is $2+4=6$.",
   "MATH-IC-1067": "Swapping the limits of a definite integral changes its sign: $\\int_{8}^{5}f(x)dx=-\\int_{5}^{8}f(x)dx$.\nSo the answer is $-(9)=-9$.",
   "MATH-IC-1070": "Adjacent intervals add: $\\int_{2}^{8}f\\,dx=\\int_{2}^{6}f\\,dx+\\int_{6}^{8}f\\,dx$.\nSo the answer is $7+3=10$.",
+  "MATH-IC-1074": "Total variable cost is the integral of marginal cost: $\\int_0^{6}(10x+12)\\,dx=\\left[5x^2+12x\\right]_0^{6}$.\n$=5(36)+12(6)=180+72=252$ rupees.",
   "MATH-IC-1075": "Adjacent intervals add: $\\int_{0}^{8}f\\,dx=\\int_{0}^{3}f\\,dx+\\int_{3}^{8}f\\,dx$.\nSo the answer is $2+3=5$.",
   "MATH-IC-1076": "Swapping the limits of a definite integral changes its sign: $\\int_{7}^{0}f(x)dx=-\\int_{0}^{7}f(x)dx$.\nSo the answer is $-(6)=-6$.",
+  "MATH-IC-1080": "A constant factor can be taken outside an integral: $\\int 8f(x)\\,dx=8\\int f(x)\\,dx$ over the same limits.\nSo the answer is $8\\times3=24$.",
   "MATH-IC-1086": "Swapping the limits of a definite integral changes its sign: $\\int_{8}^{2}f(x)dx=-\\int_{2}^{8}f(x)dx$.\nSo the answer is $-(5)=-5$.",
+  "MATH-IC-1091": "Antiderivative: $F(x)=x^{4}+x$ (raise each power by one and divide by the new power).\n$F(4)-F(3)=260-84=176$.",
+  "MATH-IC-1092": "Power rule: $\\int x^{2}\\,dx=\\dfrac{x^{3}}{3}$.\n$\\left[\\dfrac{x^{3}}{3}\\right]_0^{4}=\\dfrac{64}{3}-0=\\dfrac{64}{3}$.",
+  "MATH-IC-1098": "Velocity is the integral of acceleration: $v=\\int 2\\,dt=2t+C$. Starting from rest, $v=0$ at $t=0$, so $C=0$.\nAt $t=3$: $v=2\\times3=6$ m/s.",
+  "MATH-IC-1101": "Total variable cost is the integral of marginal cost: $\\int_0^{6}(6x+9)\\,dx=\\left[3x^2+9x\\right]_0^{6}$.\n$=3(36)+9(6)=108+54=162$ rupees.",
+  "MATH-IC-1102": "Total variable cost is the integral of marginal cost: $\\int_0^{2}(6x+18)\\,dx=\\left[3x^2+18x\\right]_0^{2}$.\n$=3(4)+18(2)=12+36=48$ rupees.",
+  "MATH-IC-1106": "Distance is the integral of velocity (here $v\\ge0$): $s=\\int_0^{3}2t\\,dt=\\left[1t^2\\right]_0^{3}$.\n$s=1\\times9=9$ m.",
+  "MATH-IC-1107": "Distance is the integral of velocity (here $v\\ge0$): $s=\\int_0^{3}4t\\,dt=\\left[2t^2\\right]_0^{3}$.\n$s=2\\times9=18$ m.",
   "MATH-IC-1108": "Integration is linear: $\\int[f-g]\\,dx=\\int f\\,dx-\\int g\\,dx$ over the same limits.\nSo the answer is $3-7=-4$.",
   "MATH-IC-1109": "Adjacent intervals add: $\\int_{0}^{7}f\\,dx=\\int_{0}^{6}f\\,dx+\\int_{6}^{7}f\\,dx$.\nSo the answer is $7+2=9$.",
-  "MATH-IC-1116": "Swapping the limits of a definite integral changes its sign: $\\int_{8}^{0}f(x)dx=-\\int_{0}^{8}f(x)dx$.\nSo the answer is $-(2)=-2$."
+  "MATH-IC-1115": "Total variable cost is the integral of marginal cost: $\\int_0^{5}(12x+14)\\,dx=\\left[6x^2+14x\\right]_0^{5}$.\n$=6(25)+14(5)=150+70=220$ rupees.",
+  "MATH-IC-1116": "Swapping the limits of a definite integral changes its sign: $\\int_{8}^{0}f(x)dx=-\\int_{0}^{8}f(x)dx$.\nSo the answer is $-(2)=-2$.",
+  "MATH-IC-1118": "A constant factor can be taken outside an integral: $\\int 6f(x)\\,dx=6\\int f(x)\\,dx$ over the same limits.\nSo the answer is $6\\times5=30$."
 }

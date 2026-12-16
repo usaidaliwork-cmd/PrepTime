@@ -48,6 +48,38 @@
     "solution": "Area of a triangle from two sides and the angle between them: $\\Delta=\\dfrac12ab\\sin C$.\n$\\Delta=\\dfrac12\\times5\\times4\\times\\dfrac{1}{2}=5\\text{ cm}^2$."
   },
   {
+    "id": "MATH-TR-1084",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the period of $y=5\\cos\\,\\dfrac{x}{2}-1$?",
+    "options": [
+      "$\\pi$",
+      "$2\\pi$",
+      "$8\\pi$",
+      "$4\\pi$"
+    ],
+    "answer": "D",
+    "solution": "$\\cos\\theta$ repeats every $2\\pi$, so $\\cos(bx)$ repeats every $\\dfrac{2\\pi}{|b|}$ (the amplitude and the shift do not matter).\nHere $b=\\dfrac{1}{2}$, so the period is $\\dfrac{2\\pi}{\\dfrac{1}{2}}=4\\pi$."
+  },
+  {
+    "id": "MATH-TR-1091",
+    "topic": "Trigonometry",
+    "subtopic": "Compound angles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $\\tan A=\\dfrac{5}{6}$ and $\\tan B=2$, find $\\tan(A-B)$.",
+    "options": [
+      "$-\\dfrac{7}{6}$",
+      "$\\dfrac{17}{6}$",
+      "$\\dfrac{5}{3}$",
+      "$-\\dfrac{7}{16}$"
+    ],
+    "answer": "D",
+    "solution": "$\\tan(A-B)=\\dfrac{\\tan A-\\tan B}{1+\\tan A\\tan B}$.\nTop: $\\dfrac{5}{6}-2=-\\dfrac{7}{6}$. Bottom: $1+\\dfrac{5}{3}=\\dfrac{8}{3}$.\nSo $\\tan(A-B)=-\\dfrac{7}{16}$."
+  },
+  {
     "id": "MATH-TR-1092",
     "topic": "Trigonometry",
     "subtopic": "Arc length and sector area",
@@ -80,6 +112,38 @@
     "solution": "Area of a triangle from two sides and the angle between them: $\\Delta=\\dfrac12ab\\sin C$.\n$\\Delta=\\dfrac12\\times5\\times11\\times\\dfrac{\\sqrt{3}}{2}=\\dfrac{55\\sqrt{3}}{4}\\text{ cm}^2$."
   },
   {
+    "id": "MATH-TR-1097",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the maximum value of $y=3\\sin\\,4x$?",
+    "options": [
+      "$\\dfrac{3}{2}$",
+      "$-3$",
+      "$\\dfrac{1}{3}$",
+      "$3$"
+    ],
+    "answer": "D",
+    "solution": "$\\sin\\,4x$ takes every value from $-1$ to $1$, so $3\\sin\\,4x$ runs from $-3$ to $3$.\nSo $y$ runs from $-3$ to $3$: the maximum is $3$."
+  },
+  {
+    "id": "MATH-TR-1102",
+    "topic": "Trigonometry",
+    "subtopic": "Compound & multiple angles",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "For an acute angle $\\theta$, $\\tan\\dfrac{\\theta}{2}$ equals",
+    "options": [
+      "$\\dfrac{1+\\cos\\theta}{\\sin\\theta}$",
+      "$\\dfrac{\\sin\\theta}{1+\\cos\\theta}$",
+      "$\\dfrac{\\cos\\theta}{1+\\sin\\theta}$",
+      "$\\dfrac{\\sin\\theta}{1-\\cos\\theta}$"
+    ],
+    "answer": "B",
+    "solution": "Use the double-angle forms $\\sin\\theta=2\\sin\\dfrac{\\theta}{2}\\cos\\dfrac{\\theta}{2}$ and $1+\\cos\\theta=2\\cos^2\\dfrac{\\theta}{2}$.\nDividing: $\\dfrac{\\sin\\theta}{1+\\cos\\theta}=\\dfrac{2\\sin\\frac{\\theta}{2}\\cos\\frac{\\theta}{2}}{2\\cos^2\\frac{\\theta}{2}}=\\tan\\dfrac{\\theta}{2}$."
+  },
+  {
     "id": "MATH-TR-1104",
     "topic": "Trigonometry",
     "subtopic": "Heights and distances",
@@ -96,6 +160,22 @@
     "solution": "The height is opposite the angle and the distance is adjacent, so $\\tan30^\\circ=\\dfrac{h}{9}$.\n$h=9\\tan30^\\circ=9\\times\\dfrac{1}{\\sqrt{3}}=3\\sqrt{3}\\text{ m}$."
   },
   {
+    "id": "MATH-TR-1107",
+    "topic": "Trigonometry",
+    "subtopic": "Compound & multiple angles",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Which of the following equals $\\tan(A-B)$?",
+    "options": [
+      "$\\dfrac{\\tan A-\\tan B}{1-\\tan A\\tan B}$",
+      "$\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}$",
+      "$\\dfrac{\\tan A-\\tan B}{1+\\tan A\\tan B}$",
+      "$\\tan A-\\tan B$"
+    ],
+    "answer": "C",
+    "solution": "The subtraction formula is $\\tan(A-B)=\\dfrac{\\tan A-\\tan B}{1+\\tan A\\tan B}$: the sign on top matches the bracket, the sign below is the opposite.\nCheck with $A=B$: the top is $0$, giving $\\tan0=0$. (With $-$ below it is wrong; with $+$ on top it is $\\tan(A+B)$.)"
+  },
+  {
     "id": "MATH-TR-1108",
     "topic": "Trigonometry",
     "subtopic": "Heights and distances",
@@ -110,6 +190,22 @@
     ],
     "answer": "B",
     "solution": "The height is opposite the angle and the distance is adjacent, so $\\tan60^\\circ=\\dfrac{h}{30}$.\n$h=30\\tan60^\\circ=30\\times\\sqrt{3}=30\\sqrt{3}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1112",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric equations",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Which of the following angles is a solution of $\\cos\\theta=1$ in the interval $[0^\\circ,360^\\circ)$?",
+    "options": [
+      "$180^\\circ$",
+      "$135^\\circ$",
+      "$45^\\circ$",
+      "$0^\\circ$"
+    ],
+    "answer": "D",
+    "solution": "On the unit circle $\\cos\\theta$ is the $x$-coordinate, and it equals $1$ only at the point $(1,0)$.\nIn $[0^\\circ,360^\\circ)$ that is $\\theta=0^\\circ$ ($\\cos180^\\circ=-1$, $\\cos45^\\circ=\\cos135^\\circ$ in size $\\dfrac{\\sqrt2}{2}$)."
   },
   {
     "id": "MATH-TR-1115",
@@ -160,6 +256,22 @@
     "solution": "Arc length uses the angle in radians: $180^\\circ=180\\times\\dfrac{\\pi}{180}=\\pi$.\n$l=r\\theta=9\\times\\pi=9\\pi\\text{ cm}$."
   },
   {
+    "id": "MATH-TR-1122",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Simplify $\\cos\\theta\\csc\\theta$.",
+    "options": [
+      "$\\sec^2\\theta$",
+      "$2$",
+      "$\\cot\\theta$",
+      "$\\csc\\theta$"
+    ],
+    "answer": "C",
+    "solution": "Write $\\csc\\theta=\\dfrac{1}{\\sin\\theta}$.\n$\\cos\\theta\\times\\dfrac{1}{\\sin\\theta}=\\dfrac{\\cos\\theta}{\\sin\\theta}=\\cot\\theta$."
+  },
+  {
     "id": "MATH-TR-1124",
     "topic": "Trigonometry",
     "subtopic": "Arc length and sector area",
@@ -206,6 +318,54 @@
     ],
     "answer": "D",
     "solution": "Use the law of cosines for the angle: $\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}$.\n$\\cos C=\\dfrac{25+441-361}{2(5)(21)}=\\dfrac{105}{210}=\\dfrac{1}{2}$.\nSo $C=60^\\circ$."
+  },
+  {
+    "id": "MATH-TR-1134",
+    "topic": "Trigonometry",
+    "subtopic": "Inverse functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the principal value of $\\tan^{-1}\\left(\\sqrt{3}\\right)$.",
+    "options": [
+      "$\\dfrac{\\pi}{4}$",
+      "$\\dfrac{\\pi}{12}$",
+      "$\\dfrac{\\pi}{6}$",
+      "$\\dfrac{\\pi}{3}$"
+    ],
+    "answer": "D",
+    "solution": "The principal value of $\\tan^{-1}$ lies in $\\left(-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)$.\n$\\tan\\dfrac{\\pi}{3}=\\tan60^\\circ=\\sqrt3$, and $\\dfrac{\\pi}{3}$ is in that range, so $\\tan^{-1}\\sqrt3=\\dfrac{\\pi}{3}$."
+  },
+  {
+    "id": "MATH-TR-1137",
+    "topic": "Trigonometry",
+    "subtopic": "Compound angles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $\\tan A=\\dfrac{5}{7}$ and $\\tan B=1$, find $\\tan(A+B)$.",
+    "options": [
+      "$\\dfrac{12}{7}$",
+      "$6$",
+      "$-6$",
+      "$-1$"
+    ],
+    "answer": "B",
+    "solution": "$\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}$.\nTop: $\\dfrac{5}{7}+1=\\dfrac{12}{7}$. Bottom: $1-\\dfrac{5}{7}=\\dfrac{2}{7}$.\nSo $\\tan(A+B)=6$."
+  },
+  {
+    "id": "MATH-TR-1140",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the minimum value of $y=-4\\cos\\,\\dfrac{x}{3}+2$?",
+    "options": [
+      "$1$",
+      "$-2$",
+      "$-\\dfrac{1}{2}$",
+      "$-6$"
+    ],
+    "answer": "B",
+    "solution": "$\\cos\\,\\dfrac{x}{3}$ takes every value from $-1$ to $1$, so $-4\\cos\\,\\dfrac{x}{3}$ runs from $-4$ to $4$.\nAdding $2$: $y$ runs from $-2$ to $6$: the minimum is $-2$."
   },
   {
     "id": "MATH-TR-1144",

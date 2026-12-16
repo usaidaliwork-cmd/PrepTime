@@ -1,5 +1,53 @@
 [
   {
+    "id": "MATH-MD-1210",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Linear systems",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Solve for $y$ using Cramer's rule: $3x+5y=7$, $x-2y=6$.",
+    "options": [
+      "$-1$",
+      "$-2$",
+      "$2$",
+      "$-3$"
+    ],
+    "answer": "A",
+    "solution": "$D=\\begin{vmatrix}3&5\\\\1&-2\\end{vmatrix}=3(-2)-(5)(1)=-11$.\n$D_y=\\begin{vmatrix}3&7\\\\1&6\\end{vmatrix}=3(6)-(7)(1)=11$, so $y=\\dfrac{D_y}{D}=\\dfrac{11}{-11}=-1$."
+  },
+  {
+    "id": "MATH-NS-1020",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Complex arithmetic",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the multiplicative inverse of $-3+3i$.",
+    "options": [
+      "$-\\dfrac{1}{3}-\\dfrac{1}{3}i$",
+      "$-\\dfrac{1}{6}+\\dfrac{1}{6}i$",
+      "$-3-3i$",
+      "$-\\dfrac{1}{6}-\\dfrac{1}{6}i$"
+    ],
+    "answer": "D",
+    "solution": "Multiply top and bottom by the conjugate: $\\dfrac{1}{z}=\\dfrac{\\bar z}{z\\bar z}=\\dfrac{\\bar z}{|z|^2}$.\n$|z|^2=(-3)^2+3^2=18$ and $\\bar z=-3-3i$, so $z^{-1}=\\dfrac{-3-3i}{18}=-\\dfrac{1}{6}-\\dfrac{1}{6}i$."
+  },
+  {
+    "id": "MATH-NS-1023",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Complex arithmetic",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $(4+3i)(x+iy)=20-10i$ where $x,y\\in\\mathbb{R}$, find the value of $x$.",
+    "options": [
+      "$2$",
+      "$-2$",
+      "$3$",
+      "$4$"
+    ],
+    "answer": "A",
+    "solution": "$x+iy=\\dfrac{20-10i}{4+3i}$. Multiply top and bottom by the conjugate $4-3i$; the bottom becomes $4^2+3^2=25$.\nTop: $(20-10i)(4-3i)=50-100i$, so $x+iy=2-4i$ and $x=2$."
+  },
+  {
     "id": "MATH-NS-1025",
     "topic": "Number Systems & Complex Numbers",
     "subtopic": "Modular and binary operations",
@@ -32,6 +80,134 @@
     "solution": "The identity $e$ must satisfy $a*e=a$ for every $a$: $\\dfrac{ae}{6}=a$.\nDivide by $a$ (for $a\\ne0$): $e=6$."
   },
   {
+    "id": "MATH-NS-1032",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Complex arithmetic",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find $(5+5i)^3$.",
+    "options": [
+      "$-250-250i$",
+      "$-250+250i$",
+      "$-245+250i$",
+      "$250-250i$"
+    ],
+    "answer": "B",
+    "solution": "Square first: $(5+5i)^2=25+50i+25i^2=50i$.\nThen multiply by $5+5i$ once more: $50i(5+5i)=250i+250i^2=-250+250i$."
+  },
+  {
+    "id": "MATH-NS-1036",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Complex arithmetic",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find $(-2-4i)^2$.",
+    "options": [
+      "$16-12i$",
+      "$4+16i$",
+      "$-12+16i$",
+      "$-16+16i$"
+    ],
+    "answer": "C",
+    "solution": "$(a+bi)^2=a^2+2abi+b^2i^2=(a^2-b^2)+2abi$, using $i^2=-1$. Here $a=-2$, $b=-4$.\nReal part $(-2)^2-(-4)^2=-12$, imaginary part $2(-2)(-4)=16$: the result is $-12+16i$."
+  },
+  {
+    "id": "MATH-NS-1038",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "In a group of 53 students, 23 like swimming, 25 like cycling and 22 like both. How many students like only swimming?",
+    "options": [
+      "$2$",
+      "$3$",
+      "$48$",
+      "$1$"
+    ],
+    "answer": "D",
+    "solution": "Of the 23 who like swimming, 22 also like cycling.\nOnly swimming: $n(A)-n(A\\cap B)=23-22=1$."
+  },
+  {
+    "id": "MATH-NS-1041",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Complex arithmetic",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the multiplicative inverse of $5-i$.",
+    "options": [
+      "$\\dfrac{5}{26}+\\dfrac{1}{26}i$",
+      "$\\dfrac{1}{5}+i$",
+      "$\\dfrac{5}{26}-\\dfrac{1}{26}i$",
+      "$5+i$"
+    ],
+    "answer": "A",
+    "solution": "Multiply top and bottom by the conjugate: $\\dfrac{1}{z}=\\dfrac{\\bar z}{z\\bar z}=\\dfrac{\\bar z}{|z|^2}$.\n$|z|^2=5^2+(-1)^2=26$ and $\\bar z=5+i$, so $z^{-1}=\\dfrac{5+i}{26}=\\dfrac{5}{26}+\\dfrac{1}{26}i$."
+  },
+  {
+    "id": "MATH-NS-1046",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "In a group of 42 students, 21 like tea, 22 like coffee and 16 like both. How many students like neither tea nor coffee?",
+    "options": [
+      "$16$",
+      "$15$",
+      "$17$",
+      "$27$"
+    ],
+    "answer": "B",
+    "solution": "Those who like at least one: $n(A\\cup B)=n(A)+n(B)-n(A\\cap B)=21+22-16=27$ (the 16 who like both were counted twice).\nThe rest like neither: $42-27=15$."
+  },
+  {
+    "id": "MATH-NS-1061",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "In a group of 51 students, 32 like Physics, 30 like Mathematics and 22 like both. How many students like neither Physics nor Mathematics?",
+    "options": [
+      "$62$",
+      "$11$",
+      "$13$",
+      "$40$"
+    ],
+    "answer": "B",
+    "solution": "Those who like at least one: $n(A\\cup B)=n(A)+n(B)-n(A\\cap B)=32+30-22=40$ (the 22 who like both were counted twice).\nThe rest like neither: $51-40=11$."
+  },
+  {
+    "id": "MATH-NS-1062",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Complex arithmetic",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find $(-1-3i)^2$.",
+    "options": [
+      "$6-8i$",
+      "$-8+6i$",
+      "$1+9i$",
+      "$-8-6i$"
+    ],
+    "answer": "B",
+    "solution": "$(a+bi)^2=a^2+2abi+b^2i^2=(a^2-b^2)+2abi$, using $i^2=-1$. Here $a=-1$, $b=-3$.\nReal part $(-1)^2-(-3)^2=-8$, imaginary part $2(-1)(-3)=6$: the result is $-8+6i$."
+  },
+  {
+    "id": "MATH-NS-1063",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "In a group of 91 students, 28 like swimming, 42 like cycling and 20 like both. How many students like neither swimming nor cycling?",
+    "options": [
+      "$41$",
+      "$70$",
+      "$21$",
+      "$61$"
+    ],
+    "answer": "A",
+    "solution": "Those who like at least one: $n(A\\cup B)=n(A)+n(B)-n(A\\cap B)=28+42-20=50$ (the 20 who like both were counted twice).\nThe rest like neither: $91-50=41$."
+  },
+  {
     "id": "MATH-NS-1067",
     "topic": "Number Systems & Complex Numbers",
     "subtopic": "Modular and binary operations",
@@ -45,7 +221,7 @@
       "$-3$"
     ],
     "answer": "B",
-    "solution": "The identity $e$ must satisfy $a*e=a$: $a+e+4=a$.\nSo $e=-4$."
+    "solution": "The identity $e$ must satisfy $a*e=a$ for every $a$: $a+e+4=a$.\nSo $e=-4$. Check: $a*(-4)=a-4+4=a$."
   },
   {
     "id": "MATH-NS-1069",
@@ -61,7 +237,119 @@
       "$-5$"
     ],
     "answer": "A",
-    "solution": "The identity $e$ must satisfy $a*e=a$: $a+e+6=a$.\nSo $e=-6$."
+    "solution": "The identity $e$ must satisfy $a*e=a$ for every $a$: $a+e+6=a$.\nSo $e=-6$. Check: $a*(-6)=a-6+6=a$."
+  },
+  {
+    "id": "MATH-NS-1070",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "In a group of 85 students, 33 like swimming, 29 like cycling and 9 like both. How many students like only swimming?",
+    "options": [
+      "$15$",
+      "$24$",
+      "$25$",
+      "$61$"
+    ],
+    "answer": "B",
+    "solution": "Of the 33 who like swimming, 9 also like cycling.\nOnly swimming: $n(A)-n(A\\cap B)=33-9=24$."
+  },
+  {
+    "id": "MATH-NS-1072",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A binary operation $*$ is defined on the real numbers by $a*b=a+b+5$. Find $4*6$.",
+    "options": [
+      "$15$",
+      "$30$",
+      "$10$",
+      "$-15$"
+    ],
+    "answer": "A",
+    "solution": "A binary operation is a rule for combining two numbers: put $a=4$ and $b=6$ into $a*b=a+b+5$.\n$4*6=(4)+(6)+5=15$."
+  },
+  {
+    "id": "MATH-NS-1084",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "In a group of 82 students, 42 like cricket, 36 like football and 24 like both. How many students like at least one of the two?",
+    "options": [
+      "$54$",
+      "$55$",
+      "$30$",
+      "$28$"
+    ],
+    "answer": "A",
+    "solution": "Those who like at least one: $n(A\\cup B)=n(A)+n(B)-n(A\\cap B)=42+36-24=54$ (the 24 who like both were counted twice).\nSo $54$ students like at least one."
+  },
+  {
+    "id": "MATH-NS-1092",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "In a group of 42 students, 16 like English, 17 like Urdu and 11 like both. How many students like at least one of the two?",
+    "options": [
+      "$20$",
+      "$33$",
+      "$11$",
+      "$22$"
+    ],
+    "answer": "D",
+    "solution": "Those who like at least one: $n(A\\cup B)=n(A)+n(B)-n(A\\cap B)=16+17-11=22$ (the 11 who like both were counted twice).\nSo $22$ students like at least one."
+  },
+  {
+    "id": "MATH-NS-1093",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Powers of i",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find $(1+i)^2$.",
+    "options": [
+      "$4$",
+      "$2i$",
+      "$4i$",
+      "$2$"
+    ],
+    "answer": "B",
+    "solution": "$(a+bi)^2=a^2+2abi+b^2i^2=(a^2-b^2)+2abi$, using $i^2=-1$. Here $a=1$, $b=1$.\nReal part $1^2-1^2=0$, imaginary part $2(1)(1)=2$: the result is $2i$."
+  },
+  {
+    "id": "MATH-NS-1095",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A binary operation $*$ is defined on the real numbers by $a*b=a+b-ab$. Find $8*5$.",
+    "options": [
+      "$-28$",
+      "$-26$",
+      "$40$",
+      "$-27$"
+    ],
+    "answer": "D",
+    "solution": "A binary operation is a rule for combining two numbers: put $a=8$ and $b=5$ into $a*b=a+b-ab$.\n$8*5=(8)+(5)-(8)(5)=-27$."
+  },
+  {
+    "id": "MATH-NS-1102",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Complex arithmetic",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $(1-i)(x+iy)=2+4i$ where $x,y\\in\\mathbb{R}$, find the value of $y$.",
+    "options": [
+      "$2$",
+      "$9$",
+      "$3$",
+      "$4$"
+    ],
+    "answer": "C",
+    "solution": "$x+iy=\\dfrac{2+4i}{1-i}$. Multiply top and bottom by the conjugate $1+i$; the bottom becomes $1^2+(-1)^2=2$.\nTop: $(2+4i)(1+i)=-2+6i$, so $x+iy=-1+3i$ and $y=3$."
   },
   {
     "id": "MATH-NS-1105",
@@ -77,7 +365,7 @@
       "$-1$"
     ],
     "answer": "A",
-    "solution": "The identity $e$ must satisfy $a*e=a$: $a+e+2=a$.\nSo $e=-2$."
+    "solution": "The identity $e$ must satisfy $a*e=a$ for every $a$: $a+e+2=a$.\nSo $e=-2$. Check: $a*(-2)=a-2+2=a$."
   },
   {
     "id": "MATH-NS-1114",
@@ -94,5 +382,21 @@
     ],
     "answer": "C",
     "solution": "The identity $e$ must satisfy $a*e=a$ for every $a$: $\\dfrac{ae}{4}=a$.\nDivide by $a$ (for $a\\ne0$): $e=4$."
+  },
+  {
+    "id": "MATH-NS-1119",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "In a group of 81 students, 28 like English, 35 like Urdu and 22 like both. How many students like only English?",
+    "options": [
+      "$6$",
+      "$75$",
+      "$28$",
+      "$63$"
+    ],
+    "answer": "A",
+    "solution": "Of the 28 who like English, 22 also like Urdu.\nOnly English: $n(A)-n(A\\cap B)=28-22=6$."
   }
 ]

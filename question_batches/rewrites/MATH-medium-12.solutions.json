@@ -1,9 +1,27 @@
 {
+  "MATH-FG-1026": "Write $y=3x+8$ and solve for $x$: $3x=y-8$, so $x=\\dfrac{y-8}{3}$.\nSwap the letters: $f^{-1}(x)=\\dfrac{x-8}{3}$. (Check: $f\\left(\\dfrac{x-8}{3}\\right)=x-8+8=x$.)",
+  "MATH-FG-1028": "$|x-8|>8$ means the distance from $x$ to $8$ is more than $8$: $x-8>8$ or $x-8<-8$.\nSo $x>16$ or $x<0$.",
+  "MATH-FG-1029": "A vertical asymptote is where the denominator is zero (and the top is not): $x-5=0$.\nSo $x=5$; near it, $y$ grows without limit.",
+  "MATH-FG-1031": "Work from the inside: first $g(1)$, then $f$ of that result.\n$g(1)=(1)+1=2$, and $f(2)=(2)^{2}=4$.",
+  "MATH-FG-1032": "$(f\\circ g)(x)=f(g(x))$: replace $x$ in $f$ by $g(x)=-2x-2$.\n$f(-2x-2)=-2(-2x-2)+2=4x+6$.",
+  "MATH-FG-1035": "$|x-5|<4$ means $-4<x-5<4$ (within $4$ of $5$).\nAdd $5$ throughout: $1<x<9$.",
+  "MATH-FG-1036": "Work from the inside: first $g(3)$, then $f$ of that result.\n$g(3)=(3)+2=5$, and $f(5)=(5)^{2}=25$.",
+  "MATH-FG-1038": "Write $y=2x-6$ and solve for $x$: $2x=y+6$, so $x=\\dfrac{y+6}{2}$.\nSwap the letters: $f^{-1}(x)=\\dfrac{x+6}{2}$. (Check: $f\\left(\\dfrac{x+6}{2}\\right)=x+6-6=x$.)",
+  "MATH-FG-1041": "$|x-9|<3$ means $-3<x-9<3$ (within $3$ of $9$).\nAdd $9$ throughout: $6<x<12$.",
   "MATH-FG-1042": "A piecewise function uses the rule whose condition the input satisfies. Since $0<1$, use the first rule, $x^2$.\n$f(0)=0^2=0$.",
+  "MATH-FG-1043": "Work from the inside: first $g(3)$, then $f$ of that result.\n$g(3)=(3)+5=8$, and $f(8)=(8)^{2}=64$.",
   "MATH-FG-1044": "A piecewise function uses the rule whose condition the input satisfies. Since $0\\ge0$, use the second rule, $2x+3$.\n$f(0)=2(0)+3=3$.",
+  "MATH-FG-1045": "Fare $=$ fixed part $+$ rate $\\times$ distance.\n$60+10\\times20=60+200=260$ rupees.",
   "MATH-FG-1048": "After a 25% discount the price is $2000\\times\\dfrac{3}{4}=1500$.\nAdding 10% tax multiplies by $\\dfrac{11}{10}$: $1500\\times\\dfrac{11}{10}=1650$ rupees.\n(The two percentages are applied one after the other, not added.)",
+  "MATH-FG-1049": "A vertical asymptote is where the denominator is zero (and the top is not): $x-2=0$.\nSo $x=2$; near it, $y$ grows without limit.",
   "MATH-FG-1051": "A piecewise function uses the rule whose condition the input satisfies. Since $3\\ge0$, use the second rule, $6x+5$.\n$f(3)=6(3)+5=23$.",
+  "MATH-FG-1053": "$f(x)=2x+2$ is a straight line with non-zero slope, so it is not bounded above or below.\nAny value $y$ is reached at $x=\\dfrac{y-(+2)}{2}$: the range is $\\mathbb{R}$.",
   "MATH-FG-1054": "After a 10% discount the price is $4000\\times\\dfrac{9}{10}=3600$.\nAdding 5% tax multiplies by $\\dfrac{21}{20}$: $3600\\times\\dfrac{21}{20}=3780$ rupees.\n(The two percentages are applied one after the other, not added.)",
+  "MATH-FG-1056": "Rearrange: $F-32=\\dfrac95C$, so $C=\\dfrac59(F-32)$.\n$C=\\dfrac59(95-32)=\\dfrac59\\times63=35$.",
   "MATH-FG-1058": "Since $x^2\\ge0$, $8-x^2\\le8$, with equality at $x=0$.\nAs $|x|$ grows, $f(x)$ falls without limit, so the range is $(-\\infty,8]$.",
-  "MATH-FG-1070": "After a 10% discount the price is $1000\\times\\dfrac{9}{10}=900$.\nAdding 10% tax multiplies by $\\dfrac{11}{10}$: $900\\times\\dfrac{11}{10}=990$ rupees.\n(The two percentages are applied one after the other, not added.)"
+  "MATH-FG-1059": "$\\dfrac1x$ takes every real value except $0$ (it is never zero).\nSo $\\dfrac1x+5$ takes every value except $5$: range $=\\mathbb{R}\\setminus\\{5\\}$.",
+  "MATH-FG-1062": "Rearrange: $F-32=\\dfrac95C$, so $C=\\dfrac59(F-32)$.\n$C=\\dfrac59(86-32)=\\dfrac59\\times54=30$.",
+  "MATH-FG-1068": "Substitute $C=100$: $F=\\dfrac95(100)+32$.\n$\\dfrac95\\times100=180$, so $F=180+32=212$.",
+  "MATH-FG-1070": "After a 10% discount the price is $1000\\times\\dfrac{9}{10}=900$.\nAdding 10% tax multiplies by $\\dfrac{11}{10}$: $900\\times\\dfrac{11}{10}=990$ rupees.\n(The two percentages are applied one after the other, not added.)",
+  "MATH-FG-1071": "At $t=1$ the side is $s=1+2=3$ cm.\nArea $A=s^2=3^2=9$ cm$^2$."
 }

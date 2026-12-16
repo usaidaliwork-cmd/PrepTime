@@ -1,10 +1,27 @@
 {
+  "MATH-TR-1412": "$\\tan(A-B)=\\dfrac{\\tan A-\\tan B}{1+\\tan A\\tan B}$.\nTop: $\\dfrac{3}{4}-\\dfrac{1}{7}=\\dfrac{17}{28}$. Bottom: $1+\\dfrac{3}{28}=\\dfrac{31}{28}$.\nSo $\\tan(A-B)=\\dfrac{17}{31}$.",
   "MATH-TR-1413": "Convert the angle to radians: $60^\\circ=\\dfrac{\\pi}{3}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times144\\times\\dfrac{\\pi}{3}=24\\pi\\text{ cm}^2$.",
+  "MATH-TR-1414": "Divide $\\sin^2\\theta+\\cos^2\\theta=1$ by $\\sin^2\\theta$: $1+\\cot^2\\theta=\\csc^2\\theta$.\nSo $\\csc^2\\theta-\\cot^2\\theta=1$.",
   "MATH-TR-1416": "Law of sines: $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}$, so $b=\\dfrac{a\\sin B}{\\sin A}$.\n$b=\\dfrac{2\\times\\dfrac{\\sqrt{2}}{2}}{\\dfrac{\\sqrt{3}}{2}}=\\dfrac{2\\sqrt{6}}{3}\\text{ cm}$.",
+  "MATH-TR-1421": "The principal value of $\\tan^{-1}$ lies in $\\left(-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)$.\n$\\tan\\left(-\\dfrac{\\pi}{4}\\right)=-\\tan45^\\circ=-1$, so $\\tan^{-1}(-1)=-\\dfrac{\\pi}{4}$ (not $\\dfrac{3\\pi}{4}$, which is outside the range).",
+  "MATH-TR-1422": "The principal value of $\\cos^{-1}$ lies in $[0,\\pi]$.\n$\\cos\\pi=\\cos180^\\circ=-1$, so $\\cos^{-1}(-1)=\\pi$.",
   "MATH-TR-1424": "The ladder is the hypotenuse; the height up the wall is opposite the angle with the ground.\n$h=24\\sin30^\\circ=24\\times\\dfrac{1}{2}=12\\text{ m}$.",
   "MATH-TR-1431": "The ladder is the hypotenuse; the height up the wall is opposite the angle with the ground.\n$h=12\\sin30^\\circ=12\\times\\dfrac{1}{2}=6\\text{ m}$.",
+  "MATH-TR-1432": "Add $\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B$ and $\\sin(A-B)=\\sin A\\cos B-\\cos A\\sin B$.\nThe $\\cos A\\sin B$ terms cancel: $\\sin(A+B)+\\sin(A-B)=2\\sin A\\cos B$.",
   "MATH-TR-1434": "The pole, its shadow and the sun's ray form a right triangle, with the angle $45^\\circ$ at the tip of the shadow.\n$\\tan45^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{18}{\\tan45^\\circ}=\\dfrac{18}{1}=18\\text{ m}$.",
+  "MATH-TR-1435": "$\\sin^2\\theta+\\cos^2\\theta=1$, so the expression is $1+\\tan^2\\theta$.\nAnd $1+\\tan^2\\theta=\\sec^2\\theta$ (divide $\\sin^2\\theta+\\cos^2\\theta=1$ by $\\cos^2\\theta$).",
+  "MATH-TR-1442": "$\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}$.\nTop: $\\dfrac{1}{2}+1=\\dfrac{3}{2}$. Bottom: $1-\\dfrac{1}{2}=\\dfrac{1}{2}$.\nSo $\\tan(A+B)=3$.",
+  "MATH-TR-1443": "Write $\\cot\\theta=\\dfrac{\\cos\\theta}{\\sin\\theta}$.\n$\\cos\\theta\\div\\dfrac{\\cos\\theta}{\\sin\\theta}=\\cos\\theta\\times\\dfrac{\\sin\\theta}{\\cos\\theta}=\\sin\\theta$.",
+  "MATH-TR-1447": "For $y=a\\cos bx+c$ the amplitude is $|a|$: the factor inside changes only the period and $c$ only shifts the graph up or down.\nHere $a=2$, so the amplitude is $|2|=2$.",
+  "MATH-TR-1449": "$\\cos\\theta$ repeats every $2\\pi$, so $\\cos(bx)$ repeats every $\\dfrac{2\\pi}{|b|}$ (the amplitude and the shift do not matter).\nHere $b=3$, so the period is $\\dfrac{2\\pi}{3}=\\dfrac{2\\pi}{3}$.",
   "MATH-TR-1451": "The ladder is the hypotenuse; the height up the wall is opposite the angle with the ground.\n$h=8\\sin60^\\circ=8\\times\\dfrac{\\sqrt{3}}{2}=4\\sqrt{3}\\text{ m}$.",
+  "MATH-TR-1452": "The triple-angle formula is $\\sin3\\theta=3\\sin\\theta-4\\sin^3\\theta$.\nCheck with $\\theta=90^\\circ$: $\\sin270^\\circ=-1$ and $3-4=-1$. (The $+$ version gives $7$.)",
   "MATH-TR-1453": "Semi-perimeter $s=\\dfrac{12+16+20}{2}=24$.\n$\\Delta=\\sqrt{s(s-a)(s-b)(s-c)}=\\sqrt{24\\cdot12\\cdot8\\cdot4}=\\sqrt{9216}=96\\text{ cm}^2$.",
-  "MATH-TR-1473": "Area of a triangle from two sides and the angle between them: $\\Delta=\\dfrac12ab\\sin C$.\n$\\Delta=\\dfrac12\\times8\\times11\\times\\dfrac{1}{2}=22\\text{ cm}^2$."
+  "MATH-TR-1454": "For $y=a\\cos bx+c$ the amplitude is $|a|$: the factor inside changes only the period and $c$ only shifts the graph up or down.\nHere $a=-4$, so the amplitude is $|-4|=4$.",
+  "MATH-TR-1460": "Use $\\sin2\\theta=2\\sin\\theta\\cos\\theta$ and $1+\\cos2\\theta=2\\cos^2\\theta$.\n$\\dfrac{2\\sin\\theta\\cos\\theta}{2\\cos^2\\theta}=\\dfrac{\\sin\\theta}{\\cos\\theta}=\\tan\\theta$.",
+  "MATH-TR-1463": "$\\sin\\theta$ repeats every $2\\pi$, so $\\sin(bx)$ repeats every $\\dfrac{2\\pi}{|b|}$ (the amplitude and the shift do not matter).\nHere $b=\\dfrac{1}{3}$, so the period is $\\dfrac{2\\pi}{\\dfrac{1}{3}}=6\\pi$.",
+  "MATH-TR-1469": "The triple-angle formula is $\\cos3\\theta=4\\cos^3\\theta-3\\cos\\theta$.\nCheck with $\\theta=0$: $\\cos0=1$ and $4-3=1$. ($3\\cos\\theta-4\\cos^3\\theta$ gives $-1$.)",
+  "MATH-TR-1472": "From $\\cos\\theta=2\\cos^2\\dfrac{\\theta}{2}-1$: $\\cos^2\\dfrac{\\theta}{2}=\\dfrac{1+\\cos\\theta}{2}$.\nFor acute $\\theta$, $\\dfrac{\\theta}{2}$ is acute so its cosine is positive: $\\cos\\dfrac{\\theta}{2}=\\sqrt{\\dfrac{1+\\cos\\theta}{2}}$.",
+  "MATH-TR-1473": "Area of a triangle from two sides and the angle between them: $\\Delta=\\dfrac12ab\\sin C$.\n$\\Delta=\\dfrac12\\times8\\times11\\times\\dfrac{1}{2}=22\\text{ cm}^2$.",
+  "MATH-TR-1476": "Sum-to-product: $\\cos C-\\cos D=-2\\sin\\dfrac{C+D}{2}\\sin\\dfrac{C-D}{2}$.\nCheck with $C=0$, $D=180^\\circ$: left $=1-(-1)=2$; right $=-2\\sin90^\\circ\\sin(-90^\\circ)=2$."
 }

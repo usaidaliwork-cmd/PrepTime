@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-DY-1011",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "dynamics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the frictional force?",
+    "options": [
+      "f = μ/N",
+      "f = N/μ",
+      "f = μN²",
+      "f = μN"
+    ],
+    "answer": "D",
+    "solution": "Kinetic (or limiting) friction is proportional to the normal reaction pressing the surfaces together.\nf = μN, where μ is the coefficient of friction."
+  },
+  {
+    "id": "PHY-DY-1013",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "lift (elevator)",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A 50 kg person stands on a weighing scale in a lift that is accelerating upward at 1.5 m/s². What force does the scale read? (Use g = 9.8 m/s².)",
+    "options": [
+      "490 N",
+      "565 N",
+      "415 N",
+      "75 N"
+    ],
+    "answer": "B",
+    "solution": "Taking upward as positive: N − mg = ma, so the scale reads N = m(g + a).\nN = 50 × (9.8 + 1.5) = 50 × 11.3 = 565 N.\n(490 N is the reading at rest; the person feels heavier while accelerating up.)"
+  },
+  {
+    "id": "PHY-DY-1016",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "dynamics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the impulse?",
+    "options": [
+      "J = F/Δt",
+      "J = F·Δx",
+      "J = FΔt",
+      "J = FΔt²"
+    ],
+    "answer": "C",
+    "solution": "Impulse is force multiplied by the time it acts, and it equals the change in momentum.\nJ = FΔt = Δp (unit N·s)."
+  },
+  {
+    "id": "PHY-DY-1020",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "dynamics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of momentum?",
+    "options": [
+      "MLT⁻¹",
+      "dimensionless",
+      "LT⁻²",
+      "MLT⁻²"
+    ],
+    "answer": "A",
+    "solution": "Momentum p = mv: mass M times velocity LT⁻¹.\n[p] = MLT⁻¹ (the same as impulse, N·s)."
+  },
+  {
+    "id": "PHY-DY-1027",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "connected bodies",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Two blocks of masses 6 kg and 3 kg are connected by a light string on a smooth horizontal table. A horizontal force of 60 N pulls the 6 kg block. What is the tension in the string?",
+    "options": [
+      "40 N",
+      "20 N",
+      "60 N",
+      "30 N"
+    ],
+    "answer": "B",
+    "solution": "Both blocks move together: a = F/(m₁ + m₂) = 60/(6 + 3) = 60/9 ≈ 6.67 m/s².\nThe string pulls only the 3 kg block: T = 3 × 6.67 = 20 N."
+  },
+  {
+    "id": "PHY-DY-1028",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "lift (elevator)",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A 40 kg person stands on a weighing scale in a lift that is accelerating downward at 1.5 m/s². What force does the scale read? (Use g = 9.8 m/s².)",
+    "options": [
+      "332 N",
+      "452 N",
+      "60 N",
+      "392 N"
+    ],
+    "answer": "A",
+    "solution": "Taking downward as positive: mg − N = ma, so the scale reads N = m(g − a).\nN = 40 × (9.8 − 1.5) = 40 × 8.3 = 332 N."
+  },
+  {
+    "id": "PHY-DY-1029",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "friction",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 2 kg block sits on a rough horizontal floor with a coefficient of kinetic friction of 0.3. What horizontal force keeps it moving at a constant speed? (Use g = 9.8 m/s².)",
+    "options": [
+      "11.8 N",
+      "2.94 N",
+      "0.6 N",
+      "5.88 N"
+    ],
+    "answer": "D",
+    "solution": "At constant speed the net force is zero, so the pull equals the kinetic friction.\nF = μmg = 0.3 × 2 × 9.8 = 5.88 N."
+  },
+  {
+    "id": "PHY-DY-1034",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "spring and weight",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A vertical spring has an unstretched length of 10 cm and a spring constant of 500 N/m. A 2 kg mass is attached and hangs freely at equilibrium. What is the new length of the spring? (Use g = 9.8 m/s².)",
+    "options": [
+      "17.8 cm",
+      "3.92 cm",
+      "13.9 cm",
+      "6.08 cm"
+    ],
+    "answer": "C",
+    "solution": "At equilibrium kx = mg, so x = mg/k = 2 × 9.8/500 = 19.6/500 = 0.0392 m = 3.92 cm.\nNew length = 10 + 3.92 ≈ 13.9 cm. (3.92 cm is only the extension.)"
+  },
+  {
+    "id": "PHY-DY-1040",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "inelastic collision",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 3 kg ball moving at 4 m/s to the right collides head-on with a 4 kg ball at rest. If they stick together, what is the speed of the combination?",
+    "options": [
+      "12 m/s",
+      "3 m/s",
+      "2 m/s",
+      "1.71 m/s"
+    ],
+    "answer": "D",
+    "solution": "They stick together, so use conservation of momentum: m₁u₁ + m₂u₂ = (m₁ + m₂)v.\n3 × 4 + 4 × 0 = 7v, so v = 12/7 ≈ 1.71 m/s."
+  },
+  {
+    "id": "PHY-DY-1047",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "lift (elevator)",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A 60 kg person stands on a weighing scale in a lift that is accelerating upward at 1.5 m/s². What force does the scale read? (Use g = 9.8 m/s².)",
+    "options": [
+      "882 N",
+      "90 N",
+      "588 N",
+      "678 N"
+    ],
+    "answer": "D",
+    "solution": "Taking upward as positive: N − mg = ma, so N = m(g + a).\nN = 60 × (9.8 + 1.5) = 60 × 11.3 = 678 N."
+  },
+  {
+    "id": "PHY-DY-1049",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "inclined plane",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 10 kg block rests on a smooth plane inclined at 30° and is held by a force parallel to the plane. What is the magnitude of this holding force? (Use g = 9.8 m/s².)",
+    "options": [
+      "24.5 N",
+      "84.9 N",
+      "49 N",
+      "98 N"
+    ],
+    "answer": "C",
+    "solution": "On a smooth incline the only force along the slope is the weight component mg sinθ, so the holding force must equal it.\nF = 10 × 9.8 × sin30° = 98 × 0.5 = 49 N."
+  },
+  {
+    "id": "PHY-DY-1050",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "inclined plane",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A block slides down a smooth plane inclined at 30° to the horizontal. What is its acceleration? (Use g = 9.8 m/s².)",
+    "options": [
+      "4.9 m/s²",
+      "8.49 m/s²",
+      "5.66 m/s²",
+      "9.8 m/s²"
+    ],
+    "answer": "A",
+    "solution": "On a smooth incline only the weight component mg sinθ acts along the slope, so a = g sinθ.\na = 9.8 × sin30° = 9.8 × 0.5 = 4.9 m/s²."
+  },
+  {
+    "id": "PHY-DY-1051",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "dynamics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of frictional force?",
+    "options": [
+      "M",
+      "LT⁻²",
+      "MT⁻²",
+      "MLT⁻²"
+    ],
+    "answer": "D",
+    "solution": "Friction is a force, so it has the dimensions of mass × acceleration.\n[f] = M × LT⁻² = MLT⁻²."
+  },
+  {
+    "id": "PHY-DY-1052",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "explosion / recoil",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A gun of mass 10 kg fires a bullet of mass 0.05 kg at 400 m/s. What is the magnitude of the recoil velocity of the gun?",
+    "options": [
+      "40 m/s",
+      "20 m/s",
+      "4 m/s",
+      "2 m/s"
+    ],
+    "answer": "D",
+    "solution": "Before firing the total momentum is zero, so afterwards MV = mv (opposite directions).\nV = mv/M = 0.05 × 400/10 = 20/10 = 2 m/s."
+  },
+  {
+    "id": "PHY-DY-1056",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "friction",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 10 kg block on a rough horizontal floor (coefficient of kinetic friction 0.2) is pulled by a horizontal force of 49.6 N. What is its acceleration? (Use g = 9.8 m/s².)",
+    "options": [
+      "6.92 m/s²",
+      "4.76 m/s²",
+      "4.96 m/s²",
+      "3 m/s²"
+    ],
+    "answer": "D",
+    "solution": "Friction: f = μmg = 0.2 × 10 × 9.8 = 19.6 N.\nNet force = 49.6 − 19.6 = 30 N, so a = 30/10 = 3 m/s².\n(4.96 m/s² ignores friction.)"
+  },
+  {
+    "id": "PHY-DY-1062",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "impulse and momentum",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 0.1 kg ball hits a wall at 4 m/s and rebounds along the same line with the same speed. If the contact lasts 0.02 s, what is the average force on the ball?",
+    "options": [
+      "400 N",
+      "40 N",
+      "20 N",
+      "0.8 N"
+    ],
+    "answer": "B",
+    "solution": "The velocity reverses, so Δp = mv − (−mv) = 2mv = 2 × 0.1 × 4 = 0.8 kg·m/s.\nF = Δp/Δt = 0.8/0.02 = 40 N.\n(20 N forgets that the direction reverses.)"
+  },
+  {
+    "id": "PHY-DY-1063",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "lift (elevator)",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A 70 kg person stands on a weighing scale in a lift that is accelerating upward at 2 m/s². What force does the scale read? (Use g = 9.8 m/s².)",
+    "options": [
+      "826 N",
+      "1370 N",
+      "546 N",
+      "686 N"
+    ],
+    "answer": "A",
+    "solution": "Taking upward as positive: N − mg = ma, so N = m(g + a).\nN = 70 × (9.8 + 2) = 70 × 11.8 = 826 N."
+  },
+  {
+    "id": "PHY-DY-1065",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "lift (elevator)",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A 50 kg person stands on a weighing scale in a lift that is accelerating downward at 1 m/s². What force does the scale read? (Use g = 9.8 m/s².)",
+    "options": [
+      "540 N",
+      "50 N",
+      "440 N",
+      "490 N"
+    ],
+    "answer": "C",
+    "solution": "Taking downward as positive: mg − N = ma, so N = m(g − a).\nN = 50 × (9.8 − 1) = 50 × 8.8 = 440 N."
+  },
+  {
+    "id": "PHY-DY-1066",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "dynamics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the coefficient of friction?",
+    "options": [
+      "μ = f/N",
+      "μ = f/N²",
+      "μ = N/f",
+      "μ = fN"
+    ],
+    "answer": "A",
+    "solution": "From f = μN, the coefficient of friction is the ratio of the friction force to the normal reaction.\nμ = f/N, a pure number with no unit."
+  },
+  {
+    "id": "PHY-DY-1068",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "lift (elevator)",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A 60 kg person stands on a weighing scale in a lift that is accelerating downward at 1.5 m/s². What force does the scale read? (Use g = 9.8 m/s².)",
+    "options": [
+      "882 N",
+      "678 N",
+      "588 N",
+      "498 N"
+    ],
+    "answer": "D",
+    "solution": "Taking downward as positive: mg − N = ma, so N = m(g − a).\nN = 60 × (9.8 − 1.5) = 60 × 8.3 = 498 N."
+  },
+  {
+    "id": "PHY-DY-1069",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "lift (elevator)",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A 80 kg person stands on a weighing scale in a lift that is accelerating upward at 1 m/s². What force does the scale read? (Use g = 9.8 m/s².)",
+    "options": [
+      "80 N",
+      "704 N",
+      "864 N",
+      "784 N"
+    ],
+    "answer": "C",
+    "solution": "Taking upward as positive: N − mg = ma, so N = m(g + a).\nN = 80 × (9.8 + 1) = 80 × 10.8 = 864 N."
+  },
+  {
+    "id": "PHY-DY-1070",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "impulse and momentum",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 0.4 kg ball hits a wall at 20 m/s and rebounds along the same line with the same speed. What is the magnitude of the impulse on the ball?",
+    "options": [
+      "4 N·s",
+      "160 N·s",
+      "32 N·s",
+      "16 N·s"
+    ],
+    "answer": "D",
+    "solution": "Impulse equals the change in momentum. The ball reverses, so Δp = mv − (−mv) = 2mv.\nJ = 2 × 0.4 × 20 = 16 N·s.\n(Forgetting the reversal would give only 8 N·s.)"
+  },
+  {
+    "id": "PHY-DY-1073",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "lift (elevator)",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A 40 kg person stands on a weighing scale in a lift that is accelerating downward at 1 m/s². What force does the scale read? (Use g = 9.8 m/s².)",
+    "options": [
+      "352 N",
+      "432 N",
+      "40 N",
+      "392 N"
+    ],
+    "answer": "A",
+    "solution": "Taking downward as positive: mg − N = ma, so N = m(g − a).\nN = 40 × (9.8 − 1) = 40 × 8.8 = 352 N."
+  },
+  {
+    "id": "PHY-DY-1075",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "explosion / recoil",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A gun of mass 2 kg fires a bullet of mass 0.2 kg at 200 m/s. What is the magnitude of the recoil velocity of the gun?",
+    "options": [
+      "100 m/s",
+      "2000 m/s",
+      "20 m/s",
+      "18.2 m/s"
+    ],
+    "answer": "C",
+    "solution": "Before firing the total momentum is zero, so afterwards MV = mv.\nV = mv/M = 0.2 × 200/2 = 40/2 = 20 m/s."
+  },
+  {
+    "id": "PHY-DY-1076",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "lift (elevator)",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A 50 kg person stands on a weighing scale in a lift that is accelerating downward at 0.5 m/s². What force does the scale read? (Use g = 9.8 m/s².)",
+    "options": [
+      "515 N",
+      "465 N",
+      "25 N",
+      "490 N"
+    ],
+    "answer": "B",
+    "solution": "Taking downward as positive: mg − N = ma, so N = m(g − a).\nN = 50 × (9.8 − 0.5) = 50 × 9.3 = 465 N."
+  }
+]

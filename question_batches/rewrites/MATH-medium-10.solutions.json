@@ -1,6 +1,27 @@
 {
+  "MATH-DC-1156": "Velocity $v=\\dfrac{ds}{dt}=12t^{2}+18t+3$, and acceleration $a=\\dfrac{dv}{dt}=24t+18$.\nAt $t=3$: $a=24(3)+18=90$ m/s$^2$.",
+  "MATH-DC-1160": "Marginal cost is the derivative: $C'(x)=9x^2+39$.\nAt $x=9$: $9(81)+39=729+39=768$.",
+  "MATH-DC-1161": "Quotient rule: $y'=\\dfrac{4x^3(x+2)-x^4\\cdot1}{(x+2)^2}$.\nAt $x=2$: $\\dfrac{32\\cdot4-16}{16}=\\dfrac{112}{16}=7$.",
   "MATH-DC-1162": "Chain rule: bring down the power, lower it by one, then multiply by the derivative of the inside.\n$2(-3x+2)\\times(-3)=-6(-3x+2)$.",
+  "MATH-DC-1163": "Velocity $v=\\dfrac{ds}{dt}=9t^{2}+16t+6$, and acceleration $a=\\dfrac{dv}{dt}=18t+16$.\nAt $t=1$: $a=18(1)+16=34$ m/s$^2$.",
+  "MATH-DC-1167": "Point: $y(2)=5$. Slope: $y'=2x+2$, so $y'(2)=6$.\nTangent: $y-5=6(x-2)$, which simplifies to $y=6x-7$.",
+  "MATH-DC-1169": "$A=\\pi r^2$, so $\\dfrac{dA}{dr}=2\\pi r$.\nAt $r=12$: $2\\pi(12)=24\\pi$ cm$^2$ per cm.",
+  "MATH-DC-1172": "$V=\\dfrac43\\pi r^3$, so $\\dfrac{dV}{dr}=4\\pi r^2$ (the surface area).\nAt $r=5$: $4\\pi(25)=100\\pi$ cm$^3$ per cm.",
   "MATH-DC-1173": "Chain rule: bring down the power, lower it by one, then multiply by the derivative of the inside.\n$2(5x+1)\\times(5)=10(5x+1)$.",
+  "MATH-DC-1176": "Marginal cost is the derivative: $C'(x)=6x^2+36$.\nAt $x=7$: $6(49)+36=294+36=330$.",
+  "MATH-DC-1177": "Set $f'(x)=3x^{2}-48=0$, i.e. $x^{2}-16=0$.\nThis factors as $(x+4)(x-4)=0$, so $x=-4$ or $x=4$.",
+  "MATH-DC-1183": "Chain rule: $\\dfrac{d}{dx}\\cos(kx)=-k\\sin(kx)$, the factor $k$ coming from the derivative of $kx$.\nWith $k=3$: $-3\\sin 3x$.",
+  "MATH-DC-1186": "Critical points are where $y'=0$.\n$y'=8$ is a non-zero constant, so it is never $0$: 0 critical points.",
+  "MATH-DC-1188": "Critical points are where $y'=0$.\n$y'=3x^{2}+4=0$ is a quadratic with discriminant $-48$, so it has no real solutions: 0 critical points.",
+  "MATH-DC-1189": "Product rule: $y'=2x^{1}(x+3)+x^{2}\\cdot1$.\nAt $x=3$: $2(3)^{1}(6)+(3)^{2}=36+9=45$.",
+  "MATH-DC-1194": "Chain rule: $\\dfrac{d}{dx}\\sin(kx)=k\\cos(kx)$, the factor $k$ coming from the derivative of $kx$.\nWith $k=6$: $6\\cos 6x$.",
+  "MATH-DC-1195": "$\\dfrac{d}{dx}e^{u}=e^{u}\\dfrac{du}{dx}$. Here $u=3x$, so $\\dfrac{du}{dx}=3$.\nThe derivative is $3e^{3x}$.",
   "MATH-DC-1196": "Chain rule: bring down the power, lower it by one, then multiply by the derivative of the inside.\n$4(3x+2)^{3}\\times(3)=12(3x+2)^{3}$.",
-  "MATH-DC-1201": "Chain rule: bring down the power, lower it by one, then multiply by the derivative of the inside.\n$2(5x+2)\\times(5)=10(5x+2)$."
+  "MATH-DC-1199": "The slope of the tangent is the derivative: $y'=6x$.\nAt $x=3$: $y'(3)=18$.",
+  "MATH-DC-1201": "Chain rule: bring down the power, lower it by one, then multiply by the derivative of the inside.\n$2(5x+2)\\times(5)=10(5x+2)$.",
+  "MATH-DC-1203": "Critical points are where $y'=0$.\n$y'=3x^{2}-3=0$ is a quadratic with discriminant $36$, so it has two real solutions: 2 critical points.",
+  "MATH-DC-1208": "Velocity $v=\\dfrac{ds}{dt}=3t^{2}-10t+4$, and acceleration $a=\\dfrac{dv}{dt}=6t-10$.\nAt $t=4$: $a=6(4)-10=14$ m/s$^2$.",
+  "MATH-DC-1209": "Marginal cost is the derivative: $C'(x)=6x^2+22$.\nAt $x=4$: $6(16)+22=96+22=118$.",
+  "MATH-DC-1210": "Put $u=7x$: $\\dfrac{e^{7x}-1}{x}=7\\cdot\\dfrac{e^{u}-1}{u}$, and $u\\to0$ as $x\\to0$.\nSince $\\dfrac{e^u-1}{u}\\to1$, the limit is $7$.",
+  "MATH-DC-1211": "Chain rule: $\\dfrac{d}{dx}\\sin(kx)=k\\cos(kx)$, the factor $k$ coming from the derivative of $kx$.\nWith $k=5$: $5\\cos 5x$."
 }

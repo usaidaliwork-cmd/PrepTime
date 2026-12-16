@@ -227,6 +227,14 @@ export const templates = [
 export { frac, neg, term };
 import { mediumTemplates } from "./templates-medium.mjs";
 templates.push(...mediumTemplates);
+import { algebraTemplates } from "./templates-algebra.mjs";
+templates.push(...algebraTemplates);
+import { matrixTemplates } from "./templates-matrix.mjs";
+templates.push(...matrixTemplates);
+import { calcTemplates } from "./templates-calc.mjs";
+templates.push(...calcTemplates);
+import { fnTemplates } from "./templates-fn.mjs";
+templates.push(...fnTemplates);
 
 // Numeric value of a LaTeX option such as $\dfrac{49\pi}{8}\text{ cm}^2$, $2\sqrt{26}$ or
 // $120^\circ$; null for anything that is not a plain number.

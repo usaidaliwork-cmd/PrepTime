@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-DY-1077",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "lift (elevator)",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A 80 kg person stands on a weighing scale in a lift that is accelerating downward at 2.5 m/s². What force does the scale read? (Use g = 9.8 m/s².)",
+    "options": [
+      "584 N",
+      "1960 N",
+      "200 N",
+      "784 N"
+    ],
+    "answer": "A",
+    "solution": "Taking downward as positive: mg − N = ma, so the scale reads N = m(g − a).\nN = 80 × (9.8 − 2.5) = 80 × 7.3 = 584 N."
+  },
+  {
+    "id": "PHY-DY-1079",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "lift (elevator)",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A 40 kg person stands on a weighing scale in a lift that is accelerating upward at 2.5 m/s². What force does the scale read? (Use g = 9.8 m/s².)",
+    "options": [
+      "292 N",
+      "100 N",
+      "492 N",
+      "980 N"
+    ],
+    "answer": "C",
+    "solution": "Taking upward as positive: N − mg = ma, so the scale reads N = m(g + a).\nN = 40 × (9.8 + 2.5) = 40 × 12.3 = 492 N."
+  },
+  {
+    "id": "PHY-DY-1081",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "lift (elevator)",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A 50 kg person stands on a weighing scale in a lift that is accelerating upward at 2.5 m/s². What force does the scale read? (Use g = 9.8 m/s².)",
+    "options": [
+      "1230 N",
+      "490 N",
+      "615 N",
+      "365 N"
+    ],
+    "answer": "C",
+    "solution": "Taking upward as positive: N − mg = ma, so the scale reads N = m(g + a).\nN = 50 × (9.8 + 2.5) = 50 × 12.3 = 615 N."
+  },
+  {
+    "id": "PHY-DY-1082",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "connected bodies",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Two blocks of masses 3 kg and 5 kg are connected by a light string on a smooth horizontal table. A horizontal force of 40 N pulls the 3 kg block. What is the acceleration of the system?",
+    "options": [
+      "2.67 m/s²",
+      "320 m/s²",
+      "20 m/s²",
+      "5 m/s²"
+    ],
+    "answer": "D",
+    "solution": "The string is light and the blocks move together, so treat them as one 8 kg body.\na = F/(m₁ + m₂) = 40/(3 + 5) = 40/8 = 5 m/s²."
+  },
+  {
+    "id": "PHY-DY-1084",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "dynamics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the weight?",
+    "options": [
+      "W = mg²",
+      "W = mg",
+      "W = m/g",
+      "W = g/m"
+    ],
+    "answer": "B",
+    "solution": "Weight is the gravitational force on a mass, from F = ma with a = g.\nW = mg (in newtons)."
+  },
+  {
+    "id": "PHY-DY-1087",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "inelastic collision",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 1 kg ball moving at 4 m/s to the right collides head-on with a 2 kg ball moving at 1 m/s to the right. If they stick together, what is the speed of the combination?",
+    "options": [
+      "0.667 m/s",
+      "2 m/s",
+      "6 m/s",
+      "2.5 m/s"
+    ],
+    "answer": "B",
+    "solution": "They stick together, so momentum is conserved: m₁u₁ + m₂u₂ = (m₁ + m₂)v.\n1 × 4 + 2 × 1 = 6 = 3v, so v = 2 m/s."
+  },
+  {
+    "id": "PHY-DY-1090",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "inelastic collision",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 4 kg ball moving at 10 m/s to the right collides head-on with a 2 kg ball moving at 1 m/s to the right. If they stick together, what is the speed of the combination?",
+    "options": [
+      "10.5 m/s",
+      "7 m/s",
+      "21 m/s",
+      "6.33 m/s"
+    ],
+    "answer": "B",
+    "solution": "They stick together, so momentum is conserved: m₁u₁ + m₂u₂ = (m₁ + m₂)v.\n4 × 10 + 2 × 1 = 42 = 6v, so v = 7 m/s."
+  },
+  {
+    "id": "PHY-EC-1002",
+    "topic": "Electronics & Solid State",
+    "subtopic": "op-amp gain",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An ideal non-inverting op-amp has a feedback resistor of 47 kΩ and a grounded input resistor of 1 kΩ. What is its voltage gain?",
+    "options": [
+      "0.0213",
+      "47",
+      "48",
+      "1.02"
+    ],
+    "answer": "C",
+    "solution": "For a non-inverting amplifier, A = 1 + R_f/R_in.\nA = 1 + 47/1 = 48.\n(47 is the inverting-amplifier size and forgets the 1.)"
+  },
+  {
+    "id": "PHY-EC-1003",
+    "topic": "Electronics & Solid State",
+    "subtopic": "amplifier gain in dB",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An amplifier has a voltage gain of 1000. What is the gain in decibels?",
+    "options": [
+      "1000 dB",
+      "60 dB",
+      "30 dB",
+      "3 dB"
+    ],
+    "answer": "B",
+    "solution": "Voltage gain in decibels: G = 20 log₁₀ A.\nlog₁₀ 1000 = 3, so G = 20 × 3 = 60 dB."
+  },
+  {
+    "id": "PHY-EC-1005",
+    "topic": "Electronics & Solid State",
+    "subtopic": "electronics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the current gain of a transistor?",
+    "options": [
+      "β = I_C/I_B",
+      "β = I_E/I_B",
+      "β = I_C + I_B",
+      "β = I_B/I_C"
+    ],
+    "answer": "A",
+    "solution": "In common-emitter use the base current controls the much larger collector current.\nThe current gain is β = I_C/I_B."
+  },
+  {
+    "id": "PHY-EC-1006",
+    "topic": "Electronics & Solid State",
+    "subtopic": "modulation",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An AM signal is modulated by an audio signal of maximum frequency 3 kHz. What is the bandwidth of the AM wave?",
+    "options": [
+      "6 kHz",
+      "1.5 kHz",
+      "9 kHz",
+      "12 kHz"
+    ],
+    "answer": "A",
+    "solution": "AM produces two sidebands, at f_c − f_m and f_c + f_m, so the bandwidth is 2f_m.\nBandwidth = 2 × 3 = 6 kHz."
+  },
+  {
+    "id": "PHY-EC-1007",
+    "topic": "Electronics & Solid State",
+    "subtopic": "electronics formulas",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The bandwidth of an AM wave with highest modulating frequency f_m is",
+    "options": [
+      "4 f_m",
+      "f_m",
+      "2 f_m",
+      "f_m/2"
+    ],
+    "answer": "C",
+    "solution": "Amplitude modulation creates a lower sideband at f_c − f_m and an upper sideband at f_c + f_m.\nThe band between them is (f_c + f_m) − (f_c − f_m) = 2f_m wide."
+  },
+  {
+    "id": "PHY-EC-1009",
+    "topic": "Electronics & Solid State",
+    "subtopic": "transistor currents",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In a transistor the base current is 20 µA and the collector current is 2 mA. What is the emitter current?",
+    "options": [
+      "20.2 mA",
+      "4.04 mA",
+      "2.02 mA",
+      "0.02 mA"
+    ],
+    "answer": "C",
+    "solution": "All the current entering the transistor leaves by the emitter: I_E = I_B + I_C.\nI_B = 20 µA = 0.02 mA, so I_E = 0.02 + 2 = 2.02 mA."
+  },
+  {
+    "id": "PHY-EC-1010",
+    "topic": "Electronics & Solid State",
+    "subtopic": "op-amp gain",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An ideal inverting op-amp has a feedback resistor of 220 kΩ and an input resistor of 22 kΩ. What is its voltage gain?",
+    "options": [
+      "10",
+      "−10",
+      "11",
+      "−0.1"
+    ],
+    "answer": "B",
+    "solution": "For an inverting amplifier, A = −R_f/R_in; the minus sign means the output is inverted.\nA = −220/22 = −10."
+  },
+  {
+    "id": "PHY-EC-1013",
+    "topic": "Electronics & Solid State",
+    "subtopic": "antenna and communication",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "What is the length of a half-wave antenna for a transmitter operating at 1 MHz? (c = 3.00 × 10⁸ m/s.)",
+    "options": [
+      "600 m",
+      "37.5 m",
+      "150 m",
+      "300 m"
+    ],
+    "answer": "C",
+    "solution": "λ = c/f = 3 × 10⁸/(1 × 10⁶) = 300 m.\nA half-wave antenna is λ/2 = 150 m long."
+  },
+  {
+    "id": "PHY-EC-1014",
+    "topic": "Electronics & Solid State",
+    "subtopic": "op-amp gain",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An ideal non-inverting op-amp has a feedback resistor of 47 kΩ and a grounded input resistor of 10 kΩ. What is its voltage gain?",
+    "options": [
+      "4.7",
+      "0.213",
+      "5.7",
+      "1.21"
+    ],
+    "answer": "C",
+    "solution": "For a non-inverting amplifier, A = 1 + R_f/R_in.\nA = 1 + 47/10 = 1 + 4.7 = 5.7."
+  },
+  {
+    "id": "PHY-EC-1016",
+    "topic": "Electronics & Solid State",
+    "subtopic": "antenna and communication",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "What is the length of a half-wave antenna for a transmitter operating at 3 MHz? (c = 3.00 × 10⁸ m/s.)",
+    "options": [
+      "100 m",
+      "50 m",
+      "12.5 m",
+      "200 m"
+    ],
+    "answer": "B",
+    "solution": "λ = c/f = 3 × 10⁸/(3 × 10⁶) = 100 m.\nA half-wave antenna is λ/2 = 50 m long."
+  },
+  {
+    "id": "PHY-EC-1017",
+    "topic": "Electronics & Solid State",
+    "subtopic": "antenna and communication",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "What is the length of a quarter-wave antenna for a transmitter operating at 1 MHz? (c = 3.00 × 10⁸ m/s.)",
+    "options": [
+      "37.5 m",
+      "75 m",
+      "600 m",
+      "300 m"
+    ],
+    "answer": "B",
+    "solution": "λ = c/f = 3 × 10⁸/(1 × 10⁶) = 300 m.\nA quarter-wave antenna is λ/4 = 75 m long."
+  },
+  {
+    "id": "PHY-EC-1018",
+    "topic": "Electronics & Solid State",
+    "subtopic": "antenna and communication",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "What is the length of a half-wave antenna for a transmitter operating at 30 MHz? (c = 3.00 × 10⁸ m/s.)",
+    "options": [
+      "10 m",
+      "20 m",
+      "5 m",
+      "1.25 m"
+    ],
+    "answer": "C",
+    "solution": "λ = c/f = 3 × 10⁸/(30 × 10⁶) = 10 m.\nA half-wave antenna is λ/2 = 5 m long."
+  },
+  {
+    "id": "PHY-EC-1019",
+    "topic": "Electronics & Solid State",
+    "subtopic": "amplifier gain in dB",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An amplifier has a voltage gain of 10000. What is the gain in decibels?",
+    "options": [
+      "40 dB",
+      "4 dB",
+      "80 dB",
+      "10000 dB"
+    ],
+    "answer": "C",
+    "solution": "Voltage gain in decibels: G = 20 log₁₀ A.\nlog₁₀ 10000 = 4, so G = 20 × 4 = 80 dB.\n(40 dB uses 10 log, which is for power gain.)"
+  },
+  {
+    "id": "PHY-EC-1020",
+    "topic": "Electronics & Solid State",
+    "subtopic": "transistor currents",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A transistor has a current gain β = 200. If the base current is 40 µA, what is the collector current?",
+    "options": [
+      "0.2 mA",
+      "16 mA",
+      "8 mA",
+      "8000 mA"
+    ],
+    "answer": "C",
+    "solution": "Current gain: I_C = βI_B.\nI_C = 200 × 40 µA = 8000 µA = 8 mA."
+  },
+  {
+    "id": "PHY-EC-1023",
+    "topic": "Electronics & Solid State",
+    "subtopic": "electronics formulas",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The current gain β of a common-emitter transistor is",
+    "options": [
+      "I_C/I_B",
+      "I_C/I_E",
+      "I_B/I_C",
+      "I_E/I_B"
+    ],
+    "answer": "A",
+    "solution": "In a common-emitter circuit the input current is I_B and the output current is I_C.\nSo β = I_C/I_B (typically 50 to 300).\n(I_C/I_E is α, which is just below 1.)"
+  },
+  {
+    "id": "PHY-EC-1024",
+    "topic": "Electronics & Solid State",
+    "subtopic": "electronics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the modulation index?",
+    "options": [
+      "m = V_m + V_c",
+      "m = V_c/V_m",
+      "m = V_m/V_c",
+      "m = V_m V_c"
+    ],
+    "answer": "C",
+    "solution": "The modulation index compares the amplitude of the modulating (signal) wave with that of the carrier.\nm = V_m/V_c, kept at or below 1 to avoid distortion."
+  },
+  {
+    "id": "PHY-EC-1026",
+    "topic": "Electronics & Solid State",
+    "subtopic": "electronics formulas",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The relation between the collector, emitter and base currents of a transistor is",
+    "options": [
+      "I_E = I_B + I_C",
+      "I_E = I_B I_C",
+      "I_C = I_B + I_E",
+      "I_B = I_C + I_E"
+    ],
+    "answer": "A",
+    "solution": "Charge is conserved: the emitter current splits into the base current and the collector current.\nSo I_E = I_B + I_C."
+  },
+  {
+    "id": "PHY-EC-1027",
+    "topic": "Electronics & Solid State",
+    "subtopic": "op-amp gain",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An ideal inverting op-amp has a feedback resistor of 100 kΩ and an input resistor of 2 kΩ. What is its voltage gain?",
+    "options": [
+      "50",
+      "−50",
+      "51",
+      "−0.02"
+    ],
+    "answer": "B",
+    "solution": "For an inverting amplifier, A = −R_f/R_in; the minus sign means the output is inverted.\nA = −100/2 = −50."
+  }
+]

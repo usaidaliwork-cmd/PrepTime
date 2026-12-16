@@ -1,5 +1,10 @@
 {
+  "MATH-TR-1204": "Write both as reciprocals: $\\sec\\theta=\\dfrac{1}{\\cos\\theta}$, $\\csc\\theta=\\dfrac{1}{\\sin\\theta}$.\n$\\dfrac{1/\\cos\\theta}{1/\\sin\\theta}=\\dfrac{\\sin\\theta}{\\cos\\theta}=\\tan\\theta$.",
+  "MATH-TR-1207": "For $y=a\\cos bx+c$ the amplitude is $|a|$: the factor inside changes only the period and $c$ only shifts the graph up or down.\nHere $a=-4$, so the amplitude is $|-4|=4$.",
+  "MATH-TR-1209": "For $y=a\\cos bx+c$ the amplitude is $|a|$: the factor inside changes only the period and $c$ only shifts the graph up or down.\nHere $a=-3$, so the amplitude is $|-3|=3$.",
+  "MATH-TR-1213": "$\\sin\\,3x$ takes every value from $-1$ to $1$, so $-2\\sin\\,3x$ runs from $-2$ to $2$.\nSubtracting $2$: $y$ runs from $-4$ to $0$: the minimum is $-4$.",
   "MATH-TR-1214": "Two sides and the included angle are known, so use the law of cosines: $c^2=a^2+b^2-2ab\\cos C$.\n$c^2=4+64-2(2)(8)\\left(\\dfrac{1}{2}\\right)=52$.\nSo $c=2\\sqrt{13}\\text{ cm}$.",
+  "MATH-TR-1216": "The principal value of $\\cot^{-1}$ lies in $(0,\\pi)$.\n$\\cot\\dfrac{\\pi}{2}=\\dfrac{\\cos90^\\circ}{\\sin90^\\circ}=\\dfrac{0}{1}=0$, so $\\cot^{-1}0=\\dfrac{\\pi}{2}$.",
   "MATH-TR-1217": "Two sides and the included angle are known, so use the law of cosines: $c^2=a^2+b^2-2ab\\cos C$.\n$c^2=144+25-2(12)(5)\\left(0\\right)=169$.\nSo $c=13\\text{ cm}$.",
   "MATH-TR-1220": "Convert the angle to radians: $30^\\circ=\\dfrac{\\pi}{6}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times49\\times\\dfrac{\\pi}{6}=\\dfrac{49\\pi}{12}\\text{ cm}^2$.",
   "MATH-TR-1221": "Arc length uses the angle in radians: $180^\\circ=180\\times\\dfrac{\\pi}{180}=\\pi$.\n$l=r\\theta=3\\times\\pi=3\\pi\\text{ cm}$.",
@@ -7,9 +12,16 @@
   "MATH-TR-1228": "The pole, its shadow and the sun's ray form a right triangle, with the angle $30^\\circ$ at the tip of the shadow.\n$\\tan30^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{9}{\\tan30^\\circ}=\\dfrac{9}{\\dfrac{1}{\\sqrt{3}}}=9\\sqrt{3}\\text{ m}$.",
   "MATH-TR-1229": "Convert the angle to radians: $135^\\circ=\\dfrac{3\\pi}{4}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times225\\times\\dfrac{3\\pi}{4}=\\dfrac{675\\pi}{8}\\text{ cm}^2$.",
   "MATH-TR-1230": "Use the law of cosines for the angle: $\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}$.\n$\\cos C=\\dfrac{64+225-289}{2(8)(15)}=\\dfrac{0}{240}=0$.\nSo $C=90^\\circ$.",
+  "MATH-TR-1236": "$\\sin\\,\\dfrac{x}{2}$ takes every value from $-1$ to $1$, so $-2\\sin\\,\\dfrac{x}{2}$ runs from $-2$ to $2$.\nAdding $1$: $y$ runs from $-1$ to $3$: the minimum is $-1$.",
+  "MATH-TR-1239": "The principal value of $\\cos^{-1}$ lies in $[0,\\pi]$.\n$\\cos0=1$ and $0$ is in that range, so $\\cos^{-1}1=0$.",
+  "MATH-TR-1240": "From $\\cos2\\theta=1-2\\sin^2\\theta$, solve for $\\sin^2\\theta$.\n$2\\sin^2\\theta=1-\\cos2\\theta$, so $\\sin^2\\theta=\\dfrac{1-\\cos2\\theta}{2}$.",
   "MATH-TR-1243": "Arc length uses the angle in radians: $150^\\circ=150\\times\\dfrac{\\pi}{180}=\\dfrac{5\\pi}{6}$.\n$l=r\\theta=9\\times\\dfrac{5\\pi}{6}=\\dfrac{15\\pi}{2}\\text{ cm}$.",
+  "MATH-TR-1244": "$a\\sin x+b\\cos x$ can be written as $R\\sin(x+\\alpha)$ with $R=\\sqrt{a^2+b^2}$, so it runs from $-R$ to $R$.\n$R=\\sqrt{81+1600}=\\sqrt{1681}=41$, so the minimum is $-41$.",
   "MATH-TR-1245": "Convert the angle to radians: $90^\\circ=\\dfrac{\\pi}{2}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times289\\times\\dfrac{\\pi}{2}=\\dfrac{289\\pi}{4}\\text{ cm}^2$.",
   "MATH-TR-1246": "The string is the hypotenuse and the height is opposite the angle: $\\sin45^\\circ=\\dfrac{30}{L}$.\n$L=\\dfrac{30}{\\sin45^\\circ}=\\dfrac{30}{\\dfrac{\\sqrt{2}}{2}}=30\\sqrt{2}\\text{ m}$.",
+  "MATH-TR-1253": "$1-\\sin^2\\theta=\\cos^2\\theta$ and $\\sec^2\\theta=\\dfrac{1}{\\cos^2\\theta}$.\nSo the expression is $\\cos^2\\theta\\times\\dfrac{1}{\\cos^2\\theta}=1$.",
+  "MATH-TR-1254": "$\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}$.\nTop: $1+\\dfrac{5}{6}=\\dfrac{11}{6}$. Bottom: $1-\\dfrac{5}{6}=\\dfrac{1}{6}$.\nSo $\\tan(A+B)=11$.",
   "MATH-TR-1257": "Convert the angle to radians: $270^\\circ=\\dfrac{3\\pi}{2}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times576\\times\\dfrac{3\\pi}{2}=432\\pi\\text{ cm}^2$.",
+  "MATH-TR-1258": "Divide $\\sin^2\\theta+\\cos^2\\theta=1$ by $\\cos^2\\theta$: $\\tan^2\\theta+1=\\sec^2\\theta$.\nSo $\\sec^2\\theta-\\tan^2\\theta=1$.",
   "MATH-TR-1260": "Convert the angle to radians: $120^\\circ=\\dfrac{2\\pi}{3}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times361\\times\\dfrac{2\\pi}{3}=\\dfrac{361\\pi}{3}\\text{ cm}^2$."
 }

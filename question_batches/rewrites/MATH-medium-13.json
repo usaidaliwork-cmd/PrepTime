@@ -16,6 +16,22 @@
     "solution": "After a 20% discount the price is $2000\\times\\dfrac{4}{5}=1600$.\nAdding 10% tax multiplies by $\\dfrac{11}{10}$: $1600\\times\\dfrac{11}{10}=1760$ rupees.\n(The two percentages are applied one after the other, not added.)"
   },
   {
+    "id": "MATH-FG-1078",
+    "topic": "Functions & Graphs",
+    "subtopic": "Vertex and intercepts",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the $y$-intercept of the graph of $y=x^{2}-4x$.",
+    "options": [
+      "$0$",
+      "$-2$",
+      "$-1$",
+      "$3$"
+    ],
+    "answer": "A",
+    "solution": "The $y$-intercept is where $x=0$.\n$y=0^2-4(0)=0$, so the graph passes through the origin: the intercept is $0$."
+  },
+  {
     "id": "MATH-FG-1079",
     "topic": "Functions & Graphs",
     "subtopic": "Range of a function",
@@ -48,6 +64,150 @@
     "solution": "After a 25% discount the price is $1000\\times\\dfrac{3}{4}=750$.\nAdding 5% tax multiplies by $\\dfrac{21}{20}$: $750\\times\\dfrac{21}{20}=\\dfrac{1575}{2}$ rupees.\n(The two percentages are applied one after the other, not added.)"
   },
   {
+    "id": "MATH-FG-1085",
+    "topic": "Functions & Graphs",
+    "subtopic": "Inverse functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the inverse of the function $f(x)=3x+5$.",
+    "options": [
+      "$f^{-1}(x)=\\dfrac{x-5}{3}$",
+      "$f^{-1}(x)=\\dfrac{x+5}{3}$",
+      "$f^{-1}(x)=\\dfrac{3}{x+5}$",
+      "$f^{-1}(x)=\\dfrac{x-5}{-3}$"
+    ],
+    "answer": "A",
+    "solution": "Write $y=3x+5$ and solve for $x$: $3x=y-5$, so $x=\\dfrac{y-5}{3}$.\nSwap the letters: $f^{-1}(x)=\\dfrac{x-5}{3}$. (Check: $f\\left(\\dfrac{x-5}{3}\\right)=x-5+5=x$.)"
+  },
+  {
+    "id": "MATH-FG-1091",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The cost of producing $x$ items is $C(x)=816+9x$ rupees. Find the cost of producing 15 items.",
+    "options": [
+      "$949$",
+      "$2853$",
+      "$951$",
+      "$948$"
+    ],
+    "answer": "C",
+    "solution": "The cost is a fixed part, Rs. 816, plus Rs. 9 for each item.\n$C(15)=816+9\\times15=816+135=951$ rupees."
+  },
+  {
+    "id": "MATH-FG-1092",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A taxi charges a fixed fare of Rs. 30 plus Rs. 20 per kilometre. A passenger paid Rs. 170. How many kilometres did he travel?",
+    "options": [
+      "$21$",
+      "$7$",
+      "$14$",
+      "$\\dfrac{1}{7}$"
+    ],
+    "answer": "B",
+    "solution": "Let the distance be $x$ km: $30+20x=170$.\n$20x=140$, so $x=\\dfrac{140}{20}=7$ km."
+  },
+  {
+    "id": "MATH-FG-1093",
+    "topic": "Functions & Graphs",
+    "subtopic": "Absolute value equations and inequalities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Solve $|x-7|=4$.",
+    "options": [
+      "$x=3\\text{ or }x=11$",
+      "$x=-11\\text{ or }x=3$",
+      "$x=4\\text{ or }x=12$",
+      "$x=-3\\text{ or }x=-11$"
+    ],
+    "answer": "A",
+    "solution": "$|x-7|=4$ means $x$ is at distance $4$ from $7$: $x-7=4$ or $x-7=-4$.\nSo $x=11$ or $x=3$."
+  },
+  {
+    "id": "MATH-FG-1097",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=\\sqrt{x}+1$.",
+    "options": [
+      "$\\mathbb{R}$",
+      "$(1,\\infty)$",
+      "$[0,\\infty)$",
+      "$[1,\\infty)$"
+    ],
+    "answer": "D",
+    "solution": "$\\sqrt x$ is defined for $x\\ge0$ and takes every value from $0$ upward.\nAdding $1$: the range is $[1,\\infty)$."
+  },
+  {
+    "id": "MATH-FG-1102",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The Fahrenheit temperature is given by $F=\\dfrac95C+32$. Find $C$ when $F=50$.",
+    "options": [
+      "$12$",
+      "$30$",
+      "$10$",
+      "$20$"
+    ],
+    "answer": "C",
+    "solution": "Rearrange: $F-32=\\dfrac95C$, so $C=\\dfrac59(F-32)$.\n$C=\\dfrac59(50-32)=\\dfrac59\\times18=10$."
+  },
+  {
+    "id": "MATH-FG-1103",
+    "topic": "Functions & Graphs",
+    "subtopic": "Composition of functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $f(x)=x^{2}$ and $g(x)=x+2$, find $(g\\circ f)(2)$.",
+    "options": [
+      "$6$",
+      "$5$",
+      "$8$",
+      "$7$"
+    ],
+    "answer": "A",
+    "solution": "Work from the inside: first $f(2)$, then $g$ of that result.\n$f(2)=(2)^{2}=4$, and $g(4)=(4)+2=6$."
+  },
+  {
+    "id": "MATH-FG-1104",
+    "topic": "Functions & Graphs",
+    "subtopic": "Absolute value equations and inequalities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Solve $|x-1|=6$.",
+    "options": [
+      "$x=-4\\text{ or }x=8$",
+      "$x=5\\text{ or }x=-7$",
+      "$x=-5\\text{ or }x=7$",
+      "$x=7$"
+    ],
+    "answer": "C",
+    "solution": "$|x-1|=6$ means $x$ is at distance $6$ from $1$: $x-1=6$ or $x-1=-6$.\nSo $x=7$ or $x=-5$."
+  },
+  {
+    "id": "MATH-FG-1105",
+    "topic": "Functions & Graphs",
+    "subtopic": "Vertex and intercepts",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the equation of the axis of symmetry of $y=x^{2}-4x+4$.",
+    "options": [
+      "$x=2$",
+      "$x=4$",
+      "$x=-2$",
+      "$x=0$"
+    ],
+    "answer": "A",
+    "solution": "The parabola $y=ax^2+bx+c$ is symmetric about the vertical line through its vertex, $x=-\\dfrac{b}{2a}$.\n$x=-\\dfrac{-4}{2(1)}=2$."
+  },
+  {
     "id": "MATH-FG-1106",
     "topic": "Functions & Graphs",
     "subtopic": "Piecewise and absolute value functions",
@@ -62,6 +222,22 @@
     ],
     "answer": "A",
     "solution": "A piecewise function uses the rule whose condition the input satisfies. Since $-1<2$, use the first rule, $x^2$.\n$f(-1)=(-1)^2=1$."
+  },
+  {
+    "id": "MATH-FG-1107",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=3x+1$.",
+    "options": [
+      "$\\mathbb{R}$",
+      "$[0,\\infty)$",
+      "$\\mathbb{R}\\setminus\\{1\\}$",
+      "$(-\\infty,1]$"
+    ],
+    "answer": "A",
+    "solution": "$f(x)=3x+1$ is a straight line with non-zero slope, so it is not bounded above or below.\nAny value $y$ is reached at $x=\\dfrac{y-(+1)}{3}$: the range is $\\mathbb{R}$."
   },
   {
     "id": "MATH-FG-1108",
@@ -80,6 +256,70 @@
     "solution": "Since $x^2\\ge0$, $3-x^2\\le3$, with equality at $x=0$.\nAs $|x|$ grows, $f(x)$ falls without limit, so the range is $(-\\infty,3]$."
   },
   {
+    "id": "MATH-FG-1110",
+    "topic": "Functions & Graphs",
+    "subtopic": "Asymptotes",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the horizontal asymptote of $y=\\dfrac{1}{x-4}+5$.",
+    "options": [
+      "$y=5$",
+      "$y=4$",
+      "$y=-5$",
+      "$x=5$"
+    ],
+    "answer": "A",
+    "solution": "As $x\\to\\pm\\infty$, the fraction $\\dfrac{1}{x-4}\\to0$.\nSo $y\\to5$, and the horizontal asymptote is $y=5$."
+  },
+  {
+    "id": "MATH-FG-1111",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The side of a square at time $t$ is $s=t+6$ cm. Find the area of the square at $t=4$.",
+    "options": [
+      "$300$",
+      "$99$",
+      "$100$",
+      "$200$"
+    ],
+    "answer": "C",
+    "solution": "At $t=4$ the side is $s=4+6=10$ cm.\nArea $A=s^2=10^2=100$ cm$^2$."
+  },
+  {
+    "id": "MATH-FG-1115",
+    "topic": "Functions & Graphs",
+    "subtopic": "Absolute value equations and inequalities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Solve $|x-1|=7$.",
+    "options": [
+      "$x=-8\\text{ or }x=-6$",
+      "$x=6\\text{ or }x=-8$",
+      "$x=8$",
+      "$x=-6\\text{ or }x=8$"
+    ],
+    "answer": "D",
+    "solution": "$|x-1|=7$ means $x$ is at distance $7$ from $1$: $x-1=7$ or $x-1=-7$.\nSo $x=8$ or $x=-6$."
+  },
+  {
+    "id": "MATH-FG-1116",
+    "topic": "Functions & Graphs",
+    "subtopic": "Asymptotes",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the horizontal asymptote of $y=\\dfrac{1}{x-6}+4$.",
+    "options": [
+      "$y=4$",
+      "$y=6$",
+      "$y=-4$",
+      "$x=4$"
+    ],
+    "answer": "A",
+    "solution": "As $x\\to\\pm\\infty$, the fraction $\\dfrac{1}{x-6}\\to0$.\nSo $y\\to4$, and the horizontal asymptote is $y=4$."
+  },
+  {
     "id": "MATH-FG-1117",
     "topic": "Functions & Graphs",
     "subtopic": "Range of a function",
@@ -94,5 +334,69 @@
     ],
     "answer": "C",
     "solution": "Since $x^2\\ge0$, $1-x^2\\le1$, with equality at $x=0$.\nAs $|x|$ grows, $f(x)$ falls without limit, so the range is $(-\\infty,1]$."
+  },
+  {
+    "id": "MATH-FG-1119",
+    "topic": "Functions & Graphs",
+    "subtopic": "Asymptotes",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the vertical asymptote of $y=\\dfrac{1}{x-4}+6$.",
+    "options": [
+      "$y=4$",
+      "$x=-4$",
+      "$x=6$",
+      "$x=4$"
+    ],
+    "answer": "D",
+    "solution": "A vertical asymptote is where the denominator is zero (and the top is not): $x-4=0$.\nSo $x=4$; near it, $y$ grows without limit."
+  },
+  {
+    "id": "MATH-FG-1120",
+    "topic": "Functions & Graphs",
+    "subtopic": "Composition of functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $f(x)=-x-5$ and $g(x)=3x+4$, find $f(g(3))$.",
+    "options": [
+      "$-\\dfrac{1}{18}$",
+      "$-18$",
+      "$-20$",
+      "$-19$"
+    ],
+    "answer": "B",
+    "solution": "Work from the inside: first $g(3)$, then $f$ of that result.\n$g(3)=3(3)+4=13$, and $f(13)=-(13)-5=-18$."
+  },
+  {
+    "id": "MATH-FG-1121",
+    "topic": "Functions & Graphs",
+    "subtopic": "Absolute value equations and inequalities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Solve $|x-6|>8$.",
+    "options": [
+      "$x<-14\\text{ or }x>2$",
+      "$x<-2\\text{ or }x>14$",
+      "$x<-2$",
+      "$-2<x<14$"
+    ],
+    "answer": "B",
+    "solution": "$|x-6|>8$ means the distance from $x$ to $6$ is more than $8$: $x-6>8$ or $x-6<-8$.\nSo $x>14$ or $x<-2$."
+  },
+  {
+    "id": "MATH-FG-1129",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The side of a square at time $t$ is $s=t+4$ cm. Find the area of the square at $t=3$.",
+    "options": [
+      "$147$",
+      "$98$",
+      "$49$",
+      "$50$"
+    ],
+    "answer": "C",
+    "solution": "At $t=3$ the side is $s=3+4=7$ cm.\nArea $A=s^2=7^2=49$ cm$^2$."
   }
 ]

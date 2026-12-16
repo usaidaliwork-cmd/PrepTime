@@ -1,1 +1,25 @@
-{}
+{
+  "MATH-OL-1010": "Chain the two facts: Ali is taller than Ehsan, who is taller than Chand, so the order is Ali > Ehsan > Chand.\nThe one at the end of the chain, Chand, is the shortest.",
+  "MATH-OL-1013": "Chain the two facts: Chand is taller than Ali, who is taller than Danish, so the order is Chand > Ali > Danish.\nThe one at the end of the chain, Danish, is the shortest.",
+  "MATH-OL-1021": "Chain the two facts: Bilal is older than Chand, who is older than Ali, so the order is Bilal > Chand > Ali.\nThe one at the end of the chain, Ali, is the youngest.",
+  "MATH-OL-1028": "The converse of \"if $p$, then $q$\" swaps the two parts: \"if $q$, then $p$\". (Negating both parts gives the inverse; swapping and negating gives the contrapositive.)\nHere $p$ is \"it rains\" and $q$ is \"the ground is wet\", so the converse is \"If the ground is wet, then it rains.\"",
+  "MATH-OL-1032": "$p\\wedge q$ is true in only one of the four rows: $p$ = T, $q$ = T.\nIts negation is true in the other three rows (TF, FT, FF): $3$ rows.",
+  "MATH-OL-1033": "Rows $(p,q)$: TT gives $p\\wedge q$ = T, so true. TF: $p\\wedge q$ = F and $\\neg p$ = F, so false.\nFT and FF: $\\neg p$ = T, so true. That is $3$ true rows.",
+  "MATH-OL-1035": "Chain the two facts: Ali is older than Chand, who is older than Ehsan, so the order is Ali > Chand > Ehsan.\nThe one at the end of the chain, Ehsan, is the youngest.",
+  "MATH-OL-1039": "$p\\wedge q$ (\"$p$ and $q$\") is true only when both are true.\nOf the four rows TT, TF, FT, FF, only TT qualifies: $1$ row.",
+  "MATH-OL-1040": "The converse of \"if $p$, then $q$\" swaps the two parts: \"if $q$, then $p$\". (Negating both parts gives the inverse; swapping and negating gives the contrapositive.)\nHere $p$ is \"a number is divisible by 4\" and $q$ is \"it is even\", so the converse is \"If it is even, then a number is divisible by 4.\"",
+  "MATH-OL-1041": "The converse of \"if $p$, then $q$\" swaps the two parts: \"if $q$, then $p$\". (Negating both parts gives the inverse; swapping and negating gives the contrapositive.)\nHere $p$ is \"a triangle is equilateral\" and $q$ is \"it is isosceles\", so the converse is \"If it is isosceles, then a triangle is equilateral.\"",
+  "MATH-OL-1047": "Chain the two facts: Chand is faster than Bilal, who is faster than Ali, so the order is Chand > Bilal > Ali.\nThe one at the end of the chain, Ali, is the slowest.",
+  "MATH-PR-1002": "TABLE has 5 letters, all different.\n$5!=5\\times4\\times3\\times2\\times1=120$.",
+  "MATH-PR-1004": "For independent events the probability that both happen is the product: $P(A\\cap B)=P(A)\\,P(B)$.\n$\\dfrac{3}{10}\\times\\dfrac{1}{5}=\\dfrac{3}{50}$.",
+  "MATH-PR-1006": "Any 2 of the $5$ vertices give a line segment: $\\binom{5}{2}=10$. Of these, $5$ are sides.\nDiagonals $=10-5=5$ (the formula $\\dfrac{n(n-3)}{2}$).",
+  "MATH-PR-1007": "Choosing a team: order does not matter, so use combinations.\n$\\binom{10}{2}=\\dfrac{10!}{2!\\,8!}=45$.",
+  "MATH-PR-1009": "Fill the places one at a time; a digit once used is not available again.\n$6\\times5\\times4=120$ (this is ${}^{6}P_{3}$).",
+  "MATH-PR-1010": "PAKISTAN has 8 letters, with A appearing 2 times.\nSwapping identical letters gives the same word, so divide: $\\dfrac{8!}{2!}=\\dfrac{40320}{2}=20160$.",
+  "MATH-PR-1022": "An event either happens or not, so the two probabilities add to 1: $P(\\bar A)=1-P(A)$.\n$1-\\dfrac{3}{5}=\\dfrac{2}{5}$.",
+  "MATH-PR-1023": "Around a table only the positions relative to each other matter, so fix one person's seat and arrange the rest.\nThe other $5$ can be arranged in $(6-1)!=5!=120$ ways.",
+  "MATH-PR-1024": "Choosing a team: order does not matter, so use combinations.\n$\\binom{11}{2}=\\dfrac{11!}{2!\\,9!}=55$.",
+  "MATH-PR-1026": "There are $8+3=11$ balls, each equally likely, and $8$ of them are red.\n$P=\\dfrac{8}{11}=\\dfrac{8}{11}$.",
+  "MATH-PR-1027": "Choosing a team: order does not matter, so use combinations.\n$\\binom{10}{4}=\\dfrac{10!}{4!\\,6!}=210$.",
+  "MATH-PR-1030": "Addition rule: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$ (the overlap is counted in both, so take it off once).\n$\\dfrac{3}{10}+\\dfrac{3}{10}-\\dfrac{3}{10}=\\dfrac{3}{10}$."
+}

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-ES-1103",
+    "topic": "Electrostatics",
+    "subtopic": "electrostatic quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of electric potential?",
+    "options": [
+      "AT",
+      "ML²T⁻²",
+      "ML²T⁻³A⁻¹",
+      "M⁻¹L⁻²T⁴A²"
+    ],
+    "answer": "C",
+    "solution": "V = W/q. Work has dimensions ML²T⁻², and charge is AT.\n[V] = ML²T⁻² ÷ AT = ML²T⁻³A⁻¹."
+  },
+  {
+    "id": "PHY-ES-1113",
+    "topic": "Electrostatics",
+    "subtopic": "electrostatic quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the electric flux?",
+    "options": [
+      "Φ = A/E",
+      "Φ = EA cosθ",
+      "Φ = E/A",
+      "Φ = E cosθ / A"
+    ],
+    "answer": "B",
+    "solution": "Flux counts the field lines through an area. Only the component of E along the area's normal passes through, which is E cosθ.\nSo Φ = EA cosθ (= E·A)."
+  },
+  {
+    "id": "PHY-ES-1118",
+    "topic": "Electrostatics",
+    "subtopic": "Coulomb's law",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Two point charges of 10 µC and 10 µC are placed 30 cm apart in vacuum. What is the magnitude of the force between them? (k = 9.0 × 10⁹ N·m²/C².)",
+    "options": [
+      "10 N",
+      "3 N",
+      "300 N",
+      "0.001 N"
+    ],
+    "answer": "A",
+    "solution": "Coulomb's law: F = kq₁q₂/r², with r = 30 cm = 0.3 m.\nkq₁q₂ = 9 × 10⁹ × 10 × 10⁻⁶ × 10 × 10⁻⁶ = 0.9; r² = 0.09.\nF = 0.9/0.09 = 10 N."
+  },
+  {
+    "id": "PHY-FT-1002",
+    "topic": "Fluid Dynamics",
+    "subtopic": "buoyancy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A block of volume 0.002 m³ is completely submerged in water (density 1000 kg/m³). What is the buoyant force on it? (Use g = 9.8 m/s².)",
+    "options": [
+      "9.8 N",
+      "19.6 N",
+      "4900000 N",
+      "2 N"
+    ],
+    "answer": "B",
+    "solution": "Archimedes: the buoyant force equals the weight of the water displaced, F = ρVg.\nF = 1000 × 0.002 × 9.8 = 2 × 9.8 = 19.6 N."
+  },
+  {
+    "id": "PHY-FT-1003",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "heat engine",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the maximum (Carnot) efficiency of a heat engine operating between reservoirs at 1000 K and 400 K?",
+    "options": [
+      "60%",
+      "30%",
+      "600%",
+      "150%"
+    ],
+    "answer": "A",
+    "solution": "Carnot efficiency: η = 1 − T_c/T_h, with temperatures in kelvin.\nη = 1 − 400/1000 = 1 − 0.4 = 0.6 = 60%."
+  },
+  {
+    "id": "PHY-FT-1004",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "gas laws",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A gas at constant pressure occupies 6 L at 200 K. What volume does it occupy at 600 K?",
+    "options": [
+      "18 L",
+      "406 L",
+      "36 L",
+      "2 L"
+    ],
+    "answer": "A",
+    "solution": "At constant pressure V ∝ T (Charles's law), so V₂ = V₁T₂/T₁.\nV₂ = 6 × 600/200 = 6 × 3 = 18 L."
+  },
+  {
+    "id": "PHY-FT-1005",
+    "topic": "Fluid Dynamics",
+    "subtopic": "hydraulic press",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In a hydraulic press the small piston has an area of 5 cm² and the large piston 50 cm². What force on the large piston results from a 20 N force on the small piston?",
+    "options": [
+      "2 N",
+      "1000 N",
+      "30 N",
+      "200 N"
+    ],
+    "answer": "D",
+    "solution": "Pascal's principle: the pressure is the same on both pistons, so F₁/A₁ = F₂/A₂.\nF₂ = F₁ × A₂/A₁ = 20 × 50/5 = 20 × 10 = 200 N."
+  },
+  {
+    "id": "PHY-FT-1006",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "heat engine",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the maximum (Carnot) efficiency of a heat engine operating between reservoirs at 800 K and 200 K?",
+    "options": [
+      "37.5%",
+      "300%",
+      "75%",
+      "600%"
+    ],
+    "answer": "C",
+    "solution": "Carnot efficiency: η = 1 − T_c/T_h, with temperatures in kelvin.\nη = 1 − 200/800 = 1 − 0.25 = 0.75 = 75%."
+  },
+  {
+    "id": "PHY-FT-1007",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "latent heat",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How much heat is required to vaporise water at 100 °C of mass 2 kg? (Latent heat = 2.26 × 10⁶ J/kg.)",
+    "options": [
+      "4.52×10⁷ J",
+      "4.52×10⁶ J",
+      "4.52×10³ J",
+      "9.04×10⁶ J"
+    ],
+    "answer": "B",
+    "solution": "Boiling at 100 °C needs only latent heat (no temperature change): Q = mL.\nQ = 2 × 2.26 × 10⁶ = 4.52 × 10⁶ J."
+  },
+  {
+    "id": "PHY-FT-1009",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "first law",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A gas absorbs 100 J of heat and does 300 J of work on its surroundings. What is the change in its internal energy?",
+    "options": [
+      "400 J",
+      "200 J",
+      "300 J",
+      "−200 J"
+    ],
+    "answer": "D",
+    "solution": "First law: ΔU = Q − W, with Q the heat absorbed and W the work done by the gas.\nΔU = 100 − 300 = −200 J. The gas does more work than the heat it takes in, so its internal energy falls."
+  },
+  {
+    "id": "PHY-FT-1010",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "latent heat",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How much heat is required to vaporise water at 100 °C of mass 0.5 kg? (Latent heat = 2.26 × 10⁶ J/kg.)",
+    "options": [
+      "1.13×10⁷ J",
+      "1.13×10³ J",
+      "5.65×10⁵ J",
+      "1.13×10⁶ J"
+    ],
+    "answer": "D",
+    "solution": "Boiling at 100 °C needs only latent heat: Q = mL.\nQ = 0.5 × 2.26 × 10⁶ = 1.13 × 10⁶ J."
+  },
+  {
+    "id": "PHY-FT-1012",
+    "topic": "Fluid Dynamics",
+    "subtopic": "fluids and heat",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the volume flow rate?",
+    "options": [
+      "Q = A/v",
+      "Q = Av",
+      "Q = Av²",
+      "Q = v/A"
+    ],
+    "answer": "B",
+    "solution": "In one second the fluid moves a distance v, so a cylinder of volume A × v passes any section.\nVolume flow rate: Q = Av (unit m³/s)."
+  },
+  {
+    "id": "PHY-FT-1013",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "fluids and heat",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of latent heat?",
+    "options": [
+      "L²T⁻²K⁻¹",
+      "ML⁻¹T⁻¹",
+      "L²T⁻²",
+      "L³T⁻¹"
+    ],
+    "answer": "C",
+    "solution": "Latent heat is energy per unit mass, L = Q/m.\n[L] = ML²T⁻² ÷ M = L²T⁻² (unit J/kg)."
+  },
+  {
+    "id": "PHY-FT-1014",
+    "topic": "Fluid Dynamics",
+    "subtopic": "floating body",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A solid block of density 800 kg/m³ floats in water (density 1000 kg/m³). What percentage of its volume is submerged?",
+    "options": [
+      "40%",
+      "20%",
+      "80%",
+      "800%"
+    ],
+    "answer": "C",
+    "solution": "Floating: weight = buoyant force, so ρ_body V g = ρ_water V_sub g.\nV_sub/V = ρ_body/ρ_water = 800/1000 = 0.8 = 80%."
+  },
+  {
+    "id": "PHY-FT-1015",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "thermal expansion",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A metal rod of length 5 m has a coefficient of linear expansion of 24 × 10⁻⁶ K⁻¹. By how much does its length increase when heated by 100 K?",
+    "options": [
+      "0.012 mm",
+      "12 mm",
+      "24 mm",
+      "12000 mm"
+    ],
+    "answer": "B",
+    "solution": "Linear expansion: ΔL = αLΔT.\nΔL = 24 × 10⁻⁶ × 5 × 100 = 12000 × 10⁻⁶ = 0.012 m = 12 mm."
+  },
+  {
+    "id": "PHY-FT-1018",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "heat capacity",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How much heat is needed to raise the temperature of 1 kg of water (specific heat capacity 4200 J/kg·K) by 30 K?",
+    "options": [
+      "1.26×10⁵ J",
+      "3.0×10¹ J",
+      "2.52×10⁵ J",
+      "4.2×10³ J"
+    ],
+    "answer": "A",
+    "solution": "Heat needed to change temperature: Q = mcΔT.\nQ = 1 × 4200 × 30 = 126000 = 1.26 × 10⁵ J."
+  },
+  {
+    "id": "PHY-FT-1019",
+    "topic": "Fluid Dynamics",
+    "subtopic": "continuity equation",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "Blood is modelled as an incompressible fluid flowing through an artery of cross-sectional area 2 cm² at 1 m/s. In a narrowed section the area is 0.4 cm². What is the mean speed there?",
+    "options": [
+      "2 m/s",
+      "5 m/s",
+      "0.4 m/s",
+      "0.2 m/s"
+    ],
+    "answer": "B",
+    "solution": "An incompressible fluid has the same flow rate everywhere: A₁v₁ = A₂v₂.\nv₂ = A₁v₁/A₂ = 2 × 1/0.4 = 5 m/s (a narrower section means faster flow)."
+  },
+  {
+    "id": "PHY-FT-1021",
+    "topic": "Fluid Dynamics",
+    "subtopic": "continuity equation",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "Blood is modelled as an incompressible fluid flowing through an artery of cross-sectional area 5 cm² at 2 m/s. In a narrowed section the area is 2.5 cm². What is the mean speed there?",
+    "options": [
+      "10 m/s",
+      "5 m/s",
+      "1 m/s",
+      "4 m/s"
+    ],
+    "answer": "D",
+    "solution": "An incompressible fluid has the same flow rate everywhere: A₁v₁ = A₂v₂.\nv₂ = A₁v₁/A₂ = 5 × 2/2.5 = 4 m/s."
+  },
+  {
+    "id": "PHY-FT-1022",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "fluids and heat",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of specific heat capacity?",
+    "options": [
+      "L³T⁻¹",
+      "ML⁻³",
+      "L²T⁻²K⁻¹",
+      "L²T⁻²"
+    ],
+    "answer": "C",
+    "solution": "From Q = mcΔT, c = Q/(mΔT).\n[c] = ML²T⁻² ÷ (M × K) = L²T⁻²K⁻¹ (unit J/kg·K)."
+  },
+  {
+    "id": "PHY-FT-1023",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "heat capacity",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How much heat is needed to raise the temperature of 0.1 kg of water (specific heat capacity 4200 J/kg·K) by 20 K?",
+    "options": [
+      "8400 J",
+      "4200 J",
+      "84000 J",
+      "2 J"
+    ],
+    "answer": "A",
+    "solution": "Heat needed to change temperature: Q = mcΔT.\nQ = 0.1 × 4200 × 20 = 420 × 20 = 8400 J."
+  },
+  {
+    "id": "PHY-FT-1025",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "fluids and heat",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the latent heat?",
+    "options": [
+      "L = Qm",
+      "L = m/Q",
+      "L = Q/m²",
+      "L = Q/m"
+    ],
+    "answer": "D",
+    "solution": "Latent heat is the heat needed per unit mass to change state without changing temperature.\nFrom Q = mL, L = Q/m."
+  },
+  {
+    "id": "PHY-FT-1031",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "heat capacity",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How much heat is needed to raise the temperature of 0.1 kg of aluminium (specific heat capacity 900 J/kg·K) by 30 K?",
+    "options": [
+      "90 J",
+      "3 J",
+      "27000 J",
+      "2700 J"
+    ],
+    "answer": "D",
+    "solution": "Heat needed to change temperature: Q = mcΔT.\nQ = 0.1 × 900 × 30 = 90 × 30 = 2700 J."
+  },
+  {
+    "id": "PHY-FT-1033",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "heat capacity",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How much heat is needed to raise the temperature of 0.2 kg of aluminium (specific heat capacity 900 J/kg·K) by 30 K?",
+    "options": [
+      "5400 J",
+      "6 J",
+      "27000 J",
+      "2700 J"
+    ],
+    "answer": "A",
+    "solution": "Heat needed to change temperature: Q = mcΔT.\nQ = 0.2 × 900 × 30 = 180 × 30 = 5400 J."
+  },
+  {
+    "id": "PHY-FT-1037",
+    "topic": "Fluid Dynamics",
+    "subtopic": "buoyancy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A block of volume 0.005 m³ is completely submerged in water (density 1000 kg/m³). What is the buoyant force on it? (Use g = 9.8 m/s².)",
+    "options": [
+      "98 N",
+      "24.5 N",
+      "49 N",
+      "5 N"
+    ],
+    "answer": "C",
+    "solution": "Archimedes: the buoyant force equals the weight of the water displaced, F = ρVg.\nF = 1000 × 0.005 × 9.8 = 5 × 9.8 = 49 N."
+  },
+  {
+    "id": "PHY-FT-1038",
+    "topic": "Fluid Dynamics",
+    "subtopic": "continuity equation",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "Blood is modelled as an incompressible fluid flowing through an artery of cross-sectional area 5 cm² at 1 m/s. In a narrowed section the area is 1.25 cm². What is the mean speed there?",
+    "options": [
+      "4 m/s",
+      "1.25 m/s",
+      "5 m/s",
+      "0.25 m/s"
+    ],
+    "answer": "A",
+    "solution": "An incompressible fluid has the same flow rate everywhere: A₁v₁ = A₂v₂.\nv₂ = A₁v₁/A₂ = 5 × 1/1.25 = 4 m/s."
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-OA-1114",
+    "topic": "Other (Algebra)",
+    "subtopic": "Ratio, proportion and variation",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The average of 4 numbers is 67. When a new number 68 is included, find the new average.",
+    "options": [
+      "$\\dfrac{346}{5}$",
+      "$\\dfrac{135}{2}$",
+      "$\\dfrac{672}{5}$",
+      "$\\dfrac{336}{5}$"
+    ],
+    "answer": "D",
+    "solution": "The total of the 4 numbers is $4\\times67=268$; with the new one it is $336$.\nThere are now 5 numbers: new average $=\\dfrac{336}{5}=\\dfrac{336}{5}$."
+  },
+  {
+    "id": "MATH-OA-1119",
+    "topic": "Other (Algebra)",
+    "subtopic": "Ratio, proportion and variation",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The average of 3 numbers is 85. When a new number 52 is included, find the new average.",
+    "options": [
+      "$\\dfrac{921}{4}$",
+      "$\\dfrac{311}{4}$",
+      "$\\dfrac{307}{4}$",
+      "$\\dfrac{319}{4}$"
+    ],
+    "answer": "C",
+    "solution": "The total of the 3 numbers is $3\\times85=255$; with the new one it is $307$.\nThere are now 4 numbers: new average $=\\dfrac{307}{4}=\\dfrac{307}{4}$."
+  },
+  {
+    "id": "MATH-OA-1124",
+    "topic": "Other (Algebra)",
+    "subtopic": "Polynomials",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the sum of the roots of $x^{3}-5x^{2}-7x-9=0$.",
+    "options": [
+      "$2$",
+      "$5$",
+      "$4$",
+      "$10$"
+    ],
+    "answer": "B",
+    "solution": "For $ax^3+bx^2+cx+d=0$ the roots have sum $-\\dfrac{b}{a}$ and product $-\\dfrac{d}{a}$. Here $a=1$, $b=-5$, $d=-9$.\nSum $=-\\dfrac{-5}{1}=5$."
+  },
+  {
+    "id": "MATH-OA-1127",
+    "topic": "Other (Algebra)",
+    "subtopic": "Polynomials",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the product of the roots of $3x^{3}+x^{2}+5x+3=0$.",
+    "options": [
+      "$-1$",
+      "$2$",
+      "$-2$",
+      "$-4$"
+    ],
+    "answer": "A",
+    "solution": "For $ax^3+bx^2+cx+d=0$ the roots have sum $-\\dfrac{b}{a}$ and product $-\\dfrac{d}{a}$. Here $a=3$, $b=1$, $d=3$.\nProduct $=-\\dfrac{3}{3}=-1$."
+  },
+  {
+    "id": "MATH-OA-1130",
+    "topic": "Other (Algebra)",
+    "subtopic": "Remainder and factor theorems",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $x+3$ is a factor of $x^{3}+2x^{2}-x+k$, find $k$.",
+    "options": [
+      "$4$",
+      "$\\dfrac{1}{6}$",
+      "$7$",
+      "$6$"
+    ],
+    "answer": "D",
+    "solution": "Factor theorem: $x+3$ is a factor exactly when $f(-3)=0$.\n$f(-3)=(-3)^3+2(-3)^2-(-3)+k=-6+k=0$, so $k=6$."
+  },
+  {
+    "id": "MATH-OA-1132",
+    "topic": "Other (Algebra)",
+    "subtopic": "Ratio, proportion and variation",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "If $y$ varies directly as $x$ and $y=20$ when $x=4$, find $y$ when $x=8$.",
+    "options": [
+      "$80$",
+      "$120$",
+      "$-40$",
+      "$40$"
+    ],
+    "answer": "D",
+    "solution": "Direct variation: $y=kx$. From $20=k(4)$, $k=5$.\nSo when $x=8$, $y=5\\times8=40$."
+  },
+  {
+    "id": "MATH-OA-1133",
+    "topic": "Other (Algebra)",
+    "subtopic": "Ratio, proportion and variation",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "If $y$ varies directly as $x$ and $y=36$ when $x=6$, find $y$ when $x=18$.",
+    "options": [
+      "$108$",
+      "$-108$",
+      "$105$",
+      "$324$"
+    ],
+    "answer": "A",
+    "solution": "Direct variation: $y=kx$. From $36=k(6)$, $k=6$.\nSo when $x=18$, $y=6\\times18=108$."
+  },
+  {
+    "id": "MATH-OA-1139",
+    "topic": "Other (Algebra)",
+    "subtopic": "Ratio, proportion and variation",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "If $y$ varies directly as $x$ and $y=54$ when $x=6$, find $y$ when $x=24$.",
+    "options": [
+      "$213$",
+      "$219$",
+      "$648$",
+      "$216$"
+    ],
+    "answer": "D",
+    "solution": "Direct variation: $y=kx$. From $54=k(6)$, $k=9$.\nSo when $x=24$, $y=9\\times24=216$."
+  },
+  {
+    "id": "MATH-OA-1159",
+    "topic": "Other (Algebra)",
+    "subtopic": "Polynomials",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the sum of the roots of $x^{3}-8x^{2}-2x-7=0$.",
+    "options": [
+      "$8$",
+      "$11$",
+      "$5$",
+      "$16$"
+    ],
+    "answer": "A",
+    "solution": "For $ax^3+bx^2+cx+d=0$ the roots have sum $-\\dfrac{b}{a}$ and product $-\\dfrac{d}{a}$. Here $a=1$, $b=-8$, $d=-7$.\nSum $=-\\dfrac{-8}{1}=8$."
+  },
+  {
+    "id": "MATH-OA-1170",
+    "topic": "Other (Algebra)",
+    "subtopic": "Remainder and factor theorems",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $x-3$ is a factor of $x^{3}+2x^{2}-3x+k$, find $k$.",
+    "options": [
+      "$-38$",
+      "$-36$",
+      "$-39$",
+      "$-18$"
+    ],
+    "answer": "B",
+    "solution": "Factor theorem: $x-3$ is a factor exactly when $f(3)=0$.\n$f(3)=(3)^3+2(3)^2-3(3)+k=36+k=0$, so $k=-36$."
+  },
+  {
+    "id": "MATH-OA-1177",
+    "topic": "Other (Algebra)",
+    "subtopic": "Ratio, proportion and variation",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The price of an item is increased by 20%. If the original price was Rs. 500, find the new price.",
+    "options": [
+      "$600$",
+      "$-600$",
+      "$\\dfrac{1}{600}$",
+      "$598$"
+    ],
+    "answer": "A",
+    "solution": "An increase of 20% adds $\\dfrac{20}{100}\\times500=100$ rupees.\nNew price $=500+100=600$ (the same as $500\\times\\dfrac{6}{5}$)."
+  },
+  {
+    "id": "MATH-OA-1178",
+    "topic": "Other (Algebra)",
+    "subtopic": "Ratio, proportion and variation",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The price of an item is increased by 40%. If the original price was Rs. 500, find the new price.",
+    "options": [
+      "$698$",
+      "$2100$",
+      "$700$",
+      "$697$"
+    ],
+    "answer": "C",
+    "solution": "An increase of 40% adds $\\dfrac{40}{100}\\times500=200$ rupees.\nNew price $=500+200=700$ (the same as $500\\times\\dfrac{7}{5}$)."
+  },
+  {
+    "id": "MATH-OA-1180",
+    "topic": "Other (Algebra)",
+    "subtopic": "Ratio, proportion and variation",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The price of an item is increased by 10%. If the original price was Rs. 400, find the new price.",
+    "options": [
+      "$440$",
+      "$\\dfrac{1}{440}$",
+      "$442$",
+      "$441$"
+    ],
+    "answer": "A",
+    "solution": "An increase of 10% adds $\\dfrac{10}{100}\\times400=40$ rupees.\nNew price $=400+40=440$ (the same as $400\\times\\dfrac{11}{10}$)."
+  },
+  {
+    "id": "MATH-OA-1183",
+    "topic": "Other (Algebra)",
+    "subtopic": "Remainder and factor theorems",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $x+2$ is a factor of $x^{3}+x^{2}+5x+k$, find $k$.",
+    "options": [
+      "$14$",
+      "$\\dfrac{1}{14}$",
+      "$15$",
+      "$7$"
+    ],
+    "answer": "A",
+    "solution": "Factor theorem: $x+2$ is a factor exactly when $f(-2)=0$.\n$f(-2)=(-2)^3+(-2)^2+5(-2)+k=-14+k=0$, so $k=14$."
+  },
+  {
+    "id": "MATH-OA-1188",
+    "topic": "Other (Algebra)",
+    "subtopic": "Remainder and factor theorems",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the remainder when $x^{3}+2x$ is divided by $x+1$.",
+    "options": [
+      "$-4$",
+      "$-9$",
+      "$-3$",
+      "$-\\dfrac{1}{3}$"
+    ],
+    "answer": "C",
+    "solution": "Remainder theorem: dividing $f(x)$ by $x+1$ leaves remainder $f(-1)$ (the value that makes $x+1=0$).\n$f(-1)=(-1)^3+2(-1)=-3$."
+  },
+  {
+    "id": "MATH-OA-1191",
+    "topic": "Other (Algebra)",
+    "subtopic": "Remainder and factor theorems",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the remainder when $2x^{3}-6x^{2}+4x$ is divided by $x-3$.",
+    "options": [
+      "$13$",
+      "$36$",
+      "$15$",
+      "$12$"
+    ],
+    "answer": "D",
+    "solution": "Remainder theorem: dividing $f(x)$ by $x-3$ leaves remainder $f(3)$ (the value that makes $x-3=0$).\n$f(3)=2(3)^3-6(3)^2+4(3)=12$."
+  },
+  {
+    "id": "MATH-OA-1192",
+    "topic": "Other (Algebra)",
+    "subtopic": "Ratio, proportion and variation",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "If $y$ varies inversely as $x$ and $y=6$ when $x=4$, find $y$ when $x=1$.",
+    "options": [
+      "$27$",
+      "$23$",
+      "$12$",
+      "$24$"
+    ],
+    "answer": "D",
+    "solution": "Inverse variation: $xy=k$ stays constant, and $k=4\\times6=24$.\nSo when $x=1$, $y=\\dfrac{24}{1}=24$."
+  },
+  {
+    "id": "MATH-OA-1194",
+    "topic": "Other (Algebra)",
+    "subtopic": "Ratio, proportion and variation",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Two numbers are in the ratio $4:2$ and their sum is 66. Find the larger number.",
+    "options": [
+      "$44$",
+      "$\\dfrac{1}{44}$",
+      "$46$",
+      "$47$"
+    ],
+    "answer": "A",
+    "solution": "Write the numbers as $4k$ and $2k$: $6k=66$, so $k=11$.\nThe larger is $4k=44$ (the smaller is $22$)."
+  },
+  {
+    "id": "MATH-OA-1195",
+    "topic": "Other (Algebra)",
+    "subtopic": "Ratio, proportion and variation",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Two numbers are in the ratio $2:4$ and their sum is 18. Find the larger number.",
+    "options": [
+      "$12$",
+      "$15$",
+      "$10$",
+      "$\\dfrac{1}{12}$"
+    ],
+    "answer": "A",
+    "solution": "Write the numbers as $2k$ and $4k$: $6k=18$, so $k=3$.\nThe larger is $4k=12$ (the smaller is $6$)."
+  },
+  {
+    "id": "MATH-OA-1196",
+    "topic": "Other (Algebra)",
+    "subtopic": "Ratio, proportion and variation",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "If $y$ varies directly as $x$ and $y=15$ when $x=3$, find $y$ when $x=12$.",
+    "options": [
+      "$60$",
+      "$57$",
+      "$59$",
+      "$30$"
+    ],
+    "answer": "A",
+    "solution": "Direct variation: $y=kx$. From $15=k(3)$, $k=5$.\nSo when $x=12$, $y=5\\times12=60$."
+  },
+  {
+    "id": "MATH-OA-1201",
+    "topic": "Other (Algebra)",
+    "subtopic": "Ratio, proportion and variation",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The average of 3 numbers is 77. When a new number 57 is included, find the new average.",
+    "options": [
+      "$\\dfrac{1}{72}$",
+      "$72$",
+      "$36$",
+      "$74$"
+    ],
+    "answer": "B",
+    "solution": "The total of the 3 numbers is $3\\times77=231$; with the new one it is $288$.\nThere are now 4 numbers: new average $=\\dfrac{288}{4}=72$."
+  },
+  {
+    "id": "MATH-OA-1202",
+    "topic": "Other (Algebra)",
+    "subtopic": "Ratio, proportion and variation",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The price of an item is increased by 20%. If the original price was Rs. 400, find the new price.",
+    "options": [
+      "$481$",
+      "$1440$",
+      "$960$",
+      "$480$"
+    ],
+    "answer": "D",
+    "solution": "An increase of 20% adds $\\dfrac{20}{100}\\times400=80$ rupees.\nNew price $=400+80=480$ (the same as $400\\times\\dfrac{6}{5}$)."
+  },
+  {
+    "id": "MATH-OL-1001",
+    "topic": "Other (Logic)",
+    "subtopic": "Truth tables",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In the truth table of $(p\\vee q)\\wedge\\neg q$, how many rows have the value True?",
+    "options": [
+      "$2$",
+      "$1$",
+      "$4$",
+      "$0$"
+    ],
+    "answer": "B",
+    "solution": "List the four rows $(p,q)$: TT, TF, FT, FF. $\\neg q$ is true only when $q$ is F, and then $p\\vee q$ needs $p$ to be T.\nSo only the row $p$ = T, $q$ = F is true: $1$ row."
+  },
+  {
+    "id": "MATH-OL-1008",
+    "topic": "Other (Logic)",
+    "subtopic": "Converse, inverse and contrapositive",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The converse of the statement \"If a figure is a square, then it is a rectangle.\" is",
+    "options": [
+      "\"If it is not the case that a figure is a square, then it is not the case that it is a rectangle.\"",
+      "\"If it is not the case that it is a rectangle, then it is not the case that a figure is a square.\"",
+      "\"A figure is a square if and only if it is a rectangle.\"",
+      "\"If it is a rectangle, then a figure is a square.\""
+    ],
+    "answer": "D",
+    "solution": "The converse of \"if $p$, then $q$\" swaps the two parts: \"if $q$, then $p$\". (Negating both parts gives the inverse; swapping and negating gives the contrapositive.)\nHere $p$ is \"a figure is a square\" and $q$ is \"it is a rectangle\", so the converse is \"If it is a rectangle, then a figure is a square.\""
+  },
+  {
+    "id": "MATH-OL-1009",
+    "topic": "Other (Logic)",
+    "subtopic": "Converse, inverse and contrapositive",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The inverse of the statement \"If x>5, then x>3.\" is",
+    "options": [
+      "\"If it is not the case that x>5, then it is not the case that x>3.\"",
+      "\"If it is not the case that x>3, then it is not the case that x>5.\"",
+      "\"X>5 if and only if x>3.\"",
+      "\"If x>3, then x>5.\""
+    ],
+    "answer": "A",
+    "solution": "The inverse of \"if $p$, then $q$\" negates both parts without swapping them: \"if not $p$, then not $q$\".\nHere $p$ is \"x>5\" and $q$ is \"x>3\", so the inverse is \"If it is not the case that x>5, then it is not the case that x>3.\""
+  }
+]

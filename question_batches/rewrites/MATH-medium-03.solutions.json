@@ -1,4 +1,27 @@
 {
+  "MATH-AG-1118": "Compare $x^2=-16y$ with $x^2=4ay$: $4a=-16$, so $a=-4$.\nThe latus rectum has length $|4a|=16$.",
+  "MATH-AG-1124": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=-\\dfrac{5}{3}$, $m_2=-\\dfrac{5}{3}$.\nThe slopes are equal (and the lines are not the same), so they are parallel.",
+  "MATH-AG-1131": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=-5$, $m_2=-2$.\nThe slopes differ and $a_1a_2+b_1b_2=33\\ne0$, so they are neither parallel nor perpendicular.",
+  "MATH-AG-1133": "$a^2=289$, $b^2=64$, with the larger under $x^2$, so the foci lie on the $x$-axis.\n$c^2=a^2-b^2=225$, so $c=15$: the foci are $(15,0)$ and $(-15,0)$.",
+  "MATH-AG-1135": "For slopes $m_1,m_2$: $\\tan\\theta=\\left|\\dfrac{m_1-m_2}{1+m_1m_2}\\right|$.\n$\\left|\\dfrac{-1-(-2)}{1+(-1)(-2)}\\right|=\\dfrac13$.",
+  "MATH-AG-1137": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=-3$, $m_2=\\dfrac{1}{3}$.\n$a_1a_2+b_1b_2=3(1)+1(-3)=0$ (i.e. $m_1m_2=-1$), so they are perpendicular.",
+  "MATH-AG-1140": "$d=\\dfrac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}$ with $a=-8$, $b=-15$, $c=-2$.\nTop: $|-8(0)+(-15)(0)-2|=2$. Bottom: $\\sqrt{64+225}=17$. So $d=\\dfrac{2}{17}$.",
+  "MATH-AG-1141": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=\\dfrac{1}{2}$, $m_2=\\dfrac{3}{2}$.\nThe slopes differ and $a_1a_2+b_1b_2=14\\ne0$, so they are neither parallel nor perpendicular.",
+  "MATH-AG-1142": "Centre-radius form: $(x-1)^2+(y-2)^2=5^2$.\nExpand: $x^2-2x+1+y^2-4y+4=25$, so $x^2+y^2-2x-4y-20=0$.",
+  "MATH-AG-1143": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=-\\dfrac{1}{3}$, $m_2=3$.\n$a_1a_2+b_1b_2=1(3)+3(-1)=0$ (i.e. $m_1m_2=-1$), so they are perpendicular.",
+  "MATH-AG-1144": "Area $=\\dfrac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|$.\n$=\\dfrac12|-1(-4+6)+5(-6-0)+2(0+4)|=\\dfrac12|-2-30+8|=\\dfrac{24}{2}=12$.",
+  "MATH-AG-1145": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=\\dfrac{3}{4}$, $m_2=2$.\nThe slopes differ and $a_1a_2+b_1b_2=20\\ne0$, so they are neither parallel nor perpendicular.",
+  "MATH-AG-1147": "Compare with $x^2+y^2+2gx+2fy+c=0$: $g=5$, $f=-3$, $c=-2$.\n$r=\\sqrt{g^2+f^2-c}=\\sqrt{25+9+2}=\\sqrt{36}=6$.",
+  "MATH-AG-1148": "$a^2=9$, $b^2=16$. For a hyperbola $c^2=a^2+b^2=25$, so $c=5$ and $a=3$.\n$e=\\dfrac ca=\\dfrac53$.",
+  "MATH-AG-1152": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=-1$, $m_2=-\\dfrac{3}{4}$.\nThe slopes differ and $a_1a_2+b_1b_2=14\\ne0$, so they are neither parallel nor perpendicular.",
   "MATH-AG-1155": "Section formula for ratio $m:n=4:2$: $P=\\left(\\dfrac{mx_2+nx_1}{m+n},\\dfrac{my_2+ny_1}{m+n}\\right)$.\n$x=\\dfrac{4(2)+2(5)}{6}=3$, $y=\\dfrac{4(-6)+2(2)}{6}=-\\dfrac{10}{3}$.\nSo $P=(3,-\\dfrac{10}{3})$.",
-  "MATH-AG-1163": "Section formula for ratio $m:n=1:4$: $P=\\left(\\dfrac{mx_2+nx_1}{m+n},\\dfrac{my_2+ny_1}{m+n}\\right)$.\n$x=\\dfrac{1(8)+4(-8)}{5}=-\\dfrac{24}{5}$, $y=\\dfrac{1(-3)+4(-3)}{5}=-3$.\nSo $P=(-\\dfrac{24}{5},-3)$."
+  "MATH-AG-1156": "Collinear points lie on one line, so the slopes must agree. Slope of the first two: $\\dfrac{-5-3}{-4-4}=1$.\nThen $\\dfrac{k-3}{0-4}=1$ gives $k-3=1\\times(-4)=-4$, so $k=-1$.",
+  "MATH-AG-1157": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=2$, $m_2=2$.\nThe slopes are equal (and the lines are not the same), so they are parallel.",
+  "MATH-AG-1160": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=\\dfrac{5}{4}$, $m_2=3$.\nThe slopes differ and $a_1a_2+b_1b_2=38\\ne0$, so they are neither parallel nor perpendicular.",
+  "MATH-AG-1161": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=\\dfrac{3}{2}$, $m_2=\\text{undefined (vertical)}$.\nThe slopes differ and $a_1a_2+b_1b_2=12\\ne0$, so they are neither parallel nor perpendicular.",
+  "MATH-AG-1163": "Section formula for ratio $m:n=1:4$: $P=\\left(\\dfrac{mx_2+nx_1}{m+n},\\dfrac{my_2+ny_1}{m+n}\\right)$.\n$x=\\dfrac{1(8)+4(-8)}{5}=-\\dfrac{24}{5}$, $y=\\dfrac{1(-3)+4(-3)}{5}=-3$.\nSo $P=(-\\dfrac{24}{5},-3)$.",
+  "MATH-AG-1164": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=-3$, $m_2=-\\dfrac{4}{3}$.\nThe slopes differ and $a_1a_2+b_1b_2=15\\ne0$, so they are neither parallel nor perpendicular.",
+  "MATH-AG-1166": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=\\dfrac{5}{4}$, $m_2=-\\dfrac{4}{5}$.\n$a_1a_2+b_1b_2=5(-4)+(-4)(-5)=0$ (i.e. $m_1m_2=-1$), so they are perpendicular.",
+  "MATH-AG-1175": "Compare $y^2=20x$ with $y^2=4ax$: $4a=20$, so $a=5$.\nThe focus of $y^2=4ax$ is $(a,0)=(5,0)$.",
+  "MATH-AG-1180": "A line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Slopes: $m_1=-1$, $m_2=-1$.\nThe slopes are equal (and the lines are not the same), so they are parallel."
 }

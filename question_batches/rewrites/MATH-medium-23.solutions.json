@@ -1,3 +1,27 @@
 {
-  "MATH-NS-1225": "The identity $e$ must satisfy $a*e=a$ for every $a$: $a+e-5=a$.\nSo $e=5$. Check: $a*(5)=a+5-5=a$."
+  "MATH-NS-1221": "The identity $e$ must satisfy $a*e=a$ for every $a$: $a+e-ae=a$.\nSo $e-ae=0$, i.e. $e(1-a)=0$ for every $a$, which forces $e=0$. (Check: $a*0=a+0-0=a$.)",
+  "MATH-NS-1225": "The identity $e$ must satisfy $a*e=a$ for every $a$: $a+e-5=a$.\nSo $e=5$. Check: $a*(5)=a+5-5=a$.",
+  "MATH-NS-1233": "The identity $e$ must satisfy $a*e=a$ for every $a$: $a+e+ae=a$.\nSo $e+ae=0$, i.e. $e(1+a)=0$ for every $a$, which forces $e=0$. (Check: $a*0=a+0+0=a$.)",
+  "MATH-NS-1237": "Those who like at least one: $n(C\\cup F)=n(C)+n(F)-n(C\\cap F)=20+23-11=32$.\nThe rest like neither: $92-32=60$.",
+  "MATH-NS-1238": "Add the two groups and take off the overlap, which was counted twice.\n$n(P\\cup M)=33+19-9=43$.",
+  "MATH-NS-1239": "Square first: $(1+i)^2=1+2i+i^2=2i$.\nThen $(1+i)^8=\\left((1+i)^2\\right)^4=(2i)^4=16i^4=16$, since $i^4=1$.",
+  "MATH-OA-1005": "Remainder theorem: dividing $f(x)$ by $x+1$ leaves remainder $f(-1)$ (the value that makes $x+1=0$).\n$f(-1)=(-1)^3+(-1)^2+5(-1)+3=-2$.",
+  "MATH-OA-1012": "Write the numbers as $3k$ and $6k$: $9k=81$, so $k=9$.\nThe larger is $6k=54$ (the smaller is $27$).",
+  "MATH-OA-1024": "Write the numbers as $4k$ and $7k$: $11k=77$, so $k=7$.\nThe larger is $7k=49$ (the smaller is $28$).",
+  "MATH-OA-1028": "Remainder theorem: dividing $f(x)$ by $x+3$ leaves remainder $f(-3)$ (the value that makes $x+3=0$).\n$f(-3)=-(-3)^3+6(-3)^2+(-3)-4=74$.",
+  "MATH-OA-1030": "Inverse variation: $xy=k$ stays constant, and $k=12\\times6=72$.\nSo when $x=3$, $y=\\dfrac{72}{3}=24$.",
+  "MATH-OA-1032": "For $ax^3+bx^2+cx+d=0$ the roots have sum $-\\dfrac{b}{a}$ and product $-\\dfrac{d}{a}$. Here $a=2$, $b=1$, $d=6$.\nSum $=-\\dfrac{1}{2}=-\\dfrac{1}{2}$.",
+  "MATH-OA-1035": "Inverse variation: $xy=k$ stays constant, and $k=6\\times2=12$.\nSo when $x=12$, $y=\\dfrac{12}{12}=1$.",
+  "MATH-OA-1036": "The fundamental theorem of algebra: a polynomial of degree $n$ has exactly $n$ roots over the complex numbers, counting repeated roots by their multiplicity.\nSo degree $7$ gives $7$ roots.",
+  "MATH-OA-1047": "Direct variation: $y=kx$. From $45=k(5)$, $k=9$.\nSo when $x=20$, $y=9\\times20=180$.",
+  "MATH-OA-1064": "Remainder theorem: dividing $f(x)$ by $x+3$ leaves remainder $f(-3)$ (the value that makes $x+3=0$).\n$f(-3)=(-3)^3+(-3)^2+4(-3)=-30$.",
+  "MATH-OA-1067": "For $ax^3+bx^2+cx+d=0$ the roots have sum $-\\dfrac{b}{a}$ and product $-\\dfrac{d}{a}$. Here $a=2$, $b=-2$, $d=1$.\nSum $=-\\dfrac{-2}{2}=1$.",
+  "MATH-OA-1079": "The fundamental theorem of algebra: a polynomial of degree $n$ has exactly $n$ roots over the complex numbers, counting repeated roots by their multiplicity.\nSo degree $5$ gives $5$ roots.",
+  "MATH-OA-1085": "Remainder theorem: dividing $f(x)$ by $x+2$ leaves remainder $f(-2)$ (the value that makes $x+2=0$).\n$f(-2)=2(-2)^3+2(-2)^2-5(-2)-6=-4$.",
+  "MATH-OA-1090": "Remainder theorem: dividing $f(x)$ by $x-1$ leaves remainder $f(1)$ (the value that makes $x-1=0$).\n$f(1)=-(1)^3+5(1)^2+6(1)-1=9$.",
+  "MATH-OA-1094": "The fundamental theorem of algebra: a polynomial of degree $n$ has exactly $n$ roots over the complex numbers, counting repeated roots by their multiplicity.\nSo degree $6$ gives $6$ roots.",
+  "MATH-OA-1103": "The cost per litre is a weighted average: total cost of all the parts divided by the number of parts.\n$\\dfrac{2\\times10+3\\times25}{2+3}=\\dfrac{95}{5}=19$ rupees.",
+  "MATH-OA-1106": "For $ax^3+bx^2+cx+d=0$ the roots have sum $-\\dfrac{b}{a}$ and product $-\\dfrac{d}{a}$. Here $a=1$, $b=-4$, $d=-3$.\nProduct $=-\\dfrac{-3}{1}=3$.",
+  "MATH-OA-1107": "The cost per litre is a weighted average: total cost of all the parts divided by the number of parts.\n$\\dfrac{2\\times20+3\\times30}{2+3}=\\dfrac{130}{5}=26$ rupees.",
+  "MATH-OA-1110": "Inverse variation: $xy=k$ stays constant, and $k=4\\times3=12$.\nSo when $x=6$, $y=\\dfrac{12}{6}=2$."
 }

@@ -1,8 +1,27 @@
 {
+  "MATH-BT-1093": "The formula gives the sum directly; substitute $n=10$ into $\\dfrac{n(n+1)(2n+1)}{6}$.\n$\\dfrac{10(10+1)(2(10)+1)}{6}=385$.",
+  "MATH-BT-1097": "The formula gives the sum directly; substitute $n=10$ into $n^2$.\n$10^2=100$.",
+  "MATH-BT-1102": "The formula gives the sum directly; substitute $n=9$ into $n(n+1)$.\n$9(9+1)=90$.",
+  "MATH-BT-1108": "The formula gives the sum directly; substitute $n=4$ into $n^2$.\n$4^2=16$.",
+  "MATH-BT-1121": "$P(k+1)$ is the statement with $n$ replaced by $k+1$ everywhere.\nThe right side $\\dfrac{n(n+1)}{2}$ becomes $\\dfrac{(k+1)(k+2)}{2}$.",
+  "MATH-BT-1124": "Binomial theorem: $(A+B)^{3}=\\sum_{k=0}^{3}\\binom{3}{k}A^{3-k}B^k$, with $A=2x$, $B=1$ and coefficients 1, 3, 3, 1.\n$1(2x)^{3}(1)^{0}+3(2x)^{2}(1)^{1}+3(2x)^{1}(1)^{2}+1(2x)^{0}(1)^{3}=8x^{3}+12x^{2}+6x+1$.",
   "MATH-BT-1127": "Write $1.03=1+0.03$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.03)^{4}\\approx1+4(0.03)=1.12=\\dfrac{28}{25}$.",
   "MATH-BT-1134": "Write $1.01=1+0.01$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.01)^{8}\\approx1+8(0.01)=1.08=\\dfrac{27}{25}$.",
+  "MATH-BT-1136": "The formula gives the sum directly; substitute $n=7$ into $\\dfrac{n(n+1)(2n+1)}{6}$.\n$\\dfrac{7(7+1)(2(7)+1)}{6}=140$.",
+  "MATH-BT-1138": "The formula gives the sum directly; substitute $n=6$ into $n(n+1)$.\n$6(6+1)=42$.",
+  "MATH-BT-1140": "The formula gives the sum directly; substitute $n=5$ into $\\dfrac{n(n+1)(2n+1)}{6}$.\n$\\dfrac{5(5+1)(2(5)+1)}{6}=55$.",
+  "MATH-BT-1141": "The formula gives the sum directly; substitute $n=8$ into $\\left[\\dfrac{n(n+1)}{2}\\right]^2$.\n$\\left[\\dfrac{8(8+1)}{2}\\right]^2=1296$.",
+  "MATH-BT-1144": "The formula gives the sum directly; substitute $n=5$ into $n(n+1)$.\n$5(5+1)=30$.",
+  "MATH-BT-1151": "The formula gives the sum directly; substitute $n=6$ into $\\dfrac{n(n+1)(2n+1)}{6}$.\n$\\dfrac{6(6+1)(2(6)+1)}{6}=91$.",
+  "MATH-BT-1164": "$P(k+1)$ is the statement with $n$ replaced by $k+1$ everywhere.\nThe right side $\\dfrac{n(n+1)(2n+1)}{6}$ becomes $\\dfrac{(k+1)(k+2)(2k+3)}{6}$, since $2(k+1)+1=2k+3$.",
   "MATH-BT-1173": "Write $1.03=1+0.03$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.03)^{6}\\approx1+6(0.03)=1.18=\\dfrac{59}{50}$.",
+  "MATH-BT-1181": "The formula gives the sum directly; substitute $n=4$ into $n(n+1)$.\n$4(4+1)=20$.",
+  "MATH-BT-1184": "Binomial theorem: $(A+B)^{4}=\\sum_{k=0}^{4}\\binom{4}{k}A^{4-k}B^k$, with $A=2x$, $B=3$ and coefficients 1, 4, 6, 4, 1.\n$1(2x)^{4}(3)^{0}+4(2x)^{3}(3)^{1}+6(2x)^{2}(3)^{2}+4(2x)^{1}(3)^{3}+1(2x)^{0}(3)^{4}=16x^{4}+96x^{3}+216x^{2}+216x+81$.",
   "MATH-BT-1187": "Write $1.03=1+0.03$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.03)^{8}\\approx1+8(0.03)=1.24=\\dfrac{31}{25}$.",
   "MATH-BT-1189": "Write $1.01=1+0.01$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.01)^{10}\\approx1+10(0.01)=1.1=\\dfrac{11}{10}$.",
-  "MATH-BT-1207": "Write $1.01=1+0.01$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.01)^{6}\\approx1+6(0.01)=1.06=\\dfrac{53}{50}$."
+  "MATH-BT-1190": "Put $n=1$. The left side has one term: $2(1)-1=1$.\nThe right side is $1^2=1$. Both sides equal $1$.",
+  "MATH-BT-1193": "The formula gives the sum directly; substitute $n=7$ into $\\left[\\dfrac{n(n+1)}{2}\\right]^2$.\n$\\left[\\dfrac{7(7+1)}{2}\\right]^2=784$.",
+  "MATH-BT-1202": "The formula gives the sum directly; substitute $n=7$ into $n^2$.\n$7^2=49$.",
+  "MATH-BT-1207": "Write $1.01=1+0.01$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.01)^{6}\\approx1+6(0.01)=1.06=\\dfrac{53}{50}$.",
+  "MATH-BT-1210": "The formula gives the sum directly; substitute $n=5$ into $\\left[\\dfrac{n(n+1)}{2}\\right]^2$.\n$\\left[\\dfrac{5(5+1)}{2}\\right]^2=225$."
 }

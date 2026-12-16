@@ -1,1 +1,16 @@
-{}
+{
+  "MATH-VC-1011": "The midpoint has position vector $\\dfrac12(\\vec a+\\vec b)$, the average of the two position vectors.\n$\\dfrac12\\left[(2+10)\\hat{i}+(2+4)\\hat{j}\\right]=6\\hat{i}+3\\hat{j}$.",
+  "MATH-VC-1013": "The midpoint has position vector $\\dfrac12(\\vec a+\\vec b)$, the average of the two position vectors.\n$\\dfrac12\\left[(3+9)\\hat{i}+(3+7)\\hat{j}\\right]=6\\hat{i}+5\\hat{j}$.",
+  "MATH-VC-1017": "The area of a parallelogram is $|\\vec a\\times\\vec b|$. For vectors in the $xy$-plane, $\\vec a\\times\\vec b=(a_xb_y-a_yb_x)\\hat{k}$.\n$a_xb_y-a_yb_x=5\\cdot2-4\\cdot0=10$, so the area is $10$.",
+  "MATH-VC-1018": "Work is the dot product $W=\\vec F\\cdot\\vec d=F_xd_x+F_yd_y+F_zd_z$.\n$W=5(1)+4(1)+(-1)(1)=5+4+(-1)=8$ J.",
+  "MATH-VC-1021": "Work is the dot product $W=\\vec F\\cdot\\vec d=F_xd_x+F_yd_y+F_zd_z$.\n$W=(-3)(5)+0(5)+(-1)(6)=(-15)+0+(-6)=-21$ J.",
+  "MATH-VC-1027": "Work is the dot product $W=\\vec F\\cdot\\vec d=F_xd_x+F_yd_y+F_zd_z$.\n$W=(-3)(3)+3(3)+(-3)(6)=(-9)+9+(-18)=-18$ J.",
+  "MATH-VC-1033": "The midpoint has position vector $\\dfrac12(\\vec a+\\vec b)$, the average of the two position vectors.\n$\\dfrac12\\left[(0+2)\\hat{i}+(1+7)\\hat{j}\\right]=\\hat{i}+4\\hat{j}$.",
+  "MATH-VC-1035": "The midpoint has position vector $\\dfrac12(\\vec a+\\vec b)$, the average of the two position vectors.\n$\\dfrac12\\left[(1+3)\\hat{i}+(1+5)\\hat{j}\\right]=2\\hat{i}+3\\hat{j}$.",
+  "MATH-VC-1037": "The triangle is half the parallelogram on the same sides: area $=\\dfrac12|\\vec a\\times\\vec b|$.\n$a_xb_y-a_yb_x=6\\cdot5-3\\cdot0=30$, so the area is $\\dfrac12\\times30=15$.",
+  "MATH-VC-1049": "At right angles, the forces are the two shorter sides of a right triangle and the resultant is the hypotenuse.\n$R=\\sqrt{3^2+4^2}=\\sqrt{25}=5$ N. (Adding them, 7 N, is only right when they point the same way.)",
+  "MATH-VC-1063": "Work is the dot product $W=\\vec F\\cdot\\vec d=F_xd_x+F_yd_y+F_zd_z$.\n$W=0(4)+1(2)+4(1)=0+2+4=6$ J.",
+  "MATH-VC-1070": "At right angles, the forces are the two shorter sides of a right triangle and the resultant is the hypotenuse.\n$R=\\sqrt{6^2+8^2}=\\sqrt{100}=10$ N. (Adding them, 14 N, is only right when they point the same way.)",
+  "MATH-VC-1081": "A unit vector in the direction of $\\vec a$ is $\\dfrac{\\vec a}{|\\vec a|}$.\n$|\\vec a|=\\sqrt{4^2+4^2+7^2}=\\sqrt{81}=9$, so the unit vector is $\\dfrac19(4\\hat{i}+4\\hat{j}+7\\hat{k})$.",
+  "MATH-VC-1086": "The midpoint has position vector $\\dfrac12(\\vec a+\\vec b)$, the average of the two position vectors.\n$\\dfrac12\\left[(3+9)\\hat{i}+(0+4)\\hat{j}\\right]=6\\hat{i}+2\\hat{j}$."
+}

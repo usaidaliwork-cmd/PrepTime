@@ -1,5 +1,69 @@
 [
   {
+    "id": "MATH-FG-1231",
+    "topic": "Functions & Graphs",
+    "subtopic": "Inverse functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the inverse of the function $f(x)=2x+2$.",
+    "options": [
+      "$f^{-1}(x)=\\dfrac{x+2}{2}$",
+      "$f^{-1}(x)=\\dfrac{x-2}{2}$",
+      "$f^{-1}(x)=\\dfrac{x-2}{-2}$",
+      "$f^{-1}(x)=\\dfrac{2}{x+2}$"
+    ],
+    "answer": "B",
+    "solution": "Write $y=2x+2$ and solve for $x$: $2x=y-2$, so $x=\\dfrac{y-2}{2}$.\nSwap the names of the variables: $f^{-1}(x)=\\dfrac{x-2}{2}$. (Check: $f\\left(\\dfrac{x-2}{2}\\right)=x-2+2=x$.)"
+  },
+  {
+    "id": "MATH-FG-1234",
+    "topic": "Functions & Graphs",
+    "subtopic": "Vertex and intercepts",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the $y$-intercept of the graph of $y=3x^{2}-24x+45$.",
+    "options": [
+      "$45$",
+      "$42$",
+      "$-45$",
+      "$\\dfrac{1}{45}$"
+    ],
+    "answer": "A",
+    "solution": "The $y$-intercept is where the graph meets the $y$-axis, i.e. where $x=0$.\nAt $x=0$ the $x^2$ and $x$ terms vanish, leaving $y=45$."
+  },
+  {
+    "id": "MATH-FG-1236",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=\\sqrt{x}+5$.",
+    "options": [
+      "$[0,\\infty)$",
+      "$(5,\\infty)$",
+      "$(-\\infty,5]$",
+      "$[5,\\infty)$"
+    ],
+    "answer": "D",
+    "solution": "$\\sqrt x$ is defined for $x\\ge0$ and takes every value from $0$ upward.\nAdding $5$: the range is $[5,\\infty)$."
+  },
+  {
+    "id": "MATH-FG-1237",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A taxi charges a fixed fare of Rs. 50 plus Rs. 15 per kilometre. What is the fare for a 19 km trip?",
+    "options": [
+      "$337$",
+      "$333$",
+      "$335$",
+      "$334$"
+    ],
+    "answer": "C",
+    "solution": "Fare $=$ fixed part $+$ rate $\\times$ distance.\n$50+15\\times19=50+285=335$ rupees."
+  },
+  {
     "id": "MATH-IC-1001",
     "topic": "Integral Calculus",
     "subtopic": "Properties of definite integrals",
@@ -14,6 +78,22 @@
     ],
     "answer": "D",
     "solution": "Swapping the limits of a definite integral changes its sign: $\\int_{8}^{6}f(x)dx=-\\int_{6}^{8}f(x)dx$.\nSo the answer is $-(9)=-9$."
+  },
+  {
+    "id": "MATH-IC-1003",
+    "topic": "Integral Calculus",
+    "subtopic": "Definite integrals",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Evaluate $\\displaystyle\\int_1^{4}\\dfrac{dx}{x}$.",
+    "options": [
+      "$4$",
+      "$\\dfrac{1}{4}$",
+      "$\\ln 5$",
+      "$\\ln 4$"
+    ],
+    "answer": "D",
+    "solution": "The antiderivative of $\\dfrac1x$ is $\\ln x$ (for $x>0$).\n$[\\ln x]_1^{4}=\\ln 4-\\ln1=\\ln 4-0=\\ln 4$."
   },
   {
     "id": "MATH-IC-1004",
@@ -32,6 +112,22 @@
     "solution": "Swapping the limits of a definite integral changes its sign: $\\int_{8}^{4}f(x)dx=-\\int_{4}^{8}f(x)dx$.\nSo the answer is $-(4)=-4$."
   },
   {
+    "id": "MATH-IC-1012",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle moves with velocity $v=8t$ m/s. Find the distance travelled in the first 5 seconds.",
+    "options": [
+      "$300$",
+      "$100$",
+      "$\\dfrac{1}{100}$",
+      "$102$"
+    ],
+    "answer": "B",
+    "solution": "Distance is the integral of velocity (here $v\\ge0$): $s=\\int_0^{5}8t\\,dt=\\left[4t^2\\right]_0^{5}$.\n$s=4\\times25=100$ m."
+  },
+  {
     "id": "MATH-IC-1013",
     "topic": "Integral Calculus",
     "subtopic": "Properties of definite integrals",
@@ -48,6 +144,38 @@
     "solution": "Adjacent intervals add: $\\int_{6}^{8}f\\,dx=\\int_{6}^{7}f\\,dx+\\int_{7}^{8}f\\,dx$.\nSo the answer is $5+3=8$."
   },
   {
+    "id": "MATH-IC-1015",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The marginal cost of producing $x$ items is $MC=8x+17$ rupees. Find the total variable cost of producing the first 6 items.",
+    "options": [
+      "$123$",
+      "$738$",
+      "$-246$",
+      "$246$"
+    ],
+    "answer": "D",
+    "solution": "Total variable cost is the integral of marginal cost: $\\int_0^{6}(8x+17)\\,dx=\\left[4x^2+17x\\right]_0^{6}$.\n$=4(36)+17(6)=144+102=246$ rupees."
+  },
+  {
+    "id": "MATH-IC-1018",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Find the area bounded by $y=x^{3}$, the $x$-axis and the line $x=5$.",
+    "options": [
+      "$\\dfrac{625}{4}$",
+      "$125$",
+      "$\\dfrac{4}{625}$",
+      "$-\\dfrac{625}{4}$"
+    ],
+    "answer": "A",
+    "solution": "The curve is above the $x$-axis for $x>0$, so the area is $\\displaystyle\\int_0^{5}x^{3}\\,dx=\\left[\\dfrac{x^{4}}{4}\\right]_0^{5}$.\n$=\\dfrac{5^{4}}{4}=\\dfrac{625}{4}=\\dfrac{625}{4}$ square units."
+  },
+  {
     "id": "MATH-IC-1019",
     "topic": "Integral Calculus",
     "subtopic": "Properties of definite integrals",
@@ -62,6 +190,38 @@
     ],
     "answer": "B",
     "solution": "Integration is linear: $\\int[f-g]\\,dx=\\int f\\,dx-\\int g\\,dx$ over the same limits.\nSo the answer is $9-4=5$."
+  },
+  {
+    "id": "MATH-IC-1020",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "If $\\displaystyle\\int_{2}^{6}f(x)dx=4$, find $\\displaystyle\\int_{2}^{6}4f(x)dx$.",
+    "options": [
+      "$-16$",
+      "$16$",
+      "$19$",
+      "$14$"
+    ],
+    "answer": "B",
+    "solution": "A constant factor can be taken outside an integral: $\\int 4f(x)\\,dx=4\\int f(x)\\,dx$ over the same limits.\nSo the answer is $4\\times4=16$."
+  },
+  {
+    "id": "MATH-IC-1022",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle starts from rest with constant acceleration 4 m/s$^2$. Find its velocity after 5 seconds.",
+    "options": [
+      "$10$",
+      "$20$",
+      "$-20$",
+      "$17$"
+    ],
+    "answer": "B",
+    "solution": "Velocity is the integral of acceleration: $v=\\int 4\\,dt=4t+C$. Starting from rest, $v=0$ at $t=0$, so $C=0$.\nAt $t=5$: $v=4\\times5=20$ m/s."
   },
   {
     "id": "MATH-IC-1026",
@@ -96,6 +256,38 @@
     "solution": "Integration is linear: $\\int[f-g]\\,dx=\\int f\\,dx-\\int g\\,dx$ over the same limits.\nSo the answer is $3-5=-2$."
   },
   {
+    "id": "MATH-IC-1036",
+    "topic": "Integral Calculus",
+    "subtopic": "Definite integrals",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Evaluate $\\displaystyle\\int_1^{2}\\dfrac{dx}{x}$.",
+    "options": [
+      "$2$",
+      "$\\ln 2$",
+      "$\\ln 3$",
+      "$\\dfrac{1}{2}$"
+    ],
+    "answer": "B",
+    "solution": "The antiderivative of $\\dfrac1x$ is $\\ln x$ (for $x>0$).\n$[\\ln x]_1^{2}=\\ln 2-\\ln1=\\ln 2-0=\\ln 2$."
+  },
+  {
+    "id": "MATH-IC-1038",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle moves with velocity $v=8t$ m/s. Find the distance travelled in the first 2 seconds.",
+    "options": [
+      "$17$",
+      "$16$",
+      "$13$",
+      "$19$"
+    ],
+    "answer": "B",
+    "solution": "Distance is the integral of velocity (here $v\\ge0$): $s=\\int_0^{2}8t\\,dt=\\left[4t^2\\right]_0^{2}$.\n$s=4\\times4=16$ m."
+  },
+  {
     "id": "MATH-IC-1041",
     "topic": "Integral Calculus",
     "subtopic": "Properties of definite integrals",
@@ -110,6 +302,22 @@
     ],
     "answer": "D",
     "solution": "Swapping the limits of a definite integral changes its sign: $\\int_{6}^{0}f(x)dx=-\\int_{0}^{6}f(x)dx$.\nSo the answer is $-(9)=-9$."
+  },
+  {
+    "id": "MATH-IC-1042",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle starts from rest with constant acceleration 3 m/s$^2$. Find its velocity after 5 seconds.",
+    "options": [
+      "$12$",
+      "$18$",
+      "$15$",
+      "$17$"
+    ],
+    "answer": "C",
+    "solution": "Velocity is the integral of acceleration: $v=\\int 3\\,dt=3t+C$. Starting from rest, $v=0$ at $t=0$, so $C=0$.\nAt $t=5$: $v=3\\times5=15$ m/s."
   },
   {
     "id": "MATH-IC-1043",
@@ -142,5 +350,53 @@
     ],
     "answer": "A",
     "solution": "Swapping the limits of a definite integral changes its sign: $\\int_{8}^{1}f(x)dx=-\\int_{1}^{8}f(x)dx$.\nSo the answer is $-(9)=-9$."
+  },
+  {
+    "id": "MATH-IC-1053",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle starts from rest with constant acceleration 5 m/s$^2$. Find its velocity after 4 seconds.",
+    "options": [
+      "$10$",
+      "$20$",
+      "$21$",
+      "$23$"
+    ],
+    "answer": "B",
+    "solution": "Velocity is the integral of acceleration: $v=\\int 5\\,dt=5t+C$. Starting from rest, $v=0$ at $t=0$, so $C=0$.\nAt $t=4$: $v=5\\times4=20$ m/s."
+  },
+  {
+    "id": "MATH-IC-1054",
+    "topic": "Integral Calculus",
+    "subtopic": "Definite integrals",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Evaluate $\\displaystyle\\int_0^{2}x\\,dx$.",
+    "options": [
+      "$2$",
+      "$\\dfrac{1}{2}$",
+      "$-1$",
+      "$-2$"
+    ],
+    "answer": "A",
+    "solution": "Power rule: $\\int x^{1}\\,dx=\\dfrac{x^{2}}{2}$.\n$\\left[\\dfrac{x^{2}}{2}\\right]_0^{2}=\\dfrac{4}{2}-0=2$."
+  },
+  {
+    "id": "MATH-IC-1055",
+    "topic": "Integral Calculus",
+    "subtopic": "Definite integrals",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Evaluate $\\displaystyle\\int_0^{\\pi/2}\\cos x\\,dx$.",
+    "options": [
+      "$1$",
+      "$-1$",
+      "$0$",
+      "$2$"
+    ],
+    "answer": "A",
+    "solution": "The antiderivative of $\\cos x$ is $\\sin x$.\n$[\\sin x]_0^{\\pi/2}=\\sin\\dfrac{\\pi}{2}-\\sin0=1-0=1$."
   }
 ]

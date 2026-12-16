@@ -1,5 +1,37 @@
 [
   {
+    "id": "MATH-IC-1056",
+    "topic": "Integral Calculus",
+    "subtopic": "Definite integrals",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Evaluate $\\displaystyle\\int_{2}^{4}(3x)\\,dx$.",
+    "options": [
+      "$18$",
+      "$19$",
+      "$6$",
+      "$-18$"
+    ],
+    "answer": "A",
+    "solution": "Antiderivative: $F(x)=\\dfrac{3}{2}x^{2}$ (raise each power by one and divide by the new power).\n$F(4)-F(2)=24-6=18$."
+  },
+  {
+    "id": "MATH-IC-1058",
+    "topic": "Integral Calculus",
+    "subtopic": "Definite integrals",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Evaluate $\\displaystyle\\int_0^1 12e^{4x}\\,dx$.",
+    "options": [
+      "$12(e^{4}-1)$",
+      "$4(e^{4}-1)$",
+      "$3(e^{4}-1)$",
+      "$3(1-e^{4})$"
+    ],
+    "answer": "C",
+    "solution": "$\\int e^{4x}dx=\\dfrac{e^{4x}}{4}$, so $\\int 12e^{4x}dx=3e^{4x}$.\n$\\left[3e^{4x}\\right]_0^1=3e^4-3e^0=3(e^4-1)$."
+  },
+  {
     "id": "MATH-IC-1059",
     "topic": "Integral Calculus",
     "subtopic": "Properties of definite integrals",
@@ -14,6 +46,38 @@
     ],
     "answer": "C",
     "solution": "Integration is linear: $\\int[f-g]\\,dx=\\int f\\,dx-\\int g\\,dx$ over the same limits.\nSo the answer is $2-5=-3$."
+  },
+  {
+    "id": "MATH-IC-1060",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle starts from rest with constant acceleration 8 m/s$^2$. Find its velocity after 4 seconds.",
+    "options": [
+      "$31$",
+      "$-32$",
+      "$32$",
+      "$96$"
+    ],
+    "answer": "C",
+    "solution": "Velocity is the integral of acceleration: $v=\\int 8\\,dt=8t+C$. Starting from rest, $v=0$ at $t=0$, so $C=0$.\nAt $t=4$: $v=8\\times4=32$ m/s."
+  },
+  {
+    "id": "MATH-IC-1061",
+    "topic": "Integral Calculus",
+    "subtopic": "Definite integrals",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Evaluate $\\displaystyle\\int_{0}^{2}(x+3)\\,dx$.",
+    "options": [
+      "$9$",
+      "$8$",
+      "$-8$",
+      "$2$"
+    ],
+    "answer": "B",
+    "solution": "Antiderivative: $F(x)=\\dfrac{1}{2}x^{2}+3x$ (raise each power by one and divide by the new power).\n$F(2)-F(0)=8-0=8$."
   },
   {
     "id": "MATH-IC-1066",
@@ -64,6 +128,22 @@
     "solution": "Adjacent intervals add: $\\int_{2}^{8}f\\,dx=\\int_{2}^{6}f\\,dx+\\int_{6}^{8}f\\,dx$.\nSo the answer is $7+3=10$."
   },
   {
+    "id": "MATH-IC-1074",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The marginal cost of producing $x$ items is $MC=10x+12$ rupees. Find the total variable cost of producing the first 6 items.",
+    "options": [
+      "$249$",
+      "$126$",
+      "$252$",
+      "$756$"
+    ],
+    "answer": "C",
+    "solution": "Total variable cost is the integral of marginal cost: $\\int_0^{6}(10x+12)\\,dx=\\left[5x^2+12x\\right]_0^{6}$.\n$=5(36)+12(6)=180+72=252$ rupees."
+  },
+  {
     "id": "MATH-IC-1075",
     "topic": "Integral Calculus",
     "subtopic": "Properties of definite integrals",
@@ -96,6 +176,22 @@
     "solution": "Swapping the limits of a definite integral changes its sign: $\\int_{7}^{0}f(x)dx=-\\int_{0}^{7}f(x)dx$.\nSo the answer is $-(6)=-6$."
   },
   {
+    "id": "MATH-IC-1080",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "If $\\displaystyle\\int_{3}^{7}f(x)dx=3$, find $\\displaystyle\\int_{3}^{7}8f(x)dx$.",
+    "options": [
+      "$72$",
+      "$24$",
+      "$22$",
+      "$27$"
+    ],
+    "answer": "B",
+    "solution": "A constant factor can be taken outside an integral: $\\int 8f(x)\\,dx=8\\int f(x)\\,dx$ over the same limits.\nSo the answer is $8\\times3=24$."
+  },
+  {
     "id": "MATH-IC-1086",
     "topic": "Integral Calculus",
     "subtopic": "Properties of definite integrals",
@@ -110,6 +206,118 @@
     ],
     "answer": "A",
     "solution": "Swapping the limits of a definite integral changes its sign: $\\int_{8}^{2}f(x)dx=-\\int_{2}^{8}f(x)dx$.\nSo the answer is $-(5)=-5$."
+  },
+  {
+    "id": "MATH-IC-1091",
+    "topic": "Integral Calculus",
+    "subtopic": "Definite integrals",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Evaluate $\\displaystyle\\int_{3}^{4}(4x^{3}+1)\\,dx$.",
+    "options": [
+      "$-176$",
+      "$176$",
+      "$148$",
+      "$344$"
+    ],
+    "answer": "B",
+    "solution": "Antiderivative: $F(x)=x^{4}+x$ (raise each power by one and divide by the new power).\n$F(4)-F(3)=260-84=176$."
+  },
+  {
+    "id": "MATH-IC-1092",
+    "topic": "Integral Calculus",
+    "subtopic": "Definite integrals",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Evaluate $\\displaystyle\\int_0^{4}x^{2}\\,dx$.",
+    "options": [
+      "$\\dfrac{67}{3}$",
+      "$-\\dfrac{64}{3}$",
+      "$\\dfrac{64}{3}$",
+      "$64$"
+    ],
+    "answer": "C",
+    "solution": "Power rule: $\\int x^{2}\\,dx=\\dfrac{x^{3}}{3}$.\n$\\left[\\dfrac{x^{3}}{3}\\right]_0^{4}=\\dfrac{64}{3}-0=\\dfrac{64}{3}$."
+  },
+  {
+    "id": "MATH-IC-1098",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle starts from rest with constant acceleration 2 m/s$^2$. Find its velocity after 3 seconds.",
+    "options": [
+      "$9$",
+      "$4$",
+      "$8$",
+      "$6$"
+    ],
+    "answer": "D",
+    "solution": "Velocity is the integral of acceleration: $v=\\int 2\\,dt=2t+C$. Starting from rest, $v=0$ at $t=0$, so $C=0$.\nAt $t=3$: $v=2\\times3=6$ m/s."
+  },
+  {
+    "id": "MATH-IC-1101",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The marginal cost of producing $x$ items is $MC=6x+9$ rupees. Find the total variable cost of producing the first 6 items.",
+    "options": [
+      "$162$",
+      "$-162$",
+      "$\\dfrac{1}{162}$",
+      "$165$"
+    ],
+    "answer": "A",
+    "solution": "Total variable cost is the integral of marginal cost: $\\int_0^{6}(6x+9)\\,dx=\\left[3x^2+9x\\right]_0^{6}$.\n$=3(36)+9(6)=108+54=162$ rupees."
+  },
+  {
+    "id": "MATH-IC-1102",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The marginal cost of producing $x$ items is $MC=6x+18$ rupees. Find the total variable cost of producing the first 2 items.",
+    "options": [
+      "$\\dfrac{1}{48}$",
+      "$48$",
+      "$50$",
+      "$144$"
+    ],
+    "answer": "B",
+    "solution": "Total variable cost is the integral of marginal cost: $\\int_0^{2}(6x+18)\\,dx=\\left[3x^2+18x\\right]_0^{2}$.\n$=3(4)+18(2)=12+36=48$ rupees."
+  },
+  {
+    "id": "MATH-IC-1106",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle moves with velocity $v=2t$ m/s. Find the distance travelled in the first 3 seconds.",
+    "options": [
+      "$9$",
+      "$-9$",
+      "$\\dfrac{9}{2}$",
+      "$27$"
+    ],
+    "answer": "A",
+    "solution": "Distance is the integral of velocity (here $v\\ge0$): $s=\\int_0^{3}2t\\,dt=\\left[1t^2\\right]_0^{3}$.\n$s=1\\times9=9$ m."
+  },
+  {
+    "id": "MATH-IC-1107",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle moves with velocity $v=4t$ m/s. Find the distance travelled in the first 3 seconds.",
+    "options": [
+      "$18$",
+      "$-18$",
+      "$15$",
+      "$9$"
+    ],
+    "answer": "A",
+    "solution": "Distance is the integral of velocity (here $v\\ge0$): $s=\\int_0^{3}4t\\,dt=\\left[2t^2\\right]_0^{3}$.\n$s=2\\times9=18$ m."
   },
   {
     "id": "MATH-IC-1108",
@@ -144,6 +352,22 @@
     "solution": "Adjacent intervals add: $\\int_{0}^{7}f\\,dx=\\int_{0}^{6}f\\,dx+\\int_{6}^{7}f\\,dx$.\nSo the answer is $7+2=9$."
   },
   {
+    "id": "MATH-IC-1115",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The marginal cost of producing $x$ items is $MC=12x+14$ rupees. Find the total variable cost of producing the first 5 items.",
+    "options": [
+      "$660$",
+      "$219$",
+      "$220$",
+      "$440$"
+    ],
+    "answer": "C",
+    "solution": "Total variable cost is the integral of marginal cost: $\\int_0^{5}(12x+14)\\,dx=\\left[6x^2+14x\\right]_0^{5}$.\n$=6(25)+14(5)=150+70=220$ rupees."
+  },
+  {
     "id": "MATH-IC-1116",
     "topic": "Integral Calculus",
     "subtopic": "Properties of definite integrals",
@@ -158,5 +382,21 @@
     ],
     "answer": "C",
     "solution": "Swapping the limits of a definite integral changes its sign: $\\int_{8}^{0}f(x)dx=-\\int_{0}^{8}f(x)dx$.\nSo the answer is $-(2)=-2$."
+  },
+  {
+    "id": "MATH-IC-1118",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "If $\\displaystyle\\int_{4}^{6}f(x)dx=5$, find $\\displaystyle\\int_{4}^{6}6f(x)dx$.",
+    "options": [
+      "$30$",
+      "$-30$",
+      "$32$",
+      "$90$"
+    ],
+    "answer": "A",
+    "solution": "A constant factor can be taken outside an integral: $\\int 6f(x)\\,dx=6\\int f(x)\\,dx$ over the same limits.\nSo the answer is $6\\times5=30$."
   }
 ]

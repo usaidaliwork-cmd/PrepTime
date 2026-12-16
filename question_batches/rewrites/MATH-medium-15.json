@@ -1,5 +1,101 @@
 [
   {
+    "id": "MATH-FG-1181",
+    "topic": "Functions & Graphs",
+    "subtopic": "Vertex and intercepts",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the equation of the axis of symmetry of $y=2x^{2}+16x+26$.",
+    "options": [
+      "$x=-4$",
+      "$x=4$",
+      "$x=-8$",
+      "$x=6$"
+    ],
+    "answer": "A",
+    "solution": "The parabola $y=ax^2+bx+c$ is symmetric about the vertical line through its vertex, $x=-\\dfrac{b}{2a}$.\n$x=-\\dfrac{16}{2(2)}=-4$."
+  },
+  {
+    "id": "MATH-FG-1182",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=|x|-9$.",
+    "options": [
+      "$(-9,\\infty)$",
+      "$\\mathbb{R}$",
+      "$[-9,\\infty)$",
+      "$[9,\\infty)$"
+    ],
+    "answer": "C",
+    "solution": "$|x|\\ge0$, with $|x|=0$ at $x=0$, and $|x|$ can be as large as we like.\nSo $|x|-9$ takes every value from $-9$ upward: range $=[-9,\\infty)$."
+  },
+  {
+    "id": "MATH-FG-1184",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The side of a square at time $t$ is $s=t+2$ cm. Find the area of the square at $t=3$.",
+    "options": [
+      "$25$",
+      "$23$",
+      "$22$",
+      "$28$"
+    ],
+    "answer": "A",
+    "solution": "At $t=3$ the side is $s=3+2=5$ cm.\nArea $A=s^2=5^2=25$ cm$^2$."
+  },
+  {
+    "id": "MATH-FG-1187",
+    "topic": "Functions & Graphs",
+    "subtopic": "Composition of functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $f(x)=3x-4$ and $g(x)=-2x-4$, find $(f\\circ g)(x)$.",
+    "options": [
+      "$-6x+4$",
+      "$-6x-15$",
+      "$-6x-16$",
+      "$x-16$"
+    ],
+    "answer": "C",
+    "solution": "$(f\\circ g)(x)=f(g(x))$: put $g(x)=-2x-4$ in place of $x$ in $f$.\n$f(-2x-4)=3(-2x-4)-4=-6x-12-4=-6x-16$."
+  },
+  {
+    "id": "MATH-FG-1188",
+    "topic": "Functions & Graphs",
+    "subtopic": "Vertex and intercepts",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the $y$-intercept of the graph of $y=x^{2}-2x+4$.",
+    "options": [
+      "$12$",
+      "$4$",
+      "$2$",
+      "$1$"
+    ],
+    "answer": "B",
+    "solution": "The $y$-intercept is where the graph meets the $y$-axis, i.e. where $x=0$.\nAt $x=0$ the $x^2$ and $x$ terms vanish, leaving $y=4$."
+  },
+  {
+    "id": "MATH-FG-1192",
+    "topic": "Functions & Graphs",
+    "subtopic": "Asymptotes",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the vertical asymptote of $y=\\dfrac{1}{x-2}+1$.",
+    "options": [
+      "$x=1$",
+      "$x=-2$",
+      "$y=2$",
+      "$x=2$"
+    ],
+    "answer": "D",
+    "solution": "A vertical asymptote is where the denominator is zero (and the top is not): $x-2=0$.\nSo $x=2$; near it, $y$ grows without limit."
+  },
+  {
     "id": "MATH-FG-1195",
     "topic": "Functions & Graphs",
     "subtopic": "Piecewise and absolute value functions",
@@ -13,7 +109,23 @@
       "$\\dfrac{3}{2}$"
     ],
     "answer": "A",
-    "solution": "Since $0\\ge-1$, use the second rule, $4x+3$.\n$f(0)=4(0)+3=3$."
+    "solution": "A piecewise function uses the rule whose condition the input satisfies. Since $0\\ge-1$, use the second rule, $4x+3$.\n$f(0)=4(0)+3=3$."
+  },
+  {
+    "id": "MATH-FG-1196",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=|x|-5$.",
+    "options": [
+      "$(-\\infty,-5]$",
+      "$\\mathbb{R}$",
+      "$[-5,\\infty)$",
+      "$(-5,\\infty)$"
+    ],
+    "answer": "C",
+    "solution": "$|x|\\ge0$, with $|x|=0$ at $x=0$, and $|x|$ can be as large as we like.\nSo $|x|-5$ takes every value from $-5$ upward: range $=[-5,\\infty)$."
   },
   {
     "id": "MATH-FG-1197",
@@ -32,6 +144,22 @@
     "solution": "Since $x^2\\ge0$, $2-x^2\\le2$, with equality at $x=0$.\nAs $|x|$ grows, $f(x)$ falls without limit, so the range is $(-\\infty,2]$."
   },
   {
+    "id": "MATH-FG-1203",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=|x|-7$.",
+    "options": [
+      "$[7,\\infty)$",
+      "$[-7,\\infty)$",
+      "$(-7,\\infty)$",
+      "$(-\\infty,-7]$"
+    ],
+    "answer": "B",
+    "solution": "$|x|\\ge0$, with $|x|=0$ at $x=0$, and $|x|$ can be as large as we like.\nSo $|x|-7$ takes every value from $-7$ upward: range $=[-7,\\infty)$."
+  },
+  {
     "id": "MATH-FG-1204",
     "topic": "Functions & Graphs",
     "subtopic": "Range of a function",
@@ -46,6 +174,86 @@
     ],
     "answer": "C",
     "solution": "Since $x^2\\ge0$, $9-x^2\\le9$, with equality at $x=0$.\nAs $|x|$ grows, $f(x)$ falls without limit, so the range is $(-\\infty,9]$."
+  },
+  {
+    "id": "MATH-FG-1205",
+    "topic": "Functions & Graphs",
+    "subtopic": "Absolute value equations and inequalities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Solve $|x-9|>9$.",
+    "options": [
+      "$x<-18\\text{ or }x>0$",
+      "$x>18$",
+      "$x<0$",
+      "$x<0\\text{ or }x>18$"
+    ],
+    "answer": "D",
+    "solution": "$|A|>9$ means $A>9$ or $A<-9$, with $A=x-9$.\n$x-9>9$ gives $x>18$; $x-9<-9$ gives $x<0$. So $x<0$ or $x>18$."
+  },
+  {
+    "id": "MATH-FG-1207",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=3x+9$.",
+    "options": [
+      "$(-\\infty,9]$",
+      "$\\mathbb{R}$",
+      "$[0,\\infty)$",
+      "$[9,\\infty)$"
+    ],
+    "answer": "B",
+    "solution": "$f(x)=3x+9$ is a straight line with non-zero slope, so it is not bounded above or below.\nAny value $y$ is reached at $x=\\dfrac{y-(+9)}{3}$: the range is $\\mathbb{R}$."
+  },
+  {
+    "id": "MATH-FG-1208",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The cost of producing $x$ items is $C(x)=656+5x$ rupees. Find the cost of producing 18 items.",
+    "options": [
+      "$-746$",
+      "$743$",
+      "$744$",
+      "$746$"
+    ],
+    "answer": "D",
+    "solution": "The cost is a fixed part, Rs. 656, plus Rs. 5 for each item.\n$C(18)=656+5\\times18=656+90=746$ rupees."
+  },
+  {
+    "id": "MATH-FG-1209",
+    "topic": "Functions & Graphs",
+    "subtopic": "Composition of functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $f(x)=-x$ and $g(x)=x+4$, find $(g\\circ f)(x)$.",
+    "options": [
+      "$-x-4$",
+      "$-x+4$",
+      "$4$",
+      "$-x+5$"
+    ],
+    "answer": "B",
+    "solution": "$(g\\circ f)(x)=g(f(x))$: put $f(x)=-x$ in place of $x$ in $g$.\n$g(-x)=-x+4$."
+  },
+  {
+    "id": "MATH-FG-1212",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The cost of producing $x$ items is $C(x)=880+8x$ rupees. Find the cost of producing 16 items.",
+    "options": [
+      "$504$",
+      "$1008$",
+      "$-1008$",
+      "$\\dfrac{1}{1008}$"
+    ],
+    "answer": "B",
+    "solution": "The cost is a fixed part, Rs. 880, plus Rs. 8 for each item.\n$C(16)=880+8\\times16=880+128=1008$ rupees."
   },
   {
     "id": "MATH-FG-1214",
@@ -64,6 +272,38 @@
     "solution": "Since $x^2\\ge0$, $6-x^2\\le6$, with equality at $x=0$.\nAs $|x|$ grows, $f(x)$ falls without limit, so the range is $(-\\infty,6]$."
   },
   {
+    "id": "MATH-FG-1215",
+    "topic": "Functions & Graphs",
+    "subtopic": "Asymptotes",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the horizontal asymptote of $y=\\dfrac{1}{x-4}+7$.",
+    "options": [
+      "$y=7$",
+      "$y=-7$",
+      "$y=4$",
+      "$x=7$"
+    ],
+    "answer": "A",
+    "solution": "As $x\\to\\pm\\infty$, the fraction $\\dfrac{1}{x-4}\\to0$.\nSo $y\\to7$, and the horizontal asymptote is $y=7$."
+  },
+  {
+    "id": "MATH-FG-1219",
+    "topic": "Functions & Graphs",
+    "subtopic": "Inverse functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $f(x)=\\dfrac{x+2}{x+1}$, then $f(3)$ equals",
+    "options": [
+      "$\\dfrac{5}{4}$",
+      "$\\dfrac{13}{4}$",
+      "$\\dfrac{5}{8}$",
+      "$-\\dfrac{5}{4}$"
+    ],
+    "answer": "A",
+    "solution": "Substitute $x=3$ in the top and the bottom.\n$f(3)=\\dfrac{3+2}{3+1}=\\dfrac54$."
+  },
+  {
     "id": "MATH-FG-1220",
     "topic": "Functions & Graphs",
     "subtopic": "Piecewise and absolute value functions",
@@ -77,6 +317,86 @@
       "$-8$"
     ],
     "answer": "C",
-    "solution": "Since $-2\\ge-2$, use the second rule, $6x+1$.\n$f(-2)=6(-2)+1=-11$."
+    "solution": "A piecewise function uses the rule whose condition the input satisfies. Since $-2\\ge-2$, use the second rule, $6x+1$.\n$f(-2)=6(-2)+1=-11$."
+  },
+  {
+    "id": "MATH-FG-1221",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The side of a square at time $t$ is $s=t+9$ cm. Find the area of the square at $t=1$.",
+    "options": [
+      "$200$",
+      "$50$",
+      "$10$",
+      "$100$"
+    ],
+    "answer": "D",
+    "solution": "At $t=1$ the side is $s=1+9=10$ cm.\nArea $A=s^2=10^2=100$ cm$^2$."
+  },
+  {
+    "id": "MATH-FG-1224",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A taxi charges a fixed fare of Rs. 60 plus Rs. 12 per kilometre. What is the fare for a 17 km trip?",
+    "options": [
+      "$792$",
+      "$262$",
+      "$264$",
+      "$132$"
+    ],
+    "answer": "C",
+    "solution": "Fare $=$ fixed part $+$ rate $\\times$ distance.\n$60+12\\times17=60+204=264$ rupees."
+  },
+  {
+    "id": "MATH-FG-1226",
+    "topic": "Functions & Graphs",
+    "subtopic": "Asymptotes",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the horizontal asymptote of $y=\\dfrac{1}{x-7}+5$.",
+    "options": [
+      "$y=7$",
+      "$x=5$",
+      "$y=5$",
+      "$y=-5$"
+    ],
+    "answer": "C",
+    "solution": "As $x\\to\\pm\\infty$, the fraction $\\dfrac{1}{x-7}\\to0$.\nSo $y\\to5$, and the horizontal asymptote is $y=5$."
+  },
+  {
+    "id": "MATH-FG-1229",
+    "topic": "Functions & Graphs",
+    "subtopic": "Composition of functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $f(x)=2x-2$ and $g(x)=-2x-4$, find $f(g(3))$.",
+    "options": [
+      "$-20$",
+      "$-\\dfrac{1}{22}$",
+      "$-21$",
+      "$-22$"
+    ],
+    "answer": "D",
+    "solution": "Work from the inside out. First $g(3)=-2(3)-4=-10$.\nThen $f(-10)=2(-10)-2=-22$."
+  },
+  {
+    "id": "MATH-FG-1230",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A taxi charges a fixed fare of Rs. 60 plus Rs. 20 per kilometre. A passenger paid Rs. 340. How many kilometres did he travel?",
+    "options": [
+      "$42$",
+      "$7$",
+      "$15$",
+      "$14$"
+    ],
+    "answer": "D",
+    "solution": "Let the distance be $x$ km: $60+20x=340$.\n$20x=280$, so $x=\\dfrac{280}{20}=14$ km."
   }
 ]

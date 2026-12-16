@@ -1,0 +1,20 @@
+{
+  "MATH-TR-1481": "$1-\\sin^2\\theta=\\cos^2\\theta$.\nSo $\\dfrac{\\cos^2\\theta}{\\cos\\theta}=\\cos\\theta$.",
+  "MATH-TR-1517": "The subtraction formula is $\\cos(A-B)=\\cos A\\cos B+\\sin A\\sin B$ (cosine formulas flip the sign).\nCheck with $A=B$: $\\cos0=1=\\cos^2A+\\sin^2A$.",
+  "MATH-TR-1519": "Start from $\\cos2\\theta=\\cos^2\\theta-\\sin^2\\theta$ and replace $\\cos^2\\theta$ with $1-\\sin^2\\theta$.\n$\\cos2\\theta=1-\\sin^2\\theta-\\sin^2\\theta=1-2\\sin^2\\theta$.",
+  "MATH-TR-1547": "Sum-to-product: $\\sin C-\\sin D=2\\cos\\dfrac{C+D}{2}\\sin\\dfrac{C-D}{2}$.\nCheck with $C=90^\\circ$, $D=-90^\\circ$: left $=2$; right $=2\\cos0\\sin90^\\circ=2$.",
+  "MATH-TR-1549": "$1+\\tan^2\\theta=\\sec^2\\theta=\\dfrac{1}{\\cos^2\\theta}$.\nSo the expression is $\\dfrac{1}{\\cos^2\\theta}\\times\\cos^2\\theta=1$.",
+  "MATH-TR-1554": "Put $B=A=\\theta$ in $\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B$.\n$\\sin2\\theta=\\sin\\theta\\cos\\theta+\\cos\\theta\\sin\\theta=2\\sin\\theta\\cos\\theta$.",
+  "MATH-TR-1561": "Common denominator $(1+\\cos\\theta)(1-\\cos\\theta)=1-\\cos^2\\theta=\\sin^2\\theta$.\nTop: $(1-\\cos\\theta)+(1+\\cos\\theta)=2$, so the sum is $\\dfrac{2}{\\sin^2\\theta}=2\\csc^2\\theta$.",
+  "MATH-TR-1565": "Start from $\\cos2\\theta=\\cos^2\\theta-\\sin^2\\theta$ and replace $\\sin^2\\theta$ with $1-\\cos^2\\theta$.\n$\\cos2\\theta=\\cos^2\\theta-(1-\\cos^2\\theta)=2\\cos^2\\theta-1$.",
+  "MATH-TR-1570": "Subtract $\\cos(A+B)=\\cos A\\cos B-\\sin A\\sin B$ from $\\cos(A-B)=\\cos A\\cos B+\\sin A\\sin B$.\nThe $\\cos A\\cos B$ terms cancel: $\\cos(A-B)-\\cos(A+B)=2\\sin A\\sin B$.",
+  "MATH-TR-1593": "Write both as reciprocals: $\\csc\\theta=\\dfrac{1}{\\sin\\theta}$, $\\sec\\theta=\\dfrac{1}{\\cos\\theta}$.\n$\\dfrac{1/\\sin\\theta}{1/\\cos\\theta}=\\dfrac{\\cos\\theta}{\\sin\\theta}=\\cot\\theta$.",
+  "MATH-TR-1597": "Write $\\tan^2\\theta=\\dfrac{\\sin^2\\theta}{\\cos^2\\theta}$ and take out $\\sin^2\\theta$: $\\sin^2\\theta\\left(\\dfrac{1}{\\cos^2\\theta}-1\\right)$.\n$\\dfrac{1-\\cos^2\\theta}{\\cos^2\\theta}=\\dfrac{\\sin^2\\theta}{\\cos^2\\theta}=\\tan^2\\theta$, so the result is $\\tan^2\\theta\\sin^2\\theta$.",
+  "MATH-TR-1616": "From $\\cos\\theta=1-2\\sin^2\\dfrac{\\theta}{2}$: $\\sin^2\\dfrac{\\theta}{2}=\\dfrac{1-\\cos\\theta}{2}$.\nFor acute $\\theta$, $\\dfrac{\\theta}{2}$ is acute so its sine is positive: $\\sin\\dfrac{\\theta}{2}=\\sqrt{\\dfrac{1-\\cos\\theta}{2}}$.",
+  "MATH-TR-1622": "$1+\\cot^2\\theta=\\csc^2\\theta=\\dfrac{1}{\\sin^2\\theta}$.\nSo the expression is $\\dfrac{1}{\\sin^2\\theta}\\times\\sin^2\\theta=1$.",
+  "MATH-TR-1624": "Use $1-\\cos2\\theta=2\\sin^2\\theta$ and $\\sin2\\theta=2\\sin\\theta\\cos\\theta$.\n$\\dfrac{2\\sin^2\\theta}{2\\sin\\theta\\cos\\theta}=\\dfrac{\\sin\\theta}{\\cos\\theta}=\\tan\\theta$.",
+  "MATH-VC-1008": "The scalar projection of $\\vec a$ on $\\vec b$ is $\\dfrac{\\vec a\\cdot\\vec b}{|\\vec b|}$; here $\\vec b=\\hat{i}$, with $|\\hat{i}|=1$.\n$(4\\hat{i}+4\\hat{j}+7\\hat{k})\\cdot\\hat{i}=4$, so the projection is $4$, just the $x$-component.",
+  "MATH-VC-1017": "The area of a parallelogram is $|\\vec a\\times\\vec b|$. For vectors in the $xy$-plane, $\\vec a\\times\\vec b=(a_xb_y-a_yb_x)\\hat{k}$.\n$a_xb_y-a_yb_x=5\\cdot2-4\\cdot0=10$, so the area is $10$.",
+  "MATH-VC-1037": "The triangle is half the parallelogram on the same sides: area $=\\dfrac12|\\vec a\\times\\vec b|$.\n$a_xb_y-a_yb_x=6\\cdot5-3\\cdot0=30$, so the area is $\\dfrac12\\times30=15$.",
+  "MATH-VC-1081": "A unit vector in the direction of $\\vec a$ is $\\dfrac{\\vec a}{|\\vec a|}$.\n$|\\vec a|=\\sqrt{4^2+4^2+7^2}=\\sqrt{81}=9$, so the unit vector is $\\dfrac19(4\\hat{i}+4\\hat{j}+7\\hat{k})$."
+}

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-ME-1006",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "magnetism quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the induced emf?",
+    "options": [
+      "ε = −t/Φ",
+      "ε = −dΦ/dt",
+      "ε = −Φt",
+      "ε = −dt/dΦ"
+    ],
+    "answer": "B",
+    "solution": "Faraday's law: the emf equals the rate of change of magnetic flux linkage. Lenz's law adds the minus sign: the emf opposes the change.\nε = −dΦ/dt (or −N dΦ/dt for N turns)."
+  },
+  {
+    "id": "PHY-ME-1010",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "flux and Faraday's law",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A conducting rod of length 0.5 m moves at 2 m/s in a uniform magnetic field of 0.1 T. The rod, velocity and field are mutually perpendicular. What is the induced emf?",
+    "options": [
+      "0.05 V",
+      "0.1 V",
+      "0.2 V",
+      "0.025 V"
+    ],
+    "answer": "B",
+    "solution": "Motional emf with rod, velocity and field all perpendicular: ε = BLv.\nε = 0.1 × 0.5 × 2 = 0.1 V."
+  },
+  {
+    "id": "PHY-ME-1016",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "magnetism quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of magnetic force on a charge?",
+    "options": [
+      "MLT⁻²",
+      "ML²T⁻²",
+      "ML²T⁻²A⁻¹",
+      "MT⁻²A⁻¹"
+    ],
+    "answer": "A",
+    "solution": "The magnetic force on a charge is still a force, so it has the dimensions of mass × acceleration.\n[F] = MLT⁻² (in newtons, like any force)."
+  },
+  {
+    "id": "PHY-ME-1021",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "force on a current-carrying wire",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A straight wire of length 1 m carries a current of 3 A in a uniform magnetic field of 0.5 T. What is the force on the wire when it is perpendicular to the field?",
+    "options": [
+      "0.75 N",
+      "15 N",
+      "3 N",
+      "1.5 N"
+    ],
+    "answer": "D",
+    "solution": "Force on a current-carrying wire: F = BIL sinθ, with θ = 90° here.\nF = 0.5 × 3 × 1 × 1 = 1.5 N."
+  },
+  {
+    "id": "PHY-ME-1022",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "torque on a coil",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A flat coil of 50 turns and area 0.05 m² carries a current of 5 A and its plane is parallel to a uniform magnetic field of 0.5 T. What is the maximum torque on the coil?",
+    "options": [
+      "6.25 N·m",
+      "2500 N·m",
+      "12.5 N·m",
+      "3.12 N·m"
+    ],
+    "answer": "A",
+    "solution": "Torque on a coil: τ = NIAB cosα, with α the angle between the plane and B. It is largest (cosα = 1) when the plane is parallel to the field.\nτ_max = 50 × 5 × 0.05 × 0.5 = 6.25 N·m."
+  },
+  {
+    "id": "PHY-ME-1024",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "inductance",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The current through a 2 H inductor changes by 5 A in 0.05 s. What is the magnitude of the induced emf?",
+    "options": [
+      "50 V",
+      "400 V",
+      "100 V",
+      "200 V"
+    ],
+    "answer": "D",
+    "solution": "Self-induced emf: ε = L ΔI/Δt.\nε = 2 × 5/0.05 = 2 × 100 = 200 V."
+  },
+  {
+    "id": "PHY-ME-1030",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "force on a current-carrying wire",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A straight wire of length 5 m carries a current of 10 A in a uniform magnetic field of 0.05 T. What is the force on the wire when it is at 30° to the field?",
+    "options": [
+      "2.17 N",
+      "0.625 N",
+      "1.25 N",
+      "2.5 N"
+    ],
+    "answer": "C",
+    "solution": "Force on a current-carrying wire: F = BIL sinθ.\nF = 0.05 × 10 × 5 × sin30° = 2.5 × 0.5 = 1.25 N.\n(2.5 N assumes the wire is perpendicular to the field.)"
+  },
+  {
+    "id": "PHY-ME-1032",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "field of a wire/solenoid/loop",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A circular coil of 10 turns and radius 0.1 m carries a current of 1 A. What is the magnetic field at its centre? (μ₀ = 4π × 10⁻⁷ T·m/A.)",
+    "options": [
+      "3.14×10⁻⁵ T",
+      "6.28×10⁻⁶ T",
+      "1.26×10⁻⁴ T",
+      "6.28×10⁻⁵ T"
+    ],
+    "answer": "D",
+    "solution": "Field at the centre of a circular coil: B = μ₀NI/(2R).\nB = 4π × 10⁻⁷ × 10 × 1/(2 × 0.1) = 4π × 10⁻⁶/0.2 = 2π × 10⁻⁵ ≈ 6.28 × 10⁻⁵ T."
+  },
+  {
+    "id": "PHY-ME-1033",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "flux and Faraday's law",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A conducting rod of length 0.2 m moves at 2 m/s in a uniform magnetic field of 0.2 T. The rod, velocity and field are mutually perpendicular. What is the induced emf?",
+    "options": [
+      "0.08 V",
+      "0.04 V",
+      "0.16 V",
+      "0.5 V"
+    ],
+    "answer": "A",
+    "solution": "Motional emf with rod, velocity and field all perpendicular: ε = BLv.\nε = 0.2 × 0.2 × 2 = 0.08 V."
+  },
+  {
+    "id": "PHY-ME-1034",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "force on a charge",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 3 µC charge moves at 3.0×10⁶ m/s perpendicular to a magnetic field of 0.02 T. What is the magnitude of the magnetic force on it?",
+    "options": [
+      "0.36 N",
+      "180000 N",
+      "0.18 N",
+      "450 N"
+    ],
+    "answer": "C",
+    "solution": "Magnetic force on a moving charge: F = qvB sinθ, with θ = 90°.\nF = 3 × 10⁻⁶ × 3 × 10⁶ × 0.02 = 9 × 0.02 = 0.18 N."
+  },
+  {
+    "id": "PHY-ME-1037",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "torque on a coil",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A coil of 20 turns, area 0.02 m², carrying 1 A is placed in a uniform field of 0.5 T with the plane of the coil making an angle of 30° with the field. What is the torque on the coil?",
+    "options": [
+      "0.173 N·m",
+      "0.4 N·m",
+      "0.346 N·m",
+      "500 N·m"
+    ],
+    "answer": "A",
+    "solution": "Torque on a coil: τ = NIAB cosα, with α the angle between the coil's plane and B.\nτ = 20 × 1 × 0.02 × 0.5 × cos30° = 0.2 × 0.866 ≈ 0.173 N·m."
+  },
+  {
+    "id": "PHY-ME-1041",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "torque on a coil",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A coil of 50 turns, area 0.1 m², carrying 0.5 A is placed in a uniform field of 0.1 T with the plane of the coil making an angle of 0° with the field. What is the torque on the coil?",
+    "options": [
+      "25 N·m",
+      "0.125 N·m",
+      "0.25 N·m",
+      "0.5 N·m"
+    ],
+    "answer": "C",
+    "solution": "Torque on a coil: τ = NIAB cosα, with α the angle between the plane and B. Here α = 0°, so cosα = 1 (maximum torque).\nτ = 50 × 0.5 × 0.1 × 0.1 = 0.25 N·m."
+  },
+  {
+    "id": "PHY-ME-1043",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "inductance",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How much energy is stored in the magnetic field of a 2 H inductor carrying 5 A?",
+    "options": [
+      "12.5 J",
+      "25 J",
+      "5 J",
+      "50 J"
+    ],
+    "answer": "B",
+    "solution": "Energy stored in an inductor: U = ½LI².\nU = ½ × 2 × 5² = 25 J."
+  },
+  {
+    "id": "PHY-ME-1044",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "magnetism quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the magnetic flux?",
+    "options": [
+      "Φ = B/A",
+      "Φ = BA cosθ",
+      "Φ = A/B",
+      "Φ = BA sinθ"
+    ],
+    "answer": "B",
+    "solution": "Magnetic flux counts the field through an area; only the component of B along the area's normal counts.\nΦ = BA cosθ, with θ the angle between B and the normal (unit Wb)."
+  },
+  {
+    "id": "PHY-ME-1050",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "applied magnetism",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A metal detector at an airport works mainly by",
+    "options": [
+      "the photoelectric effect",
+      "the Doppler effect",
+      "radioactivity",
+      "electromagnetic induction"
+    ],
+    "answer": "D",
+    "solution": "The detector passes an alternating current through a coil, making a changing magnetic field.\nThis induces eddy currents in any metal nearby, and their field changes the coil's signal: electromagnetic induction."
+  },
+  {
+    "id": "PHY-ME-1055",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "force on a charge",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 10 µC charge moves at 2000 m/s perpendicular to a magnetic field of 0.02 T. What is the magnitude of the magnetic force on it?",
+    "options": [
+      "1.0 N",
+      "4.0×10⁻⁴ N",
+      "1.0×10⁻¹⁰ N",
+      "8.0×10⁻⁴ N"
+    ],
+    "answer": "B",
+    "solution": "Magnetic force on a moving charge: F = qvB sinθ, with θ = 90°.\nF = 10 × 10⁻⁶ × 2000 × 0.02 = 10⁻⁵ × 40 = 4.0 × 10⁻⁴ N."
+  },
+  {
+    "id": "PHY-ME-1058",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "magnetism quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the inductance?",
+    "options": [
+      "L = Φ/NI",
+      "L = I/NΦ",
+      "L = NI/Φ",
+      "L = NΦ/I"
+    ],
+    "answer": "D",
+    "solution": "Inductance is the flux linkage per unit current: NΦ = LI.\nSo L = NΦ/I (unit henry, Wb/A)."
+  },
+  {
+    "id": "PHY-ME-1060",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "velocity selector",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In a velocity selector, an electric field of 1.0×10⁵ V/m and a perpendicular magnetic field of 0.05 T are applied. What speed do the undeflected charges have?",
+    "options": [
+      "2.0×10⁶ m/s",
+      "1.0×10⁶ m/s",
+      "5.0×10⁻⁷ m/s",
+      "4.0×10⁶ m/s"
+    ],
+    "answer": "A",
+    "solution": "Undeflected charges feel balanced forces: qE = qvB.\nv = E/B = 1.0 × 10⁵/0.05 = 2.0 × 10⁶ m/s."
+  },
+  {
+    "id": "PHY-ME-1061",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "applied magnetism",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A mass spectrograph deflects singly charged ions in a magnetic field. For the same speed, heavier isotopes",
+    "options": [
+      "follow circles of smaller radius",
+      "move in straight lines",
+      "have the same radius",
+      "follow circles of larger radius"
+    ],
+    "answer": "D",
+    "solution": "The magnetic force provides the centripetal force: qvB = mv²/r, so r = mv/(qB).\nWith the same q, v and B, r ∝ m: heavier isotopes follow circles of larger radius."
+  },
+  {
+    "id": "PHY-ME-1062",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "force on a current-carrying wire",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A straight wire of length 5 m carries a current of 1 A in a uniform magnetic field of 0.2 T. What is the force on the wire when it is perpendicular to the field?",
+    "options": [
+      "10 N",
+      "0.04 N",
+      "1 N",
+      "0.5 N"
+    ],
+    "answer": "C",
+    "solution": "Force on a current-carrying wire: F = BIL sinθ, with θ = 90°.\nF = 0.2 × 1 × 5 × 1 = 1 N."
+  },
+  {
+    "id": "PHY-ME-1066",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "magnetism quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of energy stored in an inductor?",
+    "options": [
+      "MT⁻²A⁻¹",
+      "ML²T⁻³A⁻¹",
+      "MLT⁻²A⁻²",
+      "ML²T⁻²"
+    ],
+    "answer": "D",
+    "solution": "Any stored energy has the dimensions of work: force × distance.\n[U] = MLT⁻² × L = ML²T⁻² (check: ½LI² is in joules)."
+  },
+  {
+    "id": "PHY-ME-1071",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "force on a charge",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 3 µC charge moves at 1000 m/s perpendicular to a magnetic field of 0.05 T. What is the magnitude of the magnetic force on it?",
+    "options": [
+      "3.0×10⁻⁴ N",
+      "1.5×10² N",
+      "1.5×10⁻⁴ N",
+      "7.5×10⁻⁵ N"
+    ],
+    "answer": "C",
+    "solution": "Magnetic force on a moving charge: F = qvB sinθ, with θ = 90°.\nF = 3 × 10⁻⁶ × 1000 × 0.05 = 3 × 10⁻³ × 0.05 = 1.5 × 10⁻⁴ N."
+  },
+  {
+    "id": "PHY-ME-1073",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "flux and Faraday's law",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A coil of 100 turns experiences a change in magnetic flux of 0.05 Wb in 0.5 s. What is the magnitude of the induced emf?",
+    "options": [
+      "0.1 V",
+      "10 V",
+      "1000 V",
+      "20 V"
+    ],
+    "answer": "B",
+    "solution": "Faraday's law for N turns: ε = N ΔΦ/Δt.\nε = 100 × 0.05/0.5 = 100 × 0.1 = 10 V."
+  },
+  {
+    "id": "PHY-ME-1074",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "field of a wire/solenoid/loop",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A circular coil of 1 turns and radius 0.05 m carries a current of 2 A. What is the magnetic field at its centre? (μ₀ = 4π × 10⁻⁷ T·m/A.)",
+    "options": [
+      "2.51×10⁻⁵ T",
+      "5.03×10⁻⁵ T",
+      "8.0×10⁻⁶ T",
+      "1.26×10⁻⁵ T"
+    ],
+    "answer": "A",
+    "solution": "Field at the centre of a circular coil: B = μ₀NI/(2R).\nB = 4π × 10⁻⁷ × 1 × 2/(2 × 0.05) = 8π × 10⁻⁷/0.1 = 8π × 10⁻⁶ ≈ 2.51 × 10⁻⁵ T."
+  },
+  {
+    "id": "PHY-ME-1077",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "flux and Faraday's law",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A conducting rod of length 1 m moves at 20 m/s in a uniform magnetic field of 0.5 T. The rod, velocity and field are mutually perpendicular. What is the induced emf?",
+    "options": [
+      "20 V",
+      "10 V",
+      "5 V",
+      "0.025 V"
+    ],
+    "answer": "B",
+    "solution": "Motional emf with rod, velocity and field all perpendicular: ε = BLv.\nε = 0.5 × 1 × 20 = 10 V."
+  }
+]

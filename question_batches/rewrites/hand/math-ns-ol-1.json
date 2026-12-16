@@ -1,0 +1,11 @@
+{
+  "MATH-NS-1221": "The identity $e$ must satisfy $a*e=a$ for every $a$: $a+e-ae=a$.\nSo $e-ae=0$, i.e. $e(1-a)=0$ for every $a$, which forces $e=0$. (Check: $a*0=a+0-0=a$.)",
+  "MATH-NS-1233": "The identity $e$ must satisfy $a*e=a$ for every $a$: $a+e+ae=a$.\nSo $e+ae=0$, i.e. $e(1+a)=0$ for every $a$, which forces $e=0$. (Check: $a*0=a+0+0=a$.)",
+  "MATH-NS-1237": "Those who like at least one: $n(C\\cup F)=n(C)+n(F)-n(C\\cap F)=20+23-11=32$.\nThe rest like neither: $92-32=60$.",
+  "MATH-NS-1238": "Add the two groups and take off the overlap, which was counted twice.\n$n(P\\cup M)=33+19-9=43$.",
+  "MATH-NS-1239": "Square first: $(1+i)^2=1+2i+i^2=2i$.\nThen $(1+i)^8=\\left((1+i)^2\\right)^4=(2i)^4=16i^4=16$, since $i^4=1$.",
+  "MATH-OL-1001": "List the four rows $(p,q)$: TT, TF, FT, FF. $\\neg q$ is true only when $q$ is F, and then $p\\vee q$ needs $p$ to be T.\nSo only the row $p$ = T, $q$ = F is true: $1$ row.",
+  "MATH-OL-1032": "$p\\wedge q$ is true in only one of the four rows: $p$ = T, $q$ = T.\nIts negation is true in the other three rows (TF, FT, FF): $3$ rows.",
+  "MATH-OL-1033": "Rows $(p,q)$: TT gives $p\\wedge q$ = T, so true. TF: $p\\wedge q$ = F and $\\neg p$ = F, so false.\nFT and FF: $\\neg p$ = T, so true. That is $3$ true rows.",
+  "MATH-OL-1039": "$p\\wedge q$ (\"$p$ and $q$\") is true only when both are true.\nOf the four rows TT, TF, FT, FF, only TT qualifies: $1$ row."
+}

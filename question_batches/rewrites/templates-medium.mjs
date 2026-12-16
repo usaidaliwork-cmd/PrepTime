@@ -27,6 +27,13 @@ const need = (tbl, a) => {
 };
 const isInt = (x) => Math.abs(x - Math.round(x)) < 1e-9;
 
+// Components [x, y, z] of a vector written like -3\hat{i}+\hat{j}.
+const vec = (str) => {
+  const v = { i: 0, j: 0, k: 0 };
+  for (const t of str.matchAll(/([+-]?)(\d*)\\hat\{([ijk])\}/g)) v[t[3]] = (t[1] === "-" ? -1 : 1) * (t[2] ? +t[2] : 1);
+  return [v.i, v.j, v.k];
+};
+
 export const mediumTemplates = [
   {
     name: "which infinite GP converges",
@@ -411,6 +418,298 @@ export const mediumTemplates = [
           `The ball falls ${h} m, then each bounce goes up and comes down the same height.\n` +
           `Heights of the bounces: ${$(`${h}\\cdot${frac(p, r)}, ${h}\\cdot(${frac(p, r)})^2,\\ldots`)}, a geometric series with sum ${$(`\\dfrac{${h}\\cdot${frac(p, r)}}{1-${frac(p, r)}}=${Math.round(up * 1e6) / 1e6}`)}.\n` +
           `Total ${$(`=${h}+2\\times${Math.round(up * 1e6) / 1e6}=${Math.round((h + 2 * up) * 1e6) / 1e6}`)} m.`,
+      };
+    },
+  },
+  {
+    name: "max/min of a sin(bx)+c",
+    match: /What is the (minimum|maximum) value of \$y=(-?\d*)\\(sin|cos)\\,(.+?)([+-]\d+)?\$\?/,
+    solve: (q, m) => {
+      const a = m[2] === "" ? 1 : m[2] === "-" ? -1 : +m[2];
+      const c = m[5] ? +m[5] : 0;
+      const lo = c - Math.abs(a), hi = c + Math.abs(a);
+      const want = m[1] === "minimum" ? lo : hi;
+      return {
+        value: want,
+        text:
+          "$\\" + m[3] + "\\," + m[4] + "$ takes every value from $-1$ to $1$, so $" + (m[2] || "") + "\\" + m[3] + "\\," + m[4] + "$ runs from $" + -Math.abs(a) + "$ to $" + Math.abs(a) + "$.\n" +
+          (c ? (c > 0 ? "Adding $" + c : "Subtracting $" + -c) + "$: " : "So ") + "$y$ runs from $" + lo + "$ to $" + hi + "$: the " + m[1] + " is $" + want + "$.",
+      };
+    },
+  },
+  {
+    name: "amplitude",
+    match: /What is the amplitude of \$y=(-?\d*)\\(sin|cos)\\,(.+?)([+-]\d+)?\$\?/,
+    solve: (q, m) => {
+      const a = m[1] === "" ? 1 : m[1] === "-" ? -1 : +m[1];
+      return {
+        value: Math.abs(a),
+        text:
+          "For $y=a\\" + m[2] + " bx+c$ the amplitude is $|a|$: the factor inside changes only the period and $c$ only shifts the graph up or down.\n" +
+          "Here $a=" + a + "$, so the amplitude is $|" + a + "|=" + Math.abs(a) + "$.",
+      };
+    },
+  },
+  {
+    name: "period",
+    match: /What is the period of \$y=(-?\d*)\\(sin|cos|tan)\\,(.+?)([+-]\d+)?\$\?/,
+    solve: (q, m) => {
+      const arg = m[3];
+      let b, bs;
+      if ((bs = arg.match(/^\\dfrac\{x\}\{(\d+)\}$/))) b = 1 / +bs[1];
+      else if ((bs = arg.match(/^(\d*)x$/))) b = bs[1] ? +bs[1] : 1;
+      else throw new Error("cannot read the argument");
+      const base = m[2] === "tan" ? Math.PI : 2 * Math.PI;
+      const bt = b < 1 ? "\\dfrac{1}{" + Math.round(1 / b) + "}" : "" + b;
+      return {
+        value: base / b,
+        text:
+          "$\\" + m[2] + "\\theta$ repeats every $" + (m[2] === "tan" ? "\\pi" : "2\\pi") + "$, so $\\" + m[2] + "(bx)$ repeats every $\\dfrac{" + (m[2] === "tan" ? "\\pi" : "2\\pi") + "}{|b|}$ (the amplitude and the shift do not matter).\n" +
+          "Here $b=" + bt + "$, so the period is $\\dfrac{" + (m[2] === "tan" ? "\\pi" : "2\\pi") + "}{" + bt + "}=" + "{ANS}$.",
+      };
+    },
+  },
+  {
+    name: "tan(A +/- B)",
+    match: /If \$\\tan A=(.+?)\$ and \$\\tan B=(.+?)\$, find \$\\tan\(A([+-])B\)\$\./,
+    solve: (q, m, ans, num) => {
+      const rd = (t) => { const f = t.match(/^(-?)\\dfrac\{(\d+)\}\{(\d+)\}$/); return f ? [(f[1] ? -1 : 1) * +f[2], +f[3]] : [+t, 1]; };
+      const [[a, b], [c, d]] = [rd(m[1]), rd(m[2])];
+      const sg = m[3] === "+" ? 1 : -1;
+      const tn = a * d + sg * c * b, td = b * d; // tanA +/- tanB = tn/td
+      const bn = b * d - sg * a * c, bd = b * d; // 1 -/+ tanA tanB = bn/bd
+      return {
+        value: (tn / td) / (bn / bd),
+        text:
+          "$\\tan(A" + m[3] + "B)=\\dfrac{\\tan A" + m[3] + "\\tan B}{1" + (sg > 0 ? "-" : "+") + "\\tan A\\tan B}$.\n" +
+          "Top: $" + m[1] + m[3] + (m[2].startsWith("-") ? "(" + m[2] + ")" : m[2]) + "=" + frac(tn, td) + "$. Bottom: $1" + (sg > 0 ? "-" : "+") + frac(Math.abs(a * c), b * d) + "=" + frac(bn, bd) + "$.\n" +
+          "So $\\tan(A" + m[3] + "B)=" + frac(tn * bd, td * bn) + "$.",
+      };
+    },
+  },
+  {
+    name: "extremes of a sin x + b cos x",
+    match: /Find the (maximum|minimum) value of \$(-?\d+)\\sin x([+-]\d+)\\cos x\$\./,
+    solve: (q, m) => {
+      const [a, b] = [+m[2], +m[3]];
+      const R = Math.sqrt(a * a + b * b);
+      return {
+        value: m[1] === "maximum" ? R : -R,
+        text:
+          "$a\\sin x+b\\cos x$ can be written as $R\\sin(x+\\alpha)$ with $R=\\sqrt{a^2+b^2}$, so it runs from $-R$ to $R$.\n" +
+          "$R=\\sqrt{" + a * a + "+" + b * b + "}=\\sqrt{" + (a * a + b * b) + "}=" + R + "$, so the " + m[1] + " is $" + (m[1] === "maximum" ? R : -R) + "$.",
+      };
+    },
+  },
+  {
+    name: "work done by a force vector",
+    match: /A force \$\\vec F=([^$]+)\$ N displaces a body by \$\\vec d=([^$]+)\$ m\. Find the work done\./,
+    solve: (q, m) => {
+      const [F, d] = [vec(m[1]), vec(m[2])];
+      const p = F.map((x, i) => x * d[i]);
+      const W = p.reduce((a, b) => a + b, 0);
+      return {
+        value: W,
+        text:
+          "Work is the dot product $W=\\vec F\\cdot\\vec d=F_xd_x+F_yd_y+F_zd_z$.\n" +
+          "$W=" + F.map((x, i) => neg(x) + "(" + d[i] + ")").join("+") + "=" + p.map(neg).join("+") + "=" + W + "$ J.",
+      };
+    },
+  },
+  {
+    name: "midpoint position vector",
+    match: /Points \$A\((-?\d+),(-?\d+)\)\$ and \$B\((-?\d+),(-?\d+)\)\$ are given\. Find the position vector of the midpoint of \$AB\$\./,
+    solve: (q, m) => {
+      const [a, b, c, d] = m.slice(1).map(Number);
+      const x = (a + c) / 2, y = (b + d) / 2;
+      const coef = (n, u) => (n === 0 ? "" : (n === 1 ? "" : n === -1 ? "-" : n) + u);
+      const out = (coef(x, "\\hat{i}") + (y > 0 && x !== 0 ? "+" : "") + coef(y, "\\hat{j}")) || "0";
+      return {
+        answer: "$" + out + "$",
+        text:
+          "The midpoint has position vector $\\dfrac12(\\vec a+\\vec b)$, the average of the two position vectors.\n" +
+          "$\\dfrac12\\left[(" + a + "+" + c + ")\\hat{i}+(" + b + "+" + d + ")\\hat{j}\\right]=" + out + "$.",
+      };
+    },
+  },
+  {
+    name: "two perpendicular forces",
+    match: /Two perpendicular forces of (\d+) N and (\d+) N act on a particle\. Find the magnitude of the resultant\./,
+    solve: (q, m) => {
+      const [a, b] = [+m[1], +m[2]];
+      return {
+        value: Math.hypot(a, b),
+        text: "At right angles, the forces are the two shorter sides of a right triangle and the resultant is the hypotenuse.\n$R=\\sqrt{" + a + "^2+" + b + "^2}=\\sqrt{" + (a * a + b * b) + "}=" + Math.hypot(a, b) + "$ N. (Adding them, " + (a + b) + " N, is only right when they point the same way.)",
+      };
+    },
+  },
+  {
+    name: "nature of roots",
+    match: /^The roots of \$(.+)=0\$ are$/,
+    solve: (q, m) => {
+      const poly = m[1].replace(/\^\{2\}/g, "^2");
+      let a = 0, b = 0, c = 0;
+      for (const t of poly.matchAll(/([+-]?)(\d*)(x\^2|x)?/g)) {
+        if (!t[0]) continue;
+        const k = (t[1] === "-" ? -1 : 1) * (t[2] ? +t[2] : 1);
+        if (t[3] === "x^2") a += k; else if (t[3] === "x") b += k; else if (t[2]) c += k;
+      }
+      if (!a) throw new Error("not a quadratic");
+      const D = b * b - 4 * a * c;
+      const sq = D >= 0 && isInt(Math.sqrt(D));
+      const kind = D < 0 ? "complex (non-real) conjugates" : D === 0 ? "real and equal" : sq ? "rational and unequal" : "irrational and unequal";
+      const why = D < 0 ? "$D<0$, so there is no real square root" : D === 0 ? "$D=0$, so both roots are $-\\dfrac{b}{2a}$" : sq ? "$D>0$ and a perfect square ($" + Math.sqrt(D) + "^2$), so the roots are different fractions" : "$D>0$ but not a perfect square, so $\\sqrt D$ is irrational";
+      return {
+        answer: kind,
+        text:
+          "The discriminant $D=b^2-4ac$ decides the nature of the roots. Here $a=" + a + "$, $b=" + b + "$, $c=" + c + "$.\n" +
+          "$D=" + neg(b) + "^2-4(" + a + ")(" + c + ")=" + D + "$: " + why + ". The roots are " + kind + ".",
+      };
+    },
+  },
+  {
+    name: "rectangle width",
+    match: /The length of a rectangle exceeds its width by (\d+) cm and its area is (\d+) cm\$\^2\$\. Find the width\./,
+    solve: (q, m) => {
+      const [k, A] = [+m[1], +m[2]];
+      const w = (-k + Math.sqrt(k * k + 4 * A)) / 2;
+      return {
+        value: w,
+        text:
+          "Let the width be $w$; the length is $w+" + k + "$, so $w(w+" + k + ")=" + A + "$, i.e. $w^2+" + k + "w-" + A + "=0$.\n" +
+          "This factors as $(w-" + w + ")(w+" + (w + k) + ")=0$. A width is positive, so $w=" + w + "$ cm (check: $" + w + "\\times" + (w + k) + "=" + A + "$).",
+      };
+    },
+  },
+  {
+    name: "age product",
+    match: /The product of a boy's age now and his age (\d+) years later is (\d+)\. Find his present age\./,
+    solve: (q, m) => {
+      const [k, P] = [+m[1], +m[2]];
+      const x = (-k + Math.sqrt(k * k + 4 * P)) / 2;
+      return {
+        value: x,
+        text:
+          "Let his age now be $x$: $x(x+" + k + ")=" + P + "$, so $x^2+" + k + "x-" + P + "=0$.\n" +
+          "$(x-" + x + ")(x+" + (x + k) + ")=0$, and an age is positive, so $x=" + x + "$ years (check: $" + x + "\\times" + (x + k) + "=" + P + "$).",
+      };
+    },
+  },
+  {
+    name: "stone returns to ground",
+    match: /A stone thrown upward reaches height \$h=(\d+)t-(\d+)t\^2\$ metres after \$t\$ seconds\. At what time does it return to the ground\?/,
+    solve: (q, m) => {
+      const [u, g] = [+m[1], +m[2]];
+      return {
+        value: u / g,
+        text:
+          "On the ground $h=0$: $" + u + "t-" + g + "t^2=0$, so $t(" + u + "-" + g + "t)=0$.\n" +
+          "$t=0$ is the moment of throwing; the other root, $t=\\dfrac{" + u + "}{" + g + "}=" + u / g + "$ s, is when it lands.",
+      };
+    },
+  },
+  {
+    name: "quadratic formula",
+    match: /Using the quadratic formula, the solutions of \$(\d*)x\^\{2\}([+-]\d+)x([+-]\d+)=0\$ are/,
+    solve: (q, m, ans) => {
+      const [a, b, c] = [m[1] ? +m[1] : 1, +m[2], +m[3]];
+      const D = b * b - 4 * a * c;
+      return {
+        answer: q.options["ABCD".indexOf(q.answer)],
+        check: () => {
+          // both roots of the marked option must satisfy the equation
+          const mm = ans.match(/^x=(?:\\dfrac\{)?(-?\d+)\\pm(\d*)\\sqrt\{(\d+)\}(?:\}\{(\d+)\})?$/);
+          if (!mm) return false;
+          const [p, r, n, d] = [+mm[1], mm[2] ? +mm[2] : 1, +mm[3], mm[4] ? +mm[4] : 1];
+          return [1, -1].every((sg) => { const x = (p + sg * r * Math.sqrt(n)) / d; return Math.abs(a * x * x + b * x + c) < 1e-9; });
+        },
+        text:
+          "$x=\\dfrac{-b\\pm\\sqrt{b^2-4ac}}{2a}$ with $a=" + a + "$, $b=" + b + "$, $c=" + c + "$: $b^2-4ac=" + b * b + "-4(" + a + ")(" + c + ")=" + D + "$.\n" +
+          "$x=\\dfrac{" + -b + "\\pm\\sqrt{" + D + "}}{" + 2 * a + "}$" + (() => { let k = 1; for (let i = 2; i * i <= D; i++) if (D % (i * i) === 0) k = i; return k > 1 ? ", and $\\sqrt{" + D + "}=" + k + "\\sqrt{" + D / (k * k) + "}$" : ""; })() + ". Dividing through: $" + ans + "$.",
+      };
+    },
+  },
+  {
+    name: "sum and product",
+    match: /The sum of two positive numbers is (\d+) and their product is (\d+)\. Find the smaller number\./,
+    solve: (q, m) => {
+      const [S, P] = [+m[1], +m[2]];
+      const r = Math.sqrt(S * S - 4 * P), lo = (S - r) / 2, hi = (S + r) / 2;
+      return {
+        value: lo,
+        text:
+          "Two numbers with sum $" + S + "$ and product $" + P + "$ are the roots of $x^2-" + S + "x+" + P + "=0$.\n" +
+          "$(x-" + lo + ")(x-" + hi + ")=0$, so the numbers are $" + lo + "$ and $" + hi + "$; the smaller is $" + lo + "$.",
+      };
+    },
+  },
+  {
+    name: "polygon diagonals",
+    match: /Find the number of diagonals of a polygon with (\d+) sides\./,
+    solve: (q, m) => {
+      const n = +m[1];
+      return {
+        value: (n * (n - 3)) / 2,
+        text:
+          "Any 2 of the $" + n + "$ vertices give a line segment: $\\binom{" + n + "}{2}=" + (n * (n - 1)) / 2 + "$. Of these, $" + n + "$ are sides.\n" +
+          "Diagonals $=" + (n * (n - 1)) / 2 + "-" + n + "=" + (n * (n - 3)) / 2 + "$ (the formula $\\dfrac{n(n-3)}{2}$).",
+      };
+    },
+  },
+  {
+    name: "P(A or B)",
+    match: /If \$P\(A\)=(\\dfrac\{\d+\}\{\d+\})\$, \$P\(B\)=(\\dfrac\{\d+\}\{\d+\})\$ and \$P\(A\\cap B\)=(\\dfrac\{\d+\}\{\d+\})\$, find \$P\(A\\cup B\)\$\./,
+    solve: (q, m, ans, num) => {
+      const [a, b, c] = [num(m[1]), num(m[2]), num(m[3])];
+      return {
+        value: a + b - c,
+        text:
+          "Addition rule: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$ (the overlap is counted in both, so take it off once).\n" +
+          "$" + m[1] + "+" + m[2] + "-" + m[3] + "=" + ans + "$.",
+      };
+    },
+  },
+  {
+    name: "handshakes",
+    match: /There are (\d+) people at a party and each shakes hands with every other person once\. How many handshakes occur\?/,
+    solve: (q, m) => {
+      const n = +m[1];
+      return { value: (n * (n - 1)) / 2, text: "Each handshake is a choice of 2 people out of " + n + ", order not mattering.\n$\\binom{" + n + "}{2}=\\dfrac{" + n + "\\times" + (n - 1) + "}{2}=" + (n * (n - 1)) / 2 + "$." };
+    },
+  },
+  {
+    name: "circular seating",
+    match: /In how many ways can (\d+) people be seated around a circular table\?/,
+    solve: (q, m) => {
+      const n = +m[1];
+      let f = 1;
+      for (let i = 2; i < n; i++) f *= i;
+      return {
+        value: f,
+        text: "Around a table only the positions relative to each other matter, so fix one person's seat and arrange the rest.\nThe other $" + (n - 1) + "$ can be arranged in $(" + n + "-1)!=" + (n - 1) + "!=" + f + "$ ways.",
+      };
+    },
+  },
+  {
+    name: "books on a shelf",
+    match: /In how many ways can (\d+) different books be arranged on a shelf\?/,
+    solve: (q, m) => {
+      const n = +m[1];
+      let f = 1;
+      for (let i = 2; i <= n; i++) f *= i;
+      return { value: f, text: "The first place has $" + n + "$ choices, the next $" + (n - 1) + "$, and so on down to 1.\n$" + n + "!=" + [...Array(n)].map((_, i) => n - i).join("\\times") + "=" + f + "$." };
+    },
+  },
+  {
+    name: "committee",
+    match: /A committee of (\d+) men and (\d+) women is to be formed from (\d+) men and (\d+) women\. In how many ways can this be done\?/,
+    solve: (q, m) => {
+      const C = (n, r) => { let v = 1; for (let i = 0; i < r; i++) v = (v * (n - i)) / (i + 1); return v; };
+      const [r1, r2, n1, n2] = m.slice(1).map(Number);
+      const a = C(n1, r1), b = C(n2, r2);
+      return {
+        value: a * b,
+        text: "Choose the men and the women separately, then multiply (each choice of men goes with each choice of women).\n$\\binom{" + n1 + "}{" + r1 + "}\\times\\binom{" + n2 + "}{" + r2 + "}=" + a + "\\times" + b + "=" + a * b + "$.",
       };
     },
   },

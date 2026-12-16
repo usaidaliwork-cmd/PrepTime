@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-CE-1009",
+    "topic": "Current Electricity",
+    "subtopic": "electrical power",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A heater designed to operate at 800 W from a 240 V outlet is connected to a 120 V outlet. Assuming its resistance remains constant, what power does it dissipate?",
+    "options": [
+      "400 W",
+      "100 W",
+      "3200 W",
+      "200 W"
+    ],
+    "answer": "D",
+    "solution": "The resistance stays the same: R = V²/P = 240²/800 = 57600/800 = 72 Ω.\nAt 120 V: P' = V'²/R = 120²/72 = 14400/72 = 200 W.\n(Halving the voltage quarters the power; 400 W wrongly halves it.)"
+  },
+  {
+    "id": "PHY-CE-1016",
+    "topic": "Current Electricity",
+    "subtopic": "current electricity quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the potential difference?",
+    "options": [
+      "V = Q/W",
+      "V = W/Q²",
+      "V = WQ",
+      "V = W/Q"
+    ],
+    "answer": "D",
+    "solution": "Potential difference is the work done per unit charge in moving charge between two points.\nSo V = W/Q (1 volt = 1 joule per coulomb)."
+  },
+  {
+    "id": "PHY-CE-1018",
+    "topic": "Current Electricity",
+    "subtopic": "cells in series and parallel",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "4 identical cells, each of internal resistance 0.2 Ω, are connected in parallel. What is the total internal resistance?",
+    "options": [
+      "0.8 Ω",
+      "0.75 Ω",
+      "0.05 Ω",
+      "0.2 Ω"
+    ],
+    "answer": "C",
+    "solution": "Identical cells in parallel act like resistors in parallel: 1/r_total = n/r.\nr_total = r/n = 0.2/4 = 0.05 Ω.\n(0.8 Ω is the series value.)"
+  },
+  {
+    "id": "PHY-CE-1021",
+    "topic": "Current Electricity",
+    "subtopic": "emf and internal resistance",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A battery of emf 6 V and internal resistance 0.2 Ω is connected to a 4 Ω resistor. What current flows?",
+    "options": [
+      "25.2 A",
+      "30 A",
+      "1.5 A",
+      "1.43 A"
+    ],
+    "answer": "D",
+    "solution": "The current flows through the external and the internal resistance in series: I = E/(R + r).\nI = 6/(4 + 0.2) = 6/4.2 ≈ 1.43 A.\n(1.5 A ignores the internal resistance.)"
+  },
+  {
+    "id": "PHY-CE-1024",
+    "topic": "Current Electricity",
+    "subtopic": "series and parallel resistors",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 6 Ω resistor is connected in series with a parallel combination of 6 Ω and 6 Ω. What is the total resistance?",
+    "options": [
+      "9 Ω",
+      "2 Ω",
+      "4 Ω",
+      "18 Ω"
+    ],
+    "answer": "A",
+    "solution": "Two equal resistors in parallel give half of one: (6 × 6)/(6 + 6) = 36/12 = 3 Ω.\nAdd the series resistor: R = 6 + 3 = 9 Ω."
+  },
+  {
+    "id": "PHY-CE-1025",
+    "topic": "Current Electricity",
+    "subtopic": "electrical power",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A device draws 10 A from a 6 V supply. What power does it consume?",
+    "options": [
+      "60 W",
+      "0.6 W",
+      "16 W",
+      "600 W"
+    ],
+    "answer": "A",
+    "solution": "Power is energy per second, and with voltage and current known, P = VI.\nP = 6 × 10 = 60 W (60 joules every second)."
+  },
+  {
+    "id": "PHY-CE-1026",
+    "topic": "Current Electricity",
+    "subtopic": "current in branches",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Resistors of 12 Ω and 20 Ω are connected in parallel across a 60 V battery. What total current is drawn from the battery?",
+    "options": [
+      "5 A",
+      "3 A",
+      "1.88 A",
+      "8 A"
+    ],
+    "answer": "D",
+    "solution": "In parallel each resistor has the full 60 V across it, so find each current and add.\nI₁ = 60/12 = 5 A and I₂ = 60/20 = 3 A, so I = 5 + 3 = 8 A.\n(1.88 A wrongly uses the series total of 32 Ω.)"
+  },
+  {
+    "id": "PHY-CE-1028",
+    "topic": "Current Electricity",
+    "subtopic": "electrical power",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 20 Ω resistor is connected across a 110 V supply. What power does it dissipate?",
+    "options": [
+      "5.5 W",
+      "1210 W",
+      "605 W",
+      "2200 W"
+    ],
+    "answer": "C",
+    "solution": "With V and R known, use P = V²/R.\nP = 110²/20 = 12100/20 = 605 W."
+  },
+  {
+    "id": "PHY-CE-1032",
+    "topic": "Current Electricity",
+    "subtopic": "heating effect",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "An immersion heater rated 1500 W is used to heat 1 kg of water through 20 K. Assuming all the heat goes into the water (c = 4200 J/kg·K), how long does it take?",
+    "options": [
+      "56 s",
+      "0.0179 s",
+      "0.0133 s",
+      "112 s"
+    ],
+    "answer": "A",
+    "solution": "Electrical energy supplied equals the heat taken by the water: Pt = mcΔT.\nmcΔT = 1 × 4200 × 20 = 84000 J.\nt = 84000/1500 = 56 s."
+  },
+  {
+    "id": "PHY-CE-1033",
+    "topic": "Current Electricity",
+    "subtopic": "heating effect",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A heater coil of resistance 20 Ω carries a current of 2 A for 120 s. How much heat is produced?",
+    "options": [
+      "480 J",
+      "4800 J",
+      "9600 J",
+      "0.667 J"
+    ],
+    "answer": "C",
+    "solution": "Joule heating: H = I²Rt.\nH = 2² × 20 × 120 = 4 × 20 × 120 = 80 × 120 = 9600 J.\n(4800 J uses I instead of I².)"
+  },
+  {
+    "id": "PHY-CE-1035",
+    "topic": "Current Electricity",
+    "subtopic": "heating effect",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A heater coil of resistance 10 Ω carries a current of 2 A for 10 s. How much heat is produced?",
+    "options": [
+      "4 J",
+      "40 J",
+      "400 J",
+      "200 J"
+    ],
+    "answer": "C",
+    "solution": "Joule heating: H = I²Rt.\nH = 2² × 10 × 10 = 4 × 100 = 400 J."
+  },
+  {
+    "id": "PHY-CE-1038",
+    "topic": "Current Electricity",
+    "subtopic": "current electricity quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the electrical power?",
+    "options": [
+      "P = I/V",
+      "P = VI",
+      "P = V²I",
+      "P = V/I"
+    ],
+    "answer": "B",
+    "solution": "Power is energy per second. Energy per coulomb is V, and coulombs per second is I.\nSo P = VI (also I²R or V²/R)."
+  },
+  {
+    "id": "PHY-CE-1042",
+    "topic": "Current Electricity",
+    "subtopic": "emf and internal resistance",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A battery of emf 9 V and internal resistance 0.1 Ω delivers current to a 20 Ω resistor. What is its terminal potential difference?",
+    "options": [
+      "896 V",
+      "2.24 V",
+      "17.9 V",
+      "8.96 V"
+    ],
+    "answer": "D",
+    "solution": "First the current: I = E/(R + r) = 9/(20 + 0.1) = 9/20.1 ≈ 0.448 A.\nTerminal p.d.: V = E − Ir = 9 − 0.448 × 0.1 ≈ 9 − 0.045 = 8.96 V (the same as IR = 0.448 × 20)."
+  },
+  {
+    "id": "PHY-CE-1046",
+    "topic": "Current Electricity",
+    "subtopic": "heating effect",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "An immersion heater rated 2000 W is used to heat 2 kg of water through 60 K. Assuming all the heat goes into the water (c = 4200 J/kg·K), how long does it take?",
+    "options": [
+      "126 s",
+      "504 s",
+      "0.00397 s",
+      "252 s"
+    ],
+    "answer": "D",
+    "solution": "Energy supplied equals the heat taken by the water: Pt = mcΔT.\nmcΔT = 2 × 4200 × 60 = 504000 J.\nt = 504000/2000 = 252 s."
+  },
+  {
+    "id": "PHY-CE-1047",
+    "topic": "Current Electricity",
+    "subtopic": "heating effect",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A heater coil of resistance 5 Ω carries a current of 2 A for 60 s. How much heat is produced?",
+    "options": [
+      "0.333 J",
+      "1200 J",
+      "600 J",
+      "240 J"
+    ],
+    "answer": "B",
+    "solution": "Joule heating: H = I²Rt.\nH = 2² × 5 × 60 = 4 × 300 = 1200 J."
+  },
+  {
+    "id": "PHY-CE-1048",
+    "topic": "Current Electricity",
+    "subtopic": "series and parallel resistors",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 5 Ω resistor is connected in series with a parallel combination of 15 Ω and 3 Ω. What is the total resistance?",
+    "options": [
+      "7.5 Ω",
+      "1.67 Ω",
+      "23 Ω",
+      "2.61 Ω"
+    ],
+    "answer": "A",
+    "solution": "Parallel part: (15 × 3)/(15 + 3) = 45/18 = 2.5 Ω.\nAdd the series resistor: R = 5 + 2.5 = 7.5 Ω.\n(23 Ω adds all three in series.)"
+  },
+  {
+    "id": "PHY-CE-1049",
+    "topic": "Current Electricity",
+    "subtopic": "cells in series and parallel",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "3 identical cells, each of emf 1.5 V and internal resistance 0.5 Ω, are connected in series. What is the total emf?",
+    "options": [
+      "4.5 V",
+      "0.5 V",
+      "5 V",
+      "1.5 V"
+    ],
+    "answer": "A",
+    "solution": "In series the emfs of the cells add.\nE_total = nE = 3 × 1.5 = 4.5 V.\n(The internal resistances also add, to 1.5 Ω, but that is not what is asked.)"
+  },
+  {
+    "id": "PHY-CE-1050",
+    "topic": "Current Electricity",
+    "subtopic": "Wheatstone bridge",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A Wheatstone bridge is balanced with P = 100 Ω and Q = 100 Ω in the ratio arms and a known resistance S = 40 Ω. If P/Q = X/S, what is the unknown resistance X?",
+    "options": [
+      "40 Ω",
+      "250 Ω",
+      "13.3 Ω",
+      "80 Ω"
+    ],
+    "answer": "A",
+    "solution": "At balance P/Q = X/S, so X = S × P/Q.\nX = 40 × 100/100 = 40 Ω."
+  },
+  {
+    "id": "PHY-CE-1055",
+    "topic": "Current Electricity",
+    "subtopic": "series and parallel resistors",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Resistors of 12 Ω and 4 Ω are connected in series. What is their equivalent resistance?",
+    "options": [
+      "8 Ω",
+      "48 Ω",
+      "16 Ω",
+      "3 Ω"
+    ],
+    "answer": "C",
+    "solution": "In series, resistances add.\nR = R₁ + R₂ = 12 + 4 = 16 Ω.\n(3 Ω is the parallel value.)"
+  },
+  {
+    "id": "PHY-CE-1058",
+    "topic": "Current Electricity",
+    "subtopic": "Wheatstone bridge",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A Wheatstone bridge is balanced with P = 20 Ω and Q = 20 Ω in the ratio arms and a known resistance S = 40 Ω. If P/Q = X/S, what is the unknown resistance X?",
+    "options": [
+      "80 Ω",
+      "10 Ω",
+      "40 Ω",
+      "0.4 Ω"
+    ],
+    "answer": "C",
+    "solution": "At balance P/Q = X/S, so X = S × P/Q.\nX = 40 × 20/20 = 40 Ω."
+  },
+  {
+    "id": "PHY-CE-1062",
+    "topic": "Current Electricity",
+    "subtopic": "resistivity",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A wire of length L and area A has a resistance of 8 Ω. What is the resistance of a wire of the same material with length 2L and cross-sectional area 0.5A?",
+    "options": [
+      "16 Ω",
+      "4 Ω",
+      "2 Ω",
+      "32 Ω"
+    ],
+    "answer": "D",
+    "solution": "R = ρL/A, so R is proportional to L/A for the same material.\nLength × 2 and area × 0.5 change R by 2/0.5 = 4: R' = 8 × 4 = 32 Ω."
+  },
+  {
+    "id": "PHY-CE-1064",
+    "topic": "Current Electricity",
+    "subtopic": "resistivity",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A wire of length L and area A has a resistance of 8 Ω. What is the resistance of a wire of the same material with length 2L and cross-sectional area 2A?",
+    "options": [
+      "32 Ω",
+      "8 Ω",
+      "0.08 Ω",
+      "16 Ω"
+    ],
+    "answer": "B",
+    "solution": "R = ρL/A, so R is proportional to L/A for the same material.\nLength × 2 and area × 2 change R by 2/2 = 1: R' = 8 Ω (unchanged)."
+  },
+  {
+    "id": "PHY-CE-1066",
+    "topic": "Current Electricity",
+    "subtopic": "current in branches",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Resistors of 4 Ω and 20 Ω are connected in parallel across a 12 V battery. What total current is drawn from the battery?",
+    "options": [
+      "3.6 A",
+      "0.15 A",
+      "0.5 A",
+      "0.6 A"
+    ],
+    "answer": "A",
+    "solution": "In parallel each resistor has the full 12 V across it.\nI₁ = 12/4 = 3 A and I₂ = 12/20 = 0.6 A, so I = 3 + 0.6 = 3.6 A."
+  },
+  {
+    "id": "PHY-CE-1070",
+    "topic": "Current Electricity",
+    "subtopic": "emf and internal resistance",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A cell of emf 3 V and internal resistance 1 Ω is short-circuited. What is the short-circuit current?",
+    "options": [
+      "4 A",
+      "0.333 A",
+      "3 A",
+      "0.143 A"
+    ],
+    "answer": "C",
+    "solution": "Short circuit means the external resistance is zero, so only the internal resistance limits the current.\nI = E/r = 3/1 = 3 A."
+  },
+  {
+    "id": "PHY-CE-1071",
+    "topic": "Current Electricity",
+    "subtopic": "resistivity",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A wire of resistance 5 Ω is stretched uniformly to 2 times its original length (volume constant). What is its new resistance?",
+    "options": [
+      "2.5 Ω",
+      "40 Ω",
+      "1.25 Ω",
+      "20 Ω"
+    ],
+    "answer": "D",
+    "solution": "The volume stays the same, so doubling the length halves the cross-sectional area.\nR = ρL/A changes by 2 × 2 = 4: R' = 5 × 4 = 20 Ω."
+  }
+]

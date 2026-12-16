@@ -1,5 +1,213 @@
 [
   {
+    "id": "MATH-DC-1102",
+    "topic": "Differential Calculus",
+    "subtopic": "Maxima and minima",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the difference between the local maximum and local minimum values of $f(x)=x^{3}+6x^{2}$.",
+    "options": [
+      "$\\dfrac{1}{32}$",
+      "$32$",
+      "$29$",
+      "$-32$"
+    ],
+    "answer": "B",
+    "solution": "$f'(x)=3x^2+12x=3x(x+4)=0$ gives $x=-4$ and $x=0$; $f''=6x+12$ makes $x=-4$ the max and $x=0$ the min.\n$f(-4)=-64+96=32$, $f(0)=0$. Difference $=32$."
+  },
+  {
+    "id": "MATH-DC-1104",
+    "topic": "Differential Calculus",
+    "subtopic": "Maxima and minima",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the local minimum value of $f(x)=x^{3}-12x$.",
+    "options": [
+      "$-18$",
+      "$-13$",
+      "$-32$",
+      "$-16$"
+    ],
+    "answer": "D",
+    "solution": "$f'(x)=3x^2-12=0$ gives $x=\\pm2$. $f''(x)=6x$ is positive at $x=2$, so that is the minimum.\n$f(2)=8-24=-16$."
+  },
+  {
+    "id": "MATH-DC-1106",
+    "topic": "Differential Calculus",
+    "subtopic": "Critical points",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "How many critical points does the function $y=x^{3}+3x-4$ have?",
+    "options": [
+      "$1$",
+      "$0$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": "B",
+    "solution": "Critical points are where $y'=0$.\n$y'=3x^{2}+3=0$ is a quadratic with discriminant $-36$, so it has no real solutions: 0 critical points."
+  },
+  {
+    "id": "MATH-DC-1107",
+    "topic": "Differential Calculus",
+    "subtopic": "Critical points",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "How many critical points does the function $y=x^{3}+9x-3$ have?",
+    "options": [
+      "$1$",
+      "$0$",
+      "$3$",
+      "$2$"
+    ],
+    "answer": "B",
+    "solution": "Critical points are where $y'=0$.\n$y'=3x^{2}+9=0$ is a quadratic with discriminant $-108$, so it has no real solutions: 0 critical points."
+  },
+  {
+    "id": "MATH-DC-1109",
+    "topic": "Differential Calculus",
+    "subtopic": "Derivatives of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left(\\sin\\,4x\\right)$.",
+    "options": [
+      "$4\\cos 4x$",
+      "$\\cos 4x$",
+      "$4\\sin 4x$",
+      "$-4\\sin 4x$"
+    ],
+    "answer": "A",
+    "solution": "Chain rule: $\\dfrac{d}{dx}\\sin(kx)=k\\cos(kx)$, the factor $k$ coming from the derivative of $kx$.\nWith $k=4$: $4\\cos 4x$."
+  },
+  {
+    "id": "MATH-DC-1113",
+    "topic": "Differential Calculus",
+    "subtopic": "Tangents and normals",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the equation of the tangent to $y=-4x^{2}+2$ at $x=2$.",
+    "options": [
+      "$y=-16x+18$",
+      "$y=-16x-14$",
+      "$y=16x+18$",
+      "$y=-16x-46$"
+    ],
+    "answer": "A",
+    "solution": "Point: $y(2)=-14$. Slope: $y'=-8x$, so $y'(2)=-16$.\nTangent: $y-(-14)=-16(x-2)$, which simplifies to $y=-16x+18$."
+  },
+  {
+    "id": "MATH-DC-1114",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Find the rate of change of the volume of a sphere with respect to its radius when $r=3$ cm (in terms of $\\pi$).",
+    "options": [
+      "$72\\pi$",
+      "$9\\pi$",
+      "$40\\pi$",
+      "$36\\pi$"
+    ],
+    "answer": "D",
+    "solution": "$V=\\dfrac43\\pi r^3$, so $\\dfrac{dV}{dr}=4\\pi r^2$ (the surface area).\nAt $r=3$: $4\\pi(9)=36\\pi$ cm$^3$ per cm."
+  },
+  {
+    "id": "MATH-DC-1115",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle moves along a line with displacement $s=3t^{3}+7t^{2}+5t$ metres. Find its acceleration at $t=3$ s.",
+    "options": [
+      "$65$",
+      "$-68$",
+      "$68$",
+      "$67$"
+    ],
+    "answer": "C",
+    "solution": "Velocity $v=\\dfrac{ds}{dt}=9t^{2}+14t+5$, and acceleration $a=\\dfrac{dv}{dt}=18t+14$.\nAt $t=3$: $a=18(3)+14=68$ m/s$^2$."
+  },
+  {
+    "id": "MATH-DC-1120",
+    "topic": "Differential Calculus",
+    "subtopic": "Critical points",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "How many critical points does the function $y=x^{3}-24x+2$ have?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$3$",
+      "$2$"
+    ],
+    "answer": "D",
+    "solution": "Critical points are where $y'=0$.\n$y'=3x^{2}-24=0$ is a quadratic with discriminant $288$, so it has two real solutions: 2 critical points."
+  },
+  {
+    "id": "MATH-DC-1121",
+    "topic": "Differential Calculus",
+    "subtopic": "Critical points",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "How many critical points does the function $y=x^{2}-5x-4$ have?",
+    "options": [
+      "$0$",
+      "$3$",
+      "$1$",
+      "$2$"
+    ],
+    "answer": "C",
+    "solution": "Critical points are where $y'=0$.\n$y'=2x-5=0$ has exactly one solution: 1 critical point."
+  },
+  {
+    "id": "MATH-DC-1122",
+    "topic": "Differential Calculus",
+    "subtopic": "Critical points",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "How many critical points does the function $y=x^{2}-x+2$ have?",
+    "options": [
+      "$2$",
+      "$3$",
+      "$1$",
+      "$0$"
+    ],
+    "answer": "C",
+    "solution": "Critical points are where $y'=0$.\n$y'=2x-1=0$ has exactly one solution: 1 critical point."
+  },
+  {
+    "id": "MATH-DC-1124",
+    "topic": "Differential Calculus",
+    "subtopic": "Critical points",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "How many critical points does the function $y=2x^{2}+5x-1$ have?",
+    "options": [
+      "$3$",
+      "$0$",
+      "$1$",
+      "$2$"
+    ],
+    "answer": "C",
+    "solution": "Critical points are where $y'=0$.\n$y'=4x+5=0$ has exactly one solution: 1 critical point."
+  },
+  {
+    "id": "MATH-DC-1129",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle moves along a line with displacement $s=2t^{3}-3t^{2}$ metres. Find its acceleration at $t=2$ s.",
+    "options": [
+      "$12$",
+      "$20$",
+      "$18$",
+      "$16$"
+    ],
+    "answer": "C",
+    "solution": "Velocity $v=\\dfrac{ds}{dt}=6t^{2}-6t$, and acceleration $a=\\dfrac{dv}{dt}=12t-6$.\nAt $t=2$: $a=12(2)-6=18$ m/s$^2$."
+  },
+  {
     "id": "MATH-DC-1131",
     "topic": "Differential Calculus",
     "subtopic": "Chain rule",
@@ -16,6 +224,38 @@
     "solution": "Chain rule: bring down the power, lower it by one, then multiply by the derivative of the inside.\n$3(5x+2)^{2}\\times(5)=15(5x+2)^{2}$."
   },
   {
+    "id": "MATH-DC-1133",
+    "topic": "Differential Calculus",
+    "subtopic": "Tangents and normals",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the slope of the tangent to $y=-3x^{2}-4x+4$ at $x=2$.",
+    "options": [
+      "$-18$",
+      "$-16$",
+      "$-48$",
+      "$-19$"
+    ],
+    "answer": "B",
+    "solution": "The slope of the tangent is the derivative: $y'=-6x-4$.\nAt $x=2$: $y'(2)=-16$."
+  },
+  {
+    "id": "MATH-DC-1134",
+    "topic": "Differential Calculus",
+    "subtopic": "Derivatives of exponential and logarithmic functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left(3^{x}\\right)$.",
+    "options": [
+      "$3^{x}\\ln 3$",
+      "$x3^{x-1}$",
+      "$3^{x}\\ln x$",
+      "$\\dfrac{3^{x}}{\\ln 3}$"
+    ],
+    "answer": "A",
+    "solution": "Write $3^x=e^{x\\ln 3}$; its derivative is $e^{x\\ln 3}\\cdot\\ln 3$.\nSo $\\dfrac{d}{dx}3^{x}=3^{x}\\ln 3$."
+  },
+  {
     "id": "MATH-DC-1136",
     "topic": "Differential Calculus",
     "subtopic": "Chain rule",
@@ -30,5 +270,133 @@
     ],
     "answer": "D",
     "solution": "Chain rule: bring down the power, lower it by one, then multiply by the derivative of the inside.\n$5(3x+1)^{4}\\times(3)=15(3x+1)^{4}$."
+  },
+  {
+    "id": "MATH-DC-1138",
+    "topic": "Differential Calculus",
+    "subtopic": "Limits",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\displaystyle\\lim_{x\\to0}\\dfrac{e^{2x}-1}{x}$.",
+    "options": [
+      "$6$",
+      "$4$",
+      "$0$",
+      "$2$"
+    ],
+    "answer": "D",
+    "solution": "Put $u=2x$: $\\dfrac{e^{2x}-1}{x}=2\\cdot\\dfrac{e^{u}-1}{u}$, and $u\\to0$ as $x\\to0$.\nSince $\\dfrac{e^u-1}{u}\\to1$, the limit is $2$."
+  },
+  {
+    "id": "MATH-DC-1140",
+    "topic": "Differential Calculus",
+    "subtopic": "Product and quotient rules",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $y=x^{2}(x+5)$, find $\\dfrac{dy}{dx}$ at $x=2$.",
+    "options": [
+      "$32$",
+      "$31$",
+      "$96$",
+      "$30$"
+    ],
+    "answer": "A",
+    "solution": "Product rule: $y'=2x^{1}(x+5)+x^{2}\\cdot1$.\nAt $x=2$: $2(2)^{1}(7)+(2)^{2}=28+4=32$."
+  },
+  {
+    "id": "MATH-DC-1141",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle moves along a line with displacement $s=t^{3}-4t^{2}+4t$ metres. Find its velocity at $t=2$ s.",
+    "options": [
+      "$2$",
+      "$-1$",
+      "$0$",
+      "$1$"
+    ],
+    "answer": "C",
+    "solution": "Velocity $v=\\dfrac{ds}{dt}=3t^{2}-8t+4$.\nAt $t=2$: $v=3(2)^{2}-8(2)+4=0$ m/s."
+  },
+  {
+    "id": "MATH-DC-1143",
+    "topic": "Differential Calculus",
+    "subtopic": "Critical points",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "How many critical points does the function $y=x^{3}+8x+1$ have?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$3$",
+      "$2$"
+    ],
+    "answer": "A",
+    "solution": "Critical points are where $y'=0$.\n$y'=3x^{2}+8=0$ is a quadratic with discriminant $-96$, so it has no real solutions: 0 critical points."
+  },
+  {
+    "id": "MATH-DC-1145",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle moves along a line with displacement $s=3t^{3}-4t^{2}+2t$ metres. Find its acceleration at $t=1$ s.",
+    "options": [
+      "$30$",
+      "$10$",
+      "$11$",
+      "$8$"
+    ],
+    "answer": "B",
+    "solution": "Velocity $v=\\dfrac{ds}{dt}=9t^{2}-8t+2$, and acceleration $a=\\dfrac{dv}{dt}=18t-8$.\nAt $t=1$: $a=18(1)-8=10$ m/s$^2$."
+  },
+  {
+    "id": "MATH-DC-1150",
+    "topic": "Differential Calculus",
+    "subtopic": "Increasing and decreasing functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "For what values of $x$ is $f(x)=x^2-4x+5$ increasing?",
+    "options": [
+      "$x<2$",
+      "$x>-2$",
+      "$x>2$",
+      "$x<4$"
+    ],
+    "answer": "C",
+    "solution": "$f'(x)=2x-4$. The function is increasing where $f'(x)>0$.\n$2x-4>0$ gives $x>2$."
+  },
+  {
+    "id": "MATH-DC-1151",
+    "topic": "Differential Calculus",
+    "subtopic": "Derivatives of exponential and logarithmic functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left(5^{x}\\right)$.",
+    "options": [
+      "$\\dfrac{5^{x}}{\\ln 5}$",
+      "$x5^{x-1}$",
+      "$5^{x}$",
+      "$5^{x}\\ln 5$"
+    ],
+    "answer": "D",
+    "solution": "Write $5^x=e^{x\\ln 5}$; its derivative is $e^{x\\ln 5}\\cdot\\ln 5$.\nSo $\\dfrac{d}{dx}5^{x}=5^{x}\\ln 5$."
+  },
+  {
+    "id": "MATH-DC-1152",
+    "topic": "Differential Calculus",
+    "subtopic": "Product and quotient rules",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $y=x^{3}(x+3)$, find $\\dfrac{dy}{dx}$ at $x=3$.",
+    "options": [
+      "$187$",
+      "$-189$",
+      "$378$",
+      "$189$"
+    ],
+    "answer": "D",
+    "solution": "Product rule: $y'=3x^{2}(x+3)+x^{3}\\cdot1$.\nAt $x=3$: $3(3)^{2}(6)+(3)^{3}=162+27=189$."
   }
 ]

@@ -7,12 +7,16 @@
 //   node question_batches/rewrites/gen.mjs question_batches/rewrites/MATH-hard-02
 //
 // Lists any question that has neither, so it can be added to the .hand.json file.
-import { readFileSync, writeFileSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, existsSync, readdirSync } from "node:fs";
 import { templates, num } from "./templates.mjs";
 
 const base = (process.argv[2] ?? "").replace(/(\.source|\.solutions|\.hand)?\.json$/, "");
 const source = JSON.parse(readFileSync(`${base}.source.json`, "utf8"));
-const hand = existsSync(`${base}.hand.json`) ? JSON.parse(readFileSync(`${base}.hand.json`, "utf8")) : {};
+const read = (f) => (existsSync(f) ? JSON.parse(readFileSync(f, "utf8")) : {});
+// Hand-written solutions: per chunk, plus hand/*.json files keyed by id for any chunk.
+const handDir = new URL("./hand/", import.meta.url);
+const hand = { ...read(`${base}.hand.json`) };
+if (existsSync(handDir)) for (const f of readdirSync(handDir)) Object.assign(hand, read(new URL(f, handDir)));
 const out = {};
 const missing = [];
 let bad = false;
@@ -47,13 +51,13 @@ for (const q of source) {
       return v !== null && Math.abs(v - value) <= 1e-6 * Math.max(1, Math.abs(value));
     };
     ok = close(marked) && q.options.filter(close).length === 1;
-  } else ok = answer === marked;
+  } else ok = answer === marked && (!res.check || res.check());
   if (!ok) {
     console.log(`${q.id}: template "${t.name}" gives ${answer ?? value}, but the marked answer is ${marked}`);
     bad = true;
     continue;
   }
-  out[q.id] = text;
+  out[q.id] = text.replaceAll("{ANS}", marked.replace(/^\$|\$$/g, ""));
 }
 
 for (const q of missing) console.log(`NEEDS HAND: ${q.id} | ${q.question} | ${q.options.join(" / ")} | ans ${q.answer} | ${q.solution}`);

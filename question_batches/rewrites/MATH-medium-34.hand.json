@@ -1,0 +1,11 @@
+{
+  "MATH-TR-1022": "$\\sin4x$ takes every value from $-1$ to $1$, so $5\\sin4x$ runs from $-5$ to $5$.\nSubtracting 1: $y$ runs from $-6$ to $4$, so the minimum is $-6$.",
+  "MATH-TR-1027": "The addition formula is $\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B$.\nCheck with $A=B=45^\\circ$: $\\dfrac12+\\dfrac12=1=\\sin90^\\circ$. (With a minus sign it is $\\sin(A-B)$; the other two are cosine formulas.)",
+  "MATH-TR-1033": "$a\\sin x+b\\cos x$ can be written as $R\\sin(x+\\alpha)$ with $R=\\sqrt{a^2+b^2}$, so its maximum is $R$.\n$R=\\sqrt{21^2+20^2}=\\sqrt{441+400}=\\sqrt{841}=29$.",
+  "MATH-TR-1034": "For $y=a\\cos bx+c$ the amplitude is $|a|$; the shift $c$ and the factor $b$ do not change it.\nHere $a=-2$, so the amplitude is $|-2|=2$.",
+  "MATH-TR-1036": "Write $\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}$.\n$\\dfrac{\\sin\\theta}{\\sin\\theta/\\cos\\theta}=\\sin\\theta\\times\\dfrac{\\cos\\theta}{\\sin\\theta}=\\cos\\theta$.",
+  "MATH-TR-1052": "$\\tan(A-B)=\\dfrac{\\tan A-\\tan B}{1+\\tan A\\tan B}$.\nTop: $\\dfrac12-\\dfrac27=\\dfrac{3}{14}$. Bottom: $1+\\dfrac17=\\dfrac87$.\n$\\dfrac{3}{14}\\div\\dfrac87=\\dfrac{3}{14}\\times\\dfrac78=\\dfrac{3}{16}$.",
+  "MATH-TR-1053": "For $y=a\\cos bx+c$ the amplitude is $|a|$; the $\\dfrac{x}{3}$ changes only the period and the $-1$ only shifts the graph.\nHere $a=4$, so the amplitude is $4$.",
+  "MATH-TR-1059": "Write $\\cot^2\\theta=\\dfrac{\\cos^2\\theta}{\\sin^2\\theta}$ and take out $\\cos^2\\theta$: $\\cos^2\\theta\\left(\\dfrac{1}{\\sin^2\\theta}-1\\right)$.\n$\\dfrac{1-\\sin^2\\theta}{\\sin^2\\theta}=\\dfrac{\\cos^2\\theta}{\\sin^2\\theta}=\\cot^2\\theta$, so the result is $\\cot^2\\theta\\cos^2\\theta$.",
+  "MATH-TR-1066": "$\\cos3x$ runs from $-1$ to $1$, so $-3\\cos3x$ runs from $-3$ to $3$.\nAdding 3: $y$ runs from $0$ to $6$, so the maximum is $6$ (when $\\cos3x=-1$)."
+}
