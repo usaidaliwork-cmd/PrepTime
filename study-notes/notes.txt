@@ -1,0 +1,334 @@
+# Mathematics | #1d4ed8
+> Maths is the largest part of the engineering entry test. Learn the formulas until you can use them without thinking, and practise without a calculator: the numbers are chosen to work out by hand.
+
+## Trigonometry | high
+> Identities, compound and double angles, graphs and periods, solving equations, inverse functions and solving triangles.
+- $\sin^2\theta+\cos^2\theta=1$, $\;1+\tan^2\theta=\sec^2\theta$, $\;1+\cot^2\theta=\csc^2\theta$
+- Standard values: $\sin30^\circ=\frac12$, $\sin45^\circ=\frac1{\sqrt2}$, $\sin60^\circ=\frac{\sqrt3}2$; $\tan30^\circ=\frac1{\sqrt3}$, $\tan45^\circ=1$, $\tan60^\circ=\sqrt3$
+- $\sin(A\pm B)=\sin A\cos B\pm\cos A\sin B$; $\;\cos(A\pm B)=\cos A\cos B\mp\sin A\sin B$
+- $\tan(A\pm B)=\dfrac{\tan A\pm\tan B}{1\mp\tan A\tan B}$
+- $\sin2A=2\sin A\cos A$; $\;\cos2A=\cos^2A-\sin^2A=1-2\sin^2A=2\cos^2A-1$; $\;\tan2A=\dfrac{2\tan A}{1-\tan^2A}$
+- $\sin3A=3\sin A-4\sin^3A$; $\;\cos3A=4\cos^3A-3\cos A$
+- Half angles: $\sin^2\frac A2=\frac{1-\cos A}2$, $\;\cos^2\frac A2=\frac{1+\cos A}2$
+- Sum to product: $\sin C+\sin D=2\sin\frac{C+D}2\cos\frac{C-D}2$; $\;\cos C+\cos D=2\cos\frac{C+D}2\cos\frac{C-D}2$; $\;\cos C-\cos D=-2\sin\frac{C+D}2\sin\frac{C-D}2$
+- Period of $\sin x$, $\cos x$ is $2\pi$, of $\tan x$ is $\pi$; $\;y=a\sin(bx+c)$ has amplitude $|a|$ and period $\frac{2\pi}{|b|}$
+- $a\sin x+b\cos x$ ranges from $-\sqrt{a^2+b^2}$ to $\sqrt{a^2+b^2}$
+- General solutions: $\sin x=\sin\alpha\Rightarrow x=n\pi+(-1)^n\alpha$; $\;\cos x=\cos\alpha\Rightarrow x=2n\pi\pm\alpha$; $\;\tan x=\tan\alpha\Rightarrow x=n\pi+\alpha$
+- Inverse ranges: $\sin^{-1}x\in[-\frac\pi2,\frac\pi2]$, $\cos^{-1}x\in[0,\pi]$, $\tan^{-1}x\in(-\frac\pi2,\frac\pi2)$; $\;\sin^{-1}x+\cos^{-1}x=\frac\pi2$
+- $\tan^{-1}x+\tan^{-1}y=\tan^{-1}\dfrac{x+y}{1-xy}$ (for $xy<1$)
+- Law of sines $\dfrac a{\sin A}=\dfrac b{\sin B}=\dfrac c{\sin C}=2R$; $\;$ law of cosines $a^2=b^2+c^2-2bc\cos A$
+- Triangle area $\frac12ab\sin C$; Heron $\Delta=\sqrt{s(s-a)(s-b)(s-c)}$ with $s=\frac{a+b+c}2$; $\;r=\frac\Delta s$, $\;R=\frac{abc}{4\Delta}$
+- Radians: $\pi\text{ rad}=180^\circ$; arc $s=r\theta$; sector area $\frac12r^2\theta$
+! Signs by quadrant (All, Sin, Tan, Cos are positive in quadrants I, II, III, IV). Check the quadrant before choosing a sign.
+
+## Conic Sections | high
+> Circles, parabolas, ellipses and hyperbolas: standard forms, foci, directrices, eccentricity and tangents.
+- Circle $(x-h)^2+(y-k)^2=r^2$; $\;x^2+y^2+2gx+2fy+c=0$ has centre $(-g,-f)$ and $r=\sqrt{g^2+f^2-c}$
+- Tangent to $x^2+y^2=r^2$ at $(x_1,y_1)$: $xx_1+yy_1=r^2$
+- $y=mx+c$ touches $x^2+y^2=r^2$ when $c^2=r^2(1+m^2)$, touches $y^2=4ax$ when $c=\frac am$
+- Parabola $y^2=4ax$: focus $(a,0)$, directrix $x=-a$, latus rectum $4a$. $\;x^2=4ay$: focus $(0,a)$, directrix $y=-a$
+- Ellipse $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ $(a>b)$: $c^2=a^2-b^2$, foci $(\pm c,0)$, $e=\frac ca<1$, major axis $2a$, minor axis $2b$, latus rectum $\frac{2b^2}a$
+- Hyperbola $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$: $c^2=a^2+b^2$, foci $(\pm c,0)$, $e=\frac ca>1$, asymptotes $y=\pm\frac bax$, transverse axis $2a$
+- Eccentricity: circle $e=0$, ellipse $0<e<1$, parabola $e=1$, hyperbola $e>1$
+- Directrices of an ellipse or hyperbola: $x=\pm\frac ae$
+! In an ellipse, the larger denominator decides the major axis. If it is under $y^2$, the foci are on the $y$-axis.
+
+## Differential Calculus | high
+> Limits, rules of differentiation, rates of change, tangents and normals, maxima and minima.
+- $\lim\limits_{x\to0}\frac{\sin x}x=1$, $\;\lim\limits_{x\to0}\frac{e^x-1}x=1$, $\;\lim\limits_{x\to0}\frac{a^x-1}x=\ln a$, $\;\lim\limits_{x\to a}\frac{x^n-a^n}{x-a}=na^{n-1}$, $\;\lim\limits_{n\to\infty}\left(1+\frac1n\right)^n=e$
+- $\frac d{dx}x^n=nx^{n-1}$, $\;\frac d{dx}e^x=e^x$, $\;\frac d{dx}a^x=a^x\ln a$, $\;\frac d{dx}\ln x=\frac1x$
+- $\frac d{dx}\sin x=\cos x$, $\;\frac d{dx}\cos x=-\sin x$, $\;\frac d{dx}\tan x=\sec^2x$, $\;\frac d{dx}\sec x=\sec x\tan x$, $\;\frac d{dx}\cot x=-\csc^2x$
+- $\frac d{dx}\sin^{-1}x=\frac1{\sqrt{1-x^2}}$, $\;\frac d{dx}\cos^{-1}x=-\frac1{\sqrt{1-x^2}}$, $\;\frac d{dx}\tan^{-1}x=\frac1{1+x^2}$
+- Product $(uv)'=u'v+uv'$; $\;$ quotient $\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}$; $\;$ chain $\frac{dy}{dx}=\frac{dy}{du}\cdot\frac{du}{dx}$
+- Parametric: $\frac{dy}{dx}=\frac{dy/dt}{dx/dt}$. Implicit: differentiate both sides, treating $y$ as a function of $x$
+- Tangent at $(x_1,y_1)$: $y-y_1=m(x-x_1)$ with $m=f'(x_1)$; the normal has slope $-\frac1m$
+- Critical points where $f'(x)=0$: maximum if $f''<0$, minimum if $f''>0$. $f$ increases where $f'>0$
+- Motion: $v=\frac{ds}{dt}$, $\;a=\frac{dv}{dt}=\frac{d^2s}{dt^2}$
+- Series: $e^x=1+x+\frac{x^2}{2!}+\cdots$, $\;\sin x=x-\frac{x^3}{3!}+\cdots$, $\;\cos x=1-\frac{x^2}{2!}+\cdots$
+! A $\frac00$ limit needs work first: factorise, use a standard limit, or apply L'Hôpital's rule.
+
+## Integral Calculus | high
+> Standard integrals, substitution, integration by parts, definite integrals and area under curves.
+- $\int x^n\,dx=\frac{x^{n+1}}{n+1}+C$ $(n\ne-1)$, $\;\int\frac1x\,dx=\ln|x|+C$, $\;\int e^{ax}dx=\frac{e^{ax}}a+C$, $\;\int a^xdx=\frac{a^x}{\ln a}+C$
+- $\int\sin ax\,dx=-\frac{\cos ax}a$, $\;\int\cos ax\,dx=\frac{\sin ax}a$, $\;\int\sec^2x\,dx=\tan x$, $\;\int\tan x\,dx=\ln|\sec x|$
+- $\int\frac{dx}{\sqrt{a^2-x^2}}=\sin^{-1}\frac xa$, $\;\int\frac{dx}{a^2+x^2}=\frac1a\tan^{-1}\frac xa$, $\;\int\frac{dx}{x^2-a^2}=\frac1{2a}\ln\left|\frac{x-a}{x+a}\right|$
+- $\int\frac{f'(x)}{f(x)}dx=\ln|f(x)|+C$; $\;\int e^x[f(x)+f'(x)]\,dx=e^xf(x)+C$
+- By parts: $\int u\,dv=uv-\int v\,du$. Choose $u$ in the order Log, Inverse trig, Algebraic, Trig, Exponential
+- $\int_a^bf(x)\,dx=F(b)-F(a)$; $\;\int_a^bf=-\int_b^af$; $\;\int_a^bf+\int_b^cf=\int_a^cf$; $\;\int_a^bkf=k\int_a^bf$
+- $\int_0^af(x)\,dx=\int_0^af(a-x)\,dx$; $\;\int_{-a}^af=0$ for odd $f$ and $2\int_0^af$ for even $f$
+- Area under $y=f(x)$: $\int_a^b|y|\,dx$; between curves: $\int_a^b(f-g)\,dx$ where $f\ge g$
+- Motion: $v=\int a\,dt$, $\;s=\int v\,dt$
+! Area is never negative: split the interval where the curve crosses the $x$-axis.
+
+## Functions & Graphs | high
+> Domain and range, composition, inverses, even and odd functions, graph transformations, absolute value.
+- Domain rules: a denominator cannot be $0$; inside $\sqrt{\ }$ must be $\ge0$; inside $\ln$ must be $>0$
+- $(f\circ g)(x)=f(g(x))$, and in general $f\circ g\ne g\circ f$
+- Inverse: write $y=f(x)$, solve for $x$, then swap $x$ and $y$. Only one-to-one functions have inverses; $f(f^{-1}(x))=x$
+- Even: $f(-x)=f(x)$ (symmetric in the $y$-axis). Odd: $f(-x)=-f(x)$ (symmetric about the origin)
+- Shifts: $f(x)+k$ moves up $k$; $f(x-h)$ moves right $h$; $-f(x)$ reflects in the $x$-axis; $f(-x)$ reflects in the $y$-axis
+- $|x-a|<b\iff a-b<x<a+b$; $\;|x-a|>b\iff x<a-b$ or $x>a+b$
+- $y=ax^2+bx+c$: vertex at $x=-\frac b{2a}$, opens upward if $a>0$; $y$-intercept $c$
+- $y=\frac1{x-h}+k$: vertical asymptote $x=h$, horizontal asymptote $y=k$
+- Ranges: $x^2+c$ and $|x|+c$ give $[c,\infty)$; $\sqrt x+c$ gives $[c,\infty)$; $\frac1x+c$ gives $\mathbb R\setminus\{c\}$; a sloping line gives $\mathbb R$
+
+## Sequences & Series | medium
+- AP: $a_n=a+(n-1)d$, $\;S_n=\frac n2[2a+(n-1)d]=\frac n2(a+l)$, arithmetic mean $\frac{a+b}2$
+- GP: $a_n=ar^{n-1}$, $\;S_n=\frac{a(1-r^n)}{1-r}$, $\;S_\infty=\frac a{1-r}$ for $|r|<1$, geometric mean $\sqrt{ab}$
+- HP: the reciprocals form an AP; harmonic mean $\frac{2ab}{a+b}$. For positive $a,b$: $A\ge G\ge H$ and $G^2=AH$
+- $\sum k=\frac{n(n+1)}2$, $\;\sum k^2=\frac{n(n+1)(2n+1)}6$, $\;\sum k^3=\left[\frac{n(n+1)}2\right]^2$
+! A recurring decimal is an infinite GP: $0.\overline3=\frac3{10}+\frac3{100}+\cdots=\frac13$.
+
+## Straight Lines | medium
+- Distance $\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$; midpoint $\left(\frac{x_1+x_2}2,\frac{y_1+y_2}2\right)$
+- Point dividing in ratio $m:n$: $\left(\frac{mx_2+nx_1}{m+n},\frac{my_2+ny_1}{m+n}\right)$; centroid $\left(\frac{x_1+x_2+x_3}3,\frac{y_1+y_2+y_3}3\right)$
+- Slope $m=\frac{y_2-y_1}{x_2-x_1}=\tan\theta$; for $ax+by+c=0$, $m=-\frac ab$
+- Forms: $y=mx+c$; $\;y-y_1=m(x-x_1)$; $\;\frac xa+\frac yb=1$; $\;x\cos\alpha+y\sin\alpha=p$
+- Parallel: $m_1=m_2$. Perpendicular: $m_1m_2=-1$. Angle: $\tan\theta=\left|\frac{m_1-m_2}{1+m_1m_2}\right|$
+- Point to line: $\frac{|ax_1+by_1+c|}{\sqrt{a^2+b^2}}$; between parallel lines: $\frac{|c_1-c_2|}{\sqrt{a^2+b^2}}$
+- Triangle area $\frac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|$; area $0$ means the points are collinear
+
+## Complex Numbers & Number Systems | medium
+- $i^2=-1$; powers of $i$ repeat every four: $i,-1,-i,1$
+- $z=a+bi$: $|z|=\sqrt{a^2+b^2}$, $\;\bar z=a-bi$, $\;z\bar z=|z|^2$, $\;\arg z=\tan^{-1}\frac ba$ (check the quadrant)
+- To divide, multiply top and bottom by the conjugate of the bottom
+- Polar form $z=r(\cos\theta+i\sin\theta)$; De Moivre: $(\cos\theta+i\sin\theta)^n=\cos n\theta+i\sin n\theta$
+- $|z_1z_2|=|z_1||z_2|$, $\;\arg(z_1z_2)=\arg z_1+\arg z_2$
+- Cube roots of unity $1,\omega,\omega^2$: $\omega^3=1$ and $1+\omega+\omega^2=0$
+- Rational numbers are terminating or recurring decimals; $\sqrt2$, $\pi$ and $e$ are irrational
+
+## Matrices & Determinants | medium
+- For $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$: $|A|=ad-bc$, $\;A^{-1}=\frac1{|A|}\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$
+- $A^{-1}=\frac{\operatorname{adj}A}{|A|}$, which exists only when $|A|\ne0$ (non-singular)
+- $(AB)^T=B^TA^T$, $\;(AB)^{-1}=B^{-1}A^{-1}$, and in general $AB\ne BA$
+- For an $n\times n$ matrix: $|kA|=k^n|A|$, $\;|AB|=|A||B|$, $\;|A^T|=|A|$, $\;|A^{-1}|=\frac1{|A|}$, $\;|\operatorname{adj}A|=|A|^{n-1}$
+- Swapping two rows changes the sign of $|A|$; two equal rows make $|A|=0$
+- Cramer's rule: $x=\frac{D_x}D$, $y=\frac{D_y}D$; a unique solution needs $D\ne0$
+- Symmetric $A^T=A$; skew-symmetric $A^T=-A$ (its diagonal is all zeros)
+
+## Vectors | medium
+- $|\vec a|=\sqrt{a_1^2+a_2^2+a_3^2}$; unit vector $\hat a=\frac{\vec a}{|\vec a|}$; direction cosines satisfy $\cos^2\alpha+\cos^2\beta+\cos^2\gamma=1$
+- $\vec a\cdot\vec b=|\vec a||\vec b|\cos\theta=a_1b_1+a_2b_2+a_3b_3$; perpendicular when $\vec a\cdot\vec b=0$
+- $|\vec a\times\vec b|=|\vec a||\vec b|\sin\theta$ is the parallelogram's area (triangle: half of it); parallel when $\vec a\times\vec b=\vec0$
+- $\hat i\times\hat j=\hat k$, $\;\hat j\times\hat k=\hat i$, $\;\hat k\times\hat i=\hat j$, $\;\vec a\times\vec b=-\vec b\times\vec a$
+- Projection of $\vec a$ on $\vec b$: $\frac{\vec a\cdot\vec b}{|\vec b|}$; work $W=\vec F\cdot\vec d$
+- Scalar triple product (a $3\times3$ determinant) is the volume of a parallelepiped; $0$ means the vectors are coplanar
+
+## Permutations, Combinations & Probability | medium
+- $n!=n(n-1)\cdots1$, $0!=1$; $\;{}^nP_r=\frac{n!}{(n-r)!}$; $\;{}^nC_r=\frac{n!}{r!(n-r)!}={}^nC_{n-r}$
+- Order matters (arrangements, codes): use $P$. Order does not matter (teams, selections): use $C$
+- $n$ objects in a circle: $(n-1)!$; a necklace that can be flipped: $\frac{(n-1)!}2$
+- Arrangements with repeated items: $\frac{n!}{p!\,q!\cdots}$
+- $P(A)=\frac{\text{favourable outcomes}}{\text{total outcomes}}$, $\;P(\bar A)=1-P(A)$
+- $P(A\cup B)=P(A)+P(B)-P(A\cap B)$; independent: $P(A\cap B)=P(A)P(B)$; $\;P(A|B)=\frac{P(A\cap B)}{P(B)}$
+! "At least one" is usually quickest as $1-P(\text{none})$.
+
+## Induction & Binomial Theorem | medium
+- Induction: prove $P(1)$; assume $P(k)$; use it to prove $P(k+1)$
+- $(a+b)^n=\sum_{r=0}^n{}^nC_r\,a^{n-r}b^r$, which has $n+1$ terms
+- General term $T_{r+1}={}^nC_r\,a^{n-r}b^r$; for even $n$ the middle term is $T_{\frac n2+1}$
+- Sum of all coefficients: put $x=1$; $\;\sum_r{}^nC_r=2^n$
+- $(1+x)^n=1+nx+\frac{n(n-1)}{2!}x^2+\cdots$ for any $n$ when $|x|<1$; for small $x$, $(1+x)^n\approx1+nx$
+! For the term independent of $x$, set the power of $x$ in $T_{r+1}$ equal to zero.
+
+## Quadratic & Polynomial Equations | medium
+- $x=\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}$, discriminant $D=b^2-4ac$
+- $D>0$: two real roots; $D=0$: equal roots; $D<0$: complex roots; $D$ a perfect square: rational roots
+- $\alpha+\beta=-\frac ba$, $\;\alpha\beta=\frac ca$; the equation with roots $\alpha,\beta$ is $x^2-(\alpha+\beta)x+\alpha\beta=0$
+- $\alpha^2+\beta^2=(\alpha+\beta)^2-2\alpha\beta$; $\;(\alpha-\beta)^2=(\alpha+\beta)^2-4\alpha\beta$
+- Remainder theorem: $p(x)\div(x-a)$ leaves $p(a)$. Factor theorem: $(x-a)$ is a factor when $p(a)=0$
+- Cubic $ax^3+bx^2+cx+d=0$: sum of roots $-\frac ba$, product of roots $-\frac da$
+
+## Algebra & Basic Maths | medium
+> Quick marks if you are fluent: indices, logs, sets, ratio, percentages and basic mensuration.
+- Indices: $a^ma^n=a^{m+n}$, $\;(a^m)^n=a^{mn}$, $\;a^0=1$, $\;a^{-n}=\frac1{a^n}$, $\;a^{1/n}=\sqrt[n]a$
+- Logs: $\log mn=\log m+\log n$, $\;\log\frac mn=\log m-\log n$, $\;\log m^n=n\log m$, $\;\log_ab=\frac{\log b}{\log a}$
+- Sets: $n(A\cup B)=n(A)+n(B)-n(A\cap B)$; De Morgan $(A\cup B)'=A'\cap B'$; a set of $n$ elements has $2^n$ subsets
+- Variation: direct $y=kx$, inverse $y=\frac kx$. Percentage change $=\frac{\text{change}}{\text{original}}\times100\%$
+- Pythagoras $a^2+b^2=c^2$; polygon angle sum $(n-2)\times180^\circ$; number of diagonals $\frac{n(n-3)}2$
+- Circle: area $\pi r^2$, circumference $2\pi r$. Sphere: $V=\frac43\pi r^3$, $A=4\pi r^2$. Cylinder $V=\pi r^2h$. Cone $V=\frac13\pi r^2h$
+
+## Linear Programming | low
+- Draw each inequality as a line and shade the side that satisfies it; the common region is the feasible region
+- The maximum and minimum of the objective function occur at corner points: test every corner
+- Remember the non-negative conditions $x\ge0$, $y\ge0$
+! To decide which side to shade, test the origin $(0,0)$ when the line does not pass through it.
+
+## Logic | low
+- $p\to q$ is false only when $p$ is true and $q$ is false
+- Converse $q\to p$; inverse $\neg p\to\neg q$; contrapositive $\neg q\to\neg p$ (the only one equivalent to the original)
+- De Morgan: $\neg(p\wedge q)\equiv\neg p\vee\neg q$, $\;\neg(p\vee q)\equiv\neg p\wedge\neg q$
+- Tautology: always true. Contradiction: always false
+
+# Physics | #b45309
+> Know each formula, its units, and what every symbol means. Use $g=9.8\text{ m/s}^2$ or $10\text{ m/s}^2$, whichever the question gives, and convert to SI units (m, kg, s, K) before substituting.
+
+## Oscillations & Waves | high
+- SHM: $a=-\omega^2x$, $\;x=A\sin\omega t$, $\;v=\omega\sqrt{A^2-x^2}$, $\;v_{max}=A\omega$, $\;a_{max}=A\omega^2$
+- $\omega=2\pi f=\frac{2\pi}T$; spring $T=2\pi\sqrt{\frac mk}$; simple pendulum $T=2\pi\sqrt{\frac Lg}$
+- Total energy $E=\frac12kA^2$; KE is largest at the mean position, PE at the extremes
+- $v=f\lambda$; wave on a string $v=\sqrt{\frac T\mu}$; string fixed at both ends $f_n=\frac{nv}{2L}$
+- Pipe open at both ends $f_n=\frac{nv}{2L}$ (all harmonics); closed at one end $f_n=\frac{nv}{4L}$, $n=1,3,5,\ldots$
+- Speed of sound in air $v\approx331+0.6\,\theta$ m/s ($\theta$ in °C); beats $f_b=|f_1-f_2|$
+- Doppler: source approaching gives a higher pitch, moving away a lower pitch
+- Sound level $\beta=10\log\frac I{I_0}$ dB; intensity $I=\frac PA$
+- Resonance: driving frequency equals natural frequency, so the amplitude is largest
+! In SHM the acceleration always points opposite to the displacement.
+
+## Modern & Nuclear Physics | high
+- Photon $E=hf=\frac{hc}\lambda$; shortcut $E(\text{eV})\approx\frac{1240}{\lambda(\text{nm})}$; $1\text{ eV}=1.6\times10^{-19}$ J
+- Photoelectric: $K_{max}=hf-\phi=eV_s$, $\;\phi=hf_0$. Below $f_0$ no electrons are emitted, however bright the light
+- de Broglie $\lambda=\frac hp=\frac h{mv}=\frac h{\sqrt{2mK}}$; uncertainty $\Delta x\,\Delta p\ge\frac h{4\pi}$
+- Compton shift $\Delta\lambda=\frac h{m_ec}(1-\cos\theta)$; X-ray cut-off $\lambda_{min}=\frac{hc}{eV}$
+- Bohr hydrogen: $E_n=-\frac{13.6}{n^2}$ eV, $r_n\propto n^2$; emitted photon $hf=E_i-E_f$
+- Relativity: $\gamma=\frac1{\sqrt{1-v^2/c^2}}$; time dilation $t=\gamma t_0$; length contraction $L=L_0\sqrt{1-v^2/c^2}$; $E=mc^2$
+- Decay: $N=N_0e^{-\lambda t}=N_0\left(\frac12\right)^{t/T_{1/2}}$, $\;T_{1/2}=\frac{0.693}\lambda$, activity $A=\lambda N$
+- Binding energy $=\Delta m\,c^2$ ($1\text{ u}\to931$ MeV). Alpha: $A-4$, $Z-2$; beta-minus: $Z+1$; gamma: no change
+- Dose: absorbed $D=\frac Em$ (Gy); equivalent dose $H=D\times\text{RBE}$ (Sv)
+
+## Current Electricity | high
+- $I=\frac Qt$, $\;V=IR$, $\;R=\frac{\rho L}A$, $\;R_t=R_0(1+\alpha\Delta T)$, conductance $G=\frac1R$
+- Series $R=R_1+R_2+\cdots$; parallel $\frac1R=\frac1{R_1}+\frac1{R_2}+\cdots$ (two resistors: $\frac{R_1R_2}{R_1+R_2}$)
+- $P=VI=I^2R=\frac{V^2}R$; energy $W=Pt$; heat $H=I^2Rt$; $1\text{ kWh}=3.6\times10^6$ J
+- emf: $E=V+Ir$, $\;I=\frac E{R+r}$; short circuit $I=\frac Er$; most power reaches the load when $R=r$
+- Kirchhoff: junction rule $\Sigma I=0$ (charge); loop rule $\Sigma\varepsilon=\Sigma IR$ (energy)
+- Wheatstone bridge balanced when $\frac PQ=\frac RS$; RC time constant $\tau=RC$
+- A wire stretched to $n$ times its length (same volume) has $n^2$ times the resistance
+! Cells in series: emfs add. Identical cells in parallel: same emf, internal resistance $\frac rn$.
+
+## Magnetism & Electromagnetic Induction | high
+- Force on a charge $F=qvB\sin\theta$; on a wire $F=BIL\sin\theta$; circular path radius $r=\frac{mv}{qB}$
+- Velocity selector $v=\frac EB$; torque on a coil $\tau=NIAB\cos\alpha$ ($\alpha$ = angle between the coil's plane and $B$)
+- Long wire $B=\frac{\mu_0I}{2\pi r}$; centre of a coil $B=\frac{\mu_0NI}{2R}$; solenoid $B=\mu_0nI$; $\;\mu_0=4\pi\times10^{-7}$ T·m/A
+- Flux $\Phi=BA\cos\theta$; Faraday $\varepsilon=-N\frac{\Delta\Phi}{\Delta t}$; Lenz: the induced current opposes the change
+- Motional emf $\varepsilon=BLv$; generator peak emf $\varepsilon_0=NBA\omega$
+- Self-induction $\varepsilon=-L\frac{\Delta I}{\Delta t}$; energy stored $U=\frac12LI^2$
+- Ideal transformer $\frac{V_s}{V_p}=\frac{N_s}{N_p}=\frac{I_p}{I_s}$
+
+## Electrostatics | high
+- Coulomb $F=\frac{kq_1q_2}{r^2}$, $k=9\times10^9$ N·m²/C²; $\;E=\frac Fq=\frac{kq}{r^2}$; $\;V=\frac{kq}r$
+- Work $W=qV$; uniform field $E=\frac Vd$; Gauss's law $\Phi=\frac Q{\varepsilon_0}$; flux $\Phi=EA\cos\theta$
+- Capacitance $C=\frac QV$; parallel plates $C=\frac{\varepsilon_0A}d$; with a dielectric $C=\frac{\varepsilon_r\varepsilon_0A}d$
+- Series $\frac1C=\frac1{C_1}+\frac1{C_2}$; parallel $C=C_1+C_2$ (the reverse of resistors)
+- Energy $U=\frac12CV^2=\frac12QV=\frac{Q^2}{2C}$
+- Charging: $q=q_0(1-e^{-t/RC})$; Millikan's oil drop: $qE=mg$
+! Doubling the distance makes the force $\frac14$ but the potential only $\frac12$.
+
+## Optics & EM Waves | medium
+- $n=\frac cv$; Snell $n_1\sin\theta_1=n_2\sin\theta_2$; critical angle $\sin\theta_c=\frac1n$
+- Lens or mirror $\frac1f=\frac1u+\frac1v$; magnification $m=\frac vu=\frac{h_i}{h_o}$; power $P=\frac1f$ (dioptres, $f$ in metres)
+- Young's double slit: fringe spacing $\Delta y=\frac{\lambda L}d$; bright fringes where path difference $=m\lambda$
+- Grating $d\sin\theta=m\lambda$; Bragg $2d\sin\theta=n\lambda$; Malus $I=I_0\cos^2\theta$
+- EM waves: $c=f\lambda$, $E=cB$. In order of rising frequency: radio, microwave, infrared, visible, UV, X-ray, gamma
+- Telescope magnification $\frac{f_o}{f_e}$; simple magnifier $1+\frac df$
+! A convex mirror always gives a small upright image (wide view); a concave mirror magnifies an object inside $f$.
+
+## Work, Energy & Power | medium
+- $W=Fd\cos\theta$ (the area under an $F$–$x$ graph); $\;KE=\frac12mv^2=\frac{p^2}{2m}$; $\;PE=mgh$; spring $U=\frac12kx^2$
+- Work–energy theorem $W_{net}=\Delta KE$; with no friction $mgh=\frac12mv^2$, so $v=\sqrt{2gh}$
+- Power $P=\frac Wt=Fv$; efficiency $=\frac{\text{useful output}}{\text{input}}\times100\%$
+
+## Kinematics | medium
+- $v=u+at$, $\;s=ut+\frac12at^2$, $\;v^2=u^2+2as$, $\;s=\frac{u+v}2t$
+- Vertical throw: maximum height $H=\frac{u^2}{2g}$, time up and down $\frac{2u}g$
+- Projectile: $R=\frac{u^2\sin2\theta}g$ (largest at $45^\circ$), $\;H=\frac{u^2\sin^2\theta}{2g}$, $\;T=\frac{2u\sin\theta}g$
+- Horizontal launch from height $h$: time $t=\sqrt{\frac{2h}g}$, range $=ut$
+- Graphs: slope of $s$–$t$ is velocity; slope of $v$–$t$ is acceleration; area under $v$–$t$ is displacement
+- Equal distances at speeds $v_1,v_2$: average speed $\frac{2v_1v_2}{v_1+v_2}$ (not the simple average)
+- Relative speed: add for bodies moving towards each other, subtract for the same direction
+
+## Dynamics & Momentum | medium
+- $F=ma$; $\;p=mv$; impulse $J=F\Delta t=\Delta p$; weight $W=mg$
+- No external force: $m_1u_1+m_2u_2=m_1v_1+m_2v_2$; gun recoil $MV=mv$
+- Elastic collision: KE also conserved. Bodies that stick: $v=\frac{m_1u_1+m_2u_2}{m_1+m_2}$
+- Friction $f=\mu N$. Incline: $mg\sin\theta$ along, $mg\cos\theta$ into the slope; smooth slope $a=g\sin\theta$
+- Lift: accelerating up $N=m(g+a)$, down $N=m(g-a)$, free fall $N=0$
+- Blocks joined on a smooth table: $a=\frac F{m_1+m_2}$; string tension pulls only the blocks behind it
+
+## Heat & Thermodynamics | medium
+- $Q=mc\Delta T$; latent heat $Q=mL$; expansion $\Delta L=\alpha L\Delta T$, area $\beta=2\alpha$, volume $\gamma=3\alpha$
+- $PV=nRT$; Boyle $P_1V_1=P_2V_2$; Charles $\frac{V_1}{T_1}=\frac{V_2}{T_2}$; kelvin $T=\theta+273$
+- Kinetic theory: $P=\frac13\rho\overline{v^2}$; average KE per molecule $\frac32kT$
+- First law $\Delta U=Q-W$ ($W$ done by the gas); isothermal $\Delta U=0$; adiabatic $Q=0$; work $W=P\Delta V$
+- Carnot efficiency $\eta=1-\frac{T_c}{T_h}$; refrigerator $\text{COP}=\frac{T_c}{T_h-T_c}$
+- $C_p-C_v=R$, $\;\gamma=\frac{C_p}{C_v}$
+! Use kelvin in every gas-law and efficiency calculation.
+
+## Electronics & Solid State | medium
+- Transistor $I_E=I_B+I_C$, $\;\beta=\frac{I_C}{I_B}$, $\;\alpha=\frac{I_C}{I_E}$
+- Op-amp: inverting gain $-\frac{R_f}{R_{in}}$; non-inverting gain $1+\frac{R_f}{R_{in}}$; gain in dB $=20\log\frac{V_{out}}{V_{in}}$
+- Half-wave rectifier output frequency $f$; full-wave $2f$
+- Gates: AND $A\cdot B$, OR $A+B$, NOT $\bar A$, NAND $\overline{A\cdot B}$, NOR $\overline{A+B}$; NAND and NOR are universal gates
+- n-type: pentavalent impurity, electrons are the majority carriers; p-type: trivalent impurity, holes. Forward bias: p side to +
+- Band gap: longest absorbed wavelength $\lambda=\frac{hc}{E_g}$
+- Communication: AM bandwidth $2f_m$; modulation index $m=\frac{V_m}{V_c}$; half-wave antenna $\frac\lambda2$, quarter-wave $\frac\lambda4$
+- Solids: atoms per cell, simple cubic 1, bcc 2, fcc 4. Stress $\frac FA$, strain $\frac{\Delta L}L$, Young's modulus $Y=\frac{FL}{A\Delta L}$
+
+## Vectors & Measurements | medium
+- Resultant $R=\sqrt{A^2+B^2+2AB\cos\theta}$; components $F_x=F\cos\theta$, $F_y=F\sin\theta$
+- $\vec A\cdot\vec B=AB\cos\theta$, $\;|\vec A\times\vec B|=AB\sin\theta$
+- Uncertainties: add absolute uncertainties for $+$ and $-$; add percentages for $\times$ and $\div$; for $x^n$ multiply the percentage by $n$
+- Screw gauge least count $=\frac{\text{pitch}}{\text{circular divisions}}$; reading = main scale + divisions × least count
+- Dimensions: force $MLT^{-2}$, energy $ML^2T^{-2}$, power $ML^2T^{-3}$, momentum $MLT^{-1}$, pressure $ML^{-1}T^{-2}$
+- Conversions: $1\text{ m/s}=3.6$ km/h; $1\text{ g/cm}^3=1000$ kg/m³
+
+## Circular & Rotational Motion, Gravitation | medium
+- $v=r\omega$, $\;a_c=\frac{v^2}r=r\omega^2$, $\;F_c=\frac{mv^2}r$, $\;T=\frac{2\pi r}v$
+- Torque $\tau=rF\sin\theta=I\alpha$; $I=\sum mr^2$; angular momentum $L=I\omega$ (conserved when no external torque)
+- Rotational KE $\frac12I\omega^2$; rolling KE $\frac12mv^2+\frac12I\omega^2$
+- $I$: ring $MR^2$, disc $\frac12MR^2$, solid sphere $\frac25MR^2$, rod about its centre $\frac1{12}ML^2$
+- Banked road $\tan\theta=\frac{v^2}{rg}$; $g=\frac{GM}{R^2}$; orbital speed $v=\sqrt{\frac{GM}r}$; escape speed $\sqrt{2gR}$
+! In a vertical circle, the smallest speed that keeps the string taut at the top is $\sqrt{gr}$.
+
+## Alternating Current | low
+- $V_{rms}=\frac{V_0}{\sqrt2}$, $\;I_{rms}=\frac{I_0}{\sqrt2}$
+- $X_L=2\pi fL$ (current lags by $90^\circ$); $\;X_C=\frac1{2\pi fC}$ (current leads by $90^\circ$)
+- $Z=\sqrt{R^2+(X_L-X_C)^2}$; resonance $f_0=\frac1{2\pi\sqrt{LC}}$
+- Power $P=V_{rms}I_{rms}\cos\phi$, power factor $\cos\phi=\frac RZ$
+- Transmitting at high voltage lowers the current and so the $I^2R$ losses
+
+## Fluid Dynamics | low
+- $P=\frac FA$; in a liquid $P=\rho gh$; Pascal: $\frac{F_1}{A_1}=\frac{F_2}{A_2}$
+- Upthrust $F=\rho Vg$; a floating body has fraction $\frac{\rho_{body}}{\rho_{fluid}}$ submerged
+- Continuity $A_1v_1=A_2v_2$; Bernoulli $P+\frac12\rho v^2+\rho gh=\text{constant}$
+- Stokes drag $F=6\pi\eta rv$; terminal velocity is reached when drag + upthrust = weight
+
+# English | #047857
+> English has no formulas, but steady habits raise marks quickly. Read every option before choosing, and decide what the sentence means before you look at the answers.
+
+## Vocabulary: Meanings & Synonyms | high
+- Learn words in families: root + prefix + suffix. Useful roots: bene (good), mal (bad), chron (time), voc (call), spect (look), dict (say), cred (believe), loqu (speak)
+- Prefixes: un-, in-, im-, dis- (not); mis- (wrongly); re- (again); pre- (before); sub- (under); trans- (across); omni- (all)
+- Decide the tone of the word (positive or negative) before reading the options
+- Choose the option closest in meaning in that sentence, not just any word from the same topic
+- Build a daily list: ten new words, each with one sentence of your own
+
+## Antonyms | high
+- Pin down the exact meaning first, then find its opposite in the same part of speech
+- Watch for traps: a synonym among the options, or the opposite of a different meaning of the word
+- Prefix pairs help: benevolent and malevolent, include and exclude, ascend and descend, optimist and pessimist
+
+## Analogies | medium
+- Turn the pair into a sentence ("a doctor works in a hospital"), then test each option with the same sentence
+- Common links: part and whole, worker and tool, cause and effect, degree (warm and hot), category (rose and flower), synonym, antonym
+- Keep the order: if the first pair is worker to tool, the answer must be worker to tool, not tool to worker
+
+## Spelling | medium
+- "i before e except after c": receive, ceiling. Exceptions to learn: weird, seize, foreign, neither
+- Double letters: accommodate, embarrass, occurrence, committee, necessary (one c, two s), possession
+- Often misspelt: separate, definitely, privilege, maintenance, conscience, rhythm, millennium, guarantee
+- -able or -ible, -ance or -ence: learn the common words as a list rather than by rule
+
+## Reading Comprehension | medium
+- Read the questions first, then the passage, so you know what to look for
+- The main idea is usually in the first or last paragraph; every answer must be supported by the passage itself
+- Inference questions ask what the passage implies, not what might be true in general
+- Be wary of options with absolute words (always, never, all, only) unless the passage says exactly that
+
+## Grammar & Sentence Structure | medium
+- Subject–verb agreement: "Each of the students is…"; with "neither … nor", the verb agrees with the nearer subject
+- Tenses: keep them consistent; "since" takes a point in time, "for" a length of time
+- Articles go by sound: an hour, an MBA, a university, a European
+- Fixed prepositions: different from, interested in, consist of, prefer to, capable of, superior to
+- Pronouns: "between you and me"; who for subjects, whom for objects
+- Put a modifier next to the word it describes, and keep lists parallel: "reading, writing and swimming"
