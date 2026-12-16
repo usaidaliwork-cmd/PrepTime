@@ -1,0 +1,7 @@
+{
+  "MATH-FG-1195": "Since $0\\ge-1$, use the second rule, $4x+3$.\n$f(0)=4(0)+3=3$.",
+  "MATH-FG-1197": "Since $x^2\\ge0$, $2-x^2\\le2$, with equality at $x=0$.\nAs $|x|$ grows, $f(x)$ falls without limit, so the range is $(-\\infty,2]$.",
+  "MATH-FG-1204": "Since $x^2\\ge0$, $9-x^2\\le9$, with equality at $x=0$.\nAs $|x|$ grows, $f(x)$ falls without limit, so the range is $(-\\infty,9]$.",
+  "MATH-FG-1214": "Since $x^2\\ge0$, $6-x^2\\le6$, with equality at $x=0$.\nAs $|x|$ grows, $f(x)$ falls without limit, so the range is $(-\\infty,6]$.",
+  "MATH-FG-1220": "Since $-2\\ge-2$, use the second rule, $6x+1$.\n$f(-2)=6(-2)+1=-11$."
+}

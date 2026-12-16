@@ -1,0 +1,482 @@
+[
+  {
+    "id": "MATH-CS-2163",
+    "topic": "Conic Sections",
+    "subtopic": "Conic from the discriminant",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "The curve $x^2+4xy+y^2+2x-3=0$ is",
+    "options": [
+      "an ellipse",
+      "a hyperbola",
+      "a parabola",
+      "a circle"
+    ],
+    "answer": "B",
+    "solution": "For $Ax^2+Bxy+Cy^2+\\ldots=0$, look at $B^2-4AC$: here $16-4=12>0$, so it is a hyperbola.\n($<0$ gives an ellipse, $=0$ a parabola.)"
+  },
+  {
+    "id": "MATH-CS-2164",
+    "topic": "Conic Sections",
+    "subtopic": "Conic from the discriminant",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "The curve $x^2-2xy+y^2-4x=0$ is",
+    "options": [
+      "a parabola",
+      "an ellipse",
+      "a hyperbola",
+      "a circle"
+    ],
+    "answer": "A",
+    "solution": "$B^2-4AC=(-2)^2-4(1)(1)=0$, which gives a parabola.\n(Indeed it is $(x-y)^2=4x$.)"
+  },
+  {
+    "id": "MATH-CS-2165",
+    "topic": "Conic Sections",
+    "subtopic": "Hyperbola: eccentricity 2",
+    "difficulty": "hard",
+    "style": "Reverse / find the value",
+    "question": "The hyperbola $\\dfrac{x^2}{4}-\\dfrac{y^2}{b^2}=1$ has eccentricity $2$. Find $b^2$.",
+    "options": [
+      "$4$",
+      "$8$",
+      "$16$",
+      "$12$"
+    ],
+    "answer": "D",
+    "solution": "$e^2=1+\\dfrac{b^2}{a^2}$: $4=1+\\dfrac{b^2}{4}$, so $b^2=12$."
+  },
+  {
+    "id": "MATH-CS-2166",
+    "topic": "Conic Sections",
+    "subtopic": "Rectangular hyperbola: asymptotes",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "The asymptotes of the hyperbola $x^2-y^2=9$ are",
+    "options": [
+      "$y=\\pm3x$",
+      "$y=\\pm\\dfrac{x}{3}$",
+      "$y=\\pm x$",
+      "$x=\\pm3$"
+    ],
+    "answer": "C",
+    "solution": "$\\dfrac{x^2}{9}-\\dfrac{y^2}{9}=1$, so $a=b=3$ and the asymptotes are $y=\\pm\\dfrac{b}{a}x=\\pm x$.\n($x=\\pm3$ are the vertical lines through the vertices.)"
+  },
+  {
+    "id": "MATH-CS-2167",
+    "topic": "Conic Sections",
+    "subtopic": "Ellipse: minor-axis end to a focus",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "For the ellipse $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$ ($a>b$), the distance from an end of the minor axis to either focus is",
+    "options": [
+      "$b$",
+      "$a$",
+      "$c$",
+      "$\\sqrt{a^2+b^2}$"
+    ],
+    "answer": "B",
+    "solution": "Distance from $(0,b)$ to $(c,0)$ $=\\sqrt{b^2+c^2}=\\sqrt{a^2}=a$, using $c^2=a^2-b^2$.\n(It also follows from $PF_1+PF_2=2a$ with the two distances equal.)"
+  },
+  {
+    "id": "MATH-CS-2168",
+    "topic": "Conic Sections",
+    "subtopic": "Ellipse: triangle with the foci",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the area of the triangle formed by the two foci of $\\dfrac{x^2}{25}+\\dfrac{y^2}{16}=1$ and the end $(0,4)$ of its minor axis.",
+    "options": [
+      "$12$",
+      "$24$",
+      "$20$",
+      "$6$"
+    ],
+    "answer": "A",
+    "solution": "$c=3$: foci $(\\pm3,0)$, so the base is $6$. The height is $4$.\nArea $=\\dfrac12\\times6\\times4=12$."
+  },
+  {
+    "id": "MATH-CS-2169",
+    "topic": "Conic Sections",
+    "subtopic": "Ellipse: centre from foci",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "An ellipse has foci at $(2,5)$ and $(8,5)$. Where is its centre?",
+    "options": [
+      "$(3,0)$",
+      "$(10,10)$",
+      "$(5,0)$",
+      "$(5,5)$"
+    ],
+    "answer": "D",
+    "solution": "The centre is the midpoint of the foci: $\\left(\\dfrac{2+8}{2},\\dfrac{5+5}{2}\\right)=(5,5)$.\nThe major axis lies along $y=5$."
+  },
+  {
+    "id": "MATH-CS-2170",
+    "topic": "Conic Sections",
+    "subtopic": "Ellipse: eccentricity of a vertical ellipse",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Find the eccentricity of the ellipse $9x^2+5y^2=45$.",
+    "options": [
+      "$\\dfrac{\\sqrt5}{3}$",
+      "$\\dfrac{2}{\\sqrt5}$",
+      "$\\dfrac23$",
+      "$\\dfrac49$"
+    ],
+    "answer": "C",
+    "solution": "Divide by $45$: $\\dfrac{x^2}{5}+\\dfrac{y^2}{9}=1$. Major axis vertical, $a^2=9$, $b^2=5$.\n$c=\\sqrt{9-5}=2$, $e=\\dfrac{c}{a}=\\dfrac23$."
+  },
+  {
+    "id": "MATH-CS-2171",
+    "topic": "Conic Sections",
+    "subtopic": "Parabola: vertex form",
+    "difficulty": "easy",
+    "style": "Conceptual",
+    "question": "The parabola $y=2(x-1)^2+3$ has its vertex at",
+    "options": [
+      "$(-1,3)$",
+      "$(1,3)$",
+      "$(1,-3)$",
+      "$(2,3)$"
+    ],
+    "answer": "B",
+    "solution": "In the form $y=a(x-h)^2+k$, the vertex is $(h,k)=(1,3)$.\nSince $a=2>0$, it opens upward and $3$ is the least value of $y$."
+  },
+  {
+    "id": "MATH-CS-2172",
+    "topic": "Conic Sections",
+    "subtopic": "Parabola: latus rectum of x² = 4ay",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Find the ends of the latus rectum of $x^2=12y$.",
+    "options": [
+      "$(\\pm6,3)$",
+      "$(\\pm3,6)$",
+      "$(\\pm12,3)$",
+      "$(3,\\pm6)$"
+    ],
+    "answer": "A",
+    "solution": "$4a=12$, $a=3$: focus $(0,3)$. Put $y=3$: $x^2=36$, $x=\\pm6$.\nEnds: $(\\pm6,3)$."
+  },
+  {
+    "id": "MATH-CS-2173",
+    "topic": "Conic Sections",
+    "subtopic": "Parabola: shortest focal chord",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "Among all focal chords of the parabola $y^2=4ax$, the shortest one is",
+    "options": [
+      "the axis, of length $a$",
+      "the latus rectum, of length $2a$",
+      "there is no shortest one",
+      "the latus rectum, of length $4a$"
+    ],
+    "answer": "D",
+    "solution": "A focal chord through $t$ and $-\\dfrac1t$ has length $a\\left(t+\\dfrac1t\\right)^2\\ge a(2)^2=4a$, with equality at $t=1$.\nThat chord is the latus rectum."
+  },
+  {
+    "id": "MATH-CS-2174",
+    "topic": "Conic Sections",
+    "subtopic": "Circle: tangents from an external point",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Tangents are drawn from $(5,0)$ to the circle $x^2+y^2=9$. What is the length of each tangent?",
+    "options": [
+      "$5$",
+      "$3$",
+      "$4$",
+      "$\\sqrt{34}$"
+    ],
+    "answer": "C",
+    "solution": "The radius to the point of contact is perpendicular to the tangent, so length $=\\sqrt{d^2-r^2}=\\sqrt{25-9}=4$.\nBoth tangents from an external point have the same length."
+  },
+  {
+    "id": "MATH-CS-2175",
+    "topic": "Conic Sections",
+    "subtopic": "Circle: angle between tangents",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Two tangents are drawn to the circle $x^2+y^2=4$ from the point $(4,0)$. What is the angle between them?",
+    "options": [
+      "$30^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$",
+      "$120^\\circ$"
+    ],
+    "answer": "B",
+    "solution": "Half the angle $\\theta$ satisfies $\\sin\\theta=\\dfrac{r}{d}=\\dfrac24=\\dfrac12$, so $\\theta=30^\\circ$.\nThe angle between the tangents is $2\\theta=60^\\circ$."
+  },
+  {
+    "id": "MATH-CS-2176",
+    "topic": "Conic Sections",
+    "subtopic": "Circle: normal through the centre",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "The normal to the circle $x^2+y^2-4x-6y=0$ at the origin is",
+    "options": [
+      "$3x-2y=0$",
+      "$2x+3y=0$",
+      "$2x-3y=0$",
+      "$x+y=0$"
+    ],
+    "answer": "A",
+    "solution": "Every normal to a circle passes through its centre, here $(2,3)$.\nThe line through $(0,0)$ and $(2,3)$ is $y=\\dfrac32x$, i.e. $3x-2y=0$. ($2x+3y=0$ is the tangent.)"
+  },
+  {
+    "id": "MATH-CS-2177",
+    "topic": "Conic Sections",
+    "subtopic": "Circle: centre on a line",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A circle passes through $(0,0)$ and $(4,0)$ and its centre lies on the line $y=x$. Its equation is",
+    "options": [
+      "$x^2+y^2-4x=0$",
+      "$x^2+y^2-2x-2y=0$",
+      "$x^2+y^2+4x+4y=0$",
+      "$x^2+y^2-4x-4y=0$"
+    ],
+    "answer": "D",
+    "solution": "The centre is on the perpendicular bisector of the two points, $x=2$, and on $y=x$: centre $(2,2)$.\n$r^2=4+4=8$: $(x-2)^2+(y-2)^2=8$, i.e. $x^2+y^2-4x-4y=0$."
+  },
+  {
+    "id": "MATH-CS-2178",
+    "topic": "Conic Sections",
+    "subtopic": "Locus: circle",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "The locus of a point that stays at a distance of $3$ from the point $(1,-2)$ is",
+    "options": [
+      "$x^2+y^2+2x-4y-4=0$",
+      "$x^2+y^2-2x+4y+2=0$",
+      "$x^2+y^2-2x+4y-4=0$",
+      "$x^2+y^2=9$"
+    ],
+    "answer": "C",
+    "solution": "$(x-1)^2+(y+2)^2=9$. Expand: $x^2-2x+1+y^2+4y+4=9$.\nSo $x^2+y^2-2x+4y-4=0$."
+  },
+  {
+    "id": "MATH-CS-2179",
+    "topic": "Conic Sections",
+    "subtopic": "Locus: midpoint of a chord",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "$P$ moves on the circle $x^2+y^2=16$, and $M$ is the midpoint of the segment from the origin to $P$. The locus of $M$ is",
+    "options": [
+      "$x^2+y^2=8$",
+      "$x^2+y^2=4$",
+      "$x^2+y^2=16$",
+      "$x^2+y^2=2$"
+    ],
+    "answer": "B",
+    "solution": "If $M=(h,k)$ then $P=(2h,2k)$, so $4h^2+4k^2=16$, i.e. $h^2+k^2=4$.\n$M$ moves on a circle of radius $2$."
+  },
+  {
+    "id": "MATH-CS-2180",
+    "topic": "Conic Sections",
+    "subtopic": "Circle: inscribed square",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "A square is inscribed in the circle $x^2+y^2=8$. What is the area of the square?",
+    "options": [
+      "$16$",
+      "$8$",
+      "$32$",
+      "$4$"
+    ],
+    "answer": "A",
+    "solution": "The diagonal of the square is a diameter: $2\\sqrt8=4\\sqrt2$.\nArea $=\\dfrac{d^2}{2}=\\dfrac{32}{2}=16$ (side $4$)."
+  },
+  {
+    "id": "MATH-CS-2181",
+    "topic": "Conic Sections",
+    "subtopic": "Hyperbola: point and foci",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A hyperbola has foci $(\\pm5,0)$ and passes through $(3,0)$. Its equation is",
+    "options": [
+      "$\\dfrac{x^2}{16}-\\dfrac{y^2}{9}=1$",
+      "$\\dfrac{x^2}{9}+\\dfrac{y^2}{16}=1$",
+      "$\\dfrac{x^2}{25}-\\dfrac{y^2}{9}=1$",
+      "$\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1$"
+    ],
+    "answer": "D",
+    "solution": "$(3,0)$ is on the transverse axis, so it is a vertex: $a=3$, $c=5$.\n$b^2=c^2-a^2=16$: $\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1$."
+  },
+  {
+    "id": "MATH-CS-2182",
+    "topic": "Conic Sections",
+    "subtopic": "Ellipse: auxiliary circle point",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "The point on the ellipse $\\dfrac{x^2}{16}+\\dfrac{y^2}{4}=1$ with eccentric angle $60^\\circ$ is",
+    "options": [
+      "$(2\\sqrt3,1)$",
+      "$(1,\\sqrt3)$",
+      "$(2,\\sqrt3)$",
+      "$(2,2\\sqrt3)$"
+    ],
+    "answer": "C",
+    "solution": "The point with eccentric angle $\\theta$ is $(a\\cos\\theta,b\\sin\\theta)=(4\\cos60^\\circ,2\\sin60^\\circ)=(2,\\sqrt3)$.\n(Check: $\\dfrac4{16}+\\dfrac34=1$ ✓.)"
+  },
+  {
+    "id": "MATH-CS-2183",
+    "topic": "Conic Sections",
+    "subtopic": "Parabola: chord perpendicular to the axis",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Find the length of the chord of $y^2=12x$ along the line $x=3$.",
+    "options": [
+      "$6$",
+      "$12$",
+      "$36$",
+      "$3$"
+    ],
+    "answer": "B",
+    "solution": "At $x=3$: $y^2=36$, $y=\\pm6$, so the chord runs from $(3,-6)$ to $(3,6)$: length $12$.\n(Since $a=3$, this is the latus rectum, $4a=12$.)"
+  },
+  {
+    "id": "MATH-CS-2184",
+    "topic": "Conic Sections",
+    "subtopic": "Ellipse: length of a chord",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the length of the chord of $\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$ along the line $y=0$, and along the line $x=0$.",
+    "options": [
+      "$10$ and $6$",
+      "$5$ and $3$",
+      "$6$ and $10$",
+      "$25$ and $9$"
+    ],
+    "answer": "A",
+    "solution": "$y=0$ gives $x=\\pm5$: the major axis, length $10$.\n$x=0$ gives $y=\\pm3$: the minor axis, length $6$."
+  },
+  {
+    "id": "MATH-CS-2185",
+    "topic": "Conic Sections",
+    "subtopic": "Circle: tangent at a point",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "Find the tangent to $x^2+y^2=25$ at the point $(-3,4)$.",
+    "options": [
+      "$3x-4y=25$",
+      "$-3x+4y=5$",
+      "$4x+3y=0$",
+      "$-3x+4y=25$"
+    ],
+    "answer": "D",
+    "solution": "Tangent to $x^2+y^2=r^2$ at $(x_1,y_1)$: $xx_1+yy_1=r^2$.\nSo $-3x+4y=25$. ($4x+3y=0$ is the normal, through the centre.)"
+  },
+  {
+    "id": "MATH-CS-2186",
+    "topic": "Conic Sections",
+    "subtopic": "Hyperbola and a line",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "How many points does the line $y=2x$ share with the hyperbola $x^2-y^2=1$?",
+    "options": [
+      "one",
+      "two",
+      "none",
+      "infinitely many"
+    ],
+    "answer": "C",
+    "solution": "Substitute: $x^2-4x^2=1$, so $-3x^2=1$, which has no real solution.\nThe line $y=2x$ is steeper than the asymptotes $y=\\pm x$, so it misses both branches."
+  },
+  {
+    "id": "MATH-CS-2187",
+    "topic": "Conic Sections",
+    "subtopic": "Parabola: equation from focus and vertex",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A parabola has vertex $(1,2)$ and focus $(1,5)$. Its equation is",
+    "options": [
+      "$(y-2)^2=12(x-1)$",
+      "$(x-1)^2=12(y-2)$",
+      "$(x-1)^2=3(y-2)$",
+      "$(x-1)^2=-12(y-2)$"
+    ],
+    "answer": "B",
+    "solution": "The focus is $3$ units above the vertex, so it opens upward with $a=3$.\n$(x-1)^2=4a(y-2)=12(y-2)$."
+  },
+  {
+    "id": "MATH-CS-2188",
+    "topic": "Conic Sections",
+    "subtopic": "Two circles: number of common tangents",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "How many common tangents do the circles $x^2+y^2=1$ and $(x-5)^2+y^2=4$ have?",
+    "options": [
+      "$4$",
+      "$3$",
+      "$2$",
+      "$1$"
+    ],
+    "answer": "A",
+    "solution": "Distance between centres $=5$ and $r_1+r_2=3$. Since $5>3$, the circles are completely separate.\nSeparate circles have 4 common tangents (2 direct, 2 transverse)."
+  },
+  {
+    "id": "MATH-CS-2189",
+    "topic": "Conic Sections",
+    "subtopic": "Circle: point closest to a point",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Which point of the circle $x^2+y^2=25$ is nearest to the point $(6,8)$?",
+    "options": [
+      "$(-3,-4)$",
+      "$(5,0)$",
+      "$(4,3)$",
+      "$(3,4)$"
+    ],
+    "answer": "D",
+    "solution": "The nearest point lies on the line from the centre to $(6,8)$, at distance $5$ from the centre.\nThe unit direction is $\\left(\\dfrac35,\\dfrac45\\right)$, so the point is $(3,4)$ (distance $5$ from $(6,8)$)."
+  },
+  {
+    "id": "MATH-CS-2190",
+    "topic": "Conic Sections",
+    "subtopic": "Ellipse: comparing with a circle",
+    "difficulty": "easy",
+    "style": "Conceptual",
+    "question": "As the eccentricity of an ellipse gets closer to $0$, its shape becomes more like",
+    "options": [
+      "a straight line segment",
+      "a parabola",
+      "a circle",
+      "a hyperbola"
+    ],
+    "answer": "C",
+    "solution": "$e=\\dfrac{c}{a}\\to0$ means $c\\to0$: the foci merge at the centre and $b\\to a$.\nThe ellipse becomes a circle. (As $e\\to1$ it flattens towards a segment.)"
+  },
+  {
+    "id": "MATH-CS-2191",
+    "topic": "Conic Sections",
+    "subtopic": "Circle: radius from a tangent line",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "A circle centred at the origin touches the line $x+y=4$. What is its radius?",
+    "options": [
+      "$4$",
+      "$2\\sqrt2$",
+      "$2$",
+      "$\\sqrt8\\,/\\,2$"
+    ],
+    "answer": "B",
+    "solution": "Radius = distance from the origin to the line $=\\dfrac{|0+0-4|}{\\sqrt{1+1}}=\\dfrac{4}{\\sqrt2}=2\\sqrt2$."
+  },
+  {
+    "id": "MATH-CS-2192",
+    "topic": "Conic Sections",
+    "subtopic": "Parabola: focus of y² = −8x",
+    "difficulty": "easy",
+    "style": "Formula application",
+    "question": "Find the focus of the parabola $y^2=-8x$.",
+    "options": [
+      "$(-2,0)$",
+      "$(2,0)$",
+      "$(0,-2)$",
+      "$(-8,0)$"
+    ],
+    "answer": "A",
+    "solution": "$y^2=-4ax$ with $4a=8$, so $a=2$, opening to the left.\nFocus $(-2,0)$; directrix $x=2$."
+  }
+]

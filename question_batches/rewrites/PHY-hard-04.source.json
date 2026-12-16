@@ -1,0 +1,242 @@
+[
+  {
+    "id": "PHY-OW-1099",
+    "topic": "Oscillations & Waves",
+    "subtopic": "sound intensity level",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The intensity of a sound is increased by a factor of 10000. By how many decibels does the sound level increase?",
+    "options": [
+      "20 dB",
+      "4 dB",
+      "80 dB",
+      "40 dB"
+    ],
+    "answer": "D",
+    "solution": "Δβ = 10 log(10000) = 40 dB."
+  },
+  {
+    "id": "PHY-OW-1133",
+    "topic": "Oscillations & Waves",
+    "subtopic": "sound intensity level",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The intensity of a sound is increased by a factor of 100. By how many decibels does the sound level increase?",
+    "options": [
+      "40 dB",
+      "20 dB",
+      "100 dB",
+      "2 dB"
+    ],
+    "answer": "B",
+    "solution": "Δβ = 10 log(100) = 20 dB."
+  },
+  {
+    "id": "PHY-OW-1135",
+    "topic": "Oscillations & Waves",
+    "subtopic": "Doppler effect",
+    "difficulty": "hard",
+    "style": "Applied / scenario",
+    "question": "A siren emitting 500 Hz moves away from a stationary listener at 20 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+    "options": [
+      "531 Hz",
+      "944 Hz",
+      "472 Hz",
+      "157 Hz"
+    ],
+    "answer": "C",
+    "solution": "f' = f·v/(v + v_s) = 472.2 Hz."
+  },
+  {
+    "id": "PHY-OW-1154",
+    "topic": "Oscillations & Waves",
+    "subtopic": "Doppler effect",
+    "difficulty": "hard",
+    "style": "Applied / scenario",
+    "question": "A siren emitting 500 Hz moves towards a stationary listener at 10 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+    "options": [
+      "515 Hz",
+      "485 Hz",
+      "5.15 Hz",
+      "5150 Hz"
+    ],
+    "answer": "A",
+    "solution": "f' = f·v/(v − v_s) = 515.2 Hz."
+  },
+  {
+    "id": "PHY-OW-1164",
+    "topic": "Oscillations & Waves",
+    "subtopic": "Doppler effect",
+    "difficulty": "hard",
+    "style": "Applied / scenario",
+    "question": "A siren emitting 440 Hz moves towards a stationary listener at 40 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+    "options": [
+      "125 Hz",
+      "499 Hz",
+      "480 Hz",
+      "394 Hz"
+    ],
+    "answer": "B",
+    "solution": "f' = f·v/(v − v_s) = 498.7 Hz."
+  },
+  {
+    "id": "PHY-OW-1180",
+    "topic": "Oscillations & Waves",
+    "subtopic": "Doppler effect",
+    "difficulty": "hard",
+    "style": "Applied / scenario",
+    "question": "A siren emitting 600 Hz moves towards a stationary listener at 10 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+    "options": [
+      "206 Hz",
+      "583 Hz",
+      "618 Hz",
+      "412 Hz"
+    ],
+    "answer": "C",
+    "solution": "f' = f·v/(v − v_s) = 618.2 Hz."
+  },
+  {
+    "id": "PHY-OW-1187",
+    "topic": "Oscillations & Waves",
+    "subtopic": "Doppler effect",
+    "difficulty": "hard",
+    "style": "Applied / scenario",
+    "question": "A siren emitting 440 Hz moves away from a stationary listener at 17 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+    "options": [
+      "419 Hz",
+      "140 Hz",
+      "462 Hz",
+      "4.19 Hz"
+    ],
+    "answer": "A",
+    "solution": "f' = f·v/(v + v_s) = 419 Hz."
+  },
+  {
+    "id": "PHY-OW-1199",
+    "topic": "Oscillations & Waves",
+    "subtopic": "Doppler effect",
+    "difficulty": "hard",
+    "style": "Applied / scenario",
+    "question": "A siren emitting 600 Hz moves towards a stationary listener at 40 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+    "options": [
+      "2720 Hz",
+      "537 Hz",
+      "640 Hz",
+      "680 Hz"
+    ],
+    "answer": "D",
+    "solution": "f' = f·v/(v − v_s) = 680 Hz."
+  },
+  {
+    "id": "PHY-SS-1008",
+    "topic": "Electronics & Solid State",
+    "subtopic": "density of a crystal",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "An FCC metal has a molar mass of 197 g/mol and a cubic cell edge of 4.0 Å. What is its density? (N_A = 6.02 × 10²³ mol⁻¹; 4 atoms per cell.)",
+    "options": [
+      "20500 kg/m³",
+      "5110 kg/m³",
+      "10200 kg/m³",
+      "40900 kg/m³"
+    ],
+    "answer": "A",
+    "solution": "ρ = zM/(N_A a³) = 20500 kg/m³."
+  },
+  {
+    "id": "PHY-VM-1009",
+    "topic": "Vectors & Measurements",
+    "subtopic": "pendulum measurement",
+    "difficulty": "hard",
+    "style": "Applied / scenario",
+    "question": "In a simple-pendulum experiment, g = 4π²L/T². The length L has a 1% uncertainty and the time period T has a 0.5% uncertainty. What is the percentage uncertainty in the calculated g?",
+    "options": [
+      "1.5%",
+      "1.25%",
+      "2%",
+      "2.5%"
+    ],
+    "answer": "C",
+    "solution": "g ∝ L/T², so %Δg = %ΔL + 2%ΔT = 1 + 2(0.5) = 2%."
+  },
+  {
+    "id": "PHY-VM-1082",
+    "topic": "Vectors & Measurements",
+    "subtopic": "pendulum measurement",
+    "difficulty": "hard",
+    "style": "Applied / scenario",
+    "question": "In a simple-pendulum experiment, g = 4π²L/T². The length L has a 1.5% uncertainty and the time period T has a 2% uncertainty. What is the percentage uncertainty in the calculated g?",
+    "options": [
+      "5.5%",
+      "3.5%",
+      "2.5%",
+      "3%"
+    ],
+    "answer": "A",
+    "solution": "g ∝ L/T², so %Δg = %ΔL + 2%ΔT = 1.5 + 2(2) = 5.5%."
+  },
+  {
+    "id": "PHY-VM-1113",
+    "topic": "Vectors & Measurements",
+    "subtopic": "pendulum measurement",
+    "difficulty": "hard",
+    "style": "Applied / scenario",
+    "question": "In a simple-pendulum experiment, g = 4π²L/T². The length L has a 1.5% uncertainty and the time period T has a 1% uncertainty. What is the percentage uncertainty in the calculated g?",
+    "options": [
+      "0.5%",
+      "3.5%",
+      "1.5%",
+      "4%"
+    ],
+    "answer": "B",
+    "solution": "g ∝ L/T², so %Δg = %ΔL + 2%ΔT = 1.5 + 2(1) = 3.5%."
+  },
+  {
+    "id": "PHY-WE-1018",
+    "topic": "Work, Energy & Power",
+    "subtopic": "pendulum",
+    "difficulty": "hard",
+    "style": "Applied / scenario",
+    "question": "A simple pendulum of length 1 m is released from rest when its string makes 60° with the vertical. What is the speed of the bob at the lowest point? (Use g = 9.8 m/s².)",
+    "options": [
+      "4.43 m/s",
+      "9.8 m/s",
+      "3.13 m/s",
+      "2.21 m/s"
+    ],
+    "answer": "C",
+    "solution": "Height fallen h = L(1 − cos60°) = L/2; v = √(2gh) = √(gL) = 3.13 m/s."
+  },
+  {
+    "id": "PHY-WE-1045",
+    "topic": "Work, Energy & Power",
+    "subtopic": "pendulum",
+    "difficulty": "hard",
+    "style": "Applied / scenario",
+    "question": "A simple pendulum of length 2.5 m is released from rest when its string makes 60° with the vertical. What is the speed of the bob at the lowest point? (Use g = 9.8 m/s².)",
+    "options": [
+      "3.5 m/s",
+      "24.5 m/s",
+      "4.95 m/s",
+      "1.98 m/s"
+    ],
+    "answer": "C",
+    "solution": "Height fallen h = L(1 − cos60°) = L/2; v = √(2gh) = √(gL) = 4.95 m/s."
+  },
+  {
+    "id": "PHY-WE-1083",
+    "topic": "Work, Energy & Power",
+    "subtopic": "pendulum",
+    "difficulty": "hard",
+    "style": "Applied / scenario",
+    "question": "A simple pendulum of length 2 m is released from rest when its string makes 60° with the vertical. What is the speed of the bob at the lowest point? (Use g = 9.8 m/s².)",
+    "options": [
+      "2.21 m/s",
+      "6.26 m/s",
+      "4.43 m/s",
+      "19.6 m/s"
+    ],
+    "answer": "C",
+    "solution": "Height fallen h = L(1 − cos60°) = L/2; v = √(2gh) = √(gL) = 4.43 m/s."
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-VM-1047",
+    "topic": "Vectors & Measurements",
+    "subtopic": "units and dimensions",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the power?",
+    "options": [
+      "P = W/t",
+      "P = t/W",
+      "P = Wt",
+      "P = W/t²"
+    ],
+    "answer": "A",
+    "solution": "Power = P = W/t."
+  },
+  {
+    "id": "PHY-VM-1048",
+    "topic": "Vectors & Measurements",
+    "subtopic": "units and dimensions",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of density?",
+    "options": [
+      "ML⁻³",
+      "Θ",
+      "ML²T⁻³",
+      "LT⁻¹"
+    ],
+    "answer": "A",
+    "solution": "Dimensions of density: ML⁻³."
+  },
+  {
+    "id": "PHY-VM-1049",
+    "topic": "Vectors & Measurements",
+    "subtopic": "resultant at an angle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Two forces of 9 N and 5 N act at the same point with an angle of 0° between them. What is the magnitude of their resultant?",
+    "options": [
+      "14 N",
+      "10.3 N",
+      "45 N",
+      "4 N"
+    ],
+    "answer": "A",
+    "solution": "R = √(A² + B² + 2AB cosθ) = 14 N."
+  },
+  {
+    "id": "PHY-VM-1050",
+    "topic": "Vectors & Measurements",
+    "subtopic": "units and dimensions",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of frequency?",
+    "options": [
+      "MLT⁻²",
+      "T⁻¹",
+      "Θ",
+      "I"
+    ],
+    "answer": "B",
+    "solution": "Dimensions of frequency: T⁻¹."
+  },
+  {
+    "id": "PHY-VM-1051",
+    "topic": "Vectors & Measurements",
+    "subtopic": "resultant at an angle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Two forces of 8 N and 3 N act at the same point with an angle of 120° between them. What is the magnitude of their resultant?",
+    "options": [
+      "7.0 N",
+      "9.85 N",
+      "8.54 N",
+      "24.0 N"
+    ],
+    "answer": "A",
+    "solution": "R = √(A² + B² + 2AB cosθ) = 7 N."
+  },
+  {
+    "id": "PHY-VM-1052",
+    "topic": "Vectors & Measurements",
+    "subtopic": "dot product",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If A = (-3i + 4j + -1k) and B = (1i + 5j + 0k), what is A·B?",
+    "options": [
+      "8",
+      "17",
+      "6",
+      "16"
+    ],
+    "answer": "B",
+    "solution": "A·B = AxBx + AyBy + AzBz = 17."
+  },
+  {
+    "id": "PHY-VM-1053",
+    "topic": "Vectors & Measurements",
+    "subtopic": "vector magnitude",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A velocity v = (20i + 21j) m/s lies in the xy-plane. What is its magnitude?",
+    "options": [
+      "41 m/s",
+      "14.5 m/s",
+      "20.5 m/s",
+      "29 m/s"
+    ],
+    "answer": "D",
+    "solution": "|A| = √(20² + 21²) = √841 = 29 m/s."
+  },
+  {
+    "id": "PHY-VM-1055",
+    "topic": "Vectors & Measurements",
+    "subtopic": "vector magnitude",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A displacement d = (12i + 5j) m lies in the xy-plane. What is its magnitude?",
+    "options": [
+      "169 m",
+      "17 m",
+      "7 m",
+      "13 m"
+    ],
+    "answer": "D",
+    "solution": "|A| = √(12² + 5²) = √169 = 13 m."
+  },
+  {
+    "id": "PHY-VM-1056",
+    "topic": "Vectors & Measurements",
+    "subtopic": "displacement problem",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A cyclist rides 6 m east and then 8 m north. What is the magnitude of the total displacement from the starting point?",
+    "options": [
+      "2 m",
+      "100 m",
+      "10 m",
+      "48 m"
+    ],
+    "answer": "C",
+    "solution": "d = √(6² + 8²) = 10 m."
+  },
+  {
+    "id": "PHY-VM-1057",
+    "topic": "Vectors & Measurements",
+    "subtopic": "units and dimensions",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the acceleration?",
+    "options": [
+      "a = change in velocity / time",
+      "a = change in displacement / time",
+      "a = time / change in velocity",
+      "a = change in velocity × time"
+    ],
+    "answer": "A",
+    "solution": "Acceleration = a = change in velocity / time."
+  },
+  {
+    "id": "PHY-VM-1058",
+    "topic": "Vectors & Measurements",
+    "subtopic": "units and dimensions",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of acceleration?",
+    "options": [
+      "ML²T⁻²",
+      "ML⁻¹T⁻²",
+      "ML²T⁻³",
+      "LT⁻²"
+    ],
+    "answer": "D",
+    "solution": "Dimensions of acceleration: LT⁻²."
+  },
+  {
+    "id": "PHY-VM-1059",
+    "topic": "Vectors & Measurements",
+    "subtopic": "vector magnitude",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A force F = (12i + 9j) N lies in the xy-plane. What is its magnitude?",
+    "options": [
+      "7.2 N",
+      "21 N",
+      "225 N",
+      "15 N"
+    ],
+    "answer": "D",
+    "solution": "|A| = √(12² + 9²) = √225 = 15 N."
+  },
+  {
+    "id": "PHY-VM-1064",
+    "topic": "Vectors & Measurements",
+    "subtopic": "dot product",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If A = (2i + 0j + -1k) and B = (-1i + -2j + 3k), what is A·B?",
+    "options": [
+      "1",
+      "−3",
+      "−8",
+      "−5"
+    ],
+    "answer": "D",
+    "solution": "A·B = AxBx + AyBy + AzBz = -5."
+  },
+  {
+    "id": "PHY-VM-1067",
+    "topic": "Vectors & Measurements",
+    "subtopic": "percentage uncertainty",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A length is measured as (50 ± 2) cm. What is the percentage uncertainty in the measurement?",
+    "options": [
+      "0.04%",
+      "4%",
+      "2%",
+      "25%"
+    ],
+    "answer": "B",
+    "solution": "Percentage uncertainty = Δx/x × 100 = 2/50 × 100 = 4%."
+  },
+  {
+    "id": "PHY-VM-1069",
+    "topic": "Vectors & Measurements",
+    "subtopic": "unit conversion",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The density of a liquid is 0.8 g/cm³. What is its density in kg/m³?",
+    "options": [
+      "800 kg/m³",
+      "8000 kg/m³",
+      "0.8 kg/m³",
+      "80 kg/m³"
+    ],
+    "answer": "A",
+    "solution": "1 g/cm³ = 1000 kg/m³."
+  },
+  {
+    "id": "PHY-VM-1070",
+    "topic": "Vectors & Measurements",
+    "subtopic": "units and dimensions",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the frequency?",
+    "options": [
+      "f = 1/T²",
+      "f = 2πT",
+      "f = T",
+      "f = 1/T"
+    ],
+    "answer": "D",
+    "solution": "Frequency = f = 1/T."
+  },
+  {
+    "id": "PHY-VM-1071",
+    "topic": "Vectors & Measurements",
+    "subtopic": "units and dimensions",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the velocity?",
+    "options": [
+      "v = displacement × time",
+      "v = displacement / time",
+      "v = time / displacement",
+      "v = displacement² / time"
+    ],
+    "answer": "B",
+    "solution": "Velocity = v = displacement / time."
+  },
+  {
+    "id": "PHY-VM-1072",
+    "topic": "Vectors & Measurements",
+    "subtopic": "resultant of perpendicular vectors",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Vector U has a magnitude of 5.0 m along the positive x-axis and vector V has a magnitude of 4.0 m along the positive y-axis. What is the magnitude of R = U + V?",
+    "options": [
+      "1.0 m",
+      "9.0 m",
+      "6.4 m",
+      "4.5 m"
+    ],
+    "answer": "C",
+    "solution": "R = √(5² + 4²) = 6.40 m."
+  },
+  {
+    "id": "PHY-VM-1077",
+    "topic": "Vectors & Measurements",
+    "subtopic": "components",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A force of 100 N acts at 45° above the horizontal. What is its vertical component?",
+    "options": [
+      "100 N",
+      "141 N",
+      "50 N",
+      "70.7 N"
+    ],
+    "answer": "D",
+    "solution": "Fx = F cosθ, Fy = F sinθ; vertical component = 70.7 N."
+  },
+  {
+    "id": "PHY-VM-1079",
+    "topic": "Vectors & Measurements",
+    "subtopic": "percentage uncertainty",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A length is measured as (2.5 ± 0.4) cm. What is the percentage uncertainty in the measurement?",
+    "options": [
+      "16%",
+      "8%",
+      "1%",
+      "0.16%"
+    ],
+    "answer": "A",
+    "solution": "Percentage uncertainty = Δx/x × 100 = 0.4/2.5 × 100 = 16%."
+  },
+  {
+    "id": "PHY-VM-1080",
+    "topic": "Vectors & Measurements",
+    "subtopic": "displacement problem",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A drone flies 9 m east and then 12 m north. What is the magnitude of the total displacement from the starting point?",
+    "options": [
+      "21 m",
+      "3 m",
+      "225 m",
+      "15 m"
+    ],
+    "answer": "D",
+    "solution": "d = √(9² + 12²) = 15 m."
+  },
+  {
+    "id": "PHY-VM-1081",
+    "topic": "Vectors & Measurements",
+    "subtopic": "unit conversion",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Express 60 cm in metres.",
+    "options": [
+      "0.06 m",
+      "0.6 m",
+      "6 m",
+      "6000 m"
+    ],
+    "answer": "B",
+    "solution": "1 cm = 10⁻² m."
+  },
+  {
+    "id": "PHY-VM-1083",
+    "topic": "Vectors & Measurements",
+    "subtopic": "dot product",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If A = (-2i + -1j + 1k) and B = (-2i + 2j + 5k), what is A·B?",
+    "options": [
+      "5",
+      "7",
+      "3",
+      "1"
+    ],
+    "answer": "B",
+    "solution": "A·B = AxBx + AyBy + AzBz = 7."
+  },
+  {
+    "id": "PHY-VM-1087",
+    "topic": "Vectors & Measurements",
+    "subtopic": "cross product magnitude",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Two vectors of magnitudes 6 and 5 have an angle of 45° between them. What is the magnitude of their cross product A × B?",
+    "options": [
+      "15",
+      "30",
+      "11",
+      "21.2"
+    ],
+    "answer": "D",
+    "solution": "|A×B| = AB sinθ = 21.2."
+  },
+  {
+    "id": "PHY-VM-1088",
+    "topic": "Vectors & Measurements",
+    "subtopic": "unit conversion",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Convert 15 m/s to km/h.",
+    "options": [
+      "15 km/h",
+      "54 km/h",
+      "4.2 km/h",
+      "108 km/h"
+    ],
+    "answer": "B",
+    "solution": "Multiply by 3.6: 15 × 3.6 = 54 km/h."
+  }
+]

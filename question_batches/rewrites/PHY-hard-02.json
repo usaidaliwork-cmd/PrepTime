@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-ES-1083",
+    "topic": "Electrostatics",
+    "subtopic": "net force from two charges",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A charge q₃ = −6 µC is at the origin. Charge q₁ = +4 µC is on the y-axis at 6 cm and charge q₂ = +3 µC is on the x-axis at 5 cm. What is the magnitude of the net electrostatic force on q₃? (k = 9.0 × 10⁹ N·m²/C².)",
+    "options": [
+      "125 N",
+      "3890 N",
+      "62.4 N",
+      "88.3 N"
+    ],
+    "answer": "D",
+    "solution": "q₃ is negative, so it is attracted towards both positive charges: F₁ along +y, F₂ along +x.\nF₁ = 9 × 10⁹ × 4 × 10⁻⁶ × 6 × 10⁻⁶/(0.06)² = 60 N.\nF₂ = 9 × 10⁹ × 3 × 10⁻⁶ × 6 × 10⁻⁶/(0.05)² = 64.8 N.\nPerpendicular forces: F = √(60² + 64.8²) ≈ 88.3 N. (125 N just adds them.)"
+  },
+  {
+    "id": "PHY-ES-1101",
+    "topic": "Electrostatics",
+    "subtopic": "net force from two charges",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A charge q₃ = −2 µC is at the origin. Charge q₁ = +6 µC is on the y-axis at 6 cm and charge q₂ = +8 µC is on the x-axis at 4 cm. What is the magnitude of the net electrostatic force on q₃? (k = 9.0 × 10⁹ N·m²/C².)",
+    "options": [
+      "120 N",
+      "60 N",
+      "94.9 N",
+      "90 N"
+    ],
+    "answer": "C",
+    "solution": "Both forces are attractions, along +y (towards q₁) and +x (towards q₂).\nF₁ = 9 × 10⁹ × 6 × 10⁻⁶ × 2 × 10⁻⁶/(0.06)² = 30 N.\nF₂ = 9 × 10⁹ × 8 × 10⁻⁶ × 2 × 10⁻⁶/(0.04)² = 90 N.\nF = √(30² + 90²) = √9000 ≈ 94.9 N. (120 N adds them as if parallel.)"
+  },
+  {
+    "id": "PHY-ES-1108",
+    "topic": "Electrostatics",
+    "subtopic": "net force from two charges",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A charge q₃ = −2 µC is at the origin. Charge q₁ = +5 µC is on the y-axis at 6 cm and charge q₂ = +3 µC is on the x-axis at 5 cm. What is the magnitude of the net electrostatic force on q₃? (k = 9.0 × 10⁹ N·m²/C².)",
+    "options": [
+      "540 N",
+      "23.3 N",
+      "25 N",
+      "33 N"
+    ],
+    "answer": "D",
+    "solution": "Both forces are attractions, along +y and +x.\nF₁ = 9 × 10⁹ × 5 × 10⁻⁶ × 2 × 10⁻⁶/(0.06)² = 25 N.\nF₂ = 9 × 10⁹ × 3 × 10⁻⁶ × 2 × 10⁻⁶/(0.05)² = 21.6 N.\nF = √(25² + 21.6²) ≈ 33 N."
+  },
+  {
+    "id": "PHY-KN-1030",
+    "topic": "Kinematics",
+    "subtopic": "projectile",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A projectile is launched at 20 m/s at 30° above the horizontal. What is its time of flight? (Use g = 9.8 m/s².)",
+    "options": [
+      "2.04 s",
+      "4.08 s",
+      "1.02 s",
+      "3.53 s"
+    ],
+    "answer": "A",
+    "solution": "The vertical part of the velocity is u sin θ = 20 × sin 30° = 10 m/s.\nIt takes 10/9.8 ≈ 1.02 s to reach the top and the same time to come down.\nTime of flight T = 2u sin θ/g = 2 × 10/9.8 ≈ 2.04 s. (1.02 s is only the time to the top.)"
+  },
+  {
+    "id": "PHY-KN-1033",
+    "topic": "Kinematics",
+    "subtopic": "projectile",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A projectile is launched at 20 m/s at 45° above the horizontal. What is its maximum height? (Use g = 9.8 m/s².)",
+    "options": [
+      "20.4 m",
+      "40.8 m",
+      "10.2 m",
+      "0.102 m"
+    ],
+    "answer": "C",
+    "solution": "Only the vertical velocity matters for height: u sin θ = 20 × sin 45° ≈ 14.1 m/s.\nAt the top it is zero: H = (u sin θ)²/(2g) = 20² × (1/2)/(2 × 9.8) = 200/19.6 ≈ 10.2 m."
+  },
+  {
+    "id": "PHY-KN-1043",
+    "topic": "Kinematics",
+    "subtopic": "projectile",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A projectile is launched at 30 m/s at 60° above the horizontal. What is its horizontal range? (Use g = 9.8 m/s².)",
+    "options": [
+      "119 m",
+      "39.8 m",
+      "79.5 m",
+      "91.8 m"
+    ],
+    "answer": "C",
+    "solution": "Range R = u² sin 2θ/g, with 2θ = 120° and sin 120° ≈ 0.866.\nR = 30² × 0.866/9.8 = 900 × 0.866/9.8 ≈ 79.5 m."
+  },
+  {
+    "id": "PHY-KN-1044",
+    "topic": "Kinematics",
+    "subtopic": "projectile",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A projectile is launched at 40 m/s at 30° above the horizontal. What is its horizontal range? (Use g = 9.8 m/s².)",
+    "options": [
+      "163 m",
+      "141 m",
+      "70.7 m",
+      "81.6 m"
+    ],
+    "answer": "B",
+    "solution": "Range R = u² sin 2θ/g, with 2θ = 60° and sin 60° ≈ 0.866.\nR = 40² × 0.866/9.8 = 1600 × 0.866/9.8 ≈ 141 m."
+  },
+  {
+    "id": "PHY-KN-1056",
+    "topic": "Kinematics",
+    "subtopic": "projectile",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A projectile is launched at 40 m/s at 60° above the horizontal. What is its horizontal range? (Use g = 9.8 m/s².)",
+    "options": [
+      "70.7 m",
+      "94.3 m",
+      "163 m",
+      "141 m"
+    ],
+    "answer": "D",
+    "solution": "Range R = u² sin 2θ/g, with 2θ = 120° and sin 120° ≈ 0.866.\nR = 40² × 0.866/9.8 ≈ 141 m.\n(The same as at 30°: angles that add up to 90° give equal ranges.)"
+  },
+  {
+    "id": "PHY-KN-1075",
+    "topic": "Kinematics",
+    "subtopic": "nth second",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A body starting with a velocity of 4 m/s moves with a uniform acceleration of 8 m/s². How far does it travel in the 3rd second of its motion?",
+    "options": [
+      "32 m",
+      "28 m",
+      "48 m",
+      "24 m"
+    ],
+    "answer": "D",
+    "solution": "Distance in the nth second = (distance after n s) − (distance after n − 1 s) = u + a(2n − 1)/2.\nFor n = 3: s₃ = 4 + 8 × (2 × 3 − 1)/2 = 4 + 8 × 5/2 = 4 + 20 = 24 m.\n(Check: s(3) − s(2) = (12 + 36) − (8 + 16) = 24 m.)"
+  },
+  {
+    "id": "PHY-KN-1089",
+    "topic": "Kinematics",
+    "subtopic": "nth second",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A body starting with a velocity of 0 m/s moves with a uniform acceleration of 4 m/s². How far does it travel in the 4th second of its motion?",
+    "options": [
+      "14 m",
+      "8 m",
+      "32 m",
+      "18 m"
+    ],
+    "answer": "A",
+    "solution": "Distance in the nth second: sₙ = u + a(2n − 1)/2.\nFor n = 4: s₄ = 0 + 4 × (2 × 4 − 1)/2 = 4 × 7/2 = 14 m.\n(Check: s(4) − s(3) = ½ × 4 × 16 − ½ × 4 × 9 = 32 − 18 = 14 m. 32 m is the total distance in 4 s.)"
+  },
+  {
+    "id": "PHY-ME-1004",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "circular path of a charge",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "An electron moves at 2.0×10⁶ m/s perpendicular to a uniform magnetic field of 0.1 T. What is the radius of its circular path? (e = 1.6 × 10⁻¹⁹ C, m = 9.11×10⁻³¹ kg.)",
+    "options": [
+      "7.15×10⁻⁴ m",
+      "1.14×10⁻⁴ m",
+      "1.14×10⁻⁶ m",
+      "5.69×10⁻⁵ m"
+    ],
+    "answer": "B",
+    "solution": "The magnetic force provides the centripetal force: qvB = mv²/r, so r = mv/(qB).\nr = (9.11 × 10⁻³¹ × 2.0 × 10⁶)/(1.6 × 10⁻¹⁹ × 0.1) = 1.82 × 10⁻²⁴/1.6 × 10⁻²⁰ ≈ 1.14 × 10⁻⁴ m."
+  },
+  {
+    "id": "PHY-ME-1009",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "inductor energy release",
+    "difficulty": "hard",
+    "style": "Applied / scenario",
+    "question": "An inductor that has carried a steady DC current for a long time is suddenly disconnected from the source and immediately connected across a small light bulb. What is the most likely observation and reason?",
+    "options": [
+      "The bulb lights only if the inductor is replaced by a capacitor",
+      "The bulb lights briefly as the inductor releases its stored magnetic energy",
+      "The bulb glows steadily because the inductor acts as a constant voltage source",
+      "The bulb does not light because inductors store energy only while current changes"
+    ],
+    "answer": "B",
+    "solution": "While the steady current flows, the inductor stores energy ½LI² in its magnetic field.\nWhen it is connected across the bulb, the inductor opposes the fall in current (Lenz's law) and drives current through the bulb as the field collapses.\nThe stored energy is used up quickly, so the bulb lights only briefly."
+  },
+  {
+    "id": "PHY-ME-1036",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "circular path of a charge",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "An electron moves at 5.0×10⁶ m/s perpendicular to a uniform magnetic field of 1 T. What is the radius of its circular path? (e = 1.6 × 10⁻¹⁹ C, m = 9.11×10⁻³¹ kg.)",
+    "options": [
+      "1.79×10⁻⁴ m",
+      "5.69×10⁻⁵ m",
+      "2.85×10⁻⁵ m",
+      "1.42×10⁻⁵ m"
+    ],
+    "answer": "C",
+    "solution": "qvB = mv²/r gives r = mv/(qB).\nr = (9.11 × 10⁻³¹ × 5.0 × 10⁶)/(1.6 × 10⁻¹⁹ × 1) = 4.56 × 10⁻²⁴/1.6 × 10⁻¹⁹ ≈ 2.85 × 10⁻⁵ m."
+  },
+  {
+    "id": "PHY-ME-1042",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "circular path of a charge",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "An electron moves at 1.0×10⁵ m/s perpendicular to a uniform magnetic field of 0.5 T. What is the radius of its circular path? (e = 1.6 × 10⁻¹⁹ C, m = 9.11×10⁻³¹ kg.)",
+    "options": [
+      "7.15×10⁻⁶ m",
+      "2.28×10⁻⁶ m",
+      "8.78×10⁵ m",
+      "1.14×10⁻⁶ m"
+    ],
+    "answer": "D",
+    "solution": "qvB = mv²/r gives r = mv/(qB).\nr = (9.11 × 10⁻³¹ × 1.0 × 10⁵)/(1.6 × 10⁻¹⁹ × 0.5) = 9.11 × 10⁻²⁶/8 × 10⁻²⁰ ≈ 1.14 × 10⁻⁶ m."
+  },
+  {
+    "id": "PHY-ME-1067",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "circular path of a charge",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A proton moves at 1.0×10⁵ m/s perpendicular to a uniform magnetic field of 0.1 T. What is the radius of its circular path? (e = 1.6 × 10⁻¹⁹ C, m = 1.67×10⁻²⁷ kg.)",
+    "options": [
+      "1.04×10⁻² m",
+      "2.09×10⁻² m",
+      "1.04×10⁻⁴ m",
+      "6.56×10⁻² m"
+    ],
+    "answer": "A",
+    "solution": "qvB = mv²/r gives r = mv/(qB).\nr = (1.67 × 10⁻²⁷ × 1.0 × 10⁵)/(1.6 × 10⁻¹⁹ × 0.1) = 1.67 × 10⁻²²/1.6 × 10⁻²⁰ ≈ 1.04 × 10⁻² m (about 1 cm)."
+  },
+  {
+    "id": "PHY-ME-1069",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "circular path of a charge",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A proton moves at 5.0×10⁶ m/s perpendicular to a uniform magnetic field of 1 T. What is the radius of its circular path? (e = 1.6 × 10⁻¹⁹ C, m = 1.67×10⁻²⁷ kg.)",
+    "options": [
+      "5.22×10⁻² m",
+      "2.61×10⁻² m",
+      "1.92×10¹ m",
+      "3.28×10⁻¹ m"
+    ],
+    "answer": "A",
+    "solution": "qvB = mv²/r gives r = mv/(qB).\nr = (1.67 × 10⁻²⁷ × 5.0 × 10⁶)/(1.6 × 10⁻¹⁹ × 1) = 8.35 × 10⁻²¹/1.6 × 10⁻¹⁹ ≈ 5.22 × 10⁻² m."
+  },
+  {
+    "id": "PHY-ME-1098",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "circular path of a charge",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "An electron moves at 1.0×10⁶ m/s perpendicular to a uniform magnetic field of 0.05 T. What is the radius of its circular path? (e = 1.6 × 10⁻¹⁹ C, m = 9.11×10⁻³¹ kg.)",
+    "options": [
+      "5.69×10⁻⁵ m",
+      "1.14×10⁻⁴ m",
+      "8.78×10³ m",
+      "2.85×10⁻⁷ m"
+    ],
+    "answer": "B",
+    "solution": "qvB = mv²/r gives r = mv/(qB).\nr = (9.11 × 10⁻³¹ × 1.0 × 10⁶)/(1.6 × 10⁻¹⁹ × 0.05) = 9.11 × 10⁻²⁵/8 × 10⁻²¹ ≈ 1.14 × 10⁻⁴ m."
+  },
+  {
+    "id": "PHY-ME-1155",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "circular path of a charge",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "An electron moves at 5.0×10⁶ m/s perpendicular to a uniform magnetic field of 0.5 T. What is the radius of its circular path? (e = 1.6 × 10⁻¹⁹ C, m = 9.11×10⁻³¹ kg.)",
+    "options": [
+      "1.42×10⁻⁵ m",
+      "5.69×10⁻⁵ m",
+      "1.76×10⁴ m",
+      "1.14×10⁻⁴ m"
+    ],
+    "answer": "B",
+    "solution": "qvB = mv²/r gives r = mv/(qB).\nr = (9.11 × 10⁻³¹ × 5.0 × 10⁶)/(1.6 × 10⁻¹⁹ × 0.5) = 4.56 × 10⁻²⁴/8 × 10⁻²⁰ ≈ 5.69 × 10⁻⁵ m."
+  },
+  {
+    "id": "PHY-MN-1026",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "X-rays",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "An X-ray tube operates at 20 kV. What is the minimum wavelength of the X-rays produced? (hc = 1240 eV·nm.)",
+    "options": [
+      "0.0062 nm",
+      "62 nm",
+      "0.062 nm",
+      "16.1 nm"
+    ],
+    "answer": "C",
+    "solution": "The shortest wavelength comes when an electron gives all its energy eV to one photon: hc/λ_min = eV.\nThe electron energy is 20 keV = 20 × 10³ eV.\nλ_min = 1240 eV·nm / (20 × 10³ eV) = 0.062 nm."
+  },
+  {
+    "id": "PHY-MN-1050",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "binding energy",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The mass defect of a nucleus is 0.01 u. What is its binding energy? (1 u = 931.5 MeV/c².)",
+    "options": [
+      "18.6 MeV",
+      "9.31 MeV",
+      "9320 MeV",
+      "0.00932 MeV"
+    ],
+    "answer": "B",
+    "solution": "Binding energy is the energy equivalent of the mass defect, E = Δm c².\nWith 1 u ↔ 931.5 MeV: E = 0.01 × 931.5 ≈ 9.31 MeV."
+  },
+  {
+    "id": "PHY-MN-1059",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "binding energy",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The mass defect of a nucleus is 0.03 u. What is its binding energy? (1 u = 931.5 MeV/c².)",
+    "options": [
+      "27.9 MeV",
+      "0.0279 MeV",
+      "27900 MeV",
+      "55.9 MeV"
+    ],
+    "answer": "A",
+    "solution": "Binding energy E = Δm c², and 1 u corresponds to 931.5 MeV.\nE = 0.03 × 931.5 ≈ 27.9 MeV."
+  },
+  {
+    "id": "PHY-MN-1067",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "uncertainty and Compton",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "An X-ray photon is Compton-scattered through 60° by a free electron. What is the shift in wavelength? (Compton wavelength h/mc = 2.43 pm.)",
+    "options": [
+      "1.21 pm",
+      "3.65 pm",
+      "2.1 pm",
+      "2.43 pm"
+    ],
+    "answer": "A",
+    "solution": "Compton shift: Δλ = (h/mc)(1 − cos θ).\ncos 60° = 0.5, so Δλ = 2.43 × (1 − 0.5) = 2.43 × 0.5 ≈ 1.21 pm."
+  },
+  {
+    "id": "PHY-MN-1075",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "Bohr model",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "What is the energy of the electron in the n = 4 level of the hydrogen atom? (E_n = −13.6/n² eV.)",
+    "options": [
+      "−3.4 eV",
+      "−218 eV",
+      "0.85 eV",
+      "−0.85 eV"
+    ],
+    "answer": "D",
+    "solution": "Energy levels of hydrogen: Eₙ = −13.6/n² eV.\nFor n = 4: E₄ = −13.6/16 = −0.85 eV. The sign is negative because the electron is bound."
+  },
+  {
+    "id": "PHY-MN-1086",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "binding energy",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A nucleus of mass number 16 has a mass defect of 0.02 u. What is its binding energy per nucleon? (1 u = 931.5 MeV/c².)",
+    "options": [
+      "0.582 MeV",
+      "1.16 MeV",
+      "18.6 MeV",
+      "298 MeV"
+    ],
+    "answer": "B",
+    "solution": "Total binding energy = 0.02 × 931.5 ≈ 18.6 MeV.\nThere are A = 16 nucleons, so BE per nucleon = 18.6/16 ≈ 1.16 MeV.\n(18.6 MeV is the total, not per nucleon.)"
+  },
+  {
+    "id": "PHY-MN-1092",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "uncertainty and Compton",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "An X-ray photon is Compton-scattered through 180° by a free electron. What is the shift in wavelength? (Compton wavelength h/mc = 2.43 pm.)",
+    "options": [
+      "9.72 pm",
+      "1.62 pm",
+      "4.86 pm",
+      "7.29 pm"
+    ],
+    "answer": "C",
+    "solution": "Compton shift: Δλ = (h/mc)(1 − cos θ).\ncos 180° = −1, so Δλ = 2.43 × (1 − (−1)) = 2 × 2.43 = 4.86 pm, the largest possible shift."
+  }
+]

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "PHY-EC-2001",
+    "topic": "Electronics & Solid State",
+    "subtopic": "transistor currents",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A transistor has current gain β = 100. If the base current is 20 μA, what is the emitter current?",
+    "options": [
+      "2 mA",
+      "2.02 mA",
+      "0.02 mA",
+      "2.2 mA"
+    ],
+    "answer": "B",
+    "solution": "Collector current I_C = βI_B = 100 × 20 μA = 2000 μA = 2 mA.\nEmitter current I_E = I_C + I_B = 2 mA + 0.02 mA = 2.02 mA.\n(2 mA is only the collector current.)"
+  },
+  {
+    "id": "PHY-EC-2002",
+    "topic": "Electronics & Solid State",
+    "subtopic": "α and β of a transistor",
+    "difficulty": "hard",
+    "style": "Formula application",
+    "question": "A transistor has α = 0.98. What is its current gain β?",
+    "options": [
+      "49",
+      "50",
+      "0.98",
+      "98"
+    ],
+    "answer": "A",
+    "solution": "β = α/(1 − α) = 0.98/0.02 = 49.\n(Check: α = β/(1 + β) = 49/50 = 0.98 ✓.)"
+  },
+  {
+    "id": "PHY-EC-2003",
+    "topic": "Electronics & Solid State",
+    "subtopic": "α and β of a transistor",
+    "difficulty": "hard",
+    "style": "Formula application",
+    "question": "A transistor has β = 50. What is its α (I_C/I_E)?",
+    "options": [
+      "51/50",
+      "1/50",
+      "49/50",
+      "50/51"
+    ],
+    "answer": "D",
+    "solution": "I_E = I_B + I_C = I_B(1 + β), so α = I_C/I_E = β/(1 + β) = 50/51.\nα is always just below 1; 51/50 is impossible since I_C < I_E."
+  },
+  {
+    "id": "PHY-EC-2004",
+    "topic": "Electronics & Solid State",
+    "subtopic": "inverting amplifier",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "An op-amp inverting amplifier has R_f = 100 kΩ and R_i = 10 kΩ. What is its voltage gain?",
+    "options": [
+      "10",
+      "11",
+      "−10",
+      "−11"
+    ],
+    "answer": "C",
+    "solution": "Inverting amplifier: gain = −R_f/R_i = −100/10 = −10.\nThe minus sign means the output is inverted. (11 is the non-inverting gain 1 + R_f/R_i.)"
+  },
+  {
+    "id": "PHY-EC-2005",
+    "topic": "Electronics & Solid State",
+    "subtopic": "non-inverting amplifier",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A non-inverting op-amp amplifier has R_f = 90 kΩ and R_i = 10 kΩ. If the input is 0.2 V, what is the output?",
+    "options": [
+      "1.8 V",
+      "2 V",
+      "−1.8 V",
+      "0.2 V"
+    ],
+    "answer": "B",
+    "solution": "Non-inverting gain = 1 + R_f/R_i = 1 + 9 = 10.\nOutput = 10 × 0.2 = 2 V, in phase with the input. (1.8 V uses R_f/R_i alone.)"
+  },
+  {
+    "id": "PHY-EC-2006",
+    "topic": "Electronics & Solid State",
+    "subtopic": "inverting amplifier",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "An inverting amplifier has R_f = 200 kΩ and R_i = 10 kΩ, and runs on a ±12 V supply. If the input is +0.3 V, what is the output?",
+    "options": [
+      "−6 V",
+      "+6 V",
+      "−12 V",
+      "−0.015 V"
+    ],
+    "answer": "A",
+    "solution": "Gain = −R_f/R_i = −20, so output = −20 × 0.3 = −6 V.\nThis is within the ±12 V supply, so the op-amp is not saturated."
+  },
+  {
+    "id": "PHY-EC-2007",
+    "topic": "Electronics & Solid State",
+    "subtopic": "Zener diode",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A 6 V Zener diode is connected in reverse bias with a 300 Ω series resistor across a 12 V supply (no load). What current flows through the Zener?",
+    "options": [
+      "40 mA",
+      "60 mA",
+      "0 mA",
+      "20 mA"
+    ],
+    "answer": "D",
+    "solution": "The Zener holds 6 V across itself, so the resistor has 12 − 6 = 6 V across it.\nI = 6/300 = 0.02 A = 20 mA. (40 mA uses the full 12 V.)"
+  },
+  {
+    "id": "PHY-EC-2008",
+    "topic": "Electronics & Solid State",
+    "subtopic": "logic gate combinations",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "The output of a NAND gate is fed into a NOT gate. The combination behaves as which gate?",
+    "options": [
+      "OR",
+      "NOR",
+      "AND",
+      "NAND"
+    ],
+    "answer": "C",
+    "solution": "NAND gives NOT(A·B). Inverting it again gives A·B.\nSo NAND followed by NOT is an AND gate."
+  },
+  {
+    "id": "PHY-EC-2009",
+    "topic": "Electronics & Solid State",
+    "subtopic": "logic gate combinations",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "Both inputs of a NOR gate are joined together and used as a single input. The gate now behaves as",
+    "options": [
+      "an OR gate",
+      "a NOT gate",
+      "an AND gate",
+      "a buffer (output = input)"
+    ],
+    "answer": "B",
+    "solution": "With both inputs equal to A: NOR gives NOT(A + A) = NOT A.\nSo it works as a NOT gate."
+  },
+  {
+    "id": "PHY-EC-2010",
+    "topic": "Electronics & Solid State",
+    "subtopic": "XOR gate",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "For which inputs is the output of an XOR (exclusive-OR) gate 1?",
+    "options": [
+      "when the two inputs are different",
+      "when both inputs are 1",
+      "when both inputs are 0",
+      "when at least one input is 1"
+    ],
+    "answer": "A",
+    "solution": "XOR outputs 1 for inputs (0,1) and (1,0) only: exactly one input is 1.\n\"At least one input is 1\" describes OR, which also gives 1 for (1,1)."
+  },
+  {
+    "id": "PHY-EC-2011",
+    "topic": "Electronics & Solid State",
+    "subtopic": "Boolean algebra",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "The Boolean expression Y = A·B + A·B̄ simplifies to",
+    "options": [
+      "B",
+      "1",
+      "A + B",
+      "A"
+    ],
+    "answer": "D",
+    "solution": "Y = A·(B + B̄) = A·1 = A.\n(Check with a truth table: Y equals A in all four rows.)"
+  },
+  {
+    "id": "PHY-EC-2012",
+    "topic": "Electronics & Solid State",
+    "subtopic": "rectifiers",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "A 50 Hz AC supply is fed to a full-wave rectifier. What is the frequency of the ripple in the output?",
+    "options": [
+      "50 Hz",
+      "25 Hz",
+      "100 Hz",
+      "0 Hz"
+    ],
+    "answer": "C",
+    "solution": "A full-wave rectifier uses both halves of each cycle, giving 2 output pulses per input cycle.\nRipple frequency = 2 × 50 = 100 Hz. (A half-wave rectifier gives 50 Hz.)"
+  },
+  {
+    "id": "PHY-EC-2013",
+    "topic": "Electronics & Solid State",
+    "subtopic": "diode in a circuit",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A silicon diode (forward drop 0.7 V) is forward-biased in series with a 1 kΩ resistor across a 5.7 V supply. What current flows?",
+    "options": [
+      "5.7 mA",
+      "5 mA",
+      "0.7 mA",
+      "6.4 mA"
+    ],
+    "answer": "B",
+    "solution": "The resistor gets 5.7 − 0.7 = 5 V.\nI = 5 V / 1000 Ω = 5 mA. (5.7 mA ignores the diode drop.)"
+  },
+  {
+    "id": "PHY-EC-2014",
+    "topic": "Electronics & Solid State",
+    "subtopic": "reverse bias",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "An ideal silicon diode is reverse-biased in series with a 2 kΩ resistor across a 10 V supply. What current flows?",
+    "options": [
+      "approximately zero",
+      "5 mA",
+      "4.65 mA",
+      "10 mA"
+    ],
+    "answer": "A",
+    "solution": "A reverse-biased diode blocks current (only a tiny leakage current flows), so the current is practically zero.\nNearly all 10 V appears across the diode, not the resistor."
+  },
+  {
+    "id": "PHY-EC-2015",
+    "topic": "Electronics & Solid State",
+    "subtopic": "doping",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "Pure silicon is doped with phosphorus (5 valence electrons). The result is",
+    "options": [
+      "a p-type semiconductor with holes as majority carriers",
+      "an n-type semiconductor with holes as majority carriers",
+      "an insulator",
+      "an n-type semiconductor with electrons as majority carriers"
+    ],
+    "answer": "D",
+    "solution": "Phosphorus is pentavalent: 4 electrons bond with silicon and the 5th is free.\nThese extra electrons make it n-type, with electrons as the majority carriers."
+  },
+  {
+    "id": "PHY-EC-2016",
+    "topic": "Electronics & Solid State",
+    "subtopic": "Young's modulus",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A wire 2 m long with cross-sectional area 1 mm² stretches by 1 mm under a load of 100 N. What is its Young's modulus?",
+    "options": [
+      "2 × 10⁸ Pa",
+      "5 × 10¹⁰ Pa",
+      "2 × 10¹¹ Pa",
+      "2 × 10⁵ Pa"
+    ],
+    "answer": "C",
+    "solution": "Y = (F/A)/(ΔL/L) = FL/(AΔL).\nY = (100 × 2)/(1 × 10⁻⁶ × 1 × 10⁻³) = 200/10⁻⁹ = 2 × 10¹¹ Pa.\n(1 mm² = 10⁻⁶ m² is the usual slip.)"
+  },
+  {
+    "id": "PHY-EC-2017",
+    "topic": "Electronics & Solid State",
+    "subtopic": "extension of wires",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "Wires A and B are of the same material. B is twice as long as A and has twice the diameter. Under the same load, what is the ratio of extensions ΔL_B : ΔL_A?",
+    "options": [
+      "2 : 1",
+      "1 : 2",
+      "1 : 4",
+      "1 : 1"
+    ],
+    "answer": "B",
+    "solution": "ΔL = FL/(AY), and A ∝ d².\nΔL_B/ΔL_A = (L_B/L_A) × (d_A/d_B)² = 2 × (1/2)² = 1/2. Ratio 1 : 2."
+  },
+  {
+    "id": "PHY-EC-2018",
+    "topic": "Electronics & Solid State",
+    "subtopic": "elastic energy",
+    "difficulty": "hard",
+    "style": "Formula application",
+    "question": "A wire stretches by 2 mm when a force of 100 N is applied (within the elastic limit). How much elastic energy is stored?",
+    "options": [
+      "0.1 J",
+      "0.2 J",
+      "0.05 J",
+      "200 J"
+    ],
+    "answer": "A",
+    "solution": "Energy = ½ × F × ΔL (area under the force–extension line).\n= ½ × 100 × 0.002 = 0.1 J. (0.2 J forgets the ½; 200 J forgets to convert mm to m.)"
+  },
+  {
+    "id": "PHY-EC-2019",
+    "topic": "Electronics & Solid State",
+    "subtopic": "stress and strain",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "Which of these quantities has no unit?",
+    "options": [
+      "stress",
+      "Young's modulus",
+      "force constant",
+      "strain"
+    ],
+    "answer": "D",
+    "solution": "Strain = change in length ÷ original length, a ratio of two lengths, so it has no unit.\nStress and Young's modulus are in N/m² (Pa); a force constant is in N/m."
+  },
+  {
+    "id": "PHY-EC-2020",
+    "topic": "Electronics & Solid State",
+    "subtopic": "common-emitter amplifier",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "In a common-emitter transistor amplifier, the output voltage compared with the input voltage is",
+    "options": [
+      "in phase",
+      "90° out of phase",
+      "180° out of phase",
+      "45° out of phase"
+    ],
+    "answer": "C",
+    "solution": "A rise in input increases the collector current, which increases the drop across R_C and lowers the collector voltage.\nSo the output falls when the input rises: a 180° phase difference."
+  }
+]

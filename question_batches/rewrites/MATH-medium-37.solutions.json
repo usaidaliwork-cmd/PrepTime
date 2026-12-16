@@ -1,0 +1,15 @@
+{
+  "MATH-TR-1214": "Two sides and the included angle are known, so use the law of cosines: $c^2=a^2+b^2-2ab\\cos C$.\n$c^2=4+64-2(2)(8)\\left(\\dfrac{1}{2}\\right)=52$.\nSo $c=2\\sqrt{13}\\text{ cm}$.",
+  "MATH-TR-1217": "Two sides and the included angle are known, so use the law of cosines: $c^2=a^2+b^2-2ab\\cos C$.\n$c^2=144+25-2(12)(5)\\left(0\\right)=169$.\nSo $c=13\\text{ cm}$.",
+  "MATH-TR-1220": "Convert the angle to radians: $30^\\circ=\\dfrac{\\pi}{6}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times49\\times\\dfrac{\\pi}{6}=\\dfrac{49\\pi}{12}\\text{ cm}^2$.",
+  "MATH-TR-1221": "Arc length uses the angle in radians: $180^\\circ=180\\times\\dfrac{\\pi}{180}=\\pi$.\n$l=r\\theta=3\\times\\pi=3\\pi\\text{ cm}$.",
+  "MATH-TR-1224": "Convert the angle to radians: $90^\\circ=\\dfrac{\\pi}{2}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times36\\times\\dfrac{\\pi}{2}=9\\pi\\text{ cm}^2$.",
+  "MATH-TR-1228": "The pole, its shadow and the sun's ray form a right triangle, with the angle $30^\\circ$ at the tip of the shadow.\n$\\tan30^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{9}{\\tan30^\\circ}=\\dfrac{9}{\\dfrac{1}{\\sqrt{3}}}=9\\sqrt{3}\\text{ m}$.",
+  "MATH-TR-1229": "Convert the angle to radians: $135^\\circ=\\dfrac{3\\pi}{4}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times225\\times\\dfrac{3\\pi}{4}=\\dfrac{675\\pi}{8}\\text{ cm}^2$.",
+  "MATH-TR-1230": "Use the law of cosines for the angle: $\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}$.\n$\\cos C=\\dfrac{64+225-289}{2(8)(15)}=\\dfrac{0}{240}=0$.\nSo $C=90^\\circ$.",
+  "MATH-TR-1243": "Arc length uses the angle in radians: $150^\\circ=150\\times\\dfrac{\\pi}{180}=\\dfrac{5\\pi}{6}$.\n$l=r\\theta=9\\times\\dfrac{5\\pi}{6}=\\dfrac{15\\pi}{2}\\text{ cm}$.",
+  "MATH-TR-1245": "Convert the angle to radians: $90^\\circ=\\dfrac{\\pi}{2}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times289\\times\\dfrac{\\pi}{2}=\\dfrac{289\\pi}{4}\\text{ cm}^2$.",
+  "MATH-TR-1246": "The string is the hypotenuse and the height is opposite the angle: $\\sin45^\\circ=\\dfrac{30}{L}$.\n$L=\\dfrac{30}{\\sin45^\\circ}=\\dfrac{30}{\\dfrac{\\sqrt{2}}{2}}=30\\sqrt{2}\\text{ m}$.",
+  "MATH-TR-1257": "Convert the angle to radians: $270^\\circ=\\dfrac{3\\pi}{2}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times576\\times\\dfrac{3\\pi}{2}=432\\pi\\text{ cm}^2$.",
+  "MATH-TR-1260": "Convert the angle to radians: $120^\\circ=\\dfrac{2\\pi}{3}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times361\\times\\dfrac{2\\pi}{3}=\\dfrac{361\\pi}{3}\\text{ cm}^2$."
+}

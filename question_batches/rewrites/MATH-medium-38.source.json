@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-TR-1261",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the area of a triangle with two sides $8$ cm and $2$ cm enclosing an angle of $135^\\circ$.",
+    "options": [
+      "$-8\\text{ cm}^2$",
+      "$4\\sqrt{2}\\text{ cm}^2$",
+      "$\\dfrac{5\\sqrt{2}}{2}\\text{ cm}^2$",
+      "$-4\\sqrt{2}\\text{ cm}^2$"
+    ],
+    "answer": "B",
+    "solution": "Area $=\\dfrac12ab\\sin C=4\\sqrt{2}$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1263",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A pole 6 m high casts a shadow when the angle of elevation of the sun is $60^\\circ$. Find the length of the shadow.",
+    "options": [
+      "$4\\sqrt{3}\\text{ m}$",
+      "$6\\sqrt{3}\\text{ m}$",
+      "$3\\sqrt{3}\\text{ m}$",
+      "$2\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "D",
+    "solution": "Shadow $=\\dfrac{h}{\\tan\\theta}=2\\sqrt{3}$ m."
+  },
+  {
+    "id": "MATH-TR-1266",
+    "topic": "Trigonometry",
+    "subtopic": "Inverse functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the principal value of $\\cos^{-1}\\left(0\\right)$.",
+    "options": [
+      "$\\pi$",
+      "$\\dfrac{\\pi}{12}$",
+      "$\\dfrac{\\pi}{2}$",
+      "$\\dfrac{\\pi}{4}$"
+    ],
+    "answer": "C",
+    "solution": "The principal range of $\\cos^{-1}$ gives $\\cos^{-1}(0)=\\dfrac{\\pi}{2}$."
+  },
+  {
+    "id": "MATH-TR-1269",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the maximum value of $y=-2\\sin\\,3x+2$?",
+    "options": [
+      "$4$",
+      "$-4$",
+      "$7$",
+      "$1$"
+    ],
+    "answer": "A",
+    "solution": "The function ranges over $[0,4]$."
+  },
+  {
+    "id": "MATH-TR-1271",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the minimum value of $y=5\\sin\\,x+3$?",
+    "options": [
+      "$-4$",
+      "$-2$",
+      "$-5$",
+      "$2$"
+    ],
+    "answer": "B",
+    "solution": "The function ranges over $[-2,8]$."
+  },
+  {
+    "id": "MATH-TR-1275",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the minimum value of $-24\\sin x+7\\cos x$.",
+    "options": [
+      "$24$",
+      "$625$",
+      "$17$",
+      "$-25$"
+    ],
+    "answer": "D",
+    "solution": "$a\\sin x+b\\cos x$ has extreme values $\\pm\\sqrt{a^2+b^2}=\\pm25$."
+  },
+  {
+    "id": "MATH-TR-1276",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the period of $y=2\\sin\\,\\dfrac{x}{3}-1$?",
+    "options": [
+      "$6\\pi$",
+      "$2\\pi$",
+      "$3\\pi$",
+      "$\\dfrac{2\\pi}{3}$"
+    ],
+    "answer": "A",
+    "solution": "Period $=\\dfrac{2\\pi}{|b|}=6\\pi$."
+  },
+  {
+    "id": "MATH-TR-1278",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $A=45^\\circ$, $B=60^\\circ$ and side $a=4$ cm. Find side $b$.",
+    "options": [
+      "$2\\sqrt{6}\\text{ cm}$",
+      "$\\dfrac{4\\sqrt{6}}{3}\\text{ cm}$",
+      "$4\\sqrt{3}\\text{ cm}$",
+      "$8\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Law of sines: $b=\\dfrac{a\\sin B}{\\sin A}=2\\sqrt{6}$ cm."
+  },
+  {
+    "id": "MATH-TR-1279",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Simplify $\\sin\\theta\\sec\\theta$.",
+    "options": [
+      "$\\cos\\theta$",
+      "$\\sin\\theta$",
+      "$\\sin^2\\theta$",
+      "$\\tan\\theta$"
+    ],
+    "answer": "D",
+    "solution": "Rewrite using $\\sin^2\\theta+\\cos^2\\theta=1$ and the ratio identities."
+  },
+  {
+    "id": "MATH-TR-1283",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The sides of a triangle are $a=16$, $b=30$ and $c=26$. Find the angle opposite to side $c$.",
+    "options": [
+      "$135^\\circ$",
+      "$30^\\circ$",
+      "$150^\\circ$",
+      "$60^\\circ$"
+    ],
+    "answer": "D",
+    "solution": "$\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}=\\dfrac{1}{2}$, so $C=60^\\circ$."
+  },
+  {
+    "id": "MATH-TR-1286",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the amplitude of $y=4\\sin\\,\\dfrac{x}{2}-1$?",
+    "options": [
+      "$2$",
+      "$8$",
+      "$4$",
+      "$1$"
+    ],
+    "answer": "C",
+    "solution": "Amplitude $=|a|=4$."
+  },
+  {
+    "id": "MATH-TR-1288",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the maximum value of $35\\sin x+12\\cos x$.",
+    "options": [
+      "$37$",
+      "$1369$",
+      "$-37$",
+      "$47$"
+    ],
+    "answer": "A",
+    "solution": "$a\\sin x+b\\cos x$ has extreme values $\\pm\\sqrt{a^2+b^2}=\\pm37$."
+  },
+  {
+    "id": "MATH-TR-1290",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 21 cm and central angle $120^\\circ$. Find the length of its arc.",
+    "options": [
+      "$147\\pi\\text{ cm}$",
+      "$294\\pi\\text{ cm}$",
+      "$14\\pi\\text{ cm}$",
+      "$28\\pi\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "$s=r\\theta=21\\cdot\\dfrac{2\\pi}{3}=14\\pi$ cm."
+  },
+  {
+    "id": "MATH-TR-1294",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $a=12$ cm, $b=6$ cm and the included angle $C=90^\\circ$. Find side $c$.",
+    "options": [
+      "$6\\sqrt{5}\\text{ cm}$",
+      "$180\\text{ cm}$",
+      "$18\\text{ cm}$",
+      "$6\\sqrt{3}\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Law of cosines: $c^2=a^2+b^2-2ab\\cos C=180$, so $c=6\\sqrt{5}$ cm."
+  },
+  {
+    "id": "MATH-TR-1295",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The sides of a triangle are $a=3$, $b=8$ and $c=7$. Find the angle opposite to side $c$.",
+    "options": [
+      "$135^\\circ$",
+      "$150^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$"
+    ],
+    "answer": "D",
+    "solution": "$\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}=\\dfrac{1}{2}$, so $C=60^\\circ$."
+  },
+  {
+    "id": "MATH-TR-1299",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A ladder 10 m long leans against a vertical wall and makes an angle of $30^\\circ$ with the ground. How high up the wall does it reach?",
+    "options": [
+      "$5\\text{ m}$",
+      "$5\\sqrt{3}\\text{ m}$",
+      "$10\\text{ m}$",
+      "$20\\text{ m}$"
+    ],
+    "answer": "A",
+    "solution": "Height $=L\\sin\\theta=5$ m."
+  },
+  {
+    "id": "MATH-TR-1302",
+    "topic": "Trigonometry",
+    "subtopic": "Compound & multiple angles",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Which of the following equals $\\tan2\\theta$?",
+    "options": [
+      "$\\dfrac{2\\tan\\theta}{1-\\tan^2\\theta}$",
+      "$2\\tan\\theta$",
+      "$\\dfrac{2\\tan\\theta}{1+\\tan^2\\theta}$",
+      "$\\dfrac{\\tan\\theta}{1-\\tan^2\\theta}$"
+    ],
+    "answer": "A",
+    "solution": "Standard trigonometric identity."
+  },
+  {
+    "id": "MATH-TR-1303",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the area of a triangle with two sides $2$ cm and $8$ cm enclosing an angle of $90^\\circ$.",
+    "options": [
+      "$0\\text{ cm}^2$",
+      "$16\\text{ cm}^2$",
+      "$5\\text{ cm}^2$",
+      "$8\\text{ cm}^2$"
+    ],
+    "answer": "D",
+    "solution": "Area $=\\dfrac12ab\\sin C=8$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1309",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $A=30^\\circ$, $B=45^\\circ$ and side $a=3$ cm. Find side $b$.",
+    "options": [
+      "$\\dfrac{3\\sqrt{2}}{4}\\text{ cm}$",
+      "$\\dfrac{3\\sqrt{2}}{2}\\text{ cm}$",
+      "$6\\text{ cm}$",
+      "$3\\sqrt{2}\\text{ cm}$"
+    ],
+    "answer": "D",
+    "solution": "Law of sines: $b=\\dfrac{a\\sin B}{\\sin A}=3\\sqrt{2}$ cm."
+  },
+  {
+    "id": "MATH-TR-1310",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $a=5$ cm, $b=4$ cm and the included angle $C=120^\\circ$. Find side $c$.",
+    "options": [
+      "$\\sqrt{41}\\text{ cm}$",
+      "$\\sqrt{21}\\text{ cm}$",
+      "$\\sqrt{61}\\text{ cm}$",
+      "$9\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "Law of cosines: $c^2=a^2+b^2-2ab\\cos C=61$, so $c=\\sqrt{61}$ cm."
+  },
+  {
+    "id": "MATH-TR-1320",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A ladder 14 m long leans against a vertical wall and makes an angle of $60^\\circ$ with the ground. How high up the wall does it reach?",
+    "options": [
+      "$7\\text{ m}$",
+      "$7\\sqrt{3}\\text{ m}$",
+      "$14\\sqrt{3}\\text{ m}$",
+      "$\\dfrac{28\\sqrt{3}}{3}\\text{ m}$"
+    ],
+    "answer": "B",
+    "solution": "Height $=L\\sin\\theta=7\\sqrt{3}$ m."
+  },
+  {
+    "id": "MATH-TR-1321",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A pole 6 m high casts a shadow when the angle of elevation of the sun is $45^\\circ$. Find the length of the shadow.",
+    "options": [
+      "$3\\sqrt{2}\\text{ m}$",
+      "$6\\text{ m}$",
+      "$12\\text{ m}$",
+      "$6\\sqrt{2}\\text{ m}$"
+    ],
+    "answer": "B",
+    "solution": "Shadow $=\\dfrac{h}{\\tan\\theta}=6$ m."
+  },
+  {
+    "id": "MATH-TR-1323",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Simplify $\\sin\\theta\\cot\\theta$.",
+    "options": [
+      "$\\cos\\theta$",
+      "$1$",
+      "$\\csc^2\\theta$",
+      "$2$"
+    ],
+    "answer": "A",
+    "solution": "Rewrite using $\\sin^2\\theta+\\cos^2\\theta=1$ and the ratio identities."
+  },
+  {
+    "id": "MATH-TR-1327",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A pole 15 m high casts a shadow when the angle of elevation of the sun is $45^\\circ$. Find the length of the shadow.",
+    "options": [
+      "$15\\sqrt{2}\\text{ m}$",
+      "$15\\text{ m}$",
+      "$30\\text{ m}$",
+      "$\\dfrac{15\\sqrt{2}}{2}\\text{ m}$"
+    ],
+    "answer": "B",
+    "solution": "Shadow $=\\dfrac{h}{\\tan\\theta}=15$ m."
+  },
+  {
+    "id": "MATH-TR-1329",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $a=10$ cm, $b=6$ cm and the included angle $C=60^\\circ$. Find side $c$.",
+    "options": [
+      "$2\\sqrt{19}\\text{ cm}$",
+      "$76\\text{ cm}$",
+      "$14\\text{ cm}$",
+      "$2\\sqrt{34}\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Law of cosines: $c^2=a^2+b^2-2ab\\cos C=76$, so $c=2\\sqrt{19}$ cm."
+  }
+]

@@ -1,0 +1,3 @@
+{
+  "MATH-OA-1053": "Profit from $x$ chairs at Rs. 40 each is $40x$; profit from $y$ tables at Rs. 30 each is $30y$.\nThe total profit to maximise is the sum: $Z=40x+30y$.\n($Z=30x+40y$ swaps the prices; $40xy$ multiplies instead of adding.)"
+}

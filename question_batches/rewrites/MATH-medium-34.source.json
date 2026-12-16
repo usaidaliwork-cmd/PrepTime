@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-TR-1021",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the area of a triangle with two sides $7$ cm and $5$ cm enclosing an angle of $90^\\circ$.",
+    "options": [
+      "$\\dfrac{35}{2}\\text{ cm}^2$",
+      "$0\\text{ cm}^2$",
+      "$35\\text{ cm}^2$",
+      "$6\\text{ cm}^2$"
+    ],
+    "answer": "A",
+    "solution": "Area $=\\dfrac12ab\\sin C=\\dfrac{35}{2}$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1022",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the minimum value of $y=5\\sin\\,4x-1$?",
+    "options": [
+      "$-8$",
+      "$-9$",
+      "$-6$",
+      "$4$"
+    ],
+    "answer": "C",
+    "solution": "The function ranges over $[-6,4]$."
+  },
+  {
+    "id": "MATH-TR-1023",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Using Heron's formula, find the area of the triangle whose sides are 18 cm, 24 cm and 30 cm.",
+    "options": [
+      "$217\\text{ cm}^2$",
+      "$648\\text{ cm}^2$",
+      "$216\\text{ cm}^2$",
+      "$213\\text{ cm}^2$"
+    ],
+    "answer": "C",
+    "solution": "$s=36$, area $=\\sqrt{s(s-a)(s-b)(s-c)}=216$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1025",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A kite is flying at a height of 50 m above the ground. If the string makes an angle of $60^\\circ$ with the horizontal ground, find the length of the string.",
+    "options": [
+      "$\\dfrac{100\\sqrt{3}}{3}\\text{ m}$",
+      "$100\\text{ m}$",
+      "$25\\sqrt{3}\\text{ m}$",
+      "$\\dfrac{200\\sqrt{3}}{3}\\text{ m}$"
+    ],
+    "answer": "A",
+    "solution": "String $=\\dfrac{h}{\\sin\\theta}=\\dfrac{100\\sqrt{3}}{3}$ m."
+  },
+  {
+    "id": "MATH-TR-1027",
+    "topic": "Trigonometry",
+    "subtopic": "Compound & multiple angles",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Which of the following equals $\\sin(A+B)$?",
+    "options": [
+      "$\\sin A\\cos B-\\cos A\\sin B$",
+      "$\\cos A\\cos B-\\sin A\\sin B$",
+      "$\\sin A\\cos B+\\cos A\\sin B$",
+      "$\\sin A\\sin B+\\cos A\\cos B$"
+    ],
+    "answer": "C",
+    "solution": "Standard trigonometric identity."
+  },
+  {
+    "id": "MATH-TR-1033",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the maximum value of $21\\sin x+20\\cos x$.",
+    "options": [
+      "$841$",
+      "$41$",
+      "$21$",
+      "$29$"
+    ],
+    "answer": "D",
+    "solution": "$a\\sin x+b\\cos x$ has extreme values $\\pm\\sqrt{a^2+b^2}=\\pm29$."
+  },
+  {
+    "id": "MATH-TR-1034",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the amplitude of $y=-2\\cos\\,4x-2$?",
+    "options": [
+      "$6$",
+      "$0$",
+      "$3$",
+      "$2$"
+    ],
+    "answer": "D",
+    "solution": "Amplitude $=|a|=2$."
+  },
+  {
+    "id": "MATH-TR-1036",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Simplify $\\dfrac{\\sin\\theta}{\\tan\\theta}$.",
+    "options": [
+      "$\\csc^2\\theta$",
+      "$\\tan\\theta$",
+      "$\\cos\\theta$",
+      "$\\csc\\theta$"
+    ],
+    "answer": "C",
+    "solution": "Rewrite using $\\sin^2\\theta+\\cos^2\\theta=1$ and the ratio identities."
+  },
+  {
+    "id": "MATH-TR-1038",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $A=90^\\circ$, $B=30^\\circ$ and side $a=10$ cm. Find side $b$.",
+    "options": [
+      "$10\\text{ cm}$",
+      "$5\\text{ cm}$",
+      "$20\\text{ cm}$",
+      "$11\\text{ cm}$"
+    ],
+    "answer": "B",
+    "solution": "Law of sines: $b=\\dfrac{a\\sin B}{\\sin A}=5$ cm."
+  },
+  {
+    "id": "MATH-TR-1039",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 16 cm and central angle $60^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{32\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{128\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{8\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{16\\pi}{3}\\text{ cm}$"
+    ],
+    "answer": "D",
+    "solution": "$s=r\\theta=16\\cdot\\dfrac{\\pi}{3}=\\dfrac{16\\pi}{3}$ cm."
+  },
+  {
+    "id": "MATH-TR-1041",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $a=10$ cm, $b=2$ cm and the included angle $C=90^\\circ$. Find side $c$.",
+    "options": [
+      "$2\\sqrt{26}\\text{ cm}$",
+      "$4\\sqrt{6}\\text{ cm}$",
+      "$104\\text{ cm}$",
+      "$2\\sqrt{21}\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Law of cosines: $c^2=a^2+b^2-2ab\\cos C=104$, so $c=2\\sqrt{26}$ cm."
+  },
+  {
+    "id": "MATH-TR-1042",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $a=5$ cm, $b=2$ cm and the included angle $C=120^\\circ$. Find side $c$.",
+    "options": [
+      "$7\\text{ cm}$",
+      "$\\sqrt{39}\\text{ cm}$",
+      "$\\sqrt{21}\\text{ cm}$",
+      "$\\sqrt{19}\\text{ cm}$"
+    ],
+    "answer": "B",
+    "solution": "Law of cosines: $c^2=a^2+b^2-2ab\\cos C=39$, so $c=\\sqrt{39}$ cm."
+  },
+  {
+    "id": "MATH-TR-1045",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A pole 12 m high casts a shadow when the angle of elevation of the sun is $60^\\circ$. Find the length of the shadow.",
+    "options": [
+      "$12\\sqrt{3}\\text{ m}$",
+      "$6\\sqrt{3}\\text{ m}$",
+      "$4\\sqrt{3}\\text{ m}$",
+      "$8\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "C",
+    "solution": "Shadow $=\\dfrac{h}{\\tan\\theta}=4\\sqrt{3}$ m."
+  },
+  {
+    "id": "MATH-TR-1046",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The sides of a triangle are $a=7$, $b=8$ and $c=13$. Find the angle opposite to side $c$.",
+    "options": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$120^\\circ$"
+    ],
+    "answer": "D",
+    "solution": "$\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}=-\\dfrac{1}{2}$, so $C=120^\\circ$."
+  },
+  {
+    "id": "MATH-TR-1052",
+    "topic": "Trigonometry",
+    "subtopic": "Compound angles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $\\tan A=\\dfrac{1}{2}$ and $\\tan B=\\dfrac{2}{7}$, find $\\tan(A-B)$.",
+    "options": [
+      "$\\dfrac{11}{16}$",
+      "$-\\dfrac{3}{16}$",
+      "$\\dfrac{1}{4}$",
+      "$\\dfrac{3}{16}$"
+    ],
+    "answer": "D",
+    "solution": "$\\tan(A-B)=\\dfrac{\\tan A-\\tan B}{1+\\tan A\\tan B}=\\dfrac{3}{16}$."
+  },
+  {
+    "id": "MATH-TR-1053",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the amplitude of $y=4\\cos\\,\\dfrac{x}{3}-1$?",
+    "options": [
+      "$4$",
+      "$6$",
+      "$-4$",
+      "$8$"
+    ],
+    "answer": "A",
+    "solution": "Amplitude $=|a|=4$."
+  },
+  {
+    "id": "MATH-TR-1055",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A pole 3 m high casts a shadow when the angle of elevation of the sun is $30^\\circ$. Find the length of the shadow.",
+    "options": [
+      "$6\\text{ m}$",
+      "$6\\sqrt{3}\\text{ m}$",
+      "$3\\sqrt{3}\\text{ m}$",
+      "$\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "C",
+    "solution": "Shadow $=\\dfrac{h}{\\tan\\theta}=3\\sqrt{3}$ m."
+  },
+  {
+    "id": "MATH-TR-1057",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $a=9$ cm, $b=4$ cm and the included angle $C=90^\\circ$. Find side $c$.",
+    "options": [
+      "$\\sqrt{65}\\text{ cm}$",
+      "$13\\text{ cm}$",
+      "$97\\text{ cm}$",
+      "$\\sqrt{97}\\text{ cm}$"
+    ],
+    "answer": "D",
+    "solution": "Law of cosines: $c^2=a^2+b^2-2ab\\cos C=97$, so $c=\\sqrt{97}$ cm."
+  },
+  {
+    "id": "MATH-TR-1058",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 6 cm and central angle $90^\\circ$. Find the length of its arc.",
+    "options": [
+      "$3\\pi\\text{ cm}$",
+      "$\\dfrac{3\\pi}{2}\\text{ cm}$",
+      "$9\\pi\\text{ cm}$",
+      "$6\\pi\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "$s=r\\theta=6\\cdot\\dfrac{\\pi}{2}=3\\pi$ cm."
+  },
+  {
+    "id": "MATH-TR-1059",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Simplify $\\cot^2\\theta-\\cos^2\\theta$.",
+    "options": [
+      "$\\sec\\theta$",
+      "$\\cot^2\\theta\\cos^2\\theta$",
+      "$\\tan\\theta$",
+      "$2$"
+    ],
+    "answer": "B",
+    "solution": "Rewrite using $\\sin^2\\theta+\\cos^2\\theta=1$ and the ratio identities."
+  },
+  {
+    "id": "MATH-TR-1060",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $A=45^\\circ$, $B=60^\\circ$ and side $a=10$ cm. Find side $b$.",
+    "options": [
+      "$5\\sqrt{6}\\text{ cm}$",
+      "$\\dfrac{10\\sqrt{6}}{3}\\text{ cm}$",
+      "$5\\sqrt{3}\\text{ cm}$",
+      "$\\dfrac{5\\sqrt{6}}{2}\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Law of sines: $b=\\dfrac{a\\sin B}{\\sin A}=5\\sqrt{6}$ cm."
+  },
+  {
+    "id": "MATH-TR-1065",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The sides of a triangle are $a=14$, $b=16$ and $c=26$. Find the angle opposite to side $c$.",
+    "options": [
+      "$45^\\circ$",
+      "$120^\\circ$",
+      "$150^\\circ$",
+      "$60^\\circ$"
+    ],
+    "answer": "B",
+    "solution": "$\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}=-\\dfrac{1}{2}$, so $C=120^\\circ$."
+  },
+  {
+    "id": "MATH-TR-1066",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the maximum value of $y=-3\\cos\\,3x+3$?",
+    "options": [
+      "$6$",
+      "$5$",
+      "$3$",
+      "$0$"
+    ],
+    "answer": "A",
+    "solution": "The function ranges over $[0,6]$."
+  },
+  {
+    "id": "MATH-TR-1068",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 10 cm and central angle $120^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{10\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{200\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{20\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{100\\pi}{3}\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "$s=r\\theta=10\\cdot\\dfrac{2\\pi}{3}=\\dfrac{20\\pi}{3}$ cm."
+  },
+  {
+    "id": "MATH-TR-1071",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A kite is flying at a height of 20 m above the ground. If the string makes an angle of $45^\\circ$ with the horizontal ground, find the length of the string.",
+    "options": [
+      "$10\\sqrt{2}\\text{ m}$",
+      "$40\\sqrt{2}\\text{ m}$",
+      "$20\\sqrt{2}\\text{ m}$",
+      "$20\\text{ m}$"
+    ],
+    "answer": "C",
+    "solution": "String $=\\dfrac{h}{\\sin\\theta}=20\\sqrt{2}$ m."
+  }
+]

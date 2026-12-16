@@ -1,0 +1,418 @@
+[
+  {
+    "id": "PHY-HT-2061",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "thermal conduction",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "A copper rod 0.5 m long with cross-section 2 × 10⁻⁴ m² has its ends at 100 °C and 0 °C. Thermal conductivity of copper is 400 W/(m K). How much heat flows per second?",
+    "options": [
+      "8 W",
+      "16 W",
+      "32 W",
+      "1.6 W"
+    ],
+    "answer": "B",
+    "solution": "Q/t = kAΔT/L = 400 × 2 × 10⁻⁴ × 100 / 0.5 = 8/0.5 = 16 W."
+  },
+  {
+    "id": "PHY-HT-2062",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "conduction: changing dimensions",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "A rod conducts heat at a certain rate. Another rod of the same material is twice as long and has twice the diameter. With the same temperature difference, its rate of heat flow is",
+    "options": [
+      "2 times as large",
+      "the same",
+      "4 times as large",
+      "half as large"
+    ],
+    "answer": "A",
+    "solution": "Q/t = kAΔT/L, with A ∝ d². Doubling d makes A four times larger; doubling L halves the rate.\nNet factor: 4 ÷ 2 = 2."
+  },
+  {
+    "id": "PHY-HT-2063",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "composite slabs",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Two slabs of equal thickness and area are joined face to face. Their conductivities are k and 2k. The outer faces are at 0 °C and 90 °C. What is the temperature of the junction, if the 0 °C face belongs to the slab of conductivity k?",
+    "options": [
+      "30 °C",
+      "45 °C",
+      "75 °C",
+      "60 °C"
+    ],
+    "answer": "D",
+    "solution": "The same heat flows through both: k(T − 0) = 2k(90 − T).\nT = 180 − 2T, so 3T = 180 and T = 60 °C. The better conductor has the smaller temperature drop."
+  },
+  {
+    "id": "PHY-HT-2064",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "Stefan–Boltzmann law",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "The absolute temperature of a black body is doubled. By what factor does the power it radiates increase?",
+    "options": [
+      "2",
+      "4",
+      "16",
+      "8"
+    ],
+    "answer": "C",
+    "solution": "Stefan–Boltzmann law: P = σAT⁴.\nDoubling T multiplies P by 2⁴ = 16."
+  },
+  {
+    "id": "PHY-HT-2065",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "Stefan–Boltzmann law",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A body at 27 °C is heated to 327 °C. By what factor does the power it radiates increase?",
+    "options": [
+      "12.1",
+      "16",
+      "144",
+      "2"
+    ],
+    "answer": "B",
+    "solution": "Use kelvin: 27 °C = 300 K and 327 °C = 600 K, so T doubles.\nP ∝ T⁴, so the factor is 2⁴ = 16. (Using °C gives (327/27)⁴, a common mistake.)"
+  },
+  {
+    "id": "PHY-HT-2066",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "Wien's displacement law",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "The peak wavelength of radiation from a star is 500 nm. Another star has twice the surface temperature. What is its peak wavelength?",
+    "options": [
+      "250 nm",
+      "1000 nm",
+      "125 nm",
+      "500 nm"
+    ],
+    "answer": "A",
+    "solution": "Wien's law: λ_max × T = constant, so λ_max ∝ 1/T.\nDoubling T halves λ_max: 250 nm (a bluer star)."
+  },
+  {
+    "id": "PHY-HT-2067",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "Newton's law of cooling",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A cup of tea cools from 80 °C to 70 °C in 5 minutes in a room at 20 °C. Using the average-temperature form of Newton's law, how long does it take to cool from 70 °C to 60 °C?",
+    "options": [
+      "5 min",
+      "4 min",
+      "10 min",
+      "about 6.1 min"
+    ],
+    "answer": "D",
+    "solution": "Rate of cooling ∝ (average temperature − room temperature).\nFirst interval: average 75 °C, excess 55 °C. Second: average 65 °C, excess 45 °C.\nSame 10 °C drop, so time ∝ 1/excess: t = 5 × 55/45 ≈ 6.1 min. It takes longer because the tea is closer to room temperature."
+  },
+  {
+    "id": "PHY-HT-2068",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "linear expansion",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "A steel rail 10 m long is heated by 50 °C. Its coefficient of linear expansion is 1.2 × 10⁻⁵ /°C. By how much does it lengthen?",
+    "options": [
+      "0.6 mm",
+      "60 mm",
+      "6 mm",
+      "1.2 mm"
+    ],
+    "answer": "C",
+    "solution": "ΔL = αLΔT = 1.2 × 10⁻⁵ × 10 × 50 = 6 × 10⁻³ m = 6 mm.\nThis is why gaps are left between rails."
+  },
+  {
+    "id": "PHY-HT-2069",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "area and volume expansion",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "A metal has linear expansion coefficient α. What are its area and volume expansion coefficients (approximately)?",
+    "options": [
+      "α² and α³",
+      "2α and 3α",
+      "α and α",
+      "3α and 2α"
+    ],
+    "answer": "B",
+    "solution": "Each dimension grows by the factor (1 + αΔT). For small αΔT, the area grows by about 2αΔT and the volume by 3αΔT.\nSo β ≈ 2α and γ ≈ 3α."
+  },
+  {
+    "id": "PHY-HT-2070",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "expansion of a hole",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "A metal plate has a circular hole in it. When the plate is heated, the hole",
+    "options": [
+      "gets larger",
+      "gets smaller",
+      "stays the same size",
+      "becomes elliptical"
+    ],
+    "answer": "A",
+    "solution": "Every length in the plate grows by the same factor, including the edge of the hole, just as if the hole were filled with the same metal.\nSo the hole expands."
+  },
+  {
+    "id": "PHY-HT-2071",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "anomalous expansion of water",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "At what temperature does water have its maximum density?",
+    "options": [
+      "0 °C",
+      "100 °C",
+      "−4 °C",
+      "4 °C"
+    ],
+    "answer": "D",
+    "solution": "Between 0 °C and 4 °C water contracts on heating (anomalous expansion), so its volume is least and its density greatest at 4 °C.\nThis is why lakes freeze from the top while the water at the bottom stays near 4 °C."
+  },
+  {
+    "id": "PHY-HT-2072",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "bimetallic strip",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "A bimetallic strip is made of brass (larger α) and iron (smaller α). When heated, it bends so that",
+    "options": [
+      "iron is on the outside of the curve",
+      "it stays straight",
+      "brass is on the outside of the curve",
+      "it twists into a spiral with no bending"
+    ],
+    "answer": "C",
+    "solution": "Brass expands more, so it becomes the longer side. The longer side must be on the outside of the curve.\nThis is used in thermostats."
+  },
+  {
+    "id": "PHY-HT-2073",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "rms speed ratio",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "Oxygen (M = 32) and hydrogen (M = 2) are at the same temperature. What is the ratio v_rms(H₂) : v_rms(O₂)?",
+    "options": [
+      "16 : 1",
+      "4 : 1",
+      "1 : 4",
+      "2 : 1"
+    ],
+    "answer": "B",
+    "solution": "v_rms = √(3RT/M) ∝ 1/√M at the same temperature.\nRatio = √(32/2) = √16 = 4, so 4 : 1."
+  },
+  {
+    "id": "PHY-HT-2074",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "rms speed and temperature",
+    "difficulty": "hard",
+    "style": "Reverse / find the value",
+    "question": "At what temperature is the rms speed of gas molecules twice what it is at 27 °C?",
+    "options": [
+      "927 °C",
+      "54 °C",
+      "327 °C",
+      "108 °C"
+    ],
+    "answer": "A",
+    "solution": "v_rms ∝ √T, so doubling v_rms needs 4 times the absolute temperature.\n27 °C = 300 K → 1200 K = 927 °C."
+  },
+  {
+    "id": "PHY-HT-2075",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "degrees of freedom",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "For a diatomic ideal gas at room temperature (5 degrees of freedom), what is γ = C_p/C_v?",
+    "options": [
+      "5/3 ≈ 1.67",
+      "4/3 ≈ 1.33",
+      "9/7 ≈ 1.29",
+      "7/5 = 1.4"
+    ],
+    "answer": "D",
+    "solution": "C_v = (f/2)R = (5/2)R and C_p = C_v + R = (7/2)R.\nγ = (7/2)/(5/2) = 7/5 = 1.4. (5/3 is for a monatomic gas.)"
+  },
+  {
+    "id": "PHY-HT-2076",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "C_p − C_v",
+    "difficulty": "easy",
+    "style": "Formula recall",
+    "question": "For one mole of an ideal gas, C_p − C_v equals",
+    "options": [
+      "γ",
+      "0",
+      "R",
+      "R/γ"
+    ],
+    "answer": "C",
+    "solution": "Mayer's relation: C_p − C_v = R (≈ 8.31 J/(mol K)).\nThe extra heat at constant pressure goes into the work done as the gas expands."
+  },
+  {
+    "id": "PHY-HT-2077",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "work from a P–V cycle",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A gas goes round a rectangular cycle on a P–V diagram between pressures 100 kPa and 300 kPa and volumes 1 L and 4 L. How much net work is done per cycle?",
+    "options": [
+      "1200 J",
+      "600 J",
+      "300 J",
+      "900 J"
+    ],
+    "answer": "B",
+    "solution": "Net work = area enclosed by the cycle = ΔP × ΔV = (300 − 100) kPa × (4 − 1) L.\n= 200 × 10³ Pa × 3 × 10⁻³ m³ = 600 J."
+  },
+  {
+    "id": "PHY-HT-2078",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "free expansion",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "An ideal gas expands freely into a vacuum inside an insulated container. What happens to its temperature?",
+    "options": [
+      "it stays the same",
+      "it falls",
+      "it rises",
+      "it falls to absolute zero"
+    ],
+    "answer": "A",
+    "solution": "No heat enters (insulated) and no work is done (it pushes against nothing), so ΔU = Q − W = 0.\nFor an ideal gas U depends only on T, so T is unchanged."
+  },
+  {
+    "id": "PHY-HT-2079",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "entropy change",
+    "difficulty": "hard",
+    "style": "Formula application",
+    "question": "What is the entropy change when 1 kg of ice melts at 0 °C? (latent heat of fusion = 3.36 × 10⁵ J/kg)",
+    "options": [
+      "about 3.36 × 10⁵ J/K",
+      "zero",
+      "about −1230 J/K",
+      "about 1230 J/K"
+    ],
+    "answer": "D",
+    "solution": "At constant temperature, ΔS = Q/T with T in kelvin.\nΔS = 3.36 × 10⁵ / 273 ≈ 1230 J/K, positive because heat is absorbed."
+  },
+  {
+    "id": "PHY-HT-2080",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "heat pump",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "An ideal (Carnot) heat pump takes heat from outside air at 270 K and delivers it into a room at 300 K. What is its coefficient of performance for heating?",
+    "options": [
+      "9",
+      "1.1",
+      "10",
+      "0.1"
+    ],
+    "answer": "C",
+    "solution": "COP(heating) = Q_hot/W = T_hot/(T_hot − T_cold) = 300/30 = 10.\n(9 = T_cold/(T_hot − T_cold) is the COP as a refrigerator.)"
+  },
+  {
+    "id": "PHY-HT-2081",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "isobaric work",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "2 moles of an ideal gas are heated at constant pressure from 300 K to 400 K. How much work does the gas do? (R = 8.3 J/(mol K))",
+    "options": [
+      "830 J",
+      "1660 J",
+      "2490 J",
+      "6640 J"
+    ],
+    "answer": "B",
+    "solution": "At constant pressure, W = PΔV = nRΔT = 2 × 8.3 × 100 = 1660 J."
+  },
+  {
+    "id": "PHY-HT-2082",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "heat at constant volume",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "How much heat is needed to raise the temperature of 2 moles of a monatomic ideal gas by 50 K at constant volume? (R = 8.3 J/(mol K))",
+    "options": [
+      "1245 J",
+      "2075 J",
+      "830 J",
+      "415 J"
+    ],
+    "answer": "A",
+    "solution": "Monatomic: C_v = (3/2)R. Q = nC_vΔT = 2 × 1.5 × 8.3 × 50 = 1245 J.\n(2075 J uses C_p = (5/2)R, which is for constant pressure.)"
+  },
+  {
+    "id": "PHY-HT-2083",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "boiling and pressure",
+    "difficulty": "easy",
+    "style": "Conceptual",
+    "question": "Why does food cook faster in a pressure cooker?",
+    "options": [
+      "the higher pressure lowers the boiling point of water",
+      "steam is hotter than boiling water at the same pressure",
+      "the lid traps light",
+      "the higher pressure raises the boiling point of water"
+    ],
+    "answer": "D",
+    "solution": "The boiling point of water rises with pressure. Inside the cooker water boils at about 120 °C instead of 100 °C.\nThe hotter water cooks food faster."
+  },
+  {
+    "id": "PHY-HT-2084",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "radiation and colour",
+    "difficulty": "easy",
+    "style": "Conceptual",
+    "question": "Which surface is the best absorber and also the best emitter of thermal radiation?",
+    "options": [
+      "shiny white",
+      "polished silver",
+      "dull black",
+      "transparent glass"
+    ],
+    "answer": "C",
+    "solution": "Good absorbers are good emitters (Kirchhoff's law). A dull black surface absorbs most of the radiation that falls on it, so it is also the best emitter.\nShiny surfaces reflect radiation and emit poorly."
+  },
+  {
+    "id": "PHY-HT-2085",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "kinetic energy of a gas",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "What is the total translational kinetic energy of 1 mole of an ideal gas at 300 K? (R = 8.3 J/(mol K))",
+    "options": [
+      "2490 J",
+      "3735 J",
+      "1245 J",
+      "6225 J"
+    ],
+    "answer": "B",
+    "solution": "Total translational KE = (3/2)nRT = 1.5 × 1 × 8.3 × 300 = 3735 J."
+  },
+  {
+    "id": "PHY-HT-2086",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "conduction and insulation",
+    "difficulty": "easy",
+    "style": "Conceptual",
+    "question": "Why do birds fluff up their feathers in cold weather?",
+    "options": [
+      "trapped air is a poor conductor of heat",
+      "feathers become better conductors",
+      "it increases radiation of heat",
+      "it lets cold air reach the skin"
+    ],
+    "answer": "A",
+    "solution": "Fluffing traps a layer of still air between the feathers. Air is a very poor conductor of heat, so it insulates the bird.\nThe same idea is used in woollen clothes and double glazing."
+  }
+]

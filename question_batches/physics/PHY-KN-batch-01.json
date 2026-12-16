@@ -1,0 +1,482 @@
+[
+  {
+    "id": "PHY-KN-2001",
+    "topic": "Kinematics",
+    "subtopic": "braking",
+    "difficulty": "easy",
+    "style": "Numerical calculation",
+    "question": "A car moving at 20 m/s brakes with a steady deceleration of 4 m/s². How long does it take to stop?",
+    "options": [
+      "80 s",
+      "5 s",
+      "0.2 s",
+      "10 s"
+    ],
+    "answer": "B",
+    "solution": "v = u + at with v = 0, u = 20 m/s, a = −4 m/s².\n0 = 20 − 4t ⇒ t = 5 s."
+  },
+  {
+    "id": "PHY-KN-2002",
+    "topic": "Kinematics",
+    "subtopic": "braking distance",
+    "difficulty": "easy",
+    "style": "Numerical calculation",
+    "question": "A car moving at 20 m/s brakes with a steady deceleration of 4 m/s². How far does it travel before stopping?",
+    "options": [
+      "50 m",
+      "100 m",
+      "80 m",
+      "25 m"
+    ],
+    "answer": "A",
+    "solution": "v² = u² + 2as with v = 0: 0 = 400 − 2 × 4 × s.\ns = 400 ÷ 8 = 50 m. (100 m forgets the 2 in 2as.)"
+  },
+  {
+    "id": "PHY-KN-2003",
+    "topic": "Kinematics",
+    "subtopic": "free fall",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A stone is dropped from the top of an 80 m tall building. How long does it take to reach the ground? (g = 10 m/s²)",
+    "options": [
+      "8 s",
+      "16 s",
+      "2√2 s",
+      "4 s"
+    ],
+    "answer": "D",
+    "solution": "Dropped means u = 0, so h = ½gt².\n80 = 5t² ⇒ t² = 16 ⇒ t = 4 s."
+  },
+  {
+    "id": "PHY-KN-2004",
+    "topic": "Kinematics",
+    "subtopic": "free fall",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A stone is dropped from a height of 80 m. With what speed does it hit the ground? (g = 10 m/s²)",
+    "options": [
+      "80 m/s",
+      "1600 m/s",
+      "40 m/s",
+      "20 m/s"
+    ],
+    "answer": "C",
+    "solution": "v² = u² + 2gh = 0 + 2 × 10 × 80 = 1600.\nv = 40 m/s."
+  },
+  {
+    "id": "PHY-KN-2005",
+    "topic": "Kinematics",
+    "subtopic": "vertical throw",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A ball is thrown straight up at 30 m/s. What maximum height does it reach? (g = 10 m/s²)",
+    "options": [
+      "90 m",
+      "45 m",
+      "30 m",
+      "15 m"
+    ],
+    "answer": "B",
+    "solution": "At the top v = 0: 0 = u² − 2gH.\nH = u²/(2g) = 900 ÷ 20 = 45 m."
+  },
+  {
+    "id": "PHY-KN-2006",
+    "topic": "Kinematics",
+    "subtopic": "vertical throw",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A ball is thrown straight up at 30 m/s. After how long does it return to the thrower's hand? (g = 10 m/s²)",
+    "options": [
+      "6 s",
+      "3 s",
+      "9 s",
+      "1.5 s"
+    ],
+    "answer": "A",
+    "solution": "Time to the top: t = u/g = 30 ÷ 10 = 3 s. The fall back takes the same time.\nTotal = 2u/g = 6 s. (3 s is only the way up.)"
+  },
+  {
+    "id": "PHY-KN-2007",
+    "topic": "Kinematics",
+    "subtopic": "distance in the nth second",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A body falls freely from rest. How far does it fall during the 3rd second only? (g = 10 m/s²)",
+    "options": [
+      "45 m",
+      "20 m",
+      "15 m",
+      "25 m"
+    ],
+    "answer": "D",
+    "solution": "Distance fallen in 3 s: ½ × 10 × 9 = 45 m; in 2 s: ½ × 10 × 4 = 20 m.\nDuring the 3rd second: 45 − 20 = 25 m.\n(Formula: sₙ = u + a(2n − 1)/2 = 0 + 10 × 5/2 = 25 m.)"
+  },
+  {
+    "id": "PHY-KN-2008",
+    "topic": "Kinematics",
+    "subtopic": "distance in the nth second",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "A body starts from rest with uniform acceleration. The distances it covers in the 1st, 2nd and 3rd seconds are in the ratio",
+    "options": [
+      "1 : 2 : 3",
+      "1 : 4 : 9",
+      "1 : 3 : 5",
+      "1 : 1 : 1"
+    ],
+    "answer": "C",
+    "solution": "Total distances after 1, 2, 3 s are ∝ t²: 1, 4, 9.\nDistances in each second: 1, 4 − 1 = 3, 9 − 4 = 5, so 1 : 3 : 5.\n(1 : 4 : 9 is the total distances, not the distance in each second.)"
+  },
+  {
+    "id": "PHY-KN-2009",
+    "topic": "Kinematics",
+    "subtopic": "projectile range",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "Ignoring air resistance, at what angle to the horizontal should a ball be thrown to get the maximum horizontal range?",
+    "options": [
+      "30°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": "B",
+    "solution": "Range R = u² sin 2θ / g, which is largest when sin 2θ = 1.\n2θ = 90°, so θ = 45°. (At 90° the ball goes straight up and the range is zero.)"
+  },
+  {
+    "id": "PHY-KN-2010",
+    "topic": "Kinematics",
+    "subtopic": "projectile height",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A ball is thrown at 20 m/s at 30° above the horizontal. What maximum height does it reach? (g = 10 m/s²)",
+    "options": [
+      "5 m",
+      "20 m",
+      "10 m",
+      "15 m"
+    ],
+    "answer": "A",
+    "solution": "Only the vertical part matters: u_y = 20 sin 30° = 10 m/s.\nH = u_y²/(2g) = 100 ÷ 20 = 5 m. (20 m uses the full 20 m/s as if thrown straight up.)"
+  },
+  {
+    "id": "PHY-KN-2011",
+    "topic": "Kinematics",
+    "subtopic": "projectile range",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A ball is thrown at 20 m/s at 30° above the horizontal. What is its horizontal range on level ground? (g = 10 m/s²)",
+    "options": [
+      "20 m",
+      "40 m",
+      "10√3 m",
+      "20√3 m"
+    ],
+    "answer": "D",
+    "solution": "R = u² sin 2θ / g = 400 × sin 60° ÷ 10 = 40 × (√3/2) = 20√3 m (about 34.6 m).\n(Check: time of flight 2 s × horizontal speed 20 cos 30° = 10√3 m/s gives 20√3 m ✓.)"
+  },
+  {
+    "id": "PHY-KN-2012",
+    "topic": "Kinematics",
+    "subtopic": "time of flight",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A ball is thrown at 20 m/s at 30° above the horizontal. How long is it in the air (landing at the same level)? (g = 10 m/s²)",
+    "options": [
+      "4 s",
+      "1 s",
+      "2 s",
+      "2√3 s"
+    ],
+    "answer": "C",
+    "solution": "T = 2u sin θ / g = 2 × 20 × 0.5 ÷ 10 = 2 s.\n(4 s uses the whole speed as if thrown straight up.)"
+  },
+  {
+    "id": "PHY-KN-2013",
+    "topic": "Kinematics",
+    "subtopic": "equal ranges",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "A ball thrown at 25° to the horizontal has a certain range. At what other angle, with the same speed, will it have the same range?",
+    "options": [
+      "50°",
+      "65°",
+      "75°",
+      "155°"
+    ],
+    "answer": "B",
+    "solution": "R ∝ sin 2θ, and sin 2θ = sin(180° − 2θ), so θ and 90° − θ give the same range.\nThe other angle is 90° − 25° = 65°."
+  },
+  {
+    "id": "PHY-KN-2014",
+    "topic": "Kinematics",
+    "subtopic": "horizontal projection",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "A ball rolls off a 45 m high cliff horizontally at 10 m/s. How far from the foot of the cliff does it land? (g = 10 m/s²)",
+    "options": [
+      "30 m",
+      "45 m",
+      "15 m",
+      "90 m"
+    ],
+    "answer": "A",
+    "solution": "Vertical motion starts from rest: 45 = ½ × 10 × t², so t = 3 s.\nHorizontal speed stays 10 m/s: distance = 10 × 3 = 30 m."
+  },
+  {
+    "id": "PHY-KN-2015",
+    "topic": "Kinematics",
+    "subtopic": "projectile at the top",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "A ball is thrown at 20 m/s at 60° above the horizontal. What is its speed at the highest point? (Ignore air resistance.)",
+    "options": [
+      "0 m/s",
+      "20 m/s",
+      "10√3 m/s",
+      "10 m/s"
+    ],
+    "answer": "D",
+    "solution": "At the top the vertical velocity is zero, but the horizontal part never changes.\nSpeed = u cos 60° = 20 × 0.5 = 10 m/s. (10√3 m/s is the vertical part at the start.)"
+  },
+  {
+    "id": "PHY-KN-2016",
+    "topic": "Kinematics",
+    "subtopic": "average speed",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A car travels 60 km at 30 km/h and then another 60 km at 60 km/h. What is its average speed for the whole journey?",
+    "options": [
+      "45 km/h",
+      "50 km/h",
+      "40 km/h",
+      "35 km/h"
+    ],
+    "answer": "C",
+    "solution": "Times: 60 ÷ 30 = 2 h and 60 ÷ 60 = 1 h, so 120 km in 3 h.\nAverage speed = 120 ÷ 3 = 40 km/h. (45 km/h is the average of the speeds, which is wrong because the car spends longer at the slower speed.)"
+  },
+  {
+    "id": "PHY-KN-2017",
+    "topic": "Kinematics",
+    "subtopic": "v-t graph",
+    "difficulty": "medium",
+    "style": "Graph-based",
+    "question": "A car's velocity-time graph is a straight line from 0 m/s at t = 0 to 20 m/s at t = 10 s. How far does the car travel in these 10 s?",
+    "options": [
+      "200 m",
+      "100 m",
+      "20 m",
+      "2 m"
+    ],
+    "answer": "B",
+    "solution": "Distance is the area under a velocity-time graph.\nHere it is a triangle: ½ × 10 × 20 = 100 m. (200 m forgets the ½; 2 is the slope, i.e. the acceleration.)"
+  },
+  {
+    "id": "PHY-KN-2018",
+    "topic": "Kinematics",
+    "subtopic": "v-t graph",
+    "difficulty": "medium",
+    "style": "Graph-based",
+    "question": "The slope of a velocity-time graph gives the",
+    "options": [
+      "acceleration",
+      "displacement",
+      "speed",
+      "jerk"
+    ],
+    "answer": "A",
+    "solution": "Slope = change in velocity ÷ change in time = acceleration.\nThe area under the same graph gives the displacement."
+  },
+  {
+    "id": "PHY-KN-2019",
+    "topic": "Kinematics",
+    "subtopic": "s-t graph",
+    "difficulty": "easy",
+    "style": "Graph-based",
+    "question": "The slope of a displacement-time graph gives the",
+    "options": [
+      "acceleration",
+      "distance",
+      "force",
+      "velocity"
+    ],
+    "answer": "D",
+    "solution": "Slope = change in displacement ÷ change in time = velocity.\nA straight-line s-t graph means constant velocity."
+  },
+  {
+    "id": "PHY-KN-2020",
+    "topic": "Kinematics",
+    "subtopic": "relative velocity",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Car A moves at 60 km/h and car B at 40 km/h along a straight road in the same direction. What is the velocity of A relative to B?",
+    "options": [
+      "100 km/h",
+      "50 km/h",
+      "20 km/h",
+      "0 km/h"
+    ],
+    "answer": "C",
+    "solution": "Same direction: subtract. v_AB = v_A − v_B = 60 − 40 = 20 km/h in the direction of motion.\n(100 km/h would be for cars moving towards each other.)"
+  },
+  {
+    "id": "PHY-KN-2021",
+    "topic": "Kinematics",
+    "subtopic": "meeting time",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Two trains on parallel tracks approach each other at 72 km/h and 54 km/h. When their fronts are 350 m apart, how long until they meet?",
+    "options": [
+      "2.8 s",
+      "10 s",
+      "70 s",
+      "20 s"
+    ],
+    "answer": "B",
+    "solution": "Convert: 72 km/h = 20 m/s and 54 km/h = 15 m/s (multiply by 5/18).\nClosing speed = 20 + 15 = 35 m/s. Time = 350 ÷ 35 = 10 s.\n(2.8 s comes from not converting km/h to m/s.)"
+  },
+  {
+    "id": "PHY-KN-2022",
+    "topic": "Kinematics",
+    "subtopic": "crossing a bridge",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "A 100 m long train moving at 20 m/s crosses a 300 m long bridge. How long does it take to cross completely?",
+    "options": [
+      "20 s",
+      "15 s",
+      "5 s",
+      "10 s"
+    ],
+    "answer": "A",
+    "solution": "To cross completely the front must travel the bridge plus the train's own length: 300 + 100 = 400 m.\nTime = 400 ÷ 20 = 20 s. (15 s forgets the train's own length.)"
+  },
+  {
+    "id": "PHY-KN-2023",
+    "topic": "Kinematics",
+    "subtopic": "distance in the nth second",
+    "difficulty": "hard",
+    "style": "Reverse / find the value",
+    "question": "A body with uniform acceleration covers 10 m in its 2nd second and 20 m in its 4th second. What is its acceleration?",
+    "options": [
+      "10 m/s²",
+      "2.5 m/s²",
+      "20 m/s²",
+      "5 m/s²"
+    ],
+    "answer": "D",
+    "solution": "sₙ = u + a(2n − 1)/2, so s₂ = u + 1.5a and s₄ = u + 3.5a.\nSubtract: s₄ − s₂ = 2a = 20 − 10 = 10, so a = 5 m/s² (and u = 2.5 m/s)."
+  },
+  {
+    "id": "PHY-KN-2024",
+    "topic": "Kinematics",
+    "subtopic": "braking distance",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "With the same brakes, how does a car's stopping distance change if its speed is doubled?",
+    "options": [
+      "it doubles",
+      "it stays the same",
+      "it becomes 4 times",
+      "it becomes 8 times"
+    ],
+    "answer": "C",
+    "solution": "From 0 = u² − 2as, the stopping distance s = u²/(2a) ∝ u².\nDoubling u multiplies s by 2² = 4."
+  },
+  {
+    "id": "PHY-KN-2025",
+    "topic": "Kinematics",
+    "subtopic": "relative velocity of rain",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "Rain falls vertically at 10 m/s. A man walks at 10 m/s. At what angle to the vertical should he hold his umbrella?",
+    "options": [
+      "45° backward",
+      "45° forward",
+      "60° forward",
+      "vertical"
+    ],
+    "answer": "B",
+    "solution": "Relative to the man, the rain also moves backward at 10 m/s, so it comes at him from the front.\ntan θ = 10/10 = 1, so θ = 45°: the umbrella should tilt 45° forward, towards the direction he walks."
+  },
+  {
+    "id": "PHY-KN-2026",
+    "topic": "Kinematics",
+    "subtopic": "river crossing",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A swimmer swims at 4 m/s straight across a river (relative to the water). The river flows at 3 m/s. What is the swimmer's speed relative to the bank?",
+    "options": [
+      "5 m/s",
+      "7 m/s",
+      "1 m/s",
+      "3.5 m/s"
+    ],
+    "answer": "A",
+    "solution": "The two velocities are at right angles, so add them like vectors:\nv = √(4² + 3²) = √25 = 5 m/s."
+  },
+  {
+    "id": "PHY-KN-2027",
+    "topic": "Kinematics",
+    "subtopic": "river crossing",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A river is 100 m wide and flows at 3 m/s. A swimmer swims at 5 m/s relative to the water, pointing straight across. How far downstream does the swimmer land?",
+    "options": [
+      "75 m",
+      "100 m",
+      "80 m",
+      "60 m"
+    ],
+    "answer": "D",
+    "solution": "Time to cross depends only on the across-speed: t = 100 ÷ 5 = 20 s.\nIn that time the river carries the swimmer 3 × 20 = 60 m downstream."
+  },
+  {
+    "id": "PHY-KN-2028",
+    "topic": "Kinematics",
+    "subtopic": "units",
+    "difficulty": "easy",
+    "style": "Formula recall",
+    "question": "The SI unit of acceleration is",
+    "options": [
+      "m s⁻¹",
+      "m² s⁻¹",
+      "m s⁻²",
+      "N s"
+    ],
+    "answer": "C",
+    "solution": "Acceleration = change in velocity ÷ time = (m s⁻¹) ÷ s = m s⁻².\n(m s⁻¹ is the unit of velocity; N s is the unit of impulse.)"
+  },
+  {
+    "id": "PHY-KN-2029",
+    "topic": "Kinematics",
+    "subtopic": "acceleration",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A car speeds up from 36 km/h to 72 km/h in 5 s. What is its acceleration?",
+    "options": [
+      "7.2 m/s²",
+      "2 m/s²",
+      "10 m/s²",
+      "4 m/s²"
+    ],
+    "answer": "B",
+    "solution": "Convert: 36 km/h = 10 m/s and 72 km/h = 20 m/s.\na = (20 − 10) ÷ 5 = 2 m/s². (7.2 forgets to convert from km/h.)"
+  },
+  {
+    "id": "PHY-KN-2030",
+    "topic": "Kinematics",
+    "subtopic": "vertical throw",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "A ball is thrown straight up. At its highest point, its velocity and acceleration are",
+    "options": [
+      "zero velocity, acceleration g downward",
+      "zero velocity, zero acceleration",
+      "maximum velocity, zero acceleration",
+      "zero velocity, acceleration g upward"
+    ],
+    "answer": "A",
+    "solution": "At the top the ball stops for an instant, so v = 0.\nGravity still acts, so the acceleration is still g downward; that is why it starts falling again."
+  }
+]

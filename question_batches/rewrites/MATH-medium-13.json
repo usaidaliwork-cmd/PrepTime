@@ -1,0 +1,98 @@
+[
+  {
+    "id": "MATH-FG-1074",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A shirt priced at Rs. 2000 is discounted by 20% and then a 10% sales tax is added to the discounted price. What is the final price?",
+    "options": [
+      "$1758$",
+      "$-1760$",
+      "$1759$",
+      "$1760$"
+    ],
+    "answer": "D",
+    "solution": "After a 20% discount the price is $2000\\times\\dfrac{4}{5}=1600$.\nAdding 10% tax multiplies by $\\dfrac{11}{10}$: $1600\\times\\dfrac{11}{10}=1760$ rupees.\n(The two percentages are applied one after the other, not added.)"
+  },
+  {
+    "id": "MATH-FG-1079",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=7-x^2$.",
+    "options": [
+      "$(-\\infty,7]$",
+      "$[7,\\infty)$",
+      "$(-\\infty,0]$",
+      "$(-\\infty,7)$"
+    ],
+    "answer": "A",
+    "solution": "Since $x^2\\ge0$, $7-x^2\\le7$, with equality at $x=0$.\nAs $|x|$ grows, $f(x)$ falls without limit, so the range is $(-\\infty,7]$."
+  },
+  {
+    "id": "MATH-FG-1084",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A shirt priced at Rs. 1000 is discounted by 25% and then a 5% sales tax is added to the discounted price. What is the final price?",
+    "options": [
+      "$\\dfrac{1571}{2}$",
+      "$\\dfrac{1575}{2}$",
+      "$\\dfrac{1581}{2}$",
+      "$\\dfrac{1577}{2}$"
+    ],
+    "answer": "B",
+    "solution": "After a 25% discount the price is $1000\\times\\dfrac{3}{4}=750$.\nAdding 5% tax multiplies by $\\dfrac{21}{20}$: $750\\times\\dfrac{21}{20}=\\dfrac{1575}{2}$ rupees.\n(The two percentages are applied one after the other, not added.)"
+  },
+  {
+    "id": "MATH-FG-1106",
+    "topic": "Functions & Graphs",
+    "subtopic": "Piecewise and absolute value functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Let $f(x)=\\begin{cases}x^2,&x<2\\\\ 3x+1,&x\\ge2\\end{cases}$. Find $f(-1)$.",
+    "options": [
+      "$1$",
+      "$3$",
+      "$4$",
+      "$-2$"
+    ],
+    "answer": "A",
+    "solution": "A piecewise function uses the rule whose condition the input satisfies. Since $-1<2$, use the first rule, $x^2$.\n$f(-1)=(-1)^2=1$."
+  },
+  {
+    "id": "MATH-FG-1108",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=3-x^2$.",
+    "options": [
+      "$[3,\\infty)$",
+      "$(-\\infty,3)$",
+      "$(-\\infty,3]$",
+      "$\\mathbb{R}$"
+    ],
+    "answer": "C",
+    "solution": "Since $x^2\\ge0$, $3-x^2\\le3$, with equality at $x=0$.\nAs $|x|$ grows, $f(x)$ falls without limit, so the range is $(-\\infty,3]$."
+  },
+  {
+    "id": "MATH-FG-1117",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=1-x^2$.",
+    "options": [
+      "$[1,\\infty)$",
+      "$\\mathbb{R}$",
+      "$(-\\infty,1]$",
+      "$(-\\infty,1)$"
+    ],
+    "answer": "C",
+    "solution": "Since $x^2\\ge0$, $1-x^2\\le1$, with equality at $x=0$.\nAs $|x|$ grows, $f(x)$ falls without limit, so the range is $(-\\infty,1]$."
+  }
+]

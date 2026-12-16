@@ -1,0 +1,482 @@
+[
+  {
+    "id": "MATH-VC-2031",
+    "topic": "Vectors",
+    "subtopic": "Vector between two points",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "If $A=(2,-1,3)$ and $B=(5,3,3)$, then $\\overrightarrow{AB}$ equals",
+    "options": [
+      "$7\\hat i+2\\hat j+6\\hat k$",
+      "$3\\hat i+4\\hat j$",
+      "$-3\\hat i-4\\hat j$",
+      "$3\\hat i+4\\hat j+6\\hat k$"
+    ],
+    "answer": "B",
+    "solution": "$\\overrightarrow{AB}=\\vec B-\\vec A=(5-2)\\hat i+(3+1)\\hat j+(3-3)\\hat k=3\\hat i+4\\hat j$.\n(Adding gives $7\\hat i+2\\hat j+6\\hat k$; subtracting the other way gives $-3\\hat i-4\\hat j$.)"
+  },
+  {
+    "id": "MATH-VC-2032",
+    "topic": "Vectors",
+    "subtopic": "Unit vectors",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "The unit vector in the direction of $\\hat i-2\\hat j+2\\hat k$ is",
+    "options": [
+      "$\\dfrac13(\\hat i-2\\hat j+2\\hat k)$",
+      "$\\dfrac19(\\hat i-2\\hat j+2\\hat k)$",
+      "$\\dfrac15(\\hat i-2\\hat j+2\\hat k)$",
+      "$3(\\hat i-2\\hat j+2\\hat k)$"
+    ],
+    "answer": "A",
+    "solution": "Magnitude $=\\sqrt{1+4+4}=3$. Divide the vector by it: $\\dfrac13(\\hat i-2\\hat j+2\\hat k)$.\n($\\dfrac19$ divides by the square of the magnitude.)"
+  },
+  {
+    "id": "MATH-VC-2033",
+    "topic": "Vectors",
+    "subtopic": "Dot product of unit vectors",
+    "difficulty": "easy",
+    "style": "Formula recall",
+    "question": "$\\hat i\\cdot\\hat i+\\hat j\\cdot\\hat k$ equals",
+    "options": [
+      "$0$",
+      "$2$",
+      "$\\hat i$",
+      "$1$"
+    ],
+    "answer": "D",
+    "solution": "$\\hat i\\cdot\\hat i=1$ (same unit vector, angle $0^\\circ$) and $\\hat j\\cdot\\hat k=0$ (perpendicular).\nSum $=1$. A dot product is a number, never a vector."
+  },
+  {
+    "id": "MATH-VC-2034",
+    "topic": "Vectors",
+    "subtopic": "Cross product of unit vectors",
+    "difficulty": "easy",
+    "style": "Formula recall",
+    "question": "$\\hat j\\times\\hat i$ equals",
+    "options": [
+      "$\\hat k$",
+      "$0$",
+      "$-\\hat k$",
+      "$1$"
+    ],
+    "answer": "C",
+    "solution": "Cyclic order $\\hat i\\to\\hat j\\to\\hat k$: $\\hat i\\times\\hat j=\\hat k$.\nReversing the order changes the sign, so $\\hat j\\times\\hat i=-\\hat k$."
+  },
+  {
+    "id": "MATH-VC-2035",
+    "topic": "Vectors",
+    "subtopic": "Section formula",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "$P$ divides the segment from $A(1,2,3)$ to $B(7,5,0)$ internally in the ratio $2:1$. Find $P$.",
+    "options": [
+      "$(3,3,2)$",
+      "$(5,4,1)$",
+      "$(4,\\tfrac72,\\tfrac32)$",
+      "$(13,8,-3)$"
+    ],
+    "answer": "B",
+    "solution": "$P=\\dfrac{1\\cdot A+2\\cdot B}{2+1}=\\dfrac{(1,2,3)+(14,10,0)}{3}=\\dfrac{(15,12,3)}{3}=(5,4,1)$.\n($(3,3,2)$ uses the ratio the wrong way round; $(4,\\tfrac72,\\tfrac32)$ is the midpoint.)"
+  },
+  {
+    "id": "MATH-VC-2036",
+    "topic": "Vectors",
+    "subtopic": "Collinear points",
+    "difficulty": "medium",
+    "style": "Reverse / find the parameter",
+    "question": "For what value of $k$ are the points $A(1,2)$, $B(3,6)$ and $C(4,k)$ collinear?",
+    "options": [
+      "$8$",
+      "$7$",
+      "$9$",
+      "$10$"
+    ],
+    "answer": "A",
+    "solution": "$\\overrightarrow{AB}=2\\hat i+4\\hat j$ and $\\overrightarrow{AC}=3\\hat i+(k-2)\\hat j$ must be parallel.\n$\\dfrac{3}{2}=\\dfrac{k-2}{4}$, so $k-2=6$ and $k=8$."
+  },
+  {
+    "id": "MATH-VC-2037",
+    "topic": "Vectors",
+    "subtopic": "Lagrange's identity",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "If $|\\vec a|=3$, $|\\vec b|=4$ and $|\\vec a\\times\\vec b|=6$, then $|\\vec a\\cdot\\vec b|$ equals",
+    "options": [
+      "$6$",
+      "$12$",
+      "$\\sqrt{108}/2$",
+      "$6\\sqrt3$"
+    ],
+    "answer": "D",
+    "solution": "$|\\vec a\\times\\vec b|^2+(\\vec a\\cdot\\vec b)^2=|\\vec a|^2|\\vec b|^2=144$.\n$(\\vec a\\cdot\\vec b)^2=144-36=108$, so $|\\vec a\\cdot\\vec b|=\\sqrt{108}=6\\sqrt3$."
+  },
+  {
+    "id": "MATH-VC-2038",
+    "topic": "Vectors",
+    "subtopic": "Scalar triple product",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "For any vectors $\\vec a$ and $\\vec b$, the value of $\\vec a\\cdot(\\vec a\\times\\vec b)$ is",
+    "options": [
+      "$|\\vec a|^2|\\vec b|$",
+      "$1$",
+      "$0$",
+      "$\\vec a\\times\\vec b$"
+    ],
+    "answer": "C",
+    "solution": "$\\vec a\\times\\vec b$ is perpendicular to $\\vec a$, so its dot product with $\\vec a$ is $0$.\n(As a triple product $[\\vec a\\ \\vec a\\ \\vec b]$ it has two equal vectors, so it is $0$.)"
+  },
+  {
+    "id": "MATH-VC-2039",
+    "topic": "Vectors",
+    "subtopic": "Scalar triple product",
+    "difficulty": "hard",
+    "style": "Direct calculation",
+    "question": "Evaluate $\\hat i\\cdot(\\hat j\\times\\hat k)+\\hat j\\cdot(\\hat i\\times\\hat k)$.",
+    "options": [
+      "$2$",
+      "$0$",
+      "$1$",
+      "$-2$"
+    ],
+    "answer": "B",
+    "solution": "$\\hat j\\times\\hat k=\\hat i$, so the first term is $\\hat i\\cdot\\hat i=1$.\n$\\hat i\\times\\hat k=-\\hat j$, so the second term is $\\hat j\\cdot(-\\hat j)=-1$. Sum $=0$."
+  },
+  {
+    "id": "MATH-VC-2040",
+    "topic": "Vectors",
+    "subtopic": "Coplanar vectors",
+    "difficulty": "hard",
+    "style": "Reverse / find the parameter",
+    "question": "For what value of $\\lambda$ are $\\vec a=\\hat i+2\\hat j+3\\hat k$, $\\vec b=2\\hat i+\\hat j$ and $\\vec c=\\lambda\\hat i+3\\hat j+3\\hat k$ coplanar?",
+    "options": [
+      "$3$",
+      "$1$",
+      "$0$",
+      "$-3$"
+    ],
+    "answer": "A",
+    "solution": "Coplanar when $\\begin{vmatrix}1&2&3\\\\2&1&0\\\\\\lambda&3&3\\end{vmatrix}=0$.\nExpand: $1(3-0)-2(6-0)+3(6-\\lambda)=3-12+18-3\\lambda=9-3\\lambda$.\nSo $\\lambda=3$. (Check: $\\vec c=\\vec a+\\vec b$.)"
+  },
+  {
+    "id": "MATH-VC-2041",
+    "topic": "Vectors",
+    "subtopic": "Angle between vectors",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Find the angle between $\\vec a=\\hat i+\\hat j$ and $\\vec b=\\hat i-\\hat j$.",
+    "options": [
+      "$45^\\circ$",
+      "$0^\\circ$",
+      "$180^\\circ$",
+      "$90^\\circ$"
+    ],
+    "answer": "D",
+    "solution": "$\\vec a\\cdot\\vec b=1-1=0$, so $\\cos\\theta=0$ and $\\theta=90^\\circ$."
+  },
+  {
+    "id": "MATH-VC-2042",
+    "topic": "Vectors",
+    "subtopic": "Angle between vectors",
+    "difficulty": "hard",
+    "style": "Direct calculation",
+    "question": "Find the angle between $\\vec a=\\hat i+\\hat j+\\hat k$ and $\\vec b=-\\hat i-\\hat j-\\hat k$.",
+    "options": [
+      "$0^\\circ$",
+      "$90^\\circ$",
+      "$180^\\circ$",
+      "$120^\\circ$"
+    ],
+    "answer": "C",
+    "solution": "$\\vec b=-\\vec a$: the two point in exactly opposite directions.\n$\\cos\\theta=\\dfrac{-3}{\\sqrt3\\cdot\\sqrt3}=-1$, so $\\theta=180^\\circ$."
+  },
+  {
+    "id": "MATH-VC-2043",
+    "topic": "Vectors",
+    "subtopic": "Magnitude of a sum",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "$\\vec a$ and $\\vec b$ are unit vectors and $|\\vec a+\\vec b|=\\sqrt3$. Find the angle between them.",
+    "options": [
+      "$30^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$",
+      "$120^\\circ$"
+    ],
+    "answer": "B",
+    "solution": "$|\\vec a+\\vec b|^2=1+1+2\\cos\\theta=3$, so $2\\cos\\theta=1$ and $\\cos\\theta=\\dfrac12$.\n$\\theta=60^\\circ$."
+  },
+  {
+    "id": "MATH-VC-2044",
+    "topic": "Vectors",
+    "subtopic": "Magnitude of a difference",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "$\\vec a$ and $\\vec b$ are unit vectors and $|\\vec a-\\vec b|=1$. Find the angle between them.",
+    "options": [
+      "$60^\\circ$",
+      "$120^\\circ$",
+      "$90^\\circ$",
+      "$30^\\circ$"
+    ],
+    "answer": "A",
+    "solution": "$|\\vec a-\\vec b|^2=1+1-2\\cos\\theta=1$, so $\\cos\\theta=\\dfrac12$ and $\\theta=60^\\circ$.\n(Geometrically, $\\vec a$, $\\vec b$ and $\\vec a-\\vec b$ make an equilateral triangle.)"
+  },
+  {
+    "id": "MATH-VC-2045",
+    "topic": "Vectors",
+    "subtopic": "Parallelogram law",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "If $|\\vec a+\\vec b|=|\\vec a-\\vec b|$ for non-zero vectors $\\vec a$ and $\\vec b$, then",
+    "options": [
+      "$\\vec a$ is parallel to $\\vec b$",
+      "$|\\vec a|=|\\vec b|$",
+      "$\\vec a=\\vec b$",
+      "$\\vec a$ is perpendicular to $\\vec b$"
+    ],
+    "answer": "D",
+    "solution": "Square both sides: $|\\vec a|^2+|\\vec b|^2+2\\vec a\\cdot\\vec b=|\\vec a|^2+|\\vec b|^2-2\\vec a\\cdot\\vec b$.\nSo $4\\vec a\\cdot\\vec b=0$, i.e. $\\vec a\\perp\\vec b$. (The diagonals of a rectangle are equal.)"
+  },
+  {
+    "id": "MATH-VC-2046",
+    "topic": "Vectors",
+    "subtopic": "Rhombus diagonals",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "If $|\\vec a|=|\\vec b|$, then $(\\vec a+\\vec b)\\cdot(\\vec a-\\vec b)$ equals",
+    "options": [
+      "$2|\\vec a|^2$",
+      "$|\\vec a|^2$",
+      "$0$",
+      "$1$"
+    ],
+    "answer": "C",
+    "solution": "$(\\vec a+\\vec b)\\cdot(\\vec a-\\vec b)=|\\vec a|^2-|\\vec b|^2=0$.\nThis is why the diagonals of a rhombus are perpendicular."
+  },
+  {
+    "id": "MATH-VC-2047",
+    "topic": "Vectors",
+    "subtopic": "Projection",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "Find the projection of $\\vec a=3\\hat i+4\\hat j$ on the $x$-axis.",
+    "options": [
+      "$4$",
+      "$3$",
+      "$5$",
+      "$\\dfrac35$"
+    ],
+    "answer": "B",
+    "solution": "Projection on the $x$-axis $=\\vec a\\cdot\\hat i=3$.\n($\\dfrac35$ is the cosine of the angle with the $x$-axis, not the projection.)"
+  },
+  {
+    "id": "MATH-VC-2048",
+    "topic": "Vectors",
+    "subtopic": "Work done",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A force $\\vec F=4\\hat i+3\\hat j$ N moves a body through a displacement $\\vec d=2\\hat i-\\hat j$ m. Find the work done.",
+    "options": [
+      "$5$ J",
+      "$11$ J",
+      "$8$ J",
+      "$-5$ J"
+    ],
+    "answer": "A",
+    "solution": "$W=\\vec F\\cdot\\vec d=4(2)+3(-1)=8-3=5$ J."
+  },
+  {
+    "id": "MATH-VC-2049",
+    "topic": "Vectors",
+    "subtopic": "Cross product",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Find $(2\\hat i+3\\hat j)\\times(\\hat i+2\\hat j)$.",
+    "options": [
+      "$-\\hat k$",
+      "$7\\hat k$",
+      "$8\\hat i+3\\hat j$",
+      "$\\hat k$"
+    ],
+    "answer": "D",
+    "solution": "For vectors in the $xy$-plane, $(a_1\\hat i+a_2\\hat j)\\times(b_1\\hat i+b_2\\hat j)=(a_1b_2-a_2b_1)\\hat k$.\n$=(2\\cdot2-3\\cdot1)\\hat k=\\hat k$."
+  },
+  {
+    "id": "MATH-VC-2050",
+    "topic": "Vectors",
+    "subtopic": "Area of a triangle",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the area of the triangle with vertices $A(0,0,0)$, $B(2,0,0)$ and $C(0,3,4)$.",
+    "options": [
+      "$10$",
+      "$6$",
+      "$5$",
+      "$\\dfrac52$"
+    ],
+    "answer": "C",
+    "solution": "$\\overrightarrow{AB}=2\\hat i$, $\\overrightarrow{AC}=3\\hat j+4\\hat k$.\n$\\overrightarrow{AB}\\times\\overrightarrow{AC}=2\\hat i\\times(3\\hat j+4\\hat k)=6\\hat k-8\\hat j$, magnitude $10$.\nArea $=\\dfrac12\\times10=5$."
+  },
+  {
+    "id": "MATH-VC-2051",
+    "topic": "Vectors",
+    "subtopic": "Angles with the axes",
+    "difficulty": "hard",
+    "style": "Reverse / find the value",
+    "question": "A vector makes angles of $45^\\circ$ with the $x$-axis and $60^\\circ$ with the $y$-axis, and an acute angle $\\gamma$ with the $z$-axis. Find $\\gamma$.",
+    "options": [
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$30^\\circ$",
+      "$90^\\circ$"
+    ],
+    "answer": "B",
+    "solution": "$\\cos^2\\alpha+\\cos^2\\beta+\\cos^2\\gamma=1$: $\\dfrac12+\\dfrac14+\\cos^2\\gamma=1$.\n$\\cos^2\\gamma=\\dfrac14$, so $\\cos\\gamma=\\dfrac12$ (acute) and $\\gamma=60^\\circ$."
+  },
+  {
+    "id": "MATH-VC-2052",
+    "topic": "Vectors",
+    "subtopic": "Vector of given length",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Find a vector of magnitude $10$ in the direction of $3\\hat i-4\\hat j$.",
+    "options": [
+      "$6\\hat i-8\\hat j$",
+      "$30\\hat i-40\\hat j$",
+      "$3\\hat i-4\\hat j$",
+      "$8\\hat i-6\\hat j$"
+    ],
+    "answer": "A",
+    "solution": "Unit vector: $\\dfrac{3\\hat i-4\\hat j}{5}$. Multiply by $10$: $2(3\\hat i-4\\hat j)=6\\hat i-8\\hat j$.\n(Check: $\\sqrt{36+64}=10$ ✓.)"
+  },
+  {
+    "id": "MATH-VC-2053",
+    "topic": "Vectors",
+    "subtopic": "Dot product properties",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "If $|\\vec a|=2$, $|\\vec b|=3$ and the angle between them is $60^\\circ$, find $|\\vec a+\\vec b|$.",
+    "options": [
+      "$5$",
+      "$\\sqrt{13}$",
+      "$\\sqrt7$",
+      "$\\sqrt{19}$"
+    ],
+    "answer": "D",
+    "solution": "$|\\vec a+\\vec b|^2=4+9+2(2)(3)\\cos60^\\circ=13+6=19$.\nSo $|\\vec a+\\vec b|=\\sqrt{19}$. ($\\sqrt{13}$ would be for perpendicular vectors; $\\sqrt7$ is $|\\vec a-\\vec b|$.)"
+  },
+  {
+    "id": "MATH-VC-2054",
+    "topic": "Vectors",
+    "subtopic": "Cross product properties",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "Which statement about the cross product is true for all vectors $\\vec a$ and $\\vec b$?",
+    "options": [
+      "$\\vec a\\times\\vec b=\\vec b\\times\\vec a$",
+      "$\\vec a\\times\\vec a=|\\vec a|^2$",
+      "$\\vec a\\times\\vec b=-\\vec b\\times\\vec a$",
+      "$\\vec a\\times\\vec b$ is a scalar"
+    ],
+    "answer": "C",
+    "solution": "Reversing the order reverses the direction (right-hand rule), so $\\vec a\\times\\vec b=-\\vec b\\times\\vec a$.\n$\\vec a\\times\\vec a=\\vec 0$, and the cross product is a vector, not a scalar."
+  },
+  {
+    "id": "MATH-VC-2055",
+    "topic": "Vectors",
+    "subtopic": "Vector triple product",
+    "difficulty": "hard",
+    "style": "Formula application",
+    "question": "Find $\\hat i\\times(\\hat i\\times\\hat j)$.",
+    "options": [
+      "$\\hat j$",
+      "$-\\hat j$",
+      "$\\vec 0$",
+      "$\\hat k$"
+    ],
+    "answer": "B",
+    "solution": "$\\hat i\\times\\hat j=\\hat k$, then $\\hat i\\times\\hat k=-\\hat j$.\n(Or use $\\vec a\\times(\\vec b\\times\\vec c)=(\\vec a\\cdot\\vec c)\\vec b-(\\vec a\\cdot\\vec b)\\vec c=0\\cdot\\hat i-1\\cdot\\hat j$.)"
+  },
+  {
+    "id": "MATH-VC-2056",
+    "topic": "Vectors",
+    "subtopic": "Perpendicular vectors",
+    "difficulty": "medium",
+    "style": "Reverse / find the parameter",
+    "question": "For what value of $m$ is $m\\hat i+2\\hat j+\\hat k$ perpendicular to $4\\hat i-2\\hat j-2\\hat k$?",
+    "options": [
+      "$\\dfrac32$",
+      "$1$",
+      "$-\\dfrac32$",
+      "$\\dfrac12$"
+    ],
+    "answer": "A",
+    "solution": "Perpendicular means the dot product is zero: $4m-4-2=0$.\n$4m=6$, so $m=\\dfrac32$."
+  },
+  {
+    "id": "MATH-VC-2057",
+    "topic": "Vectors",
+    "subtopic": "Centroid",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Find the centroid of the triangle with vertices $(1,2,3)$, $(3,0,1)$ and $(2,4,-1)$.",
+    "options": [
+      "$(3,3,\\tfrac32)$",
+      "$(6,6,3)$",
+      "$(2,2,3)$",
+      "$(2,2,1)$"
+    ],
+    "answer": "D",
+    "solution": "Centroid $=\\dfrac{\\vec A+\\vec B+\\vec C}{3}=\\dfrac{(6,6,3)}{3}=(2,2,1)$."
+  },
+  {
+    "id": "MATH-VC-2058",
+    "topic": "Vectors",
+    "subtopic": "Area of a parallelogram from diagonals",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "The diagonals of a parallelogram are $\\vec d_1=2\\hat i$ and $\\vec d_2=4\\hat j$. Find its area.",
+    "options": [
+      "$8$",
+      "$2$",
+      "$4$",
+      "$16$"
+    ],
+    "answer": "C",
+    "solution": "Area of a parallelogram from its diagonals $=\\dfrac12|\\vec d_1\\times\\vec d_2|$.\n$\\vec d_1\\times\\vec d_2=8\\hat k$, so area $=\\dfrac12\\times8=4$."
+  },
+  {
+    "id": "MATH-VC-2059",
+    "topic": "Vectors",
+    "subtopic": "Moment of a force",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A force $\\vec F=3\\hat j$ acts at the point with position vector $\\vec r=2\\hat i$. Find the magnitude of its moment about the origin.",
+    "options": [
+      "$0$",
+      "$6$",
+      "$5$",
+      "$\\sqrt{13}$"
+    ],
+    "answer": "B",
+    "solution": "Moment $=\\vec r\\times\\vec F=2\\hat i\\times3\\hat j=6\\hat k$, magnitude $6$.\n(The force is at right angles to the lever arm, so moment $=2\\times3$.)"
+  },
+  {
+    "id": "MATH-VC-2060",
+    "topic": "Vectors",
+    "subtopic": "Scalar triple product",
+    "difficulty": "hard",
+    "style": "Direct calculation",
+    "question": "Find the volume of the parallelepiped with edges $\\hat i+\\hat j$, $\\hat j+\\hat k$ and $\\hat k+\\hat i$.",
+    "options": [
+      "$2$",
+      "$1$",
+      "$0$",
+      "$3$"
+    ],
+    "answer": "A",
+    "solution": "Volume $=\\left|\\begin{vmatrix}1&1&0\\\\0&1&1\\\\1&0&1\\end{vmatrix}\\right|=|1(1-0)-1(0-1)+0|=|1+1|=2$."
+  }
+]

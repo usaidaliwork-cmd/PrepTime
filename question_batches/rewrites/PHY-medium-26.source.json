@@ -1,0 +1,306 @@
+[
+  {
+    "id": "PHY-WE-1051",
+    "topic": "Work, Energy & Power",
+    "subtopic": "energy quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of work?",
+    "options": [
+      "ML²T⁻²",
+      "ML²T⁻³",
+      "MLT⁻¹",
+      "dimensionless"
+    ],
+    "answer": "A",
+    "solution": "Dimensions of work: ML²T⁻²."
+  },
+  {
+    "id": "PHY-WE-1054",
+    "topic": "Work, Energy & Power",
+    "subtopic": "energy quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of elastic potential energy?",
+    "options": [
+      "MLT⁻¹",
+      "MLT⁻²",
+      "ML²T⁻²",
+      "dimensionless"
+    ],
+    "answer": "C",
+    "solution": "Dimensions of elastic potential energy: ML²T⁻²."
+  },
+  {
+    "id": "PHY-WE-1062",
+    "topic": "Work, Energy & Power",
+    "subtopic": "energy quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the gravitational potential energy?",
+    "options": [
+      "PE = mh/g",
+      "PE = ½mgh",
+      "PE = mg/h",
+      "PE = mgh"
+    ],
+    "answer": "D",
+    "solution": "Gravitational potential energy = PE = mgh."
+  },
+  {
+    "id": "PHY-WE-1065",
+    "topic": "Work, Energy & Power",
+    "subtopic": "work from F-x graph",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A force increases uniformly from 0 to 50 N over the first 6 m of displacement and then stays at 50 N for the next 3 m. What is the total work done?",
+    "options": [
+      "150 J",
+      "450 J",
+      "225 J",
+      "300 J"
+    ],
+    "answer": "D",
+    "solution": "Area = ½×6×50 + 50×3 = 300 J."
+  },
+  {
+    "id": "PHY-WE-1072",
+    "topic": "Work, Energy & Power",
+    "subtopic": "spring energy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 4 kg block on a smooth horizontal surface is pushed against a spring (k = 500 N/m) compressing it by 0.2 m and then released. What is the block's speed as it leaves the spring?",
+    "options": [
+      "2.24 m/s",
+      "4.47 m/s",
+      "1.12 m/s",
+      "400 m/s"
+    ],
+    "answer": "A",
+    "solution": "½kx² = ½mv² ⇒ v = x√(k/m) = 2.24 m/s."
+  },
+  {
+    "id": "PHY-WE-1078",
+    "topic": "Work, Energy & Power",
+    "subtopic": "spring energy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A spring of force constant 50 N/m is compressed by 0.02 m. How much elastic potential energy is stored in it?",
+    "options": [
+      "1 J",
+      "0.5 J",
+      "0.01 J",
+      "0.02 J"
+    ],
+    "answer": "C",
+    "solution": "U = ½kx² = ½×50×0.02² = 0.01 J."
+  },
+  {
+    "id": "PHY-WE-1081",
+    "topic": "Work, Energy & Power",
+    "subtopic": "energy quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of efficiency?",
+    "options": [
+      "MLT⁻²",
+      "MLT⁻¹",
+      "dimensionless",
+      "ML²T⁻³"
+    ],
+    "answer": "C",
+    "solution": "Dimensions of efficiency: dimensionless."
+  },
+  {
+    "id": "PHY-WE-1084",
+    "topic": "Work, Energy & Power",
+    "subtopic": "work from F-x graph",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A force increases uniformly from 0 to 40 N over the first 6 m of displacement and then stays at 40 N for the next 3 m. What is the total work done?",
+    "options": [
+      "120 J",
+      "360 J",
+      "180 J",
+      "240 J"
+    ],
+    "answer": "D",
+    "solution": "Area = ½×6×40 + 40×3 = 240 J."
+  },
+  {
+    "id": "PHY-WE-1088",
+    "topic": "Work, Energy & Power",
+    "subtopic": "efficiency",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A motor with an efficiency of 25% consumes 800 W of electrical power. What is its useful output power?",
+    "options": [
+      "32 W",
+      "600 W",
+      "200 W",
+      "3200 W"
+    ],
+    "answer": "C",
+    "solution": "Output = efficiency × input = 200 W."
+  },
+  {
+    "id": "PHY-WE-1089",
+    "topic": "Work, Energy & Power",
+    "subtopic": "power of pump",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A pump lifts 1000 kg of water through a height of 10 m in 10 s. What is the minimum power required? (Use g = 9.8 m/s².)",
+    "options": [
+      "9800 W",
+      "1000 W",
+      "98000 W",
+      "19600 W"
+    ],
+    "answer": "A",
+    "solution": "P = mgh/t = 9800 W."
+  },
+  {
+    "id": "PHY-WE-1093",
+    "topic": "Work, Energy & Power",
+    "subtopic": "work-energy theorem",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How much net work must be done to bring a 5 kg body moving at 2 m/s to rest?",
+    "options": [
+      "10 J",
+      "5 J",
+      "15 J",
+      "20 J"
+    ],
+    "answer": "A",
+    "solution": "W = ΔKE = ½mv² = 10 J."
+  },
+  {
+    "id": "PHY-WE-1097",
+    "topic": "Work, Energy & Power",
+    "subtopic": "energy quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the efficiency?",
+    "options": [
+      "output energy / input energy",
+      "output − input",
+      "input energy / output energy",
+      "output × input"
+    ],
+    "answer": "A",
+    "solution": "Efficiency = output energy / input energy."
+  },
+  {
+    "id": "PHY-WE-1107",
+    "topic": "Work, Energy & Power",
+    "subtopic": "power of pump",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A pump lifts 500 kg of water through a height of 10 m in 50 s. What is the minimum power required? (Use g = 9.8 m/s².)",
+    "options": [
+      "980 W",
+      "49000 W",
+      "100 W",
+      "1960 W"
+    ],
+    "answer": "A",
+    "solution": "P = mgh/t = 980 W."
+  },
+  {
+    "id": "PHY-WE-1108",
+    "topic": "Work, Energy & Power",
+    "subtopic": "work-energy theorem",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How much net work must be done to bring a 2 kg body moving at 20 m/s to rest?",
+    "options": [
+      "40 J",
+      "800 J",
+      "200 J",
+      "400 J"
+    ],
+    "answer": "D",
+    "solution": "W = ΔKE = ½mv² = 400 J."
+  },
+  {
+    "id": "PHY-WE-1110",
+    "topic": "Work, Energy & Power",
+    "subtopic": "energy quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the elastic potential energy?",
+    "options": [
+      "U = kx²",
+      "U = ½k²x",
+      "U = ½kx²",
+      "U = ½kx"
+    ],
+    "answer": "C",
+    "solution": "Elastic potential energy = U = ½kx²."
+  },
+  {
+    "id": "PHY-WE-1112",
+    "topic": "Work, Energy & Power",
+    "subtopic": "efficiency",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A machine of efficiency 90% delivers 180 W of useful power. What is the input power?",
+    "options": [
+      "90 W",
+      "270 W",
+      "200 W",
+      "18 W"
+    ],
+    "answer": "C",
+    "solution": "Input = output/efficiency = 200 W."
+  },
+  {
+    "id": "PHY-WE-1113",
+    "topic": "Work, Energy & Power",
+    "subtopic": "work-energy theorem",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How much net work must be done to bring a 10 kg body moving at 10 m/s to rest?",
+    "options": [
+      "500 J",
+      "1000 J",
+      "250 J",
+      "100 J"
+    ],
+    "answer": "A",
+    "solution": "W = ΔKE = ½mv² = 500 J."
+  },
+  {
+    "id": "PHY-WE-1117",
+    "topic": "Work, Energy & Power",
+    "subtopic": "spring energy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 4 kg block on a smooth horizontal surface is pushed against a spring (k = 50 N/m) compressing it by 0.3 m and then released. What is the block's speed as it leaves the spring?",
+    "options": [
+      "60 m/s",
+      "2.12 m/s",
+      "3.75 m/s",
+      "1.06 m/s"
+    ],
+    "answer": "D",
+    "solution": "½kx² = ½mv² ⇒ v = x√(k/m) = 1.06 m/s."
+  },
+  {
+    "id": "PHY-WE-1119",
+    "topic": "Work, Energy & Power",
+    "subtopic": "work from F-x graph",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A force increases uniformly from 0 to 40 N over the first 5 m of displacement and then stays at 40 N for the next 2 m. What is the total work done?",
+    "options": [
+      "140 J",
+      "180 J",
+      "80 J",
+      "200 J"
+    ],
+    "answer": "B",
+    "solution": "Area = ½×5×40 + 40×2 = 180 J."
+  }
+]

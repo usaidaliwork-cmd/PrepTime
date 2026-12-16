@@ -1,0 +1,322 @@
+[
+  {
+    "id": "PHY-WE-2001",
+    "topic": "Work, Energy & Power",
+    "subtopic": "work by a force at an angle",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "A box is pulled 10 m along the floor by a rope with tension 50 N at 60° to the horizontal. How much work does the tension do?",
+    "options": [
+      "500 J",
+      "250 J",
+      "433 J",
+      "0 J"
+    ],
+    "answer": "B",
+    "solution": "Only the component along the motion does work: W = Fd cos θ = 50 × 10 × cos 60° = 500 × 0.5 = 250 J."
+  },
+  {
+    "id": "PHY-WE-2002",
+    "topic": "Work, Energy & Power",
+    "subtopic": "work–energy theorem",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A 2 kg block moving at 10 m/s slides to rest on a rough floor in 5 m. What is the friction force?",
+    "options": [
+      "20 N",
+      "10 N",
+      "40 N",
+      "100 N"
+    ],
+    "answer": "A",
+    "solution": "Work done by friction = loss of KE = ½ × 2 × 10² = 100 J.\nf × 5 = 100, so f = 20 N."
+  },
+  {
+    "id": "PHY-WE-2003",
+    "topic": "Work, Energy & Power",
+    "subtopic": "stopping distance",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "A car's brakes stop it in 20 m from 36 km/h. With the same braking force, what stopping distance is needed from 72 km/h?",
+    "options": [
+      "40 m",
+      "160 m",
+      "20 m",
+      "80 m"
+    ],
+    "answer": "D",
+    "solution": "Braking work F × d equals the KE, which is ∝ v².\nDoubling the speed multiplies the KE, and so the distance, by 4: 4 × 20 = 80 m."
+  },
+  {
+    "id": "PHY-WE-2004",
+    "topic": "Work, Energy & Power",
+    "subtopic": "conservation of energy",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A ball is dropped from a height of 20 m. What is its speed when it is 15 m above the ground? (g = 10 m/s², no air resistance)",
+    "options": [
+      "20 m/s",
+      "17.3 m/s",
+      "10 m/s",
+      "5 m/s"
+    ],
+    "answer": "C",
+    "solution": "It has fallen 20 − 15 = 5 m, so mgh = ½mv² gives v² = 2 × 10 × 5 = 100.\nv = 10 m/s. (17.3 m/s uses the 15 m height instead of the 5 m drop.)"
+  },
+  {
+    "id": "PHY-WE-2005",
+    "topic": "Work, Energy & Power",
+    "subtopic": "KE equals PE",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A stone is dropped from a height of 40 m. At what height above the ground is its kinetic energy equal to its potential energy?",
+    "options": [
+      "10 m",
+      "20 m",
+      "30 m",
+      "13.3 m"
+    ],
+    "answer": "B",
+    "solution": "Total energy = mg(40) all the way down. When KE = PE, each is half the total.\nmgh = ½ × mg(40), so h = 20 m."
+  },
+  {
+    "id": "PHY-WE-2006",
+    "topic": "Work, Energy & Power",
+    "subtopic": "power",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A 60 kg student runs up a staircase 5 m high in 10 s. What is the average power developed? (g = 10 m/s²)",
+    "options": [
+      "300 W",
+      "3000 W",
+      "30 W",
+      "600 W"
+    ],
+    "answer": "A",
+    "solution": "Work = mgh = 60 × 10 × 5 = 3000 J.\nPower = work/time = 3000/10 = 300 W."
+  },
+  {
+    "id": "PHY-WE-2007",
+    "topic": "Work, Energy & Power",
+    "subtopic": "power and velocity",
+    "difficulty": "hard",
+    "style": "Formula application",
+    "question": "A car's engine delivers 30 kW while the car moves at a steady 20 m/s. What is the total resistive force on the car?",
+    "options": [
+      "600 N",
+      "6000 N",
+      "15 N",
+      "1500 N"
+    ],
+    "answer": "D",
+    "solution": "At steady speed the driving force equals the resistance, and P = Fv.\nF = P/v = 30 000/20 = 1500 N."
+  },
+  {
+    "id": "PHY-WE-2008",
+    "topic": "Work, Energy & Power",
+    "subtopic": "pump power",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A pump lifts 600 kg of water through a height of 10 m every minute. What is its useful power output? (g = 10 m/s²)",
+    "options": [
+      "60 000 W",
+      "100 W",
+      "1000 W",
+      "6000 W"
+    ],
+    "answer": "C",
+    "solution": "Work per minute = mgh = 600 × 10 × 10 = 60 000 J.\nPower = 60 000 J / 60 s = 1000 W."
+  },
+  {
+    "id": "PHY-WE-2009",
+    "topic": "Work, Energy & Power",
+    "subtopic": "efficiency",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A motor of efficiency 80% lifts a 40 kg load through 6 m in 5 s at constant speed. What electrical power does it take in? (g = 10 m/s²)",
+    "options": [
+      "480 W",
+      "600 W",
+      "384 W",
+      "2400 W"
+    ],
+    "answer": "B",
+    "solution": "Useful power = mgh/t = 40 × 10 × 6 / 5 = 480 W.\nInput = useful ÷ efficiency = 480 ÷ 0.8 = 600 W. (384 W multiplies by 0.8 instead.)"
+  },
+  {
+    "id": "PHY-WE-2010",
+    "topic": "Work, Energy & Power",
+    "subtopic": "KE and momentum",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "The momentum of a body is increased by 50%. By what percentage does its kinetic energy increase?",
+    "options": [
+      "125%",
+      "50%",
+      "100%",
+      "150%"
+    ],
+    "answer": "A",
+    "solution": "KE = p²/2m, so KE ∝ p². New KE = (1.5)² = 2.25 times the old.\nIncrease = 125%."
+  },
+  {
+    "id": "PHY-WE-2011",
+    "topic": "Work, Energy & Power",
+    "subtopic": "KE and momentum",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A body has kinetic energy 100 J and momentum 20 kg m/s. What is its mass?",
+    "options": [
+      "4 kg",
+      "0.5 kg",
+      "10 kg",
+      "2 kg"
+    ],
+    "answer": "D",
+    "solution": "KE = p²/(2m), so m = p²/(2 KE) = 400/200 = 2 kg.\n(Check: v = p/m = 10 m/s, KE = ½ × 2 × 100 = 100 J ✓.)"
+  },
+  {
+    "id": "PHY-WE-2012",
+    "topic": "Work, Energy & Power",
+    "subtopic": "spring potential energy",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A spring of force constant 200 N/m is compressed by 0.1 m and used to launch a 0.5 kg ball on a smooth level surface. What speed does the ball reach?",
+    "options": [
+      "4 m/s",
+      "1 m/s",
+      "2 m/s",
+      "20 m/s"
+    ],
+    "answer": "C",
+    "solution": "Spring energy = ½kx² = ½ × 200 × 0.01 = 1 J.\n½ × 0.5 × v² = 1, so v² = 4 and v = 2 m/s."
+  },
+  {
+    "id": "PHY-WE-2013",
+    "topic": "Work, Energy & Power",
+    "subtopic": "work done by gravity",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "A 2 kg mass is carried 5 m horizontally at a constant height. How much work does gravity do on it?",
+    "options": [
+      "100 J",
+      "0 J",
+      "10 J",
+      "−100 J"
+    ],
+    "answer": "B",
+    "solution": "Gravity acts vertically and the displacement is horizontal, so the angle is 90° and W = Fd cos 90° = 0."
+  },
+  {
+    "id": "PHY-WE-2014",
+    "topic": "Work, Energy & Power",
+    "subtopic": "incline with friction",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A 5 kg block slides from rest down a rough slope, dropping a height of 4 m. It reaches the bottom at 6 m/s. How much energy was lost to friction? (g = 10 m/s²)",
+    "options": [
+      "110 J",
+      "200 J",
+      "90 J",
+      "0 J"
+    ],
+    "answer": "A",
+    "solution": "PE lost = mgh = 5 × 10 × 4 = 200 J. KE gained = ½ × 5 × 36 = 90 J.\nEnergy lost to friction = 200 − 90 = 110 J."
+  },
+  {
+    "id": "PHY-WE-2015",
+    "topic": "Work, Energy & Power",
+    "subtopic": "work from a force–displacement graph",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A force rises steadily from 0 to 20 N as a body moves from x = 0 to x = 4 m, then stays at 20 N until x = 6 m. How much work does it do?",
+    "options": [
+      "120 J",
+      "40 J",
+      "60 J",
+      "80 J"
+    ],
+    "answer": "D",
+    "solution": "Work = area under the F–x graph.\nTriangle: ½ × 4 × 20 = 40 J; rectangle: 2 × 20 = 40 J. Total = 80 J."
+  },
+  {
+    "id": "PHY-WE-2016",
+    "topic": "Work, Energy & Power",
+    "subtopic": "pendulum energy",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A simple pendulum of length 2 m is released from rest with the string horizontal. What is the speed of the bob at the lowest point? (g = 10 m/s²)",
+    "options": [
+      "20 m/s",
+      "√20 m/s ≈ 4.5 m/s",
+      "√40 m/s ≈ 6.3 m/s",
+      "40 m/s"
+    ],
+    "answer": "C",
+    "solution": "The bob drops by the full length, h = 2 m.\n½mv² = mgh gives v² = 2 × 10 × 2 = 40, so v = √40 ≈ 6.3 m/s."
+  },
+  {
+    "id": "PHY-WE-2017",
+    "topic": "Work, Energy & Power",
+    "subtopic": "units of energy",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "A 2 kW heater runs for 3 hours. How much energy does it use, in kWh and in joules?",
+    "options": [
+      "6 kWh = 6000 J",
+      "6 kWh = 2.16 × 10⁷ J",
+      "1.5 kWh = 5.4 × 10⁶ J",
+      "6 kWh = 3.6 × 10⁶ J"
+    ],
+    "answer": "B",
+    "solution": "Energy = power × time = 2 kW × 3 h = 6 kWh.\n1 kWh = 3.6 × 10⁶ J, so 6 kWh = 2.16 × 10⁷ J."
+  },
+  {
+    "id": "PHY-WE-2018",
+    "topic": "Work, Energy & Power",
+    "subtopic": "chain lifted onto a table",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A uniform chain of mass 4 kg and length 2 m hangs vertically from the edge of a table. How much work is needed to pull it all up onto the table? (g = 10 m/s²)",
+    "options": [
+      "40 J",
+      "80 J",
+      "20 J",
+      "160 J"
+    ],
+    "answer": "A",
+    "solution": "The chain's centre of mass is 1 m below the table top, so it must rise 1 m.\nW = mgh = 4 × 10 × 1 = 40 J. (80 J lifts the whole chain by its full length.)"
+  },
+  {
+    "id": "PHY-WE-2019",
+    "topic": "Work, Energy & Power",
+    "subtopic": "power to climb a hill",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A 1000 kg car climbs a slope that rises 1 m for every 20 m along the road, at a steady 10 m/s. Ignoring friction, what power must the engine supply? (g = 10 m/s²)",
+    "options": [
+      "100 kW",
+      "10 kW",
+      "50 kW",
+      "5 kW"
+    ],
+    "answer": "D",
+    "solution": "The force needed along the slope is mg sin θ = 1000 × 10 × (1/20) = 500 N.\nP = Fv = 500 × 10 = 5000 W = 5 kW."
+  },
+  {
+    "id": "PHY-WE-2020",
+    "topic": "Work, Energy & Power",
+    "subtopic": "conservative forces",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "Which statement about the work done by gravity on a body that moves between two points is true?",
+    "options": [
+      "it is larger along a longer path",
+      "it is always zero",
+      "it depends only on the start and end heights, not the path",
+      "it depends on the speed of the body"
+    ],
+    "answer": "C",
+    "solution": "Gravity is a conservative force: the work it does is mg × (drop in height), whatever the path.\nFriction, by contrast, does more work along a longer path."
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-ME-1135",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "force on a current-carrying wire",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A straight wire of length 0.5 m carries a current of 1 A in a uniform magnetic field of 0.2 T. What is the force on the wire when it is at 30° to the field?",
+    "options": [
+      "0.05 N",
+      "0.0866 N",
+      "0.1 N",
+      "1 N"
+    ],
+    "answer": "A",
+    "solution": "F = BIL sinθ = 0.05 N."
+  },
+  {
+    "id": "PHY-ME-1142",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "inductance",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The current through a 0.5 H inductor changes by 4 A in 0.1 s. What is the magnitude of the induced emf?",
+    "options": [
+      "40 V",
+      "20 V",
+      "10 V",
+      "0.0125 V"
+    ],
+    "answer": "B",
+    "solution": "ε = L ΔI/Δt = 20 V."
+  },
+  {
+    "id": "PHY-ME-1147",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "force on a charge",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 10 µC charge moves at 5000 m/s perpendicular to a magnetic field of 1 T. What is the magnitude of the magnetic force on it?",
+    "options": [
+      "0.025 N",
+      "0.1 N",
+      "50000 N",
+      "0.05 N"
+    ],
+    "answer": "D",
+    "solution": "F = qvB sinθ = 0.05 N."
+  },
+  {
+    "id": "PHY-ME-1152",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "magnetism quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of inductance?",
+    "options": [
+      "ML²T⁻²A⁻²",
+      "MLT⁻²A⁻²",
+      "ML²T⁻²A⁻¹",
+      "MLT⁻²"
+    ],
+    "answer": "A",
+    "solution": "Dimensions of inductance: ML²T⁻²A⁻²."
+  },
+  {
+    "id": "PHY-ME-1156",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "applied magnetism",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A long solenoid is wound with more turns per metre carrying the same current. The magnetic field inside it",
+    "options": [
+      "is unchanged",
+      "decreases",
+      "reverses",
+      "increases"
+    ],
+    "answer": "D",
+    "solution": "Standard result: the correct option is increases."
+  },
+  {
+    "id": "PHY-ME-1157",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "magnetism quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the magnetic force on a charge?",
+    "options": [
+      "F = qvB sinθ",
+      "F = qv/B",
+      "F = qB/v",
+      "F = vB/q"
+    ],
+    "answer": "A",
+    "solution": "Magnetic force on a charge = F = qvB sinθ."
+  },
+  {
+    "id": "PHY-ME-1159",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "torque on a coil",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A flat coil of 100 turns and area 0.02 m² carries a current of 5 A and its plane is parallel to a uniform magnetic field of 0.1 T. What is the maximum torque on the coil?",
+    "options": [
+      "0.5 N·m",
+      "1 N·m",
+      "10 N·m",
+      "50 N·m"
+    ],
+    "answer": "B",
+    "solution": "τ_max = NIAB = 1 N·m."
+  },
+  {
+    "id": "PHY-ME-1160",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "inductance",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The current through a 2 H inductor changes by 10 A in 0.02 s. What is the magnitude of the induced emf?",
+    "options": [
+      "0.4 V",
+      "2000 V",
+      "0.004 V",
+      "1000 V"
+    ],
+    "answer": "D",
+    "solution": "ε = L ΔI/Δt = 1000 V."
+  },
+  {
+    "id": "PHY-ME-1162",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "torque on a coil",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A coil of 100 turns, area 0.05 m², carrying 0.5 A is placed in a uniform field of 0.1 T with the plane of the coil making an angle of 0° with the field. What is the torque on the coil?",
+    "options": [
+      "0.5 N·m",
+      "0.125 N·m",
+      "0.25 N·m",
+      "100 N·m"
+    ],
+    "answer": "C",
+    "solution": "τ = NIBA cosα (α = angle between the plane and B) = 0.25 N·m."
+  },
+  {
+    "id": "PHY-ME-1165",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "velocity selector",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In a velocity selector, an electric field of 2.0×10³ V/m and a perpendicular magnetic field of 0.1 T are applied. What speed do the undeflected charges have?",
+    "options": [
+      "5.0×10⁻⁵ m/s",
+      "2.0×10² m/s",
+      "2.0×10⁴ m/s",
+      "4.0×10⁴ m/s"
+    ],
+    "answer": "C",
+    "solution": "qE = qvB ⇒ v = E/B = 2.0×10⁴ m/s."
+  },
+  {
+    "id": "PHY-ME-1172",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "force on a charge",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 3 µC charge moves at 1.0×10⁵ m/s at 30° to a magnetic field of 0.01 T. What is the magnitude of the magnetic force on it?",
+    "options": [
+      "2.6×10⁻³ N",
+      "1.5×10⁻³ N",
+      "3.0×10⁻¹³ N",
+      "3.0×10⁻³ N"
+    ],
+    "answer": "B",
+    "solution": "F = qvB sinθ = 1.5×10⁻³ N."
+  },
+  {
+    "id": "PHY-ME-1173",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "magnetism quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the magnetic field (flux density)?",
+    "options": [
+      "B = F/(qv²)",
+      "B = F/(qv)",
+      "B = Fqv",
+      "B = qv/F"
+    ],
+    "answer": "B",
+    "solution": "Magnetic field (flux density) = B = F/(qv)."
+  },
+  {
+    "id": "PHY-ME-1174",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "applied magnetism",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A rod moves through a magnetic field at constant velocity. The induced emf is zero when the rod moves",
+    "options": [
+      "perpendicular to the field",
+      "at 90° to the field",
+      "parallel to the field",
+      "at 45° to the field"
+    ],
+    "answer": "C",
+    "solution": "Standard result: the correct option is parallel to the field."
+  },
+  {
+    "id": "PHY-ME-1176",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "force on a current-carrying wire",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A straight wire of length 0.5 m carries a current of 1 A in a uniform magnetic field of 0.1 T. What is the force on the wire when it is perpendicular to the field?",
+    "options": [
+      "0.05 N",
+      "0.1 N",
+      "0.025 N",
+      "0.5 N"
+    ],
+    "answer": "A",
+    "solution": "F = BIL sinθ = 0.05 N."
+  },
+  {
+    "id": "PHY-MN-1004",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "photon energy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the energy, in electron-volts, of a photon of wavelength 300 nm? (h = 6.63 × 10⁻³⁴ J·s, c = 3.00 × 10⁸ m/s, 1 eV = 1.6 × 10⁻¹⁹ J.)",
+    "options": [
+      "2.07 eV",
+      "8.29 eV",
+      "6.63 eV",
+      "4.14 eV"
+    ],
+    "answer": "D",
+    "solution": "E = hc/λ = 4.14 eV."
+  },
+  {
+    "id": "PHY-MN-1006",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "modern physics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the decay constant?",
+    "options": [
+      "λ = 0.693T½",
+      "λ = T½/0.693",
+      "λ = 0.693/T½",
+      "λ = 0.693/T½²"
+    ],
+    "answer": "C",
+    "solution": "Decay constant = λ = 0.693/T½."
+  },
+  {
+    "id": "PHY-MN-1008",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "photon energy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the energy of a photon of frequency 3.0×10¹⁵ Hz? (h = 6.63 × 10⁻³⁴ J·s.)",
+    "options": [
+      "3.98×10⁻¹⁸ J",
+      "2.21×10⁻⁴⁹ J",
+      "1.99×10⁻¹⁸ J",
+      "1.99×10⁻¹⁵ J"
+    ],
+    "answer": "C",
+    "solution": "E = hf = 6.63×10⁻³⁴ × 3.0×10¹⁵ = 1.99×10⁻¹⁸ J."
+  },
+  {
+    "id": "PHY-MN-1011",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "radiation dose",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A tissue receives an absorbed dose of 0.5 Gy of radiation with a relative biological effectiveness (RBE) of 5. What is the equivalent dose?",
+    "options": [
+      "0.1 Sv",
+      "2.5 Sv",
+      "25 Sv",
+      "5.5 Sv"
+    ],
+    "answer": "B",
+    "solution": "Equivalent dose = RBE × absorbed dose = 2.5 Sv."
+  },
+  {
+    "id": "PHY-MN-1012",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "modern physics formulas extra",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The Compton shift of the photon wavelength is",
+    "options": [
+      "(h/mc)(1 − cosθ)",
+      "(h/mc) sinθ",
+      "(mc/h)(1 − cosθ)",
+      "(h/mc)(1 + cosθ)"
+    ],
+    "answer": "A",
+    "solution": "Standard result: the correct option is (h/mc)(1 − cosθ)."
+  },
+  {
+    "id": "PHY-MN-1017",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "de Broglie wavelength",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A particle has a momentum of 6.6×10⁻²⁴ kg·m/s. What is its de Broglie wavelength? (h = 6.63 × 10⁻³⁴ J·s.)",
+    "options": [
+      "5.0×10⁻¹¹ m",
+      "1.0×10⁻⁷ m",
+      "1.0×10¹⁰ m",
+      "1.0×10⁻¹⁰ m"
+    ],
+    "answer": "D",
+    "solution": "λ = h/p = 1.0×10⁻¹⁰ m."
+  },
+  {
+    "id": "PHY-MN-1021",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "de Broglie wavelength",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the de Broglie wavelength of an electron moving at 3.0×10⁶ m/s? (h = 6.63 × 10⁻³⁴ J·s, m = 9.11 × 10⁻³¹ kg.)",
+    "options": [
+      "1.21×10⁻¹⁰ m",
+      "2.43×10⁻¹⁰ m",
+      "1.81×10⁻⁵⁷ m",
+      "8.09×10⁻¹⁷ m"
+    ],
+    "answer": "B",
+    "solution": "λ = h/mv = 2.43×10⁻¹⁰ m."
+  },
+  {
+    "id": "PHY-MN-1028",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "modern physics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of photon energy?",
+    "options": [
+      "L²T⁻²",
+      "ML²T⁻²",
+      "T⁻¹",
+      "ML²T⁻¹"
+    ],
+    "answer": "B",
+    "solution": "Dimensions of photon energy: ML²T⁻²."
+  },
+  {
+    "id": "PHY-MN-1030",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "photoelectric effect",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Photons of energy 6.2 eV fall on a metal surface with a work function of 2.0 eV. What is the maximum kinetic energy of the emitted electrons?",
+    "options": [
+      "8.2 eV",
+      "12.4 eV",
+      "4.2 eV",
+      "2 eV"
+    ],
+    "answer": "C",
+    "solution": "KE_max = hf − φ = 6.2 − 2.0 = 4.2 eV."
+  },
+  {
+    "id": "PHY-MN-1031",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "modern physics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the Planck's constant?",
+    "options": [
+      "E = h/f",
+      "E = hf²",
+      "E = hf",
+      "E = f/h"
+    ],
+    "answer": "C",
+    "solution": "Planck's constant = E = hf."
+  },
+  {
+    "id": "PHY-MN-1042",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "photoelectric effect",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Light of photon energy 3.5 eV is incident on a metal of work function 2.3 eV. What stopping potential is needed to stop the fastest photoelectrons?",
+    "options": [
+      "2.3 V",
+      "2.4 V",
+      "1.2 V",
+      "3.5 V"
+    ],
+    "answer": "C",
+    "solution": "eV_s = hf − φ ⇒ V_s = 1.2 V."
+  }
+]

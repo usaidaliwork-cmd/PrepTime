@@ -1,0 +1,98 @@
+[
+  {
+    "id": "MATH-MD-1024",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Singular matrices",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "For what value of $k$ is the matrix $\\begin{pmatrix}1&2\\\\3&k\\end{pmatrix}$ singular?",
+    "options": [
+      "$3$",
+      "$6$",
+      "$\\dfrac{1}{6}$",
+      "$8$"
+    ],
+    "answer": "B",
+    "solution": "A matrix is singular when its determinant is zero.\n$|A|=k-(2)(3)=k-6=0$, so $k=6$."
+  },
+  {
+    "id": "MATH-MD-1050",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Singular matrices",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "For what value of $k$ is the matrix $\\begin{pmatrix}2&3\\\\1&k\\end{pmatrix}$ singular?",
+    "options": [
+      "$-\\dfrac{3}{2}$",
+      "$\\dfrac{5}{2}$",
+      "$-\\dfrac{1}{2}$",
+      "$\\dfrac{3}{2}$"
+    ],
+    "answer": "D",
+    "solution": "A matrix is singular when its determinant is zero.\n$|A|=2k-(3)(1)=2k-3=0$, so $k=\\dfrac{3}{2}$."
+  },
+  {
+    "id": "MATH-MD-1056",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Singular matrices",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "For what value of $k$ is the matrix $\\begin{pmatrix}4&6\\\\5&k\\end{pmatrix}$ singular?",
+    "options": [
+      "$\\dfrac{13}{2}$",
+      "$\\dfrac{2}{15}$",
+      "$-\\dfrac{15}{2}$",
+      "$\\dfrac{15}{2}$"
+    ],
+    "answer": "D",
+    "solution": "A matrix is singular when its determinant is zero.\n$|A|=4k-(6)(5)=4k-30=0$, so $k=\\dfrac{15}{2}$."
+  },
+  {
+    "id": "MATH-MD-1062",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Determinants",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Evaluate $\\begin{vmatrix}5&4&-1\\\\1&4&-4\\\\2&5&2\\end{vmatrix}$.",
+    "options": [
+      "$105$",
+      "$309$",
+      "$103$",
+      "$\\dfrac{103}{2}$"
+    ],
+    "answer": "C",
+    "solution": "Expand along the first row: $5(4\\cdot2-(-4)\\cdot5)-4(1\\cdot2-(-4)\\cdot2)+(-1)(1\\cdot5-4\\cdot2)$.\n$=5(28)-4(10)+(-1)(-3)=140-40+3=103$."
+  },
+  {
+    "id": "MATH-MD-1065",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Singular matrices",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "For what value of $k$ is the matrix $\\begin{pmatrix}1&3\\\\4&k\\end{pmatrix}$ singular?",
+    "options": [
+      "$10$",
+      "$12$",
+      "$6$",
+      "$15$"
+    ],
+    "answer": "B",
+    "solution": "A matrix is singular when its determinant is zero.\n$|A|=k-(3)(4)=k-12=0$, so $k=12$."
+  },
+  {
+    "id": "MATH-MD-1077",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Determinants",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Evaluate $\\begin{vmatrix}-1&-2&4\\\\5&-3&2\\\\2&1&-1\\end{vmatrix}$.",
+    "options": [
+      "$25$",
+      "$22$",
+      "$50$",
+      "$23$"
+    ],
+    "answer": "A",
+    "solution": "Expand along the first row: $(-1)(-3\\cdot(-1)-2\\cdot1)-(-2)(5\\cdot(-1)-2\\cdot2)+4(5\\cdot1-(-3)\\cdot2)$.\n$=(-1)(1)-(-2)(-9)+4(11)=-1-18+44=25$."
+  }
+]

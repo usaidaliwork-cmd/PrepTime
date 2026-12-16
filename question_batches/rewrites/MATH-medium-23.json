@@ -1,0 +1,18 @@
+[
+  {
+    "id": "MATH-NS-1225",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=a+b-5$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$5$",
+      "$4$",
+      "$-5$",
+      "$1$"
+    ],
+    "answer": "A",
+    "solution": "The identity $e$ must satisfy $a*e=a$ for every $a$: $a+e-5=a$.\nSo $e=5$. Check: $a*(5)=a+5-5=a$."
+  }
+]

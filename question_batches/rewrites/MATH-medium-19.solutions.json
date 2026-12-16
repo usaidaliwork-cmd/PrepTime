@@ -1,0 +1,8 @@
+{
+  "MATH-MD-1024": "A matrix is singular when its determinant is zero.\n$|A|=k-(2)(3)=k-6=0$, so $k=6$.",
+  "MATH-MD-1050": "A matrix is singular when its determinant is zero.\n$|A|=2k-(3)(1)=2k-3=0$, so $k=\\dfrac{3}{2}$.",
+  "MATH-MD-1056": "A matrix is singular when its determinant is zero.\n$|A|=4k-(6)(5)=4k-30=0$, so $k=\\dfrac{15}{2}$.",
+  "MATH-MD-1062": "Expand along the first row: $5(4\\cdot2-(-4)\\cdot5)-4(1\\cdot2-(-4)\\cdot2)+(-1)(1\\cdot5-4\\cdot2)$.\n$=5(28)-4(10)+(-1)(-3)=140-40+3=103$.",
+  "MATH-MD-1065": "A matrix is singular when its determinant is zero.\n$|A|=k-(3)(4)=k-12=0$, so $k=12$.",
+  "MATH-MD-1077": "Expand along the first row: $(-1)(-3\\cdot(-1)-2\\cdot1)-(-2)(5\\cdot(-1)-2\\cdot2)+4(5\\cdot1-(-3)\\cdot2)$.\n$=(-1)(1)-(-2)(-9)+4(11)=-1-18+44=25$."
+}

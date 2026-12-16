@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-TR-1072",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A ladder 12 m long leans against a vertical wall and makes an angle of $60^\\circ$ with the ground. How high up the wall does it reach?",
+    "options": [
+      "$12\\sqrt{3}\\text{ m}$",
+      "$6\\sqrt{3}\\text{ m}$",
+      "$6\\text{ m}$",
+      "$8\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "B",
+    "solution": "Height $=L\\sin\\theta=6\\sqrt{3}$ m."
+  },
+  {
+    "id": "MATH-TR-1077",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Using Heron's formula, find the area of the triangle whose sides are 13 cm, 20 cm and 21 cm.",
+    "options": [
+      "$123\\text{ cm}^2$",
+      "$\\dfrac{1}{126}\\text{ cm}^2$",
+      "$-126\\text{ cm}^2$",
+      "$126\\text{ cm}^2$"
+    ],
+    "answer": "D",
+    "solution": "$s=27$, area $=\\sqrt{s(s-a)(s-b)(s-c)}=126$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1080",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the area of a triangle with two sides $5$ cm and $4$ cm enclosing an angle of $30^\\circ$.",
+    "options": [
+      "$5\\text{ cm}^2$",
+      "$5\\sqrt{3}\\text{ cm}^2$",
+      "$10\\sqrt{3}\\text{ cm}^2$",
+      "$10\\text{ cm}^2$"
+    ],
+    "answer": "A",
+    "solution": "Area $=\\dfrac12ab\\sin C=5$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1084",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the period of $y=5\\cos\\,\\dfrac{x}{2}-1$?",
+    "options": [
+      "$\\pi$",
+      "$2\\pi$",
+      "$8\\pi$",
+      "$4\\pi$"
+    ],
+    "answer": "D",
+    "solution": "Period $=\\dfrac{2\\pi}{|b|}=4\\pi$."
+  },
+  {
+    "id": "MATH-TR-1091",
+    "topic": "Trigonometry",
+    "subtopic": "Compound angles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $\\tan A=\\dfrac{5}{6}$ and $\\tan B=2$, find $\\tan(A-B)$.",
+    "options": [
+      "$-\\dfrac{7}{6}$",
+      "$\\dfrac{17}{6}$",
+      "$\\dfrac{5}{3}$",
+      "$-\\dfrac{7}{16}$"
+    ],
+    "answer": "D",
+    "solution": "$\\tan(A-B)=\\dfrac{\\tan A-\\tan B}{1+\\tan A\\tan B}=-\\dfrac{7}{16}$."
+  },
+  {
+    "id": "MATH-TR-1092",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 7 cm and central angle $180^\\circ$. Find its area.",
+    "options": [
+      "$7\\pi\\text{ cm}^2$",
+      "$\\dfrac{49\\pi}{2}\\text{ cm}^2$",
+      "$\\dfrac{7\\pi}{2}\\text{ cm}^2$",
+      "$\\dfrac{49\\pi}{4}\\text{ cm}^2$"
+    ],
+    "answer": "B",
+    "solution": "$A=\\dfrac12r^2\\theta=\\dfrac{49\\pi}{2}$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1094",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the area of a triangle with two sides $5$ cm and $11$ cm enclosing an angle of $60^\\circ$.",
+    "options": [
+      "$\\dfrac{55\\sqrt{3}}{2}\\text{ cm}^2$",
+      "$\\dfrac{55\\sqrt{3}}{4}\\text{ cm}^2$",
+      "$4\\sqrt{3}\\text{ cm}^2$",
+      "$\\dfrac{55}{4}\\text{ cm}^2$"
+    ],
+    "answer": "B",
+    "solution": "Area $=\\dfrac12ab\\sin C=\\dfrac{55\\sqrt{3}}{4}$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1097",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the maximum value of $y=3\\sin\\,4x$?",
+    "options": [
+      "$\\dfrac{3}{2}$",
+      "$-3$",
+      "$\\dfrac{1}{3}$",
+      "$3$"
+    ],
+    "answer": "D",
+    "solution": "The function ranges over $[-3,3]$."
+  },
+  {
+    "id": "MATH-TR-1102",
+    "topic": "Trigonometry",
+    "subtopic": "Compound & multiple angles",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "For an acute angle $\\theta$, $\\tan\\dfrac{\\theta}{2}$ equals",
+    "options": [
+      "$\\dfrac{1+\\cos\\theta}{\\sin\\theta}$",
+      "$\\dfrac{\\sin\\theta}{1+\\cos\\theta}$",
+      "$\\dfrac{\\cos\\theta}{1+\\sin\\theta}$",
+      "$\\dfrac{\\sin\\theta}{1-\\cos\\theta}$"
+    ],
+    "answer": "B",
+    "solution": "Standard trigonometric identity."
+  },
+  {
+    "id": "MATH-TR-1104",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "From a point 9 m from the foot of a tower, the angle of elevation of its top is $30^\\circ$. Find the height of the tower.",
+    "options": [
+      "$9\\sqrt{3}\\text{ m}$",
+      "$6\\sqrt{3}\\text{ m}$",
+      "$3\\sqrt{3}\\text{ m}$",
+      "$\\dfrac{9}{2}\\text{ m}$"
+    ],
+    "answer": "C",
+    "solution": "Height $=d\\tan\\theta=3\\sqrt{3}$ m."
+  },
+  {
+    "id": "MATH-TR-1107",
+    "topic": "Trigonometry",
+    "subtopic": "Compound & multiple angles",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Which of the following equals $\\tan(A-B)$?",
+    "options": [
+      "$\\dfrac{\\tan A-\\tan B}{1-\\tan A\\tan B}$",
+      "$\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}$",
+      "$\\dfrac{\\tan A-\\tan B}{1+\\tan A\\tan B}$",
+      "$\\tan A-\\tan B$"
+    ],
+    "answer": "C",
+    "solution": "Standard trigonometric identity."
+  },
+  {
+    "id": "MATH-TR-1108",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "From a point 30 m from the foot of a tower, the angle of elevation of its top is $60^\\circ$. Find the height of the tower.",
+    "options": [
+      "$15\\sqrt{3}\\text{ m}$",
+      "$30\\sqrt{3}\\text{ m}$",
+      "$10\\sqrt{3}\\text{ m}$",
+      "$15\\text{ m}$"
+    ],
+    "answer": "B",
+    "solution": "Height $=d\\tan\\theta=30\\sqrt{3}$ m."
+  },
+  {
+    "id": "MATH-TR-1112",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric equations",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Which of the following angles is a solution of $\\cos\\theta=1$ in the interval $[0^\\circ,360^\\circ)$?",
+    "options": [
+      "$180^\\circ$",
+      "$135^\\circ$",
+      "$45^\\circ$",
+      "$0^\\circ$"
+    ],
+    "answer": "D",
+    "solution": "$\\cos\\theta=1$ holds for $\\theta\\in\\{0^\\circ\\}$ in $[0^\\circ,360^\\circ)$."
+  },
+  {
+    "id": "MATH-TR-1115",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 8 cm and central angle $30^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{16\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{8\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{2\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{4\\pi}{3}\\text{ cm}$"
+    ],
+    "answer": "D",
+    "solution": "$s=r\\theta=8\\cdot\\dfrac{\\pi}{6}=\\dfrac{4\\pi}{3}$ cm."
+  },
+  {
+    "id": "MATH-TR-1119",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $a=9$ cm, $b=5$ cm and the included angle $C=120^\\circ$. Find side $c$.",
+    "options": [
+      "$151\\text{ cm}$",
+      "$\\sqrt{106}\\text{ cm}$",
+      "$2\\sqrt{14}\\text{ cm}$",
+      "$\\sqrt{151}\\text{ cm}$"
+    ],
+    "answer": "D",
+    "solution": "Law of cosines: $c^2=a^2+b^2-2ab\\cos C=151$, so $c=\\sqrt{151}$ cm."
+  },
+  {
+    "id": "MATH-TR-1121",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 9 cm and central angle $180^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{81\\pi}{2}\\text{ cm}$",
+      "$18\\pi\\text{ cm}$",
+      "$\\dfrac{9\\pi}{2}\\text{ cm}$",
+      "$9\\pi\\text{ cm}$"
+    ],
+    "answer": "D",
+    "solution": "$s=r\\theta=9\\cdot\\pi=9\\pi$ cm."
+  },
+  {
+    "id": "MATH-TR-1122",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Simplify $\\cos\\theta\\csc\\theta$.",
+    "options": [
+      "$\\sec^2\\theta$",
+      "$2$",
+      "$\\cot\\theta$",
+      "$\\csc\\theta$"
+    ],
+    "answer": "C",
+    "solution": "Rewrite using $\\sin^2\\theta+\\cos^2\\theta=1$ and the ratio identities."
+  },
+  {
+    "id": "MATH-TR-1124",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 9 cm and central angle $60^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{27\\pi}{2}\\text{ cm}$",
+      "$3\\pi\\text{ cm}$",
+      "$\\dfrac{3\\pi}{2}\\text{ cm}$",
+      "$6\\pi\\text{ cm}$"
+    ],
+    "answer": "B",
+    "solution": "$s=r\\theta=9\\cdot\\dfrac{\\pi}{3}=3\\pi$ cm."
+  },
+  {
+    "id": "MATH-TR-1126",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Using Heron's formula, find the area of the triangle whose sides are 13 cm, 30 cm and 37 cm.",
+    "options": [
+      "$179\\text{ cm}^2$",
+      "$180\\text{ cm}^2$",
+      "$177\\text{ cm}^2$",
+      "$183\\text{ cm}^2$"
+    ],
+    "answer": "B",
+    "solution": "$s=40$, area $=\\sqrt{s(s-a)(s-b)(s-c)}=180$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1127",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The sides of a triangle are $a=5$, $b=21$ and $c=19$. Find the angle opposite to side $c$.",
+    "options": [
+      "$135^\\circ$",
+      "$150^\\circ$",
+      "$120^\\circ$",
+      "$60^\\circ$"
+    ],
+    "answer": "D",
+    "solution": "$\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}=\\dfrac{1}{2}$, so $C=60^\\circ$."
+  },
+  {
+    "id": "MATH-TR-1134",
+    "topic": "Trigonometry",
+    "subtopic": "Inverse functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the principal value of $\\tan^{-1}\\left(\\sqrt{3}\\right)$.",
+    "options": [
+      "$\\dfrac{\\pi}{4}$",
+      "$\\dfrac{\\pi}{12}$",
+      "$\\dfrac{\\pi}{6}$",
+      "$\\dfrac{\\pi}{3}$"
+    ],
+    "answer": "D",
+    "solution": "The principal range of $\\tan^{-1}$ gives $\\tan^{-1}(\\sqrt{3})=\\dfrac{\\pi}{3}$."
+  },
+  {
+    "id": "MATH-TR-1137",
+    "topic": "Trigonometry",
+    "subtopic": "Compound angles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $\\tan A=\\dfrac{5}{7}$ and $\\tan B=1$, find $\\tan(A+B)$.",
+    "options": [
+      "$\\dfrac{12}{7}$",
+      "$6$",
+      "$-6$",
+      "$-1$"
+    ],
+    "answer": "B",
+    "solution": "$\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}=6$."
+  },
+  {
+    "id": "MATH-TR-1140",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the minimum value of $y=-4\\cos\\,\\dfrac{x}{3}+2$?",
+    "options": [
+      "$1$",
+      "$-2$",
+      "$-\\dfrac{1}{2}$",
+      "$-6$"
+    ],
+    "answer": "B",
+    "solution": "The function ranges over $[-2,6]$."
+  },
+  {
+    "id": "MATH-TR-1144",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $a=6$ cm, $b=8$ cm and the included angle $C=120^\\circ$. Find side $c$.",
+    "options": [
+      "$148\\text{ cm}$",
+      "$2\\sqrt{37}\\text{ cm}$",
+      "$14\\text{ cm}$",
+      "$2\\sqrt{7}\\text{ cm}$"
+    ],
+    "answer": "B",
+    "solution": "Law of cosines: $c^2=a^2+b^2-2ab\\cos C=148$, so $c=2\\sqrt{37}$ cm."
+  },
+  {
+    "id": "MATH-TR-1145",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A pole 9 m high casts a shadow when the angle of elevation of the sun is $60^\\circ$. Find the length of the shadow.",
+    "options": [
+      "$3\\sqrt{3}\\text{ m}$",
+      "$\\dfrac{9\\sqrt{3}}{2}\\text{ m}$",
+      "$6\\sqrt{3}\\text{ m}$",
+      "$9\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "A",
+    "solution": "Shadow $=\\dfrac{h}{\\tan\\theta}=3\\sqrt{3}$ m."
+  }
+]

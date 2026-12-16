@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-MD-1210",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Linear systems",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Solve for $y$ using Cramer's rule: $3x+5y=7$, $x-2y=6$.",
+    "options": [
+      "$-1$",
+      "$-2$",
+      "$2$",
+      "$-3$"
+    ],
+    "answer": "A",
+    "solution": "$D=-11$, giving $x=4$, $y=-1$."
+  },
+  {
+    "id": "MATH-NS-1020",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Complex arithmetic",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the multiplicative inverse of $-3+3i$.",
+    "options": [
+      "$-\\dfrac{1}{3}-\\dfrac{1}{3}i$",
+      "$-\\dfrac{1}{6}+\\dfrac{1}{6}i$",
+      "$-3-3i$",
+      "$-\\dfrac{1}{6}-\\dfrac{1}{6}i$"
+    ],
+    "answer": "D",
+    "solution": "$z^{-1}=\\dfrac{\\bar z}{|z|^2}=\\dfrac{-3-3i}{18}=-\\dfrac{1}{6}-\\dfrac{1}{6}i$."
+  },
+  {
+    "id": "MATH-NS-1023",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Complex arithmetic",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $(4+3i)(x+iy)=20-10i$ where $x,y\\in\\mathbb{R}$, find the value of $x$.",
+    "options": [
+      "$2$",
+      "$-2$",
+      "$3$",
+      "$4$"
+    ],
+    "answer": "A",
+    "solution": "Divide by $4+3i$ (multiply by its conjugate) to get $x+iy=2-4i$, so $x=2$."
+  },
+  {
+    "id": "MATH-NS-1025",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=\\dfrac{ab}{3}$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$3$",
+      "$1$",
+      "$-3$",
+      "$6$"
+    ],
+    "answer": "A",
+    "solution": "Solve $a*e=a$ for $e$: $e=3$."
+  },
+  {
+    "id": "MATH-NS-1030",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=\\dfrac{ab}{6}$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$-6$",
+      "$5$",
+      "$6$",
+      "$7$"
+    ],
+    "answer": "C",
+    "solution": "Solve $a*e=a$ for $e$: $e=6$."
+  },
+  {
+    "id": "MATH-NS-1032",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Complex arithmetic",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find $(5+5i)^3$.",
+    "options": [
+      "$-250-250i$",
+      "$-250+250i$",
+      "$-245+250i$",
+      "$250-250i$"
+    ],
+    "answer": "B",
+    "solution": "Expand by repeated multiplication using $i^2=-1$: $-250+250i$."
+  },
+  {
+    "id": "MATH-NS-1036",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Complex arithmetic",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find $(-2-4i)^2$.",
+    "options": [
+      "$16-12i$",
+      "$4+16i$",
+      "$-12+16i$",
+      "$-16+16i$"
+    ],
+    "answer": "C",
+    "solution": "Expand by repeated multiplication using $i^2=-1$: $-12+16i$."
+  },
+  {
+    "id": "MATH-NS-1038",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "In a group of 53 students, 23 like swimming, 25 like cycling and 22 like both. How many students like only swimming?",
+    "options": [
+      "$2$",
+      "$3$",
+      "$48$",
+      "$1$"
+    ],
+    "answer": "D",
+    "solution": "Only swimming $=n(A)-n(A\\cap B)=23-22=1$."
+  },
+  {
+    "id": "MATH-NS-1041",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Complex arithmetic",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the multiplicative inverse of $5-i$.",
+    "options": [
+      "$\\dfrac{5}{26}+\\dfrac{1}{26}i$",
+      "$\\dfrac{1}{5}+i$",
+      "$\\dfrac{5}{26}-\\dfrac{1}{26}i$",
+      "$5+i$"
+    ],
+    "answer": "A",
+    "solution": "$z^{-1}=\\dfrac{\\bar z}{|z|^2}=\\dfrac{5+i}{26}=\\dfrac{5}{26}+\\dfrac{1}{26}i$."
+  },
+  {
+    "id": "MATH-NS-1046",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "In a group of 42 students, 21 like tea, 22 like coffee and 16 like both. How many students like neither tea nor coffee?",
+    "options": [
+      "$16$",
+      "$15$",
+      "$17$",
+      "$27$"
+    ],
+    "answer": "B",
+    "solution": "Union $=21+22-16=27$; so neither $=42-27=15$."
+  },
+  {
+    "id": "MATH-NS-1061",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "In a group of 51 students, 32 like Physics, 30 like Mathematics and 22 like both. How many students like neither Physics nor Mathematics?",
+    "options": [
+      "$62$",
+      "$11$",
+      "$13$",
+      "$40$"
+    ],
+    "answer": "B",
+    "solution": "Union $=32+30-22=40$; so neither $=51-40=11$."
+  },
+  {
+    "id": "MATH-NS-1062",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Complex arithmetic",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find $(-1-3i)^2$.",
+    "options": [
+      "$6-8i$",
+      "$-8+6i$",
+      "$1+9i$",
+      "$-8-6i$"
+    ],
+    "answer": "B",
+    "solution": "Expand by repeated multiplication using $i^2=-1$: $-8+6i$."
+  },
+  {
+    "id": "MATH-NS-1063",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "In a group of 91 students, 28 like swimming, 42 like cycling and 20 like both. How many students like neither swimming nor cycling?",
+    "options": [
+      "$41$",
+      "$70$",
+      "$21$",
+      "$61$"
+    ],
+    "answer": "A",
+    "solution": "Union $=28+42-20=50$; so neither $=91-50=41$."
+  },
+  {
+    "id": "MATH-NS-1067",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=a+b+4$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$5$",
+      "$-4$",
+      "$8$",
+      "$-3$"
+    ],
+    "answer": "B",
+    "solution": "Solve $a*e=a$ for $e$: $e=-4$."
+  },
+  {
+    "id": "MATH-NS-1069",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=a+b+6$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$-6$",
+      "$0$",
+      "$6$",
+      "$-5$"
+    ],
+    "answer": "A",
+    "solution": "Solve $a*e=a$ for $e$: $e=-6$."
+  },
+  {
+    "id": "MATH-NS-1070",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "In a group of 85 students, 33 like swimming, 29 like cycling and 9 like both. How many students like only swimming?",
+    "options": [
+      "$15$",
+      "$24$",
+      "$25$",
+      "$61$"
+    ],
+    "answer": "B",
+    "solution": "Only swimming $=n(A)-n(A\\cap B)=33-9=24$."
+  },
+  {
+    "id": "MATH-NS-1072",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A binary operation $*$ is defined on the real numbers by $a*b=a+b+5$. Find $4*6$.",
+    "options": [
+      "$15$",
+      "$30$",
+      "$10$",
+      "$-15$"
+    ],
+    "answer": "A",
+    "solution": "Substitute $a=4$, $b=6$ into $a+b+5$ to get $15$."
+  },
+  {
+    "id": "MATH-NS-1084",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "In a group of 82 students, 42 like cricket, 36 like football and 24 like both. How many students like at least one of the two?",
+    "options": [
+      "$54$",
+      "$55$",
+      "$30$",
+      "$28$"
+    ],
+    "answer": "A",
+    "solution": "$n(A\\cup B)=42+36-24=54$."
+  },
+  {
+    "id": "MATH-NS-1092",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "In a group of 42 students, 16 like English, 17 like Urdu and 11 like both. How many students like at least one of the two?",
+    "options": [
+      "$20$",
+      "$33$",
+      "$11$",
+      "$22$"
+    ],
+    "answer": "D",
+    "solution": "$n(A\\cup B)=16+17-11=22$."
+  },
+  {
+    "id": "MATH-NS-1093",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Powers of i",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find $(1+i)^2$.",
+    "options": [
+      "$4$",
+      "$2i$",
+      "$4i$",
+      "$2$"
+    ],
+    "answer": "B",
+    "solution": "Use $(1+i)^2=2i$: $(1+i)^2=2i$."
+  },
+  {
+    "id": "MATH-NS-1095",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A binary operation $*$ is defined on the real numbers by $a*b=a+b-ab$. Find $8*5$.",
+    "options": [
+      "$-28$",
+      "$-26$",
+      "$40$",
+      "$-27$"
+    ],
+    "answer": "D",
+    "solution": "Substitute $a=8$, $b=5$ into $a+b-ab$ to get $-27$."
+  },
+  {
+    "id": "MATH-NS-1102",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Complex arithmetic",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $(1-i)(x+iy)=2+4i$ where $x,y\\in\\mathbb{R}$, find the value of $y$.",
+    "options": [
+      "$2$",
+      "$9$",
+      "$3$",
+      "$4$"
+    ],
+    "answer": "C",
+    "solution": "Divide by $1-i$ (multiply by its conjugate) to get $x+iy=-1+3i$, so $y=3$."
+  },
+  {
+    "id": "MATH-NS-1105",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=a+b+2$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$-2$",
+      "$3$",
+      "$-3$",
+      "$-1$"
+    ],
+    "answer": "A",
+    "solution": "Solve $a*e=a$ for $e$: $e=-2$."
+  },
+  {
+    "id": "MATH-NS-1114",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=\\dfrac{ab}{4}$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$4$",
+      "$5$"
+    ],
+    "answer": "C",
+    "solution": "Solve $a*e=a$ for $e$: $e=4$."
+  },
+  {
+    "id": "MATH-NS-1119",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "In a group of 81 students, 28 like English, 35 like Urdu and 22 like both. How many students like only English?",
+    "options": [
+      "$6$",
+      "$75$",
+      "$28$",
+      "$63$"
+    ],
+    "answer": "A",
+    "solution": "Only English $=n(A)-n(A\\cap B)=28-22=6$."
+  }
+]

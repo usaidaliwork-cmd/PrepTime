@@ -1,0 +1,322 @@
+[
+  {
+    "id": "PHY-ME-2001",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "force on a moving charge",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "A proton (charge 1.6 × 10⁻¹⁹ C) moves at 2 × 10⁶ m/s at right angles to a magnetic field of 0.5 T. What force acts on it?",
+    "options": [
+      "3.2 × 10⁻¹³ N",
+      "1.6 × 10⁻¹³ N",
+      "0.8 × 10⁻¹³ N",
+      "0 N"
+    ],
+    "answer": "B",
+    "solution": "F = qvB sin 90° = 1.6 × 10⁻¹⁹ × 2 × 10⁶ × 0.5 = 1.6 × 10⁻¹³ N."
+  },
+  {
+    "id": "PHY-ME-2002",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "radius of circular path",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "A proton and an alpha particle (charge 2e, mass 4m) enter the same magnetic field at right angles with the same speed. What is the ratio of their path radii r_α : r_p?",
+    "options": [
+      "2 : 1",
+      "1 : 2",
+      "4 : 1",
+      "1 : 1"
+    ],
+    "answer": "A",
+    "solution": "r = mv/(qB). For the alpha particle, m is 4 times and q is 2 times that of the proton.\nr_α/r_p = (4/2) = 2, so 2 : 1."
+  },
+  {
+    "id": "PHY-ME-2003",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "radius with equal kinetic energy",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "An electron is accelerated and moves in a circle in a magnetic field. If its kinetic energy is made 4 times larger, its radius becomes",
+    "options": [
+      "4 times larger",
+      "16 times larger",
+      "half",
+      "2 times larger"
+    ],
+    "answer": "D",
+    "solution": "r = mv/(qB) = p/(qB), and p = √(2mK).\nK × 4 gives p × 2, so the radius doubles."
+  },
+  {
+    "id": "PHY-ME-2004",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "period of circular motion",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "A charged particle moves in a circle at right angles to a uniform magnetic field. If its speed is doubled, its time period of revolution",
+    "options": [
+      "doubles",
+      "halves",
+      "stays the same",
+      "becomes four times"
+    ],
+    "answer": "C",
+    "solution": "T = 2πr/v = 2πm/(qB): the speed cancels out because r ∝ v.\nDoubling v doubles r and the period is unchanged."
+  },
+  {
+    "id": "PHY-ME-2005",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "velocity selector",
+    "difficulty": "hard",
+    "style": "Formula application",
+    "question": "Crossed fields E = 2 × 10⁴ V/m and B = 0.1 T act on a beam of ions. At what speed do ions pass straight through undeflected?",
+    "options": [
+      "2 × 10³ m/s",
+      "2 × 10⁵ m/s",
+      "5 × 10⁻⁶ m/s",
+      "2 × 10⁴ m/s"
+    ],
+    "answer": "B",
+    "solution": "Undeflected when the electric and magnetic forces balance: qE = qvB.\nv = E/B = (2 × 10⁴)/0.1 = 2 × 10⁵ m/s."
+  },
+  {
+    "id": "PHY-ME-2006",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "force on a current-carrying wire",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "A wire 0.5 m long carries 4 A at 30° to a magnetic field of 0.2 T. What force acts on it?",
+    "options": [
+      "0.2 N",
+      "0.4 N",
+      "0.35 N",
+      "0 N"
+    ],
+    "answer": "A",
+    "solution": "F = BIL sin θ = 0.2 × 4 × 0.5 × sin 30° = 0.4 × 0.5 = 0.2 N."
+  },
+  {
+    "id": "PHY-ME-2007",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "field of a solenoid",
+    "difficulty": "hard",
+    "style": "Formula application",
+    "question": "A solenoid 0.5 m long has 1000 turns and carries 2 A. What is the magnetic field inside it? (μ₀ = 4π × 10⁻⁷ T m/A)",
+    "options": [
+      "4π × 10⁻⁴ T",
+      "0.8π × 10⁻³ T",
+      "8π × 10⁻⁷ T",
+      "1.6π × 10⁻³ T"
+    ],
+    "answer": "D",
+    "solution": "n = N/L = 1000/0.5 = 2000 turns/m.\nB = μ₀nI = 4π × 10⁻⁷ × 2000 × 2 = 16π × 10⁻⁴ = 1.6π × 10⁻³ T (≈ 5 mT)."
+  },
+  {
+    "id": "PHY-ME-2008",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "field of a long straight wire",
+    "difficulty": "hard",
+    "style": "Formula application",
+    "question": "A long straight wire carries 10 A. What is the magnetic field 2 cm from it? (μ₀ = 4π × 10⁻⁷ T m/A)",
+    "options": [
+      "2 × 10⁻⁴ T",
+      "5 × 10⁻⁵ T",
+      "1 × 10⁻⁴ T",
+      "1 × 10⁻² T"
+    ],
+    "answer": "C",
+    "solution": "B = μ₀I/(2πr) = (4π × 10⁻⁷ × 10)/(2π × 0.02) = (2 × 10⁻⁶)/0.02 = 1 × 10⁻⁴ T."
+  },
+  {
+    "id": "PHY-ME-2009",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "force between parallel wires",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Two long parallel wires 10 cm apart carry currents of 5 A and 10 A in the same direction. What is the force per metre between them, and is it attractive or repulsive? (μ₀ = 4π × 10⁻⁷ T m/A)",
+    "options": [
+      "1 × 10⁻⁴ N/m, repulsive",
+      "1 × 10⁻⁴ N/m, attractive",
+      "1 × 10⁻⁵ N/m, attractive",
+      "5 × 10⁻⁵ N/m, attractive"
+    ],
+    "answer": "B",
+    "solution": "F/L = μ₀I₁I₂/(2πd) = (4π × 10⁻⁷ × 5 × 10)/(2π × 0.1) = (2 × 10⁻⁷ × 50)/0.1 = 1 × 10⁻⁴ N/m.\nCurrents in the same direction attract."
+  },
+  {
+    "id": "PHY-ME-2010",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "torque on a coil",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A coil of 50 turns and area 0.02 m² carries 2 A in a field of 0.5 T. What is the maximum torque on it?",
+    "options": [
+      "1 N m",
+      "0.02 N m",
+      "2 N m",
+      "0.5 N m"
+    ],
+    "answer": "A",
+    "solution": "τ_max = NIAB (when the field lies in the plane of the coil) = 50 × 2 × 0.02 × 0.5 = 1 N m."
+  },
+  {
+    "id": "PHY-ME-2011",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "Faraday's law",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "The magnetic flux through a 100-turn coil falls steadily from 0.05 Wb to 0.01 Wb in 0.2 s. What emf is induced?",
+    "options": [
+      "0.2 V",
+      "25 V",
+      "2 V",
+      "20 V"
+    ],
+    "answer": "D",
+    "solution": "ε = N ΔΦ/Δt = 100 × (0.05 − 0.01)/0.2 = 100 × 0.2 = 20 V.\n(25 V uses the final flux 0.05 rather than the change.)"
+  },
+  {
+    "id": "PHY-ME-2012",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "motional emf",
+    "difficulty": "hard",
+    "style": "Formula application",
+    "question": "A metal rod 0.5 m long moves at 4 m/s at right angles to a 0.3 T field, cutting the field lines. What emf is induced across its ends?",
+    "options": [
+      "6 V",
+      "0.15 V",
+      "0.6 V",
+      "2.4 V"
+    ],
+    "answer": "C",
+    "solution": "Motional emf ε = BLv = 0.3 × 0.5 × 4 = 0.6 V."
+  },
+  {
+    "id": "PHY-ME-2013",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "induced current and force",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A rod 0.5 m long slides at 4 m/s on rails in a 0.3 T field; the circuit resistance is 0.2 Ω. What force is needed to keep it moving at constant speed?",
+    "options": [
+      "3 N",
+      "0.45 N",
+      "0.6 N",
+      "0.15 N"
+    ],
+    "answer": "B",
+    "solution": "ε = BLv = 0.6 V; I = ε/R = 0.6/0.2 = 3 A.\nThe magnetic force on the rod is BIL = 0.3 × 3 × 0.5 = 0.45 N; an equal force must push it."
+  },
+  {
+    "id": "PHY-ME-2014",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "self-induction",
+    "difficulty": "hard",
+    "style": "Formula application",
+    "question": "The current in a coil of inductance 0.2 H falls from 5 A to 1 A in 0.1 s. What emf is induced?",
+    "options": [
+      "8 V",
+      "4 V",
+      "10 V",
+      "0.8 V"
+    ],
+    "answer": "A",
+    "solution": "ε = L ΔI/Δt = 0.2 × (5 − 1)/0.1 = 0.2 × 40 = 8 V."
+  },
+  {
+    "id": "PHY-ME-2015",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "energy in an inductor",
+    "difficulty": "hard",
+    "style": "Formula application",
+    "question": "How much energy is stored in a 0.5 H inductor carrying a current of 4 A?",
+    "options": [
+      "8 J",
+      "1 J",
+      "2 J",
+      "4 J"
+    ],
+    "answer": "D",
+    "solution": "The energy stored in the magnetic field of an inductor is U = ½LI².\nU = ½ × 0.5 × 4² = ½ × 0.5 × 16 = 4 J. (8 J forgets the ½.)"
+  },
+  {
+    "id": "PHY-ME-2016",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "AC generator",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A generator coil has 100 turns of area 0.01 m² and rotates at 50 rad/s in a field of 0.2 T. What is the peak emf?",
+    "options": [
+      "1 V",
+      "100 V",
+      "10 V",
+      "5 V"
+    ],
+    "answer": "C",
+    "solution": "ε₀ = NABω = 100 × 0.01 × 0.2 × 50 = 10 V."
+  },
+  {
+    "id": "PHY-ME-2017",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "Lenz's law",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "A bar magnet's north pole is pushed towards a closed coil. The induced current makes the near face of the coil behave as",
+    "options": [
+      "a south pole, attracting the magnet",
+      "a north pole, opposing the approach",
+      "no pole at all",
+      "a north pole only after the magnet stops"
+    ],
+    "answer": "B",
+    "solution": "Lenz's law: the induced current opposes the change causing it. To oppose the approaching north pole, the near face becomes a north pole and repels it.\nThat opposition is why work must be done to push the magnet in."
+  },
+  {
+    "id": "PHY-ME-2018",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "mutual induction",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "Two coils have mutual inductance 0.05 H. The current in the first changes at 200 A/s. What emf is induced in the second?",
+    "options": [
+      "10 V",
+      "4000 V",
+      "0.25 V",
+      "1 V"
+    ],
+    "answer": "A",
+    "solution": "The emf induced in the second coil is ε₂ = M × (rate of change of current in the first).\nε₂ = 0.05 × 200 = 10 V."
+  },
+  {
+    "id": "PHY-ME-2019",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "galvanometer to ammeter",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A galvanometer of resistance 50 Ω gives full deflection at 1 mA. What shunt converts it into an ammeter reading up to 1 A?",
+    "options": [
+      "≈ 950 Ω in series",
+      "≈ 0.05 Ω in series",
+      "≈ 50 Ω in parallel",
+      "≈ 0.05 Ω in parallel"
+    ],
+    "answer": "D",
+    "solution": "The shunt carries 1 − 0.001 = 0.999 A while 1 mA goes through the meter; both share the same voltage.\nS = (0.001 × 50)/0.999 ≈ 0.05 Ω, connected in parallel."
+  },
+  {
+    "id": "PHY-ME-2020",
+    "topic": "Magnetism & EM Induction",
+    "subtopic": "galvanometer to voltmeter",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A galvanometer of resistance 50 Ω gives full deflection at 1 mA. What resistance converts it into a voltmeter reading up to 10 V?",
+    "options": [
+      "10 000 Ω in series",
+      "9950 Ω in parallel",
+      "9950 Ω in series",
+      "0.05 Ω in parallel"
+    ],
+    "answer": "C",
+    "solution": "Total resistance needed = 10 V / 0.001 A = 10 000 Ω.\nSeries resistor = 10 000 − 50 = 9950 Ω."
+  }
+]

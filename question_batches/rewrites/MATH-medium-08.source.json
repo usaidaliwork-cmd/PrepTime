@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-DC-1050",
+    "topic": "Differential Calculus",
+    "subtopic": "Product and quotient rules",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $y=x^{2}(x+2)$, find $\\dfrac{dy}{dx}$ at $x=1$.",
+    "options": [
+      "$14$",
+      "$6$",
+      "$7$",
+      "$10$"
+    ],
+    "answer": "C",
+    "solution": "Product rule: $y'=2x(x+2)+x^{2}$; at $x=1$ this is $7$."
+  },
+  {
+    "id": "MATH-DC-1053",
+    "topic": "Differential Calculus",
+    "subtopic": "Increasing and decreasing functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "For what values of $x$ is $f(x)=x^2-2x+5$ decreasing?",
+    "options": [
+      "$x<1$",
+      "$x<2$",
+      "$x>1$",
+      "$x>2$"
+    ],
+    "answer": "A",
+    "solution": "$f'(x)=2x-2$, which is negative when $x<1$."
+  },
+  {
+    "id": "MATH-DC-1055",
+    "topic": "Differential Calculus",
+    "subtopic": "Limits",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\displaystyle\\lim_{x\\to0}\\dfrac{\\sin 7x}{7x}\\cdot\\dfrac{7x}{3x}$.",
+    "options": [
+      "$-\\dfrac{7}{3}$",
+      "$\\dfrac{3}{7}$",
+      "$\\dfrac{7}{3}$",
+      "$-\\dfrac{2}{3}$"
+    ],
+    "answer": "C",
+    "solution": "$\\dfrac{\\sin ax}{ax}\\to1$, leaving $\\dfrac{7}{3}=\\dfrac{7}{3}$."
+  },
+  {
+    "id": "MATH-DC-1057",
+    "topic": "Differential Calculus",
+    "subtopic": "Limits",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\displaystyle\\lim_{x\\to5}\\dfrac{x^2-25}{x-5}$.",
+    "options": [
+      "$10$",
+      "$8$",
+      "$25$",
+      "$13$"
+    ],
+    "answer": "A",
+    "solution": "Factor: $\\dfrac{(x-5)(x+5)}{x-5}=x+5\\to10$."
+  },
+  {
+    "id": "MATH-DC-1058",
+    "topic": "Differential Calculus",
+    "subtopic": "Tangents and normals",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the slope of the tangent to $y=-4x^{2}-4x+2$ at $x=3$.",
+    "options": [
+      "$-28$",
+      "$-56$",
+      "$-31$",
+      "$-84$"
+    ],
+    "answer": "A",
+    "solution": "Slope $=y'(3)=-28$."
+  },
+  {
+    "id": "MATH-DC-1062",
+    "topic": "Differential Calculus",
+    "subtopic": "Derivatives of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left(\\cos\\,4x\\right)$.",
+    "options": [
+      "$16\\sin 4x$",
+      "$\\sin 4x$",
+      "$-4\\sin 4x$",
+      "$4\\sin 4x$"
+    ],
+    "answer": "C",
+    "solution": "$\\dfrac{d}{dx}\\cos\\,kx=-k\\sin\\,kx$, with $k=4$."
+  },
+  {
+    "id": "MATH-DC-1064",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle moves along a line with displacement $s=t^{3}+2t^{2}+6t$ metres. Find its acceleration at $t=4$ s.",
+    "options": [
+      "$84$",
+      "$28$",
+      "$14$",
+      "$31$"
+    ],
+    "answer": "B",
+    "solution": "$a=\\dfrac{d^2s}{dt^2}=6t+4$; at $t=4$, $a=28$ m/s$^2$."
+  },
+  {
+    "id": "MATH-DC-1065",
+    "topic": "Differential Calculus",
+    "subtopic": "Critical points",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "How many critical points does the function $y=4x+4$ have?",
+    "options": [
+      "$0$",
+      "$2$",
+      "$1$",
+      "$3$"
+    ],
+    "answer": "A",
+    "solution": "Solve $y'=0$: the number of real solutions is 0."
+  },
+  {
+    "id": "MATH-DC-1066",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle moves along a line with displacement $s=3t^{3}-t^{2}+t$ metres. Find its acceleration at $t=3$ s.",
+    "options": [
+      "$55$",
+      "$52$",
+      "$26$",
+      "$-52$"
+    ],
+    "answer": "B",
+    "solution": "$a=\\dfrac{d^2s}{dt^2}=18t-2$; at $t=3$, $a=52$ m/s$^2$."
+  },
+  {
+    "id": "MATH-DC-1069",
+    "topic": "Differential Calculus",
+    "subtopic": "Maxima and minima",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the local maximum value of $f(x)=x^{3}-3x^{2}-9x$.",
+    "options": [
+      "$10$",
+      "$2$",
+      "$5$",
+      "$\\dfrac{1}{5}$"
+    ],
+    "answer": "C",
+    "solution": "$f''(x)=6x-6$; $f''(-1)<0$, so the maximum is at $x=-1$: $f(-1)=5$."
+  },
+  {
+    "id": "MATH-DC-1071",
+    "topic": "Differential Calculus",
+    "subtopic": "Maxima and minima",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the difference between the local maximum and local minimum values of $f(x)=x^{3}-3x$.",
+    "options": [
+      "$2$",
+      "$12$",
+      "$6$",
+      "$4$"
+    ],
+    "answer": "D",
+    "solution": "Local max $=f(-1)=2$, local min $=f(1)=-2$; difference $=4$."
+  },
+  {
+    "id": "MATH-DC-1072",
+    "topic": "Differential Calculus",
+    "subtopic": "Limits",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\displaystyle\\lim_{x\\to0}\\dfrac{\\tan 5x}{x}$.",
+    "options": [
+      "$7$",
+      "$\\dfrac{5}{2}$",
+      "$5$",
+      "$2$"
+    ],
+    "answer": "C",
+    "solution": "$\\dfrac{\\tan ax}{x}\\to a=5$."
+  },
+  {
+    "id": "MATH-DC-1075",
+    "topic": "Differential Calculus",
+    "subtopic": "Maxima and minima",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the critical points of $f(x)=x^{3}+3x^{2}-9x$.",
+    "options": [
+      "$x=-3,\\ x=1$",
+      "$x=-3,\\ x=-1$",
+      "$x=-2,\\ x=1$",
+      "$x=-3,\\ x=-2$"
+    ],
+    "answer": "A",
+    "solution": "$f'(x)=3(x--3)(x-1)=0$ gives $x=-3,1$."
+  },
+  {
+    "id": "MATH-DC-1078",
+    "topic": "Differential Calculus",
+    "subtopic": "Maxima and minima",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the critical points of $f(x)=x^{3}+3x^{2}$.",
+    "options": [
+      "$x=2,\\ x=0$",
+      "$x=-2,\\ x=0$",
+      "$x=0,\\ x=-2$",
+      "$x=-1,\\ x=0$"
+    ],
+    "answer": "B",
+    "solution": "$f'(x)=3(x--2)(x-0)=0$ gives $x=-2,0$."
+  },
+  {
+    "id": "MATH-DC-1081",
+    "topic": "Differential Calculus",
+    "subtopic": "Critical points",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "How many critical points does the function $y=x^{3}-6x$ have?",
+    "options": [
+      "$3$",
+      "$2$",
+      "$1$",
+      "$0$"
+    ],
+    "answer": "B",
+    "solution": "Solve $y'=0$: the number of real solutions is 2."
+  },
+  {
+    "id": "MATH-DC-1083",
+    "topic": "Differential Calculus",
+    "subtopic": "Product and quotient rules",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $y=x^{2}(x+5)$, find $\\dfrac{dy}{dx}$ at $x=3$.",
+    "options": [
+      "$-57$",
+      "$\\dfrac{57}{2}$",
+      "$57$",
+      "$114$"
+    ],
+    "answer": "C",
+    "solution": "Product rule: $y'=2x(x+5)+x^{2}$; at $x=3$ this is $57$."
+  },
+  {
+    "id": "MATH-DC-1084",
+    "topic": "Differential Calculus",
+    "subtopic": "Derivatives of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left(\\cos\\,2x\\right)$.",
+    "options": [
+      "$-2\\sin 2x$",
+      "$2\\sin 2x$",
+      "$4\\sin 2x$",
+      "$\\sin 2x$"
+    ],
+    "answer": "A",
+    "solution": "$\\dfrac{d}{dx}\\cos\\,kx=-k\\sin\\,kx$, with $k=2$."
+  },
+  {
+    "id": "MATH-DC-1086",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The radius of a circle increases. Find the rate of change of its area $A$ with respect to the radius when $r=6$ cm (in terms of $\\pi$).",
+    "options": [
+      "$36\\pi$",
+      "$24\\pi$",
+      "$6\\pi$",
+      "$12\\pi$"
+    ],
+    "answer": "D",
+    "solution": "$A=\\pi r^2$, so $\\dfrac{dA}{dr}=2\\pi r=12\\pi$."
+  },
+  {
+    "id": "MATH-DC-1091",
+    "topic": "Differential Calculus",
+    "subtopic": "Limits",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\displaystyle\\lim_{x\\to2}\\dfrac{x^3-8}{x-2}$.",
+    "options": [
+      "$14$",
+      "$6$",
+      "$15$",
+      "$12$"
+    ],
+    "answer": "D",
+    "solution": "$\\dfrac{x^3-a^3}{x-a}\\to3a^2=12$."
+  },
+  {
+    "id": "MATH-DC-1092",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The radius of a circle increases. Find the rate of change of its area $A$ with respect to the radius when $r=4$ cm (in terms of $\\pi$).",
+    "options": [
+      "$8\\pi$",
+      "$4\\pi$",
+      "$9\\pi$",
+      "$16\\pi$"
+    ],
+    "answer": "A",
+    "solution": "$A=\\pi r^2$, so $\\dfrac{dA}{dr}=2\\pi r=8\\pi$."
+  },
+  {
+    "id": "MATH-DC-1093",
+    "topic": "Differential Calculus",
+    "subtopic": "Critical points",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "How many critical points does the function $y=x^{3}-24x-4$ have?",
+    "options": [
+      "$2$",
+      "$0$",
+      "$3$",
+      "$1$"
+    ],
+    "answer": "A",
+    "solution": "Solve $y'=0$: the number of real solutions is 2."
+  },
+  {
+    "id": "MATH-DC-1094",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle moves along a line with displacement $s=2t^{3}-t^{2}+5t$ metres. Find its acceleration at $t=3$ s.",
+    "options": [
+      "$32$",
+      "$34$",
+      "$-34$",
+      "$36$"
+    ],
+    "answer": "B",
+    "solution": "$a=\\dfrac{d^2s}{dt^2}=12t-2$; at $t=3$, $a=34$ m/s$^2$."
+  },
+  {
+    "id": "MATH-DC-1095",
+    "topic": "Differential Calculus",
+    "subtopic": "Maxima and minima",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the difference between the local maximum and local minimum values of $f(x)=x^{3}-27x$.",
+    "options": [
+      "$108$",
+      "$109$",
+      "$54$",
+      "$111$"
+    ],
+    "answer": "A",
+    "solution": "Local max $=f(-3)=54$, local min $=f(3)=-54$; difference $=108$."
+  },
+  {
+    "id": "MATH-DC-1097",
+    "topic": "Differential Calculus",
+    "subtopic": "Derivatives of exponential and logarithmic functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left(e^{-2x}\\right)$.",
+    "options": [
+      "$-2xe^{-3x}$",
+      "$-2e^{-2x}$",
+      "$--2e^{-2x}$",
+      "$-1e^{-2x}$"
+    ],
+    "answer": "B",
+    "solution": "Apply the standard derivative (with chain rule where needed): $-2e^{-2x}$."
+  },
+  {
+    "id": "MATH-DC-1099",
+    "topic": "Differential Calculus",
+    "subtopic": "Critical points",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "How many critical points does the function $y=x^{3}+2x-5$ have?",
+    "options": [
+      "$2$",
+      "$0$",
+      "$1$",
+      "$3$"
+    ],
+    "answer": "B",
+    "solution": "Solve $y'=0$: the number of real solutions is 0."
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "id": "MATH-MB-2091",
+    "topic": "Matric Basics",
+    "subtopic": "Clock angles",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "What is the angle between the hour and minute hands of a clock at 3:30?",
+    "options": [
+      "$90^\\circ$",
+      "$75^\\circ$",
+      "$60^\\circ$",
+      "$105^\\circ$"
+    ],
+    "answer": "B",
+    "solution": "The minute hand is at $30\\times6^\\circ=180^\\circ$. The hour hand is at $3\\times30^\\circ+30\\times0.5^\\circ=105^\\circ$.\nAngle $=180^\\circ-105^\\circ=75^\\circ$. ($90^\\circ$ forgets that the hour hand moves past 3.)"
+  },
+  {
+    "id": "MATH-MB-2092",
+    "topic": "Matric Basics",
+    "subtopic": "Train problems",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A train $200$ m long moving at $72$ km/h crosses a platform $100$ m long. How long does it take?",
+    "options": [
+      "$15$ s",
+      "$10$ s",
+      "$5$ s",
+      "$4.2$ s"
+    ],
+    "answer": "A",
+    "solution": "$72$ km/h $=20$ m/s. To clear the platform the train must cover its own length plus the platform: $200+100=300$ m.\nTime $=\\dfrac{300}{20}=15$ s. ($10$ s forgets the platform.)"
+  },
+  {
+    "id": "MATH-MB-2093",
+    "topic": "Matric Basics",
+    "subtopic": "Boats and streams",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A boat goes $24$ km downstream in $2$ hours and returns upstream in $3$ hours. What is the speed of the stream?",
+    "options": [
+      "$10$ km/h",
+      "$4$ km/h",
+      "$1$ km/h",
+      "$2$ km/h"
+    ],
+    "answer": "D",
+    "solution": "Downstream speed $=12$ km/h $=b+s$; upstream $=8$ km/h $=b-s$.\nStream $s=\\dfrac{12-8}{2}=2$ km/h (boat $10$ km/h in still water)."
+  },
+  {
+    "id": "MATH-MB-2094",
+    "topic": "Matric Basics",
+    "subtopic": "Consecutive numbers",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "The sum of three consecutive even numbers is $78$. What is the largest of them?",
+    "options": [
+      "$26$",
+      "$24$",
+      "$28$",
+      "$30$"
+    ],
+    "answer": "C",
+    "solution": "Let them be $n-2$, $n$, $n+2$: the sum is $3n=78$, so $n=26$.\nThe largest is $28$."
+  },
+  {
+    "id": "MATH-MB-2095",
+    "topic": "Matric Basics",
+    "subtopic": "Two-digit numbers",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "The digits of a two-digit number add up to $9$. When the digits are reversed, the number increases by $27$. What is the number?",
+    "options": [
+      "$63$",
+      "$36$",
+      "$45$",
+      "$27$"
+    ],
+    "answer": "B",
+    "solution": "Number $=10a+b$ with $a+b=9$. Reversed minus original: $(10b+a)-(10a+b)=9(b-a)=27$, so $b-a=3$.\n$a=3$, $b=6$: the number is $36$ (and $63-36=27$ ✓)."
+  },
+  {
+    "id": "MATH-MB-2096",
+    "topic": "Matric Basics",
+    "subtopic": "Divisibility",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "Which of these numbers is divisible by both $3$ and $4$?",
+    "options": [
+      "$5124$",
+      "$4126$",
+      "$3212$",
+      "$6130$"
+    ],
+    "answer": "A",
+    "solution": "Divisible by 3: digit sum divisible by 3. Divisible by 4: last two digits divisible by 4.\n$5124$: digit sum $12$ ✓ and $24$ ✓. ($3212$ passes the test for 4 but its digit sum is 8.)"
+  },
+  {
+    "id": "MATH-MB-2097",
+    "topic": "Matric Basics",
+    "subtopic": "Prime numbers",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "How many prime numbers are there between $20$ and $40$?",
+    "options": [
+      "$5$",
+      "$3$",
+      "$6$",
+      "$4$"
+    ],
+    "answer": "D",
+    "solution": "They are $23, 29, 31, 37$, which is 4 primes.\n($21=3\\cdot7$, $27=3^3$, $33=3\\cdot11$, $39=3\\cdot13$ are not prime.)"
+  },
+  {
+    "id": "MATH-MB-2098",
+    "topic": "Matric Basics",
+    "subtopic": "Negative and fractional indices",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Evaluate $\\left(\\dfrac{8}{27}\\right)^{-2/3}$.",
+    "options": [
+      "$\\dfrac49$",
+      "$\\dfrac32$",
+      "$\\dfrac94$",
+      "$-\\dfrac49$"
+    ],
+    "answer": "C",
+    "solution": "$\\left(\\dfrac{8}{27}\\right)^{1/3}=\\dfrac23$, so $\\left(\\dfrac{8}{27}\\right)^{2/3}=\\dfrac49$.\nThe negative power flips it: $\\dfrac94$."
+  },
+  {
+    "id": "MATH-MB-2099",
+    "topic": "Matric Basics",
+    "subtopic": "Simplifying surds",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Simplify $\\sqrt{50}+\\sqrt{18}-\\sqrt{8}$.",
+    "options": [
+      "$\\sqrt{60}$",
+      "$6\\sqrt2$",
+      "$10\\sqrt2$",
+      "$4\\sqrt2$"
+    ],
+    "answer": "B",
+    "solution": "$\\sqrt{50}=5\\sqrt2$, $\\sqrt{18}=3\\sqrt2$, $\\sqrt8=2\\sqrt2$.\n$5\\sqrt2+3\\sqrt2-2\\sqrt2=6\\sqrt2$. (Surds cannot be added under one root.)"
+  },
+  {
+    "id": "MATH-MB-2100",
+    "topic": "Matric Basics",
+    "subtopic": "Logarithms: change of base",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\log_2 3\\times\\log_3 4\\times\\log_4 8$.",
+    "options": [
+      "$3$",
+      "$1$",
+      "$2$",
+      "$24$"
+    ],
+    "answer": "A",
+    "solution": "Change of base: $\\dfrac{\\log3}{\\log2}\\cdot\\dfrac{\\log4}{\\log3}\\cdot\\dfrac{\\log8}{\\log4}=\\dfrac{\\log8}{\\log2}=\\log_2 8=3$."
+  },
+  {
+    "id": "MATH-MB-2101",
+    "topic": "Matric Basics",
+    "subtopic": "Successive discounts",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A shop gives two successive discounts of $20\\%$ and $10\\%$. What single discount is this equal to?",
+    "options": [
+      "$30\\%$",
+      "$32\\%$",
+      "$25\\%$",
+      "$28\\%$"
+    ],
+    "answer": "D",
+    "solution": "Price after both: $0.8\\times0.9=0.72$ of the original.\nSingle discount $=1-0.72=28\\%$. ($30\\%$ just adds the two.)"
+  },
+  {
+    "id": "MATH-MB-2102",
+    "topic": "Matric Basics",
+    "subtopic": "Partnership",
+    "difficulty": "medium",
+    "style": "Proportional reasoning",
+    "question": "A invests Rs $40{,}000$ for $6$ months and B invests Rs $30{,}000$ for $12$ months in a business. The profit is Rs $50{,}000$. What is A's share?",
+    "options": [
+      "Rs $25{,}000$",
+      "Rs $30{,}000$",
+      "Rs $20{,}000$",
+      "Rs $28{,}571$"
+    ],
+    "answer": "C",
+    "solution": "Shares are in the ratio of (capital × time): $40\\times6:30\\times12=240:360=2:3$.\nA gets $\\dfrac25\\times50{,}000=$ Rs $20{,}000$."
+  },
+  {
+    "id": "MATH-MB-2103",
+    "topic": "Matric Basics",
+    "subtopic": "Simple vs compound interest",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "On Rs $10{,}000$ at $10\\%$ per year for $2$ years, how much more is the compound interest than the simple interest?",
+    "options": [
+      "Rs $200$",
+      "Rs $100$",
+      "Rs $1000$",
+      "Rs $0$"
+    ],
+    "answer": "B",
+    "solution": "SI $=10{,}000\\times0.1\\times2=2000$. CI $=10{,}000(1.1^2-1)=2100$.\nDifference $=$ Rs $100$ (the interest earned on the first year's interest)."
+  },
+  {
+    "id": "MATH-MB-2104",
+    "topic": "Matric Basics",
+    "subtopic": "Interior angles of regular polygons",
+    "difficulty": "easy",
+    "style": "Formula application",
+    "question": "Each interior angle of a regular polygon is $140^\\circ$. How many sides does it have?",
+    "options": [
+      "$9$",
+      "$8$",
+      "$7$",
+      "$10$"
+    ],
+    "answer": "A",
+    "solution": "Each exterior angle $=180^\\circ-140^\\circ=40^\\circ$, and the exterior angles add up to $360^\\circ$.\nNumber of sides $=\\dfrac{360^\\circ}{40^\\circ}=9$."
+  },
+  {
+    "id": "MATH-MB-2105",
+    "topic": "Matric Basics",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "A sector of a circle of radius $6$ cm has angle $60^\\circ$. Find its area.",
+    "options": [
+      "$2\\pi$ cm$^2$",
+      "$12\\pi$ cm$^2$",
+      "$36\\pi$ cm$^2$",
+      "$6\\pi$ cm$^2$"
+    ],
+    "answer": "D",
+    "solution": "Area $=\\dfrac{60}{360}\\times\\pi r^2=\\dfrac16\\times36\\pi=6\\pi$ cm$^2$.\n($2\\pi$ cm is the arc length.)"
+  },
+  {
+    "id": "MATH-MB-2106",
+    "topic": "Matric Basics",
+    "subtopic": "Arc length",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "Find the length of an arc of a circle of radius $9$ cm that subtends an angle of $40^\\circ$ at the centre.",
+    "options": [
+      "$9\\pi$ cm",
+      "$4\\pi$ cm",
+      "$2\\pi$ cm",
+      "$\\dfrac{\\pi}{2}$ cm"
+    ],
+    "answer": "C",
+    "solution": "Arc $=\\dfrac{40}{360}\\times2\\pi r=\\dfrac19\\times18\\pi=2\\pi$ cm."
+  },
+  {
+    "id": "MATH-MB-2107",
+    "topic": "Matric Basics",
+    "subtopic": "Similar figures",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "Two similar triangles have corresponding sides in the ratio $2:3$. The smaller one has area $20$ cm$^2$. What is the area of the larger?",
+    "options": [
+      "$30$ cm$^2$",
+      "$45$ cm$^2$",
+      "$67.5$ cm$^2$",
+      "$40$ cm$^2$"
+    ],
+    "answer": "B",
+    "solution": "Areas of similar figures are in the ratio of the squares of their sides: $4:9$.\nLarger area $=20\\times\\dfrac94=45$ cm$^2$. ($30$ uses the side ratio itself.)"
+  },
+  {
+    "id": "MATH-MB-2108",
+    "topic": "Matric Basics",
+    "subtopic": "Changing dimensions of a cylinder",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "The radius of a cylinder is doubled and its height is halved. What happens to its volume?",
+    "options": [
+      "it doubles",
+      "it stays the same",
+      "it becomes four times",
+      "it halves"
+    ],
+    "answer": "A",
+    "solution": "$V=\\pi r^2h$. New volume $=\\pi(2r)^2\\left(\\dfrac{h}{2}\\right)=2\\pi r^2h$, i.e. double the original."
+  },
+  {
+    "id": "MATH-MB-2109",
+    "topic": "Matric Basics",
+    "subtopic": "Statistics: median of an even set",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "Find the median of $8, 3, 11, 5, 9, 2$.",
+    "options": [
+      "$5$",
+      "$8$",
+      "$6.33$",
+      "$6.5$"
+    ],
+    "answer": "D",
+    "solution": "In order: $2, 3, 5, 8, 9, 11$. With 6 values the median is the mean of the 3rd and 4th: $\\dfrac{5+8}{2}=6.5$.\n($6.33$ is the mean.)"
+  },
+  {
+    "id": "MATH-MB-2110",
+    "topic": "Matric Basics",
+    "subtopic": "Weighted mean",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A student scores $80$ in a test worth $30\\%$ and $60$ in an exam worth $70\\%$. What is the overall weighted score?",
+    "options": [
+      "$70$",
+      "$74$",
+      "$66$",
+      "$68$"
+    ],
+    "answer": "C",
+    "solution": "Weighted mean $=0.3\\times80+0.7\\times60=24+42=66$.\n($70$ is the plain average, which ignores the weights.)"
+  },
+  {
+    "id": "MATH-MB-2111",
+    "topic": "Matric Basics",
+    "subtopic": "Sets: three-set Venn diagrams",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "In a class, $20$ students study Maths, $15$ Physics and $10$ Chemistry. $8$ study Maths and Physics, $5$ Maths and Chemistry, $4$ Physics and Chemistry, and $2$ study all three. How many study at least one of these subjects?",
+    "options": [
+      "$45$",
+      "$30$",
+      "$28$",
+      "$32$"
+    ],
+    "answer": "B",
+    "solution": "Inclusion–exclusion: $20+15+10-8-5-4+2=30$.\n($28$ forgets to add back the 2 who take all three.)"
+  },
+  {
+    "id": "MATH-MB-2112",
+    "topic": "Matric Basics",
+    "subtopic": "Absolute value inequalities",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Solve $|x-3|<2$.",
+    "options": [
+      "$1<x<5$",
+      "$x<5$",
+      "$-1<x<5$",
+      "$x<1$ or $x>5$"
+    ],
+    "answer": "A",
+    "solution": "$|x-3|<2$ means $-2<x-3<2$, i.e. $1<x<5$: the numbers within $2$ of $3$.\n($x<1$ or $x>5$ is the solution of $|x-3|>2$.)"
+  },
+  {
+    "id": "MATH-MB-2113",
+    "topic": "Matric Basics",
+    "subtopic": "Factorising quadratics",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "Factorise $x^2-5x-14$.",
+    "options": [
+      "$(x+7)(x-2)$",
+      "$(x-7)(x-2)$",
+      "$(x-14)(x+1)$",
+      "$(x-7)(x+2)$"
+    ],
+    "answer": "D",
+    "solution": "We need two numbers with product $-14$ and sum $-5$: $-7$ and $+2$.\n$x^2-5x-14=(x-7)(x+2)$."
+  },
+  {
+    "id": "MATH-MB-2114",
+    "topic": "Matric Basics",
+    "subtopic": "Work and time",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A can finish a job in $12$ days and B in $18$ days. They work together for $4$ days, then A leaves. How many more days does B need to finish?",
+    "options": [
+      "$10$",
+      "$6$",
+      "$8$",
+      "$14$"
+    ],
+    "answer": "C",
+    "solution": "Together per day: $\\dfrac1{12}+\\dfrac1{18}=\\dfrac{5}{36}$. In 4 days: $\\dfrac{20}{36}=\\dfrac59$ done.\nLeft: $\\dfrac49$. B alone: $\\dfrac49\\div\\dfrac1{18}=8$ days."
+  },
+  {
+    "id": "MATH-MB-2115",
+    "topic": "Matric Basics",
+    "subtopic": "Percentage of a percentage",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "What is $15\\%$ of $40\\%$ of $500$?",
+    "options": [
+      "$75$",
+      "$30$",
+      "$200$",
+      "$27.5$"
+    ],
+    "answer": "B",
+    "solution": "$40\\%$ of $500=200$; $15\\%$ of $200=30$.\n(Or: $0.15\\times0.4\\times500=30$.)"
+  },
+  {
+    "id": "MATH-MB-2116",
+    "topic": "Matric Basics",
+    "subtopic": "Mensuration: hollow cylinder",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A pipe is $7$ m long with inner radius $3$ cm and outer radius $4$ cm. What volume of material is it made of? (leave the answer in terms of $\\pi$)",
+    "options": [
+      "$4900\\pi$ cm$^3$",
+      "$700\\pi$ cm$^3$",
+      "$11200\\pi$ cm$^3$",
+      "$490\\pi$ cm$^3$"
+    ],
+    "answer": "A",
+    "solution": "$7$ m $=700$ cm. Volume $=\\pi(R^2-r^2)h=\\pi(16-9)\\times700=4900\\pi$ cm$^3$.\n($700\\pi$ uses $R-r$ instead of $R^2-r^2$.)"
+  },
+  {
+    "id": "MATH-MB-2117",
+    "topic": "Matric Basics",
+    "subtopic": "Profit percentage",
+    "difficulty": "medium",
+    "style": "Reverse / find the value",
+    "question": "By selling an article for Rs $690$, a shopkeeper makes a profit of $15\\%$. What did it cost him?",
+    "options": [
+      "Rs $586.50$",
+      "Rs $793.50$",
+      "Rs $675$",
+      "Rs $600$"
+    ],
+    "answer": "D",
+    "solution": "Selling price $=1.15\\times$ cost, so cost $=\\dfrac{690}{1.15}=600$.\n($586.50$ wrongly takes $15\\%$ off the selling price.)"
+  },
+  {
+    "id": "MATH-MB-2118",
+    "topic": "Matric Basics",
+    "subtopic": "Ratio change",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Two numbers are in the ratio $3:5$. If $9$ is added to each, the ratio becomes $3:4$. What is the smaller number?",
+    "options": [
+      "$15$",
+      "$12$",
+      "$9$",
+      "$6$"
+    ],
+    "answer": "C",
+    "solution": "Let them be $3k$ and $5k$: $\\dfrac{3k+9}{5k+9}=\\dfrac34$, so $12k+36=15k+27$ and $k=3$.\nSmaller number $=9$ (the numbers are $9$ and $15$)."
+  },
+  {
+    "id": "MATH-MB-2119",
+    "topic": "Matric Basics",
+    "subtopic": "Right triangles: Pythagorean triples",
+    "difficulty": "easy",
+    "style": "Conceptual",
+    "question": "Which set of lengths forms a right-angled triangle?",
+    "options": [
+      "$6, 8, 12$",
+      "$8, 15, 17$",
+      "$5, 12, 14$",
+      "$7, 24, 26$"
+    ],
+    "answer": "B",
+    "solution": "Check $a^2+b^2=c^2$: $64+225=289=17^2$ ✓.\nThe others: $36+64=100\\ne144$; $25+144=169\\ne196$; $49+576=625\\ne676$."
+  },
+  {
+    "id": "MATH-MB-2120",
+    "topic": "Matric Basics",
+    "subtopic": "Area of a ring",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "A circular path $2$ m wide runs around a circular garden of radius $5$ m. What is the area of the path? (in terms of $\\pi$)",
+    "options": [
+      "$24\\pi$ m$^2$",
+      "$4\\pi$ m$^2$",
+      "$49\\pi$ m$^2$",
+      "$20\\pi$ m$^2$"
+    ],
+    "answer": "A",
+    "solution": "Outer radius $=5+2=7$ m. Path area $=\\pi(7^2-5^2)=\\pi(49-25)=24\\pi$ m$^2$."
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-FG-1131",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=2x+1$.",
+    "options": [
+      "$\\mathbb{R}$",
+      "$(-\\infty,1]$",
+      "$[0,\\infty)$",
+      "$[1,\\infty)$"
+    ],
+    "answer": "A",
+    "solution": "Determine the set of values attained by $f$: range $=\\mathbb{R}$."
+  },
+  {
+    "id": "MATH-FG-1133",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=\\dfrac{1}{x}+9$.",
+    "options": [
+      "$\\mathbb{R}\\setminus\\{0\\}$",
+      "$\\mathbb{R}\\setminus\\{9\\}$",
+      "$(9,\\infty)$",
+      "$\\mathbb{R}$"
+    ],
+    "answer": "B",
+    "solution": "Determine the set of values attained by $f$: range $=\\mathbb{R}\\setminus\\{9\\}$."
+  },
+  {
+    "id": "MATH-FG-1136",
+    "topic": "Functions & Graphs",
+    "subtopic": "Absolute value equations and inequalities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Solve $|x-2|>9$.",
+    "options": [
+      "$x<-11\\text{ or }x>7$",
+      "$x<-7$",
+      "$x<-7\\text{ or }x>11$",
+      "$x>11$"
+    ],
+    "answer": "C",
+    "solution": "Either $x-2>9$ or $x-2<-9$."
+  },
+  {
+    "id": "MATH-FG-1138",
+    "topic": "Functions & Graphs",
+    "subtopic": "Asymptotes",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the horizontal asymptote of $y=\\dfrac{1}{x-3}+5$.",
+    "options": [
+      "$y=5$",
+      "$x=5$",
+      "$y=-5$",
+      "$y=3$"
+    ],
+    "answer": "A",
+    "solution": "As $x\\to\\infty$, $\\dfrac{1}{x-3}\\to0$, so $y\\to5$."
+  },
+  {
+    "id": "MATH-FG-1140",
+    "topic": "Functions & Graphs",
+    "subtopic": "Composition of functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $f(x)=-2x-5$ and $g(x)=2x+1$, find $f(g(-3))$.",
+    "options": [
+      "$5$",
+      "$-5$",
+      "$7$",
+      "$8$"
+    ],
+    "answer": "A",
+    "solution": "$g(-3)=-5$, so $f(g(-3))=f(-5)=5$."
+  },
+  {
+    "id": "MATH-FG-1143",
+    "topic": "Functions & Graphs",
+    "subtopic": "Piecewise and absolute value functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Let $f(x)=\\begin{cases}x^2,&x<1\\\\ 6x+5,&x\\ge1\\end{cases}$. Find $f(0)$.",
+    "options": [
+      "$1$",
+      "$-1$",
+      "$0$",
+      "$-2$"
+    ],
+    "answer": "C",
+    "solution": "Since $x=0$ < $1$, use $x^2$: $f(0)=0$."
+  },
+  {
+    "id": "MATH-FG-1145",
+    "topic": "Functions & Graphs",
+    "subtopic": "Piecewise and absolute value functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Let $f(x)=\\begin{cases}x^2,&x<-1\\\\ 3x+4,&x\\ge-1\\end{cases}$. Find $f(-1)$.",
+    "options": [
+      "$-2$",
+      "$-1$",
+      "$1$",
+      "$0$"
+    ],
+    "answer": "C",
+    "solution": "Since $x=-1$ \\ge $-1$, use $3x+4$: $f(-1)=1$."
+  },
+  {
+    "id": "MATH-FG-1146",
+    "topic": "Functions & Graphs",
+    "subtopic": "Composition of functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $f(x)=x^{2}$ and $g(x)=x+3$, find $(g\\circ f)(2)$.",
+    "options": [
+      "$\\dfrac{1}{7}$",
+      "$8$",
+      "$9$",
+      "$7$"
+    ],
+    "answer": "D",
+    "solution": "$f(2)=4$, then $g(4)=7$."
+  },
+  {
+    "id": "MATH-FG-1150",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A taxi charges a fixed fare of Rs. 30 plus Rs. 10 per kilometre. A passenger paid Rs. 90. How many kilometres did he travel?",
+    "options": [
+      "$6$",
+      "$-6$",
+      "$8$",
+      "$\\dfrac{1}{6}$"
+    ],
+    "answer": "A",
+    "solution": "$30+10x=90$ gives $x=6$."
+  },
+  {
+    "id": "MATH-FG-1152",
+    "topic": "Functions & Graphs",
+    "subtopic": "Asymptotes",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the horizontal asymptote of $y=\\dfrac{1}{x-1}+5$.",
+    "options": [
+      "$y=5$",
+      "$y=-5$",
+      "$x=5$",
+      "$y=1$"
+    ],
+    "answer": "A",
+    "solution": "As $x\\to\\infty$, $\\dfrac{1}{x-1}\\to0$, so $y\\to5$."
+  },
+  {
+    "id": "MATH-FG-1154",
+    "topic": "Functions & Graphs",
+    "subtopic": "Absolute value equations and inequalities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Solve $|x-4|=5$.",
+    "options": [
+      "$x=-1\\text{ or }x=9$",
+      "$x=9$",
+      "$x=-9\\text{ or }x=-1$",
+      "$x=1\\text{ or }x=-9$"
+    ],
+    "answer": "A",
+    "solution": "$x-4=\\pm5$."
+  },
+  {
+    "id": "MATH-FG-1155",
+    "topic": "Functions & Graphs",
+    "subtopic": "Inverse functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the inverse of the function $f(x)=3x-5$.",
+    "options": [
+      "$f^{-1}(x)=\\dfrac{x+5}{3}$",
+      "$f^{-1}(x)=\\dfrac{x-5}{3}$",
+      "$f^{-1}(x)=\\dfrac{3}{x-5}$",
+      "$f^{-1}(x)=\\dfrac{x+5}{-3}$"
+    ],
+    "answer": "A",
+    "solution": "Let $y=3x-5$ and solve for $x$: $x=\\dfrac{x+5}{3}$."
+  },
+  {
+    "id": "MATH-FG-1157",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=|x|-8$.",
+    "options": [
+      "$[8,\\infty)$",
+      "$(-8,\\infty)$",
+      "$(-\\infty,-8]$",
+      "$[-8,\\infty)$"
+    ],
+    "answer": "D",
+    "solution": "Determine the set of values attained by $f$: range $=[-8,\\infty)$."
+  },
+  {
+    "id": "MATH-FG-1158",
+    "topic": "Functions & Graphs",
+    "subtopic": "Piecewise and absolute value functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Let $f(x)=\\begin{cases}x^2,&x<-1\\\\ 3x+1,&x\\ge-1\\end{cases}$. Find $f(-4)$.",
+    "options": [
+      "$48$",
+      "$16$",
+      "$17$",
+      "$-11$"
+    ],
+    "answer": "B",
+    "solution": "Since $x=-4$ < $-1$, use $x^2$: $f(-4)=16$."
+  },
+  {
+    "id": "MATH-FG-1161",
+    "topic": "Functions & Graphs",
+    "subtopic": "Absolute value equations and inequalities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Solve $|x-2|=6$.",
+    "options": [
+      "$x=-4\\text{ or }x=8$",
+      "$x=8$",
+      "$x=4\\text{ or }x=-8$",
+      "$x=-8\\text{ or }x=-4$"
+    ],
+    "answer": "A",
+    "solution": "$x-2=\\pm6$."
+  },
+  {
+    "id": "MATH-FG-1162",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=x^2+1$.",
+    "options": [
+      "$[1,\\infty)$",
+      "$[0,\\infty)$",
+      "$(1,\\infty)$",
+      "$\\mathbb{R}$"
+    ],
+    "answer": "A",
+    "solution": "Determine the set of values attained by $f$: range $=[1,\\infty)$."
+  },
+  {
+    "id": "MATH-FG-1166",
+    "topic": "Functions & Graphs",
+    "subtopic": "Piecewise and absolute value functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Let $f(x)=\\begin{cases}x^2,&x<-1\\\\ 3x+2,&x\\ge-1\\end{cases}$. Find $f(0)$.",
+    "options": [
+      "$-1$",
+      "$2$",
+      "$\\dfrac{1}{2}$",
+      "$3$"
+    ],
+    "answer": "B",
+    "solution": "Since $x=0$ \\ge $-1$, use $3x+2$: $f(0)=2$."
+  },
+  {
+    "id": "MATH-FG-1168",
+    "topic": "Functions & Graphs",
+    "subtopic": "Absolute value equations and inequalities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Solve $|x-3|<9$.",
+    "options": [
+      "$x<12$",
+      "$-12<x<6$",
+      "$-6<x<12$",
+      "$-5<x<13$"
+    ],
+    "answer": "C",
+    "solution": "$-9<x-3<9$ gives $-6<x<12$."
+  },
+  {
+    "id": "MATH-FG-1169",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=5-x^2$.",
+    "options": [
+      "$(-\\infty,5)$",
+      "$\\mathbb{R}$",
+      "$(-\\infty,5]$",
+      "$[5,\\infty)$"
+    ],
+    "answer": "C",
+    "solution": "Determine the set of values attained by $f$: range $=(-\\infty,5]$."
+  },
+  {
+    "id": "MATH-FG-1170",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The Fahrenheit temperature is given by $F=\\dfrac95C+32$. Find $F$ when $C=15$.",
+    "options": [
+      "$58$",
+      "$62$",
+      "$59$",
+      "$-59$"
+    ],
+    "answer": "C",
+    "solution": "$F=\\dfrac95(15)+32=59$."
+  },
+  {
+    "id": "MATH-FG-1171",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The cost of producing $x$ items is $C(x)=433+4x$ rupees. Find the cost of producing 21 items.",
+    "options": [
+      "$517$",
+      "$84$",
+      "$1551$",
+      "$\\dfrac{517}{2}$"
+    ],
+    "answer": "A",
+    "solution": "$C(21)=433+4\\times21=517$."
+  },
+  {
+    "id": "MATH-FG-1174",
+    "topic": "Functions & Graphs",
+    "subtopic": "Piecewise and absolute value functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Let $f(x)=\\begin{cases}x^2,&x<-2\\\\ 2x+5,&x\\ge-2\\end{cases}$. Find $f(-3)$.",
+    "options": [
+      "$-1$",
+      "$6$",
+      "$9$",
+      "$10$"
+    ],
+    "answer": "C",
+    "solution": "Since $x=-3$ < $-2$, use $x^2$: $f(-3)=9$."
+  },
+  {
+    "id": "MATH-FG-1176",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The cost of producing $x$ items is $C(x)=609+6x$ rupees. Find the cost of producing 14 items.",
+    "options": [
+      "$-693$",
+      "$690$",
+      "$693$",
+      "$696$"
+    ],
+    "answer": "C",
+    "solution": "$C(14)=609+6\\times14=693$."
+  },
+  {
+    "id": "MATH-FG-1177",
+    "topic": "Functions & Graphs",
+    "subtopic": "Composition of functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $f(x)=-2x-4$ and $g(x)=x-3$, find $(g\\circ f)(x)$.",
+    "options": [
+      "$-2x+2$",
+      "$-x-7$",
+      "$-2x-7$",
+      "$-2x-6$"
+    ],
+    "answer": "C",
+    "solution": "$g(f(x))=-2x-7$."
+  },
+  {
+    "id": "MATH-FG-1179",
+    "topic": "Functions & Graphs",
+    "subtopic": "Absolute value equations and inequalities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Solve $|x-1|<2$.",
+    "options": [
+      "$x<-1\\text{ or }x>3$",
+      "$-3<x<1$",
+      "$-1<x<3$",
+      "$0<x<4$"
+    ],
+    "answer": "C",
+    "solution": "$-2<x-1<2$ gives $-1<x<3$."
+  }
+]

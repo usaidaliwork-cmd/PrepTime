@@ -1,0 +1,17 @@
+{
+  "MATH-TR-1261": "Area of a triangle from two sides and the angle between them: $\\Delta=\\dfrac12ab\\sin C$.\n$\\Delta=\\dfrac12\\times8\\times2\\times\\dfrac{\\sqrt{2}}{2}=4\\sqrt{2}\\text{ cm}^2$.",
+  "MATH-TR-1263": "The pole, its shadow and the sun's ray form a right triangle, with the angle $60^\\circ$ at the tip of the shadow.\n$\\tan60^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{6}{\\tan60^\\circ}=\\dfrac{6}{\\sqrt{3}}=2\\sqrt{3}\\text{ m}$.",
+  "MATH-TR-1278": "Law of sines: $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}$, so $b=\\dfrac{a\\sin B}{\\sin A}$.\n$b=\\dfrac{4\\times\\dfrac{\\sqrt{3}}{2}}{\\dfrac{\\sqrt{2}}{2}}=2\\sqrt{6}\\text{ cm}$.",
+  "MATH-TR-1283": "Use the law of cosines for the angle: $\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}$.\n$\\cos C=\\dfrac{256+900-676}{2(16)(30)}=\\dfrac{480}{960}=\\dfrac{1}{2}$.\nSo $C=60^\\circ$.",
+  "MATH-TR-1290": "Arc length uses the angle in radians: $120^\\circ=120\\times\\dfrac{\\pi}{180}=\\dfrac{2\\pi}{3}$.\n$l=r\\theta=21\\times\\dfrac{2\\pi}{3}=14\\pi\\text{ cm}$.",
+  "MATH-TR-1294": "Two sides and the included angle are known, so use the law of cosines: $c^2=a^2+b^2-2ab\\cos C$.\n$c^2=144+36-2(12)(6)\\left(0\\right)=180$.\nSo $c=6\\sqrt{5}\\text{ cm}$.",
+  "MATH-TR-1295": "Use the law of cosines for the angle: $\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}$.\n$\\cos C=\\dfrac{9+64-49}{2(3)(8)}=\\dfrac{24}{48}=\\dfrac{1}{2}$.\nSo $C=60^\\circ$.",
+  "MATH-TR-1299": "The ladder is the hypotenuse; the height up the wall is opposite the angle with the ground.\n$h=10\\sin30^\\circ=10\\times\\dfrac{1}{2}=5\\text{ m}$.",
+  "MATH-TR-1303": "Area of a triangle from two sides and the angle between them: $\\Delta=\\dfrac12ab\\sin C$.\n$\\Delta=\\dfrac12\\times2\\times8\\times1=8\\text{ cm}^2$.",
+  "MATH-TR-1309": "Law of sines: $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}$, so $b=\\dfrac{a\\sin B}{\\sin A}$.\n$b=\\dfrac{3\\times\\dfrac{\\sqrt{2}}{2}}{\\dfrac{1}{2}}=3\\sqrt{2}\\text{ cm}$.",
+  "MATH-TR-1310": "Two sides and the included angle are known, so use the law of cosines: $c^2=a^2+b^2-2ab\\cos C$.\n$c^2=25+16-2(5)(4)\\left(-\\dfrac{1}{2}\\right)=61$.\nSo $c=\\sqrt{61}\\text{ cm}$.",
+  "MATH-TR-1320": "The ladder is the hypotenuse; the height up the wall is opposite the angle with the ground.\n$h=14\\sin60^\\circ=14\\times\\dfrac{\\sqrt{3}}{2}=7\\sqrt{3}\\text{ m}$.",
+  "MATH-TR-1321": "The pole, its shadow and the sun's ray form a right triangle, with the angle $45^\\circ$ at the tip of the shadow.\n$\\tan45^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{6}{\\tan45^\\circ}=\\dfrac{6}{1}=6\\text{ m}$.",
+  "MATH-TR-1327": "The pole, its shadow and the sun's ray form a right triangle, with the angle $45^\\circ$ at the tip of the shadow.\n$\\tan45^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{15}{\\tan45^\\circ}=\\dfrac{15}{1}=15\\text{ m}$.",
+  "MATH-TR-1329": "Two sides and the included angle are known, so use the law of cosines: $c^2=a^2+b^2-2ab\\cos C$.\n$c^2=100+36-2(10)(6)\\left(\\dfrac{1}{2}\\right)=76$.\nSo $c=2\\sqrt{19}\\text{ cm}$."
+}

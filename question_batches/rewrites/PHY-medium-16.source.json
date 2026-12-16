@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-MN-1043",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "time dilation and length contraction",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A rod of proper length 100 m moves lengthwise at 0.866c relative to an observer. What length does the observer measure?",
+    "options": [
+      "25 m",
+      "50 m",
+      "200 m",
+      "86.6 m"
+    ],
+    "answer": "B",
+    "solution": "L = L₀/γ = 100/2 = 50 m."
+  },
+  {
+    "id": "PHY-MN-1054",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "modern physics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the absorbed dose?",
+    "options": [
+      "D = m/E",
+      "D = E/m²",
+      "D = E/m",
+      "D = Em"
+    ],
+    "answer": "C",
+    "solution": "Absorbed dose = D = E/m."
+  },
+  {
+    "id": "PHY-MN-1057",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "modern physics formulas extra",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The relation between decay constant and half-life is",
+    "options": [
+      "λ = T½ ln 2",
+      "λ = ln 2/T½",
+      "λ = ln 2 T½²",
+      "λ = T½/ln 2"
+    ],
+    "answer": "B",
+    "solution": "Standard result: the correct option is λ = ln 2/T½."
+  },
+  {
+    "id": "PHY-MN-1060",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "mass-energy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What energy is equivalent to a mass of 1.0×10⁻⁶ kg? (c = 3.00 × 10⁸ m/s.)",
+    "options": [
+      "9.0×10¹⁰ J",
+      "1.8×10¹¹ J",
+      "2.7×10¹⁹ J",
+      "3.0×10² J"
+    ],
+    "answer": "A",
+    "solution": "E = mc² = 9.0×10¹⁰ J."
+  },
+  {
+    "id": "PHY-MN-1066",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "modern physics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of Planck's constant?",
+    "options": [
+      "ML²T⁻¹",
+      "ML²T⁻²",
+      "T⁻¹",
+      "L²T⁻²"
+    ],
+    "answer": "A",
+    "solution": "Dimensions of Planck's constant: ML²T⁻¹."
+  },
+  {
+    "id": "PHY-MN-1071",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "de Broglie wavelength",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the de Broglie wavelength of an electron moving at 2.0×10⁶ m/s? (h = 6.63 × 10⁻³⁴ J·s, m = 9.11 × 10⁻³¹ kg.)",
+    "options": [
+      "1.82×10⁻¹⁶ m",
+      "7.28×10⁻¹⁰ m",
+      "1.21×10⁻⁵⁷ m",
+      "3.64×10⁻¹⁰ m"
+    ],
+    "answer": "D",
+    "solution": "λ = h/mv = 3.64×10⁻¹⁰ m."
+  },
+  {
+    "id": "PHY-MN-1072",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "photoelectric effect",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Photons of energy 5.0 eV fall on a metal surface with a work function of 4.5 eV. What is the maximum kinetic energy of the emitted electrons?",
+    "options": [
+      "0.5 eV",
+      "5 eV",
+      "22.5 eV",
+      "4.5 eV"
+    ],
+    "answer": "A",
+    "solution": "KE_max = hf − φ = 5.0 − 4.5 = 0.5 eV."
+  },
+  {
+    "id": "PHY-MN-1073",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "modern physics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the photon energy?",
+    "options": [
+      "E = hf",
+      "E = hf²",
+      "E = f/h",
+      "E = h/f"
+    ],
+    "answer": "A",
+    "solution": "Photon energy = E = hf."
+  },
+  {
+    "id": "PHY-MN-1078",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "photon energy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the energy, in electron-volts, of a photon of wavelength 700 nm? (h = 6.63 × 10⁻³⁴ J·s, c = 3.00 × 10⁸ m/s, 1 eV = 1.6 × 10⁻¹⁹ J.)",
+    "options": [
+      "2.84 eV",
+      "0.888 eV",
+      "1.78 eV",
+      "3.55 eV"
+    ],
+    "answer": "C",
+    "solution": "E = hc/λ = 1.78 eV."
+  },
+  {
+    "id": "PHY-MN-1079",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "photon energy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the energy of a photon of frequency 7.5×10¹⁴ Hz? (h = 6.63 × 10⁻³⁴ J·s.)",
+    "options": [
+      "4.97×10⁻¹⁶ J",
+      "1.13×10⁴⁸ J",
+      "8.84×10⁻⁴⁹ J",
+      "4.97×10⁻¹⁹ J"
+    ],
+    "answer": "D",
+    "solution": "E = hf = 6.63×10⁻³⁴ × 7.5×10¹⁴ = 4.97×10⁻¹⁹ J."
+  },
+  {
+    "id": "PHY-MN-1082",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "radioactive decay",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A radioactive sample initially contains 1600 nuclei. How many remain undecayed after 1 half-lives?",
+    "options": [
+      "3200",
+      "800",
+      "400",
+      "1600"
+    ],
+    "answer": "B",
+    "solution": "N = N₀/2ⁿ = 1600/2 = 800."
+  },
+  {
+    "id": "PHY-MN-1083",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "mass-energy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What energy is equivalent to a mass of 1.67×10⁻²⁷ kg? (c = 3.00 × 10⁸ m/s.)",
+    "options": [
+      "5.01×10⁻¹⁹ J",
+      "3.01×10⁻¹⁰ J",
+      "1.5×10⁻¹⁰ J",
+      "4.51×10⁻² J"
+    ],
+    "answer": "C",
+    "solution": "E = mc² = 1.5×10⁻¹⁰ J."
+  },
+  {
+    "id": "PHY-MN-1094",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "modern physics formulas extra",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The mass defect Δm and binding energy are related by",
+    "options": [
+      "BE = Δm/c²",
+      "BE = Δm²c",
+      "BE = Δm c",
+      "BE = Δm c²"
+    ],
+    "answer": "D",
+    "solution": "Standard result: the correct option is BE = Δm c²."
+  },
+  {
+    "id": "PHY-MN-1109",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "modern physics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of activity of a radioactive source?",
+    "options": [
+      "ML²T⁻¹",
+      "L²T⁻²",
+      "ML²T⁻²",
+      "T⁻¹"
+    ],
+    "answer": "D",
+    "solution": "Dimensions of activity of a radioactive source: T⁻¹."
+  },
+  {
+    "id": "PHY-MN-1117",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "modern physics formulas extra",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The length contraction relation is",
+    "options": [
+      "L = L₀√(1 − v²/c²)",
+      "L = L₀(1 − v/c)",
+      "L = L₀/√(1 − v²/c²)",
+      "L = L₀ c/v"
+    ],
+    "answer": "A",
+    "solution": "Standard result: the correct option is L = L₀√(1 − v²/c²)."
+  },
+  {
+    "id": "PHY-MN-1119",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "modern physics formulas extra",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The activity of a radioactive source is given by",
+    "options": [
+      "A = N/λ",
+      "A = λN",
+      "A = λN²",
+      "A = λ/N"
+    ],
+    "answer": "B",
+    "solution": "Standard result: the correct option is A = λN."
+  },
+  {
+    "id": "PHY-MN-1122",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "time dilation and length contraction",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A rod of proper length 100 m moves lengthwise at 0.8c relative to an observer. What length does the observer measure?",
+    "options": [
+      "36 m",
+      "167 m",
+      "60 m",
+      "80 m"
+    ],
+    "answer": "C",
+    "solution": "L = L₀/γ = 100/1.67 = 60 m."
+  },
+  {
+    "id": "PHY-MN-1124",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "modern physics formulas extra",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The kinetic energy of a photoelectron is zero when the frequency of light equals",
+    "options": [
+      "the frequency of visible light",
+      "zero",
+      "the threshold frequency",
+      "twice the threshold frequency"
+    ],
+    "answer": "C",
+    "solution": "Standard result: the correct option is the threshold frequency."
+  },
+  {
+    "id": "PHY-MN-1138",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "mass-energy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What energy is equivalent to a mass of 1.0×10⁻⁹ kg? (c = 3.00 × 10⁸ m/s.)",
+    "options": [
+      "2.7×10¹⁶ J",
+      "1.8×10⁸ J",
+      "3.0×10⁻¹ J",
+      "9.0×10⁷ J"
+    ],
+    "answer": "D",
+    "solution": "E = mc² = 9.0×10⁷ J."
+  },
+  {
+    "id": "PHY-MN-1139",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "radioactive decay",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A radioisotope has a half-life of 2 years. What percentage of the original nuclei remains after 2 years?",
+    "options": [
+      "50%",
+      "100%",
+      "25%",
+      "2%"
+    ],
+    "answer": "A",
+    "solution": "1 half-lives have passed: (1/2)^1 = 50%."
+  },
+  {
+    "id": "PHY-MN-1140",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "time dilation and length contraction",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A rod of proper length 50 m moves lengthwise at 0.866c relative to an observer. What length does the observer measure?",
+    "options": [
+      "25 m",
+      "43.3 m",
+      "100 m",
+      "12.5 m"
+    ],
+    "answer": "A",
+    "solution": "L = L₀/γ = 50/2 = 25 m."
+  },
+  {
+    "id": "PHY-MN-1141",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "radioactive decay",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A radioactive sample has a half-life of 100 years. How long does it take for its activity to fall to 1/2 of its initial value?",
+    "options": [
+      "100 years",
+      "200 years",
+      "1 years",
+      "300 years"
+    ],
+    "answer": "A",
+    "solution": "1/2 = (1/2)^1, so t = 1 half-lives = 100 years."
+  },
+  {
+    "id": "PHY-MN-1142",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "radioactive decay",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A radioisotope has a half-life of 12 years. What percentage of the original nuclei remains after 24 years?",
+    "options": [
+      "50%",
+      "25%",
+      "4%",
+      "75%"
+    ],
+    "answer": "B",
+    "solution": "2 half-lives have passed: (1/2)^2 = 25%."
+  },
+  {
+    "id": "PHY-MN-1143",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "modern physics formulas extra",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The photoelectric equation in terms of threshold frequency f₀ is",
+    "options": [
+      "KE_max = hf f₀",
+      "KE_max = h(f + f₀)",
+      "KE_max = h/(f − f₀)",
+      "KE_max = h(f − f₀)"
+    ],
+    "answer": "D",
+    "solution": "Standard result: the correct option is KE_max = h(f − f₀)."
+  },
+  {
+    "id": "PHY-MN-1144",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "modern physics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the equivalent dose?",
+    "options": [
+      "H = D/RBE",
+      "H = RBE × D",
+      "H = RBE/D",
+      "H = RBE + D"
+    ],
+    "answer": "B",
+    "solution": "Equivalent dose = H = RBE × D."
+  }
+]

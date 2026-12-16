@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-TR-1204",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Simplify $\\dfrac{\\sec\\theta}{\\csc\\theta}$.",
+    "options": [
+      "$\\sin^2\\theta$",
+      "$\\tan\\theta$",
+      "$\\sec\\theta$",
+      "$\\csc^2\\theta$"
+    ],
+    "answer": "B",
+    "solution": "Rewrite using $\\sin^2\\theta+\\cos^2\\theta=1$ and the ratio identities."
+  },
+  {
+    "id": "MATH-TR-1207",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the amplitude of $y=-4\\cos\\,2x-2$?",
+    "options": [
+      "$4$",
+      "$5$",
+      "$8$",
+      "$12$"
+    ],
+    "answer": "A",
+    "solution": "Amplitude $=|a|=4$."
+  },
+  {
+    "id": "MATH-TR-1209",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the amplitude of $y=-3\\cos\\,2x+2$?",
+    "options": [
+      "$-3$",
+      "$\\dfrac{1}{3}$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": "D",
+    "solution": "Amplitude $=|a|=3$."
+  },
+  {
+    "id": "MATH-TR-1213",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the minimum value of $y=-2\\sin\\,3x-2$?",
+    "options": [
+      "$-12$",
+      "$-2$",
+      "$-4$",
+      "$0$"
+    ],
+    "answer": "C",
+    "solution": "The function ranges over $[-4,0]$."
+  },
+  {
+    "id": "MATH-TR-1214",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $a=2$ cm, $b=8$ cm and the included angle $C=60^\\circ$. Find side $c$.",
+    "options": [
+      "$2\\sqrt{13}\\text{ cm}$",
+      "$52\\text{ cm}$",
+      "$10\\text{ cm}$",
+      "$2\\sqrt{21}\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Law of cosines: $c^2=a^2+b^2-2ab\\cos C=52$, so $c=2\\sqrt{13}$ cm."
+  },
+  {
+    "id": "MATH-TR-1216",
+    "topic": "Trigonometry",
+    "subtopic": "Inverse functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the principal value of $\\cot^{-1}\\left(0\\right)$.",
+    "options": [
+      "$\\pi$",
+      "$\\dfrac{\\pi}{2}$",
+      "$0$",
+      "$\\dfrac{\\pi}{6}$"
+    ],
+    "answer": "B",
+    "solution": "The principal range of $\\cot^{-1}$ gives $\\cot^{-1}(0)=\\dfrac{\\pi}{2}$."
+  },
+  {
+    "id": "MATH-TR-1217",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $a=12$ cm, $b=5$ cm and the included angle $C=90^\\circ$. Find side $c$.",
+    "options": [
+      "$13\\text{ cm}$",
+      "$169\\text{ cm}$",
+      "$\\sqrt{109}\\text{ cm}$",
+      "$17\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Law of cosines: $c^2=a^2+b^2-2ab\\cos C=169$, so $c=13$ cm."
+  },
+  {
+    "id": "MATH-TR-1220",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 7 cm and central angle $30^\\circ$. Find its area.",
+    "options": [
+      "$\\dfrac{49\\pi}{12}\\text{ cm}^2$",
+      "$\\dfrac{49\\pi}{6}\\text{ cm}^2$",
+      "$\\dfrac{7\\pi}{6}\\text{ cm}^2$",
+      "$\\dfrac{7\\pi}{12}\\text{ cm}^2$"
+    ],
+    "answer": "A",
+    "solution": "$A=\\dfrac12r^2\\theta=\\dfrac{49\\pi}{12}$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1221",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 3 cm and central angle $180^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{9\\pi}{2}\\text{ cm}$",
+      "$3\\pi\\text{ cm}$",
+      "$\\dfrac{3\\pi}{2}\\text{ cm}$",
+      "$9\\pi\\text{ cm}$"
+    ],
+    "answer": "B",
+    "solution": "$s=r\\theta=3\\cdot\\pi=3\\pi$ cm."
+  },
+  {
+    "id": "MATH-TR-1224",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 6 cm and central angle $90^\\circ$. Find its area.",
+    "options": [
+      "$18\\pi\\text{ cm}^2$",
+      "$\\dfrac{9\\pi}{2}\\text{ cm}^2$",
+      "$9\\pi\\text{ cm}^2$",
+      "$3\\pi\\text{ cm}^2$"
+    ],
+    "answer": "C",
+    "solution": "$A=\\dfrac12r^2\\theta=9\\pi$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1228",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A pole 9 m high casts a shadow when the angle of elevation of the sun is $30^\\circ$. Find the length of the shadow.",
+    "options": [
+      "$9\\sqrt{3}\\text{ m}$",
+      "$18\\sqrt{3}\\text{ m}$",
+      "$3\\sqrt{3}\\text{ m}$",
+      "$18\\text{ m}$"
+    ],
+    "answer": "A",
+    "solution": "Shadow $=\\dfrac{h}{\\tan\\theta}=9\\sqrt{3}$ m."
+  },
+  {
+    "id": "MATH-TR-1229",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 15 cm and central angle $135^\\circ$. Find its area.",
+    "options": [
+      "$\\dfrac{45\\pi}{4}\\text{ cm}^2$",
+      "$\\dfrac{675\\pi}{16}\\text{ cm}^2$",
+      "$\\dfrac{675\\pi}{4}\\text{ cm}^2$",
+      "$\\dfrac{675\\pi}{8}\\text{ cm}^2$"
+    ],
+    "answer": "D",
+    "solution": "$A=\\dfrac12r^2\\theta=\\dfrac{675\\pi}{8}$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1230",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The sides of a triangle are $a=8$, $b=15$ and $c=17$. Find the angle opposite to side $c$.",
+    "options": [
+      "$90^\\circ$",
+      "$120^\\circ$",
+      "$60^\\circ$",
+      "$150^\\circ$"
+    ],
+    "answer": "A",
+    "solution": "$\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}=0$, so $C=90^\\circ$."
+  },
+  {
+    "id": "MATH-TR-1236",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the minimum value of $y=-2\\sin\\,\\dfrac{x}{2}+1$?",
+    "options": [
+      "$1$",
+      "$-1$",
+      "$2$",
+      "$0$"
+    ],
+    "answer": "B",
+    "solution": "The function ranges over $[-1,3]$."
+  },
+  {
+    "id": "MATH-TR-1239",
+    "topic": "Trigonometry",
+    "subtopic": "Inverse functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the principal value of $\\cos^{-1}\\left(1\\right)$.",
+    "options": [
+      "$\\dfrac{2\\pi}{3}$",
+      "$\\dfrac{\\pi}{3}$",
+      "$\\dfrac{\\pi}{2}$",
+      "$0$"
+    ],
+    "answer": "D",
+    "solution": "The principal range of $\\cos^{-1}$ gives $\\cos^{-1}(1)=0$."
+  },
+  {
+    "id": "MATH-TR-1240",
+    "topic": "Trigonometry",
+    "subtopic": "Compound & multiple angles",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Which of the following equals $\\sin^2\\theta$?",
+    "options": [
+      "$\\dfrac{1+\\cos2\\theta}{2}$",
+      "$\\dfrac{1-\\sin2\\theta}{2}$",
+      "$\\dfrac{1-\\cos2\\theta}{2}$",
+      "$1-\\cos2\\theta$"
+    ],
+    "answer": "C",
+    "solution": "Standard trigonometric identity."
+  },
+  {
+    "id": "MATH-TR-1243",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 9 cm and central angle $150^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{135\\pi}{2}\\text{ cm}$",
+      "$15\\pi\\text{ cm}$",
+      "$\\dfrac{15\\pi}{2}\\text{ cm}$",
+      "$\\dfrac{15\\pi}{4}\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "$s=r\\theta=9\\cdot\\dfrac{5\\pi}{6}=\\dfrac{15\\pi}{2}$ cm."
+  },
+  {
+    "id": "MATH-TR-1244",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the minimum value of $-9\\sin x+40\\cos x$.",
+    "options": [
+      "$360$",
+      "$49$",
+      "$41$",
+      "$-41$"
+    ],
+    "answer": "D",
+    "solution": "$a\\sin x+b\\cos x$ has extreme values $\\pm\\sqrt{a^2+b^2}=\\pm41$."
+  },
+  {
+    "id": "MATH-TR-1245",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 17 cm and central angle $90^\\circ$. Find its area.",
+    "options": [
+      "$\\dfrac{289\\pi}{2}\\text{ cm}^2$",
+      "$\\dfrac{289\\pi}{8}\\text{ cm}^2$",
+      "$\\dfrac{289\\pi}{4}\\text{ cm}^2$",
+      "$\\dfrac{17\\pi}{2}\\text{ cm}^2$"
+    ],
+    "answer": "C",
+    "solution": "$A=\\dfrac12r^2\\theta=\\dfrac{289\\pi}{4}$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1246",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A kite is flying at a height of 30 m above the ground. If the string makes an angle of $45^\\circ$ with the horizontal ground, find the length of the string.",
+    "options": [
+      "$30\\sqrt{2}\\text{ m}$",
+      "$15\\sqrt{2}\\text{ m}$",
+      "$60\\sqrt{2}\\text{ m}$",
+      "$30\\text{ m}$"
+    ],
+    "answer": "A",
+    "solution": "String $=\\dfrac{h}{\\sin\\theta}=30\\sqrt{2}$ m."
+  },
+  {
+    "id": "MATH-TR-1253",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Simplify $(1-\\sin^2\\theta)\\sec^2\\theta$.",
+    "options": [
+      "$\\sin^2\\theta$",
+      "$\\tan\\theta$",
+      "$1$",
+      "$2\\csc\\theta$"
+    ],
+    "answer": "C",
+    "solution": "Rewrite using $\\sin^2\\theta+\\cos^2\\theta=1$ and the ratio identities."
+  },
+  {
+    "id": "MATH-TR-1254",
+    "topic": "Trigonometry",
+    "subtopic": "Compound angles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $\\tan A=1$ and $\\tan B=\\dfrac{5}{6}$, find $\\tan(A+B)$.",
+    "options": [
+      "$\\dfrac{1}{6}$",
+      "$1$",
+      "$11$",
+      "$\\dfrac{5}{6}$"
+    ],
+    "answer": "C",
+    "solution": "$\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}=11$."
+  },
+  {
+    "id": "MATH-TR-1257",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 24 cm and central angle $270^\\circ$. Find its area.",
+    "options": [
+      "$864\\pi\\text{ cm}^2$",
+      "$432\\pi\\text{ cm}^2$",
+      "$36\\pi\\text{ cm}^2$",
+      "$18\\pi\\text{ cm}^2$"
+    ],
+    "answer": "B",
+    "solution": "$A=\\dfrac12r^2\\theta=432\\pi$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1258",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Simplify $\\sec^2\\theta-\\tan^2\\theta$.",
+    "options": [
+      "$1$",
+      "$\\csc\\theta$",
+      "$\\csc^2\\theta$",
+      "$2\\sec\\theta$"
+    ],
+    "answer": "A",
+    "solution": "Rewrite using $\\sin^2\\theta+\\cos^2\\theta=1$ and the ratio identities."
+  },
+  {
+    "id": "MATH-TR-1260",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 19 cm and central angle $120^\\circ$. Find its area.",
+    "options": [
+      "$\\dfrac{722\\pi}{3}\\text{ cm}^2$",
+      "$\\dfrac{361\\pi}{3}\\text{ cm}^2$",
+      "$\\dfrac{38\\pi}{3}\\text{ cm}^2$",
+      "$\\dfrac{19\\pi}{3}\\text{ cm}^2$"
+    ],
+    "answer": "B",
+    "solution": "$A=\\dfrac12r^2\\theta=\\dfrac{361\\pi}{3}$ cm$^2$."
+  }
+]

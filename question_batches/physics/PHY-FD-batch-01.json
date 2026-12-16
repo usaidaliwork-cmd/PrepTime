@@ -1,0 +1,322 @@
+[
+  {
+    "id": "PHY-FD-2001",
+    "topic": "Fluid Dynamics",
+    "subtopic": "equation of continuity",
+    "difficulty": "easy",
+    "style": "Numerical calculation",
+    "question": "Water flows at 2 m/s through a pipe of cross-section 4 cm², which then narrows to 1 cm². What is its speed in the narrow part?",
+    "options": [
+      "0.5 m/s",
+      "8 m/s",
+      "4 m/s",
+      "2 m/s"
+    ],
+    "answer": "B",
+    "solution": "Continuity: A₁v₁ = A₂v₂ (the same volume passes each second).\nv₂ = 4 × 2 ÷ 1 = 8 m/s. The fluid speeds up where the pipe is narrow."
+  },
+  {
+    "id": "PHY-FD-2002",
+    "topic": "Fluid Dynamics",
+    "subtopic": "equation of continuity",
+    "difficulty": "medium",
+    "style": "Proportional reasoning",
+    "question": "The radius of a pipe carrying water is halved at a narrow section. The speed of the water there becomes",
+    "options": [
+      "4 times",
+      "2 times",
+      "half",
+      "8 times"
+    ],
+    "answer": "A",
+    "solution": "Area A = πr², so halving r divides A by 4.\nAv is constant, so v becomes 4 times. (2 times forgets that area goes with r².)"
+  },
+  {
+    "id": "PHY-FD-2003",
+    "topic": "Fluid Dynamics",
+    "subtopic": "volume flow rate",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Water flows at 3 m/s through a pipe of cross-section 0.02 m². What volume flows through it each second?",
+    "options": [
+      "150 m³/s",
+      "0.0067 m³/s",
+      "6 m³/s",
+      "0.06 m³/s"
+    ],
+    "answer": "D",
+    "solution": "Volume flow rate = Av.\n= 0.02 × 3 = 0.06 m³ per second (60 litres per second)."
+  },
+  {
+    "id": "PHY-FD-2004",
+    "topic": "Fluid Dynamics",
+    "subtopic": "Torricelli's theorem",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "Water comes out of a small hole 5 m below the water surface in a large open tank. With what speed does it leave the hole? (g = 10 m/s²)",
+    "options": [
+      "100 m/s",
+      "50 m/s",
+      "10 m/s",
+      "5 m/s"
+    ],
+    "answer": "C",
+    "solution": "Torricelli: v = √(2gh), the same speed as a body falling freely through h.\nv = √(2 × 10 × 5) = √100 = 10 m/s."
+  },
+  {
+    "id": "PHY-FD-2005",
+    "topic": "Fluid Dynamics",
+    "subtopic": "Torricelli's theorem",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A large open tank has a small hole in its side 1.8 m below the water surface and 0.8 m above the ground. How far from the tank does the jet hit the ground? (g = 10 m/s²)",
+    "options": [
+      "1.2 m",
+      "2.4 m",
+      "4.8 m",
+      "6 m"
+    ],
+    "answer": "B",
+    "solution": "Exit speed (horizontal): v = √(2 × 10 × 1.8) = √36 = 6 m/s.\nTime to fall 0.8 m: 0.8 = 5t², t = 0.4 s.\nDistance = 6 × 0.4 = 2.4 m."
+  },
+  {
+    "id": "PHY-FD-2006",
+    "topic": "Fluid Dynamics",
+    "subtopic": "Stokes' law",
+    "difficulty": "medium",
+    "style": "Formula recall",
+    "question": "Stokes' law gives the drag force on a small sphere of radius r moving slowly at speed v through a fluid of viscosity η as",
+    "options": [
+      "F = 6πηrv",
+      "F = 6πηr²v",
+      "F = 4πηrv²",
+      "F = ηrv/6π"
+    ],
+    "answer": "A",
+    "solution": "Stokes' law: F = 6πηrv. The drag grows in direct proportion to the radius and to the speed (for slow, smooth flow)."
+  },
+  {
+    "id": "PHY-FD-2007",
+    "topic": "Fluid Dynamics",
+    "subtopic": "terminal velocity",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "A small sphere falls through oil and reaches terminal velocity v. A sphere of the same material with twice the radius would reach a terminal velocity of",
+    "options": [
+      "2v",
+      "v/2",
+      "8v",
+      "4v"
+    ],
+    "answer": "D",
+    "solution": "At terminal velocity weight (minus upthrust) balances drag: (4/3)πr³(ρ − σ)g = 6πηrv.\nSo v ∝ r². Doubling r gives 4v."
+  },
+  {
+    "id": "PHY-FD-2008",
+    "topic": "Fluid Dynamics",
+    "subtopic": "Bernoulli's equation",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Water (density 1000 kg/m³) flows along a horizontal pipe. Its speed rises from 2 m/s to 4 m/s where the pipe narrows. By how much does the pressure fall?",
+    "options": [
+      "2000 Pa",
+      "8000 Pa",
+      "6000 Pa",
+      "1000 Pa"
+    ],
+    "answer": "C",
+    "solution": "Horizontal pipe, so Bernoulli gives P₁ + ½ρv₁² = P₂ + ½ρv₂².\nP₁ − P₂ = ½ × 1000 × (16 − 4) = 500 × 12 = 6000 Pa.\n(2000 Pa uses (4 − 2)² instead of 4² − 2².)"
+  },
+  {
+    "id": "PHY-FD-2009",
+    "topic": "Fluid Dynamics",
+    "subtopic": "Bernoulli's principle",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "When air blows fast over the top of a sheet of paper, the paper rises. This is because",
+    "options": [
+      "faster-moving air has higher pressure",
+      "faster-moving air has lower pressure",
+      "the air is heated",
+      "air has no viscosity"
+    ],
+    "answer": "B",
+    "solution": "Bernoulli's principle: where a fluid moves faster, its pressure is lower.\nThe still air under the paper is at higher pressure than the fast air above, so the paper is pushed up. Aeroplane wings work the same way."
+  },
+  {
+    "id": "PHY-FD-2010",
+    "topic": "Fluid Dynamics",
+    "subtopic": "pressure in a liquid",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the pressure due to the water alone at a depth of 10 m in a lake? (density 1000 kg/m³, g = 10 m/s²)",
+    "options": [
+      "1 × 10⁵ Pa",
+      "1 × 10⁴ Pa",
+      "100 Pa",
+      "1 × 10⁶ Pa"
+    ],
+    "answer": "A",
+    "solution": "P = ρgh.\nP = 1000 × 10 × 10 = 1 × 10⁵ Pa, about one atmosphere."
+  },
+  {
+    "id": "PHY-FD-2011",
+    "topic": "Fluid Dynamics",
+    "subtopic": "hydraulic press",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In a hydraulic press the small piston has area 0.01 m² and the large piston 0.5 m². A force of 100 N is applied to the small piston. What force acts on the large piston?",
+    "options": [
+      "2 N",
+      "50 N",
+      "500 N",
+      "5000 N"
+    ],
+    "answer": "D",
+    "solution": "Pascal's law: the pressure is the same on both pistons, F₁/A₁ = F₂/A₂.\nF₂ = 100 × 0.5 ÷ 0.01 = 5000 N."
+  },
+  {
+    "id": "PHY-FD-2012",
+    "topic": "Fluid Dynamics",
+    "subtopic": "floating bodies",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "A block of wood of density 600 kg/m³ floats in water (density 1000 kg/m³). What fraction of its volume is under water?",
+    "options": [
+      "0.4",
+      "0.6 of its mass",
+      "0.6",
+      "1"
+    ],
+    "answer": "C",
+    "solution": "Floating: weight = upthrust, so ρ_wood V g = ρ_water V_sub g.\nV_sub/V = 600/1000 = 0.6. The other 0.4 stays above the surface."
+  },
+  {
+    "id": "PHY-FD-2013",
+    "topic": "Fluid Dynamics",
+    "subtopic": "apparent weight",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A 2 kg block of volume 1 × 10⁻³ m³ hangs from a spring balance, fully under water (density 1000 kg/m³). What does the balance read? (g = 10 m/s²)",
+    "options": [
+      "20 N",
+      "10 N",
+      "30 N",
+      "0 N"
+    ],
+    "answer": "B",
+    "solution": "Weight = 2 × 10 = 20 N.\nUpthrust = ρVg = 1000 × 10⁻³ × 10 = 10 N.\nReading = 20 − 10 = 10 N."
+  },
+  {
+    "id": "PHY-FD-2014",
+    "topic": "Fluid Dynamics",
+    "subtopic": "streamline flow",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "Which statement about streamline (laminar) flow is correct?",
+    "options": [
+      "streamlines never cross each other",
+      "the velocity at a point keeps changing randomly",
+      "fluid layers mix violently",
+      "it happens only at very high speeds"
+    ],
+    "answer": "A",
+    "solution": "In streamline flow every particle passing a given point has the same velocity, so the paths (streamlines) are smooth and never cross.\nRandom changes and mixing describe turbulent flow, which sets in at high speeds."
+  },
+  {
+    "id": "PHY-FD-2015",
+    "topic": "Fluid Dynamics",
+    "subtopic": "terminal velocity",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Eight identical raindrops, each falling at terminal velocity v, join to form one big drop. What is the terminal velocity of the big drop?",
+    "options": [
+      "8v",
+      "2v",
+      "16v",
+      "4v"
+    ],
+    "answer": "D",
+    "solution": "Volume is conserved: (4/3)πR³ = 8 × (4/3)πr³, so R = 2r.\nTerminal velocity ∝ radius², so it becomes 2² × v = 4v."
+  },
+  {
+    "id": "PHY-FD-2016",
+    "topic": "Fluid Dynamics",
+    "subtopic": "ideal fluid",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "Bernoulli's equation in its simple form assumes the fluid is",
+    "options": [
+      "compressible and viscous",
+      "turbulent",
+      "incompressible and non-viscous, in steady flow",
+      "at rest only"
+    ],
+    "answer": "C",
+    "solution": "The simple Bernoulli equation comes from conservation of energy for an ideal fluid: incompressible (constant density), non-viscous (no energy lost to friction) and in steady, streamline flow."
+  },
+  {
+    "id": "PHY-FD-2017",
+    "topic": "Fluid Dynamics",
+    "subtopic": "viscosity",
+    "difficulty": "easy",
+    "style": "Formula recall",
+    "question": "The SI unit of the coefficient of viscosity is",
+    "options": [
+      "N m",
+      "Pa s",
+      "N s m",
+      "kg m s⁻¹"
+    ],
+    "answer": "B",
+    "solution": "From F = 6πηrv: η = F/(rv), unit N ÷ (m × m s⁻¹) = N s m⁻², which is Pa s."
+  },
+  {
+    "id": "PHY-FD-2018",
+    "topic": "Fluid Dynamics",
+    "subtopic": "volume flow rate",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "Water flows at 0.5 m/s from a hose of cross-section 2 cm². How long does it take to fill a 10 litre bucket?",
+    "options": [
+      "100 s",
+      "10 s",
+      "1000 s",
+      "50 s"
+    ],
+    "answer": "A",
+    "solution": "Flow rate = Av = 2 × 10⁻⁴ m² × 0.5 m/s = 1 × 10⁻⁴ m³/s.\n10 litres = 0.01 m³, so time = 0.01 ÷ 10⁻⁴ = 100 s."
+  },
+  {
+    "id": "PHY-FD-2019",
+    "topic": "Fluid Dynamics",
+    "subtopic": "Torricelli's theorem",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "Water flows out of a hole near the bottom of a tank. As the tank empties, the depth of water above the hole falls to one quarter of its starting value. The speed of the jet becomes",
+    "options": [
+      "one quarter",
+      "one sixteenth",
+      "unchanged",
+      "half"
+    ],
+    "answer": "D",
+    "solution": "v = √(2gh), so v ∝ √h.\nh becomes h/4, so v becomes √(1/4) = ½ of its starting value."
+  },
+  {
+    "id": "PHY-FD-2020",
+    "topic": "Fluid Dynamics",
+    "subtopic": "Bernoulli's equation",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "Wind blows at 20 m/s over a flat roof while the air inside the house is still. What is the pressure difference across the roof? (density of air = 1.2 kg/m³)",
+    "options": [
+      "480 Pa",
+      "24 Pa",
+      "240 Pa",
+      "12 Pa"
+    ],
+    "answer": "C",
+    "solution": "Bernoulli: ΔP = ½ρv² (the still air inside has the higher pressure).\nΔP = ½ × 1.2 × 400 = 240 Pa, pushing the roof upward. (480 Pa forgets the ½.)"
+  }
+]

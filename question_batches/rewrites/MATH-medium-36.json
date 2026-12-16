@@ -1,0 +1,226 @@
+[
+  {
+    "id": "MATH-TR-1147",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "From a point 3 m from the foot of a tower, the angle of elevation of its top is $30^\\circ$. Find the height of the tower.",
+    "options": [
+      "$\\sqrt{3}\\text{ m}$",
+      "$\\dfrac{3}{2}\\text{ m}$",
+      "$2\\sqrt{3}\\text{ m}$",
+      "$\\dfrac{3\\sqrt{3}}{2}\\text{ m}$"
+    ],
+    "answer": "A",
+    "solution": "The height is opposite the angle and the distance is adjacent, so $\\tan30^\\circ=\\dfrac{h}{3}$.\n$h=3\\tan30^\\circ=3\\times\\dfrac{1}{\\sqrt{3}}=\\sqrt{3}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1151",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 23 cm and central angle $270^\\circ$. Find its area.",
+    "options": [
+      "$\\dfrac{1587\\pi}{2}\\text{ cm}^2$",
+      "$\\dfrac{69\\pi}{4}\\text{ cm}^2$",
+      "$\\dfrac{69\\pi}{2}\\text{ cm}^2$",
+      "$\\dfrac{1587\\pi}{4}\\text{ cm}^2$"
+    ],
+    "answer": "D",
+    "solution": "Convert the angle to radians: $270^\\circ=\\dfrac{3\\pi}{2}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times529\\times\\dfrac{3\\pi}{2}=\\dfrac{1587\\pi}{4}\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1159",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the area of a triangle with two sides $13$ cm and $9$ cm enclosing an angle of $60^\\circ$.",
+    "options": [
+      "$\\dfrac{117\\sqrt{3}}{4}\\text{ cm}^2$",
+      "$\\dfrac{117}{2}\\text{ cm}^2$",
+      "$\\dfrac{117}{4}\\text{ cm}^2$",
+      "$\\dfrac{117\\sqrt{3}}{2}\\text{ cm}^2$"
+    ],
+    "answer": "A",
+    "solution": "Area of a triangle from two sides and the angle between them: $\\Delta=\\dfrac12ab\\sin C$.\n$\\Delta=\\dfrac12\\times13\\times9\\times\\dfrac{\\sqrt{3}}{2}=\\dfrac{117\\sqrt{3}}{4}\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1166",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 21 cm and central angle $45^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{21\\pi}{8}\\text{ cm}$",
+      "$\\dfrac{21\\pi}{2}\\text{ cm}$",
+      "$\\dfrac{21\\pi}{4}\\text{ cm}$",
+      "$\\dfrac{441\\pi}{4}\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "Arc length uses the angle in radians: $45^\\circ=45\\times\\dfrac{\\pi}{180}=\\dfrac{\\pi}{4}$.\n$l=r\\theta=21\\times\\dfrac{\\pi}{4}=\\dfrac{21\\pi}{4}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1170",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 13 cm and central angle $30^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{169\\pi}{12}\\text{ cm}$",
+      "$\\dfrac{13\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{13\\pi}{6}\\text{ cm}$",
+      "$\\dfrac{13\\pi}{12}\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "Arc length uses the angle in radians: $30^\\circ=30\\times\\dfrac{\\pi}{180}=\\dfrac{\\pi}{6}$.\n$l=r\\theta=13\\times\\dfrac{\\pi}{6}=\\dfrac{13\\pi}{6}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1171",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "From a point 60 m from the foot of a tower, the angle of elevation of its top is $60^\\circ$. Find the height of the tower.",
+    "options": [
+      "$60\\sqrt{3}\\text{ m}$",
+      "$20\\sqrt{3}\\text{ m}$",
+      "$30\\text{ m}$",
+      "$120\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "A",
+    "solution": "The height is opposite the angle and the distance is adjacent, so $\\tan60^\\circ=\\dfrac{h}{60}$.\n$h=60\\tan60^\\circ=60\\times\\sqrt{3}=60\\sqrt{3}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1174",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 18 cm and central angle $120^\\circ$. Find its area.",
+    "options": [
+      "$108\\pi\\text{ cm}^2$",
+      "$216\\pi\\text{ cm}^2$",
+      "$54\\pi\\text{ cm}^2$",
+      "$12\\pi\\text{ cm}^2$"
+    ],
+    "answer": "A",
+    "solution": "Convert the angle to radians: $120^\\circ=\\dfrac{2\\pi}{3}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times324\\times\\dfrac{2\\pi}{3}=108\\pi\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1178",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the area of a triangle with two sides $4$ cm and $12$ cm enclosing an angle of $90^\\circ$.",
+    "options": [
+      "$8\\text{ cm}^2$",
+      "$0\\text{ cm}^2$",
+      "$24\\text{ cm}^2$",
+      "$48\\text{ cm}^2$"
+    ],
+    "answer": "C",
+    "solution": "Area of a triangle from two sides and the angle between them: $\\Delta=\\dfrac12ab\\sin C$.\n$\\Delta=\\dfrac12\\times4\\times12\\times1=24\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1179",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "From a point 60 m from the foot of a tower, the angle of elevation of its top is $30^\\circ$. Find the height of the tower.",
+    "options": [
+      "$20\\sqrt{3}\\text{ m}$",
+      "$60\\sqrt{3}\\text{ m}$",
+      "$30\\sqrt{3}\\text{ m}$",
+      "$40\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "A",
+    "solution": "The height is opposite the angle and the distance is adjacent, so $\\tan30^\\circ=\\dfrac{h}{60}$.\n$h=60\\tan30^\\circ=60\\times\\dfrac{1}{\\sqrt{3}}=20\\sqrt{3}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1184",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the area of a triangle with two sides $9$ cm and $14$ cm enclosing an angle of $135^\\circ$.",
+    "options": [
+      "$-63\\sqrt{2}\\text{ cm}^2$",
+      "$-\\dfrac{63\\sqrt{2}}{2}\\text{ cm}^2$",
+      "$\\dfrac{23\\sqrt{2}}{4}\\text{ cm}^2$",
+      "$\\dfrac{63\\sqrt{2}}{2}\\text{ cm}^2$"
+    ],
+    "answer": "D",
+    "solution": "Area of a triangle from two sides and the angle between them: $\\Delta=\\dfrac12ab\\sin C$.\n$\\Delta=\\dfrac12\\times9\\times14\\times\\dfrac{\\sqrt{2}}{2}=\\dfrac{63\\sqrt{2}}{2}\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1185",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 12 cm and central angle $150^\\circ$. Find its area.",
+    "options": [
+      "$30\\pi\\text{ cm}^2$",
+      "$60\\pi\\text{ cm}^2$",
+      "$120\\pi\\text{ cm}^2$",
+      "$10\\pi\\text{ cm}^2$"
+    ],
+    "answer": "B",
+    "solution": "Convert the angle to radians: $150^\\circ=\\dfrac{5\\pi}{6}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times144\\times\\dfrac{5\\pi}{6}=60\\pi\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1193",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 4 cm and central angle $270^\\circ$. Find its area.",
+    "options": [
+      "$12\\pi\\text{ cm}^2$",
+      "$3\\pi\\text{ cm}^2$",
+      "$6\\pi\\text{ cm}^2$",
+      "$24\\pi\\text{ cm}^2$"
+    ],
+    "answer": "A",
+    "solution": "Convert the angle to radians: $270^\\circ=\\dfrac{3\\pi}{2}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times16\\times\\dfrac{3\\pi}{2}=12\\pi\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1195",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A pole 30 m high casts a shadow when the angle of elevation of the sun is $30^\\circ$. Find the length of the shadow.",
+    "options": [
+      "$15\\text{ m}$",
+      "$60\\text{ m}$",
+      "$30\\sqrt{3}\\text{ m}$",
+      "$10\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "C",
+    "solution": "The pole, its shadow and the sun's ray form a right triangle, with the angle $30^\\circ$ at the tip of the shadow.\n$\\tan30^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{30}{\\tan30^\\circ}=\\dfrac{30}{\\dfrac{1}{\\sqrt{3}}}=30\\sqrt{3}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1196",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A kite is flying at a height of 30 m above the ground. If the string makes an angle of $60^\\circ$ with the horizontal ground, find the length of the string.",
+    "options": [
+      "$15\\sqrt{3}\\text{ m}$",
+      "$30\\sqrt{3}\\text{ m}$",
+      "$20\\sqrt{3}\\text{ m}$",
+      "$40\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "C",
+    "solution": "The string is the hypotenuse and the height is opposite the angle: $\\sin60^\\circ=\\dfrac{30}{L}$.\n$L=\\dfrac{30}{\\sin60^\\circ}=\\dfrac{30}{\\dfrac{\\sqrt{3}}{2}}=20\\sqrt{3}\\text{ m}$."
+  }
+]

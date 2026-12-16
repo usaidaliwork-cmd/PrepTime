@@ -1,0 +1,4 @@
+{
+  "MATH-AG-1191": "Section formula for ratio $m:n=2:5$: $P=\\left(\\dfrac{mx_2+nx_1}{m+n},\\dfrac{my_2+ny_1}{m+n}\\right)$.\n$x=\\dfrac{2(0)+5(0)}{7}=0$, $y=\\dfrac{2(8)+5(3)}{7}=\\dfrac{31}{7}$.\nSo $P=(0,\\dfrac{31}{7})$.",
+  "MATH-BT-1007": "Write $1.02=1+0.02$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.02)^{4}\\approx1+4(0.02)=1.08=\\dfrac{27}{25}$."
+}

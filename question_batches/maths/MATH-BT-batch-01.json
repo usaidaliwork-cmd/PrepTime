@@ -1,0 +1,450 @@
+[
+  {
+    "id": "MATH-BT-2001",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Coefficient of a power",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Find the coefficient of $x^3$ in the expansion of $(1+x)^8$.",
+    "options": [
+      "$28$",
+      "$56$",
+      "$70$",
+      "$24$"
+    ],
+    "answer": "B",
+    "solution": "The term in $x^r$ of $(1+x)^n$ is ${}^nC_r\\,x^r$.\n${}^8C_3=\\dfrac{8\\cdot7\\cdot6}{3\\cdot2\\cdot1}=56$."
+  },
+  {
+    "id": "MATH-BT-2002",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Middle term",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the middle term of the expansion of $\\left(x+\\dfrac1x\\right)^8$.",
+    "options": [
+      "$70$",
+      "$56$",
+      "$70x$",
+      "$28$"
+    ],
+    "answer": "A",
+    "solution": "$n=8$ gives $9$ terms; the middle one is the $5$th, $T_5=T_{4+1}$.\n$T_5={}^8C_4\\,x^{4}\\left(\\dfrac1x\\right)^{4}=70$. The powers of $x$ cancel."
+  },
+  {
+    "id": "MATH-BT-2003",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Term independent of x",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the term independent of $x$ in the expansion of $\\left(x^2+\\dfrac1x\\right)^6$.",
+    "options": [
+      "$20$",
+      "$6$",
+      "$1$",
+      "$15$"
+    ],
+    "answer": "D",
+    "solution": "General term: ${}^6C_r\\,(x^2)^{6-r}\\left(\\dfrac1x\\right)^r={}^6C_r\\,x^{12-3r}$.\nIndependent of $x$: $12-3r=0$, so $r=4$, giving ${}^6C_4=15$."
+  },
+  {
+    "id": "MATH-BT-2004",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Sum of coefficients",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "What is the sum of all the coefficients in the expansion of $(1+x)^{10}$?",
+    "options": [
+      "$100$",
+      "$512$",
+      "$1024$",
+      "$11$"
+    ],
+    "answer": "C",
+    "solution": "The sum of the coefficients is the value of the expansion at $x=1$.\n$(1+1)^{10}=2^{10}=1024$."
+  },
+  {
+    "id": "MATH-BT-2005",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Sum of coefficients",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "What is the sum of all the coefficients in the expansion of $(2x-1)^7$?",
+    "options": [
+      "$128$",
+      "$1$",
+      "$-1$",
+      "$3^7$"
+    ],
+    "answer": "B",
+    "solution": "Put $x=1$: $(2-1)^7=1^7=1$.\n($3^7$ comes from adding the sizes of the coefficients and ignoring their signs.)"
+  },
+  {
+    "id": "MATH-BT-2006",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Number of terms",
+    "difficulty": "easy",
+    "style": "Formula recall",
+    "question": "When $(a+b)^{12}$ is fully expanded and like terms are collected, how many terms does it have?",
+    "options": [
+      "$13$",
+      "$12$",
+      "$24$",
+      "$6$"
+    ],
+    "answer": "A",
+    "solution": "$(a+b)^n$ has $n+1$ terms: the powers of $b$ run from $0$ to $n$.\nFor $n=12$: $13$ terms."
+  },
+  {
+    "id": "MATH-BT-2007",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Coefficient of a power",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Find the coefficient of $x^2$ in the expansion of $(1-2x)^5$.",
+    "options": [
+      "$-40$",
+      "$10$",
+      "$20$",
+      "$40$"
+    ],
+    "answer": "D",
+    "solution": "Term in $x^2$: ${}^5C_2(-2x)^2=10\\times4x^2=40x^2$.\nThe sign is $+$ because $(-2)^2$ is positive. ($10$ forgets the $2^2$.)"
+  },
+  {
+    "id": "MATH-BT-2008",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Product of expansions",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the coefficient of $x^5$ in the expansion of $(1+x)^5(1-x)^5$.",
+    "options": [
+      "$-10$",
+      "$10$",
+      "$0$",
+      "$1$"
+    ],
+    "answer": "C",
+    "solution": "Combine first: $(1+x)^5(1-x)^5=(1-x^2)^5$.\nThis contains only even powers of $x$, so the coefficient of $x^5$ is $0$."
+  },
+  {
+    "id": "MATH-BT-2009",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Negative index",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "The expansion of $(1+x)^{-1}$ for $|x|<1$ is",
+    "options": [
+      "$1+x+x^2+x^3+\\cdots$",
+      "$1-x+x^2-x^3+\\cdots$",
+      "$1-x$",
+      "$1+x$"
+    ],
+    "answer": "B",
+    "solution": "$(1+x)^{-1}=1+(-1)x+\\dfrac{(-1)(-2)}{2!}x^2+\\dfrac{(-1)(-2)(-3)}{3!}x^3+\\cdots=1-x+x^2-x^3+\\cdots$\nIt is an infinite series, valid only for $|x|<1$. ($1+x+x^2+\\cdots$ is $(1-x)^{-1}$.)"
+  },
+  {
+    "id": "MATH-BT-2010",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Fractional index",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the coefficient of $x^2$ in the expansion of $\\sqrt{1+x}$ for $|x|<1$.",
+    "options": [
+      "$-\\dfrac18$",
+      "$\\dfrac18$",
+      "$-\\dfrac14$",
+      "$\\dfrac12$"
+    ],
+    "answer": "A",
+    "solution": "$(1+x)^{1/2}$: the $x^2$ coefficient is $\\dfrac{n(n-1)}{2!}$ with $n=\\dfrac12$.\n$\\dfrac{\\frac12\\cdot\\left(-\\frac12\\right)}{2}=-\\dfrac18$. ($\\dfrac12$ is the coefficient of $x$.)"
+  },
+  {
+    "id": "MATH-BT-2011",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Approximation",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Using the binomial expansion up to the term in $x$, $\\sqrt{1.02}$ is approximately",
+    "options": [
+      "$1.02$",
+      "$1.04$",
+      "$1.001$",
+      "$1.01$"
+    ],
+    "answer": "D",
+    "solution": "$(1+x)^{1/2}\\approx1+\\dfrac{x}{2}$ for small $x$. Here $x=0.02$.\n$\\sqrt{1.02}\\approx1+0.01=1.01$. (Check: $1.01^2=1.0201$ ✓.)"
+  },
+  {
+    "id": "MATH-BT-2012",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Negative index",
+    "difficulty": "hard",
+    "style": "Pattern recognition",
+    "question": "For $|x|<1$, the coefficient of $x^n$ in the expansion of $(1-x)^{-2}$ is",
+    "options": [
+      "$n$",
+      "$2n$",
+      "$n+1$",
+      "$(-1)^n(n+1)$"
+    ],
+    "answer": "C",
+    "solution": "$(1-x)^{-2}=1+2x+3x^2+4x^3+\\cdots$ (all terms positive, since $(-2)(-x)$ gives $+$ each time).\nThe coefficient of $x^n$ is $n+1$."
+  },
+  {
+    "id": "MATH-BT-2013",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Sum of alternate coefficients",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find ${}^{10}C_1+{}^{10}C_3+{}^{10}C_5+{}^{10}C_7+{}^{10}C_9$.",
+    "options": [
+      "$1024$",
+      "$512$",
+      "$256$",
+      "$500$"
+    ],
+    "answer": "B",
+    "solution": "$x=1$ gives the sum of all coefficients: $2^{10}$. $x=-1$ gives (even ones) $-$ (odd ones) $=0$.\nSo the even and odd sums are equal, each $\\dfrac{2^{10}}{2}=2^9=512$."
+  },
+  {
+    "id": "MATH-BT-2014",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Greatest coefficient",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "What is the greatest coefficient in the expansion of $(1+x)^{10}$?",
+    "options": [
+      "$252$",
+      "$210$",
+      "$1024$",
+      "$120$"
+    ],
+    "answer": "A",
+    "solution": "For even $n$ the middle coefficient ${}^nC_{n/2}$ is the largest.\n${}^{10}C_5=\\dfrac{10\\cdot9\\cdot8\\cdot7\\cdot6}{120}=252$."
+  },
+  {
+    "id": "MATH-BT-2015",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Remainders",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "What is the remainder when $2^{30}$ is divided by $7$?",
+    "options": [
+      "$2$",
+      "$4$",
+      "$0$",
+      "$1$"
+    ],
+    "answer": "D",
+    "solution": "$2^{30}=(2^3)^{10}=8^{10}=(7+1)^{10}$.\nExpanding, every term except the last ($1^{10}=1$) contains a factor $7$, so the remainder is $1$."
+  },
+  {
+    "id": "MATH-BT-2016",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Divisibility by induction",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "What is the largest number that divides $n^3-n$ for every positive integer $n$?",
+    "options": [
+      "$3$",
+      "$2$",
+      "$6$",
+      "$24$"
+    ],
+    "answer": "C",
+    "solution": "$n^3-n=(n-1)n(n+1)$, a product of three consecutive integers, so it is always divisible by $2$ and by $3$, hence by $6$.\nAt $n=2$ it equals $6$ itself, so no larger number always works."
+  },
+  {
+    "id": "MATH-BT-2017",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Principle of induction",
+    "difficulty": "easy",
+    "style": "Conceptual",
+    "question": "In a proof by mathematical induction, after showing a statement is true for $n=1$, the next step is to show that",
+    "options": [
+      "it is true for $n=2$",
+      "if it is true for $n=k$, then it is true for $n=k+1$",
+      "it is true for all $n$ directly",
+      "it is false for $n=0$"
+    ],
+    "answer": "B",
+    "solution": "Induction has two steps: the base case ($n=1$) and the inductive step: truth for $n=k$ implies truth for $n=k+1$.\nTogether these make the statement true for every positive integer, like a row of falling dominoes."
+  },
+  {
+    "id": "MATH-BT-2018",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Sums by induction",
+    "difficulty": "medium",
+    "style": "Formula recall",
+    "question": "The sum of the first $n$ odd numbers, $1+3+5+\\cdots+(2n-1)$, equals",
+    "options": [
+      "$n^2$",
+      "$2n^2$",
+      "$n(n+1)$",
+      "$\\dfrac{n(n+1)}{2}$"
+    ],
+    "answer": "A",
+    "solution": "It is an arithmetic series with $n$ terms, first term $1$ and last term $2n-1$.\nSum $=\\dfrac{n}{2}(1+2n-1)=n^2$. (Check: $1+3+5=9=3^2$ ✓.)"
+  },
+  {
+    "id": "MATH-BT-2019",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Sums by induction",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "Find $1^2+2^2+3^2+\\cdots+10^2$.",
+    "options": [
+      "$330$",
+      "$3025$",
+      "$55$",
+      "$385$"
+    ],
+    "answer": "D",
+    "solution": "$\\sum k^2=\\dfrac{n(n+1)(2n+1)}{6}$.\nFor $n=10$: $\\dfrac{10\\cdot11\\cdot21}{6}=385$. ($55$ is $\\sum k$ and $3025$ is $\\sum k^3$.)"
+  },
+  {
+    "id": "MATH-BT-2020",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Sums by induction",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "Find $1^3+2^3+3^3+4^3+5^3$.",
+    "options": [
+      "$55$",
+      "$125$",
+      "$225$",
+      "$15$"
+    ],
+    "answer": "C",
+    "solution": "$\\sum k^3=\\left[\\dfrac{n(n+1)}{2}\\right]^2$, the square of $\\sum k$.\nFor $n=5$: $15^2=225$."
+  },
+  {
+    "id": "MATH-BT-2021",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Powers in each term",
+    "difficulty": "easy",
+    "style": "Conceptual",
+    "question": "In every term of the expansion of $(a+b)^6$, the power of $a$ plus the power of $b$ equals",
+    "options": [
+      "$7$",
+      "$6$",
+      "$12$",
+      "$3$"
+    ],
+    "answer": "B",
+    "solution": "Each term is ${}^6C_r\\,a^{6-r}b^r$: the powers $(6-r)+r$ always add to $6$.\n($7$ is the number of terms, not the sum of the powers.)"
+  },
+  {
+    "id": "MATH-BT-2022",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Particular term",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the 6th term in the expansion of $(2x-1)^8$.",
+    "options": [
+      "$-448x^3$",
+      "$448x^3$",
+      "$-56x^3$",
+      "$-1792x^3$"
+    ],
+    "answer": "A",
+    "solution": "$T_6=T_{5+1}={}^8C_5\\,(2x)^{3}(-1)^5$.\n$=56\\times8x^3\\times(-1)=-448x^3$. ($-56x^3$ forgets $2^3$.)"
+  },
+  {
+    "id": "MATH-BT-2023",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Finding n",
+    "difficulty": "hard",
+    "style": "Reverse / find the parameter",
+    "question": "In the expansion of $(1+x)^n$ the coefficients of $x^2$ and $x^3$ are equal. Find $n$.",
+    "options": [
+      "$6$",
+      "$4$",
+      "$3$",
+      "$5$"
+    ],
+    "answer": "D",
+    "solution": "${}^nC_2={}^nC_3$, and ${}^nC_r={}^nC_{n-r}$, so $2+3=n$, i.e. $n=5$.\n(Check: ${}^5C_2={}^5C_3=10$ ✓.)"
+  },
+  {
+    "id": "MATH-BT-2024",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Approximation",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Using the first three terms of the binomial expansion, $(1.01)^{10}$ is approximately",
+    "options": [
+      "$1.1$",
+      "$1.01$",
+      "$1.1045$",
+      "$1.21$"
+    ],
+    "answer": "C",
+    "solution": "$(1+x)^{10}\\approx1+10x+45x^2$ with $x=0.01$.\n$=1+0.1+0.0045=1.1045$. (Two terms give only $1.1$.)"
+  },
+  {
+    "id": "MATH-BT-2025",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Divisibility",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "For every positive integer $n$, $4^n-1$ is divisible by",
+    "options": [
+      "$4$",
+      "$3$",
+      "$5$",
+      "$8$"
+    ],
+    "answer": "B",
+    "solution": "$4^n=(3+1)^n=1+{}^nC_1\\,3+{}^nC_2\\,3^2+\\cdots$, so $4^n-1$ is a sum of multiples of $3$.\n(Check: $n=1$ gives $3$, $n=2$ gives $15$.)"
+  },
+  {
+    "id": "MATH-BT-2026",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Inequalities by induction",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "For which positive integers $n$ is $n!>2^n$?",
+    "options": [
+      "$n\\ge4$",
+      "$n\\ge1$",
+      "$n\\ge3$",
+      "$n\\ge5$"
+    ],
+    "answer": "A",
+    "solution": "$n=3$: $6<8$ ✗. $n=4$: $24>16$ ✓.\nInductive step: if $k!>2^k$ with $k\\ge4$, then $(k+1)!=(k+1)k!>2\\cdot2^k=2^{k+1}$ because $k+1>2$. So it holds for all $n\\ge4$."
+  },
+  {
+    "id": "MATH-BT-2027",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Product of expansions",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the coefficient of $x^4$ in the expansion of $(1+x+x^2)(1+x)^4$.",
+    "options": [
+      "$1$",
+      "$6$",
+      "$15$",
+      "$11$"
+    ],
+    "answer": "D",
+    "solution": "$(1+x)^4=1+4x+6x^2+4x^3+x^4$.\n$x^4$ comes from $1\\cdot x^4$, $x\\cdot4x^3$ and $x^2\\cdot6x^2$: $1+4+6=11$."
+  },
+  {
+    "id": "MATH-BT-2028",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Validity of an expansion",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "The binomial expansion of $(1-2x)^{-1/2}$ as an infinite series is valid for",
+    "options": [
+      "$|x|<1$",
+      "$|x|<2$",
+      "$|x|<\\dfrac12$",
+      "all real $x$"
+    ],
+    "answer": "C",
+    "solution": "An expansion of $(1+y)^n$ with $n$ not a positive integer needs $|y|<1$.\nHere $y=-2x$: $|2x|<1$, so $|x|<\\dfrac12$."
+  }
+]

@@ -1,0 +1,226 @@
+[
+  {
+    "id": "MATH-VC-1011",
+    "topic": "Vectors",
+    "subtopic": "Applications of vectors",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Points $A(2,2)$ and $B(10,4)$ are given. Find the position vector of the midpoint of $AB$.",
+    "options": [
+      "$12\\hat{i}+6\\hat{j}$",
+      "$3\\hat{i}+6\\hat{j}$",
+      "$6\\hat{i}+3\\hat{j}$",
+      "$8\\hat{i}+2\\hat{j}$"
+    ],
+    "answer": "C",
+    "solution": "Midpoint $=\\dfrac12(\\vec a+\\vec b)=6\\hat{i}+3\\hat{j}$."
+  },
+  {
+    "id": "MATH-VC-1013",
+    "topic": "Vectors",
+    "subtopic": "Applications of vectors",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Points $A(3,3)$ and $B(9,7)$ are given. Find the position vector of the midpoint of $AB$.",
+    "options": [
+      "$5\\hat{i}+6\\hat{j}$",
+      "$6\\hat{i}+4\\hat{j}$",
+      "$6\\hat{i}+5\\hat{j}$",
+      "$12\\hat{i}+10\\hat{j}$"
+    ],
+    "answer": "C",
+    "solution": "Midpoint $=\\dfrac12(\\vec a+\\vec b)=6\\hat{i}+5\\hat{j}$."
+  },
+  {
+    "id": "MATH-VC-1017",
+    "topic": "Vectors",
+    "subtopic": "Area using vectors",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the area of the parallelogram whose adjacent sides are $5\\hat{i}+4\\hat{j}$ and $2\\hat{j}$.",
+    "options": [
+      "$\\dfrac{1}{10}$",
+      "$-10$",
+      "$10$",
+      "$9$"
+    ],
+    "answer": "C",
+    "solution": "Area $=|\\vec a\\times\\vec b|=|5\\cdot2-4\\cdot0|=10$."
+  },
+  {
+    "id": "MATH-VC-1018",
+    "topic": "Vectors",
+    "subtopic": "Applications of vectors",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A force $\\vec F=5\\hat{i}+4\\hat{j}-\\hat{k}$ N displaces a body by $\\vec d=\\hat{i}+\\hat{j}+\\hat{k}$ m. Find the work done.",
+    "options": [
+      "$16$",
+      "$8$",
+      "$-8$",
+      "$7$"
+    ],
+    "answer": "B",
+    "solution": "$W=\\vec F\\cdot\\vec d=8$ J."
+  },
+  {
+    "id": "MATH-VC-1021",
+    "topic": "Vectors",
+    "subtopic": "Applications of vectors",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A force $\\vec F=-3\\hat{i}-\\hat{k}$ N displaces a body by $\\vec d=5\\hat{i}+5\\hat{j}+6\\hat{k}$ m. Find the work done.",
+    "options": [
+      "$-19$",
+      "$-42$",
+      "$-24$",
+      "$-21$"
+    ],
+    "answer": "D",
+    "solution": "$W=\\vec F\\cdot\\vec d=-21$ J."
+  },
+  {
+    "id": "MATH-VC-1027",
+    "topic": "Vectors",
+    "subtopic": "Applications of vectors",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A force $\\vec F=-3\\hat{i}+3\\hat{j}-3\\hat{k}$ N displaces a body by $\\vec d=3\\hat{i}+3\\hat{j}+6\\hat{k}$ m. Find the work done.",
+    "options": [
+      "$36$",
+      "$-18$",
+      "$-21$",
+      "$-54$"
+    ],
+    "answer": "B",
+    "solution": "$W=\\vec F\\cdot\\vec d=-18$ J."
+  },
+  {
+    "id": "MATH-VC-1033",
+    "topic": "Vectors",
+    "subtopic": "Applications of vectors",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Points $A(0,1)$ and $B(2,7)$ are given. Find the position vector of the midpoint of $AB$.",
+    "options": [
+      "$\\hat{i}+4\\hat{j}$",
+      "$2\\hat{i}+8\\hat{j}$",
+      "$2\\hat{i}+6\\hat{j}$",
+      "$4\\hat{i}+\\hat{j}$"
+    ],
+    "answer": "A",
+    "solution": "Midpoint $=\\dfrac12(\\vec a+\\vec b)=\\hat{i}+4\\hat{j}$."
+  },
+  {
+    "id": "MATH-VC-1035",
+    "topic": "Vectors",
+    "subtopic": "Applications of vectors",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Points $A(1,1)$ and $B(3,5)$ are given. Find the position vector of the midpoint of $AB$.",
+    "options": [
+      "$2\\hat{i}+4\\hat{j}$",
+      "$4\\hat{i}+6\\hat{j}$",
+      "$2\\hat{i}+3\\hat{j}$",
+      "$3\\hat{i}+2\\hat{j}$"
+    ],
+    "answer": "C",
+    "solution": "Midpoint $=\\dfrac12(\\vec a+\\vec b)=2\\hat{i}+3\\hat{j}$."
+  },
+  {
+    "id": "MATH-VC-1037",
+    "topic": "Vectors",
+    "subtopic": "Area using vectors",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the area of the triangle whose adjacent sides are $6\\hat{i}+3\\hat{j}$ and $5\\hat{j}$.",
+    "options": [
+      "$\\dfrac{1}{15}$",
+      "$12$",
+      "$14$",
+      "$15$"
+    ],
+    "answer": "D",
+    "solution": "Area $=\\dfrac12|\\vec a\\times\\vec b|=15$."
+  },
+  {
+    "id": "MATH-VC-1049",
+    "topic": "Vectors",
+    "subtopic": "Applications of vectors",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Two perpendicular forces of 3 N and 4 N act on a particle. Find the magnitude of the resultant.",
+    "options": [
+      "$10$",
+      "$-5$",
+      "$15$",
+      "$5$"
+    ],
+    "answer": "D",
+    "solution": "$R=\\sqrt{3^2+4^2}=5$ N."
+  },
+  {
+    "id": "MATH-VC-1063",
+    "topic": "Vectors",
+    "subtopic": "Applications of vectors",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A force $\\vec F=\\hat{j}+4\\hat{k}$ N displaces a body by $\\vec d=4\\hat{i}+2\\hat{j}+\\hat{k}$ m. Find the work done.",
+    "options": [
+      "$4$",
+      "$6$",
+      "$18$",
+      "$\\dfrac{1}{6}$"
+    ],
+    "answer": "B",
+    "solution": "$W=\\vec F\\cdot\\vec d=6$ J."
+  },
+  {
+    "id": "MATH-VC-1070",
+    "topic": "Vectors",
+    "subtopic": "Applications of vectors",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Two perpendicular forces of 6 N and 8 N act on a particle. Find the magnitude of the resultant.",
+    "options": [
+      "$13$",
+      "$30$",
+      "$10$",
+      "$7$"
+    ],
+    "answer": "C",
+    "solution": "$R=\\sqrt{6^2+8^2}=10$ N."
+  },
+  {
+    "id": "MATH-VC-1081",
+    "topic": "Vectors",
+    "subtopic": "Unit vectors and projections",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the unit vector in the direction of $4\\hat{i}+4\\hat{j}+7\\hat{k}$.",
+    "options": [
+      "$9(4\\hat{i}+4\\hat{j}+7\\hat{k})$",
+      "$\\dfrac{1}{9}(4\\hat{i}+4\\hat{j}+7\\hat{k})$",
+      "$\\dfrac{1}{15}(4\\hat{i}+4\\hat{j}+7\\hat{k})$",
+      "$\\dfrac{1}{81}(4\\hat{i}+4\\hat{j}+7\\hat{k})$"
+    ],
+    "answer": "B",
+    "solution": "Divide by the magnitude $9$."
+  },
+  {
+    "id": "MATH-VC-1086",
+    "topic": "Vectors",
+    "subtopic": "Applications of vectors",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Points $A(3,0)$ and $B(9,4)$ are given. Find the position vector of the midpoint of $AB$.",
+    "options": [
+      "$2\\hat{i}+6\\hat{j}$",
+      "$6\\hat{i}+4\\hat{j}$",
+      "$6\\hat{i}+2\\hat{j}$",
+      "$12\\hat{i}+4\\hat{j}$"
+    ],
+    "answer": "C",
+    "solution": "Midpoint $=\\dfrac12(\\vec a+\\vec b)=6\\hat{i}+2\\hat{j}$."
+  }
+]

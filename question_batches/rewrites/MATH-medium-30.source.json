@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-SS-1039",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{9}(2k-1)$.",
+    "options": [
+      "$81$",
+      "$-81$",
+      "$\\dfrac{1}{81}$",
+      "$243$"
+    ],
+    "answer": "A",
+    "solution": "Use the standard summation formulae to get $81$."
+  },
+  {
+    "id": "MATH-SS-1041",
+    "topic": "Sequences & Series",
+    "subtopic": "Infinite geometric series",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the sum to infinity of the series $3-1+\\dfrac{1}{3}+\\cdots$",
+    "options": [
+      "$2$",
+      "$\\dfrac{9}{4}$",
+      "$4$",
+      "$\\dfrac{9}{2}$"
+    ],
+    "answer": "B",
+    "solution": "$S_\\infty=\\dfrac{a}{1-r}=\\dfrac{3}{1-(-\\dfrac{1}{3})}=\\dfrac{9}{4}$."
+  },
+  {
+    "id": "MATH-SS-1042",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A person's starting monthly salary is Rs. 30000 and increases by Rs. 1500 every year. What is the monthly salary in year 5?",
+    "options": [
+      "$\\dfrac{1}{36000}$",
+      "$36000$",
+      "$108000$",
+      "$36002$"
+    ],
+    "answer": "B",
+    "solution": "AP with $a=30000$, $d=1500$: $a_{5}=36000$."
+  },
+  {
+    "id": "MATH-SS-1043",
+    "topic": "Sequences & Series",
+    "subtopic": "Means",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "For two positive numbers, if $AM=\\dfrac{13}{2}$ and $HM=\\dfrac{60}{13}$, find the square of their geometric mean.",
+    "options": [
+      "$31$",
+      "$30$",
+      "$-30$",
+      "$29$"
+    ],
+    "answer": "B",
+    "solution": "$GM^2=AM\\times HM=30$."
+  },
+  {
+    "id": "MATH-SS-1045",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$2+2(\\dfrac{3}{2})+2(\\dfrac{3}{2})^2+\\cdots$",
+      "$2+2(-2)+2(-2)^2+\\cdots$",
+      "$2+2(-\\dfrac{1}{3})+2(-\\dfrac{1}{3})^2+\\cdots$",
+      "$2+2(-3)+2(-3)^2+\\cdots$"
+    ],
+    "answer": "C",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1047",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{24}(2k-1)$.",
+    "options": [
+      "$573$",
+      "$576$",
+      "$\\dfrac{1}{576}$",
+      "$1728$"
+    ],
+    "answer": "B",
+    "solution": "Use the standard summation formulae to get $576$."
+  },
+  {
+    "id": "MATH-SS-1048",
+    "topic": "Sequences & Series",
+    "subtopic": "Sequences",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the next term of the sequence $1,2,4,8,\\ldots$",
+    "options": [
+      "$16$",
+      "$14$",
+      "$8$",
+      "$-16$"
+    ],
+    "answer": "A",
+    "solution": "This is a geometric sequence with ratio $2$; the next term is $16$."
+  },
+  {
+    "id": "MATH-SS-1049",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A person's starting monthly salary is Rs. 30000 and increases by Rs. 500 every year. What is the monthly salary in year 9?",
+    "options": [
+      "$34000$",
+      "$17000$",
+      "$34003$",
+      "$-34000$"
+    ],
+    "answer": "A",
+    "solution": "AP with $a=30000$, $d=500$: $a_{9}=34000$."
+  },
+  {
+    "id": "MATH-SS-1056",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{20}k^3$.",
+    "options": [
+      "$44100$",
+      "$44103$",
+      "$44099$",
+      "$132300$"
+    ],
+    "answer": "A",
+    "solution": "Use the standard summation formulae to get $44100$."
+  },
+  {
+    "id": "MATH-SS-1059",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The first row of a theatre has 12 seats and each next row has 2 more seats than the previous one. How many seats are there in 9 rows?",
+    "options": [
+      "$360$",
+      "$177$",
+      "$180$",
+      "$90$"
+    ],
+    "answer": "C",
+    "solution": "$S_n=\\dfrac n2[2a+(n-1)d]=180$."
+  },
+  {
+    "id": "MATH-SS-1060",
+    "topic": "Sequences & Series",
+    "subtopic": "Geometric progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the sum of the first 7 terms of the geometric progression $6,-18,54,-162,\\ldots$",
+    "options": [
+      "$3282$",
+      "$3280$",
+      "$6564$",
+      "$\\dfrac{1}{3282}$"
+    ],
+    "answer": "A",
+    "solution": "$S_n=\\dfrac{a(r^n-1)}{r-1}=\\dfrac{6(-3^{7}-1)}{-4}=3282$."
+  },
+  {
+    "id": "MATH-SS-1063",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$1+1(3)+1(3)^2+\\cdots$",
+      "$1+1(\\dfrac{1}{4})+1(\\dfrac{1}{4})^2+\\cdots$",
+      "$1+1(1)+1(1)^2+\\cdots$",
+      "$1+1(\\dfrac{3}{2})+1(\\dfrac{3}{2})^2+\\cdots$"
+    ],
+    "answer": "B",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1064",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Logs are stacked so that the bottom row has 11 logs and each row above has one fewer, up to a single log on top. How many logs are there in total?",
+    "options": [
+      "$64$",
+      "$33$",
+      "$198$",
+      "$66$"
+    ],
+    "answer": "D",
+    "solution": "$1+2+\\cdots+11=\\dfrac{11\\cdot12}{2}=66$."
+  },
+  {
+    "id": "MATH-SS-1065",
+    "topic": "Sequences & Series",
+    "subtopic": "Means",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the geometric mean of 80 and 125.",
+    "options": [
+      "$\\sqrt{205}$",
+      "$\\dfrac{205}{2}$",
+      "$100$",
+      "$10000$"
+    ],
+    "answer": "C",
+    "solution": "$GM=\\sqrt{ab}=\\sqrt{10000}=100$."
+  },
+  {
+    "id": "MATH-SS-1066",
+    "topic": "Sequences & Series",
+    "subtopic": "Geometric progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the sum of the first 5 terms of the geometric progression $5,-15,45,-135,\\ldots$",
+    "options": [
+      "$-305$",
+      "$\\dfrac{305}{2}$",
+      "$305$",
+      "$610$"
+    ],
+    "answer": "C",
+    "solution": "$S_n=\\dfrac{a(r^n-1)}{r-1}=\\dfrac{5(-3^{5}-1)}{-4}=305$."
+  },
+  {
+    "id": "MATH-SS-1067",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The first row of a theatre has 12 seats and each next row has 3 more seats than the previous one. How many seats are there in 9 rows?",
+    "options": [
+      "$216$",
+      "$\\dfrac{1}{216}$",
+      "$215$",
+      "$219$"
+    ],
+    "answer": "A",
+    "solution": "$S_n=\\dfrac n2[2a+(n-1)d]=216$."
+  },
+  {
+    "id": "MATH-SS-1075",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The first row of a theatre has 17 seats and each next row has 3 more seats than the previous one. How many seats are there in 12 rows?",
+    "options": [
+      "$403$",
+      "$402$",
+      "$804$",
+      "$401$"
+    ],
+    "answer": "B",
+    "solution": "$S_n=\\dfrac n2[2a+(n-1)d]=402$."
+  },
+  {
+    "id": "MATH-SS-1076",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{10}(2k-1)$.",
+    "options": [
+      "$200$",
+      "$103$",
+      "$100$",
+      "$110$"
+    ],
+    "answer": "C",
+    "solution": "Use the standard summation formulae to get $100$."
+  },
+  {
+    "id": "MATH-SS-1078",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The first row of a theatre has 12 seats and each next row has 4 more seats than the previous one. How many seats are there in 12 rows?",
+    "options": [
+      "$1224$",
+      "$408$",
+      "$-408$",
+      "$407$"
+    ],
+    "answer": "B",
+    "solution": "$S_n=\\dfrac n2[2a+(n-1)d]=408$."
+  },
+  {
+    "id": "MATH-SS-1079",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A ball is dropped from a height of 12 m and rebounds to $\\dfrac{1}{2}$ of its previous height each time. Find the total distance it travels before coming to rest.",
+    "options": [
+      "$72$",
+      "$36$",
+      "$33$",
+      "$18$"
+    ],
+    "answer": "B",
+    "solution": "Distance $=h+2h\\left(q+q^2+\\cdots\\right)=h\\cdot\\dfrac{1+q}{1-q}=36$ m."
+  },
+  {
+    "id": "MATH-SS-1080",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$2+2(-3)+2(-3)^2+\\cdots$",
+      "$2+2(\\dfrac{3}{2})+2(\\dfrac{3}{2})^2+\\cdots$",
+      "$2+2(\\dfrac{2}{3})+2(\\dfrac{2}{3})^2+\\cdots$",
+      "$2+2(1)+2(1)^2+\\cdots$"
+    ],
+    "answer": "C",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1085",
+    "topic": "Sequences & Series",
+    "subtopic": "Sequences",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the next term of the sequence $1,3,9,27,\\ldots$",
+    "options": [
+      "$81$",
+      "$243$",
+      "$\\dfrac{1}{81}$",
+      "$30$"
+    ],
+    "answer": "A",
+    "solution": "This is a geometric sequence with ratio $3$; the next term is $81$."
+  },
+  {
+    "id": "MATH-SS-1086",
+    "topic": "Sequences & Series",
+    "subtopic": "Geometric progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the sum of the first 5 terms of the geometric progression $3,12,48,192,\\ldots$",
+    "options": [
+      "$1022$",
+      "$1023$",
+      "$1024$",
+      "$1026$"
+    ],
+    "answer": "B",
+    "solution": "$S_n=\\dfrac{a(r^n-1)}{r-1}=\\dfrac{3(4^{5}-1)}{3}=1023$."
+  },
+  {
+    "id": "MATH-SS-1093",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{30}k^3$.",
+    "options": [
+      "$\\dfrac{1}{216225}$",
+      "$-216225$",
+      "$216255$",
+      "$216225$"
+    ],
+    "answer": "D",
+    "solution": "Use the standard summation formulae to get $216225$."
+  },
+  {
+    "id": "MATH-SS-1096",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A ball is dropped from a height of 16 m and rebounds to $\\dfrac{1}{2}$ of its previous height each time. Find the total distance it travels before coming to rest.",
+    "options": [
+      "$45$",
+      "$48$",
+      "$32$",
+      "$46$"
+    ],
+    "answer": "B",
+    "solution": "Distance $=h+2h\\left(q+q^2+\\cdots\\right)=h\\cdot\\dfrac{1+q}{1-q}=48$ m."
+  }
+]

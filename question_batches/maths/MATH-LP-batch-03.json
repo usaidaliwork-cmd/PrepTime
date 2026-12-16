@@ -1,0 +1,482 @@
+[
+  {
+    "id": "MATH-LP-2061",
+    "topic": "Linear Programming",
+    "subtopic": "Writing constraints",
+    "difficulty": "easy",
+    "style": "Conceptual",
+    "question": "Which inequality describes the region on and to the right of the $y$-axis?",
+    "options": [
+      "$y\\ge0$",
+      "$x\\ge0$",
+      "$x\\le0$",
+      "$x>0$"
+    ],
+    "answer": "B",
+    "solution": "Points to the right of the $y$-axis have positive $x$; including the axis itself ($x=0$) gives $x\\ge0$.\n($x>0$ leaves out the axis; $y\\ge0$ is the region above the $x$-axis.)"
+  },
+  {
+    "id": "MATH-LP-2062",
+    "topic": "Linear Programming",
+    "subtopic": "Feasible points",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "Which point is NOT in the region $x+2y\\le8$, $x\\ge0$, $y\\ge0$?",
+    "options": [
+      "$(3,3)$",
+      "$(2,3)$",
+      "$(4,2)$",
+      "$(0,4)$"
+    ],
+    "answer": "A",
+    "solution": "Test $x+2y$: $(3,3)$ gives $3+6=9>8$, so it is outside.\nThe others give $8$, $8$ and $8$, which satisfy $\\le8$ (they lie on the boundary)."
+  },
+  {
+    "id": "MATH-LP-2063",
+    "topic": "Linear Programming",
+    "subtopic": "Maximising",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the maximum of $z=2x+3y$ subject to $x+2y\\le10$, $3x+y\\le15$, $x\\ge0$, $y\\ge0$.",
+    "options": [
+      "$15$",
+      "$10$",
+      "$25$",
+      "$17$"
+    ],
+    "answer": "D",
+    "solution": "Corners: $(0,0)$, $(5,0)$, $(0,5)$ and the meeting point of $x+2y=10$ and $3x+y=15$, which is $(4,3)$.\n$z$: $0$, $10$, $15$, $2(4)+3(3)=17$. Maximum $=17$ at $(4,3)$."
+  },
+  {
+    "id": "MATH-LP-2064",
+    "topic": "Linear Programming",
+    "subtopic": "Corner points",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "At which point do the boundary lines $x+2y=10$ and $3x+y=15$ meet?",
+    "options": [
+      "$(3,4)$",
+      "$(2,4)$",
+      "$(4,3)$",
+      "$(5,0)$"
+    ],
+    "answer": "C",
+    "solution": "From the second line, $y=15-3x$. Substitute: $x+30-6x=10$, so $5x=20$ and $x=4$.\nThen $y=15-12=3$. The point is $(4,3)$."
+  },
+  {
+    "id": "MATH-LP-2065",
+    "topic": "Linear Programming",
+    "subtopic": "Multiple optimal solutions",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "Subject to $x+2y\\le10$, $3x+y\\le15$, $x\\ge0$, $y\\ge0$, where is the maximum of $z=3x+y$ attained?",
+    "options": [
+      "at $(4,3)$ only",
+      "at every point of the segment joining $(5,0)$ and $(4,3)$",
+      "at $(5,0)$ only",
+      "at $(0,5)$ only"
+    ],
+    "answer": "B",
+    "solution": "Corner values: $(5,0)\\to15$, $(4,3)\\to15$, $(0,5)\\to5$, $(0,0)\\to0$.\nThe maximum $15$ occurs at two adjacent corners, because $z=3x+y$ is parallel to the edge $3x+y=15$. So every point on that edge is optimal."
+  },
+  {
+    "id": "MATH-LP-2066",
+    "topic": "Linear Programming",
+    "subtopic": "Maximising",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the maximum of $z=x+4y$ subject to $x+2y\\le10$, $3x+y\\le15$, $x\\ge0$, $y\\ge0$.",
+    "options": [
+      "$20$",
+      "$16$",
+      "$5$",
+      "$40$"
+    ],
+    "answer": "A",
+    "solution": "Corners: $(0,0)$, $(5,0)$, $(4,3)$, $(0,5)$.\n$z$: $0$, $5$, $4+12=16$, $0+20=20$. Maximum $=20$ at $(0,5)$."
+  },
+  {
+    "id": "MATH-LP-2067",
+    "topic": "Linear Programming",
+    "subtopic": "Minimising on an unbounded region",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the minimum of $z=2x+3y$ subject to $x+y\\ge4$, $x+3y\\ge6$, $x\\ge0$, $y\\ge0$.",
+    "options": [
+      "$12$",
+      "$8$",
+      "$6$",
+      "$9$"
+    ],
+    "answer": "D",
+    "solution": "Corners of this unbounded region: $(6,0)$, $(0,4)$, and the meeting point of $x+y=4$ and $x+3y=6$: $2y=2$, so $(3,1)$.\n$z$: $12$, $12$, $6+3=9$. Since $z$ only grows far out, the minimum is $9$ at $(3,1)$."
+  },
+  {
+    "id": "MATH-LP-2068",
+    "topic": "Linear Programming",
+    "subtopic": "Minimising on an unbounded region",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the minimum of $z=x+2y$ subject to $x+y\\ge4$, $x+3y\\ge6$, $x\\ge0$, $y\\ge0$.",
+    "options": [
+      "$6$",
+      "$4$",
+      "$5$",
+      "$8$"
+    ],
+    "answer": "C",
+    "solution": "Corners: $(6,0)$, $(3,1)$, $(0,4)$.\n$z$: $6$, $3+2=5$, $8$. Minimum $=5$ at $(3,1)$."
+  },
+  {
+    "id": "MATH-LP-2069",
+    "topic": "Linear Programming",
+    "subtopic": "Types of feasible region",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "The feasible region of $x+y\\ge4$, $x+3y\\ge6$, $x\\ge0$, $y\\ge0$ is",
+    "options": [
+      "a bounded triangle",
+      "unbounded",
+      "empty",
+      "a single point"
+    ],
+    "answer": "B",
+    "solution": "All the inequalities are of the $\\ge$ type (apart from the axes), so the region stretches away without limit, e.g. $(100,100)$ is feasible.\nIt is unbounded."
+  },
+  {
+    "id": "MATH-LP-2070",
+    "topic": "Linear Programming",
+    "subtopic": "Unbounded objective",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "On the region $x+y\\ge4$, $x+3y\\ge6$, $x\\ge0$, $y\\ge0$, the objective function $z=x+y$",
+    "options": [
+      "has no maximum value",
+      "has maximum value $6$",
+      "has maximum value $4$",
+      "is greatest at $(3,1)$"
+    ],
+    "answer": "A",
+    "solution": "The region is unbounded: $(n,0)$ is feasible for every $n\\ge6$, and there $z=n$, which grows without limit.\nSo $z$ has no maximum. (It does have a minimum, $4$.)"
+  },
+  {
+    "id": "MATH-LP-2071",
+    "topic": "Linear Programming",
+    "subtopic": "Corner points",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "How many corner points does the region $x\\le5$, $y\\le4$, $x+y\\le7$, $x\\ge0$, $y\\ge0$ have?",
+    "options": [
+      "$4$",
+      "$3$",
+      "$6$",
+      "$5$"
+    ],
+    "answer": "D",
+    "solution": "The line $x+y=7$ cuts off the top-right corner of the $5\\times4$ rectangle.\nCorners: $(0,0)$, $(5,0)$, $(5,2)$, $(3,4)$, $(0,4)$, which is 5."
+  },
+  {
+    "id": "MATH-LP-2072",
+    "topic": "Linear Programming",
+    "subtopic": "Maximising",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the maximum of $z=2x+y$ subject to $x\\le5$, $y\\le4$, $x+y\\le7$, $x\\ge0$, $y\\ge0$.",
+    "options": [
+      "$10$",
+      "$14$",
+      "$12$",
+      "$7$"
+    ],
+    "answer": "C",
+    "solution": "Corners: $(0,0)$, $(5,0)$, $(5,2)$, $(3,4)$, $(0,4)$.\n$z$: $0$, $10$, $12$, $10$, $4$. Maximum $=12$ at $(5,2)$. ($14$ uses $(5,4)$, which breaks $x+y\\le7$.)"
+  },
+  {
+    "id": "MATH-LP-2073",
+    "topic": "Linear Programming",
+    "subtopic": "Maximising",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the maximum of $z=x+3y$ subject to $x\\le5$, $y\\le4$, $x+y\\le7$, $x\\ge0$, $y\\ge0$.",
+    "options": [
+      "$12$",
+      "$15$",
+      "$21$",
+      "$11$"
+    ],
+    "answer": "B",
+    "solution": "Corner values: $(5,0)\\to5$, $(5,2)\\to11$, $(3,4)\\to15$, $(0,4)\\to12$.\nMaximum $=15$ at $(3,4)$."
+  },
+  {
+    "id": "MATH-LP-2074",
+    "topic": "Linear Programming",
+    "subtopic": "Area of a feasible region",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the area of the region $x\\le5$, $y\\le4$, $x+y\\le7$, $x\\ge0$, $y\\ge0$.",
+    "options": [
+      "$18$",
+      "$20$",
+      "$16$",
+      "$24.5$"
+    ],
+    "answer": "A",
+    "solution": "Without $x+y\\le7$ it is a $5\\times4$ rectangle of area $20$.\nThe line cuts off the triangle $(5,2)$, $(5,4)$, $(3,4)$ of area $\\dfrac12\\times2\\times2=2$. Area $=18$."
+  },
+  {
+    "id": "MATH-LP-2075",
+    "topic": "Linear Programming",
+    "subtopic": "Writing constraints",
+    "difficulty": "easy",
+    "style": "Conceptual",
+    "question": "Which inequality means \"$x$ is at least $3$\"?",
+    "options": [
+      "$x>3$",
+      "$x\\le3$",
+      "$x<3$",
+      "$x\\ge3$"
+    ],
+    "answer": "D",
+    "solution": "\"At least 3\" allows $3$ itself and anything larger: $x\\ge3$.\n(\"At most 3\" would be $x\\le3$.)"
+  },
+  {
+    "id": "MATH-LP-2076",
+    "topic": "Linear Programming",
+    "subtopic": "Boundary lines",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "Which point lies on the boundary line of the region $y\\ge2x+1$?",
+    "options": [
+      "$(3,1)$",
+      "$(0,0)$",
+      "$(1,3)$",
+      "$(2,3)$"
+    ],
+    "answer": "C",
+    "solution": "The boundary is $y=2x+1$. At $x=1$: $y=3$, so $(1,3)$ is on it.\n$(3,1)$: $2(3)+1=7\\ne1$; $(0,0)$: $1\\ne0$; $(2,3)$: $5\\ne3$."
+  },
+  {
+    "id": "MATH-LP-2077",
+    "topic": "Linear Programming",
+    "subtopic": "Corner points",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "What are the corner points of the region $x+y\\le4$, $x-y\\ge0$, $y\\ge0$?",
+    "options": [
+      "$(0,0)$, $(4,0)$, $(0,4)$",
+      "$(0,0)$, $(4,0)$, $(2,2)$",
+      "$(0,0)$, $(2,2)$, $(0,4)$",
+      "$(0,0)$, $(4,4)$, $(4,0)$"
+    ],
+    "answer": "B",
+    "solution": "$x-y\\ge0$ means $y\\le x$ (below the line $y=x$). The lines $y=x$ and $x+y=4$ meet at $(2,2)$.\nWith $y\\ge0$ the corners are $(0,0)$, $(4,0)$ and $(2,2)$."
+  },
+  {
+    "id": "MATH-LP-2078",
+    "topic": "Linear Programming",
+    "subtopic": "Word problems: constraints",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A student has at most 6 hours for Maths ($x$ hours) and Physics ($y$ hours), and wants to spend at least twice as long on Maths as on Physics. Which constraints describe this?",
+    "options": [
+      "$x+y\\le6$, $x\\ge2y$, $x\\ge0$, $y\\ge0$",
+      "$x+y\\ge6$, $x\\ge2y$, $x\\ge0$, $y\\ge0$",
+      "$x+y\\le6$, $2x\\ge y$, $x\\ge0$, $y\\ge0$",
+      "$x+y\\le6$, $y\\ge2x$, $x\\ge0$, $y\\ge0$"
+    ],
+    "answer": "A",
+    "solution": "\"At most 6 hours\" gives $x+y\\le6$. \"Maths at least twice Physics\" gives $x\\ge2y$.\nTimes cannot be negative: $x\\ge0$, $y\\ge0$. ($2x\\ge y$ would mean Physics is at most twice Maths.)"
+  },
+  {
+    "id": "MATH-LP-2079",
+    "topic": "Linear Programming",
+    "subtopic": "Word problems: maximum profit",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A baker makes cakes ($x$) and pies ($y$). A cake uses 2 kg flour and 1 kg sugar; a pie uses 1 kg flour and 1 kg sugar. There are 12 kg of flour and 8 kg of sugar. Profit is Rs 50 per cake and Rs 40 per pie. What is the maximum profit?",
+    "options": [
+      "Rs 320",
+      "Rs 300",
+      "Rs 400",
+      "Rs 360"
+    ],
+    "answer": "D",
+    "solution": "Constraints: $2x+y\\le12$, $x+y\\le8$, $x,y\\ge0$. The lines meet at $(4,4)$.\nCorners: $(6,0)\\to300$, $(4,4)\\to200+160=360$, $(0,8)\\to320$.\nMaximum profit Rs 360 (4 cakes and 4 pies)."
+  },
+  {
+    "id": "MATH-LP-2080",
+    "topic": "Linear Programming",
+    "subtopic": "Word problems: best plan",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "Flour and sugar limits as before: $2x+y\\le12$, $x+y\\le8$, $x,y\\ge0$ ($x$ cakes, $y$ pies). If a cake earns Rs 50 and a pie now earns Rs 60, what is the best plan?",
+    "options": [
+      "4 cakes and 4 pies",
+      "6 cakes and no pies",
+      "8 pies and no cakes",
+      "4 cakes and 8 pies"
+    ],
+    "answer": "C",
+    "solution": "Corner values of $z=50x+60y$: $(6,0)\\to300$, $(4,4)\\to440$, $(0,8)\\to480$.\nBest: $(0,8)$, i.e. 8 pies and no cakes. (4 cakes and 8 pies needs 12 kg sugar, which is not available.)"
+  },
+  {
+    "id": "MATH-LP-2081",
+    "topic": "Linear Programming",
+    "subtopic": "Origin test",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "Is the origin in the solution region of $2x+3y\\ge6$?",
+    "options": [
+      "Yes, because $0\\le6$",
+      "No, because $0\\ge6$ is false",
+      "Yes, the origin is always in the region",
+      "Only if $x\\ge0$ and $y\\ge0$ are also given"
+    ],
+    "answer": "B",
+    "solution": "Substitute $(0,0)$: $2(0)+3(0)=0$, and $0\\ge6$ is false.\nSo the origin is not in the region; the region is the side of the line away from the origin."
+  },
+  {
+    "id": "MATH-LP-2082",
+    "topic": "Linear Programming",
+    "subtopic": "Area of a feasible region",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Find the area of the region $\\dfrac{x}{2}+\\dfrac{y}{3}\\le1$, $x\\ge0$, $y\\ge0$.",
+    "options": [
+      "$3$",
+      "$6$",
+      "$5$",
+      "$1.5$"
+    ],
+    "answer": "A",
+    "solution": "In intercept form the line meets the axes at $(2,0)$ and $(0,3)$.\nThe region is a right triangle with legs $2$ and $3$: area $=\\dfrac12\\times2\\times3=3$."
+  },
+  {
+    "id": "MATH-LP-2083",
+    "topic": "Linear Programming",
+    "subtopic": "Minimising on an unbounded region",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the minimum of $z=4x+y$ subject to $x+y\\ge3$, $2x+y\\ge4$, $x\\ge0$, $y\\ge0$.",
+    "options": [
+      "$6$",
+      "$12$",
+      "$3$",
+      "$4$"
+    ],
+    "answer": "D",
+    "solution": "Corners: $(3,0)$, $(0,4)$, and where $x+y=3$ meets $2x+y=4$: $x=1$, $y=2$.\n$z$: $(3,0)\\to12$, $(1,2)\\to6$, $(0,4)\\to4$. Minimum $=4$ at $(0,4)$."
+  },
+  {
+    "id": "MATH-LP-2084",
+    "topic": "Linear Programming",
+    "subtopic": "Multiple optimal solutions",
+    "difficulty": "hard",
+    "style": "Reverse / find the parameter",
+    "question": "On the region $x+2y\\le10$, $3x+y\\le15$, $x\\ge0$, $y\\ge0$, for what value of $k$ does $z=kx+y$ take the same maximum value at both $(5,0)$ and $(4,3)$?",
+    "options": [
+      "$2$",
+      "$\\dfrac12$",
+      "$3$",
+      "$4$"
+    ],
+    "answer": "C",
+    "solution": "Equal values: $5k=4k+3$, so $k=3$.\nThen $z=3x+y$ is parallel to the edge $3x+y=15$, and both corners give $15$ (more than $(0,5)$, which gives $5$)."
+  },
+  {
+    "id": "MATH-LP-2085",
+    "topic": "Linear Programming",
+    "subtopic": "Corner point theorem",
+    "difficulty": "easy",
+    "style": "Conceptual",
+    "question": "On a bounded feasible region, an objective function takes the values $12$, $18$, $9$ and $15$ at the four corner points. What is its maximum value on the region?",
+    "options": [
+      "$9$",
+      "$18$",
+      "$54$",
+      "$15$"
+    ],
+    "answer": "B",
+    "solution": "On a bounded region the maximum of a linear function is reached at a corner point, so it is the largest corner value: $18$.\n($54$ adds the values, which has no meaning here.)"
+  },
+  {
+    "id": "MATH-LP-2086",
+    "topic": "Linear Programming",
+    "subtopic": "Feasible points",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Which point satisfies all of $x+y\\le5$, $x-y\\le1$, $x\\ge0$, $y\\ge0$?",
+    "options": [
+      "$(2,2)$",
+      "$(4,1)$",
+      "$(3,3)$",
+      "$(5,0)$"
+    ],
+    "answer": "A",
+    "solution": "$(2,2)$: $4\\le5$ ✓ and $0\\le1$ ✓.\n$(4,1)$: $x-y=3>1$; $(3,3)$: $x+y=6>5$; $(5,0)$: $x-y=5>1$."
+  },
+  {
+    "id": "MATH-LP-2087",
+    "topic": "Linear Programming",
+    "subtopic": "Maximising",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the maximum of $z=x+2y$ subject to $x+y\\le5$, $x-y\\le1$, $y\\le3$, $x\\ge0$, $y\\ge0$.",
+    "options": [
+      "$7$",
+      "$10$",
+      "$6$",
+      "$8$"
+    ],
+    "answer": "D",
+    "solution": "Corners: $(0,0)$, $(1,0)$, $(3,2)$ [where $x-y=1$ meets $x+y=5$], $(2,3)$ [where $y=3$ meets $x+y=5$], $(0,3)$.\n$z$: $0$, $1$, $7$, $8$, $6$. Maximum $=8$ at $(2,3)$."
+  },
+  {
+    "id": "MATH-LP-2088",
+    "topic": "Linear Programming",
+    "subtopic": "Linear inequalities",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "Which of these is NOT a linear inequality?",
+    "options": [
+      "$2x+3y\\le6$",
+      "$x\\ge0$",
+      "$x^2+y\\le4$",
+      "$x-y>2$"
+    ],
+    "answer": "C",
+    "solution": "A linear inequality has only first powers of the variables.\n$x^2+y\\le4$ contains $x^2$, so its boundary is a parabola, not a straight line."
+  },
+  {
+    "id": "MATH-LP-2089",
+    "topic": "Linear Programming",
+    "subtopic": "Maximum and minimum together",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "On the region $x\\ge1$, $y\\ge2$, $x+y\\le6$, what is the difference between the maximum and the minimum of $z=3x+2y$?",
+    "options": [
+      "$16$",
+      "$9$",
+      "$7$",
+      "$6$"
+    ],
+    "answer": "B",
+    "solution": "Corners: $(1,2)$, $(4,2)$, $(1,5)$. $z$: $7$, $16$, $13$.\nMaximum $16$, minimum $7$, difference $=9$."
+  },
+  {
+    "id": "MATH-LP-2090",
+    "topic": "Linear Programming",
+    "subtopic": "Infeasible system",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "The feasible region of $x+y\\le3$, $x\\ge4$, $y\\ge0$ is",
+    "options": [
+      "empty (there is no feasible point)",
+      "unbounded",
+      "the single point $(3,0)$",
+      "a triangle"
+    ],
+    "answer": "A",
+    "solution": "$x\\ge4$ and $y\\ge0$ force $x+y\\ge4$, which can never be $\\le3$.\nNo point satisfies all three, so the region is empty. ($(3,0)$ fails $x\\ge4$.)"
+  }
+]

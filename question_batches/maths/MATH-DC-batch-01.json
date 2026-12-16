@@ -1,0 +1,482 @@
+[
+  {
+    "id": "MATH-DC-2001",
+    "topic": "Differential Calculus",
+    "subtopic": "Logarithmic differentiation",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "If $y=x^x$ $(x>0)$, find $\\dfrac{dy}{dx}$ at $x=1$.",
+    "options": [
+      "$0$",
+      "$1$",
+      "$e$",
+      "$2$"
+    ],
+    "answer": "B",
+    "solution": "Take logs: $\\ln y=x\\ln x$. Differentiate: $\\dfrac1y\\dfrac{dy}{dx}=\\ln x+1$.\nSo $\\dfrac{dy}{dx}=x^x(\\ln x+1)$. At $x=1$: $1\\cdot(0+1)=1$.\n(The power rule $x\\cdot x^{x-1}$ does not apply, since the power is not constant.)"
+  },
+  {
+    "id": "MATH-DC-2002",
+    "topic": "Differential Calculus",
+    "subtopic": "Inverse trigonometric derivatives",
+    "difficulty": "medium",
+    "style": "Formula recall",
+    "question": "$\\dfrac{d}{dx}\\left(\\sin^{-1}x\\right)$ equals",
+    "options": [
+      "$\\dfrac{1}{\\sqrt{1-x^2}}$",
+      "$-\\dfrac{1}{\\sqrt{1-x^2}}$",
+      "$\\dfrac{1}{1+x^2}$",
+      "$\\cos^{-1}x$"
+    ],
+    "answer": "A",
+    "solution": "Let $y=\\sin^{-1}x$, so $\\sin y=x$ and $\\cos y\\,\\dfrac{dy}{dx}=1$.\n$\\dfrac{dy}{dx}=\\dfrac{1}{\\cos y}=\\dfrac{1}{\\sqrt{1-x^2}}$. (The minus sign belongs to $\\cos^{-1}x$.)"
+  },
+  {
+    "id": "MATH-DC-2003",
+    "topic": "Differential Calculus",
+    "subtopic": "Implicit differentiation",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "If $x^2+y^2=25$, find $\\dfrac{dy}{dx}$ at the point $(3,4)$.",
+    "options": [
+      "$\\dfrac34$",
+      "$-\\dfrac43$",
+      "$\\dfrac43$",
+      "$-\\dfrac34$"
+    ],
+    "answer": "D",
+    "solution": "Differentiate both sides: $2x+2y\\dfrac{dy}{dx}=0$, so $\\dfrac{dy}{dx}=-\\dfrac{x}{y}$.\nAt $(3,4)$: $-\\dfrac34$."
+  },
+  {
+    "id": "MATH-DC-2004",
+    "topic": "Differential Calculus",
+    "subtopic": "Parametric differentiation",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "If $x=t^2$ and $y=t^3$, find $\\dfrac{dy}{dx}$ when $t=2$.",
+    "options": [
+      "$12$",
+      "$\\dfrac43$",
+      "$3$",
+      "$\\dfrac32$"
+    ],
+    "answer": "C",
+    "solution": "$\\dfrac{dy}{dx}=\\dfrac{dy/dt}{dx/dt}=\\dfrac{3t^2}{2t}=\\dfrac{3t}{2}$.\nAt $t=2$: $\\dfrac{3\\cdot2}{2}=3$. ($12$ is $dy/dt$ alone.)"
+  },
+  {
+    "id": "MATH-DC-2005",
+    "topic": "Differential Calculus",
+    "subtopic": "Higher derivatives",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "If $y=e^{2x}$, find $\\dfrac{d^2y}{dx^2}$ at $x=0$.",
+    "options": [
+      "$2$",
+      "$4$",
+      "$1$",
+      "$0$"
+    ],
+    "answer": "B",
+    "solution": "$y'=2e^{2x}$ and $y''=4e^{2x}$ (each derivative brings down another factor $2$).\nAt $x=0$: $4e^0=4$."
+  },
+  {
+    "id": "MATH-DC-2006",
+    "topic": "Differential Calculus",
+    "subtopic": "Maxima and minima",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the maximum value of $\\sin x+\\cos x$.",
+    "options": [
+      "$\\sqrt2$",
+      "$2$",
+      "$1$",
+      "$\\dfrac{1}{\\sqrt2}$"
+    ],
+    "answer": "A",
+    "solution": "$f'(x)=\\cos x-\\sin x=0$ gives $\\tan x=1$, $x=\\dfrac{\\pi}{4}$, where $f''=-\\sin x-\\cos x<0$ (a maximum).\n$f\\left(\\dfrac{\\pi}{4}\\right)=\\dfrac{1}{\\sqrt2}+\\dfrac{1}{\\sqrt2}=\\sqrt2$.\n($2$ is wrong because $\\sin x$ and $\\cos x$ cannot both be $1$ at once.)"
+  },
+  {
+    "id": "MATH-DC-2007",
+    "topic": "Differential Calculus",
+    "subtopic": "Maxima and minima",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the minimum value of $x+\\dfrac1x$ for $x>0$.",
+    "options": [
+      "$1$",
+      "$0$",
+      "$\\dfrac12$",
+      "$2$"
+    ],
+    "answer": "D",
+    "solution": "$f'(x)=1-\\dfrac{1}{x^2}=0$ gives $x=1$ (taking $x>0$), and $f''(x)=\\dfrac{2}{x^3}>0$, so it is a minimum.\n$f(1)=1+1=2$."
+  },
+  {
+    "id": "MATH-DC-2008",
+    "topic": "Differential Calculus",
+    "subtopic": "Optimisation",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A rectangle has a perimeter of $20$ cm. What is the largest area it can have?",
+    "options": [
+      "$20$ cm$^2$",
+      "$24$ cm$^2$",
+      "$25$ cm$^2$",
+      "$100$ cm$^2$"
+    ],
+    "answer": "C",
+    "solution": "Sides $x$ and $10-x$, so area $A=x(10-x)=10x-x^2$.\n$A'=10-2x=0$ gives $x=5$ (a square), and $A''=-2<0$.\n$A_{\\max}=5\\times5=25$ cm$^2$."
+  },
+  {
+    "id": "MATH-DC-2009",
+    "topic": "Differential Calculus",
+    "subtopic": "Slope of a tangent",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Find the slope of the tangent to $y=x^3-3x$ at $x=2$.",
+    "options": [
+      "$2$",
+      "$9$",
+      "$12$",
+      "$6$"
+    ],
+    "answer": "B",
+    "solution": "$\\dfrac{dy}{dx}=3x^2-3$.\nAt $x=2$: $12-3=9$. ($2$ is the $y$-value there, not the slope.)"
+  },
+  {
+    "id": "MATH-DC-2010",
+    "topic": "Differential Calculus",
+    "subtopic": "Horizontal tangents",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "At which values of $x$ does the curve $y=x^3-3x$ have a horizontal tangent?",
+    "options": [
+      "$x=\\pm1$",
+      "$x=0$ only",
+      "$x=\\pm\\sqrt3$",
+      "$x=3$ only"
+    ],
+    "answer": "A",
+    "solution": "A horizontal tangent has slope $0$: $3x^2-3=0$, so $x^2=1$ and $x=\\pm1$.\n($x=\\pm\\sqrt3$ are where the curve crosses the $x$-axis.)"
+  },
+  {
+    "id": "MATH-DC-2011",
+    "topic": "Differential Calculus",
+    "subtopic": "Standard limits",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "Evaluate $\\displaystyle\\lim_{x\\to0}\\dfrac{\\sin3x}{x}$.",
+    "options": [
+      "$1$",
+      "$0$",
+      "$\\dfrac13$",
+      "$3$"
+    ],
+    "answer": "D",
+    "solution": "Write $\\dfrac{\\sin3x}{x}=3\\cdot\\dfrac{\\sin3x}{3x}$.\nAs $x\\to0$, $\\dfrac{\\sin3x}{3x}\\to1$, so the limit is $3$."
+  },
+  {
+    "id": "MATH-DC-2012",
+    "topic": "Differential Calculus",
+    "subtopic": "Limits involving e",
+    "difficulty": "hard",
+    "style": "Formula application",
+    "question": "Evaluate $\\displaystyle\\lim_{x\\to\\infty}\\left(1+\\dfrac2x\\right)^x$.",
+    "options": [
+      "$e$",
+      "$1$",
+      "$e^2$",
+      "$\\infty$"
+    ],
+    "answer": "C",
+    "solution": "Use $\\displaystyle\\lim_{n\\to\\infty}\\left(1+\\dfrac1n\\right)^n=e$. Put $x=2n$:\n$\\left(1+\\dfrac{1}{n}\\right)^{2n}=\\left[\\left(1+\\dfrac1n\\right)^n\\right]^2\\to e^2$.\n($1$ is the trap: the base tends to $1$, but the power grows without limit.)"
+  },
+  {
+    "id": "MATH-DC-2013",
+    "topic": "Differential Calculus",
+    "subtopic": "Standard limits",
+    "difficulty": "medium",
+    "style": "Formula recall",
+    "question": "Evaluate $\\displaystyle\\lim_{x\\to0}\\dfrac{e^x-1}{x}$.",
+    "options": [
+      "$0$",
+      "$1$",
+      "$e$",
+      "does not exist"
+    ],
+    "answer": "B",
+    "solution": "This is the derivative of $e^x$ at $x=0$: $\\displaystyle\\lim_{x\\to0}\\dfrac{e^x-e^0}{x-0}=e^0=1$."
+  },
+  {
+    "id": "MATH-DC-2014",
+    "topic": "Differential Calculus",
+    "subtopic": "Chain rule",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "$\\dfrac{d}{dx}\\ln(\\sin x)$ equals",
+    "options": [
+      "$\\cot x$",
+      "$\\dfrac{1}{\\sin x}$",
+      "$\\tan x$",
+      "$\\dfrac{\\cos x}{\\ln x}$"
+    ],
+    "answer": "A",
+    "solution": "Chain rule: $\\dfrac{1}{\\sin x}\\cdot\\cos x=\\cot x$.\n($\\dfrac{1}{\\sin x}$ forgets to multiply by the derivative of the inside.)"
+  },
+  {
+    "id": "MATH-DC-2015",
+    "topic": "Differential Calculus",
+    "subtopic": "Chain rule with inverse functions",
+    "difficulty": "hard",
+    "style": "Direct calculation",
+    "question": "$\\dfrac{d}{dx}\\tan^{-1}(x^2)$ equals",
+    "options": [
+      "$\\dfrac{1}{1+x^4}$",
+      "$\\dfrac{2x}{1+x^2}$",
+      "$\\dfrac{x^2}{1+x^4}$",
+      "$\\dfrac{2x}{1+x^4}$"
+    ],
+    "answer": "D",
+    "solution": "$\\dfrac{d}{du}\\tan^{-1}u=\\dfrac{1}{1+u^2}$ with $u=x^2$, then multiply by $u'=2x$:\n$\\dfrac{1}{1+(x^2)^2}\\cdot2x=\\dfrac{2x}{1+x^4}$."
+  },
+  {
+    "id": "MATH-DC-2016",
+    "topic": "Differential Calculus",
+    "subtopic": "Product rule",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "If $y=e^x\\sin x$, find $\\dfrac{dy}{dx}$ at $x=0$.",
+    "options": [
+      "$0$",
+      "$2$",
+      "$1$",
+      "$e$"
+    ],
+    "answer": "C",
+    "solution": "Product rule: $y'=e^x\\sin x+e^x\\cos x$.\nAt $x=0$: $0+1\\cdot1=1$."
+  },
+  {
+    "id": "MATH-DC-2017",
+    "topic": "Differential Calculus",
+    "subtopic": "Rates of change",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "The radius of a circle grows at $2$ cm/s. How fast is its area growing when the radius is $5$ cm?",
+    "options": [
+      "$10\\pi$ cm$^2$/s",
+      "$20\\pi$ cm$^2$/s",
+      "$25\\pi$ cm$^2$/s",
+      "$4\\pi$ cm$^2$/s"
+    ],
+    "answer": "B",
+    "solution": "$A=\\pi r^2$, so $\\dfrac{dA}{dt}=2\\pi r\\dfrac{dr}{dt}$.\n$=2\\pi\\times5\\times2=20\\pi$ cm$^2$/s."
+  },
+  {
+    "id": "MATH-DC-2018",
+    "topic": "Differential Calculus",
+    "subtopic": "Rates of change",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A balloon's radius grows at $1$ cm/s. How fast is its volume growing when the radius is $3$ cm?",
+    "options": [
+      "$36\\pi$ cm$^3$/s",
+      "$12\\pi$ cm$^3$/s",
+      "$108\\pi$ cm$^3$/s",
+      "$4\\pi$ cm$^3$/s"
+    ],
+    "answer": "A",
+    "solution": "$V=\\dfrac43\\pi r^3$, so $\\dfrac{dV}{dt}=4\\pi r^2\\dfrac{dr}{dt}$.\n$=4\\pi\\times9\\times1=36\\pi$ cm$^3$/s."
+  },
+  {
+    "id": "MATH-DC-2019",
+    "topic": "Differential Calculus",
+    "subtopic": "Mean value theorem",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "For $f(x)=x^2$ on $[1,3]$, find the value $c$ given by the mean value theorem.",
+    "options": [
+      "$1$",
+      "$3$",
+      "$\\sqrt5$",
+      "$2$"
+    ],
+    "answer": "D",
+    "solution": "MVT: $f'(c)=\\dfrac{f(3)-f(1)}{3-1}=\\dfrac{9-1}{2}=4$.\n$f'(c)=2c=4$, so $c=2$, which lies in $(1,3)$ ✓."
+  },
+  {
+    "id": "MATH-DC-2020",
+    "topic": "Differential Calculus",
+    "subtopic": "Increasing and decreasing functions",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "On which interval is $f(x)=x^3-3x^2$ decreasing?",
+    "options": [
+      "$(-\\infty,0)$",
+      "$(2,\\infty)$",
+      "$(0,2)$",
+      "$(-2,0)$"
+    ],
+    "answer": "C",
+    "solution": "$f'(x)=3x^2-6x=3x(x-2)$.\n$f'<0$ when $x$ is between the roots $0$ and $2$, so $f$ decreases on $(0,2)$ and increases outside it."
+  },
+  {
+    "id": "MATH-DC-2021",
+    "topic": "Differential Calculus",
+    "subtopic": "Point of inflection",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "At what value of $x$ does $y=x^3-6x^2+5$ have a point of inflection?",
+    "options": [
+      "$x=0$",
+      "$x=2$",
+      "$x=4$",
+      "$x=6$"
+    ],
+    "answer": "B",
+    "solution": "$y'=3x^2-12x$, $y''=6x-12$.\n$y''=0$ at $x=2$, and $y''$ changes sign there (negative before, positive after), so it is a point of inflection.\n($x=0$ and $x=4$ are the turning points.)"
+  },
+  {
+    "id": "MATH-DC-2022",
+    "topic": "Differential Calculus",
+    "subtopic": "Higher derivatives",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "If $y=\\ln x$, then $\\dfrac{d^2y}{dx^2}$ equals",
+    "options": [
+      "$-\\dfrac{1}{x^2}$",
+      "$\\dfrac{1}{x^2}$",
+      "$\\dfrac1x$",
+      "$-\\dfrac1x$"
+    ],
+    "answer": "A",
+    "solution": "$y'=\\dfrac1x=x^{-1}$.\n$y''=-x^{-2}=-\\dfrac{1}{x^2}$."
+  },
+  {
+    "id": "MATH-DC-2023",
+    "topic": "Differential Calculus",
+    "subtopic": "Differentiability",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "What can be said about the derivative of $f(x)=|x|$ at $x=0$?",
+    "options": [
+      "it is $0$",
+      "it is $1$",
+      "it is $-1$",
+      "it does not exist"
+    ],
+    "answer": "D",
+    "solution": "Right-hand slope: $\\dfrac{|h|}{h}=1$ for $h>0$. Left-hand slope: $-1$ for $h<0$.\nThe two do not agree (the graph has a sharp corner), so $f'(0)$ does not exist, even though $f$ is continuous there."
+  },
+  {
+    "id": "MATH-DC-2024",
+    "topic": "Differential Calculus",
+    "subtopic": "Chain rule",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "If $y=\\sin^2x$, find $\\dfrac{dy}{dx}$ at $x=\\dfrac{\\pi}{4}$.",
+    "options": [
+      "$\\dfrac12$",
+      "$\\sqrt2$",
+      "$1$",
+      "$0$"
+    ],
+    "answer": "C",
+    "solution": "$y'=2\\sin x\\cos x=\\sin2x$.\nAt $x=\\dfrac{\\pi}{4}$: $\\sin\\dfrac{\\pi}{2}=1$."
+  },
+  {
+    "id": "MATH-DC-2025",
+    "topic": "Differential Calculus",
+    "subtopic": "Logarithms to other bases",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "$\\dfrac{d}{dx}\\left(\\log_{10}x\\right)$ equals",
+    "options": [
+      "$\\dfrac1x$",
+      "$\\dfrac{1}{x\\ln10}$",
+      "$\\dfrac{\\ln10}{x}$",
+      "$\\dfrac{10}{x}$"
+    ],
+    "answer": "B",
+    "solution": "Change the base: $\\log_{10}x=\\dfrac{\\ln x}{\\ln10}$, and $\\ln10$ is a constant.\nDerivative $=\\dfrac{1}{\\ln10}\\cdot\\dfrac1x=\\dfrac{1}{x\\ln10}$."
+  },
+  {
+    "id": "MATH-DC-2026",
+    "topic": "Differential Calculus",
+    "subtopic": "Equation of a normal",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the equation of the normal to $y=x^2$ at the point $(1,1)$.",
+    "options": [
+      "$x+2y=3$",
+      "$2x-y=1$",
+      "$x-2y+1=0$",
+      "$2x+y=3$"
+    ],
+    "answer": "A",
+    "solution": "Tangent slope: $y'=2x=2$ at $x=1$. The normal is perpendicular, slope $-\\dfrac12$.\n$y-1=-\\dfrac12(x-1)\\Rightarrow 2y-2=-x+1\\Rightarrow x+2y=3$.\n($2x-y=1$ is the tangent.)"
+  },
+  {
+    "id": "MATH-DC-2027",
+    "topic": "Differential Calculus",
+    "subtopic": "nth derivative",
+    "difficulty": "hard",
+    "style": "Pattern recognition",
+    "question": "The $n$th derivative of $e^{3x}$ is",
+    "options": [
+      "$3ne^{3x}$",
+      "$e^{3x}$",
+      "$n^3e^{3x}$",
+      "$3^ne^{3x}$"
+    ],
+    "answer": "D",
+    "solution": "Each differentiation brings down one more factor of $3$: $3e^{3x}$, $9e^{3x}$, $27e^{3x}$, …\nSo the $n$th derivative is $3^ne^{3x}$."
+  },
+  {
+    "id": "MATH-DC-2028",
+    "topic": "Differential Calculus",
+    "subtopic": "Maxima and minima",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the maximum value of $f(x)=xe^{-x}$.",
+    "options": [
+      "$e$",
+      "$1$",
+      "$\\dfrac1e$",
+      "$0$"
+    ],
+    "answer": "C",
+    "solution": "$f'(x)=e^{-x}-xe^{-x}=e^{-x}(1-x)=0$ gives $x=1$; $f'$ changes from $+$ to $-$ there, so it is a maximum.\n$f(1)=1\\cdot e^{-1}=\\dfrac1e$."
+  },
+  {
+    "id": "MATH-DC-2029",
+    "topic": "Differential Calculus",
+    "subtopic": "Trigonometric limits",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\lim_{x\\to0}\\dfrac{1-\\cos x}{x^2}$.",
+    "options": [
+      "$1$",
+      "$\\dfrac12$",
+      "$0$",
+      "$2$"
+    ],
+    "answer": "B",
+    "solution": "Use $1-\\cos x=2\\sin^2\\dfrac{x}{2}$: $\\dfrac{2\\sin^2(x/2)}{x^2}=\\dfrac12\\left(\\dfrac{\\sin(x/2)}{x/2}\\right)^2$.\nThe bracket tends to $1$, so the limit is $\\dfrac12$."
+  },
+  {
+    "id": "MATH-DC-2030",
+    "topic": "Differential Calculus",
+    "subtopic": "Inverse trigonometric derivatives",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "$\\dfrac{d}{dx}\\left(\\sin^{-1}x+\\cos^{-1}x\\right)$ for $-1<x<1$ equals",
+    "options": [
+      "$0$",
+      "$\\dfrac{2}{\\sqrt{1-x^2}}$",
+      "$1$",
+      "$\\dfrac{\\pi}{2}$"
+    ],
+    "answer": "A",
+    "solution": "$\\sin^{-1}x+\\cos^{-1}x=\\dfrac{\\pi}{2}$ for all such $x$, a constant, so the derivative is $0$.\n(Directly: $\\dfrac{1}{\\sqrt{1-x^2}}-\\dfrac{1}{\\sqrt{1-x^2}}=0$.)"
+  }
+]

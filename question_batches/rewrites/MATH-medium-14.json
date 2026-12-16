@@ -1,0 +1,98 @@
+[
+  {
+    "id": "MATH-FG-1143",
+    "topic": "Functions & Graphs",
+    "subtopic": "Piecewise and absolute value functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Let $f(x)=\\begin{cases}x^2,&x<1\\\\ 6x+5,&x\\ge1\\end{cases}$. Find $f(0)$.",
+    "options": [
+      "$1$",
+      "$-1$",
+      "$0$",
+      "$-2$"
+    ],
+    "answer": "C",
+    "solution": "A piecewise function uses the rule whose condition the input satisfies. Since $0<1$, use the first rule, $x^2$.\n$f(0)=0^2=0$."
+  },
+  {
+    "id": "MATH-FG-1145",
+    "topic": "Functions & Graphs",
+    "subtopic": "Piecewise and absolute value functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Let $f(x)=\\begin{cases}x^2,&x<-1\\\\ 3x+4,&x\\ge-1\\end{cases}$. Find $f(-1)$.",
+    "options": [
+      "$-2$",
+      "$-1$",
+      "$1$",
+      "$0$"
+    ],
+    "answer": "C",
+    "solution": "A piecewise function uses the rule whose condition the input satisfies. Since $-1\\ge-1$, use the second rule, $3x+4$.\n$f(-1)=3(-1)+4=1$."
+  },
+  {
+    "id": "MATH-FG-1158",
+    "topic": "Functions & Graphs",
+    "subtopic": "Piecewise and absolute value functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Let $f(x)=\\begin{cases}x^2,&x<-1\\\\ 3x+1,&x\\ge-1\\end{cases}$. Find $f(-4)$.",
+    "options": [
+      "$48$",
+      "$16$",
+      "$17$",
+      "$-11$"
+    ],
+    "answer": "B",
+    "solution": "A piecewise function uses the rule whose condition the input satisfies. Since $-4<-1$, use the first rule, $x^2$.\n$f(-4)=(-4)^2=16$."
+  },
+  {
+    "id": "MATH-FG-1166",
+    "topic": "Functions & Graphs",
+    "subtopic": "Piecewise and absolute value functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Let $f(x)=\\begin{cases}x^2,&x<-1\\\\ 3x+2,&x\\ge-1\\end{cases}$. Find $f(0)$.",
+    "options": [
+      "$-1$",
+      "$2$",
+      "$\\dfrac{1}{2}$",
+      "$3$"
+    ],
+    "answer": "B",
+    "solution": "A piecewise function uses the rule whose condition the input satisfies. Since $0\\ge-1$, use the second rule, $3x+2$.\n$f(0)=3(0)+2=2$."
+  },
+  {
+    "id": "MATH-FG-1169",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=5-x^2$.",
+    "options": [
+      "$(-\\infty,5)$",
+      "$\\mathbb{R}$",
+      "$(-\\infty,5]$",
+      "$[5,\\infty)$"
+    ],
+    "answer": "C",
+    "solution": "Since $x^2\\ge0$, $5-x^2\\le5$, with equality at $x=0$.\nAs $|x|$ grows, $f(x)$ falls without limit, so the range is $(-\\infty,5]$."
+  },
+  {
+    "id": "MATH-FG-1174",
+    "topic": "Functions & Graphs",
+    "subtopic": "Piecewise and absolute value functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Let $f(x)=\\begin{cases}x^2,&x<-2\\\\ 2x+5,&x\\ge-2\\end{cases}$. Find $f(-3)$.",
+    "options": [
+      "$-1$",
+      "$6$",
+      "$9$",
+      "$10$"
+    ],
+    "answer": "C",
+    "solution": "A piecewise function uses the rule whose condition the input satisfies. Since $-3<-2$, use the first rule, $x^2$.\n$f(-3)=(-3)^2=9$."
+  }
+]

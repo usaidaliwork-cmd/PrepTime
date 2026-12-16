@@ -1,0 +1,5 @@
+{
+  "MATH-DC-1014": "Chain rule: bring down the power, lower it by one, then multiply by the derivative of the inside.\n$2(2x)\\times(2)=4(2x)$.",
+  "MATH-DC-1017": "Chain rule: bring down the power, lower it by one, then multiply by the derivative of the inside.\n$6(-2x+5)^{5}\\times(-2)=-12(-2x+5)^{5}$.",
+  "MATH-DC-1049": "Chain rule: bring down the power, lower it by one, then multiply by the derivative of the inside.\n$3(4x+3)^{2}\\times(4)=12(4x+3)^{2}$."
+}

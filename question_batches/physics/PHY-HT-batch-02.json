@@ -1,0 +1,482 @@
+[
+  {
+    "id": "PHY-HT-2031",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "temperature scales",
+    "difficulty": "easy",
+    "style": "Numerical calculation",
+    "question": "Water boils at 100 °C at normal pressure. What is this temperature on the Kelvin scale?",
+    "options": [
+      "100 K",
+      "373 K",
+      "173 K",
+      "273 K"
+    ],
+    "answer": "B",
+    "solution": "T(K) = T(°C) + 273.\nT = 100 + 273 = 373 K. (273 K is the melting point of ice.)"
+  },
+  {
+    "id": "PHY-HT-2032",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "specific heat",
+    "difficulty": "easy",
+    "style": "Numerical calculation",
+    "question": "How much heat is needed to raise the temperature of 2 kg of water by 10 °C? (c = 4200 J kg⁻¹ K⁻¹)",
+    "options": [
+      "84 000 J",
+      "8400 J",
+      "42 000 J",
+      "840 J"
+    ],
+    "answer": "A",
+    "solution": "Heat needed to change temperature: Q = mcΔT.\nQ = 2 × 4200 × 10 = 84 000 J."
+  },
+  {
+    "id": "PHY-HT-2033",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "mixing liquids",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "1 kg of water at 80 °C is mixed with 3 kg of water at 20 °C. Ignoring heat losses, what is the final temperature?",
+    "options": [
+      "50 °C",
+      "40 °C",
+      "30 °C",
+      "35 °C"
+    ],
+    "answer": "D",
+    "solution": "Heat lost by hot water = heat gained by cold water (c cancels):\n1 × (80 − T) = 3 × (T − 20) ⇒ 80 − T = 3T − 60 ⇒ T = 35 °C.\n(50 °C is the plain average, which ignores the different masses.)"
+  },
+  {
+    "id": "PHY-HT-2034",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "latent heat",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How much heat is needed to melt 0.5 kg of ice already at 0 °C? (Latent heat of fusion of ice = 3.36 × 10⁵ J kg⁻¹)",
+    "options": [
+      "3.36 × 10⁵ J",
+      "6.72 × 10⁵ J",
+      "1.68 × 10⁵ J",
+      "1.68 × 10⁴ J"
+    ],
+    "answer": "C",
+    "solution": "At the melting point all the heat goes into changing state: Q = mL.\nQ = 0.5 × 3.36 × 10⁵ = 1.68 × 10⁵ J. The temperature stays at 0 °C while it melts."
+  },
+  {
+    "id": "PHY-HT-2035",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "mixing ice and water",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "0.25 kg of ice at 0 °C is dropped into 1 kg of water at 60 °C. Ignoring heat losses, what is the final temperature? (L = 3.36 × 10⁵ J kg⁻¹, c = 4200 J kg⁻¹ K⁻¹)",
+    "options": [
+      "48 °C",
+      "32 °C",
+      "40 °C",
+      "20 °C"
+    ],
+    "answer": "B",
+    "solution": "Heat to melt the ice: 0.25 × 3.36 × 10⁵ = 84 000 J.\nHeat the water gives if it cools to 0 °C: 1 × 4200 × 60 = 252 000 J, so all the ice melts.\nHeat left over: 252 000 − 84 000 = 168 000 J, shared by 1.25 kg of water from 0 °C:\nT = 168 000 ÷ (1.25 × 4200) = 32 °C.\n(48 °C ignores the latent heat.)"
+  },
+  {
+    "id": "PHY-HT-2036",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "ratio of specific heats",
+    "difficulty": "easy",
+    "style": "Conceptual",
+    "question": "For a monatomic ideal gas, the ratio γ = Cp/Cv is",
+    "options": [
+      "5/3",
+      "7/5",
+      "4/3",
+      "1"
+    ],
+    "answer": "A",
+    "solution": "A monatomic gas has only translational energy: Cv = (3/2)R.\nCp = Cv + R = (5/2)R, so γ = (5/2)/(3/2) = 5/3. (7/5 is for a diatomic gas.)"
+  },
+  {
+    "id": "PHY-HT-2037",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "average kinetic energy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the average translational kinetic energy of a gas molecule at 300 K. (k = 1.38 × 10⁻²³ J K⁻¹)",
+    "options": [
+      "4.14 × 10⁻²¹ J",
+      "2.07 × 10⁻²¹ J",
+      "1.24 × 10⁻²⁰ J",
+      "6.21 × 10⁻²¹ J"
+    ],
+    "answer": "D",
+    "solution": "Average KE = (3/2)kT.\n= 1.5 × 1.38 × 10⁻²³ × 300 = 6.21 × 10⁻²¹ J. (4.14 × 10⁻²¹ J is just kT.)"
+  },
+  {
+    "id": "PHY-HT-2038",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "volume expansion",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "The coefficient of linear expansion of a metal is 2 × 10⁻⁵ K⁻¹. What is its coefficient of volume expansion?",
+    "options": [
+      "4 × 10⁻⁵ K⁻¹",
+      "2 × 10⁻⁵ K⁻¹",
+      "6 × 10⁻⁵ K⁻¹",
+      "8 × 10⁻⁵ K⁻¹"
+    ],
+    "answer": "C",
+    "solution": "Volume grows in all three dimensions: β = 3α.\nβ = 3 × 2 × 10⁻⁵ = 6 × 10⁻⁵ K⁻¹. (4 × 10⁻⁵ K⁻¹ = 2α is the area coefficient.)"
+  },
+  {
+    "id": "PHY-HT-2039",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "volume expansion",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A metal block of volume 1000 cm³ (β = 6 × 10⁻⁵ K⁻¹) is heated through 50 K. By how much does its volume increase?",
+    "options": [
+      "0.3 cm³",
+      "3 cm³",
+      "30 cm³",
+      "6 cm³"
+    ],
+    "answer": "B",
+    "solution": "ΔV = βVΔT.\nΔV = 6 × 10⁻⁵ × 1000 × 50 = 3 cm³."
+  },
+  {
+    "id": "PHY-HT-2040",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "adiabatic process",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A monatomic ideal gas (γ = 5/3) is compressed adiabatically to 1/8 of its volume. By what factor does its pressure increase?",
+    "options": [
+      "32",
+      "8",
+      "16",
+      "64"
+    ],
+    "answer": "A",
+    "solution": "Adiabatic: PV^γ = constant, so P₂/P₁ = (V₁/V₂)^γ = 8^(5/3).\n8^(1/3) = 2, so 8^(5/3) = 2⁵ = 32.\n(8 would be right for an isothermal compression, PV = constant.)"
+  },
+  {
+    "id": "PHY-HT-2041",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "adiabatic process",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A monatomic ideal gas (γ = 5/3) at 300 K is compressed adiabatically to 1/8 of its volume. What is its new temperature?",
+    "options": [
+      "2400 K",
+      "600 K",
+      "9600 K",
+      "1200 K"
+    ],
+    "answer": "D",
+    "solution": "Adiabatic: TV^(γ−1) = constant, so T₂ = T₁ (V₁/V₂)^(γ−1) = 300 × 8^(2/3).\n8^(2/3) = 2² = 4, so T₂ = 1200 K.\n(Check with PV = nRT: P rises 32 times, V falls 8 times, so T rises 32/8 = 4 times ✓.)"
+  },
+  {
+    "id": "PHY-HT-2042",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "refrigerator",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A refrigerator removes 600 J of heat from its inside for every 200 J of work done by its motor. What is its coefficient of performance?",
+    "options": [
+      "4",
+      "0.33",
+      "3",
+      "2"
+    ],
+    "answer": "C",
+    "solution": "Coefficient of performance = heat removed ÷ work done.\nCOP = 600 ÷ 200 = 3. (4 = 800/200 uses the heat given out at the back instead.)"
+  },
+  {
+    "id": "PHY-HT-2043",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "Carnot refrigerator",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "An ideal (Carnot) refrigerator keeps its inside at 250 K while the room is at 300 K. What is its coefficient of performance?",
+    "options": [
+      "6",
+      "5",
+      "0.2",
+      "1.2"
+    ],
+    "answer": "B",
+    "solution": "For an ideal refrigerator COP = T_cold ÷ (T_hot − T_cold).\nCOP = 250 ÷ (300 − 250) = 250 ÷ 50 = 5.\n(6 = 300/50 uses the hot temperature on top.)"
+  },
+  {
+    "id": "PHY-HT-2044",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "heat engine",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "A heat engine of efficiency 25% does 500 J of work in each cycle. How much heat does it reject to the sink in each cycle?",
+    "options": [
+      "1500 J",
+      "2000 J",
+      "500 J",
+      "375 J"
+    ],
+    "answer": "A",
+    "solution": "η = W/Q₁, so Q₁ = 500 ÷ 0.25 = 2000 J taken from the source.\nHeat rejected Q₂ = Q₁ − W = 2000 − 500 = 1500 J. (2000 J is the heat taken in, not rejected.)"
+  },
+  {
+    "id": "PHY-HT-2045",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "cyclic process",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "In one complete cycle a gas absorbs 500 J of heat and gives out 300 J of heat. What is the net work done by the gas in the cycle?",
+    "options": [
+      "800 J",
+      "500 J",
+      "0 J",
+      "200 J"
+    ],
+    "answer": "D",
+    "solution": "After a full cycle the gas is back to its starting state, so ΔU = 0.\nFirst law: net W = net Q = 500 − 300 = 200 J."
+  },
+  {
+    "id": "PHY-HT-2046",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "heating at constant pressure",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A monatomic ideal gas is heated at constant pressure. What fraction of the heat supplied is used to do work?",
+    "options": [
+      "3/5",
+      "2/3",
+      "2/5",
+      "1/3"
+    ],
+    "answer": "C",
+    "solution": "For n moles and a rise ΔT: Q = nCpΔT = n(5/2)RΔT, and W = PΔV = nRΔT.\nW/Q = R ÷ (5/2)R = 2/5. The other 3/5 raises the internal energy."
+  },
+  {
+    "id": "PHY-HT-2047",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "heating at constant pressure",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A diatomic ideal gas (Cv = 5R/2) is heated at constant pressure. What fraction of the heat supplied goes into increasing its internal energy?",
+    "options": [
+      "2/7",
+      "5/7",
+      "3/5",
+      "5/9"
+    ],
+    "answer": "B",
+    "solution": "ΔU = nCvΔT and Q = nCpΔT, with Cp = Cv + R = (7/2)R.\nΔU/Q = Cv/Cp = (5/2)/(7/2) = 5/7. (2/7 is the fraction that does work.)"
+  },
+  {
+    "id": "PHY-HT-2048",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "molar specific heats",
+    "difficulty": "medium",
+    "style": "Formula recall",
+    "question": "The molar specific heat at constant pressure, Cp, of a monatomic ideal gas is",
+    "options": [
+      "5R/2",
+      "3R/2",
+      "7R/2",
+      "R"
+    ],
+    "answer": "A",
+    "solution": "Cv = (3/2)R for a monatomic gas, and Cp − Cv = R.\nCp = (3/2)R + R = (5/2)R."
+  },
+  {
+    "id": "PHY-HT-2049",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "absolute zero",
+    "difficulty": "easy",
+    "style": "Formula recall",
+    "question": "Absolute zero, 0 K, is approximately equal to",
+    "options": [
+      "0 °C",
+      "−100 °C",
+      "273 °C",
+      "−273 °C"
+    ],
+    "answer": "D",
+    "solution": "T(°C) = T(K) − 273.\n0 K = 0 − 273 = −273 °C, the lowest possible temperature."
+  },
+  {
+    "id": "PHY-HT-2050",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "temperature scales",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A body temperature of 40 °C on the Fahrenheit scale is",
+    "options": [
+      "72 °F",
+      "40 °F",
+      "104 °F",
+      "100 °F"
+    ],
+    "answer": "C",
+    "solution": "F = (9/5)C + 32.\nF = (9/5) × 40 + 32 = 72 + 32 = 104 °F. (72 °F forgets to add 32.)"
+  },
+  {
+    "id": "PHY-HT-2051",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "Carnot engines in series",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Two Carnot engines work one after the other: the first between 800 K and T, the second between T and 200 K. If both have the same efficiency, find T.",
+    "options": [
+      "500 K",
+      "400 K",
+      "600 K",
+      "300 K"
+    ],
+    "answer": "B",
+    "solution": "Equal efficiency: 1 − T/800 = 1 − 200/T, so T/800 = 200/T.\nT² = 800 × 200 = 160 000, T = 400 K.\n(500 K, the average, is the answer for equal work, not equal efficiency.)"
+  },
+  {
+    "id": "PHY-HT-2052",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "Carnot engines in series",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Two Carnot engines work one after the other: the first between 800 K and T, the second between T and 200 K. If both do the same work per cycle, find T.",
+    "options": [
+      "500 K",
+      "400 K",
+      "600 K",
+      "300 K"
+    ],
+    "answer": "A",
+    "solution": "For a Carnot engine heat ∝ temperature: Q₁ ∝ 800, Q₂ ∝ T, Q₃ ∝ 200.\nEqual work: Q₁ − Q₂ = Q₂ − Q₃ ⇒ 800 − T = T − 200 ⇒ T = 500 K.\n(400 K, the geometric mean, is for equal efficiency.)"
+  },
+  {
+    "id": "PHY-HT-2053",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "Charles's law",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A gas occupies 300 cm³ at 27 °C. At constant pressure it is heated to 127 °C. What is its new volume?",
+    "options": [
+      "1411 cm³",
+      "330 cm³",
+      "225 cm³",
+      "400 cm³"
+    ],
+    "answer": "D",
+    "solution": "At constant pressure V ∝ T, with T in kelvin: 27 °C = 300 K and 127 °C = 400 K.\nV₂ = 300 × 400/300 = 400 cm³. (1411 cm³ wrongly uses Celsius: 300 × 127/27.)"
+  },
+  {
+    "id": "PHY-HT-2054",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "pressure law",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A gas in a sealed rigid container is heated from 27 °C to 327 °C. Its pressure becomes",
+    "options": [
+      "12 times",
+      "4 times",
+      "2 times",
+      "1.5 times"
+    ],
+    "answer": "C",
+    "solution": "At constant volume P ∝ T (in kelvin): 300 K → 600 K.\nPressure doubles. (12 times comes from dividing the Celsius values, 327/27.)"
+  },
+  {
+    "id": "PHY-HT-2055",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "zeroth law",
+    "difficulty": "easy",
+    "style": "Conceptual",
+    "question": "Bodies A and B are each in thermal equilibrium with body C. Which statement is correct?",
+    "options": [
+      "A and B have the same internal energy",
+      "A and B are at the same temperature",
+      "A and B contain the same amount of heat",
+      "A and B must be made of the same material"
+    ],
+    "answer": "B",
+    "solution": "Zeroth law: if A and B are each in thermal equilibrium with C, they are in equilibrium with each other, so they are at the same temperature.\nTheir internal energies can differ, since that depends on mass and material too."
+  },
+  {
+    "id": "PHY-HT-2056",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "specific heat",
+    "difficulty": "easy",
+    "style": "Numerical calculation",
+    "question": "2100 J of heat raises the temperature of a 0.5 kg metal block by 10 K. What is the specific heat of the metal?",
+    "options": [
+      "420 J kg⁻¹ K⁻¹",
+      "210 J kg⁻¹ K⁻¹",
+      "4200 J kg⁻¹ K⁻¹",
+      "105 J kg⁻¹ K⁻¹"
+    ],
+    "answer": "A",
+    "solution": "c = Q ÷ (mΔT).\nc = 2100 ÷ (0.5 × 10) = 420 J kg⁻¹ K⁻¹."
+  },
+  {
+    "id": "PHY-HT-2057",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "electrical heating",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 1000 W heater warms 2 kg of water from 20 °C to 70 °C. Ignoring losses, how long does it take? (c = 4200 J kg⁻¹ K⁻¹)",
+    "options": [
+      "70 minutes",
+      "4.2 minutes",
+      "14 minutes",
+      "7 minutes"
+    ],
+    "answer": "D",
+    "solution": "Heat needed Q = mcΔT = 2 × 4200 × 50 = 420 000 J.\nTime t = Q/P = 420 000 ÷ 1000 = 420 s = 7 minutes."
+  },
+  {
+    "id": "PHY-HT-2058",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "mechanical energy to heat",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A lead bullet moving at 200 m/s hits a wall and stops. If all its kinetic energy heats the bullet, what is its rise in temperature? (c for lead = 125 J kg⁻¹ K⁻¹)",
+    "options": [
+      "320 °C",
+      "80 °C",
+      "160 °C",
+      "1.6 °C"
+    ],
+    "answer": "C",
+    "solution": "½mv² = mcΔT, and the mass cancels: ΔT = v²/(2c).\nΔT = 200² ÷ (2 × 125) = 40 000 ÷ 250 = 160 °C.\n(320 °C forgets the ½ in the kinetic energy.)"
+  },
+  {
+    "id": "PHY-HT-2059",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "mechanical energy to heat",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Water falls through a height of 42 m. If all its potential energy turns into heat in the water, what is its rise in temperature? (g = 10 m s⁻², c = 4200 J kg⁻¹ K⁻¹)",
+    "options": [
+      "1 °C",
+      "0.1 °C",
+      "0.01 °C",
+      "10 °C"
+    ],
+    "answer": "B",
+    "solution": "mgh = mcΔT, and the mass cancels: ΔT = gh/c.\nΔT = 10 × 42 ÷ 4200 = 420 ÷ 4200 = 0.1 °C."
+  },
+  {
+    "id": "PHY-HT-2060",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "pressure law",
+    "difficulty": "medium",
+    "style": "Reverse / find the value",
+    "question": "A gas in a sealed rigid container is at 27 °C. To what temperature must it be heated for its pressure to become 1.5 times as large?",
+    "options": [
+      "177 °C",
+      "40.5 °C",
+      "450 °C",
+      "150 °C"
+    ],
+    "answer": "A",
+    "solution": "At constant volume P ∝ T in kelvin: T₂ = 1.5 × 300 = 450 K.\nIn Celsius: 450 − 273 = 177 °C. (40.5 °C multiplies the Celsius value; 450 is the kelvin value.)"
+  }
+]

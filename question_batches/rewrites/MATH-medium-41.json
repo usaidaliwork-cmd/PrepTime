@@ -1,0 +1,194 @@
+[
+  {
+    "id": "MATH-TR-1480",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "From a point 12 m from the foot of a tower, the angle of elevation of its top is $30^\\circ$. Find the height of the tower.",
+    "options": [
+      "$4\\sqrt{3}\\text{ m}$",
+      "$6\\text{ m}$",
+      "$12\\sqrt{3}\\text{ m}$",
+      "$6\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "A",
+    "solution": "The height is opposite the angle and the distance is adjacent, so $\\tan30^\\circ=\\dfrac{h}{12}$.\n$h=12\\tan30^\\circ=12\\times\\dfrac{1}{\\sqrt{3}}=4\\sqrt{3}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1485",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the area of a triangle with two sides $8$ cm and $13$ cm enclosing an angle of $120^\\circ$.",
+    "options": [
+      "$26\\sqrt{3}\\text{ cm}^2$",
+      "$52\\sqrt{3}\\text{ cm}^2$",
+      "$-52\\text{ cm}^2$",
+      "$-52\\sqrt{3}\\text{ cm}^2$"
+    ],
+    "answer": "A",
+    "solution": "Area of a triangle from two sides and the angle between them: $\\Delta=\\dfrac12ab\\sin C$.\n$\\Delta=\\dfrac12\\times8\\times13\\times\\dfrac{\\sqrt{3}}{2}=26\\sqrt{3}\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1494",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 4 cm and central angle $60^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{2\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{8\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{4\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{16\\pi}{3}\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "Arc length uses the angle in radians: $60^\\circ=60\\times\\dfrac{\\pi}{180}=\\dfrac{\\pi}{3}$.\n$l=r\\theta=4\\times\\dfrac{\\pi}{3}=\\dfrac{4\\pi}{3}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1495",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "From a point 12 m from the foot of a tower, the angle of elevation of its top is $60^\\circ$. Find the height of the tower.",
+    "options": [
+      "$6\\sqrt{3}\\text{ m}$",
+      "$4\\sqrt{3}\\text{ m}$",
+      "$24\\sqrt{3}\\text{ m}$",
+      "$12\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "D",
+    "solution": "The height is opposite the angle and the distance is adjacent, so $\\tan60^\\circ=\\dfrac{h}{12}$.\n$h=12\\tan60^\\circ=12\\times\\sqrt{3}=12\\sqrt{3}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1497",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A kite is flying at a height of 40 m above the ground. If the string makes an angle of $60^\\circ$ with the horizontal ground, find the length of the string.",
+    "options": [
+      "$\\dfrac{80\\sqrt{3}}{3}\\text{ m}$",
+      "$80\\text{ m}$",
+      "$20\\sqrt{3}\\text{ m}$",
+      "$\\dfrac{160\\sqrt{3}}{3}\\text{ m}$"
+    ],
+    "answer": "A",
+    "solution": "The string is the hypotenuse and the height is opposite the angle: $\\sin60^\\circ=\\dfrac{40}{L}$.\n$L=\\dfrac{40}{\\sin60^\\circ}=\\dfrac{40}{\\dfrac{\\sqrt{3}}{2}}=\\dfrac{80\\sqrt{3}}{3}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1513",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Using Heron's formula, find the area of the triangle whose sides are 14 cm, 30 cm and 40 cm.",
+    "options": [
+      "$504\\text{ cm}^2$",
+      "$168\\text{ cm}^2$",
+      "$-168\\text{ cm}^2$",
+      "$170\\text{ cm}^2$"
+    ],
+    "answer": "B",
+    "solution": "Semi-perimeter $s=\\dfrac{14+30+40}{2}=42$.\n$\\Delta=\\sqrt{s(s-a)(s-b)(s-c)}=\\sqrt{42\\cdot28\\cdot12\\cdot2}=\\sqrt{28224}=168\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1518",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 13 cm and central angle $90^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{13\\pi}{4}\\text{ cm}$",
+      "$13\\pi\\text{ cm}$",
+      "$\\dfrac{13\\pi}{2}\\text{ cm}$",
+      "$\\dfrac{169\\pi}{4}\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "Arc length uses the angle in radians: $90^\\circ=90\\times\\dfrac{\\pi}{180}=\\dfrac{\\pi}{2}$.\n$l=r\\theta=13\\times\\dfrac{\\pi}{2}=\\dfrac{13\\pi}{2}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1521",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The sides of a triangle are $a=3$, $b=5$ and $c=7$. Find the angle opposite to side $c$.",
+    "options": [
+      "$60^\\circ$",
+      "$120^\\circ$",
+      "$30^\\circ$",
+      "$135^\\circ$"
+    ],
+    "answer": "B",
+    "solution": "Use the law of cosines for the angle: $\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}$.\n$\\cos C=\\dfrac{9+25-49}{2(3)(5)}=\\dfrac{-15}{30}=-\\dfrac{1}{2}$.\nSo $C=120^\\circ$."
+  },
+  {
+    "id": "MATH-TR-1531",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $A=30^\\circ$, $B=120^\\circ$ and side $a=2$ cm. Find side $b$.",
+    "options": [
+      "$2\\sqrt{3}\\text{ cm}$",
+      "$\\dfrac{2\\sqrt{3}}{3}\\text{ cm}$",
+      "$\\dfrac{\\sqrt{3}}{2}\\text{ cm}$",
+      "$4\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Law of sines: $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}$, so $b=\\dfrac{a\\sin B}{\\sin A}$.\n$b=\\dfrac{2\\times\\dfrac{\\sqrt{3}}{2}}{\\dfrac{1}{2}}=2\\sqrt{3}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1539",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 18 cm and central angle $60^\\circ$. Find the length of its arc.",
+    "options": [
+      "$6\\pi\\text{ cm}$",
+      "$108\\pi\\text{ cm}$",
+      "$3\\pi\\text{ cm}$",
+      "$54\\pi\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Arc length uses the angle in radians: $60^\\circ=60\\times\\dfrac{\\pi}{180}=\\dfrac{\\pi}{3}$.\n$l=r\\theta=18\\times\\dfrac{\\pi}{3}=6\\pi\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1545",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Using Heron's formula, find the area of the triangle whose sides are 8 cm, 29 cm and 35 cm.",
+    "options": [
+      "$85\\text{ cm}^2$",
+      "$84\\text{ cm}^2$",
+      "$87\\text{ cm}^2$",
+      "$42\\text{ cm}^2$"
+    ],
+    "answer": "B",
+    "solution": "Semi-perimeter $s=\\dfrac{8+29+35}{2}=36$.\n$\\Delta=\\sqrt{s(s-a)(s-b)(s-c)}=\\sqrt{36\\cdot28\\cdot7\\cdot1}=\\sqrt{7056}=84\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1551",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A pole 12 m high casts a shadow when the angle of elevation of the sun is $30^\\circ$. Find the length of the shadow.",
+    "options": [
+      "$12\\sqrt{3}\\text{ m}$",
+      "$24\\sqrt{3}\\text{ m}$",
+      "$24\\text{ m}$",
+      "$6\\text{ m}$"
+    ],
+    "answer": "A",
+    "solution": "The pole, its shadow and the sun's ray form a right triangle, with the angle $30^\\circ$ at the tip of the shadow.\n$\\tan30^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{12}{\\tan30^\\circ}=\\dfrac{12}{\\dfrac{1}{\\sqrt{3}}}=12\\sqrt{3}\\text{ m}$."
+  }
+]

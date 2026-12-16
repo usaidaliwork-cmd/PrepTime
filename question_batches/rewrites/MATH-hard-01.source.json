@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-AG-1006",
+    "topic": "Straight Lines",
+    "subtopic": "Locus and applications",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A point moves so that its distance from the origin is always 8. Its locus is",
+    "options": [
+      "$x^2+y^2=8$",
+      "$x^2-y^2=64$",
+      "$x^2+y^2=64$",
+      "$x+y=8$"
+    ],
+    "answer": "C",
+    "solution": "$\\sqrt{x^2+y^2}=8$ gives $x^2+y^2=64$."
+  },
+  {
+    "id": "MATH-AG-1015",
+    "topic": "Straight Lines",
+    "subtopic": "Locus and applications",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "Find the perimeter of the right triangle with vertices $(1,4)$, $(9,4)$ and $(9,19)$.",
+    "options": [
+      "$80$",
+      "$40$",
+      "$39$",
+      "$41$"
+    ],
+    "answer": "B",
+    "solution": "The sides are $8$, $15$ and $\\sqrt{64+225}=17$; perimeter $=40$."
+  },
+  {
+    "id": "MATH-AG-1027",
+    "topic": "Straight Lines",
+    "subtopic": "Locus and applications",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "Find the perimeter of the right triangle with vertices $(3,-2)$, $(11,-2)$ and $(11,13)$.",
+    "options": [
+      "$\\dfrac{1}{40}$",
+      "$-40$",
+      "$40$",
+      "$42$"
+    ],
+    "answer": "C",
+    "solution": "The sides are $8$, $15$ and $\\sqrt{64+225}=17$; perimeter $=40$."
+  },
+  {
+    "id": "MATH-AG-1035",
+    "topic": "Straight Lines",
+    "subtopic": "Locus and applications",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "Find the perimeter of the right triangle with vertices $(-2,-3)$, $(6,-3)$ and $(6,12)$.",
+    "options": [
+      "$43$",
+      "$20$",
+      "$41$",
+      "$40$"
+    ],
+    "answer": "D",
+    "solution": "The sides are $8$, $15$ and $\\sqrt{64+225}=17$; perimeter $=40$."
+  },
+  {
+    "id": "MATH-AG-1050",
+    "topic": "Straight Lines",
+    "subtopic": "Locus and applications",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A point moves so that its distance from the origin is always 5. Its locus is",
+    "options": [
+      "$x^2+y^2=5$",
+      "$x^2+y^2=25$",
+      "$x^2-y^2=25$",
+      "$x+y=5$"
+    ],
+    "answer": "B",
+    "solution": "$\\sqrt{x^2+y^2}=5$ gives $x^2+y^2=25$."
+  },
+  {
+    "id": "MATH-AG-1066",
+    "topic": "Straight Lines",
+    "subtopic": "Locus and applications",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A ladder of length 5 m rests against a vertical wall with its foot 3 m from the wall. How high up the wall does it reach?",
+    "options": [
+      "$\\dfrac{1}{4}$",
+      "$12$",
+      "$4$",
+      "$5$"
+    ],
+    "answer": "C",
+    "solution": "By Pythagoras, height $=\\sqrt{5^2-3^2}=4$ m."
+  },
+  {
+    "id": "MATH-AG-1069",
+    "topic": "Straight Lines",
+    "subtopic": "Locus and applications",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "Find the perimeter of the right triangle with vertices $(-3,1)$, $(2,1)$ and $(2,13)$.",
+    "options": [
+      "$30$",
+      "$\\dfrac{1}{30}$",
+      "$29$",
+      "$90$"
+    ],
+    "answer": "A",
+    "solution": "The sides are $5$, $12$ and $\\sqrt{25+144}=13$; perimeter $=30$."
+  },
+  {
+    "id": "MATH-AG-1097",
+    "topic": "Straight Lines",
+    "subtopic": "Locus and applications",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "Find the perimeter of the right triangle with vertices $(-3,-3)$, $(0,-3)$ and $(0,1)$.",
+    "options": [
+      "$-12$",
+      "$12$",
+      "$14$",
+      "$10$"
+    ],
+    "answer": "B",
+    "solution": "The sides are $3$, $4$ and $\\sqrt{9+16}=5$; perimeter $=12$."
+  },
+  {
+    "id": "MATH-AG-1099",
+    "topic": "Straight Lines",
+    "subtopic": "Locus and applications",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "Find the perimeter of the right triangle with vertices $(4,-4)$, $(12,-4)$ and $(12,11)$.",
+    "options": [
+      "$40$",
+      "$-40$",
+      "$41$",
+      "$80$"
+    ],
+    "answer": "A",
+    "solution": "The sides are $8$, $15$ and $\\sqrt{64+225}=17$; perimeter $=40$."
+  },
+  {
+    "id": "MATH-AG-1108",
+    "topic": "Straight Lines",
+    "subtopic": "Locus and applications",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A ladder of length 13 m rests against a vertical wall with its foot 5 m from the wall. How high up the wall does it reach?",
+    "options": [
+      "$14$",
+      "$12$",
+      "$\\dfrac{1}{12}$",
+      "$15$"
+    ],
+    "answer": "B",
+    "solution": "By Pythagoras, height $=\\sqrt{13^2-5^2}=12$ m."
+  },
+  {
+    "id": "MATH-AG-1122",
+    "topic": "Straight Lines",
+    "subtopic": "Locus and applications",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "Find the perimeter of the right triangle with vertices $(-2,4)$, $(6,4)$ and $(6,19)$.",
+    "options": [
+      "$39$",
+      "$80$",
+      "$40$",
+      "$42$"
+    ],
+    "answer": "C",
+    "solution": "The sides are $8$, $15$ and $\\sqrt{64+225}=17$; perimeter $=40$."
+  },
+  {
+    "id": "MATH-AG-1162",
+    "topic": "Straight Lines",
+    "subtopic": "Locus and applications",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A point moves so that its distance from the origin is always 6. Its locus is",
+    "options": [
+      "$x+y=6$",
+      "$x^2+y^2=6$",
+      "$x^2-y^2=36$",
+      "$x^2+y^2=36$"
+    ],
+    "answer": "D",
+    "solution": "$\\sqrt{x^2+y^2}=6$ gives $x^2+y^2=36$."
+  },
+  {
+    "id": "MATH-AG-1168",
+    "topic": "Straight Lines",
+    "subtopic": "Locus and applications",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A ladder of length 17 m rests against a vertical wall with its foot 8 m from the wall. How high up the wall does it reach?",
+    "options": [
+      "$\\dfrac{15}{2}$",
+      "$45$",
+      "$15$",
+      "$16$"
+    ],
+    "answer": "C",
+    "solution": "By Pythagoras, height $=\\sqrt{17^2-8^2}=15$ m."
+  },
+  {
+    "id": "MATH-AG-1194",
+    "topic": "Straight Lines",
+    "subtopic": "Locus and applications",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "Find the perimeter of the right triangle with vertices $(3,-3)$, $(8,-3)$ and $(8,9)$.",
+    "options": [
+      "$30$",
+      "$-30$",
+      "$90$",
+      "$27$"
+    ],
+    "answer": "A",
+    "solution": "The sides are $5$, $12$ and $\\sqrt{25+144}=13$; perimeter $=30$."
+  },
+  {
+    "id": "MATH-AG-1195",
+    "topic": "Straight Lines",
+    "subtopic": "Locus and applications",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A point moves so that its distance from the origin is always 2. Its locus is",
+    "options": [
+      "$x^2+y^2=2$",
+      "$x^2+y^2=4$",
+      "$x^2-y^2=4$",
+      "$x+y=2$"
+    ],
+    "answer": "B",
+    "solution": "$\\sqrt{x^2+y^2}=2$ gives $x^2+y^2=4$."
+  },
+  {
+    "id": "MATH-AG-1199",
+    "topic": "Straight Lines",
+    "subtopic": "Locus and applications",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "Find the perimeter of the right triangle with vertices $(2,-1)$, $(10,-1)$ and $(10,14)$.",
+    "options": [
+      "$40$",
+      "$-40$",
+      "$\\dfrac{1}{40}$",
+      "$42$"
+    ],
+    "answer": "A",
+    "solution": "The sides are $8$, $15$ and $\\sqrt{64+225}=17$; perimeter $=40$."
+  },
+  {
+    "id": "MATH-AG-1205",
+    "topic": "Straight Lines",
+    "subtopic": "Locus and applications",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A point moves so that its distance from the origin is always 3. Its locus is",
+    "options": [
+      "$x^2+y^2=3$",
+      "$x+y=3$",
+      "$x^2+y^2=9$",
+      "$x^2-y^2=9$"
+    ],
+    "answer": "C",
+    "solution": "$\\sqrt{x^2+y^2}=3$ gives $x^2+y^2=9$."
+  },
+  {
+    "id": "MATH-AG-1210",
+    "topic": "Straight Lines",
+    "subtopic": "Locus and applications",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "Find the perimeter of the right triangle with vertices $(-4,3)$, $(4,3)$ and $(4,18)$.",
+    "options": [
+      "$39$",
+      "$40$",
+      "$\\dfrac{1}{40}$",
+      "$80$"
+    ],
+    "answer": "B",
+    "solution": "The sides are $8$, $15$ and $\\sqrt{64+225}=17$; perimeter $=40$."
+  },
+  {
+    "id": "MATH-AG-1216",
+    "topic": "Straight Lines",
+    "subtopic": "Locus and applications",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "Find the perimeter of the right triangle with vertices $(-1,-4)$, $(7,-4)$ and $(7,11)$.",
+    "options": [
+      "$40$",
+      "$80$",
+      "$-40$",
+      "$42$"
+    ],
+    "answer": "A",
+    "solution": "The sides are $8$, $15$ and $\\sqrt{64+225}=17$; perimeter $=40$."
+  },
+  {
+    "id": "MATH-AG-1233",
+    "topic": "Straight Lines",
+    "subtopic": "Locus and applications",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A point moves so that its distance from the origin is always 7. Its locus is",
+    "options": [
+      "$x+y=7$",
+      "$x^2+y^2=49$",
+      "$x^2-y^2=49$",
+      "$x^2+y^2=7$"
+    ],
+    "answer": "B",
+    "solution": "$\\sqrt{x^2+y^2}=7$ gives $x^2+y^2=49$."
+  },
+  {
+    "id": "MATH-FG-1001",
+    "topic": "Functions & Graphs",
+    "subtopic": "Counting functions",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "How many one-to-one functions can be defined from a set with 2 elements to a set with 3 elements?",
+    "options": [
+      "$4$",
+      "$12$",
+      "$6$",
+      "$\\dfrac{1}{6}$"
+    ],
+    "answer": "C",
+    "solution": "$^{3}P_{2}=6$."
+  },
+  {
+    "id": "MATH-FG-1014",
+    "topic": "Functions & Graphs",
+    "subtopic": "Counting functions",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "How many one-to-one functions can be defined from a set with 4 elements to a set with 4 elements?",
+    "options": [
+      "$12$",
+      "$22$",
+      "$24$",
+      "$26$"
+    ],
+    "answer": "C",
+    "solution": "$^{4}P_{4}=24$."
+  },
+  {
+    "id": "MATH-FG-1040",
+    "topic": "Functions & Graphs",
+    "subtopic": "Counting functions",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "How many functions can be defined from a set with 4 elements to a set with 2 elements?",
+    "options": [
+      "$16$",
+      "$-16$",
+      "$15$",
+      "$14$"
+    ],
+    "answer": "A",
+    "solution": "Each of the 4 elements has 2 choices: $2^{4}=16$."
+  },
+  {
+    "id": "MATH-FG-1065",
+    "topic": "Functions & Graphs",
+    "subtopic": "Counting functions",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "How many functions can be defined from a set with 3 elements to a set with 3 elements?",
+    "options": [
+      "$25$",
+      "$26$",
+      "$27$",
+      "$28$"
+    ],
+    "answer": "C",
+    "solution": "Each of the 3 elements has 3 choices: $3^{3}=27$."
+  },
+  {
+    "id": "MATH-FG-1076",
+    "topic": "Functions & Graphs",
+    "subtopic": "Counting functions",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "How many one-to-one functions can be defined from a set with 3 elements to a set with 3 elements?",
+    "options": [
+      "$18$",
+      "$6$",
+      "$27$",
+      "$7$"
+    ],
+    "answer": "B",
+    "solution": "$^{3}P_{3}=6$."
+  }
+]

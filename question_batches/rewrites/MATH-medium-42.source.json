@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-TR-1555",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 4 cm and central angle $30^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{8\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{4\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{2\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{\\pi}{3}\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "$s=r\\theta=4\\cdot\\dfrac{\\pi}{6}=\\dfrac{2\\pi}{3}$ cm."
+  },
+  {
+    "id": "MATH-TR-1557",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $A=90^\\circ$, $B=60^\\circ$ and side $a=12$ cm. Find side $b$.",
+    "options": [
+      "$6\\sqrt{3}\\text{ cm}$",
+      "$8\\sqrt{3}\\text{ cm}$",
+      "$12\\sqrt{3}\\text{ cm}$",
+      "$24\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Law of sines: $b=\\dfrac{a\\sin B}{\\sin A}=6\\sqrt{3}$ cm."
+  },
+  {
+    "id": "MATH-TR-1558",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The sides of a triangle are $a=7$, $b=15$ and $c=13$. Find the angle opposite to side $c$.",
+    "options": [
+      "$135^\\circ$",
+      "$60^\\circ$",
+      "$150^\\circ$",
+      "$30^\\circ$"
+    ],
+    "answer": "B",
+    "solution": "$\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}=\\dfrac{1}{2}$, so $C=60^\\circ$."
+  },
+  {
+    "id": "MATH-TR-1560",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A ladder 24 m long leans against a vertical wall and makes an angle of $60^\\circ$ with the ground. How high up the wall does it reach?",
+    "options": [
+      "$16\\sqrt{3}\\text{ m}$",
+      "$12\\sqrt{3}\\text{ m}$",
+      "$24\\sqrt{3}\\text{ m}$",
+      "$12\\text{ m}$"
+    ],
+    "answer": "B",
+    "solution": "Height $=L\\sin\\theta=12\\sqrt{3}$ m."
+  },
+  {
+    "id": "MATH-TR-1561",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Simplify $\\dfrac{1}{1+\\cos\\theta}+\\dfrac{1}{1-\\cos\\theta}$.",
+    "options": [
+      "$\\tan\\theta$",
+      "$2\\csc^2\\theta$",
+      "$2$",
+      "$2\\sec\\theta$"
+    ],
+    "answer": "B",
+    "solution": "Rewrite using $\\sin^2\\theta+\\cos^2\\theta=1$ and the ratio identities."
+  },
+  {
+    "id": "MATH-TR-1563",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the minimum value of $-40\\sin x+9\\cos x$.",
+    "options": [
+      "$41$",
+      "$31$",
+      "$40$",
+      "$-41$"
+    ],
+    "answer": "D",
+    "solution": "$a\\sin x+b\\cos x$ has extreme values $\\pm\\sqrt{a^2+b^2}=\\pm41$."
+  },
+  {
+    "id": "MATH-TR-1565",
+    "topic": "Trigonometry",
+    "subtopic": "Compound & multiple angles",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Which of the following equals $\\cos2\\theta$?",
+    "options": [
+      "$2\\cos^2\\theta+1$",
+      "$\\cos^2\\theta+\\sin^2\\theta$",
+      "$1+2\\sin^2\\theta$",
+      "$2\\cos^2\\theta-1$"
+    ],
+    "answer": "D",
+    "solution": "Standard trigonometric identity."
+  },
+  {
+    "id": "MATH-TR-1568",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $a=11$ cm, $b=12$ cm and the included angle $C=120^\\circ$. Find side $c$.",
+    "options": [
+      "$\\sqrt{133}\\text{ cm}$",
+      "$\\sqrt{265}\\text{ cm}$",
+      "$23\\text{ cm}$",
+      "$\\sqrt{397}\\text{ cm}$"
+    ],
+    "answer": "D",
+    "solution": "Law of cosines: $c^2=a^2+b^2-2ab\\cos C=397$, so $c=\\sqrt{397}$ cm."
+  },
+  {
+    "id": "MATH-TR-1570",
+    "topic": "Trigonometry",
+    "subtopic": "Compound & multiple angles",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Which of the following equals $2\\sin A\\sin B$?",
+    "options": [
+      "$\\cos(A+B)+\\cos(A-B)$",
+      "$\\cos(A+B)-\\cos(A-B)$",
+      "$\\sin(A+B)-\\sin(A-B)$",
+      "$\\cos(A-B)-\\cos(A+B)$"
+    ],
+    "answer": "D",
+    "solution": "Standard trigonometric identity."
+  },
+  {
+    "id": "MATH-TR-1578",
+    "topic": "Trigonometry",
+    "subtopic": "Compound angles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $\\tan A=\\dfrac{1}{3}$ and $\\tan B=\\dfrac{4}{3}$, find $\\tan(A+B)$.",
+    "options": [
+      "$\\dfrac{4}{9}$",
+      "$-3$",
+      "$-1$",
+      "$3$"
+    ],
+    "answer": "D",
+    "solution": "$\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}=3$."
+  },
+  {
+    "id": "MATH-TR-1589",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $A=120^\\circ$, $B=45^\\circ$ and side $a=6$ cm. Find side $b$.",
+    "options": [
+      "$3\\sqrt{2}\\text{ cm}$",
+      "$2\\sqrt{6}\\text{ cm}$",
+      "$3\\sqrt{6}\\text{ cm}$",
+      "$\\dfrac{3\\sqrt{6}}{2}\\text{ cm}$"
+    ],
+    "answer": "B",
+    "solution": "Law of sines: $b=\\dfrac{a\\sin B}{\\sin A}=2\\sqrt{6}$ cm."
+  },
+  {
+    "id": "MATH-TR-1593",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Simplify $\\dfrac{\\csc\\theta}{\\sec\\theta}$.",
+    "options": [
+      "$\\cot\\theta$",
+      "$\\sec^2\\theta$",
+      "$\\sec\\theta$",
+      "$\\csc^2\\theta$"
+    ],
+    "answer": "A",
+    "solution": "Rewrite using $\\sin^2\\theta+\\cos^2\\theta=1$ and the ratio identities."
+  },
+  {
+    "id": "MATH-TR-1596",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $a=10$ cm, $b=5$ cm and the included angle $C=90^\\circ$. Find side $c$.",
+    "options": [
+      "$5\\sqrt{3}\\text{ cm}$",
+      "$125\\text{ cm}$",
+      "$5\\sqrt{5}\\text{ cm}$",
+      "$15\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "Law of cosines: $c^2=a^2+b^2-2ab\\cos C=125$, so $c=5\\sqrt{5}$ cm."
+  },
+  {
+    "id": "MATH-TR-1597",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Simplify $\\tan^2\\theta-\\sin^2\\theta$.",
+    "options": [
+      "$2\\csc\\theta$",
+      "$\\sec\\theta$",
+      "$\\tan^2\\theta\\sin^2\\theta$",
+      "$\\sin\\theta$"
+    ],
+    "answer": "C",
+    "solution": "Rewrite using $\\sin^2\\theta+\\cos^2\\theta=1$ and the ratio identities."
+  },
+  {
+    "id": "MATH-TR-1598",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 17 cm and central angle $135^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{867\\pi}{8}\\text{ cm}$",
+      "$\\dfrac{51\\pi}{2}\\text{ cm}$",
+      "$\\dfrac{51\\pi}{4}\\text{ cm}$",
+      "$\\dfrac{867\\pi}{4}\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "$s=r\\theta=17\\cdot\\dfrac{3\\pi}{4}=\\dfrac{51\\pi}{4}$ cm."
+  },
+  {
+    "id": "MATH-TR-1601",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The sides of a triangle are $a=5$, $b=12$ and $c=13$. Find the angle opposite to side $c$.",
+    "options": [
+      "$60^\\circ$",
+      "$150^\\circ$",
+      "$30^\\circ$",
+      "$90^\\circ$"
+    ],
+    "answer": "D",
+    "solution": "$\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}=0$, so $C=90^\\circ$."
+  },
+  {
+    "id": "MATH-TR-1608",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 16 cm and central angle $135^\\circ$. Find the length of its arc.",
+    "options": [
+      "$96\\pi\\text{ cm}$",
+      "$24\\pi\\text{ cm}$",
+      "$12\\pi\\text{ cm}$",
+      "$192\\pi\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "$s=r\\theta=16\\cdot\\dfrac{3\\pi}{4}=12\\pi$ cm."
+  },
+  {
+    "id": "MATH-TR-1616",
+    "topic": "Trigonometry",
+    "subtopic": "Compound & multiple angles",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "For an acute angle $\\theta$, $\\sin\\dfrac{\\theta}{2}$ equals",
+    "options": [
+      "$\\sqrt{\\dfrac{1+\\cos\\theta}{2}}$",
+      "$\\sqrt{\\dfrac{1-\\sin\\theta}{2}}$",
+      "$\\sqrt{\\dfrac{1-\\cos\\theta}{2}}$",
+      "$\\dfrac{1-\\cos\\theta}{2}$"
+    ],
+    "answer": "C",
+    "solution": "Standard trigonometric identity."
+  },
+  {
+    "id": "MATH-TR-1619",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A pole 6 m high casts a shadow when the angle of elevation of the sun is $30^\\circ$. Find the length of the shadow.",
+    "options": [
+      "$12\\sqrt{3}\\text{ m}$",
+      "$2\\sqrt{3}\\text{ m}$",
+      "$12\\text{ m}$",
+      "$6\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "D",
+    "solution": "Shadow $=\\dfrac{h}{\\tan\\theta}=6\\sqrt{3}$ m."
+  },
+  {
+    "id": "MATH-TR-1622",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Simplify $(1+\\cot^2\\theta)\\sin^2\\theta$.",
+    "options": [
+      "$\\csc\\theta$",
+      "$\\cos\\theta$",
+      "$1$",
+      "$\\csc^2\\theta$"
+    ],
+    "answer": "C",
+    "solution": "Rewrite using $\\sin^2\\theta+\\cos^2\\theta=1$ and the ratio identities."
+  },
+  {
+    "id": "MATH-TR-1624",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Simplify $\\dfrac{1-\\cos2\\theta}{\\sin2\\theta}$.",
+    "options": [
+      "$\\csc^2\\theta$",
+      "$\\tan\\theta$",
+      "$\\sec^2\\theta$",
+      "$\\sin^2\\theta$"
+    ],
+    "answer": "B",
+    "solution": "Rewrite using $\\sin^2\\theta+\\cos^2\\theta=1$ and the ratio identities."
+  },
+  {
+    "id": "MATH-TR-1628",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "From a point 9 m from the foot of a tower, the angle of elevation of its top is $60^\\circ$. Find the height of the tower.",
+    "options": [
+      "$18\\sqrt{3}\\text{ m}$",
+      "$9\\sqrt{3}\\text{ m}$",
+      "$3\\sqrt{3}\\text{ m}$",
+      "$\\dfrac{9\\sqrt{3}}{2}\\text{ m}$"
+    ],
+    "answer": "B",
+    "solution": "Height $=d\\tan\\theta=9\\sqrt{3}$ m."
+  },
+  {
+    "id": "MATH-TR-1630",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 15 cm and central angle $60^\\circ$. Find its area.",
+    "options": [
+      "$\\dfrac{75\\pi}{2}\\text{ cm}^2$",
+      "$\\dfrac{5\\pi}{2}\\text{ cm}^2$",
+      "$75\\pi\\text{ cm}^2$",
+      "$\\dfrac{75\\pi}{4}\\text{ cm}^2$"
+    ],
+    "answer": "A",
+    "solution": "$A=\\dfrac12r^2\\theta=\\dfrac{75\\pi}{2}$ cm$^2$."
+  },
+  {
+    "id": "MATH-VC-1004",
+    "topic": "Vectors",
+    "subtopic": "Applications of vectors",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Two perpendicular forces of 5 N and 12 N act on a particle. Find the magnitude of the resultant.",
+    "options": [
+      "$11$",
+      "$\\dfrac{13}{2}$",
+      "$13$",
+      "$12$"
+    ],
+    "answer": "C",
+    "solution": "$R=\\sqrt{5^2+12^2}=13$ N."
+  },
+  {
+    "id": "MATH-VC-1008",
+    "topic": "Vectors",
+    "subtopic": "Unit vectors and projections",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the scalar projection of $4\\hat{i}+4\\hat{j}+7\\hat{k}$ on $\\hat{i}$.",
+    "options": [
+      "$8$",
+      "$3$",
+      "$4$",
+      "$6$"
+    ],
+    "answer": "C",
+    "solution": "Projection $=\\dfrac{\\vec a\\cdot\\vec b}{|\\vec b|}=4$."
+  }
+]

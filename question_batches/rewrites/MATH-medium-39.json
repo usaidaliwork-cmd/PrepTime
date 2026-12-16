@@ -1,0 +1,242 @@
+[
+  {
+    "id": "MATH-TR-1331",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 23 cm and central angle $270^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{69\\pi}{2}\\text{ cm}$",
+      "$69\\pi\\text{ cm}$",
+      "$\\dfrac{69\\pi}{4}\\text{ cm}$",
+      "$\\dfrac{1587\\pi}{2}\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Arc length uses the angle in radians: $270^\\circ=270\\times\\dfrac{\\pi}{180}=\\dfrac{3\\pi}{2}$.\n$l=r\\theta=23\\times\\dfrac{3\\pi}{2}=\\dfrac{69\\pi}{2}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1336",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Using Heron's formula, find the area of the triangle whose sides are 19 cm, 20 cm and 37 cm.",
+    "options": [
+      "$112\\text{ cm}^2$",
+      "$114\\text{ cm}^2$",
+      "$-114\\text{ cm}^2$",
+      "$113\\text{ cm}^2$"
+    ],
+    "answer": "B",
+    "solution": "Semi-perimeter $s=\\dfrac{19+20+37}{2}=38$.\n$\\Delta=\\sqrt{s(s-a)(s-b)(s-c)}=\\sqrt{38\\cdot19\\cdot18\\cdot1}=\\sqrt{12996}=114\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1339",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Using Heron's formula, find the area of the triangle whose sides are 7 cm, 15 cm and 20 cm.",
+    "options": [
+      "$-42\\text{ cm}^2$",
+      "$39\\text{ cm}^2$",
+      "$42\\text{ cm}^2$",
+      "$21\\text{ cm}^2$"
+    ],
+    "answer": "C",
+    "solution": "Semi-perimeter $s=\\dfrac{7+15+20}{2}=21$.\n$\\Delta=\\sqrt{s(s-a)(s-b)(s-c)}=\\sqrt{21\\cdot14\\cdot6\\cdot1}=\\sqrt{1764}=42\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1352",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $A=45^\\circ$, $B=120^\\circ$ and side $a=12$ cm. Find side $b$.",
+    "options": [
+      "$6\\sqrt{6}\\text{ cm}$",
+      "$4\\sqrt{6}\\text{ cm}$",
+      "$24\\text{ cm}$",
+      "$13\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Law of sines: $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}$, so $b=\\dfrac{a\\sin B}{\\sin A}$.\n$b=\\dfrac{12\\times\\dfrac{\\sqrt{3}}{2}}{\\dfrac{\\sqrt{2}}{2}}=6\\sqrt{6}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1360",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $a=6$ cm, $b=11$ cm and the included angle $C=60^\\circ$. Find side $c$.",
+    "options": [
+      "$\\sqrt{91}\\text{ cm}$",
+      "$17\\text{ cm}$",
+      "$\\sqrt{85}\\text{ cm}$",
+      "$\\sqrt{223}\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Two sides and the included angle are known, so use the law of cosines: $c^2=a^2+b^2-2ab\\cos C$.\n$c^2=36+121-2(6)(11)\\left(\\dfrac{1}{2}\\right)=91$.\nSo $c=\\sqrt{91}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1361",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 13 cm and central angle $60^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{13\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{169\\pi}{6}\\text{ cm}$",
+      "$\\dfrac{169\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{26\\pi}{3}\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Arc length uses the angle in radians: $60^\\circ=60\\times\\dfrac{\\pi}{180}=\\dfrac{\\pi}{3}$.\n$l=r\\theta=13\\times\\dfrac{\\pi}{3}=\\dfrac{13\\pi}{3}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1362",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A pole 30 m high casts a shadow when the angle of elevation of the sun is $60^\\circ$. Find the length of the shadow.",
+    "options": [
+      "$20\\sqrt{3}\\text{ m}$",
+      "$15\\sqrt{3}\\text{ m}$",
+      "$30\\sqrt{3}\\text{ m}$",
+      "$10\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "D",
+    "solution": "The pole, its shadow and the sun's ray form a right triangle, with the angle $60^\\circ$ at the tip of the shadow.\n$\\tan60^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{30}{\\tan60^\\circ}=\\dfrac{30}{\\sqrt{3}}=10\\sqrt{3}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1368",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A kite is flying at a height of 20 m above the ground. If the string makes an angle of $60^\\circ$ with the horizontal ground, find the length of the string.",
+    "options": [
+      "$\\dfrac{40\\sqrt{3}}{3}\\text{ m}$",
+      "$10\\sqrt{3}\\text{ m}$",
+      "$\\dfrac{80\\sqrt{3}}{3}\\text{ m}$",
+      "$20\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "A",
+    "solution": "The string is the hypotenuse and the height is opposite the angle: $\\sin60^\\circ=\\dfrac{20}{L}$.\n$L=\\dfrac{20}{\\sin60^\\circ}=\\dfrac{20}{\\dfrac{\\sqrt{3}}{2}}=\\dfrac{40\\sqrt{3}}{3}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1369",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 17 cm and central angle $135^\\circ$. Find its area.",
+    "options": [
+      "$\\dfrac{51\\pi}{8}\\text{ cm}^2$",
+      "$\\dfrac{867\\pi}{8}\\text{ cm}^2$",
+      "$\\dfrac{51\\pi}{4}\\text{ cm}^2$",
+      "$\\dfrac{867\\pi}{4}\\text{ cm}^2$"
+    ],
+    "answer": "B",
+    "solution": "Convert the angle to radians: $135^\\circ=\\dfrac{3\\pi}{4}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times289\\times\\dfrac{3\\pi}{4}=\\dfrac{867\\pi}{8}\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1374",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A pole 15 m high casts a shadow when the angle of elevation of the sun is $60^\\circ$. Find the length of the shadow.",
+    "options": [
+      "$10\\sqrt{3}\\text{ m}$",
+      "$15\\sqrt{3}\\text{ m}$",
+      "$5\\sqrt{3}\\text{ m}$",
+      "$\\dfrac{15\\sqrt{3}}{2}\\text{ m}$"
+    ],
+    "answer": "C",
+    "solution": "The pole, its shadow and the sun's ray form a right triangle, with the angle $60^\\circ$ at the tip of the shadow.\n$\\tan60^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{15}{\\tan60^\\circ}=\\dfrac{15}{\\sqrt{3}}=5\\sqrt{3}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1384",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "From a point 18 m from the foot of a tower, the angle of elevation of its top is $30^\\circ$. Find the height of the tower.",
+    "options": [
+      "$6\\sqrt{3}\\text{ m}$",
+      "$18\\sqrt{3}\\text{ m}$",
+      "$12\\sqrt{3}\\text{ m}$",
+      "$9\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "A",
+    "solution": "The height is opposite the angle and the distance is adjacent, so $\\tan30^\\circ=\\dfrac{h}{18}$.\n$h=18\\tan30^\\circ=18\\times\\dfrac{1}{\\sqrt{3}}=6\\sqrt{3}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1390",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Using Heron's formula, find the area of the triangle whose sides are 9 cm, 10 cm and 17 cm.",
+    "options": [
+      "$37\\text{ cm}^2$",
+      "$38\\text{ cm}^2$",
+      "$\\dfrac{1}{36}\\text{ cm}^2$",
+      "$36\\text{ cm}^2$"
+    ],
+    "answer": "D",
+    "solution": "Semi-perimeter $s=\\dfrac{9+10+17}{2}=18$.\n$\\Delta=\\sqrt{s(s-a)(s-b)(s-c)}=\\sqrt{18\\cdot9\\cdot8\\cdot1}=\\sqrt{1296}=36\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1391",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 21 cm and central angle $180^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{21\\pi}{2}\\text{ cm}$",
+      "$441\\pi\\text{ cm}$",
+      "$21\\pi\\text{ cm}$",
+      "$42\\pi\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "Arc length uses the angle in radians: $180^\\circ=180\\times\\dfrac{\\pi}{180}=\\pi$.\n$l=r\\theta=21\\times\\pi=21\\pi\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1395",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $A=45^\\circ$, $B=60^\\circ$ and side $a=7$ cm. Find side $b$.",
+    "options": [
+      "$\\dfrac{7\\sqrt{6}}{3}\\text{ cm}$",
+      "$\\dfrac{7\\sqrt{6}}{4}\\text{ cm}$",
+      "$14\\text{ cm}$",
+      "$\\dfrac{7\\sqrt{6}}{2}\\text{ cm}$"
+    ],
+    "answer": "D",
+    "solution": "Law of sines: $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}$, so $b=\\dfrac{a\\sin B}{\\sin A}$.\n$b=\\dfrac{7\\times\\dfrac{\\sqrt{3}}{2}}{\\dfrac{\\sqrt{2}}{2}}=\\dfrac{7\\sqrt{6}}{2}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1405",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 6 cm and central angle $150^\\circ$. Find the length of its arc.",
+    "options": [
+      "$5\\pi\\text{ cm}$",
+      "$10\\pi\\text{ cm}$",
+      "$\\dfrac{5\\pi}{2}\\text{ cm}$",
+      "$15\\pi\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Arc length uses the angle in radians: $150^\\circ=150\\times\\dfrac{\\pi}{180}=\\dfrac{5\\pi}{6}$.\n$l=r\\theta=6\\times\\dfrac{5\\pi}{6}=5\\pi\\text{ cm}$."
+  }
+]

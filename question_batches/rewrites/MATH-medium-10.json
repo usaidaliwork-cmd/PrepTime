@@ -1,0 +1,66 @@
+[
+  {
+    "id": "MATH-DC-1162",
+    "topic": "Differential Calculus",
+    "subtopic": "Chain rule",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left[(-3x+2)^{2}\\right]$.",
+    "options": [
+      "$6(-3x+2)$",
+      "$-5(-3x+2)$",
+      "$2(-3x+2)$",
+      "$-6(-3x+2)$"
+    ],
+    "answer": "D",
+    "solution": "Chain rule: bring down the power, lower it by one, then multiply by the derivative of the inside.\n$2(-3x+2)\\times(-3)=-6(-3x+2)$."
+  },
+  {
+    "id": "MATH-DC-1173",
+    "topic": "Differential Calculus",
+    "subtopic": "Chain rule",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left[(5x+1)^{2}\\right]$.",
+    "options": [
+      "$-10(5x+1)$",
+      "$5(5x+1)$",
+      "$10(5x+1)$",
+      "$2(5x+1)$"
+    ],
+    "answer": "C",
+    "solution": "Chain rule: bring down the power, lower it by one, then multiply by the derivative of the inside.\n$2(5x+1)\\times(5)=10(5x+1)$."
+  },
+  {
+    "id": "MATH-DC-1196",
+    "topic": "Differential Calculus",
+    "subtopic": "Chain rule",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left[(3x+2)^{4}\\right]$.",
+    "options": [
+      "$12(3x+2)^{2}$",
+      "$12(3x+2)^{3}$",
+      "$12(3x+2)^{4}$",
+      "$13(3x+2)^{3}$"
+    ],
+    "answer": "B",
+    "solution": "Chain rule: bring down the power, lower it by one, then multiply by the derivative of the inside.\n$4(3x+2)^{3}\\times(3)=12(3x+2)^{3}$."
+  },
+  {
+    "id": "MATH-DC-1201",
+    "topic": "Differential Calculus",
+    "subtopic": "Chain rule",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left[(5x+2)^{2}\\right]$.",
+    "options": [
+      "$10(5x+2)$",
+      "$20(5x+2)$",
+      "$5(5x+2)$",
+      "$11(5x+2)$"
+    ],
+    "answer": "A",
+    "solution": "Chain rule: bring down the power, lower it by one, then multiply by the derivative of the inside.\n$2(5x+2)\\times(5)=10(5x+2)$."
+  }
+]

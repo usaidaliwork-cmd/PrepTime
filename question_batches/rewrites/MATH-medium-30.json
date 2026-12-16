@@ -1,0 +1,130 @@
+[
+  {
+    "id": "MATH-SS-1039",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{9}(2k-1)$.",
+    "options": [
+      "$81$",
+      "$-81$",
+      "$\\dfrac{1}{81}$",
+      "$243$"
+    ],
+    "answer": "A",
+    "solution": "Split the sum: $\\sum(2k-1)=2\\sum k-1\\cdot n$, with $\\sum_{k=1}^{9}k=\\dfrac{9\\cdot10}{2}=45$.\n$2(45)-1(9)=90-9=81$."
+  },
+  {
+    "id": "MATH-SS-1045",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$2+2(\\dfrac{3}{2})+2(\\dfrac{3}{2})^2+\\cdots$",
+      "$2+2(-2)+2(-2)^2+\\cdots$",
+      "$2+2(-\\dfrac{1}{3})+2(-\\dfrac{1}{3})^2+\\cdots$",
+      "$2+2(-3)+2(-3)^2+\\cdots$"
+    ],
+    "answer": "C",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $\\dfrac{3}{2}$, $-2$, $-\\dfrac{1}{3}$, $-3$.\nOnly $r=-\\dfrac{1}{3}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1047",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{24}(2k-1)$.",
+    "options": [
+      "$573$",
+      "$576$",
+      "$\\dfrac{1}{576}$",
+      "$1728$"
+    ],
+    "answer": "B",
+    "solution": "Split the sum: $\\sum(2k-1)=2\\sum k-1\\cdot n$, with $\\sum_{k=1}^{24}k=\\dfrac{24\\cdot25}{2}=300$.\n$2(300)-1(24)=600-24=576$."
+  },
+  {
+    "id": "MATH-SS-1063",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$1+1(3)+1(3)^2+\\cdots$",
+      "$1+1(\\dfrac{1}{4})+1(\\dfrac{1}{4})^2+\\cdots$",
+      "$1+1(1)+1(1)^2+\\cdots$",
+      "$1+1(\\dfrac{3}{2})+1(\\dfrac{3}{2})^2+\\cdots$"
+    ],
+    "answer": "B",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $3$, $\\dfrac{1}{4}$, $1$, $\\dfrac{3}{2}$.\nOnly $r=\\dfrac{1}{4}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1076",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{10}(2k-1)$.",
+    "options": [
+      "$200$",
+      "$103$",
+      "$100$",
+      "$110$"
+    ],
+    "answer": "C",
+    "solution": "Split the sum: $\\sum(2k-1)=2\\sum k-1\\cdot n$, with $\\sum_{k=1}^{10}k=\\dfrac{10\\cdot11}{2}=55$.\n$2(55)-1(10)=110-10=100$."
+  },
+  {
+    "id": "MATH-SS-1079",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A ball is dropped from a height of 12 m and rebounds to $\\dfrac{1}{2}$ of its previous height each time. Find the total distance it travels before coming to rest.",
+    "options": [
+      "$72$",
+      "$36$",
+      "$33$",
+      "$18$"
+    ],
+    "answer": "B",
+    "solution": "The ball falls 12 m, then each bounce goes up and comes down the same height.\nHeights of the bounces: $12\\cdot\\dfrac{1}{2}, 12\\cdot(\\dfrac{1}{2})^2,\\ldots$, a geometric series with sum $\\dfrac{12\\cdot\\dfrac{1}{2}}{1-\\dfrac{1}{2}}=12$.\nTotal $=12+2\\times12=36$ m."
+  },
+  {
+    "id": "MATH-SS-1080",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$2+2(-3)+2(-3)^2+\\cdots$",
+      "$2+2(\\dfrac{3}{2})+2(\\dfrac{3}{2})^2+\\cdots$",
+      "$2+2(\\dfrac{2}{3})+2(\\dfrac{2}{3})^2+\\cdots$",
+      "$2+2(1)+2(1)^2+\\cdots$"
+    ],
+    "answer": "C",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $-3$, $\\dfrac{3}{2}$, $\\dfrac{2}{3}$, $1$.\nOnly $r=\\dfrac{2}{3}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1096",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A ball is dropped from a height of 16 m and rebounds to $\\dfrac{1}{2}$ of its previous height each time. Find the total distance it travels before coming to rest.",
+    "options": [
+      "$45$",
+      "$48$",
+      "$32$",
+      "$46$"
+    ],
+    "answer": "B",
+    "solution": "The ball falls 16 m, then each bounce goes up and comes down the same height.\nHeights of the bounces: $16\\cdot\\dfrac{1}{2}, 16\\cdot(\\dfrac{1}{2})^2,\\ldots$, a geometric series with sum $\\dfrac{16\\cdot\\dfrac{1}{2}}{1-\\dfrac{1}{2}}=16$.\nTotal $=16+2\\times16=48$ m."
+  }
+]

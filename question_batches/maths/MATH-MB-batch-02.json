@@ -1,0 +1,482 @@
+[
+  {
+    "id": "MATH-MB-2031",
+    "topic": "Matric Basics",
+    "subtopic": "Sets: subsets",
+    "difficulty": "easy",
+    "style": "Formula application",
+    "question": "A pizza shop offers 4 different toppings. How many different selections of toppings are possible, including no toppings at all?",
+    "options": [
+      "$8$",
+      "$16$",
+      "$4$",
+      "$15$"
+    ],
+    "answer": "B",
+    "solution": "Each topping is either chosen or not, so the selections are the subsets of a 4-element set: $2^4=16$.\n($15$ leaves out the plain pizza, i.e. the empty set.)"
+  },
+  {
+    "id": "MATH-MB-2032",
+    "topic": "Matric Basics",
+    "subtopic": "Sets: intersection",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "If $A=\\{1,2,3,4\\}$ and $B=\\{3,4,5\\}$, then $A\\cap B$ is",
+    "options": [
+      "$\\{3,4\\}$",
+      "$\\{1,2,3,4,5\\}$",
+      "$\\{1,2\\}$",
+      "$\\{5\\}$"
+    ],
+    "answer": "A",
+    "solution": "$A\\cap B$ contains the elements in both sets: $3$ and $4$.\n($\\{1,2,3,4,5\\}$ is $A\\cup B$; $\\{1,2\\}$ is $A-B$.)"
+  },
+  {
+    "id": "MATH-MB-2033",
+    "topic": "Matric Basics",
+    "subtopic": "Sets: counting",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "If $n(A)=20$, $n(B)=15$ and $n(A\\cap B)=5$, find $n(A\\cup B)$.",
+    "options": [
+      "$35$",
+      "$40$",
+      "$25$",
+      "$30$"
+    ],
+    "answer": "D",
+    "solution": "$n(A\\cup B)=n(A)+n(B)-n(A\\cap B)=20+15-5=30$.\n($35$ counts the 5 common elements twice.)"
+  },
+  {
+    "id": "MATH-MB-2034",
+    "topic": "Matric Basics",
+    "subtopic": "Sets: Venn diagram problems",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "In a class of 40 students, 25 like tea, 20 like coffee and 10 like both. How many like neither?",
+    "options": [
+      "$15$",
+      "$0$",
+      "$5$",
+      "$10$"
+    ],
+    "answer": "C",
+    "solution": "Students liking at least one: $25+20-10=35$.\nNeither: $40-35=5$. ($0$ forgets that the 10 who like both were counted twice.)"
+  },
+  {
+    "id": "MATH-MB-2035",
+    "topic": "Matric Basics",
+    "subtopic": "Direct variation",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "$y$ varies directly as $x$, and $y=12$ when $x=4$. Find $y$ when $x=10$.",
+    "options": [
+      "$18$",
+      "$30$",
+      "$4.8$",
+      "$40$"
+    ],
+    "answer": "B",
+    "solution": "$y=kx$: $12=4k$, so $k=3$.\nWhen $x=10$: $y=30$."
+  },
+  {
+    "id": "MATH-MB-2036",
+    "topic": "Matric Basics",
+    "subtopic": "Inverse variation",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "6 workers finish a job in 10 days. Working at the same rate, how many days would 15 workers take?",
+    "options": [
+      "$4$",
+      "$25$",
+      "$6$",
+      "$9$"
+    ],
+    "answer": "A",
+    "solution": "More workers take fewer days: days vary inversely as workers.\nTotal work $=6\\times10=60$ worker-days, so 15 workers need $60\\div15=4$ days."
+  },
+  {
+    "id": "MATH-MB-2037",
+    "topic": "Matric Basics",
+    "subtopic": "Variation with a square",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "$y$ varies directly as $x^2$. If $x$ is increased by 50%, by what percentage does $y$ increase?",
+    "options": [
+      "$50\\%$",
+      "$100\\%$",
+      "$225\\%$",
+      "$125\\%$"
+    ],
+    "answer": "D",
+    "solution": "New $x=1.5x$, so new $y=k(1.5x)^2=2.25\\,kx^2=2.25y$.\nIncrease $=2.25-1=1.25$, i.e. $125\\%$. ($225\\%$ is the new value as a percentage of the old, not the increase.)"
+  },
+  {
+    "id": "MATH-MB-2038",
+    "topic": "Matric Basics",
+    "subtopic": "Statistics: median",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "Find the median of $3, 7, 1, 9, 5$.",
+    "options": [
+      "$7$",
+      "$1$",
+      "$5$",
+      "$25$"
+    ],
+    "answer": "C",
+    "solution": "Arrange in order: $1, 3, 5, 7, 9$.\nThe middle (3rd) value is $5$. (Without sorting, the middle number listed is $1$.)"
+  },
+  {
+    "id": "MATH-MB-2039",
+    "topic": "Matric Basics",
+    "subtopic": "Statistics: mode",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "Find the mode of $2, 3, 3, 5, 7, 3, 5$.",
+    "options": [
+      "$5$",
+      "$3$",
+      "$4$",
+      "$7$"
+    ],
+    "answer": "B",
+    "solution": "The mode is the value that occurs most often.\n$3$ occurs three times, $5$ twice and the others once, so the mode is $3$."
+  },
+  {
+    "id": "MATH-MB-2040",
+    "topic": "Matric Basics",
+    "subtopic": "Statistics: mean",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "The mean of 5 numbers is 12. When one number is removed, the mean of the remaining 4 is 10. What number was removed?",
+    "options": [
+      "$20$",
+      "$2$",
+      "$12$",
+      "$10$"
+    ],
+    "answer": "A",
+    "solution": "Sum of 5 numbers $=5\\times12=60$; sum of the remaining 4 $=4\\times10=40$.\nRemoved number $=60-40=20$."
+  },
+  {
+    "id": "MATH-MB-2041",
+    "topic": "Matric Basics",
+    "subtopic": "Profit and loss",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A book bought for Rs 800 is sold for Rs 1000. What is the profit percentage?",
+    "options": [
+      "$20\\%$",
+      "$200\\%$",
+      "$80\\%$",
+      "$25\\%$"
+    ],
+    "answer": "D",
+    "solution": "Profit $=1000-800=200$. Profit % is worked out on the cost price:\n$\\dfrac{200}{800}\\times100=25\\%$. ($20\\%$ divides by the selling price.)"
+  },
+  {
+    "id": "MATH-MB-2042",
+    "topic": "Matric Basics",
+    "subtopic": "Profit and loss",
+    "difficulty": "hard",
+    "style": "Reverse / find the value",
+    "question": "An article is sold for Rs 960 at a loss of 20%. What was its cost price?",
+    "options": [
+      "Rs 1152",
+      "Rs 768",
+      "Rs 1200",
+      "Rs 1000"
+    ],
+    "answer": "C",
+    "solution": "At a 20% loss the selling price is 80% of the cost: $0.8\\times CP=960$.\n$CP=960\\div0.8=1200$. (Rs 1152 adds 20% of 960, which is the wrong base.)"
+  },
+  {
+    "id": "MATH-MB-2043",
+    "topic": "Matric Basics",
+    "subtopic": "Compound interest",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Rs 10 000 is invested at 10% per year compound interest. What is the amount after 2 years?",
+    "options": [
+      "Rs 12 000",
+      "Rs 12 100",
+      "Rs 11 000",
+      "Rs 12 210"
+    ],
+    "answer": "B",
+    "solution": "$A=P(1+r)^n=10\\,000\\times1.1^2=10\\,000\\times1.21=12\\,100$.\n(Rs 12 000 is simple interest, which ignores interest on interest.)"
+  },
+  {
+    "id": "MATH-MB-2044",
+    "topic": "Matric Basics",
+    "subtopic": "Work and time",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A can do a job in 6 days and B can do it in 3 days. How long do they take working together?",
+    "options": [
+      "$2$ days",
+      "$4.5$ days",
+      "$9$ days",
+      "$3$ days"
+    ],
+    "answer": "A",
+    "solution": "Per day A does $\\dfrac16$ and B does $\\dfrac13$ of the job.\nTogether: $\\dfrac16+\\dfrac13=\\dfrac12$ per day, so 2 days. ($4.5$ is the average of the times.)"
+  },
+  {
+    "id": "MATH-MB-2045",
+    "topic": "Matric Basics",
+    "subtopic": "Pipes and cisterns",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "Pipe A fills a tank in 4 hours and pipe B empties it in 6 hours. If both are opened on an empty tank, how long does it take to fill?",
+    "options": [
+      "$2.4$ hours",
+      "$10$ hours",
+      "$5$ hours",
+      "$12$ hours"
+    ],
+    "answer": "D",
+    "solution": "Per hour: A fills $\\dfrac14$, B empties $\\dfrac16$.\nNet $=\\dfrac14-\\dfrac16=\\dfrac{1}{12}$ of the tank per hour, so 12 hours.\n($2.4$ hours wrongly adds the rates as if both were filling.)"
+  },
+  {
+    "id": "MATH-MB-2046",
+    "topic": "Matric Basics",
+    "subtopic": "Mensuration: cylinder",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Find the volume of a cylinder of radius 7 cm and height 10 cm. (Take $\\pi=\\dfrac{22}{7}$.)",
+    "options": [
+      "$440$ cm$^3$",
+      "$3080$ cm$^3$",
+      "$1540$ cm$^3$",
+      "$220$ cm$^3$"
+    ],
+    "answer": "C",
+    "solution": "$V=\\pi r^2h=\\dfrac{22}{7}\\times49\\times10=22\\times7\\times10=1540$ cm$^3$.\n($440$ cm$^3$ is the curved surface area $2\\pi rh$.)"
+  },
+  {
+    "id": "MATH-MB-2047",
+    "topic": "Matric Basics",
+    "subtopic": "Mensuration: cone",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "Find the volume of a cone of radius 3 cm and height 4 cm.",
+    "options": [
+      "$36\\pi$ cm$^3$",
+      "$12\\pi$ cm$^3$",
+      "$15\\pi$ cm$^3$",
+      "$4\\pi$ cm$^3$"
+    ],
+    "answer": "B",
+    "solution": "$V=\\dfrac13\\pi r^2h=\\dfrac13\\pi\\times9\\times4=12\\pi$ cm$^3$.\n($36\\pi$ forgets the $\\dfrac13$; $15\\pi$ is the curved surface $\\pi rl$ with $l=5$.)"
+  },
+  {
+    "id": "MATH-MB-2048",
+    "topic": "Matric Basics",
+    "subtopic": "Mensuration: sphere",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "The radius of a sphere is doubled. Its volume becomes",
+    "options": [
+      "8 times",
+      "4 times",
+      "2 times",
+      "6 times"
+    ],
+    "answer": "A",
+    "solution": "$V=\\dfrac43\\pi r^3\\propto r^3$.\nDoubling $r$ multiplies $V$ by $2^3=8$. (4 times is what happens to the surface area.)"
+  },
+  {
+    "id": "MATH-MB-2049",
+    "topic": "Matric Basics",
+    "subtopic": "Circle theorems",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "$AB$ is a diameter of a circle and $C$ is any other point on the circle. The angle $\\angle ACB$ is",
+    "options": [
+      "$180^\\circ$",
+      "$60^\\circ$",
+      "$45^\\circ$",
+      "$90^\\circ$"
+    ],
+    "answer": "D",
+    "solution": "The angle in a semicircle is a right angle.\n(It is half of the $180^\\circ$ angle the diameter makes at the centre.)"
+  },
+  {
+    "id": "MATH-MB-2050",
+    "topic": "Matric Basics",
+    "subtopic": "Similar triangles",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "Two similar triangles have corresponding sides in the ratio $2:3$. What is the ratio of their areas?",
+    "options": [
+      "$2:3$",
+      "$8:27$",
+      "$4:9$",
+      "$\\sqrt2:\\sqrt3$"
+    ],
+    "answer": "C",
+    "solution": "For similar figures, areas are in the ratio of the squares of corresponding sides.\n$2^2:3^2=4:9$. ($8:27$ is the ratio for volumes of similar solids.)"
+  },
+  {
+    "id": "MATH-MB-2051",
+    "topic": "Matric Basics",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "The roots of $x^2-4x+4=0$ are",
+    "options": [
+      "real and unequal",
+      "real and equal",
+      "not real",
+      "rational and unequal"
+    ],
+    "answer": "B",
+    "solution": "Discriminant $b^2-4ac=16-16=0$, so the roots are real and equal.\n(Indeed $x^2-4x+4=(x-2)^2$, with the double root $x=2$.)"
+  },
+  {
+    "id": "MATH-MB-2052",
+    "topic": "Matric Basics",
+    "subtopic": "Quadratic formula",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "Solve $x^2-2x-1=0$.",
+    "options": [
+      "$x=1\\pm\\sqrt2$",
+      "$x=-1\\pm\\sqrt2$",
+      "$x=1\\pm\\sqrt3$",
+      "$x=2\\pm\\sqrt2$"
+    ],
+    "answer": "A",
+    "solution": "$x=\\dfrac{2\\pm\\sqrt{4+4}}{2}=\\dfrac{2\\pm2\\sqrt2}{2}=1\\pm\\sqrt2$."
+  },
+  {
+    "id": "MATH-MB-2053",
+    "topic": "Matric Basics",
+    "subtopic": "Partial fractions",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Resolve $\\dfrac{5x+1}{(x+1)(x-1)}$ into partial fractions.",
+    "options": [
+      "$\\dfrac{3}{x+1}+\\dfrac{2}{x-1}$",
+      "$\\dfrac{2}{x-1}-\\dfrac{3}{x+1}$",
+      "$\\dfrac{5}{x+1}+\\dfrac{1}{x-1}$",
+      "$\\dfrac{2}{x+1}+\\dfrac{3}{x-1}$"
+    ],
+    "answer": "D",
+    "solution": "Write $5x+1=A(x-1)+B(x+1)$.\n$x=1$: $6=2B$, $B=3$. $x=-1$: $-4=-2A$, $A=2$.\nSo $\\dfrac{2}{x+1}+\\dfrac{3}{x-1}$. (Check at $x=0$: $2-3=-1=\\dfrac{1}{-1}$ ✓.)"
+  },
+  {
+    "id": "MATH-MB-2054",
+    "topic": "Matric Basics",
+    "subtopic": "Binary numbers",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "The binary number $1011_2$ in base ten is",
+    "options": [
+      "$13$",
+      "$1011$",
+      "$11$",
+      "$7$"
+    ],
+    "answer": "C",
+    "solution": "Place values from the right are $1, 2, 4, 8$.\n$1\\times8+0\\times4+1\\times2+1\\times1=11$."
+  },
+  {
+    "id": "MATH-MB-2055",
+    "topic": "Matric Basics",
+    "subtopic": "Binary numbers",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Write $13$ in binary.",
+    "options": [
+      "$1011_2$",
+      "$1101_2$",
+      "$1110_2$",
+      "$111_2$"
+    ],
+    "answer": "B",
+    "solution": "$13=8+4+1=1\\times8+1\\times4+0\\times2+1\\times1$, so $1101_2$.\n(Repeated division by 2 gives remainders $1, 0, 1, 1$, read from bottom to top.)"
+  },
+  {
+    "id": "MATH-MB-2056",
+    "topic": "Matric Basics",
+    "subtopic": "Significant figures",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Round $0.004567$ to 2 significant figures.",
+    "options": [
+      "$0.0046$",
+      "$0.00$",
+      "$0.0045$",
+      "$0.005$"
+    ],
+    "answer": "A",
+    "solution": "Leading zeros are not significant; the first two significant figures are $4$ and $5$.\nThe next digit is $6\\ge5$, so round up: $0.0046$."
+  },
+  {
+    "id": "MATH-MB-2057",
+    "topic": "Matric Basics",
+    "subtopic": "Square roots",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "Find $\\sqrt{0.0081}$.",
+    "options": [
+      "$0.9$",
+      "$0.009$",
+      "$0.0009$",
+      "$0.09$"
+    ],
+    "answer": "D",
+    "solution": "$0.0081=\\dfrac{81}{10\\,000}$, so $\\sqrt{0.0081}=\\dfrac{9}{100}=0.09$.\n(Check: $0.09^2=0.0081$ ✓.)"
+  },
+  {
+    "id": "MATH-MB-2058",
+    "topic": "Matric Basics",
+    "subtopic": "Algebraic identities",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "If $x+y=7$ and $xy=12$, find $(x-y)^2$.",
+    "options": [
+      "$25$",
+      "$49$",
+      "$1$",
+      "$37$"
+    ],
+    "answer": "C",
+    "solution": "$(x-y)^2=(x+y)^2-4xy=49-48=1$.\n(Check: $x=4$, $y=3$ gives $(4-3)^2=1$ ✓. $25$ is $x^2+y^2$.)"
+  },
+  {
+    "id": "MATH-MB-2059",
+    "topic": "Matric Basics",
+    "subtopic": "Exterior angle of a triangle",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "An exterior angle of a triangle is $120^\\circ$ and one of the two opposite interior angles is $50^\\circ$. Find the other opposite interior angle.",
+    "options": [
+      "$60^\\circ$",
+      "$70^\\circ$",
+      "$10^\\circ$",
+      "$130^\\circ$"
+    ],
+    "answer": "B",
+    "solution": "An exterior angle equals the sum of the two opposite interior angles.\n$120^\\circ=50^\\circ+x$, so $x=70^\\circ$. ($60^\\circ$ is the adjacent interior angle, $180^\\circ-120^\\circ$.)"
+  },
+  {
+    "id": "MATH-MB-2060",
+    "topic": "Matric Basics",
+    "subtopic": "Circle theorems",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "An arc of a circle subtends an angle of $100^\\circ$ at the centre. What angle does it subtend at a point on the remaining part of the circle?",
+    "options": [
+      "$50^\\circ$",
+      "$100^\\circ$",
+      "$200^\\circ$",
+      "$80^\\circ$"
+    ],
+    "answer": "A",
+    "solution": "The angle at the centre is twice the angle at the circumference standing on the same arc.\nSo the angle at the circumference is $100^\\circ\\div2=50^\\circ$."
+  }
+]

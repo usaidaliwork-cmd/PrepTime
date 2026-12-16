@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-TR-1147",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "From a point 3 m from the foot of a tower, the angle of elevation of its top is $30^\\circ$. Find the height of the tower.",
+    "options": [
+      "$\\sqrt{3}\\text{ m}$",
+      "$\\dfrac{3}{2}\\text{ m}$",
+      "$2\\sqrt{3}\\text{ m}$",
+      "$\\dfrac{3\\sqrt{3}}{2}\\text{ m}$"
+    ],
+    "answer": "A",
+    "solution": "Height $=d\\tan\\theta=\\sqrt{3}$ m."
+  },
+  {
+    "id": "MATH-TR-1148",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the maximum value of $-20\\sin x-21\\cos x$.",
+    "options": [
+      "$29$",
+      "$420$",
+      "$-29$",
+      "$1$"
+    ],
+    "answer": "A",
+    "solution": "$a\\sin x+b\\cos x$ has extreme values $\\pm\\sqrt{a^2+b^2}=\\pm29$."
+  },
+  {
+    "id": "MATH-TR-1151",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 23 cm and central angle $270^\\circ$. Find its area.",
+    "options": [
+      "$\\dfrac{1587\\pi}{2}\\text{ cm}^2$",
+      "$\\dfrac{69\\pi}{4}\\text{ cm}^2$",
+      "$\\dfrac{69\\pi}{2}\\text{ cm}^2$",
+      "$\\dfrac{1587\\pi}{4}\\text{ cm}^2$"
+    ],
+    "answer": "D",
+    "solution": "$A=\\dfrac12r^2\\theta=\\dfrac{1587\\pi}{4}$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1153",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the minimum value of $y=-4\\cos\\,3x+1$?",
+    "options": [
+      "$-2$",
+      "$3$",
+      "$-\\dfrac{1}{3}$",
+      "$-3$"
+    ],
+    "answer": "D",
+    "solution": "The function ranges over $[-3,5]$."
+  },
+  {
+    "id": "MATH-TR-1159",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the area of a triangle with two sides $13$ cm and $9$ cm enclosing an angle of $60^\\circ$.",
+    "options": [
+      "$\\dfrac{117\\sqrt{3}}{4}\\text{ cm}^2$",
+      "$\\dfrac{117}{2}\\text{ cm}^2$",
+      "$\\dfrac{117}{4}\\text{ cm}^2$",
+      "$\\dfrac{117\\sqrt{3}}{2}\\text{ cm}^2$"
+    ],
+    "answer": "A",
+    "solution": "Area $=\\dfrac12ab\\sin C=\\dfrac{117\\sqrt{3}}{4}$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1163",
+    "topic": "Trigonometry",
+    "subtopic": "Compound & multiple angles",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Which of the following equals $\\cos^2\\theta$?",
+    "options": [
+      "$\\dfrac{1-\\cos2\\theta}{2}$",
+      "$1+\\cos2\\theta$",
+      "$\\dfrac{1+\\sin2\\theta}{2}$",
+      "$\\dfrac{1+\\cos2\\theta}{2}$"
+    ],
+    "answer": "D",
+    "solution": "Standard trigonometric identity."
+  },
+  {
+    "id": "MATH-TR-1166",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 21 cm and central angle $45^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{21\\pi}{8}\\text{ cm}$",
+      "$\\dfrac{21\\pi}{2}\\text{ cm}$",
+      "$\\dfrac{21\\pi}{4}\\text{ cm}$",
+      "$\\dfrac{441\\pi}{4}\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "$s=r\\theta=21\\cdot\\dfrac{\\pi}{4}=\\dfrac{21\\pi}{4}$ cm."
+  },
+  {
+    "id": "MATH-TR-1167",
+    "topic": "Trigonometry",
+    "subtopic": "Compound & multiple angles",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Which of the following equals $\\sin C+\\sin D$?",
+    "options": [
+      "$2\\cos\\dfrac{C+D}{2}\\sin\\dfrac{C-D}{2}$",
+      "$2\\cos\\dfrac{C+D}{2}\\cos\\dfrac{C-D}{2}$",
+      "$2\\sin\\dfrac{C+D}{2}\\cos\\dfrac{C-D}{2}$",
+      "$2\\sin\\dfrac{C+D}{2}\\sin\\dfrac{C-D}{2}$"
+    ],
+    "answer": "C",
+    "solution": "Standard trigonometric identity."
+  },
+  {
+    "id": "MATH-TR-1169",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the minimum value of $y=-3\\sin\\,x+1$?",
+    "options": [
+      "$0$",
+      "$4$",
+      "$-2$",
+      "$-3$"
+    ],
+    "answer": "C",
+    "solution": "The function ranges over $[-2,4]$."
+  },
+  {
+    "id": "MATH-TR-1170",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 13 cm and central angle $30^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{169\\pi}{12}\\text{ cm}$",
+      "$\\dfrac{13\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{13\\pi}{6}\\text{ cm}$",
+      "$\\dfrac{13\\pi}{12}\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "$s=r\\theta=13\\cdot\\dfrac{\\pi}{6}=\\dfrac{13\\pi}{6}$ cm."
+  },
+  {
+    "id": "MATH-TR-1171",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "From a point 60 m from the foot of a tower, the angle of elevation of its top is $60^\\circ$. Find the height of the tower.",
+    "options": [
+      "$60\\sqrt{3}\\text{ m}$",
+      "$20\\sqrt{3}\\text{ m}$",
+      "$30\\text{ m}$",
+      "$120\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "A",
+    "solution": "Height $=d\\tan\\theta=60\\sqrt{3}$ m."
+  },
+  {
+    "id": "MATH-TR-1174",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 18 cm and central angle $120^\\circ$. Find its area.",
+    "options": [
+      "$108\\pi\\text{ cm}^2$",
+      "$216\\pi\\text{ cm}^2$",
+      "$54\\pi\\text{ cm}^2$",
+      "$12\\pi\\text{ cm}^2$"
+    ],
+    "answer": "A",
+    "solution": "$A=\\dfrac12r^2\\theta=108\\pi$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1178",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the area of a triangle with two sides $4$ cm and $12$ cm enclosing an angle of $90^\\circ$.",
+    "options": [
+      "$8\\text{ cm}^2$",
+      "$0\\text{ cm}^2$",
+      "$24\\text{ cm}^2$",
+      "$48\\text{ cm}^2$"
+    ],
+    "answer": "C",
+    "solution": "Area $=\\dfrac12ab\\sin C=24$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1179",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "From a point 60 m from the foot of a tower, the angle of elevation of its top is $30^\\circ$. Find the height of the tower.",
+    "options": [
+      "$20\\sqrt{3}\\text{ m}$",
+      "$60\\sqrt{3}\\text{ m}$",
+      "$30\\sqrt{3}\\text{ m}$",
+      "$40\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "A",
+    "solution": "Height $=d\\tan\\theta=20\\sqrt{3}$ m."
+  },
+  {
+    "id": "MATH-TR-1184",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the area of a triangle with two sides $9$ cm and $14$ cm enclosing an angle of $135^\\circ$.",
+    "options": [
+      "$-63\\sqrt{2}\\text{ cm}^2$",
+      "$-\\dfrac{63\\sqrt{2}}{2}\\text{ cm}^2$",
+      "$\\dfrac{23\\sqrt{2}}{4}\\text{ cm}^2$",
+      "$\\dfrac{63\\sqrt{2}}{2}\\text{ cm}^2$"
+    ],
+    "answer": "D",
+    "solution": "Area $=\\dfrac12ab\\sin C=\\dfrac{63\\sqrt{2}}{2}$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1185",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 12 cm and central angle $150^\\circ$. Find its area.",
+    "options": [
+      "$30\\pi\\text{ cm}^2$",
+      "$60\\pi\\text{ cm}^2$",
+      "$120\\pi\\text{ cm}^2$",
+      "$10\\pi\\text{ cm}^2$"
+    ],
+    "answer": "B",
+    "solution": "$A=\\dfrac12r^2\\theta=60\\pi$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1186",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the period of $y=2\\cos\\,\\dfrac{x}{2}+1$?",
+    "options": [
+      "$\\pi$",
+      "$8\\pi$",
+      "$4\\pi$",
+      "$2\\pi$"
+    ],
+    "answer": "C",
+    "solution": "Period $=\\dfrac{2\\pi}{|b|}=4\\pi$."
+  },
+  {
+    "id": "MATH-TR-1188",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric equations",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Which of the following angles is a solution of $2\\cos\\theta=-2$ in the interval $[0^\\circ,360^\\circ)$?",
+    "options": [
+      "$300^\\circ$",
+      "$45^\\circ$",
+      "$210^\\circ$",
+      "$180^\\circ$"
+    ],
+    "answer": "D",
+    "solution": "$\\cos\\theta=-1$ holds for $\\theta\\in\\{180^\\circ\\}$ in $[0^\\circ,360^\\circ)$."
+  },
+  {
+    "id": "MATH-TR-1192",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the minimum value of $21\\sin x-20\\cos x$.",
+    "options": [
+      "$41$",
+      "$29$",
+      "$-29$",
+      "$21$"
+    ],
+    "answer": "C",
+    "solution": "$a\\sin x+b\\cos x$ has extreme values $\\pm\\sqrt{a^2+b^2}=\\pm29$."
+  },
+  {
+    "id": "MATH-TR-1193",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 4 cm and central angle $270^\\circ$. Find its area.",
+    "options": [
+      "$12\\pi\\text{ cm}^2$",
+      "$3\\pi\\text{ cm}^2$",
+      "$6\\pi\\text{ cm}^2$",
+      "$24\\pi\\text{ cm}^2$"
+    ],
+    "answer": "A",
+    "solution": "$A=\\dfrac12r^2\\theta=12\\pi$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1195",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A pole 30 m high casts a shadow when the angle of elevation of the sun is $30^\\circ$. Find the length of the shadow.",
+    "options": [
+      "$15\\text{ m}$",
+      "$60\\text{ m}$",
+      "$30\\sqrt{3}\\text{ m}$",
+      "$10\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "C",
+    "solution": "Shadow $=\\dfrac{h}{\\tan\\theta}=30\\sqrt{3}$ m."
+  },
+  {
+    "id": "MATH-TR-1196",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A kite is flying at a height of 30 m above the ground. If the string makes an angle of $60^\\circ$ with the horizontal ground, find the length of the string.",
+    "options": [
+      "$15\\sqrt{3}\\text{ m}$",
+      "$30\\sqrt{3}\\text{ m}$",
+      "$20\\sqrt{3}\\text{ m}$",
+      "$40\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "C",
+    "solution": "String $=\\dfrac{h}{\\sin\\theta}=20\\sqrt{3}$ m."
+  },
+  {
+    "id": "MATH-TR-1198",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Simplify $\\cos\\theta\\tan\\theta$.",
+    "options": [
+      "$2\\sec\\theta$",
+      "$\\csc^2\\theta$",
+      "$\\sin\\theta$",
+      "$\\sec^2\\theta$"
+    ],
+    "answer": "C",
+    "solution": "Rewrite using $\\sin^2\\theta+\\cos^2\\theta=1$ and the ratio identities."
+  },
+  {
+    "id": "MATH-TR-1199",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Simplify $(\\sin\\theta+\\cos\\theta)^2-2\\sin\\theta\\cos\\theta$.",
+    "options": [
+      "$\\sec^2\\theta$",
+      "$\\cos^2\\theta$",
+      "$\\sin^2\\theta$",
+      "$1$"
+    ],
+    "answer": "D",
+    "solution": "Rewrite using $\\sin^2\\theta+\\cos^2\\theta=1$ and the ratio identities."
+  },
+  {
+    "id": "MATH-TR-1202",
+    "topic": "Trigonometry",
+    "subtopic": "Compound & multiple angles",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Which of the following equals $\\cos C+\\cos D$?",
+    "options": [
+      "$2\\sin\\dfrac{C+D}{2}\\cos\\dfrac{C-D}{2}$",
+      "$2\\cos\\dfrac{C+D}{2}\\cos\\dfrac{C-D}{2}$",
+      "$2\\cos\\dfrac{C+D}{2}\\sin\\dfrac{C-D}{2}$",
+      "$-2\\sin\\dfrac{C+D}{2}\\sin\\dfrac{C-D}{2}$"
+    ],
+    "answer": "B",
+    "solution": "Standard trigonometric identity."
+  }
+]

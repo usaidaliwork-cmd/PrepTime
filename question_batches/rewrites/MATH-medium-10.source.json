@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-DC-1156",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle moves along a line with displacement $s=4t^{3}+9t^{2}+3t$ metres. Find its acceleration at $t=3$ s.",
+    "options": [
+      "$88$",
+      "$270$",
+      "$90$",
+      "$87$"
+    ],
+    "answer": "C",
+    "solution": "$a=\\dfrac{d^2s}{dt^2}=24t+18$; at $t=3$, $a=90$ m/s$^2$."
+  },
+  {
+    "id": "MATH-DC-1160",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The cost of producing $x$ items is $C(x)=3x^3+39x$. Find the marginal cost $C'(x)$ when $x=9$.",
+    "options": [
+      "$768$",
+      "$765$",
+      "$770$",
+      "$769$"
+    ],
+    "answer": "A",
+    "solution": "$C'(x)=9x^2+39$; at $x=9$ it is $768$."
+  },
+  {
+    "id": "MATH-DC-1161",
+    "topic": "Differential Calculus",
+    "subtopic": "Product and quotient rules",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $y=\\dfrac{x^{4}}{x+2}$, find $\\dfrac{dy}{dx}$ at $x=2$.",
+    "options": [
+      "$\\dfrac{1}{7}$",
+      "$\\dfrac{7}{2}$",
+      "$7$",
+      "$14$"
+    ],
+    "answer": "C",
+    "solution": "Quotient rule: $y'=\\dfrac{4x^{3}(x+2)-x^{4}}{(x+2)^2}$; at $x=2$ this is $7$."
+  },
+  {
+    "id": "MATH-DC-1162",
+    "topic": "Differential Calculus",
+    "subtopic": "Chain rule",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left[(-3x+2)^{2}\\right]$.",
+    "options": [
+      "$6(-3x+2)$",
+      "$-5(-3x+2)$",
+      "$2(-3x+2)$",
+      "$-6(-3x+2)$"
+    ],
+    "answer": "D",
+    "solution": "Chain rule: $n(-3x+2)^{n-1}\\cdot(-3)'=-6(-3x+2)$."
+  },
+  {
+    "id": "MATH-DC-1163",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle moves along a line with displacement $s=3t^{3}+8t^{2}+6t$ metres. Find its acceleration at $t=1$ s.",
+    "options": [
+      "$102$",
+      "$68$",
+      "$32$",
+      "$34$"
+    ],
+    "answer": "D",
+    "solution": "$a=\\dfrac{d^2s}{dt^2}=18t+16$; at $t=1$, $a=34$ m/s$^2$."
+  },
+  {
+    "id": "MATH-DC-1167",
+    "topic": "Differential Calculus",
+    "subtopic": "Tangents and normals",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the equation of the tangent to $y=x^{2}+2x-3$ at $x=2$.",
+    "options": [
+      "$y=6x+5$",
+      "$y=-6x-7$",
+      "$y=6x-7$",
+      "$y=7x-7$"
+    ],
+    "answer": "C",
+    "solution": "$y'(2)=6$, $y(2)=5$; line: $y-5=6(x-2)$ gives $y=6x-7$."
+  },
+  {
+    "id": "MATH-DC-1169",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The radius of a circle increases. Find the rate of change of its area $A$ with respect to the radius when $r=12$ cm (in terms of $\\pi$).",
+    "options": [
+      "$144\\pi$",
+      "$48\\pi$",
+      "$24\\pi$",
+      "$25\\pi$"
+    ],
+    "answer": "C",
+    "solution": "$A=\\pi r^2$, so $\\dfrac{dA}{dr}=2\\pi r=24\\pi$."
+  },
+  {
+    "id": "MATH-DC-1172",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Find the rate of change of the volume of a sphere with respect to its radius when $r=5$ cm (in terms of $\\pi$).",
+    "options": [
+      "$200\\pi$",
+      "$100\\pi$",
+      "$101\\pi$",
+      "$25\\pi$"
+    ],
+    "answer": "B",
+    "solution": "$V=\\dfrac43\\pi r^3$, so $\\dfrac{dV}{dr}=4\\pi r^2=100\\pi$."
+  },
+  {
+    "id": "MATH-DC-1173",
+    "topic": "Differential Calculus",
+    "subtopic": "Chain rule",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left[(5x+1)^{2}\\right]$.",
+    "options": [
+      "$-10(5x+1)$",
+      "$5(5x+1)$",
+      "$10(5x+1)$",
+      "$2(5x+1)$"
+    ],
+    "answer": "C",
+    "solution": "Chain rule: $n(5x+1)^{n-1}\\cdot(5)'=10(5x+1)$."
+  },
+  {
+    "id": "MATH-DC-1176",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The cost of producing $x$ items is $C(x)=2x^3+36x$. Find the marginal cost $C'(x)$ when $x=7$.",
+    "options": [
+      "$330$",
+      "$990$",
+      "$\\dfrac{1}{330}$",
+      "$938$"
+    ],
+    "answer": "A",
+    "solution": "$C'(x)=6x^2+36$; at $x=7$ it is $330$."
+  },
+  {
+    "id": "MATH-DC-1177",
+    "topic": "Differential Calculus",
+    "subtopic": "Maxima and minima",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the critical points of $f(x)=x^{3}-48x$.",
+    "options": [
+      "$x=-16,\\ x=0$",
+      "$x=4,\\ x=-4$",
+      "$x=-4,\\ x=-4$",
+      "$x=-4,\\ x=4$"
+    ],
+    "answer": "D",
+    "solution": "$f'(x)=3(x--4)(x-4)=0$ gives $x=-4,4$."
+  },
+  {
+    "id": "MATH-DC-1183",
+    "topic": "Differential Calculus",
+    "subtopic": "Derivatives of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left(\\cos\\,3x\\right)$.",
+    "options": [
+      "$3\\sin 3x$",
+      "$3\\cos 3x$",
+      "$-3\\sin 3x$",
+      "$\\sin 3x$"
+    ],
+    "answer": "C",
+    "solution": "$\\dfrac{d}{dx}\\cos\\,kx=-k\\sin\\,kx$, with $k=3$."
+  },
+  {
+    "id": "MATH-DC-1186",
+    "topic": "Differential Calculus",
+    "subtopic": "Critical points",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "How many critical points does the function $y=8x+2$ have?",
+    "options": [
+      "$3$",
+      "$0$",
+      "$1$",
+      "$2$"
+    ],
+    "answer": "B",
+    "solution": "Solve $y'=0$: the number of real solutions is 0."
+  },
+  {
+    "id": "MATH-DC-1188",
+    "topic": "Differential Calculus",
+    "subtopic": "Critical points",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "How many critical points does the function $y=x^{3}+4x-2$ have?",
+    "options": [
+      "$2$",
+      "$3$",
+      "$1$",
+      "$0$"
+    ],
+    "answer": "D",
+    "solution": "Solve $y'=0$: the number of real solutions is 0."
+  },
+  {
+    "id": "MATH-DC-1189",
+    "topic": "Differential Calculus",
+    "subtopic": "Product and quotient rules",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $y=x^{2}(x+3)$, find $\\dfrac{dy}{dx}$ at $x=3$.",
+    "options": [
+      "$\\dfrac{1}{45}$",
+      "$135$",
+      "$45$",
+      "$6$"
+    ],
+    "answer": "C",
+    "solution": "Product rule: $y'=2x(x+3)+x^{2}$; at $x=3$ this is $45$."
+  },
+  {
+    "id": "MATH-DC-1194",
+    "topic": "Differential Calculus",
+    "subtopic": "Derivatives of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left(\\sin\\,6x\\right)$.",
+    "options": [
+      "$6\\cos 6x$",
+      "$-6\\cos 6x$",
+      "$6\\sin 6x$",
+      "$36\\cos 6x$"
+    ],
+    "answer": "A",
+    "solution": "$\\dfrac{d}{dx}\\sin\\,kx=k\\cos\\,kx$, with $k=6$."
+  },
+  {
+    "id": "MATH-DC-1195",
+    "topic": "Differential Calculus",
+    "subtopic": "Derivatives of exponential and logarithmic functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left(e^{3x}\\right)$.",
+    "options": [
+      "$e^{3x}$",
+      "$3e^{3x}$",
+      "$4e^{3x}$",
+      "$-3e^{3x}$"
+    ],
+    "answer": "B",
+    "solution": "Apply the standard derivative (with chain rule where needed): $3e^{3x}$."
+  },
+  {
+    "id": "MATH-DC-1196",
+    "topic": "Differential Calculus",
+    "subtopic": "Chain rule",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left[(3x+2)^{4}\\right]$.",
+    "options": [
+      "$12(3x+2)^{2}$",
+      "$12(3x+2)^{3}$",
+      "$12(3x+2)^{4}$",
+      "$13(3x+2)^{3}$"
+    ],
+    "answer": "B",
+    "solution": "Chain rule: $n(3x+2)^{n-1}\\cdot(3)'=12(3x+2)^{3}$."
+  },
+  {
+    "id": "MATH-DC-1199",
+    "topic": "Differential Calculus",
+    "subtopic": "Tangents and normals",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the slope of the tangent to $y=3x^{2}+3$ at $x=3$.",
+    "options": [
+      "$54$",
+      "$15$",
+      "$9$",
+      "$18$"
+    ],
+    "answer": "D",
+    "solution": "Slope $=y'(3)=18$."
+  },
+  {
+    "id": "MATH-DC-1201",
+    "topic": "Differential Calculus",
+    "subtopic": "Chain rule",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left[(5x+2)^{2}\\right]$.",
+    "options": [
+      "$10(5x+2)$",
+      "$20(5x+2)$",
+      "$5(5x+2)$",
+      "$11(5x+2)$"
+    ],
+    "answer": "A",
+    "solution": "Chain rule: $n(5x+2)^{n-1}\\cdot(5)'=10(5x+2)$."
+  },
+  {
+    "id": "MATH-DC-1203",
+    "topic": "Differential Calculus",
+    "subtopic": "Critical points",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "How many critical points does the function $y=x^{3}-3x-3$ have?",
+    "options": [
+      "$0$",
+      "$2$",
+      "$3$",
+      "$1$"
+    ],
+    "answer": "B",
+    "solution": "Solve $y'=0$: the number of real solutions is 2."
+  },
+  {
+    "id": "MATH-DC-1208",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle moves along a line with displacement $s=t^{3}-5t^{2}+4t$ metres. Find its acceleration at $t=4$ s.",
+    "options": [
+      "$14$",
+      "$42$",
+      "$17$",
+      "$7$"
+    ],
+    "answer": "A",
+    "solution": "$a=\\dfrac{d^2s}{dt^2}=6t-10$; at $t=4$, $a=14$ m/s$^2$."
+  },
+  {
+    "id": "MATH-DC-1209",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The cost of producing $x$ items is $C(x)=2x^3+22x$. Find the marginal cost $C'(x)$ when $x=4$.",
+    "options": [
+      "$119$",
+      "$118$",
+      "$121$",
+      "$59$"
+    ],
+    "answer": "B",
+    "solution": "$C'(x)=6x^2+22$; at $x=4$ it is $118$."
+  },
+  {
+    "id": "MATH-DC-1210",
+    "topic": "Differential Calculus",
+    "subtopic": "Limits",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\displaystyle\\lim_{x\\to0}\\dfrac{e^{7x}-1}{x}$.",
+    "options": [
+      "$7$",
+      "$-7$",
+      "$21$",
+      "$\\dfrac{7}{2}$"
+    ],
+    "answer": "A",
+    "solution": "$\\dfrac{e^{ax}-1}{x}\\to a=7$."
+  },
+  {
+    "id": "MATH-DC-1211",
+    "topic": "Differential Calculus",
+    "subtopic": "Derivatives of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left(\\sin\\,5x\\right)$.",
+    "options": [
+      "$25\\cos 5x$",
+      "$5\\cos 5x$",
+      "$5\\sin 5x$",
+      "$\\cos 5x$"
+    ],
+    "answer": "B",
+    "solution": "$\\dfrac{d}{dx}\\sin\\,kx=k\\cos\\,kx$, with $k=5$."
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "MATH-NS-1025": "The identity $e$ must satisfy $a*e=a$ for every $a$: $\\dfrac{ae}{3}=a$.\nDivide by $a$ (for $a\\ne0$): $e=3$.",
+  "MATH-NS-1030": "The identity $e$ must satisfy $a*e=a$ for every $a$: $\\dfrac{ae}{6}=a$.\nDivide by $a$ (for $a\\ne0$): $e=6$.",
+  "MATH-NS-1067": "The identity $e$ must satisfy $a*e=a$: $a+e+4=a$.\nSo $e=-4$.",
+  "MATH-NS-1069": "The identity $e$ must satisfy $a*e=a$: $a+e+6=a$.\nSo $e=-6$.",
+  "MATH-NS-1105": "The identity $e$ must satisfy $a*e=a$: $a+e+2=a$.\nSo $e=-2$.",
+  "MATH-NS-1114": "The identity $e$ must satisfy $a*e=a$ for every $a$: $\\dfrac{ae}{4}=a$.\nDivide by $a$ (for $a\\ne0$): $e=4$."
+}

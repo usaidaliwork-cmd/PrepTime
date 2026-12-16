@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-OW-1136",
+    "topic": "Oscillations & Waves",
+    "subtopic": "wave quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of wave speed?",
+    "options": [
+      "T",
+      "LT⁻¹",
+      "T⁻¹",
+      "MT⁻³"
+    ],
+    "answer": "B",
+    "solution": "Dimensions of wave speed: LT⁻¹."
+  },
+  {
+    "id": "PHY-OW-1140",
+    "topic": "Oscillations & Waves",
+    "subtopic": "organ pipes",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the fundamental frequency of a pipe closed at one end and 0.25 m long? (Speed of sound = 340 m/s.)",
+    "options": [
+      "680 Hz",
+      "170 Hz",
+      "340 Hz",
+      "1020 Hz"
+    ],
+    "answer": "C",
+    "solution": "f₁ = v/4L = 340/(4×0.25) = 340 Hz."
+  },
+  {
+    "id": "PHY-OW-1144",
+    "topic": "Oscillations & Waves",
+    "subtopic": "applied waves",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "Two guitar strings of nearly equal frequency are plucked together and the sound seems to pulse in loudness. This is due to",
+    "options": [
+      "beats",
+      "echo",
+      "resonance",
+      "diffraction"
+    ],
+    "answer": "A",
+    "solution": "Standard result: the correct option is beats."
+  },
+  {
+    "id": "PHY-OW-1148",
+    "topic": "Oscillations & Waves",
+    "subtopic": "wave quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the intensity of a wave?",
+    "options": [
+      "I = P/A",
+      "I = P/A²",
+      "I = PA",
+      "I = A/P"
+    ],
+    "answer": "A",
+    "solution": "Intensity of a wave = I = P/A."
+  },
+  {
+    "id": "PHY-OW-1149",
+    "topic": "Oscillations & Waves",
+    "subtopic": "spring-mass SHM",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 4 kg mass attached to a spring of force constant 200 N/m executes simple harmonic motion. What is its frequency? (Use π = 3.14.)",
+    "options": [
+      "0.888 Hz",
+      "2.25 Hz",
+      "1.13 Hz",
+      "7.07 Hz"
+    ],
+    "answer": "C",
+    "solution": "f = (1/2π)√(k/m) = 1.13 Hz."
+  },
+  {
+    "id": "PHY-OW-1150",
+    "topic": "Oscillations & Waves",
+    "subtopic": "vibrating string frequency",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A string fixed at both ends has length 0.8 m, and waves travel along it at 240 m/s. What is the frequency of its second harmonic?",
+    "options": [
+      "600 Hz",
+      "300 Hz",
+      "384 Hz",
+      "150 Hz"
+    ],
+    "answer": "B",
+    "solution": "f_n = nv/2L = 300 Hz."
+  },
+  {
+    "id": "PHY-OW-1156",
+    "topic": "Oscillations & Waves",
+    "subtopic": "speed of sound",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Using v = 331 + 0.6θ (θ in °C), what is the speed of sound in air at 0 °C?",
+    "options": [
+      "110 m/s",
+      "331 m/s",
+      "82.8 m/s",
+      "3310 m/s"
+    ],
+    "answer": "B",
+    "solution": "v = 331 + 0.6×0 = 331 m/s."
+  },
+  {
+    "id": "PHY-OW-1161",
+    "topic": "Oscillations & Waves",
+    "subtopic": "spring-mass SHM",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 0.5 kg mass attached to a spring of force constant 100 N/m executes simple harmonic motion. What is its frequency? (Use π = 3.14.)",
+    "options": [
+      "0.444 Hz",
+      "1.13 Hz",
+      "0.0113 Hz",
+      "2.25 Hz"
+    ],
+    "answer": "D",
+    "solution": "f = (1/2π)√(k/m) = 2.25 Hz."
+  },
+  {
+    "id": "PHY-OW-1163",
+    "topic": "Oscillations & Waves",
+    "subtopic": "organ pipes",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the second harmonic frequency of a pipe open at both ends and 0.17 m long? (Speed of sound = 340 m/s.)",
+    "options": [
+      "1000 Hz",
+      "200 Hz",
+      "4000 Hz",
+      "2000 Hz"
+    ],
+    "answer": "D",
+    "solution": "f_n = nv/2L = 2000 Hz."
+  },
+  {
+    "id": "PHY-OW-1167",
+    "topic": "Oscillations & Waves",
+    "subtopic": "SHM kinematics",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A particle executes SHM with amplitude 0.2 m and angular frequency 5 rad/s. What is its maximum speed?",
+    "options": [
+      "1 m/s",
+      "5 m/s",
+      "2 m/s",
+      "0.04 m/s"
+    ],
+    "answer": "A",
+    "solution": "v_max = Aω = 1 m/s."
+  },
+  {
+    "id": "PHY-OW-1169",
+    "topic": "Oscillations & Waves",
+    "subtopic": "simple pendulum",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What length of a simple pendulum has a time period of 1 s? (Use g = 9.8 m/s² and π = 3.14.)",
+    "options": [
+      "0.248 m",
+      "1.56 m",
+      "4.02 m",
+      "0.497 m"
+    ],
+    "answer": "A",
+    "solution": "L = gT²/4π² = 9.8×1²/(4×3.14²) = 0.248 m."
+  },
+  {
+    "id": "PHY-OW-1172",
+    "topic": "Oscillations & Waves",
+    "subtopic": "string wave speed",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A string of mass per unit length 1 kg/m is stretched with a tension of 100 N. What is the speed of a transverse wave on it?",
+    "options": [
+      "5 m/s",
+      "20 m/s",
+      "100 m/s",
+      "10 m/s"
+    ],
+    "answer": "D",
+    "solution": "v = √(T/μ) = √(100/1) = 10 m/s."
+  },
+  {
+    "id": "PHY-OW-1175",
+    "topic": "Oscillations & Waves",
+    "subtopic": "wave quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the wavelength?",
+    "options": [
+      "λ = v/f²",
+      "λ = vf",
+      "λ = v/f",
+      "λ = f/v"
+    ],
+    "answer": "C",
+    "solution": "Wavelength = λ = v/f."
+  },
+  {
+    "id": "PHY-OW-1183",
+    "topic": "Oscillations & Waves",
+    "subtopic": "SHM energy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A mass on a spring (k = 100 N/m) oscillates with amplitude 0.2 m. What is the total energy of the oscillation?",
+    "options": [
+      "20 J",
+      "2 J",
+      "10 J",
+      "4 J"
+    ],
+    "answer": "B",
+    "solution": "E = ½kA² = 2 J."
+  },
+  {
+    "id": "PHY-OW-1186",
+    "topic": "Oscillations & Waves",
+    "subtopic": "wave quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the wave speed?",
+    "options": [
+      "v = fλ",
+      "v = fλ²",
+      "v = f/λ",
+      "v = λ/f"
+    ],
+    "answer": "A",
+    "solution": "Wave speed = v = fλ."
+  },
+  {
+    "id": "PHY-OW-1189",
+    "topic": "Oscillations & Waves",
+    "subtopic": "organ pipes",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the third harmonic frequency of a pipe open at both ends and 0.5 m long? (Speed of sound = 340 m/s.)",
+    "options": [
+      "1020 Hz",
+      "2040 Hz",
+      "510 Hz",
+      "10200 Hz"
+    ],
+    "answer": "A",
+    "solution": "f_n = nv/2L = 1020 Hz."
+  },
+  {
+    "id": "PHY-OW-1192",
+    "topic": "Oscillations & Waves",
+    "subtopic": "simple pendulum",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What length of a simple pendulum has a time period of 3 s? (Use g = 9.8 m/s² and π = 3.14.)",
+    "options": [
+      "14 m",
+      "1.12 m",
+      "4.47 m",
+      "2.24 m"
+    ],
+    "answer": "D",
+    "solution": "L = gT²/4π² = 9.8×3²/(4×3.14²) = 2.24 m."
+  },
+  {
+    "id": "PHY-OW-1194",
+    "topic": "Oscillations & Waves",
+    "subtopic": "applied waves",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A police siren moving away from a stationary listener is heard with a",
+    "options": [
+      "lower frequency than emitted",
+      "higher frequency than emitted",
+      "zero frequency",
+      "the same frequency"
+    ],
+    "answer": "A",
+    "solution": "Standard result: the correct option is lower frequency than emitted."
+  },
+  {
+    "id": "PHY-OW-1201",
+    "topic": "Oscillations & Waves",
+    "subtopic": "vibrating string frequency",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A string fixed at both ends has length 0.8 m, and waves travel along it at 120 m/s. What is the frequency of its fundamental mode?",
+    "options": [
+      "75 Hz",
+      "150 Hz",
+      "96 Hz",
+      "37.5 Hz"
+    ],
+    "answer": "A",
+    "solution": "f_n = nv/2L = 75 Hz."
+  },
+  {
+    "id": "PHY-OW-1202",
+    "topic": "Oscillations & Waves",
+    "subtopic": "simple pendulum",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the time period of a simple pendulum of length 1.5 m? (Use g = 9.8 m/s² and π = 3.14.)",
+    "options": [
+      "4.91 s",
+      "1.23 s",
+      "2.46 s",
+      "0.961 s"
+    ],
+    "answer": "C",
+    "solution": "T = 2π√(L/g) = 2×3.14×√(1.5/9.8) = 2.46 s."
+  },
+  {
+    "id": "PHY-OW-1205",
+    "topic": "Oscillations & Waves",
+    "subtopic": "wave quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the angular frequency?",
+    "options": [
+      "ω = πf²",
+      "ω = 2π/f",
+      "ω = f/2π",
+      "ω = 2πf"
+    ],
+    "answer": "D",
+    "solution": "Angular frequency = ω = 2πf."
+  },
+  {
+    "id": "PHY-OW-1206",
+    "topic": "Oscillations & Waves",
+    "subtopic": "SHM kinematics",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A particle in SHM has a frequency of 2 Hz. What is its angular frequency? (Use π = 3.14.)",
+    "options": [
+      "0.318 rad/s",
+      "6.28 rad/s",
+      "3.14 rad/s",
+      "12.6 rad/s"
+    ],
+    "answer": "D",
+    "solution": "ω = 2πf = 2×3.14×2 = 12.6 rad/s."
+  },
+  {
+    "id": "PHY-OW-1208",
+    "topic": "Oscillations & Waves",
+    "subtopic": "applied waves",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A pendulum clock taken from sea level to the top of a high mountain will",
+    "options": [
+      "run slow",
+      "stop",
+      "run fast",
+      "run at the same rate"
+    ],
+    "answer": "A",
+    "solution": "Standard result: the correct option is run slow."
+  },
+  {
+    "id": "PHY-SS-1001",
+    "topic": "Electronics & Solid State",
+    "subtopic": "band gap and photon",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A semiconductor has an energy band gap of 1.1 eV. What is the longest wavelength of light that can excite an electron across the gap? (hc = 1240 eV·nm.)",
+    "options": [
+      "1360 nm",
+      "2250 nm",
+      "682 nm",
+      "1130 nm"
+    ],
+    "answer": "D",
+    "solution": "λ = hc/E_g = 1240/1.1 = 1130 nm."
+  },
+  {
+    "id": "PHY-SS-1007",
+    "topic": "Electronics & Solid State",
+    "subtopic": "unit cell",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How many atoms belong to one unit cell of a body-centred cubic lattice?",
+    "options": [
+      "8",
+      "3",
+      "2",
+      "4"
+    ],
+    "answer": "C",
+    "solution": "Body-centred cubic: 2 atoms per unit cell."
+  }
+]

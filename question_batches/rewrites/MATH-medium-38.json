@@ -1,0 +1,242 @@
+[
+  {
+    "id": "MATH-TR-1261",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the area of a triangle with two sides $8$ cm and $2$ cm enclosing an angle of $135^\\circ$.",
+    "options": [
+      "$-8\\text{ cm}^2$",
+      "$4\\sqrt{2}\\text{ cm}^2$",
+      "$\\dfrac{5\\sqrt{2}}{2}\\text{ cm}^2$",
+      "$-4\\sqrt{2}\\text{ cm}^2$"
+    ],
+    "answer": "B",
+    "solution": "Area of a triangle from two sides and the angle between them: $\\Delta=\\dfrac12ab\\sin C$.\n$\\Delta=\\dfrac12\\times8\\times2\\times\\dfrac{\\sqrt{2}}{2}=4\\sqrt{2}\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1263",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A pole 6 m high casts a shadow when the angle of elevation of the sun is $60^\\circ$. Find the length of the shadow.",
+    "options": [
+      "$4\\sqrt{3}\\text{ m}$",
+      "$6\\sqrt{3}\\text{ m}$",
+      "$3\\sqrt{3}\\text{ m}$",
+      "$2\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "D",
+    "solution": "The pole, its shadow and the sun's ray form a right triangle, with the angle $60^\\circ$ at the tip of the shadow.\n$\\tan60^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{6}{\\tan60^\\circ}=\\dfrac{6}{\\sqrt{3}}=2\\sqrt{3}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1278",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $A=45^\\circ$, $B=60^\\circ$ and side $a=4$ cm. Find side $b$.",
+    "options": [
+      "$2\\sqrt{6}\\text{ cm}$",
+      "$\\dfrac{4\\sqrt{6}}{3}\\text{ cm}$",
+      "$4\\sqrt{3}\\text{ cm}$",
+      "$8\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Law of sines: $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}$, so $b=\\dfrac{a\\sin B}{\\sin A}$.\n$b=\\dfrac{4\\times\\dfrac{\\sqrt{3}}{2}}{\\dfrac{\\sqrt{2}}{2}}=2\\sqrt{6}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1283",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The sides of a triangle are $a=16$, $b=30$ and $c=26$. Find the angle opposite to side $c$.",
+    "options": [
+      "$135^\\circ$",
+      "$30^\\circ$",
+      "$150^\\circ$",
+      "$60^\\circ$"
+    ],
+    "answer": "D",
+    "solution": "Use the law of cosines for the angle: $\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}$.\n$\\cos C=\\dfrac{256+900-676}{2(16)(30)}=\\dfrac{480}{960}=\\dfrac{1}{2}$.\nSo $C=60^\\circ$."
+  },
+  {
+    "id": "MATH-TR-1290",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 21 cm and central angle $120^\\circ$. Find the length of its arc.",
+    "options": [
+      "$147\\pi\\text{ cm}$",
+      "$294\\pi\\text{ cm}$",
+      "$14\\pi\\text{ cm}$",
+      "$28\\pi\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "Arc length uses the angle in radians: $120^\\circ=120\\times\\dfrac{\\pi}{180}=\\dfrac{2\\pi}{3}$.\n$l=r\\theta=21\\times\\dfrac{2\\pi}{3}=14\\pi\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1294",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $a=12$ cm, $b=6$ cm and the included angle $C=90^\\circ$. Find side $c$.",
+    "options": [
+      "$6\\sqrt{5}\\text{ cm}$",
+      "$180\\text{ cm}$",
+      "$18\\text{ cm}$",
+      "$6\\sqrt{3}\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Two sides and the included angle are known, so use the law of cosines: $c^2=a^2+b^2-2ab\\cos C$.\n$c^2=144+36-2(12)(6)\\left(0\\right)=180$.\nSo $c=6\\sqrt{5}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1295",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The sides of a triangle are $a=3$, $b=8$ and $c=7$. Find the angle opposite to side $c$.",
+    "options": [
+      "$135^\\circ$",
+      "$150^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$"
+    ],
+    "answer": "D",
+    "solution": "Use the law of cosines for the angle: $\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}$.\n$\\cos C=\\dfrac{9+64-49}{2(3)(8)}=\\dfrac{24}{48}=\\dfrac{1}{2}$.\nSo $C=60^\\circ$."
+  },
+  {
+    "id": "MATH-TR-1299",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A ladder 10 m long leans against a vertical wall and makes an angle of $30^\\circ$ with the ground. How high up the wall does it reach?",
+    "options": [
+      "$5\\text{ m}$",
+      "$5\\sqrt{3}\\text{ m}$",
+      "$10\\text{ m}$",
+      "$20\\text{ m}$"
+    ],
+    "answer": "A",
+    "solution": "The ladder is the hypotenuse; the height up the wall is opposite the angle with the ground.\n$h=10\\sin30^\\circ=10\\times\\dfrac{1}{2}=5\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1303",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the area of a triangle with two sides $2$ cm and $8$ cm enclosing an angle of $90^\\circ$.",
+    "options": [
+      "$0\\text{ cm}^2$",
+      "$16\\text{ cm}^2$",
+      "$5\\text{ cm}^2$",
+      "$8\\text{ cm}^2$"
+    ],
+    "answer": "D",
+    "solution": "Area of a triangle from two sides and the angle between them: $\\Delta=\\dfrac12ab\\sin C$.\n$\\Delta=\\dfrac12\\times2\\times8\\times1=8\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1309",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $A=30^\\circ$, $B=45^\\circ$ and side $a=3$ cm. Find side $b$.",
+    "options": [
+      "$\\dfrac{3\\sqrt{2}}{4}\\text{ cm}$",
+      "$\\dfrac{3\\sqrt{2}}{2}\\text{ cm}$",
+      "$6\\text{ cm}$",
+      "$3\\sqrt{2}\\text{ cm}$"
+    ],
+    "answer": "D",
+    "solution": "Law of sines: $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}$, so $b=\\dfrac{a\\sin B}{\\sin A}$.\n$b=\\dfrac{3\\times\\dfrac{\\sqrt{2}}{2}}{\\dfrac{1}{2}}=3\\sqrt{2}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1310",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $a=5$ cm, $b=4$ cm and the included angle $C=120^\\circ$. Find side $c$.",
+    "options": [
+      "$\\sqrt{41}\\text{ cm}$",
+      "$\\sqrt{21}\\text{ cm}$",
+      "$\\sqrt{61}\\text{ cm}$",
+      "$9\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "Two sides and the included angle are known, so use the law of cosines: $c^2=a^2+b^2-2ab\\cos C$.\n$c^2=25+16-2(5)(4)\\left(-\\dfrac{1}{2}\\right)=61$.\nSo $c=\\sqrt{61}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1320",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A ladder 14 m long leans against a vertical wall and makes an angle of $60^\\circ$ with the ground. How high up the wall does it reach?",
+    "options": [
+      "$7\\text{ m}$",
+      "$7\\sqrt{3}\\text{ m}$",
+      "$14\\sqrt{3}\\text{ m}$",
+      "$\\dfrac{28\\sqrt{3}}{3}\\text{ m}$"
+    ],
+    "answer": "B",
+    "solution": "The ladder is the hypotenuse; the height up the wall is opposite the angle with the ground.\n$h=14\\sin60^\\circ=14\\times\\dfrac{\\sqrt{3}}{2}=7\\sqrt{3}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1321",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A pole 6 m high casts a shadow when the angle of elevation of the sun is $45^\\circ$. Find the length of the shadow.",
+    "options": [
+      "$3\\sqrt{2}\\text{ m}$",
+      "$6\\text{ m}$",
+      "$12\\text{ m}$",
+      "$6\\sqrt{2}\\text{ m}$"
+    ],
+    "answer": "B",
+    "solution": "The pole, its shadow and the sun's ray form a right triangle, with the angle $45^\\circ$ at the tip of the shadow.\n$\\tan45^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{6}{\\tan45^\\circ}=\\dfrac{6}{1}=6\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1327",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A pole 15 m high casts a shadow when the angle of elevation of the sun is $45^\\circ$. Find the length of the shadow.",
+    "options": [
+      "$15\\sqrt{2}\\text{ m}$",
+      "$15\\text{ m}$",
+      "$30\\text{ m}$",
+      "$\\dfrac{15\\sqrt{2}}{2}\\text{ m}$"
+    ],
+    "answer": "B",
+    "solution": "The pole, its shadow and the sun's ray form a right triangle, with the angle $45^\\circ$ at the tip of the shadow.\n$\\tan45^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{15}{\\tan45^\\circ}=\\dfrac{15}{1}=15\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1329",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $a=10$ cm, $b=6$ cm and the included angle $C=60^\\circ$. Find side $c$.",
+    "options": [
+      "$2\\sqrt{19}\\text{ cm}$",
+      "$76\\text{ cm}$",
+      "$14\\text{ cm}$",
+      "$2\\sqrt{34}\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Two sides and the included angle are known, so use the law of cosines: $c^2=a^2+b^2-2ab\\cos C$.\n$c^2=100+36-2(10)(6)\\left(\\dfrac{1}{2}\\right)=76$.\nSo $c=2\\sqrt{19}\\text{ cm}$."
+  }
+]

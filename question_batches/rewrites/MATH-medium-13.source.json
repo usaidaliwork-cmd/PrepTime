@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-FG-1074",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A shirt priced at Rs. 2000 is discounted by 20% and then a 10% sales tax is added to the discounted price. What is the final price?",
+    "options": [
+      "$1758$",
+      "$-1760$",
+      "$1759$",
+      "$1760$"
+    ],
+    "answer": "D",
+    "solution": "Final price $=2000\\times\\dfrac{4}{5}\\times\\dfrac{11}{10}=1760$."
+  },
+  {
+    "id": "MATH-FG-1078",
+    "topic": "Functions & Graphs",
+    "subtopic": "Vertex and intercepts",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the $y$-intercept of the graph of $y=x^{2}-4x$.",
+    "options": [
+      "$0$",
+      "$-2$",
+      "$-1$",
+      "$3$"
+    ],
+    "answer": "A",
+    "solution": "Set $x=0$: $y=0$."
+  },
+  {
+    "id": "MATH-FG-1079",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=7-x^2$.",
+    "options": [
+      "$(-\\infty,7]$",
+      "$[7,\\infty)$",
+      "$(-\\infty,0]$",
+      "$(-\\infty,7)$"
+    ],
+    "answer": "A",
+    "solution": "Determine the set of values attained by $f$: range $=(-\\infty,7]$."
+  },
+  {
+    "id": "MATH-FG-1084",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A shirt priced at Rs. 1000 is discounted by 25% and then a 5% sales tax is added to the discounted price. What is the final price?",
+    "options": [
+      "$\\dfrac{1571}{2}$",
+      "$\\dfrac{1575}{2}$",
+      "$\\dfrac{1581}{2}$",
+      "$\\dfrac{1577}{2}$"
+    ],
+    "answer": "B",
+    "solution": "Final price $=1000\\times\\dfrac{3}{4}\\times\\dfrac{21}{20}=\\dfrac{1575}{2}$."
+  },
+  {
+    "id": "MATH-FG-1085",
+    "topic": "Functions & Graphs",
+    "subtopic": "Inverse functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the inverse of the function $f(x)=3x+5$.",
+    "options": [
+      "$f^{-1}(x)=\\dfrac{x-5}{3}$",
+      "$f^{-1}(x)=\\dfrac{x+5}{3}$",
+      "$f^{-1}(x)=\\dfrac{3}{x+5}$",
+      "$f^{-1}(x)=\\dfrac{x-5}{-3}$"
+    ],
+    "answer": "A",
+    "solution": "Let $y=3x+5$ and solve for $x$: $x=\\dfrac{x-5}{3}$."
+  },
+  {
+    "id": "MATH-FG-1091",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The cost of producing $x$ items is $C(x)=816+9x$ rupees. Find the cost of producing 15 items.",
+    "options": [
+      "$949$",
+      "$2853$",
+      "$951$",
+      "$948$"
+    ],
+    "answer": "C",
+    "solution": "$C(15)=816+9\\times15=951$."
+  },
+  {
+    "id": "MATH-FG-1092",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A taxi charges a fixed fare of Rs. 30 plus Rs. 20 per kilometre. A passenger paid Rs. 170. How many kilometres did he travel?",
+    "options": [
+      "$21$",
+      "$7$",
+      "$14$",
+      "$\\dfrac{1}{7}$"
+    ],
+    "answer": "B",
+    "solution": "$30+20x=170$ gives $x=7$."
+  },
+  {
+    "id": "MATH-FG-1093",
+    "topic": "Functions & Graphs",
+    "subtopic": "Absolute value equations and inequalities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Solve $|x-7|=4$.",
+    "options": [
+      "$x=3\\text{ or }x=11$",
+      "$x=-11\\text{ or }x=3$",
+      "$x=4\\text{ or }x=12$",
+      "$x=-3\\text{ or }x=-11$"
+    ],
+    "answer": "A",
+    "solution": "$x-7=\\pm4$."
+  },
+  {
+    "id": "MATH-FG-1097",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=\\sqrt{x}+1$.",
+    "options": [
+      "$\\mathbb{R}$",
+      "$(1,\\infty)$",
+      "$[0,\\infty)$",
+      "$[1,\\infty)$"
+    ],
+    "answer": "D",
+    "solution": "Determine the set of values attained by $f$: range $=[1,\\infty)$."
+  },
+  {
+    "id": "MATH-FG-1102",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The Fahrenheit temperature is given by $F=\\dfrac95C+32$. Find $C$ when $F=50$.",
+    "options": [
+      "$12$",
+      "$30$",
+      "$10$",
+      "$20$"
+    ],
+    "answer": "C",
+    "solution": "$C=\\dfrac59(F-32)=10$."
+  },
+  {
+    "id": "MATH-FG-1103",
+    "topic": "Functions & Graphs",
+    "subtopic": "Composition of functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $f(x)=x^{2}$ and $g(x)=x+2$, find $(g\\circ f)(2)$.",
+    "options": [
+      "$6$",
+      "$5$",
+      "$8$",
+      "$7$"
+    ],
+    "answer": "A",
+    "solution": "$f(2)=4$, then $g(4)=6$."
+  },
+  {
+    "id": "MATH-FG-1104",
+    "topic": "Functions & Graphs",
+    "subtopic": "Absolute value equations and inequalities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Solve $|x-1|=6$.",
+    "options": [
+      "$x=-4\\text{ or }x=8$",
+      "$x=5\\text{ or }x=-7$",
+      "$x=-5\\text{ or }x=7$",
+      "$x=7$"
+    ],
+    "answer": "C",
+    "solution": "$x-1=\\pm6$."
+  },
+  {
+    "id": "MATH-FG-1105",
+    "topic": "Functions & Graphs",
+    "subtopic": "Vertex and intercepts",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the equation of the axis of symmetry of $y=x^{2}-4x+4$.",
+    "options": [
+      "$x=2$",
+      "$x=4$",
+      "$x=-2$",
+      "$x=0$"
+    ],
+    "answer": "A",
+    "solution": "$x=-\\dfrac{b}{2a}=2$."
+  },
+  {
+    "id": "MATH-FG-1106",
+    "topic": "Functions & Graphs",
+    "subtopic": "Piecewise and absolute value functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Let $f(x)=\\begin{cases}x^2,&x<2\\\\ 3x+1,&x\\ge2\\end{cases}$. Find $f(-1)$.",
+    "options": [
+      "$1$",
+      "$3$",
+      "$4$",
+      "$-2$"
+    ],
+    "answer": "A",
+    "solution": "Since $x=-1$ < $2$, use $x^2$: $f(-1)=1$."
+  },
+  {
+    "id": "MATH-FG-1107",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=3x+1$.",
+    "options": [
+      "$\\mathbb{R}$",
+      "$[0,\\infty)$",
+      "$\\mathbb{R}\\setminus\\{1\\}$",
+      "$(-\\infty,1]$"
+    ],
+    "answer": "A",
+    "solution": "Determine the set of values attained by $f$: range $=\\mathbb{R}$."
+  },
+  {
+    "id": "MATH-FG-1108",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=3-x^2$.",
+    "options": [
+      "$[3,\\infty)$",
+      "$(-\\infty,3)$",
+      "$(-\\infty,3]$",
+      "$\\mathbb{R}$"
+    ],
+    "answer": "C",
+    "solution": "Determine the set of values attained by $f$: range $=(-\\infty,3]$."
+  },
+  {
+    "id": "MATH-FG-1110",
+    "topic": "Functions & Graphs",
+    "subtopic": "Asymptotes",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the horizontal asymptote of $y=\\dfrac{1}{x-4}+5$.",
+    "options": [
+      "$y=5$",
+      "$y=4$",
+      "$y=-5$",
+      "$x=5$"
+    ],
+    "answer": "A",
+    "solution": "As $x\\to\\infty$, $\\dfrac{1}{x-4}\\to0$, so $y\\to5$."
+  },
+  {
+    "id": "MATH-FG-1111",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The side of a square at time $t$ is $s=t+6$ cm. Find the area of the square at $t=4$.",
+    "options": [
+      "$300$",
+      "$99$",
+      "$100$",
+      "$200$"
+    ],
+    "answer": "C",
+    "solution": "$A=s^2=(4+6)^2=100$ cm$^2$."
+  },
+  {
+    "id": "MATH-FG-1115",
+    "topic": "Functions & Graphs",
+    "subtopic": "Absolute value equations and inequalities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Solve $|x-1|=7$.",
+    "options": [
+      "$x=-8\\text{ or }x=-6$",
+      "$x=6\\text{ or }x=-8$",
+      "$x=8$",
+      "$x=-6\\text{ or }x=8$"
+    ],
+    "answer": "D",
+    "solution": "$x-1=\\pm7$."
+  },
+  {
+    "id": "MATH-FG-1116",
+    "topic": "Functions & Graphs",
+    "subtopic": "Asymptotes",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the horizontal asymptote of $y=\\dfrac{1}{x-6}+4$.",
+    "options": [
+      "$y=4$",
+      "$y=6$",
+      "$y=-4$",
+      "$x=4$"
+    ],
+    "answer": "A",
+    "solution": "As $x\\to\\infty$, $\\dfrac{1}{x-6}\\to0$, so $y\\to4$."
+  },
+  {
+    "id": "MATH-FG-1117",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=1-x^2$.",
+    "options": [
+      "$[1,\\infty)$",
+      "$\\mathbb{R}$",
+      "$(-\\infty,1]$",
+      "$(-\\infty,1)$"
+    ],
+    "answer": "C",
+    "solution": "Determine the set of values attained by $f$: range $=(-\\infty,1]$."
+  },
+  {
+    "id": "MATH-FG-1119",
+    "topic": "Functions & Graphs",
+    "subtopic": "Asymptotes",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the vertical asymptote of $y=\\dfrac{1}{x-4}+6$.",
+    "options": [
+      "$y=4$",
+      "$x=-4$",
+      "$x=6$",
+      "$x=4$"
+    ],
+    "answer": "D",
+    "solution": "The denominator vanishes at $x=4$."
+  },
+  {
+    "id": "MATH-FG-1120",
+    "topic": "Functions & Graphs",
+    "subtopic": "Composition of functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $f(x)=-x-5$ and $g(x)=3x+4$, find $f(g(3))$.",
+    "options": [
+      "$-\\dfrac{1}{18}$",
+      "$-18$",
+      "$-20$",
+      "$-19$"
+    ],
+    "answer": "B",
+    "solution": "$g(3)=13$, so $f(g(3))=f(13)=-18$."
+  },
+  {
+    "id": "MATH-FG-1121",
+    "topic": "Functions & Graphs",
+    "subtopic": "Absolute value equations and inequalities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Solve $|x-6|>8$.",
+    "options": [
+      "$x<-14\\text{ or }x>2$",
+      "$x<-2\\text{ or }x>14$",
+      "$x<-2$",
+      "$-2<x<14$"
+    ],
+    "answer": "B",
+    "solution": "Either $x-6>8$ or $x-6<-8$."
+  },
+  {
+    "id": "MATH-FG-1129",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The side of a square at time $t$ is $s=t+4$ cm. Find the area of the square at $t=3$.",
+    "options": [
+      "$147$",
+      "$98$",
+      "$49$",
+      "$50$"
+    ],
+    "answer": "C",
+    "solution": "$A=s^2=(3+4)^2=49$ cm$^2$."
+  }
+]

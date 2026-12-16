@@ -1,0 +1,482 @@
+[
+  {
+    "id": "MATH-PR-2031",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Factorials",
+    "difficulty": "easy",
+    "style": "Formula recall",
+    "question": "If $\\dfrac{n!}{(n-1)!}=9$, then $n$ equals",
+    "options": [
+      "$10$",
+      "$9$",
+      "$8$",
+      "$3$"
+    ],
+    "answer": "B",
+    "solution": "$n!=n\\times(n-1)!$, so $\\dfrac{n!}{(n-1)!}=n$.\nHence $n=9$. ($3$ wrongly takes a square root.)"
+  },
+  {
+    "id": "MATH-PR-2032",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Factorials",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "Evaluate $\\dfrac{8!}{6!\\,2!}$.",
+    "options": [
+      "$28$",
+      "$56$",
+      "$\\dfrac{4}{3}$",
+      "$8$"
+    ],
+    "answer": "A",
+    "solution": "$\\dfrac{8!}{6!\\,2!}=\\dfrac{8\\times7\\times6!}{6!\\times2}=\\dfrac{56}{2}=28$.\nThis is ${}^8C_2$. ($56$ forgets to divide by $2!$.)"
+  },
+  {
+    "id": "MATH-PR-2033",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Selections",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "In how many ways can a cricket team of 11 be chosen from 14 players?",
+    "options": [
+      "$154$",
+      "$2184$",
+      "$14$",
+      "$364$"
+    ],
+    "answer": "D",
+    "solution": "Choosing 11 to play is the same as choosing 3 to leave out:\n${}^{14}C_{11}={}^{14}C_3=\\dfrac{14\\cdot13\\cdot12}{6}=364$."
+  },
+  {
+    "id": "MATH-PR-2034",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Arrangements with repeated letters",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "How many different arrangements can be made of the letters of APPLE?",
+    "options": [
+      "$120$",
+      "$24$",
+      "$60$",
+      "$30$"
+    ],
+    "answer": "C",
+    "solution": "5 letters with P repeated twice: $\\dfrac{5!}{2!}=\\dfrac{120}{2}=60$."
+  },
+  {
+    "id": "MATH-PR-2035",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Arrangements with repeated letters",
+    "difficulty": "hard",
+    "style": "Direct calculation",
+    "question": "How many different arrangements can be made of the letters of COMMITTEE?",
+    "options": [
+      "$362880$",
+      "$45360$",
+      "$90720$",
+      "$15120$"
+    ],
+    "answer": "B",
+    "solution": "9 letters: M, T and E each appear twice; C, O, I once.\n$\\dfrac{9!}{2!\\,2!\\,2!}=\\dfrac{362880}{8}=45360$."
+  },
+  {
+    "id": "MATH-PR-2036",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Arrangements with conditions",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "In how many ways can the letters of EQUATION be arranged so that all the vowels stay together?",
+    "options": [
+      "$2880$",
+      "$720$",
+      "$40320$",
+      "$576$"
+    ],
+    "answer": "A",
+    "solution": "Vowels E, U, A, I, O (5) form one block; with Q, T, N that makes 4 units: $4!$ ways.\nThe vowels can be arranged inside the block in $5!$ ways.\nTotal $=24\\times120=2880$."
+  },
+  {
+    "id": "MATH-PR-2037",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Selections in geometry",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "How many straight lines can be drawn through 8 points, no three of which are collinear?",
+    "options": [
+      "$56$",
+      "$8$",
+      "$64$",
+      "$28$"
+    ],
+    "answer": "D",
+    "solution": "Each line is fixed by a choice of 2 points (order does not matter): ${}^8C_2=28$."
+  },
+  {
+    "id": "MATH-PR-2038",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Selections in geometry",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "There are 10 points in a plane, of which exactly 4 lie on one straight line; no other three are collinear. How many triangles can be formed with these points as vertices?",
+    "options": [
+      "$120$",
+      "$112$",
+      "$116$",
+      "$104$"
+    ],
+    "answer": "C",
+    "solution": "All choices of 3 points: ${}^{10}C_3=120$.\nThe ${}^4C_3=4$ choices taken from the collinear points give no triangle.\nTriangles $=120-4=116$."
+  },
+  {
+    "id": "MATH-PR-2039",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Circular arrangements",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "In how many ways can 5 different beads be threaded on a necklace? (A necklace can be turned over.)",
+    "options": [
+      "$24$",
+      "$12$",
+      "$120$",
+      "$60$"
+    ],
+    "answer": "B",
+    "solution": "Around a circle: $(5-1)!=24$. A necklace can be flipped, which makes clockwise and anticlockwise orders the same.\nSo divide by 2: $12$."
+  },
+  {
+    "id": "MATH-PR-2040",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Probability with dice",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Two fair dice are thrown. What is the probability that the sum is 8?",
+    "options": [
+      "$\\dfrac{5}{36}$",
+      "$\\dfrac16$",
+      "$\\dfrac{1}{9}$",
+      "$\\dfrac{2}{9}$"
+    ],
+    "answer": "A",
+    "solution": "Sum 8: $(2,6),(3,5),(4,4),(5,3),(6,2)$, which is 5 outcomes out of 36.\n$P=\\dfrac{5}{36}$."
+  },
+  {
+    "id": "MATH-PR-2041",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Probability with dice",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Two fair dice are thrown. What is the probability of a doublet (both dice show the same number)?",
+    "options": [
+      "$\\dfrac{1}{36}$",
+      "$\\dfrac13$",
+      "$\\dfrac{1}{12}$",
+      "$\\dfrac16$"
+    ],
+    "answer": "D",
+    "solution": "Doublets: $(1,1),(2,2),\\ldots,(6,6)$, which is 6 outcomes out of 36.\n$P=\\dfrac{6}{36}=\\dfrac16$. ($\\dfrac{1}{36}$ is the chance of one particular doublet such as double six.)"
+  },
+  {
+    "id": "MATH-PR-2042",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Complementary events",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A fair coin is tossed 4 times. What is the probability of getting at least one head?",
+    "options": [
+      "$\\dfrac14$",
+      "$\\dfrac12$",
+      "$\\dfrac{15}{16}$",
+      "$\\dfrac{1}{16}$"
+    ],
+    "answer": "C",
+    "solution": "Complement: no heads at all (TTTT), probability $\\left(\\dfrac12\\right)^4=\\dfrac{1}{16}$.\n$P(\\text{at least one head})=1-\\dfrac{1}{16}=\\dfrac{15}{16}$."
+  },
+  {
+    "id": "MATH-PR-2043",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Conditional probability",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Two fair dice are thrown and the sum is known to be 8. What is the probability that one of the dice shows a 3?",
+    "options": [
+      "$\\dfrac{1}{18}$",
+      "$\\dfrac25$",
+      "$\\dfrac{5}{36}$",
+      "$\\dfrac13$"
+    ],
+    "answer": "B",
+    "solution": "Given the sum is 8, the outcomes are only $(2,6),(3,5),(4,4),(5,3),(6,2)$, which is 5 equally likely cases.\nThose with a 3: $(3,5)$ and $(5,3)$. $P=\\dfrac25$."
+  },
+  {
+    "id": "MATH-PR-2044",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Conditional probability",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "If $P(A\\cap B)=0.2$ and $P(B)=0.5$, find $P(A\\mid B)$.",
+    "options": [
+      "$0.4$",
+      "$0.1$",
+      "$0.7$",
+      "$2.5$"
+    ],
+    "answer": "A",
+    "solution": "$P(A\\mid B)=\\dfrac{P(A\\cap B)}{P(B)}=\\dfrac{0.2}{0.5}=0.4$.\n($2.5$ divides the wrong way; a probability cannot exceed 1.)"
+  },
+  {
+    "id": "MATH-PR-2045",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Binomial probability",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A fair coin is tossed 4 times. What is the probability of getting exactly 2 heads?",
+    "options": [
+      "$\\dfrac12$",
+      "$\\dfrac14$",
+      "$\\dfrac{1}{16}$",
+      "$\\dfrac38$"
+    ],
+    "answer": "D",
+    "solution": "The 2 heads can be in any ${}^4C_2=6$ of the positions, each sequence having probability $\\dfrac{1}{16}$.\n$P=\\dfrac{6}{16}=\\dfrac38$. ($\\dfrac12$ is a common guess but ignores the counting.)"
+  },
+  {
+    "id": "MATH-PR-2046",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Drawing without replacement",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Two cards are drawn one after another, without replacement, from a pack of 52. What is the probability that both are aces?",
+    "options": [
+      "$\\dfrac{1}{169}$",
+      "$\\dfrac{2}{13}$",
+      "$\\dfrac{1}{221}$",
+      "$\\dfrac{1}{26}$"
+    ],
+    "answer": "C",
+    "solution": "$P=\\dfrac{4}{52}\\times\\dfrac{3}{51}=\\dfrac{12}{2652}=\\dfrac{1}{221}$.\n($\\dfrac{1}{169}=\\left(\\dfrac{4}{52}\\right)^2$ would be with replacement.)"
+  },
+  {
+    "id": "MATH-PR-2047",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Probability with cards",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "A card is drawn from a pack of 52. What is the probability that it is a red face card (jack, queen or king)?",
+    "options": [
+      "$\\dfrac{3}{13}$",
+      "$\\dfrac{3}{26}$",
+      "$\\dfrac{1}{26}$",
+      "$\\dfrac{6}{13}$"
+    ],
+    "answer": "B",
+    "solution": "Red suits: hearts and diamonds, each with 3 face cards, so 6 red face cards.\n$P=\\dfrac{6}{52}=\\dfrac{3}{26}$. ($\\dfrac{3}{13}$ counts all 12 face cards.)"
+  },
+  {
+    "id": "MATH-PR-2048",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Probability: calendar problems",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "What is the probability that a randomly chosen leap year has 53 Sundays?",
+    "options": [
+      "$\\dfrac27$",
+      "$\\dfrac17$",
+      "$\\dfrac{53}{366}$",
+      "$\\dfrac37$"
+    ],
+    "answer": "A",
+    "solution": "366 days = 52 full weeks + 2 extra days. The 52 weeks give 52 Sundays.\nThe 2 extra days are one of 7 equally likely pairs (Sun–Mon, Mon–Tue, …, Sat–Sun); 2 of them contain a Sunday.\n$P=\\dfrac27$."
+  },
+  {
+    "id": "MATH-PR-2049",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Pascal's rule",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "Evaluate ${}^7C_3+{}^7C_2$.",
+    "options": [
+      "$35$",
+      "$21$",
+      "$70$",
+      "$56$"
+    ],
+    "answer": "D",
+    "solution": "Pascal's rule: ${}^nC_r+{}^nC_{r-1}={}^{n+1}C_r$.\nSo ${}^7C_3+{}^7C_2={}^8C_3=56$. (Directly: $35+21=56$ ✓.)"
+  },
+  {
+    "id": "MATH-PR-2050",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Solving for n",
+    "difficulty": "hard",
+    "style": "Reverse / find the parameter",
+    "question": "If ${}^nP_4=20\\times{}^nP_2$, find $n$.",
+    "options": [
+      "$6$",
+      "$8$",
+      "$7$",
+      "$5$"
+    ],
+    "answer": "C",
+    "solution": "${}^nP_4=n(n-1)(n-2)(n-3)$ and ${}^nP_2=n(n-1)$.\nDividing: $(n-2)(n-3)=20=5\\times4$, so $n-2=5$ and $n=7$."
+  },
+  {
+    "id": "MATH-PR-2051",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Sure and impossible events",
+    "difficulty": "easy",
+    "style": "Conceptual",
+    "question": "The probability of a sure (certain) event is",
+    "options": [
+      "$0$",
+      "$1$",
+      "$\\dfrac12$",
+      "$100$"
+    ],
+    "answer": "B",
+    "solution": "A sure event happens in every outcome, so $P=\\dfrac{n(S)}{n(S)}=1$.\nAn impossible event has probability $0$."
+  },
+  {
+    "id": "MATH-PR-2052",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Independent events",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "$A$ and $B$ are independent with $P(A)=\\dfrac12$ and $P(B)=\\dfrac13$. What is the probability that neither happens?",
+    "options": [
+      "$\\dfrac13$",
+      "$\\dfrac16$",
+      "$\\dfrac56$",
+      "$\\dfrac23$"
+    ],
+    "answer": "A",
+    "solution": "$P(\\bar A)=\\dfrac12$ and $P(\\bar B)=\\dfrac23$; complements of independent events are independent.\n$P(\\text{neither})=\\dfrac12\\times\\dfrac23=\\dfrac13$."
+  },
+  {
+    "id": "MATH-PR-2053",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Independent events",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "Two archers each hit a target with probability $0.6$, independently. Both shoot once. What is the probability that the target is hit?",
+    "options": [
+      "$0.36$",
+      "$1.2$",
+      "$0.6$",
+      "$0.84$"
+    ],
+    "answer": "D",
+    "solution": "The target is missed only if both miss: $0.4\\times0.4=0.16$.\n$P(\\text{hit})=1-0.16=0.84$. ($1.2$ adds the probabilities, which is impossible; $0.36$ is both hitting.)"
+  },
+  {
+    "id": "MATH-PR-2054",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Arrangements with conditions",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "3 boys and 2 girls stand in a row. In how many ways can they stand if the two girls must be at the two ends?",
+    "options": [
+      "$6$",
+      "$24$",
+      "$12$",
+      "$120$"
+    ],
+    "answer": "C",
+    "solution": "The girls fill the two end places in $2!=2$ ways.\nThe boys fill the 3 middle places in $3!=6$ ways. Total $=2\\times6=12$."
+  },
+  {
+    "id": "MATH-PR-2055",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Forming numbers",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "How many 3-digit numbers have all three digits different?",
+    "options": [
+      "$720$",
+      "$648$",
+      "$900$",
+      "$504$"
+    ],
+    "answer": "B",
+    "solution": "Hundreds digit: 9 choices (not 0). Tens: 9 (any digit except the one used). Units: 8.\n$9\\times9\\times8=648$. ($720={}^{10}P_3$ wrongly allows a leading zero.)"
+  },
+  {
+    "id": "MATH-PR-2056",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Selections with conditions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A student must answer 3 of 5 questions, and question 1 is compulsory. In how many ways can the student choose?",
+    "options": [
+      "$6$",
+      "$10$",
+      "$4$",
+      "$12$"
+    ],
+    "answer": "A",
+    "solution": "Question 1 is already chosen; pick the other 2 from the remaining 4: ${}^4C_2=6$."
+  },
+  {
+    "id": "MATH-PR-2057",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Selections: at least one",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "In how many ways can at least one fruit be chosen from 4 different fruits?",
+    "options": [
+      "$16$",
+      "$4$",
+      "$24$",
+      "$15$"
+    ],
+    "answer": "D",
+    "solution": "Each fruit is taken or not: $2^4=16$ selections, including taking nothing.\nAt least one: $16-1=15$."
+  },
+  {
+    "id": "MATH-PR-2058",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Probability with numbers",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "A two-digit number is chosen at random. What is the probability that it is divisible by 5?",
+    "options": [
+      "$\\dfrac{1}{10}$",
+      "$\\dfrac{19}{90}$",
+      "$\\dfrac15$",
+      "$\\dfrac14$"
+    ],
+    "answer": "C",
+    "solution": "Two-digit numbers: $10$ to $99$, which is 90 numbers. Multiples of 5: $10, 15, \\ldots, 95$, which is 18 numbers.\n$P=\\dfrac{18}{90}=\\dfrac15$."
+  },
+  {
+    "id": "MATH-PR-2059",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Probability of an arrangement",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "4 letters are put at random into 4 addressed envelopes, one in each. What is the probability that every letter goes into its correct envelope?",
+    "options": [
+      "$\\dfrac14$",
+      "$\\dfrac{1}{24}$",
+      "$\\dfrac{1}{16}$",
+      "$\\dfrac{1}{256}$"
+    ],
+    "answer": "B",
+    "solution": "There are $4!=24$ equally likely ways to put the letters in, and only one is fully correct.\n$P=\\dfrac{1}{24}$."
+  },
+  {
+    "id": "MATH-PR-2060",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Conditional probability",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "A card is drawn from a pack of 52 and is known to be a face card (jack, queen or king). What is the probability that it is a king?",
+    "options": [
+      "$\\dfrac13$",
+      "$\\dfrac{1}{13}$",
+      "$\\dfrac{4}{52}$",
+      "$\\dfrac14$"
+    ],
+    "answer": "A",
+    "solution": "Given a face card, there are only 12 possibilities, of which 4 are kings.\n$P=\\dfrac{4}{12}=\\dfrac13$. ($\\dfrac{1}{13}$ ignores the information that it is a face card.)"
+  }
+]

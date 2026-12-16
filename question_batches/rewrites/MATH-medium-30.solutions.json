@@ -1,0 +1,10 @@
+{
+  "MATH-SS-1039": "Split the sum: $\\sum(2k-1)=2\\sum k-1\\cdot n$, with $\\sum_{k=1}^{9}k=\\dfrac{9\\cdot10}{2}=45$.\n$2(45)-1(9)=90-9=81$.",
+  "MATH-SS-1045": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $\\dfrac{3}{2}$, $-2$, $-\\dfrac{1}{3}$, $-3$.\nOnly $r=-\\dfrac{1}{3}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size).",
+  "MATH-SS-1047": "Split the sum: $\\sum(2k-1)=2\\sum k-1\\cdot n$, with $\\sum_{k=1}^{24}k=\\dfrac{24\\cdot25}{2}=300$.\n$2(300)-1(24)=600-24=576$.",
+  "MATH-SS-1063": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $3$, $\\dfrac{1}{4}$, $1$, $\\dfrac{3}{2}$.\nOnly $r=\\dfrac{1}{4}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size).",
+  "MATH-SS-1076": "Split the sum: $\\sum(2k-1)=2\\sum k-1\\cdot n$, with $\\sum_{k=1}^{10}k=\\dfrac{10\\cdot11}{2}=55$.\n$2(55)-1(10)=110-10=100$.",
+  "MATH-SS-1079": "The ball falls 12 m, then each bounce goes up and comes down the same height.\nHeights of the bounces: $12\\cdot\\dfrac{1}{2}, 12\\cdot(\\dfrac{1}{2})^2,\\ldots$, a geometric series with sum $\\dfrac{12\\cdot\\dfrac{1}{2}}{1-\\dfrac{1}{2}}=12$.\nTotal $=12+2\\times12=36$ m.",
+  "MATH-SS-1080": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $-3$, $\\dfrac{3}{2}$, $\\dfrac{2}{3}$, $1$.\nOnly $r=\\dfrac{2}{3}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size).",
+  "MATH-SS-1096": "The ball falls 16 m, then each bounce goes up and comes down the same height.\nHeights of the bounces: $16\\cdot\\dfrac{1}{2}, 16\\cdot(\\dfrac{1}{2})^2,\\ldots$, a geometric series with sum $\\dfrac{16\\cdot\\dfrac{1}{2}}{1-\\dfrac{1}{2}}=16$.\nTotal $=16+2\\times16=48$ m."
+}

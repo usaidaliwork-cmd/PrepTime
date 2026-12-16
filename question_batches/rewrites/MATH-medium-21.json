@@ -1,0 +1,98 @@
+[
+  {
+    "id": "MATH-NS-1025",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=\\dfrac{ab}{3}$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$3$",
+      "$1$",
+      "$-3$",
+      "$6$"
+    ],
+    "answer": "A",
+    "solution": "The identity $e$ must satisfy $a*e=a$ for every $a$: $\\dfrac{ae}{3}=a$.\nDivide by $a$ (for $a\\ne0$): $e=3$."
+  },
+  {
+    "id": "MATH-NS-1030",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=\\dfrac{ab}{6}$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$-6$",
+      "$5$",
+      "$6$",
+      "$7$"
+    ],
+    "answer": "C",
+    "solution": "The identity $e$ must satisfy $a*e=a$ for every $a$: $\\dfrac{ae}{6}=a$.\nDivide by $a$ (for $a\\ne0$): $e=6$."
+  },
+  {
+    "id": "MATH-NS-1067",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=a+b+4$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$5$",
+      "$-4$",
+      "$8$",
+      "$-3$"
+    ],
+    "answer": "B",
+    "solution": "The identity $e$ must satisfy $a*e=a$: $a+e+4=a$.\nSo $e=-4$."
+  },
+  {
+    "id": "MATH-NS-1069",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=a+b+6$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$-6$",
+      "$0$",
+      "$6$",
+      "$-5$"
+    ],
+    "answer": "A",
+    "solution": "The identity $e$ must satisfy $a*e=a$: $a+e+6=a$.\nSo $e=-6$."
+  },
+  {
+    "id": "MATH-NS-1105",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=a+b+2$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$-2$",
+      "$3$",
+      "$-3$",
+      "$-1$"
+    ],
+    "answer": "A",
+    "solution": "The identity $e$ must satisfy $a*e=a$: $a+e+2=a$.\nSo $e=-2$."
+  },
+  {
+    "id": "MATH-NS-1114",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=\\dfrac{ab}{4}$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$4$",
+      "$5$"
+    ],
+    "answer": "C",
+    "solution": "The identity $e$ must satisfy $a*e=a$ for every $a$: $\\dfrac{ae}{4}=a$.\nDivide by $a$ (for $a\\ne0$): $e=4$."
+  }
+]

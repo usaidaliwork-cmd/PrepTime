@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-CE-1210",
+    "topic": "Current Electricity",
+    "subtopic": "electrical power",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 220 Ω resistor is connected across a 12 V supply. What power does it dissipate?",
+    "options": [
+      "2640 W",
+      "31700 W",
+      "0.655 W",
+      "1.31 W"
+    ],
+    "answer": "C",
+    "solution": "P = V²/R = 0.655 W."
+  },
+  {
+    "id": "PHY-CE-1212",
+    "topic": "Current Electricity",
+    "subtopic": "electrical power",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A power cable with a resistance of 0.5 Ω carries a current of 50 A. If it is replaced by an ideal superconducting cable (zero resistance), how much power is saved?",
+    "options": [
+      "2500 W",
+      "1250 W",
+      "5000 W",
+      "25 W"
+    ],
+    "answer": "B",
+    "solution": "P = I²R = 50²×0.5 = 1250 W."
+  },
+  {
+    "id": "PHY-CE-1213",
+    "topic": "Current Electricity",
+    "subtopic": "RC time constant",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A 2 kΩ resistor is connected in series with a 10 µF capacitor. What is the time constant of the circuit?",
+    "options": [
+      "20 s",
+      "0.005 s",
+      "0.02 s",
+      "2 s"
+    ],
+    "answer": "C",
+    "solution": "τ = RC = 2×10³ × 10×10⁻⁶ = 0.02 s."
+  },
+  {
+    "id": "PHY-CE-1215",
+    "topic": "Current Electricity",
+    "subtopic": "current electricity quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the electromotive force?",
+    "options": [
+      "E = Ir/V",
+      "E = V/Ir",
+      "E = V − Ir",
+      "E = V + Ir"
+    ],
+    "answer": "D",
+    "solution": "Electromotive force = E = V + Ir."
+  },
+  {
+    "id": "PHY-CE-1219",
+    "topic": "Current Electricity",
+    "subtopic": "electrical power",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A power cable with a resistance of 0.5 Ω carries a current of 10 A. If it is replaced by an ideal superconducting cable (zero resistance), how much power is saved?",
+    "options": [
+      "20 W",
+      "5 W",
+      "50 W",
+      "100 W"
+    ],
+    "answer": "C",
+    "solution": "P = I²R = 10²×0.5 = 50 W."
+  },
+  {
+    "id": "PHY-CE-1226",
+    "topic": "Current Electricity",
+    "subtopic": "electrical power",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 220 Ω resistor is connected across a 240 V supply. What power does it dissipate?",
+    "options": [
+      "262 W",
+      "524 W",
+      "1.09 W",
+      "52800 W"
+    ],
+    "answer": "A",
+    "solution": "P = V²/R = 262 W."
+  },
+  {
+    "id": "PHY-CE-1227",
+    "topic": "Current Electricity",
+    "subtopic": "emf and internal resistance",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A battery of emf 12 V and internal resistance 2 Ω delivers current to a 20 Ω resistor. What is its terminal potential difference?",
+    "options": [
+      "21.8 V",
+      "13.1 V",
+      "12 V",
+      "10.9 V"
+    ],
+    "answer": "D",
+    "solution": "I = 0.545 A; V = E − Ir = 10.9 V."
+  },
+  {
+    "id": "PHY-CE-1231",
+    "topic": "Current Electricity",
+    "subtopic": "RC time constant",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A 100 kΩ resistor is connected in series with a 1 µF capacitor. What is the time constant of the circuit?",
+    "options": [
+      "1 s",
+      "100 s",
+      "0.1 s",
+      "0.025 s"
+    ],
+    "answer": "C",
+    "solution": "τ = RC = 100×10³ × 1×10⁻⁶ = 0.1 s."
+  },
+  {
+    "id": "PHY-CE-1235",
+    "topic": "Current Electricity",
+    "subtopic": "resistivity",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A wire of resistance 2 Ω is stretched uniformly to 2 times its original length (volume constant). What is its new resistance?",
+    "options": [
+      "0.5 Ω",
+      "4 Ω",
+      "8 Ω",
+      "16 Ω"
+    ],
+    "answer": "C",
+    "solution": "When length ×2, area ÷2, so R becomes ×2² = 4 times: 8 Ω."
+  },
+  {
+    "id": "PHY-CE-1240",
+    "topic": "Current Electricity",
+    "subtopic": "series and parallel resistors",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Resistors of 10 Ω and 30 Ω are connected in parallel. What is their equivalent resistance?",
+    "options": [
+      "7.5 Ω",
+      "40 Ω",
+      "20 Ω",
+      "0.133 Ω"
+    ],
+    "answer": "A",
+    "solution": "1/R = 1/10 + 1/30 ⇒ R = 7.5 Ω."
+  },
+  {
+    "id": "PHY-CR-1002",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "period and frequency",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A particle moves uniformly in a circle of radius 0.5 m at 6.28 m/s. What is its time period? (Use π = 3.14.)",
+    "options": [
+      "0.5 s",
+      "0.25 s",
+      "1 s",
+      "0.0796 s"
+    ],
+    "answer": "A",
+    "solution": "T = 2πr/v = 2×3.14×0.5/6.28 = 0.5 s."
+  },
+  {
+    "id": "PHY-CR-1005",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "centripetal acceleration and force",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 2 kg body moves in a horizontal circle of radius 100 m at a constant speed of 30 m/s. What centripetal force acts on it?",
+    "options": [
+      "9 N",
+      "18 N",
+      "6000 N",
+      "180000 N"
+    ],
+    "answer": "B",
+    "solution": "F = mv²/r = 18 N."
+  },
+  {
+    "id": "PHY-CR-1006",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "centripetal acceleration and force",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 1 kg body moves in a horizontal circle of radius 5 m at a constant speed of 5 m/s. What centripetal force acts on it?",
+    "options": [
+      "5 N",
+      "125 N",
+      "1 N",
+      "25 N"
+    ],
+    "answer": "A",
+    "solution": "F = mv²/r = 5 N."
+  },
+  {
+    "id": "PHY-CR-1007",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "rotational quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of torque?",
+    "options": [
+      "ML²",
+      "ML²T⁻¹",
+      "LT⁻²",
+      "ML²T⁻²"
+    ],
+    "answer": "D",
+    "solution": "Dimensions of torque: ML²T⁻²."
+  },
+  {
+    "id": "PHY-CR-1009",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "rotational quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the angular acceleration?",
+    "options": [
+      "α = ωΔt",
+      "α = Δω/Δt²",
+      "α = Δω/Δt",
+      "α = Δt/Δω"
+    ],
+    "answer": "C",
+    "solution": "Angular acceleration = α = Δω/Δt."
+  },
+  {
+    "id": "PHY-CR-1011",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "torque and rotation",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A force of 5 N is applied perpendicular to a spanner at a distance of 1 m from the nut. What torque is produced?",
+    "options": [
+      "0.2 N·m",
+      "6 N·m",
+      "5 N·m",
+      "10 N·m"
+    ],
+    "answer": "C",
+    "solution": "τ = Fr = 5 N·m."
+  },
+  {
+    "id": "PHY-CR-1014",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "rotational quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the moment of inertia?",
+    "options": [
+      "I = Σmr²",
+      "I = Σmr",
+      "I = Σm²r",
+      "I = Σm/r²"
+    ],
+    "answer": "A",
+    "solution": "Moment of inertia = I = Σmr²."
+  },
+  {
+    "id": "PHY-CR-1015",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "rotational quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the angular velocity?",
+    "options": [
+      "ω = r/v",
+      "ω = v/r²",
+      "ω = v/r",
+      "ω = vr"
+    ],
+    "answer": "C",
+    "solution": "Angular velocity = ω = v/r."
+  },
+  {
+    "id": "PHY-CR-1018",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "rotational quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the torque?",
+    "options": [
+      "τ = r/F",
+      "τ = rF sinθ",
+      "τ = F/r",
+      "τ = rF cosθ"
+    ],
+    "answer": "B",
+    "solution": "Torque = τ = rF sinθ."
+  },
+  {
+    "id": "PHY-CR-1025",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "torque and rotation",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A torque of 20 N·m acts on a wheel whose moment of inertia is 5 kg·m². What is its angular acceleration?",
+    "options": [
+      "4 rad/s²",
+      "0.25 rad/s²",
+      "100 rad/s²",
+      "25 rad/s²"
+    ],
+    "answer": "A",
+    "solution": "α = τ/I = 4 rad/s²."
+  },
+  {
+    "id": "PHY-CR-1026",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "centripetal acceleration and force",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 5 kg body moves in a horizontal circle of radius 2 m at a constant speed of 2 m/s. What centripetal force acts on it?",
+    "options": [
+      "10 N",
+      "40 N",
+      "5 N",
+      "20 N"
+    ],
+    "answer": "A",
+    "solution": "F = mv²/r = 10 N."
+  },
+  {
+    "id": "PHY-DY-1001",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "impulse and momentum",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the momentum of a 0.05 kg body moving at 5 m/s?",
+    "options": [
+      "0.01 kg·m/s",
+      "0.125 kg·m/s",
+      "100 kg·m/s",
+      "0.25 kg·m/s"
+    ],
+    "answer": "D",
+    "solution": "p = mv = 0.25 kg·m/s."
+  },
+  {
+    "id": "PHY-DY-1005",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "lift (elevator)",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A 70 kg person stands on a weighing scale in a lift that is accelerating downward at 1 m/s². What force does the scale read? (Use g = 9.8 m/s².)",
+    "options": [
+      "616 N",
+      "686 N",
+      "756 N",
+      "70 N"
+    ],
+    "answer": "A",
+    "solution": "N = m(g − a) = 70×(9.8 − 1) = 616 N."
+  },
+  {
+    "id": "PHY-DY-1009",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "inclined plane",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A block slides down a smooth plane inclined at 45° to the horizontal. What is its acceleration? (Use g = 9.8 m/s².)",
+    "options": [
+      "3.46 m/s²",
+      "6.93 m/s²",
+      "13.9 m/s²",
+      "9.8 m/s²"
+    ],
+    "answer": "B",
+    "solution": "a = g sinθ = 9.8 × sin45° = 6.93 m/s²."
+  },
+  {
+    "id": "PHY-DY-1010",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "spring and weight",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A vertical spring has an unstretched length of 30 cm and a spring constant of 250 N/m. A 3 kg mass is attached and hangs freely at equilibrium. What is the new length of the spring? (Use g = 9.8 m/s².)",
+    "options": [
+      "35.9 cm",
+      "41.8 cm",
+      "11.8 cm",
+      "18.2 cm"
+    ],
+    "answer": "B",
+    "solution": "Extension x = mg/k = 3×9.8/250 = 11.8 cm; new length = 30 + 11.8 = 41.76 cm."
+  }
+]

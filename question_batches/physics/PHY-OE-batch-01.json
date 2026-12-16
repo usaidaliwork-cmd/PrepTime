@@ -1,0 +1,322 @@
+[
+  {
+    "id": "PHY-OE-2001",
+    "topic": "Optics & EM Waves",
+    "subtopic": "convex lens image",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "An object is placed 30 cm from a convex lens of focal length 20 cm. Where is the image and what is the magnification?",
+    "options": [
+      "60 cm on the same side, magnification 2 (virtual)",
+      "60 cm on the other side, magnification 2 (real, inverted)",
+      "12 cm on the other side, magnification 0.4",
+      "20 cm on the other side, magnification 1"
+    ],
+    "answer": "B",
+    "solution": "1/v = 1/f − 1/u = 1/20 − 1/30 = 1/60, so v = 60 cm (real, on the far side).\nMagnification = v/u = 60/30 = 2, and a real image from a single lens is inverted."
+  },
+  {
+    "id": "PHY-OE-2002",
+    "topic": "Optics & EM Waves",
+    "subtopic": "convex lens: virtual image",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "An object is 10 cm from a convex lens of focal length 15 cm. How far from the lens is the image?",
+    "options": [
+      "30 cm, on the same side as the object (virtual)",
+      "30 cm, on the other side (real)",
+      "6 cm, on the same side",
+      "25 cm, on the other side"
+    ],
+    "answer": "A",
+    "solution": "The object is inside the focal length, so the image is virtual (a magnifying glass).\n1/v = 1/f − 1/u = 1/15 − 1/10 = −1/30, so |v| = 30 cm on the object's side, magnified 3 times."
+  },
+  {
+    "id": "PHY-OE-2003",
+    "topic": "Optics & EM Waves",
+    "subtopic": "concave mirror",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "An object is placed 15 cm in front of a concave mirror of focal length 10 cm. Where is the image formed?",
+    "options": [
+      "6 cm in front of the mirror",
+      "30 cm behind the mirror",
+      "15 cm in front of the mirror",
+      "30 cm in front of the mirror"
+    ],
+    "answer": "D",
+    "solution": "1/v = 1/f − 1/u = 1/10 − 1/15 = 1/30, so v = 30 cm.\nThe image is real and in front of the mirror, inverted and twice the size (object between F and C)."
+  },
+  {
+    "id": "PHY-OE-2004",
+    "topic": "Optics & EM Waves",
+    "subtopic": "power of lenses in contact",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A convex lens of focal length 20 cm is placed in contact with a concave lens of focal length 40 cm. What is the focal length of the combination?",
+    "options": [
+      "13.3 cm (converging)",
+      "60 cm (converging)",
+      "40 cm (converging)",
+      "20 cm (diverging)"
+    ],
+    "answer": "C",
+    "solution": "Powers add: P = 1/0.20 − 1/0.40 = 5 − 2.5 = 2.5 D.\nf = 1/P = 0.4 m = 40 cm; positive power, so the combination converges."
+  },
+  {
+    "id": "PHY-OE-2005",
+    "topic": "Optics & EM Waves",
+    "subtopic": "critical angle",
+    "difficulty": "hard",
+    "style": "Formula application",
+    "question": "Light travels from glass (refractive index √2) towards air. What is the critical angle?",
+    "options": [
+      "30°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": "B",
+    "solution": "sin C = 1/n = 1/√2, so C = 45°.\nAny ray hitting the surface at more than 45° is totally internally reflected."
+  },
+  {
+    "id": "PHY-OE-2006",
+    "topic": "Optics & EM Waves",
+    "subtopic": "Snell's law",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "A ray in air strikes glass (n = √3) at an angle of incidence of 60°. What is the angle of refraction?",
+    "options": [
+      "30°",
+      "60°",
+      "45°",
+      "20°"
+    ],
+    "answer": "A",
+    "solution": "sin 60° = √3 sin r, so (√3/2) = √3 sin r and sin r = 1/2.\nr = 30°: the ray bends towards the normal."
+  },
+  {
+    "id": "PHY-OE-2007",
+    "topic": "Optics & EM Waves",
+    "subtopic": "apparent depth",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "A coin lies at the bottom of a tank of water 2 m deep. Seen from directly above, how deep does it appear? (n of water = 4/3)",
+    "options": [
+      "2.67 m",
+      "2 m",
+      "0.5 m",
+      "1.5 m"
+    ],
+    "answer": "D",
+    "solution": "Apparent depth = real depth / n = 2 ÷ (4/3) = 1.5 m.\nThe coin seems raised by 0.5 m."
+  },
+  {
+    "id": "PHY-OE-2008",
+    "topic": "Optics & EM Waves",
+    "subtopic": "Young's double slit",
+    "difficulty": "hard",
+    "style": "Formula application",
+    "question": "In Young's experiment the slits are 0.5 mm apart, the screen is 1 m away, and light of wavelength 500 nm is used. What is the fringe spacing?",
+    "options": [
+      "0.1 mm",
+      "10 mm",
+      "1 mm",
+      "0.25 mm"
+    ],
+    "answer": "C",
+    "solution": "Fringe spacing Δy = λL/d = (500 × 10⁻⁹ × 1)/(0.5 × 10⁻³) = 10⁻³ m = 1 mm."
+  },
+  {
+    "id": "PHY-OE-2009",
+    "topic": "Optics & EM Waves",
+    "subtopic": "Young's double slit",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "In a double-slit experiment, the slit separation is halved and the screen distance is doubled. The fringe spacing becomes",
+    "options": [
+      "the same",
+      "4 times as large",
+      "twice as large",
+      "half as large"
+    ],
+    "answer": "B",
+    "solution": "Δy = λL/d. Doubling L doubles it; halving d doubles it again.\nNew spacing = 2 × 2 = 4 times the old one."
+  },
+  {
+    "id": "PHY-OE-2010",
+    "topic": "Optics & EM Waves",
+    "subtopic": "diffraction grating",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A grating has 10 000 lines per cm. Light of wavelength 500 nm falls on it normally. At what angle is the first-order maximum?",
+    "options": [
+      "30°",
+      "15°",
+      "45°",
+      "60°"
+    ],
+    "answer": "A",
+    "solution": "d = 1 cm / 10 000 = 10⁻⁶ m. For the first order, d sin θ = λ:\nsin θ = (500 × 10⁻⁹)/(10⁻⁶) = 0.5, so θ = 30°."
+  },
+  {
+    "id": "PHY-OE-2011",
+    "topic": "Optics & EM Waves",
+    "subtopic": "diffraction grating: highest order",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A grating has a line spacing of 2 × 10⁻⁶ m. For light of wavelength 600 nm, what is the highest order of maximum that can be seen?",
+    "options": [
+      "4",
+      "2",
+      "1",
+      "3"
+    ],
+    "answer": "D",
+    "solution": "sin θ ≤ 1, so n ≤ d/λ = (2 × 10⁻⁶)/(6 × 10⁻⁷) = 3.33.\nThe highest whole order is n = 3."
+  },
+  {
+    "id": "PHY-OE-2012",
+    "topic": "Optics & EM Waves",
+    "subtopic": "Malus's law",
+    "difficulty": "hard",
+    "style": "Formula application",
+    "question": "Polarised light of intensity I₀ passes through an analyser whose axis is at 60° to the plane of polarisation. What intensity comes through?",
+    "options": [
+      "I₀/2",
+      "3I₀/4",
+      "I₀/4",
+      "I₀"
+    ],
+    "answer": "C",
+    "solution": "Malus's law: I = I₀ cos²θ = I₀ cos² 60° = I₀ × (1/2)² = I₀/4."
+  },
+  {
+    "id": "PHY-OE-2013",
+    "topic": "Optics & EM Waves",
+    "subtopic": "unpolarised light through polarisers",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Unpolarised light of intensity I₀ passes through two polarisers whose axes are at 45° to each other. What intensity emerges?",
+    "options": [
+      "I₀/2",
+      "I₀/4",
+      "I₀/√2",
+      "0"
+    ],
+    "answer": "B",
+    "solution": "The first polariser passes half: I₀/2.\nThe second passes cos² 45° = 1/2 of that: I₀/4."
+  },
+  {
+    "id": "PHY-OE-2014",
+    "topic": "Optics & EM Waves",
+    "subtopic": "compound microscope / telescope",
+    "difficulty": "hard",
+    "style": "Formula application",
+    "question": "An astronomical telescope in normal adjustment has an objective of focal length 100 cm and an eyepiece of focal length 5 cm. What are its magnifying power and length?",
+    "options": [
+      "20 and 105 cm",
+      "20 and 95 cm",
+      "500 and 105 cm",
+      "0.05 and 105 cm"
+    ],
+    "answer": "A",
+    "solution": "In normal adjustment, M = f_o/f_e = 100/5 = 20 and the tube length is f_o + f_e = 105 cm."
+  },
+  {
+    "id": "PHY-OE-2015",
+    "topic": "Optics & EM Waves",
+    "subtopic": "simple microscope",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "A magnifying glass has focal length 5 cm. What is its magnifying power when the image is formed at the near point (25 cm)?",
+    "options": [
+      "5",
+      "4",
+      "30",
+      "6"
+    ],
+    "answer": "D",
+    "solution": "With the image at the near point, M = 1 + D/f = 1 + 25/5 = 6.\n(5 is for the image at infinity, M = D/f.)"
+  },
+  {
+    "id": "PHY-OE-2016",
+    "topic": "Optics & EM Waves",
+    "subtopic": "speed of light in a medium",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "What is the speed of light in glass of refractive index 1.5?",
+    "options": [
+      "4.5 × 10⁸ m/s",
+      "3 × 10⁸ m/s",
+      "2 × 10⁸ m/s",
+      "1.5 × 10⁸ m/s"
+    ],
+    "answer": "C",
+    "solution": "v = c/n = (3 × 10⁸)/1.5 = 2 × 10⁸ m/s. Light is slower in a denser medium."
+  },
+  {
+    "id": "PHY-OE-2017",
+    "topic": "Optics & EM Waves",
+    "subtopic": "wavelength in a medium",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "Light of wavelength 600 nm in air enters water (n = 4/3). What are its wavelength and frequency in water?",
+    "options": [
+      "800 nm, frequency unchanged",
+      "450 nm, frequency unchanged",
+      "450 nm, frequency reduced",
+      "600 nm, frequency increased"
+    ],
+    "answer": "B",
+    "solution": "Frequency is set by the source and does not change at a boundary.\nThe speed drops by n, so the wavelength does too: 600 ÷ (4/3) = 450 nm."
+  },
+  {
+    "id": "PHY-OE-2018",
+    "topic": "Optics & EM Waves",
+    "subtopic": "thin films",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A soap film (n = 1.25) in air looks bright in reflected light of wavelength 500 nm at normal incidence. What is its minimum thickness?",
+    "options": [
+      "100 nm",
+      "200 nm",
+      "250 nm",
+      "125 nm"
+    ],
+    "answer": "A",
+    "solution": "Reflection at the top surface adds a half-wave shift, so bright reflection needs 2nt = λ/2 (minimum).\nt = λ/(4n) = 500/(4 × 1.25) = 100 nm."
+  },
+  {
+    "id": "PHY-OE-2019",
+    "topic": "Optics & EM Waves",
+    "subtopic": "EM waves",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "An FM radio station broadcasts at 100 MHz. What is the wavelength of its waves?",
+    "options": [
+      "30 m",
+      "0.3 m",
+      "3 × 10¹⁶ m",
+      "3 m"
+    ],
+    "answer": "D",
+    "solution": "Radio waves travel at the speed of light, c = 3 × 10⁸ m/s, and c = fλ.\nλ = c/f = (3 × 10⁸)/(100 × 10⁶) = 3 m."
+  },
+  {
+    "id": "PHY-OE-2020",
+    "topic": "Optics & EM Waves",
+    "subtopic": "plane mirrors",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A plane mirror is rotated through 10° while a ray of light strikes it. Through what angle does the reflected ray turn?",
+    "options": [
+      "10°",
+      "5°",
+      "20°",
+      "40°"
+    ],
+    "answer": "C",
+    "solution": "Turning the mirror by θ changes the angle of incidence by θ, and the reflected ray moves through twice that: 2θ.\nSo the reflected ray turns through 20°."
+  }
+]

@@ -1,0 +1,3 @@
+{
+  "MATH-NS-1225": "The identity $e$ must satisfy $a*e=a$ for every $a$: $a+e-5=a$.\nSo $e=5$. Check: $a*(5)=a+5-5=a$."
+}

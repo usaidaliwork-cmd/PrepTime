@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-QE-1145",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $2x^{2}+3=0$ are",
+    "options": [
+      "real and distinct",
+      "rational and unequal",
+      "complex (non-real) conjugates",
+      "real and equal"
+    ],
+    "answer": "C",
+    "solution": "$D=0^2-4(2)(3)=-24$, so the roots are complex (non-real) conjugates."
+  },
+  {
+    "id": "MATH-QE-1147",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $2x^{2}+6x=0$ are",
+    "options": [
+      "complex (non-real) conjugates",
+      "rational and unequal",
+      "real and equal",
+      "irrational and unequal"
+    ],
+    "answer": "B",
+    "solution": "$D=6^2-4(2)(0)=36$, so the roots are rational and unequal."
+  },
+  {
+    "id": "MATH-QE-1149",
+    "topic": "Quadratic Equations",
+    "subtopic": "Nature of roots",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The roots of $x^{2}+3x-4=0$ are",
+    "options": [
+      "real and equal",
+      "irrational and unequal",
+      "complex (non-real) conjugates",
+      "rational and unequal"
+    ],
+    "answer": "D",
+    "solution": "$D=3^2-4(1)(-4)=25$, so the roots are rational and unequal."
+  },
+  {
+    "id": "MATH-SS-1002",
+    "topic": "Sequences & Series",
+    "subtopic": "Sequences",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A sequence is defined by $a_1=5$ and $a_{n+1}=2a_n-1$. Find $a_5$.",
+    "options": [
+      "$\\dfrac{65}{2}$",
+      "$65$",
+      "$67$",
+      "$195$"
+    ],
+    "answer": "B",
+    "solution": "Apply the recurrence four times to reach $a_5=65$."
+  },
+  {
+    "id": "MATH-SS-1004",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{16}(3k+0)$.",
+    "options": [
+      "$405$",
+      "$-408$",
+      "$408$",
+      "$407$"
+    ],
+    "answer": "C",
+    "solution": "Use the standard summation formulae to get $408$."
+  },
+  {
+    "id": "MATH-SS-1007",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$3+3(3)+3(3)^2+\\cdots$",
+      "$3+3(-2)+3(-2)^2+\\cdots$",
+      "$3+3(\\dfrac{1}{4})+3(\\dfrac{1}{4})^2+\\cdots$",
+      "$3+3(2)+3(2)^2+\\cdots$"
+    ],
+    "answer": "C",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1009",
+    "topic": "Sequences & Series",
+    "subtopic": "Infinite geometric series",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the sum to infinity of the series $11+\\dfrac{33}{4}+\\dfrac{99}{16}+\\cdots$",
+    "options": [
+      "$45$",
+      "$\\dfrac{44}{3}$",
+      "$44$",
+      "$\\dfrac{11}{4}$"
+    ],
+    "answer": "C",
+    "solution": "$S_\\infty=\\dfrac{a}{1-r}=\\dfrac{11}{1-(\\dfrac{3}{4})}=44$."
+  },
+  {
+    "id": "MATH-SS-1013",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$1+1(\\dfrac{1}{2})+1(\\dfrac{1}{2})^2+\\cdots$",
+      "$1+1(3)+1(3)^2+\\cdots$",
+      "$1+1(-3)+1(-3)^2+\\cdots$",
+      "$1+1(\\dfrac{3}{2})+1(\\dfrac{3}{2})^2+\\cdots$"
+    ],
+    "answer": "A",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1015",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$3+3(-2)+3(-2)^2+\\cdots$",
+      "$3+3(\\dfrac{3}{4})+3(\\dfrac{3}{4})^2+\\cdots$",
+      "$3+3(-3)+3(-3)^2+\\cdots$",
+      "$3+3(\\dfrac{3}{2})+3(\\dfrac{3}{2})^2+\\cdots$"
+    ],
+    "answer": "B",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1017",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$4+4(-1)+4(-1)^2+\\cdots$",
+      "$4+4(-3)+4(-3)^2+\\cdots$",
+      "$4+4(1)+4(1)^2+\\cdots$",
+      "$4+4(-\\dfrac{1}{2})+4(-\\dfrac{1}{2})^2+\\cdots$"
+    ],
+    "answer": "D",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1018",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A person's starting monthly salary is Rs. 20000 and increases by Rs. 1000 every year. What is the monthly salary in year 6?",
+    "options": [
+      "$\\dfrac{1}{25000}$",
+      "$24997$",
+      "$25000$",
+      "$-25000$"
+    ],
+    "answer": "C",
+    "solution": "AP with $a=20000$, $d=1000$: $a_{6}=25000$."
+  },
+  {
+    "id": "MATH-SS-1019",
+    "topic": "Sequences & Series",
+    "subtopic": "Arithmetic progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The sum of the first 30 terms of an arithmetic progression is 1455 and its first term is 5. Find the common difference.",
+    "options": [
+      "$\\dfrac{3}{2}$",
+      "$2$",
+      "$4$",
+      "$3$"
+    ],
+    "answer": "D",
+    "solution": "$S_n=\\dfrac n2[2a+(n-1)d]$ gives $d=3$."
+  },
+  {
+    "id": "MATH-SS-1020",
+    "topic": "Sequences & Series",
+    "subtopic": "Geometric progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the sum of the first 5 terms of the geometric progression $2,8,32,128,\\ldots$",
+    "options": [
+      "$682$",
+      "$683$",
+      "$2730$",
+      "$-682$"
+    ],
+    "answer": "A",
+    "solution": "$S_n=\\dfrac{a(r^n-1)}{r-1}=\\dfrac{2(4^{5}-1)}{3}=682$."
+  },
+  {
+    "id": "MATH-SS-1021",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$5+5(\\dfrac{2}{3})+5(\\dfrac{2}{3})^2+\\cdots$",
+      "$5+5(-3)+5(-3)^2+\\cdots$",
+      "$5+5(1)+5(1)^2+\\cdots$",
+      "$5+5(-2)+5(-2)^2+\\cdots$"
+    ],
+    "answer": "A",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1023",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{18}k^2$.",
+    "options": [
+      "$2107$",
+      "$2110$",
+      "$2109$",
+      "$\\dfrac{2109}{2}$"
+    ],
+    "answer": "C",
+    "solution": "Use the standard summation formulae to get $2109$."
+  },
+  {
+    "id": "MATH-SS-1024",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$5+5(\\dfrac{3}{2})+5(\\dfrac{3}{2})^2+\\cdots$",
+      "$5+5(-2)+5(-2)^2+\\cdots$",
+      "$5+5(-3)+5(-3)^2+\\cdots$",
+      "$5+5(-\\dfrac{1}{3})+5(-\\dfrac{1}{3})^2+\\cdots$"
+    ],
+    "answer": "D",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1025",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$3+3(3)+3(3)^2+\\cdots$",
+      "$3+3(2)+3(2)^2+\\cdots$",
+      "$3+3(-2)+3(-2)^2+\\cdots$",
+      "$3+3(\\dfrac{2}{3})+3(\\dfrac{2}{3})^2+\\cdots$"
+    ],
+    "answer": "D",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1026",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$4+4(2)+4(2)^2+\\cdots$",
+      "$4+4(1)+4(1)^2+\\cdots$",
+      "$4+4(\\dfrac{3}{4})+4(\\dfrac{3}{4})^2+\\cdots$",
+      "$4+4(\\dfrac{5}{2})+4(\\dfrac{5}{2})^2+\\cdots$"
+    ],
+    "answer": "C",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1027",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{9}(4k+4)$.",
+    "options": [
+      "$432$",
+      "$214$",
+      "$219$",
+      "$216$"
+    ],
+    "answer": "D",
+    "solution": "Use the standard summation formulae to get $216$."
+  },
+  {
+    "id": "MATH-SS-1028",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{5}(3k+2)$.",
+    "options": [
+      "$58$",
+      "$\\dfrac{1}{55}$",
+      "$165$",
+      "$55$"
+    ],
+    "answer": "D",
+    "solution": "Use the standard summation formulae to get $55$."
+  },
+  {
+    "id": "MATH-SS-1029",
+    "topic": "Sequences & Series",
+    "subtopic": "Arithmetic progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How many terms are there in the arithmetic progression $3,7,11,\\ldots,39$?",
+    "options": [
+      "$\\dfrac{1}{10}$",
+      "$10$",
+      "$20$",
+      "$13$"
+    ],
+    "answer": "B",
+    "solution": "$n=\\dfrac{l-a}{d}+1=9+1=10$."
+  },
+  {
+    "id": "MATH-SS-1030",
+    "topic": "Sequences & Series",
+    "subtopic": "Geometric progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the sum of the first 5 terms of the geometric progression $3,9,27,81,\\ldots$",
+    "options": [
+      "$726$",
+      "$1089$",
+      "$363$",
+      "$364$"
+    ],
+    "answer": "C",
+    "solution": "$S_n=\\dfrac{a(r^n-1)}{r-1}=\\dfrac{3(3^{5}-1)}{2}=363$."
+  },
+  {
+    "id": "MATH-SS-1031",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A ball is dropped from a height of 16 m and rebounds to $\\dfrac{2}{3}$ of its previous height each time. Find the total distance it travels before coming to rest.",
+    "options": [
+      "$240$",
+      "$-80$",
+      "$160$",
+      "$80$"
+    ],
+    "answer": "D",
+    "solution": "Distance $=h+2h\\left(q+q^2+\\cdots\\right)=h\\cdot\\dfrac{1+q}{1-q}=80$ m."
+  },
+  {
+    "id": "MATH-SS-1036",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{25}k$.",
+    "options": [
+      "$325$",
+      "$328$",
+      "$324$",
+      "$-325$"
+    ],
+    "answer": "A",
+    "solution": "Use the standard summation formulae to get $325$."
+  },
+  {
+    "id": "MATH-SS-1037",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{17}k$.",
+    "options": [
+      "$151$",
+      "$153$",
+      "$152$",
+      "$150$"
+    ],
+    "answer": "B",
+    "solution": "Use the standard summation formulae to get $153$."
+  }
+]

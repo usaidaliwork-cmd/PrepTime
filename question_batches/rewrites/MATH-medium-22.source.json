@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-NS-1120",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=\\dfrac{ab}{5}$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$5$",
+      "$6$",
+      "$1$",
+      "$4$"
+    ],
+    "answer": "A",
+    "solution": "Solve $a*e=a$ for $e$: $e=5$."
+  },
+  {
+    "id": "MATH-NS-1125",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=a+b+7$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$1$",
+      "$-7$",
+      "$0$",
+      "$-8$"
+    ],
+    "answer": "B",
+    "solution": "Solve $a*e=a$ for $e$: $e=-7$."
+  },
+  {
+    "id": "MATH-NS-1129",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=\\dfrac{ab}{8}$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$9$",
+      "$8$"
+    ],
+    "answer": "D",
+    "solution": "Solve $a*e=a$ for $e$: $e=8$."
+  },
+  {
+    "id": "MATH-NS-1130",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=\\dfrac{ab}{9}$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$18$",
+      "$1$",
+      "$10$",
+      "$9$"
+    ],
+    "answer": "D",
+    "solution": "Solve $a*e=a$ for $e$: $e=9$."
+  },
+  {
+    "id": "MATH-NS-1132",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=a+b+8$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$16$",
+      "$-8$",
+      "$-9$",
+      "$0$"
+    ],
+    "answer": "B",
+    "solution": "Solve $a*e=a$ for $e$: $e=-8$."
+  },
+  {
+    "id": "MATH-NS-1147",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "In a group of 67 students, 32 like cricket, 33 like football and 15 like both. How many students like at least one of the two?",
+    "options": [
+      "$65$",
+      "$1$",
+      "$50$",
+      "$51$"
+    ],
+    "answer": "C",
+    "solution": "$n(A\\cup B)=32+33-15=50$."
+  },
+  {
+    "id": "MATH-NS-1149",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Powers of i",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find $(1+i)^4$.",
+    "options": [
+      "$16i$",
+      "$-4i$",
+      "$-4$",
+      "$16$"
+    ],
+    "answer": "C",
+    "solution": "Use $(1+i)^2=2i$: $(1+i)^4=-4$."
+  },
+  {
+    "id": "MATH-NS-1150",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=\\dfrac{ab}{7}$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$0$",
+      "$14$",
+      "$7$",
+      "$1$"
+    ],
+    "answer": "C",
+    "solution": "Solve $a*e=a$ for $e$: $e=7$."
+  },
+  {
+    "id": "MATH-NS-1164",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Complex arithmetic",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $(2+i)(x+iy)=5+10i$ where $x,y\\in\\mathbb{R}$, find the value of $y$.",
+    "options": [
+      "$1$",
+      "$3$",
+      "$5$",
+      "$-3$"
+    ],
+    "answer": "B",
+    "solution": "Divide by $2+i$ (multiply by its conjugate) to get $x+iy=4+3i$, so $y=3$."
+  },
+  {
+    "id": "MATH-NS-1168",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Complex arithmetic",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the multiplicative inverse of $4+i$.",
+    "options": [
+      "$4-i$",
+      "$\\dfrac{1}{4}-i$",
+      "$\\dfrac{4}{17}-\\dfrac{1}{17}i$",
+      "$-\\dfrac{4}{17}+\\dfrac{1}{17}i$"
+    ],
+    "answer": "C",
+    "solution": "$z^{-1}=\\dfrac{\\bar z}{|z|^2}=\\dfrac{4-i}{17}=\\dfrac{4}{17}-\\dfrac{1}{17}i$."
+  },
+  {
+    "id": "MATH-NS-1170",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Powers of i",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Simplify $i^{20}+i^{21}+i^{22}$.",
+    "options": [
+      "$i$",
+      "$1$",
+      "$-1-i$",
+      "$-1$"
+    ],
+    "answer": "A",
+    "solution": "Reduce each power using $i^4=1$ and add: $i$."
+  },
+  {
+    "id": "MATH-NS-1173",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Cube roots of unity",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $\\omega$ is a complex cube root of unity, simplify $\\omega^{8}$.",
+    "options": [
+      "$-\\omega$",
+      "$\\omega$",
+      "$\\omega^2$",
+      "$1$"
+    ],
+    "answer": "C",
+    "solution": "Since $\\omega^3=1$, $\\omega^{8}=\\omega^{2}=\\omega^2$."
+  },
+  {
+    "id": "MATH-NS-1176",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "In a group of 79 students, 15 like tea, 28 like coffee and 10 like both. How many students like only tea?",
+    "options": [
+      "$13$",
+      "$6$",
+      "$5$",
+      "$43$"
+    ],
+    "answer": "C",
+    "solution": "Only tea $=n(A)-n(A\\cap B)=15-10=5$."
+  },
+  {
+    "id": "MATH-NS-1178",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modulus and conjugate",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find $|z_1|^2|z_2|^2$ where $z_1=-5-3i$ and $z_2=-6+i$.",
+    "options": [
+      "$1258$",
+      "$2516$",
+      "$1256$",
+      "$1259$"
+    ],
+    "answer": "A",
+    "solution": "$|z_1|^2=34$ and $|z_2|^2=37$, so the product is $1258$."
+  },
+  {
+    "id": "MATH-NS-1180",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "In a group of 66 students, 40 like Physics, 18 like Mathematics and 12 like both. How many students like neither Physics nor Mathematics?",
+    "options": [
+      "$20$",
+      "$32$",
+      "$8$",
+      "$58$"
+    ],
+    "answer": "A",
+    "solution": "Union $=40+18-12=46$; so neither $=66-46=20$."
+  },
+  {
+    "id": "MATH-NS-1186",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "In a group of 41 students, 21 like English, 19 like Urdu and 3 like both. How many students like at least one of the two?",
+    "options": [
+      "$38$",
+      "$37$",
+      "$34$",
+      "$40$"
+    ],
+    "answer": "B",
+    "solution": "$n(A\\cup B)=21+19-3=37$."
+  },
+  {
+    "id": "MATH-NS-1188",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modulus and conjugate",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the imaginary part of $(-4-i)^2$.",
+    "options": [
+      "$8$",
+      "$1$",
+      "$17$",
+      "$15$"
+    ],
+    "answer": "A",
+    "solution": "$(a+bi)^2=a^2-b^2+2abi$, so Im $=8$."
+  },
+  {
+    "id": "MATH-NS-1193",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Powers of i",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Simplify $i^{18}+i^{19}+i^{20}$.",
+    "options": [
+      "$-1+i$",
+      "$1$",
+      "$i$",
+      "$-i$"
+    ],
+    "answer": "D",
+    "solution": "Reduce each power using $i^4=1$ and add: $-i$."
+  },
+  {
+    "id": "MATH-NS-1194",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Powers of i",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Simplify $i^{4}+i^{5}$.",
+    "options": [
+      "$1+i$",
+      "$-1+i$",
+      "$1-i$",
+      "$-i$"
+    ],
+    "answer": "A",
+    "solution": "Reduce each power using $i^4=1$ and add: $1+i$."
+  },
+  {
+    "id": "MATH-NS-1202",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A binary operation $*$ is defined on the real numbers by $a*b=ab-1$. Find $6*6$.",
+    "options": [
+      "$35$",
+      "$-35$",
+      "$70$",
+      "$34$"
+    ],
+    "answer": "A",
+    "solution": "Substitute $a=6$, $b=6$ into $ab-1$ to get $35$."
+  },
+  {
+    "id": "MATH-NS-1203",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "In a group of 94 students, 22 like cricket, 40 like football and 13 like both. How many students like only cricket?",
+    "options": [
+      "$85$",
+      "$18$",
+      "$9$",
+      "$10$"
+    ],
+    "answer": "C",
+    "solution": "Only cricket $=n(A)-n(A\\cap B)=22-13=9$."
+  },
+  {
+    "id": "MATH-NS-1204",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Complex arithmetic",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find $(-2-2i)^2$.",
+    "options": [
+      "$8i$",
+      "$8$",
+      "$-8i$",
+      "$-2+8i$"
+    ],
+    "answer": "A",
+    "solution": "Expand by repeated multiplication using $i^2=-1$: $8i$."
+  },
+  {
+    "id": "MATH-NS-1210",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Complex arithmetic",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the multiplicative inverse of $-3+2i$.",
+    "options": [
+      "$-\\dfrac{3}{13}-\\dfrac{2}{13}i$",
+      "$-\\dfrac{3}{13}+\\dfrac{2}{13}i$",
+      "$\\dfrac{3}{13}+\\dfrac{2}{13}i$",
+      "$-3-2i$"
+    ],
+    "answer": "A",
+    "solution": "$z^{-1}=\\dfrac{\\bar z}{|z|^2}=\\dfrac{-3-2i}{13}=-\\dfrac{3}{13}-\\dfrac{2}{13}i$."
+  },
+  {
+    "id": "MATH-NS-1213",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modulus and conjugate",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the real part of $(-3-i)^2$.",
+    "options": [
+      "$9$",
+      "$8$",
+      "$10$",
+      "$6$"
+    ],
+    "answer": "B",
+    "solution": "$(a+bi)^2=a^2-b^2+2abi$, so Re $=8$."
+  },
+  {
+    "id": "MATH-NS-1215",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Cube roots of unity",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $\\omega$ is a complex cube root of unity, simplify $\\omega^{53}$.",
+    "options": [
+      "$\\omega^2$",
+      "$\\omega$",
+      "$1$",
+      "$-\\omega$"
+    ],
+    "answer": "A",
+    "solution": "Since $\\omega^3=1$, $\\omega^{53}=\\omega^{2}=\\omega^2$."
+  }
+]

@@ -1,0 +1,210 @@
+[
+  {
+    "id": "MATH-TR-1214",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $a=2$ cm, $b=8$ cm and the included angle $C=60^\\circ$. Find side $c$.",
+    "options": [
+      "$2\\sqrt{13}\\text{ cm}$",
+      "$52\\text{ cm}$",
+      "$10\\text{ cm}$",
+      "$2\\sqrt{21}\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Two sides and the included angle are known, so use the law of cosines: $c^2=a^2+b^2-2ab\\cos C$.\n$c^2=4+64-2(2)(8)\\left(\\dfrac{1}{2}\\right)=52$.\nSo $c=2\\sqrt{13}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1217",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $a=12$ cm, $b=5$ cm and the included angle $C=90^\\circ$. Find side $c$.",
+    "options": [
+      "$13\\text{ cm}$",
+      "$169\\text{ cm}$",
+      "$\\sqrt{109}\\text{ cm}$",
+      "$17\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Two sides and the included angle are known, so use the law of cosines: $c^2=a^2+b^2-2ab\\cos C$.\n$c^2=144+25-2(12)(5)\\left(0\\right)=169$.\nSo $c=13\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1220",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 7 cm and central angle $30^\\circ$. Find its area.",
+    "options": [
+      "$\\dfrac{49\\pi}{12}\\text{ cm}^2$",
+      "$\\dfrac{49\\pi}{6}\\text{ cm}^2$",
+      "$\\dfrac{7\\pi}{6}\\text{ cm}^2$",
+      "$\\dfrac{7\\pi}{12}\\text{ cm}^2$"
+    ],
+    "answer": "A",
+    "solution": "Convert the angle to radians: $30^\\circ=\\dfrac{\\pi}{6}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times49\\times\\dfrac{\\pi}{6}=\\dfrac{49\\pi}{12}\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1221",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 3 cm and central angle $180^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{9\\pi}{2}\\text{ cm}$",
+      "$3\\pi\\text{ cm}$",
+      "$\\dfrac{3\\pi}{2}\\text{ cm}$",
+      "$9\\pi\\text{ cm}$"
+    ],
+    "answer": "B",
+    "solution": "Arc length uses the angle in radians: $180^\\circ=180\\times\\dfrac{\\pi}{180}=\\pi$.\n$l=r\\theta=3\\times\\pi=3\\pi\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1224",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 6 cm and central angle $90^\\circ$. Find its area.",
+    "options": [
+      "$18\\pi\\text{ cm}^2$",
+      "$\\dfrac{9\\pi}{2}\\text{ cm}^2$",
+      "$9\\pi\\text{ cm}^2$",
+      "$3\\pi\\text{ cm}^2$"
+    ],
+    "answer": "C",
+    "solution": "Convert the angle to radians: $90^\\circ=\\dfrac{\\pi}{2}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times36\\times\\dfrac{\\pi}{2}=9\\pi\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1228",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A pole 9 m high casts a shadow when the angle of elevation of the sun is $30^\\circ$. Find the length of the shadow.",
+    "options": [
+      "$9\\sqrt{3}\\text{ m}$",
+      "$18\\sqrt{3}\\text{ m}$",
+      "$3\\sqrt{3}\\text{ m}$",
+      "$18\\text{ m}$"
+    ],
+    "answer": "A",
+    "solution": "The pole, its shadow and the sun's ray form a right triangle, with the angle $30^\\circ$ at the tip of the shadow.\n$\\tan30^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{9}{\\tan30^\\circ}=\\dfrac{9}{\\dfrac{1}{\\sqrt{3}}}=9\\sqrt{3}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1229",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 15 cm and central angle $135^\\circ$. Find its area.",
+    "options": [
+      "$\\dfrac{45\\pi}{4}\\text{ cm}^2$",
+      "$\\dfrac{675\\pi}{16}\\text{ cm}^2$",
+      "$\\dfrac{675\\pi}{4}\\text{ cm}^2$",
+      "$\\dfrac{675\\pi}{8}\\text{ cm}^2$"
+    ],
+    "answer": "D",
+    "solution": "Convert the angle to radians: $135^\\circ=\\dfrac{3\\pi}{4}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times225\\times\\dfrac{3\\pi}{4}=\\dfrac{675\\pi}{8}\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1230",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The sides of a triangle are $a=8$, $b=15$ and $c=17$. Find the angle opposite to side $c$.",
+    "options": [
+      "$90^\\circ$",
+      "$120^\\circ$",
+      "$60^\\circ$",
+      "$150^\\circ$"
+    ],
+    "answer": "A",
+    "solution": "Use the law of cosines for the angle: $\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}$.\n$\\cos C=\\dfrac{64+225-289}{2(8)(15)}=\\dfrac{0}{240}=0$.\nSo $C=90^\\circ$."
+  },
+  {
+    "id": "MATH-TR-1243",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 9 cm and central angle $150^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{135\\pi}{2}\\text{ cm}$",
+      "$15\\pi\\text{ cm}$",
+      "$\\dfrac{15\\pi}{2}\\text{ cm}$",
+      "$\\dfrac{15\\pi}{4}\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "Arc length uses the angle in radians: $150^\\circ=150\\times\\dfrac{\\pi}{180}=\\dfrac{5\\pi}{6}$.\n$l=r\\theta=9\\times\\dfrac{5\\pi}{6}=\\dfrac{15\\pi}{2}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1245",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 17 cm and central angle $90^\\circ$. Find its area.",
+    "options": [
+      "$\\dfrac{289\\pi}{2}\\text{ cm}^2$",
+      "$\\dfrac{289\\pi}{8}\\text{ cm}^2$",
+      "$\\dfrac{289\\pi}{4}\\text{ cm}^2$",
+      "$\\dfrac{17\\pi}{2}\\text{ cm}^2$"
+    ],
+    "answer": "C",
+    "solution": "Convert the angle to radians: $90^\\circ=\\dfrac{\\pi}{2}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times289\\times\\dfrac{\\pi}{2}=\\dfrac{289\\pi}{4}\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1246",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A kite is flying at a height of 30 m above the ground. If the string makes an angle of $45^\\circ$ with the horizontal ground, find the length of the string.",
+    "options": [
+      "$30\\sqrt{2}\\text{ m}$",
+      "$15\\sqrt{2}\\text{ m}$",
+      "$60\\sqrt{2}\\text{ m}$",
+      "$30\\text{ m}$"
+    ],
+    "answer": "A",
+    "solution": "The string is the hypotenuse and the height is opposite the angle: $\\sin45^\\circ=\\dfrac{30}{L}$.\n$L=\\dfrac{30}{\\sin45^\\circ}=\\dfrac{30}{\\dfrac{\\sqrt{2}}{2}}=30\\sqrt{2}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1257",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 24 cm and central angle $270^\\circ$. Find its area.",
+    "options": [
+      "$864\\pi\\text{ cm}^2$",
+      "$432\\pi\\text{ cm}^2$",
+      "$36\\pi\\text{ cm}^2$",
+      "$18\\pi\\text{ cm}^2$"
+    ],
+    "answer": "B",
+    "solution": "Convert the angle to radians: $270^\\circ=\\dfrac{3\\pi}{2}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times576\\times\\dfrac{3\\pi}{2}=432\\pi\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1260",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 19 cm and central angle $120^\\circ$. Find its area.",
+    "options": [
+      "$\\dfrac{722\\pi}{3}\\text{ cm}^2$",
+      "$\\dfrac{361\\pi}{3}\\text{ cm}^2$",
+      "$\\dfrac{38\\pi}{3}\\text{ cm}^2$",
+      "$\\dfrac{19\\pi}{3}\\text{ cm}^2$"
+    ],
+    "answer": "B",
+    "solution": "Convert the angle to radians: $120^\\circ=\\dfrac{2\\pi}{3}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times361\\times\\dfrac{2\\pi}{3}=\\dfrac{361\\pi}{3}\\text{ cm}^2$."
+  }
+]

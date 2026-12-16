@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-MD-1011",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Properties of determinants",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $A$ is a $3\\times3$ matrix with $|A|=-3$, find $|3A|$.",
+    "options": [
+      "$-79$",
+      "$-81$",
+      "$-84$",
+      "$-\\dfrac{1}{81}$"
+    ],
+    "answer": "B",
+    "solution": "$|kA|=k^n|A|=(3)^{3}(-3)=-81$."
+  },
+  {
+    "id": "MATH-MD-1015",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Linear systems",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Solve for $x$ using Cramer's rule: $4x+4y=24$, $4x-4y=-8$.",
+    "options": [
+      "$2$",
+      "$-2$",
+      "$3$",
+      "$1$"
+    ],
+    "answer": "A",
+    "solution": "$D=-32$, giving $x=2$, $y=4$."
+  },
+  {
+    "id": "MATH-MD-1016",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Linear systems",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Solve for $y$ using Cramer's rule: $5x+y=2$, $4x-4y=16$.",
+    "options": [
+      "$-5$",
+      "$-3$",
+      "$-1$",
+      "$-4$"
+    ],
+    "answer": "B",
+    "solution": "$D=-24$, giving $x=1$, $y=-3$."
+  },
+  {
+    "id": "MATH-MD-1024",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Singular matrices",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "For what value of $k$ is the matrix $\\begin{pmatrix}1&2\\\\3&k\\end{pmatrix}$ singular?",
+    "options": [
+      "$3$",
+      "$6$",
+      "$\\dfrac{1}{6}$",
+      "$8$"
+    ],
+    "answer": "B",
+    "solution": "A matrix is singular when $|A|=0$: $1k-6=0$, so $k=6$."
+  },
+  {
+    "id": "MATH-MD-1026",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Properties of determinants",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $|A|=3$ and $|B|=4$ for $2\\times2$ matrices, find $|AB|$.",
+    "options": [
+      "$13$",
+      "$12$",
+      "$15$",
+      "$36$"
+    ],
+    "answer": "B",
+    "solution": "$|AB|=|A||B|=12$."
+  },
+  {
+    "id": "MATH-MD-1027",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Properties of determinants",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $A$ is a $2\\times2$ matrix with $|A|=-3$, find $|-2A|$.",
+    "options": [
+      "$-10$",
+      "$-6$",
+      "$-12$",
+      "$-36$"
+    ],
+    "answer": "C",
+    "solution": "$|kA|=k^n|A|=(-2)^{2}(-3)=-12$."
+  },
+  {
+    "id": "MATH-MD-1028",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Matrix multiplication",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $A=\\begin{pmatrix}2&4&0\\\\0&-2&2\\end{pmatrix}$ and $B=\\begin{pmatrix}-1&-2\\\\-3&2\\\\3&2\\end{pmatrix}$, find the entry in row 2, column 1 of $AB$.",
+    "options": [
+      "$6$",
+      "$\\dfrac{1}{12}$",
+      "$12$",
+      "$36$"
+    ],
+    "answer": "C",
+    "solution": "Multiply row 2 of $A$ by column 1 of $B$ to get $12$."
+  },
+  {
+    "id": "MATH-MD-1030",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Matrix multiplication",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $A=\\begin{pmatrix}-2&4\\\\0&-2\\end{pmatrix}$ and $B=\\begin{pmatrix}-1&3\\\\-2&3\\end{pmatrix}$, find $AB$.",
+    "options": [
+      "$\\begin{pmatrix}4&-6\\\\-6&6\\end{pmatrix}$",
+      "$\\begin{pmatrix}2&12\\\\0&-6\\end{pmatrix}$",
+      "$\\begin{pmatrix}-6&6\\\\4&-6\\end{pmatrix}$",
+      "$\\begin{pmatrix}-6&6\\\\4&-4\\end{pmatrix}$"
+    ],
+    "answer": "C",
+    "solution": "Row-by-column multiplication gives $AB=\\begin{pmatrix}-6&6\\\\4&-6\\end{pmatrix}$."
+  },
+  {
+    "id": "MATH-MD-1031",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Matrix multiplication",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $A=\\begin{pmatrix}-2&-1&-3\\\\1&1&2\\end{pmatrix}$ and $B=\\begin{pmatrix}-3&-1\\\\-3&-2\\\\4&3\\end{pmatrix}$, find the entry in row 2, column 2 of $AB$.",
+    "options": [
+      "$2$",
+      "$4$",
+      "$3$",
+      "$1$"
+    ],
+    "answer": "C",
+    "solution": "Multiply row 2 of $A$ by column 2 of $B$ to get $3$."
+  },
+  {
+    "id": "MATH-MD-1032",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Matrix multiplication",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $A=\\begin{pmatrix}-3&-3&2\\\\-1&-1&-1\\end{pmatrix}$ and $B=\\begin{pmatrix}1&1\\\\3&3\\\\-1&-2\\end{pmatrix}$, find the entry in row 1, column 2 of $AB$.",
+    "options": [
+      "$-16$",
+      "$-3$",
+      "$-15$",
+      "$-32$"
+    ],
+    "answer": "A",
+    "solution": "Multiply row 1 of $A$ by column 2 of $B$ to get $-16$."
+  },
+  {
+    "id": "MATH-MD-1035",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Linear systems",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Solve for $y$ using Cramer's rule: $2x+4y=-16$, $x-1y=1$.",
+    "options": [
+      "$-3$",
+      "$-4$",
+      "$-\\dfrac{1}{3}$",
+      "$-1$"
+    ],
+    "answer": "A",
+    "solution": "$D=-6$, giving $x=-2$, $y=-3$."
+  },
+  {
+    "id": "MATH-MD-1037",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Properties of determinants",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $A$ is invertible with $|A|=-2$, find $|A^{-1}|$.",
+    "options": [
+      "$-\\dfrac{7}{2}$",
+      "$-\\dfrac{1}{2}$",
+      "$-\\dfrac{5}{2}$",
+      "$-\\dfrac{1}{4}$"
+    ],
+    "answer": "B",
+    "solution": "$|A^{-1}|=\\dfrac{1}{|A|}=-\\dfrac{1}{2}$."
+  },
+  {
+    "id": "MATH-MD-1039",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Linear systems",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Solve for $x$ using Cramer's rule: $x+3y=8$, $2x-5y=5$.",
+    "options": [
+      "$2$",
+      "$3$",
+      "$\\dfrac{5}{2}$",
+      "$5$"
+    ],
+    "answer": "D",
+    "solution": "$D=-11$, giving $x=5$, $y=1$."
+  },
+  {
+    "id": "MATH-MD-1046",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Properties of determinants",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $|A|=-3$ and $|B|=3$ for $2\\times2$ matrices, find $|AB|$.",
+    "options": [
+      "$-\\dfrac{1}{9}$",
+      "$0$",
+      "$-11$",
+      "$-9$"
+    ],
+    "answer": "D",
+    "solution": "$|AB|=|A||B|=-9$."
+  },
+  {
+    "id": "MATH-MD-1047",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Properties of determinants",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $|A|=-2$, find $|A^T|$.",
+    "options": [
+      "$-4$",
+      "$-3$",
+      "$2$",
+      "$-2$"
+    ],
+    "answer": "D",
+    "solution": "$|A^T|=|A|=-2$."
+  },
+  {
+    "id": "MATH-MD-1048",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Linear systems",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Solve for $y$ using Cramer's rule: $x+3y=16$, $2x-4y=-8$.",
+    "options": [
+      "$4$",
+      "$6$",
+      "$1$",
+      "$2$"
+    ],
+    "answer": "A",
+    "solution": "$D=-10$, giving $x=4$, $y=4$."
+  },
+  {
+    "id": "MATH-MD-1050",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Singular matrices",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "For what value of $k$ is the matrix $\\begin{pmatrix}2&3\\\\1&k\\end{pmatrix}$ singular?",
+    "options": [
+      "$-\\dfrac{3}{2}$",
+      "$\\dfrac{5}{2}$",
+      "$-\\dfrac{1}{2}$",
+      "$\\dfrac{3}{2}$"
+    ],
+    "answer": "D",
+    "solution": "A matrix is singular when $|A|=0$: $2k-3=0$, so $k=\\dfrac{3}{2}$."
+  },
+  {
+    "id": "MATH-MD-1056",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Singular matrices",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "For what value of $k$ is the matrix $\\begin{pmatrix}4&6\\\\5&k\\end{pmatrix}$ singular?",
+    "options": [
+      "$\\dfrac{13}{2}$",
+      "$\\dfrac{2}{15}$",
+      "$-\\dfrac{15}{2}$",
+      "$\\dfrac{15}{2}$"
+    ],
+    "answer": "D",
+    "solution": "A matrix is singular when $|A|=0$: $4k-30=0$, so $k=\\dfrac{15}{2}$."
+  },
+  {
+    "id": "MATH-MD-1060",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Properties of determinants",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $|A|=5$ and $|B|=4$ for $2\\times2$ matrices, find $|AB|$.",
+    "options": [
+      "$\\dfrac{1}{20}$",
+      "$23$",
+      "$20$",
+      "$10$"
+    ],
+    "answer": "C",
+    "solution": "$|AB|=|A||B|=20$."
+  },
+  {
+    "id": "MATH-MD-1061",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Matrix multiplication",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $A=\\begin{pmatrix}3&-1\\\\4&-2\\end{pmatrix}$ and $B=\\begin{pmatrix}4&1\\\\3&-2\\end{pmatrix}$, find $AB$.",
+    "options": [
+      "$\\begin{pmatrix}16&-6\\\\1&1\\end{pmatrix}$",
+      "$\\begin{pmatrix}10&8\\\\9&5\\end{pmatrix}$",
+      "$\\begin{pmatrix}9&5\\\\10&8\\end{pmatrix}$",
+      "$\\begin{pmatrix}9&5\\\\-10&8\\end{pmatrix}$"
+    ],
+    "answer": "C",
+    "solution": "Row-by-column multiplication gives $AB=\\begin{pmatrix}9&5\\\\10&8\\end{pmatrix}$."
+  },
+  {
+    "id": "MATH-MD-1062",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Determinants",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Evaluate $\\begin{vmatrix}5&4&-1\\\\1&4&-4\\\\2&5&2\\end{vmatrix}$.",
+    "options": [
+      "$105$",
+      "$309$",
+      "$103$",
+      "$\\dfrac{103}{2}$"
+    ],
+    "answer": "C",
+    "solution": "Expand along the first row: the determinant is $103$."
+  },
+  {
+    "id": "MATH-MD-1065",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Singular matrices",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "For what value of $k$ is the matrix $\\begin{pmatrix}1&3\\\\4&k\\end{pmatrix}$ singular?",
+    "options": [
+      "$10$",
+      "$12$",
+      "$6$",
+      "$15$"
+    ],
+    "answer": "B",
+    "solution": "A matrix is singular when $|A|=0$: $1k-12=0$, so $k=12$."
+  },
+  {
+    "id": "MATH-MD-1069",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Properties of determinants",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $A$ is invertible with $|A|=2$, find $|A^{-1}|$.",
+    "options": [
+      "$\\dfrac{1}{2}$",
+      "$1$",
+      "$2$",
+      "$\\dfrac{5}{2}$"
+    ],
+    "answer": "A",
+    "solution": "$|A^{-1}|=\\dfrac{1}{|A|}=\\dfrac{1}{2}$."
+  },
+  {
+    "id": "MATH-MD-1077",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Determinants",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Evaluate $\\begin{vmatrix}-1&-2&4\\\\5&-3&2\\\\2&1&-1\\end{vmatrix}$.",
+    "options": [
+      "$25$",
+      "$22$",
+      "$50$",
+      "$23$"
+    ],
+    "answer": "A",
+    "solution": "Expand along the first row: the determinant is $25$."
+  },
+  {
+    "id": "MATH-MD-1083",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Linear systems",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Solve for $y$ using Cramer's rule: $x+4y=16$, $2x-4y=-28$.",
+    "options": [
+      "$5$",
+      "$-5$",
+      "$1$",
+      "$6$"
+    ],
+    "answer": "A",
+    "solution": "$D=-12$, giving $x=-4$, $y=5$."
+  }
+]

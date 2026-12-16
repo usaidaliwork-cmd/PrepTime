@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-DC-1002",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle moves along a line with displacement $s=3t^{3}-5t^{2}$ metres. Find its acceleration at $t=3$ s.",
+    "options": [
+      "$42$",
+      "$46$",
+      "$22$",
+      "$44$"
+    ],
+    "answer": "D",
+    "solution": "$a=\\dfrac{d^2s}{dt^2}=18t-10$; at $t=3$, $a=44$ m/s$^2$."
+  },
+  {
+    "id": "MATH-DC-1003",
+    "topic": "Differential Calculus",
+    "subtopic": "Critical points",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "How many critical points does the function $y=x^{2}+4x-5$ have?",
+    "options": [
+      "$0$",
+      "$3$",
+      "$1$",
+      "$2$"
+    ],
+    "answer": "C",
+    "solution": "Solve $y'=0$: the number of real solutions is 1."
+  },
+  {
+    "id": "MATH-DC-1004",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Find the rate of change of the volume of a sphere with respect to its radius when $r=2$ cm (in terms of $\\pi$).",
+    "options": [
+      "$32\\pi$",
+      "$17\\pi$",
+      "$16\\pi$",
+      "$20\\pi$"
+    ],
+    "answer": "C",
+    "solution": "$V=\\dfrac43\\pi r^3$, so $\\dfrac{dV}{dr}=4\\pi r^2=16\\pi$."
+  },
+  {
+    "id": "MATH-DC-1005",
+    "topic": "Differential Calculus",
+    "subtopic": "Second derivative",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find $\\dfrac{d^2y}{dx^2}$ if $y=-4x^{3}-6x^{2}+6x+3$.",
+    "options": [
+      "$-24x$",
+      "$-12x-24$",
+      "$-24x-12$",
+      "$-24x-10$"
+    ],
+    "answer": "C",
+    "solution": "Differentiate twice: $y'=-12x^{2}-12x+6$, $y''=-24x-12$."
+  },
+  {
+    "id": "MATH-DC-1009",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle moves along a line with displacement $s=4t^{3}+8t^{2}+2t$ metres. Find its acceleration at $t=4$ s.",
+    "options": [
+      "$258$",
+      "$336$",
+      "$-112$",
+      "$112$"
+    ],
+    "answer": "D",
+    "solution": "$a=\\dfrac{d^2s}{dt^2}=24t+16$; at $t=4$, $a=112$ m/s$^2$."
+  },
+  {
+    "id": "MATH-DC-1011",
+    "topic": "Differential Calculus",
+    "subtopic": "Maxima and minima",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the difference between the local maximum and local minimum values of $f(x)=x^{3}-3x^{2}-24x$.",
+    "options": [
+      "$105$",
+      "$\\dfrac{1}{108}$",
+      "$324$",
+      "$108$"
+    ],
+    "answer": "D",
+    "solution": "Local max $=f(-2)=28$, local min $=f(4)=-80$; difference $=108$."
+  },
+  {
+    "id": "MATH-DC-1014",
+    "topic": "Differential Calculus",
+    "subtopic": "Chain rule",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left[(2x)^{2}\\right]$.",
+    "options": [
+      "$-4(2x)$",
+      "$8(2x)$",
+      "$4(2x)^{2}$",
+      "$4(2x)$"
+    ],
+    "answer": "D",
+    "solution": "Chain rule: $n(2x)^{n-1}\\cdot(2)'=4(2x)$."
+  },
+  {
+    "id": "MATH-DC-1015",
+    "topic": "Differential Calculus",
+    "subtopic": "Limits",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\displaystyle\\lim_{x\\to4}\\dfrac{x^3-64}{x-4}$.",
+    "options": [
+      "$50$",
+      "$45$",
+      "$144$",
+      "$48$"
+    ],
+    "answer": "D",
+    "solution": "$\\dfrac{x^3-a^3}{x-a}\\to3a^2=48$."
+  },
+  {
+    "id": "MATH-DC-1016",
+    "topic": "Differential Calculus",
+    "subtopic": "Second derivative",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find $\\dfrac{d^2y}{dx^2}$ if $y=-4x^{5}+2x^{4}-x^{3}+4$.",
+    "options": [
+      "$-80x^{3}+24x^{2}-6x$",
+      "$-80x^{3}-6x^{2}+24x$",
+      "$-80x^{3}+24x^{2}-8x$",
+      "$-160x^{3}+24x^{2}-6x$"
+    ],
+    "answer": "A",
+    "solution": "Differentiate twice: $y'=-20x^{4}+8x^{3}-3x^{2}$, $y''=-80x^{3}+24x^{2}-6x$."
+  },
+  {
+    "id": "MATH-DC-1017",
+    "topic": "Differential Calculus",
+    "subtopic": "Chain rule",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left[(-2x+5)^{6}\\right]$.",
+    "options": [
+      "$6(-2x+5)^{5}$",
+      "$-12(-2x+5)^{5}$",
+      "$12(-2x+5)^{5}$",
+      "$-12(-2x+5)^{6}$"
+    ],
+    "answer": "B",
+    "solution": "Chain rule: $n(-2x+5)^{n-1}\\cdot(-2)'=-12(-2x+5)^{5}$."
+  },
+  {
+    "id": "MATH-DC-1018",
+    "topic": "Differential Calculus",
+    "subtopic": "Maxima and minima",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the difference between the local maximum and local minimum values of $f(x)=x^{3}+9x^{2}+24x$.",
+    "options": [
+      "$3$",
+      "$8$",
+      "$4$",
+      "$7$"
+    ],
+    "answer": "C",
+    "solution": "Local max $=f(-4)=-16$, local min $=f(-2)=-20$; difference $=4$."
+  },
+  {
+    "id": "MATH-DC-1019",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The radius of a circle increases. Find the rate of change of its area $A$ with respect to the radius when $r=3$ cm (in terms of $\\pi$).",
+    "options": [
+      "$7\\pi$",
+      "$9\\pi$",
+      "$6\\pi$",
+      "$3\\pi$"
+    ],
+    "answer": "C",
+    "solution": "$A=\\pi r^2$, so $\\dfrac{dA}{dr}=2\\pi r=6\\pi$."
+  },
+  {
+    "id": "MATH-DC-1020",
+    "topic": "Differential Calculus",
+    "subtopic": "Limits",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\displaystyle\\lim_{x\\to3}\\dfrac{x^3-27}{x-3}$.",
+    "options": [
+      "$\\dfrac{1}{27}$",
+      "$26$",
+      "$54$",
+      "$27$"
+    ],
+    "answer": "D",
+    "solution": "$\\dfrac{x^3-a^3}{x-a}\\to3a^2=27$."
+  },
+  {
+    "id": "MATH-DC-1021",
+    "topic": "Differential Calculus",
+    "subtopic": "Derivatives of exponential and logarithmic functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left(e^{2x}\\right)$.",
+    "options": [
+      "$e^{2x}$",
+      "$-2e^{2x}$",
+      "$3e^{2x}$",
+      "$2e^{2x}$"
+    ],
+    "answer": "D",
+    "solution": "Apply the standard derivative (with chain rule where needed): $2e^{2x}$."
+  },
+  {
+    "id": "MATH-DC-1022",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The radius of a circle increases. Find the rate of change of its area $A$ with respect to the radius when $r=5$ cm (in terms of $\\pi$).",
+    "options": [
+      "$5\\pi$",
+      "$11\\pi$",
+      "$10\\pi$",
+      "$20\\pi$"
+    ],
+    "answer": "C",
+    "solution": "$A=\\pi r^2$, so $\\dfrac{dA}{dr}=2\\pi r=10\\pi$."
+  },
+  {
+    "id": "MATH-DC-1027",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Find the rate of change of the volume of a sphere with respect to its radius when $r=1$ cm (in terms of $\\pi$).",
+    "options": [
+      "$1\\pi$",
+      "$5\\pi$",
+      "$8\\pi$",
+      "$4\\pi$"
+    ],
+    "answer": "D",
+    "solution": "$V=\\dfrac43\\pi r^3$, so $\\dfrac{dV}{dr}=4\\pi r^2=4\\pi$."
+  },
+  {
+    "id": "MATH-DC-1029",
+    "topic": "Differential Calculus",
+    "subtopic": "Maxima and minima",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the local minimum value of $f(x)=x^{3}-48x$.",
+    "options": [
+      "$-128$",
+      "$-125$",
+      "$-384$",
+      "$-64$"
+    ],
+    "answer": "A",
+    "solution": "$f''(4)>0$, so the minimum is at $x=4$: $f(4)=-128$."
+  },
+  {
+    "id": "MATH-DC-1031",
+    "topic": "Differential Calculus",
+    "subtopic": "Increasing and decreasing functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "For what values of $x$ is $f(x)=x^2-12x+5$ decreasing?",
+    "options": [
+      "$x>-6$",
+      "$x<6$",
+      "$x<12$",
+      "$x>6$"
+    ],
+    "answer": "B",
+    "solution": "$f'(x)=2x-12$, which is negative when $x<6$."
+  },
+  {
+    "id": "MATH-DC-1035",
+    "topic": "Differential Calculus",
+    "subtopic": "Derivatives of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left(\\sin\\,2x\\right)$.",
+    "options": [
+      "$4\\cos 2x$",
+      "$2\\cos 2x$",
+      "$\\cos 2x$",
+      "$-2\\cos 2x$"
+    ],
+    "answer": "B",
+    "solution": "$\\dfrac{d}{dx}\\sin\\,kx=k\\cos\\,kx$, with $k=2$."
+  },
+  {
+    "id": "MATH-DC-1036",
+    "topic": "Differential Calculus",
+    "subtopic": "Limits",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\displaystyle\\lim_{x\\to0}\\dfrac{e^{3x}-1}{x}$.",
+    "options": [
+      "$3$",
+      "$\\dfrac{1}{3}$",
+      "$6$",
+      "$1$"
+    ],
+    "answer": "A",
+    "solution": "$\\dfrac{e^{ax}-1}{x}\\to a=3$."
+  },
+  {
+    "id": "MATH-DC-1037",
+    "topic": "Differential Calculus",
+    "subtopic": "Critical points",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "How many critical points does the function $y=x^{3}+2x+4$ have?",
+    "options": [
+      "$0$",
+      "$3$",
+      "$2$",
+      "$1$"
+    ],
+    "answer": "A",
+    "solution": "Solve $y'=0$: the number of real solutions is 0."
+  },
+  {
+    "id": "MATH-DC-1045",
+    "topic": "Differential Calculus",
+    "subtopic": "Applications of derivatives",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A ball is thrown upward so that its height is $h=-5t^{2}+30t$ metres after $t$ seconds. Find the maximum height reached.",
+    "options": [
+      "$47$",
+      "$135$",
+      "$45$",
+      "$43$"
+    ],
+    "answer": "C",
+    "solution": "$h'=30-10t=0$ gives $t=3$; then $h=45$ m."
+  },
+  {
+    "id": "MATH-DC-1047",
+    "topic": "Differential Calculus",
+    "subtopic": "Critical points",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "How many critical points does the function $y=6x+1$ have?",
+    "options": [
+      "$3$",
+      "$1$",
+      "$0$",
+      "$2$"
+    ],
+    "answer": "C",
+    "solution": "Solve $y'=0$: the number of real solutions is 0."
+  },
+  {
+    "id": "MATH-DC-1048",
+    "topic": "Differential Calculus",
+    "subtopic": "Increasing and decreasing functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "For what values of $x$ is $f(x)=x^2-6x+5$ decreasing?",
+    "options": [
+      "$x<3$",
+      "$x<-3$",
+      "$x<6$",
+      "$x>6$"
+    ],
+    "answer": "A",
+    "solution": "$f'(x)=2x-6$, which is negative when $x<3$."
+  },
+  {
+    "id": "MATH-DC-1049",
+    "topic": "Differential Calculus",
+    "subtopic": "Chain rule",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left[(4x+3)^{3}\\right]$.",
+    "options": [
+      "$12(4x+3)^{3}$",
+      "$4(4x+3)^{2}$",
+      "$12(4x+3)^{2}$",
+      "$-12(4x+3)^{2}$"
+    ],
+    "answer": "C",
+    "solution": "Chain rule: $n(4x+3)^{n-1}\\cdot(4)'=12(4x+3)^{2}$."
+  }
+]

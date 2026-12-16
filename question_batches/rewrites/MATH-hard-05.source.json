@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-OA-1204",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(8,0)$, $(3,5)$, $(0,7)$. Find the minimum value of $Z=5x+4y$.",
+    "options": [
+      "$28$",
+      "$0$",
+      "$35$",
+      "$103$"
+    ],
+    "answer": "B",
+    "solution": "Evaluate $Z$ at each corner: 0, 40, 35, 28. The minimum is $0$."
+  },
+  {
+    "id": "MATH-OA-1208",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(8,0)$, $(5,2)$, $(0,8)$. Find the minimum value of $Z=3x+6y$.",
+    "options": [
+      "$0$",
+      "$27$",
+      "$3$",
+      "$99$"
+    ],
+    "answer": "A",
+    "solution": "Evaluate $Z$ at each corner: 0, 24, 27, 48. The minimum is $0$."
+  },
+  {
+    "id": "MATH-OA-1210",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(8,0)$, $(4,4)$, $(0,4)$. Find the minimum value of $Z=5x+6y$.",
+    "options": [
+      "$44$",
+      "$0$",
+      "$6$",
+      "$40$"
+    ],
+    "answer": "B",
+    "solution": "Evaluate $Z$ at each corner: 0, 40, 44, 24. The minimum is $0$."
+  },
+  {
+    "id": "MATH-QE-1028",
+    "topic": "Quadratic Equations",
+    "subtopic": "Conditions on roots",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "If $x=4$ is a root of $x^2+kx+1=0$, find $k$.",
+    "options": [
+      "$-\\dfrac{51}{4}$",
+      "$-\\dfrac{17}{4}$",
+      "$-\\dfrac{4}{17}$",
+      "$-\\dfrac{21}{4}$"
+    ],
+    "answer": "B",
+    "solution": "Substitute: $16+4k+1=0$, so $k=-\\dfrac{17}{4}$."
+  },
+  {
+    "id": "MATH-QE-1036",
+    "topic": "Quadratic Equations",
+    "subtopic": "Conditions on roots",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "Find $k$ so that $x^{2}+6x+k=0$ has equal roots.",
+    "options": [
+      "$36$",
+      "$18$",
+      "$\\dfrac{1}{9}$",
+      "$9$"
+    ],
+    "answer": "D",
+    "solution": "$D=6^2-4(1)k=0$ gives $k=9$."
+  },
+  {
+    "id": "MATH-QE-1044",
+    "topic": "Quadratic Equations",
+    "subtopic": "Conditions on roots",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "For what value(s) of $k$ does $x^2+kx+9=0$ have equal roots?",
+    "options": [
+      "$\\pm 3$",
+      "$\\pm 9$",
+      "$\\pm 6$",
+      "$6$"
+    ],
+    "answer": "C",
+    "solution": "Equal roots need $D=k^2-4(9)=0$, so $k=\\pm6$."
+  },
+  {
+    "id": "MATH-QE-1045",
+    "topic": "Quadratic Equations",
+    "subtopic": "Conditions on roots",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "Find $k$ so that $3x^{2}+10x+k=0$ has equal roots.",
+    "options": [
+      "$25$",
+      "$\\dfrac{25}{3}$",
+      "$\\dfrac{34}{3}$",
+      "$\\dfrac{19}{3}$"
+    ],
+    "answer": "B",
+    "solution": "$D=10^2-4(3)k=0$ gives $k=\\dfrac{25}{3}$."
+  },
+  {
+    "id": "MATH-QE-1052",
+    "topic": "Quadratic Equations",
+    "subtopic": "Conditions on roots",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "Find $k$ so that $x^{2}+12x+k=0$ has equal roots.",
+    "options": [
+      "$36$",
+      "$34$",
+      "$35$",
+      "$-36$"
+    ],
+    "answer": "A",
+    "solution": "$D=12^2-4(1)k=0$ gives $k=36$."
+  },
+  {
+    "id": "MATH-QE-1064",
+    "topic": "Quadratic Equations",
+    "subtopic": "Conditions on roots",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "If the sum of the roots of $x^2+kx+7=0$ is $6$, find $k$.",
+    "options": [
+      "$-6$",
+      "$-8$",
+      "$-7$",
+      "$-\\dfrac{1}{6}$"
+    ],
+    "answer": "A",
+    "solution": "Sum $=-k=6$, so $k=-6$."
+  },
+  {
+    "id": "MATH-QE-1073",
+    "topic": "Quadratic Equations",
+    "subtopic": "Conditions on roots",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "Find $k$ so that $2x^{2}+8x+k=0$ has equal roots.",
+    "options": [
+      "$24$",
+      "$8$",
+      "$16$",
+      "$10$"
+    ],
+    "answer": "B",
+    "solution": "$D=8^2-4(2)k=0$ gives $k=8$."
+  },
+  {
+    "id": "MATH-QE-1083",
+    "topic": "Quadratic Equations",
+    "subtopic": "Conditions on roots",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "If the sum of the roots of $x^2+kx+7=0$ is $3$, find $k$.",
+    "options": [
+      "$-3$",
+      "$3$",
+      "$-\\dfrac{1}{3}$",
+      "$-6$"
+    ],
+    "answer": "A",
+    "solution": "Sum $=-k=3$, so $k=-3$."
+  },
+  {
+    "id": "MATH-QE-1089",
+    "topic": "Quadratic Equations",
+    "subtopic": "Conditions on roots",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "If $x=4$ is a root of $x^2+kx+8=0$, find $k$.",
+    "options": [
+      "$-6$",
+      "$-3$",
+      "$-5$",
+      "$-4$"
+    ],
+    "answer": "A",
+    "solution": "Substitute: $16+4k+8=0$, so $k=-6$."
+  },
+  {
+    "id": "MATH-QE-1090",
+    "topic": "Quadratic Equations",
+    "subtopic": "Conditions on roots",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "If $x=-2$ is a root of $x^2+kx-2=0$, find $k$.",
+    "options": [
+      "$\\dfrac{1}{2}$",
+      "$1$",
+      "$-2$",
+      "$4$"
+    ],
+    "answer": "B",
+    "solution": "Substitute: $4+-2k+-2=0$, so $k=1$."
+  },
+  {
+    "id": "MATH-QE-1126",
+    "topic": "Quadratic Equations",
+    "subtopic": "Conditions on roots",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "If the sum of the roots of $x^2+kx+7=0$ is $-2$, find $k$.",
+    "options": [
+      "$1$",
+      "$2$",
+      "$-2$",
+      "$4$"
+    ],
+    "answer": "B",
+    "solution": "Sum $=-k=-2$, so $k=2$."
+  },
+  {
+    "id": "MATH-TR-1048",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A triangle has sides 12 cm, 16 cm and 20 cm. Find its inradius $r$.",
+    "options": [
+      "$8\\text{ cm}$",
+      "$12\\text{ cm}$",
+      "$4\\text{ cm}$",
+      "$-4\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "$r=\\dfrac{\\Delta}{s}=\\dfrac{96}{24}$."
+  },
+  {
+    "id": "MATH-TR-1082",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A triangle has sides 10 cm, 17 cm and 21 cm. Find its inradius $r$.",
+    "options": [
+      "$\\dfrac{7}{2}\\text{ cm}$",
+      "$\\dfrac{5}{2}\\text{ cm}$",
+      "$-\\dfrac{7}{2}\\text{ cm}$",
+      "$\\dfrac{11}{2}\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "$r=\\dfrac{\\Delta}{s}=\\dfrac{84}{24}$."
+  },
+  {
+    "id": "MATH-TR-1089",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A triangle has sides 6 cm, 25 cm and 29 cm. Find its circumradius $R$.",
+    "options": [
+      "$\\dfrac{8}{145}\\text{ cm}$",
+      "$\\dfrac{153}{8}\\text{ cm}$",
+      "$\\dfrac{145}{4}\\text{ cm}$",
+      "$\\dfrac{145}{8}\\text{ cm}$"
+    ],
+    "answer": "D",
+    "solution": "$R=\\dfrac{abc}{4\\Delta}=\\dfrac{4350}{240}$."
+  },
+  {
+    "id": "MATH-TR-1237",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A triangle has sides 10 cm, 24 cm and 26 cm. Find its inradius $r$.",
+    "options": [
+      "$6\\text{ cm}$",
+      "$4\\text{ cm}$",
+      "$-4\\text{ cm}$",
+      "$2\\text{ cm}$"
+    ],
+    "answer": "B",
+    "solution": "$r=\\dfrac{\\Delta}{s}=\\dfrac{120}{30}$."
+  },
+  {
+    "id": "MATH-TR-1264",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A triangle has sides 8 cm, 29 cm and 35 cm. Find its circumradius $R$.",
+    "options": [
+      "$\\dfrac{145}{6}\\text{ cm}$",
+      "$\\dfrac{151}{6}\\text{ cm}$",
+      "$\\dfrac{139}{6}\\text{ cm}$",
+      "$\\dfrac{145}{2}\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "$R=\\dfrac{abc}{4\\Delta}=\\dfrac{8120}{336}$."
+  },
+  {
+    "id": "MATH-TR-1304",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A triangle has sides 17 cm, 28 cm and 39 cm. Find its circumradius $R$.",
+    "options": [
+      "$\\dfrac{221}{10}\\text{ cm}$",
+      "$\\dfrac{221}{5}\\text{ cm}$",
+      "$\\dfrac{251}{10}\\text{ cm}$",
+      "$\\dfrac{231}{10}\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "$R=\\dfrac{abc}{4\\Delta}=\\dfrac{18564}{840}$."
+  },
+  {
+    "id": "MATH-TR-1439",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A triangle has sides 14 cm, 30 cm and 40 cm. Find its circumradius $R$.",
+    "options": [
+      "$50\\text{ cm}$",
+      "$\\dfrac{1}{25}\\text{ cm}$",
+      "$25\\text{ cm}$",
+      "$-25\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "$R=\\dfrac{abc}{4\\Delta}=\\dfrac{16800}{672}$."
+  },
+  {
+    "id": "MATH-TR-1477",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A triangle has sides 11 cm, 25 cm and 30 cm. Find its circumradius $R$.",
+    "options": [
+      "$\\dfrac{141}{8}\\text{ cm}$",
+      "$\\dfrac{125}{8}\\text{ cm}$",
+      "$\\dfrac{375}{8}\\text{ cm}$",
+      "$\\dfrac{125}{4}\\text{ cm}$"
+    ],
+    "answer": "B",
+    "solution": "$R=\\dfrac{abc}{4\\Delta}=\\dfrac{8250}{528}$."
+  },
+  {
+    "id": "MATH-TR-1584",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A triangle has sides 19 cm, 20 cm and 37 cm. Find its inradius $r$.",
+    "options": [
+      "$3\\text{ cm}$",
+      "$6\\text{ cm}$",
+      "$2\\text{ cm}$",
+      "$9\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "$r=\\dfrac{\\Delta}{s}=\\dfrac{114}{38}$."
+  },
+  {
+    "id": "MATH-VC-1012",
+    "topic": "Vectors",
+    "subtopic": "Triple product",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "Find the scalar triple product $[\\vec a\\ \\vec b\\ \\vec c]$ for $\\vec a=-2\\hat{i}+2\\hat{k}$, $\\vec b=\\hat{i}-\\hat{j}+3\\hat{k}$, $\\vec c=3\\hat{i}+\\hat{j}+2\\hat{k}$.",
+    "options": [
+      "$54$",
+      "$15$",
+      "$18$",
+      "$\\dfrac{1}{18}$"
+    ],
+    "answer": "C",
+    "solution": "$\\vec a\\cdot(\\vec b\\times\\vec c)=18$."
+  },
+  {
+    "id": "MATH-VC-1015",
+    "topic": "Vectors",
+    "subtopic": "Triple product",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "Find the scalar triple product $[\\vec a\\ \\vec b\\ \\vec c]$ for $\\vec a=-\\hat{i}$, $\\vec b=\\hat{k}$, $\\vec c=2\\hat{j}+\\hat{k}$.",
+    "options": [
+      "$6$",
+      "$2$",
+      "$1$",
+      "$3$"
+    ],
+    "answer": "B",
+    "solution": "$\\vec a\\cdot(\\vec b\\times\\vec c)=2$."
+  }
+]

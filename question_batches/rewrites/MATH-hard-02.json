@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-FG-1081",
+    "topic": "Functions & Graphs",
+    "subtopic": "Counting functions",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "How many functions can be defined from a set with 4 elements to a set with 5 elements?",
+    "options": [
+      "$1024$",
+      "$\\dfrac{625}{2}$",
+      "$625$",
+      "$-625$"
+    ],
+    "answer": "C",
+    "solution": "A function sends each element of the first set to exactly one element of the second; different elements may share an image.\nEach of the $4$ elements has $5$ choices, so there are $5^{4}=625$ functions."
+  },
+  {
+    "id": "MATH-FG-1130",
+    "topic": "Functions & Graphs",
+    "subtopic": "Counting functions",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "How many functions can be defined from a set with 4 elements to a set with 4 elements?",
+    "options": [
+      "$256$",
+      "$512$",
+      "$-256$",
+      "$257$"
+    ],
+    "answer": "A",
+    "solution": "A function sends each element of the first set to exactly one element of the second; different elements may share an image.\nEach of the $4$ elements has $4$ choices, so there are $4^{4}=256$ functions."
+  },
+  {
+    "id": "MATH-FG-1149",
+    "topic": "Functions & Graphs",
+    "subtopic": "Counting functions",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "How many one-to-one functions can be defined from a set with 2 elements to a set with 2 elements?",
+    "options": [
+      "$6$",
+      "$2$",
+      "$3$",
+      "$1$"
+    ],
+    "answer": "B",
+    "solution": "One-to-one means no two elements may share an image.\nThe first element has $2$ choices, the next $1$, and so on: $2\\times1=2$ (this is ${}^{2}P_{2}$)."
+  },
+  {
+    "id": "MATH-FG-1151",
+    "topic": "Functions & Graphs",
+    "subtopic": "Counting functions",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "How many functions can be defined from a set with 2 elements to a set with 5 elements?",
+    "options": [
+      "$28$",
+      "$25$",
+      "$-25$",
+      "$27$"
+    ],
+    "answer": "B",
+    "solution": "A function sends each element of the first set to exactly one element of the second; different elements may share an image.\nEach of the $2$ elements has $5$ choices, so there are $5^{2}=25$ functions."
+  },
+  {
+    "id": "MATH-FG-1156",
+    "topic": "Functions & Graphs",
+    "subtopic": "Counting functions",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "How many one-to-one functions can be defined from a set with 2 elements to a set with 5 elements?",
+    "options": [
+      "$20$",
+      "$21$",
+      "$19$",
+      "$17$"
+    ],
+    "answer": "A",
+    "solution": "One-to-one means no two elements may share an image.\nThe first element has $5$ choices, the next $4$, and so on: $5\\times4=20$ (this is ${}^{5}P_{2}$)."
+  },
+  {
+    "id": "MATH-FG-1201",
+    "topic": "Functions & Graphs",
+    "subtopic": "Counting functions",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "How many functions can be defined from a set with 3 elements to a set with 4 elements?",
+    "options": [
+      "$-64$",
+      "$61$",
+      "$192$",
+      "$64$"
+    ],
+    "answer": "D",
+    "solution": "A function sends each element of the first set to exactly one element of the second; different elements may share an image.\nEach of the $3$ elements has $4$ choices, so there are $4^{3}=64$ functions."
+  },
+  {
+    "id": "MATH-FG-1233",
+    "topic": "Functions & Graphs",
+    "subtopic": "Counting functions",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "How many functions can be defined from a set with 3 elements to a set with 2 elements?",
+    "options": [
+      "$10$",
+      "$6$",
+      "$16$",
+      "$8$"
+    ],
+    "answer": "D",
+    "solution": "A function sends each element of the first set to exactly one element of the second; different elements may share an image.\nEach of the $3$ elements has $2$ choices, so there are $2^{3}=8$ functions."
+  },
+  {
+    "id": "MATH-MD-1009",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Applications of matrices",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 3 pens and 1 notebooks cost Rs. 16, while 1 pens and 2 notebooks cost Rs. 12. Find the cost of a pen.",
+    "options": [
+      "$2$",
+      "$4$",
+      "$7$",
+      "$12$"
+    ],
+    "answer": "B",
+    "solution": "The equations are $3x+y=16$ and $x+2y=12$.\nCramer's rule: $D=3\\cdot2-1\\cdot1=5$, $D_x=16\\cdot2-1\\cdot12=20$, $D_y=3\\cdot12-16\\cdot1=20$.\nSo $x=\\dfrac{20}{5}=4$ and $y=\\dfrac{20}{5}=4$: a pen costs Rs. 4."
+  },
+  {
+    "id": "MATH-MD-1014",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Applications of matrices",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 3 pens and 4 notebooks cost Rs. 63, while 1 pens and 4 notebooks cost Rs. 45. Find the cost of a notebook.",
+    "options": [
+      "$11$",
+      "$12$",
+      "$7$",
+      "$9$"
+    ],
+    "answer": "D",
+    "solution": "The equations are $3x+4y=63$ and $x+4y=45$.\nCramer's rule: $D=3\\cdot4-4\\cdot1=8$, $D_x=63\\cdot4-4\\cdot45=72$, $D_y=3\\cdot45-63\\cdot1=72$.\nSo $x=\\dfrac{72}{8}=9$ and $y=\\dfrac{72}{8}=9$: a notebook costs Rs. 9."
+  },
+  {
+    "id": "MATH-MD-1018",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Applications of matrices",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 3 pens and 1 notebooks cost Rs. 32, while 4 pens and 4 notebooks cost Rs. 64. Find the cost of a pen.",
+    "options": [
+      "$11$",
+      "$8$",
+      "$24$",
+      "$5$"
+    ],
+    "answer": "B",
+    "solution": "The equations are $3x+y=32$ and $4x+4y=64$.\nCramer's rule: $D=3\\cdot4-1\\cdot4=8$, $D_x=32\\cdot4-1\\cdot64=64$, $D_y=3\\cdot64-32\\cdot4=64$.\nSo $x=\\dfrac{64}{8}=8$ and $y=\\dfrac{64}{8}=8$: a pen costs Rs. 8."
+  },
+  {
+    "id": "MATH-MD-1023",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Applications of matrices",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 2 pens and 2 notebooks cost Rs. 24, while 1 pens and 4 notebooks cost Rs. 24. Find the cost of a pen.",
+    "options": [
+      "$7$",
+      "$24$",
+      "$8$",
+      "$9$"
+    ],
+    "answer": "C",
+    "solution": "The equations are $2x+2y=24$ and $x+4y=24$.\nCramer's rule: $D=2\\cdot4-2\\cdot1=6$, $D_x=24\\cdot4-2\\cdot24=48$, $D_y=2\\cdot24-24\\cdot1=24$.\nSo $x=\\dfrac{48}{6}=8$ and $y=\\dfrac{24}{6}=4$: a pen costs Rs. 8."
+  },
+  {
+    "id": "MATH-MD-1025",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Applications of matrices",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 1 pens and 1 notebooks cost Rs. 7, while 2 pens and 3 notebooks cost Rs. 16. Find the cost of a notebook.",
+    "options": [
+      "$2$",
+      "$1$",
+      "$\\dfrac{1}{2}$",
+      "$4$"
+    ],
+    "answer": "A",
+    "solution": "The equations are $x+y=7$ and $2x+3y=16$.\nCramer's rule: $D=1\\cdot3-1\\cdot2=1$, $D_x=7\\cdot3-1\\cdot16=5$, $D_y=1\\cdot16-7\\cdot2=2$.\nSo $x=\\dfrac{5}{1}=5$ and $y=\\dfrac{2}{1}=2$: a notebook costs Rs. 2."
+  },
+  {
+    "id": "MATH-MD-1055",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Applications of matrices",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 3 pens and 3 notebooks cost Rs. 39, while 1 pens and 3 notebooks cost Rs. 27. Find the cost of a pen.",
+    "options": [
+      "$7$",
+      "$3$",
+      "$8$",
+      "$6$"
+    ],
+    "answer": "D",
+    "solution": "The equations are $3x+3y=39$ and $x+3y=27$.\nCramer's rule: $D=3\\cdot3-3\\cdot1=6$, $D_x=39\\cdot3-3\\cdot27=36$, $D_y=3\\cdot27-39\\cdot1=42$.\nSo $x=\\dfrac{36}{6}=6$ and $y=\\dfrac{42}{6}=7$: a pen costs Rs. 6."
+  },
+  {
+    "id": "MATH-MD-1057",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Applications of matrices",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 1 pens and 3 notebooks cost Rs. 16, while 2 pens and 3 notebooks cost Rs. 23. Find the cost of a notebook.",
+    "options": [
+      "$3$",
+      "$\\dfrac{1}{3}$",
+      "$4$",
+      "$6$"
+    ],
+    "answer": "A",
+    "solution": "The equations are $x+3y=16$ and $2x+3y=23$.\nCramer's rule: $D=1\\cdot3-3\\cdot2=-3$, $D_x=16\\cdot3-3\\cdot23=-21$, $D_y=1\\cdot23-16\\cdot2=-9$.\nSo $x=\\dfrac{-21}{-3}=7$ and $y=\\dfrac{-9}{-3}=3$: a notebook costs Rs. 3."
+  },
+  {
+    "id": "MATH-MD-1066",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Applications of matrices",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 3 pens and 2 notebooks cost Rs. 12, while 2 pens and 2 notebooks cost Rs. 10. Find the cost of a pen.",
+    "options": [
+      "$-1$",
+      "$5$",
+      "$2$",
+      "$\\dfrac{1}{2}$"
+    ],
+    "answer": "C",
+    "solution": "The equations are $3x+2y=12$ and $2x+2y=10$.\nCramer's rule: $D=3\\cdot2-2\\cdot2=2$, $D_x=12\\cdot2-2\\cdot10=4$, $D_y=3\\cdot10-12\\cdot2=6$.\nSo $x=\\dfrac{4}{2}=2$ and $y=\\dfrac{6}{2}=3$: a pen costs Rs. 2."
+  },
+  {
+    "id": "MATH-MD-1079",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Applications of matrices",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 1 pens and 3 notebooks cost Rs. 23, while 2 pens and 3 notebooks cost Rs. 25. Find the cost of a notebook.",
+    "options": [
+      "$4$",
+      "$\\dfrac{7}{2}$",
+      "$7$",
+      "$6$"
+    ],
+    "answer": "C",
+    "solution": "The equations are $x+3y=23$ and $2x+3y=25$.\nCramer's rule: $D=1\\cdot3-3\\cdot2=-3$, $D_x=23\\cdot3-3\\cdot25=-6$, $D_y=1\\cdot25-23\\cdot2=-21$.\nSo $x=\\dfrac{-6}{-3}=2$ and $y=\\dfrac{-21}{-3}=7$: a notebook costs Rs. 7."
+  },
+  {
+    "id": "MATH-MD-1082",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Applications of matrices",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 3 pens and 2 notebooks cost Rs. 18, while 1 pens and 3 notebooks cost Rs. 13. Find the cost of a pen.",
+    "options": [
+      "$2$",
+      "$4$",
+      "$6$",
+      "$8$"
+    ],
+    "answer": "B",
+    "solution": "The equations are $3x+2y=18$ and $x+3y=13$.\nCramer's rule: $D=3\\cdot3-2\\cdot1=7$, $D_x=18\\cdot3-2\\cdot13=28$, $D_y=3\\cdot13-18\\cdot1=21$.\nSo $x=\\dfrac{28}{7}=4$ and $y=\\dfrac{21}{7}=3$: a pen costs Rs. 4."
+  },
+  {
+    "id": "MATH-MD-1093",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Applications of matrices",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 2 pens and 3 notebooks cost Rs. 15, while 1 pens and 2 notebooks cost Rs. 9. Find the cost of a notebook.",
+    "options": [
+      "$9$",
+      "$3$",
+      "$\\dfrac{1}{3}$",
+      "$2$"
+    ],
+    "answer": "B",
+    "solution": "The equations are $2x+3y=15$ and $x+2y=9$.\nCramer's rule: $D=2\\cdot2-3\\cdot1=1$, $D_x=15\\cdot2-3\\cdot9=3$, $D_y=2\\cdot9-15\\cdot1=3$.\nSo $x=\\dfrac{3}{1}=3$ and $y=\\dfrac{3}{1}=3$: a notebook costs Rs. 3."
+  },
+  {
+    "id": "MATH-MD-1101",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Applications of matrices",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 4 pens and 1 notebooks cost Rs. 37, while 4 pens and 3 notebooks cost Rs. 47. Find the cost of a notebook.",
+    "options": [
+      "$4$",
+      "$5$",
+      "$7$",
+      "$\\dfrac{1}{5}$"
+    ],
+    "answer": "B",
+    "solution": "The equations are $4x+y=37$ and $4x+3y=47$.\nCramer's rule: $D=4\\cdot3-1\\cdot4=8$, $D_x=37\\cdot3-1\\cdot47=64$, $D_y=4\\cdot47-37\\cdot4=40$.\nSo $x=\\dfrac{64}{8}=8$ and $y=\\dfrac{40}{8}=5$: a notebook costs Rs. 5."
+  },
+  {
+    "id": "MATH-MD-1108",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Applications of matrices",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 4 pens and 2 notebooks cost Rs. 20, while 2 pens and 2 notebooks cost Rs. 12. Find the cost of a notebook.",
+    "options": [
+      "$1$",
+      "$\\dfrac{1}{2}$",
+      "$2$",
+      "$0$"
+    ],
+    "answer": "C",
+    "solution": "The equations are $4x+2y=20$ and $2x+2y=12$.\nCramer's rule: $D=4\\cdot2-2\\cdot2=4$, $D_x=20\\cdot2-2\\cdot12=16$, $D_y=4\\cdot12-20\\cdot2=8$.\nSo $x=\\dfrac{16}{4}=4$ and $y=\\dfrac{8}{4}=2$: a notebook costs Rs. 2."
+  },
+  {
+    "id": "MATH-MD-1115",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Applications of matrices",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 2 pens and 4 notebooks cost Rs. 42, while 4 pens and 2 notebooks cost Rs. 30. Find the cost of a pen.",
+    "options": [
+      "$3$",
+      "$6$",
+      "$9$",
+      "$-3$"
+    ],
+    "answer": "A",
+    "solution": "The equations are $2x+4y=42$ and $4x+2y=30$.\nCramer's rule: $D=2\\cdot2-4\\cdot4=-12$, $D_x=42\\cdot2-4\\cdot30=-36$, $D_y=2\\cdot30-42\\cdot4=-108$.\nSo $x=\\dfrac{-36}{-12}=3$ and $y=\\dfrac{-108}{-12}=9$: a pen costs Rs. 3."
+  },
+  {
+    "id": "MATH-MD-1138",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Applications of matrices",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 3 pens and 3 notebooks cost Rs. 30, while 2 pens and 3 notebooks cost Rs. 22. Find the cost of a notebook.",
+    "options": [
+      "$1$",
+      "$3$",
+      "$2$",
+      "$\\dfrac{1}{2}$"
+    ],
+    "answer": "C",
+    "solution": "The equations are $3x+3y=30$ and $2x+3y=22$.\nCramer's rule: $D=3\\cdot3-3\\cdot2=3$, $D_x=30\\cdot3-3\\cdot22=24$, $D_y=3\\cdot22-30\\cdot2=6$.\nSo $x=\\dfrac{24}{3}=8$ and $y=\\dfrac{6}{3}=2$: a notebook costs Rs. 2."
+  },
+  {
+    "id": "MATH-MD-1155",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Applications of matrices",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 3 pens and 2 notebooks cost Rs. 26, while 3 pens and 1 notebooks cost Rs. 22. Find the cost of a notebook.",
+    "options": [
+      "$5$",
+      "$4$",
+      "$8$",
+      "$2$"
+    ],
+    "answer": "B",
+    "solution": "The equations are $3x+2y=26$ and $3x+y=22$.\nCramer's rule: $D=3\\cdot1-2\\cdot3=-3$, $D_x=26\\cdot1-2\\cdot22=-18$, $D_y=3\\cdot22-26\\cdot3=-12$.\nSo $x=\\dfrac{-18}{-3}=6$ and $y=\\dfrac{-12}{-3}=4$: a notebook costs Rs. 4."
+  },
+  {
+    "id": "MATH-MD-1156",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Applications of matrices",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 1 pens and 1 notebooks cost Rs. 12, while 2 pens and 4 notebooks cost Rs. 42. Find the cost of a pen.",
+    "options": [
+      "$0$",
+      "$6$",
+      "$4$",
+      "$3$"
+    ],
+    "answer": "D",
+    "solution": "The equations are $x+y=12$ and $2x+4y=42$.\nCramer's rule: $D=1\\cdot4-1\\cdot2=2$, $D_x=12\\cdot4-1\\cdot42=6$, $D_y=1\\cdot42-12\\cdot2=18$.\nSo $x=\\dfrac{6}{2}=3$ and $y=\\dfrac{18}{2}=9$: a pen costs Rs. 3."
+  },
+  {
+    "id": "MATH-MD-1158",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Applications of matrices",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 3 pens and 3 notebooks cost Rs. 42, while 3 pens and 4 notebooks cost Rs. 48. Find the cost of a notebook.",
+    "options": [
+      "$12$",
+      "$6$",
+      "$5$",
+      "$-6$"
+    ],
+    "answer": "B",
+    "solution": "The equations are $3x+3y=42$ and $3x+4y=48$.\nCramer's rule: $D=3\\cdot4-3\\cdot3=3$, $D_x=42\\cdot4-3\\cdot48=24$, $D_y=3\\cdot48-42\\cdot3=18$.\nSo $x=\\dfrac{24}{3}=8$ and $y=\\dfrac{18}{3}=6$: a notebook costs Rs. 6."
+  }
+]

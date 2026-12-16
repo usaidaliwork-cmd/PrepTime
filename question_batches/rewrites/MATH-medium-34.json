@@ -1,0 +1,258 @@
+[
+  {
+    "id": "MATH-TR-1021",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the area of a triangle with two sides $7$ cm and $5$ cm enclosing an angle of $90^\\circ$.",
+    "options": [
+      "$\\dfrac{35}{2}\\text{ cm}^2$",
+      "$0\\text{ cm}^2$",
+      "$35\\text{ cm}^2$",
+      "$6\\text{ cm}^2$"
+    ],
+    "answer": "A",
+    "solution": "Area of a triangle from two sides and the angle between them: $\\Delta=\\dfrac12ab\\sin C$.\n$\\Delta=\\dfrac12\\times7\\times5\\times1=\\dfrac{35}{2}\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1023",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Using Heron's formula, find the area of the triangle whose sides are 18 cm, 24 cm and 30 cm.",
+    "options": [
+      "$217\\text{ cm}^2$",
+      "$648\\text{ cm}^2$",
+      "$216\\text{ cm}^2$",
+      "$213\\text{ cm}^2$"
+    ],
+    "answer": "C",
+    "solution": "Semi-perimeter $s=\\dfrac{18+24+30}{2}=36$.\n$\\Delta=\\sqrt{s(s-a)(s-b)(s-c)}=\\sqrt{36\\cdot18\\cdot12\\cdot6}=\\sqrt{46656}=216\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1025",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A kite is flying at a height of 50 m above the ground. If the string makes an angle of $60^\\circ$ with the horizontal ground, find the length of the string.",
+    "options": [
+      "$\\dfrac{100\\sqrt{3}}{3}\\text{ m}$",
+      "$100\\text{ m}$",
+      "$25\\sqrt{3}\\text{ m}$",
+      "$\\dfrac{200\\sqrt{3}}{3}\\text{ m}$"
+    ],
+    "answer": "A",
+    "solution": "The string is the hypotenuse and the height is opposite the angle: $\\sin60^\\circ=\\dfrac{50}{L}$.\n$L=\\dfrac{50}{\\sin60^\\circ}=\\dfrac{50}{\\dfrac{\\sqrt{3}}{2}}=\\dfrac{100\\sqrt{3}}{3}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1038",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $A=90^\\circ$, $B=30^\\circ$ and side $a=10$ cm. Find side $b$.",
+    "options": [
+      "$10\\text{ cm}$",
+      "$5\\text{ cm}$",
+      "$20\\text{ cm}$",
+      "$11\\text{ cm}$"
+    ],
+    "answer": "B",
+    "solution": "Law of sines: $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}$, so $b=\\dfrac{a\\sin B}{\\sin A}$.\n$b=\\dfrac{10\\times\\dfrac{1}{2}}{1}=5\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1039",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 16 cm and central angle $60^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{32\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{128\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{8\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{16\\pi}{3}\\text{ cm}$"
+    ],
+    "answer": "D",
+    "solution": "Arc length uses the angle in radians: $60^\\circ=60\\times\\dfrac{\\pi}{180}=\\dfrac{\\pi}{3}$.\n$l=r\\theta=16\\times\\dfrac{\\pi}{3}=\\dfrac{16\\pi}{3}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1041",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $a=10$ cm, $b=2$ cm and the included angle $C=90^\\circ$. Find side $c$.",
+    "options": [
+      "$2\\sqrt{26}\\text{ cm}$",
+      "$4\\sqrt{6}\\text{ cm}$",
+      "$104\\text{ cm}$",
+      "$2\\sqrt{21}\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Two sides and the included angle are known, so use the law of cosines: $c^2=a^2+b^2-2ab\\cos C$.\n$c^2=100+4-2(10)(2)\\left(0\\right)=104$.\nSo $c=2\\sqrt{26}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1042",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $a=5$ cm, $b=2$ cm and the included angle $C=120^\\circ$. Find side $c$.",
+    "options": [
+      "$7\\text{ cm}$",
+      "$\\sqrt{39}\\text{ cm}$",
+      "$\\sqrt{21}\\text{ cm}$",
+      "$\\sqrt{19}\\text{ cm}$"
+    ],
+    "answer": "B",
+    "solution": "Two sides and the included angle are known, so use the law of cosines: $c^2=a^2+b^2-2ab\\cos C$.\n$c^2=25+4-2(5)(2)\\left(-\\dfrac{1}{2}\\right)=39$.\nSo $c=\\sqrt{39}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1045",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A pole 12 m high casts a shadow when the angle of elevation of the sun is $60^\\circ$. Find the length of the shadow.",
+    "options": [
+      "$12\\sqrt{3}\\text{ m}$",
+      "$6\\sqrt{3}\\text{ m}$",
+      "$4\\sqrt{3}\\text{ m}$",
+      "$8\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "C",
+    "solution": "The pole, its shadow and the sun's ray form a right triangle, with the angle $60^\\circ$ at the tip of the shadow.\n$\\tan60^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{12}{\\tan60^\\circ}=\\dfrac{12}{\\sqrt{3}}=4\\sqrt{3}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1046",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The sides of a triangle are $a=7$, $b=8$ and $c=13$. Find the angle opposite to side $c$.",
+    "options": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$120^\\circ$"
+    ],
+    "answer": "D",
+    "solution": "Use the law of cosines for the angle: $\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}$.\n$\\cos C=\\dfrac{49+64-169}{2(7)(8)}=\\dfrac{-56}{112}=-\\dfrac{1}{2}$.\nSo $C=120^\\circ$."
+  },
+  {
+    "id": "MATH-TR-1055",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A pole 3 m high casts a shadow when the angle of elevation of the sun is $30^\\circ$. Find the length of the shadow.",
+    "options": [
+      "$6\\text{ m}$",
+      "$6\\sqrt{3}\\text{ m}$",
+      "$3\\sqrt{3}\\text{ m}$",
+      "$\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "C",
+    "solution": "The pole, its shadow and the sun's ray form a right triangle, with the angle $30^\\circ$ at the tip of the shadow.\n$\\tan30^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{3}{\\tan30^\\circ}=\\dfrac{3}{\\dfrac{1}{\\sqrt{3}}}=3\\sqrt{3}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1057",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $a=9$ cm, $b=4$ cm and the included angle $C=90^\\circ$. Find side $c$.",
+    "options": [
+      "$\\sqrt{65}\\text{ cm}$",
+      "$13\\text{ cm}$",
+      "$97\\text{ cm}$",
+      "$\\sqrt{97}\\text{ cm}$"
+    ],
+    "answer": "D",
+    "solution": "Two sides and the included angle are known, so use the law of cosines: $c^2=a^2+b^2-2ab\\cos C$.\n$c^2=81+16-2(9)(4)\\left(0\\right)=97$.\nSo $c=\\sqrt{97}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1058",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 6 cm and central angle $90^\\circ$. Find the length of its arc.",
+    "options": [
+      "$3\\pi\\text{ cm}$",
+      "$\\dfrac{3\\pi}{2}\\text{ cm}$",
+      "$9\\pi\\text{ cm}$",
+      "$6\\pi\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Arc length uses the angle in radians: $90^\\circ=90\\times\\dfrac{\\pi}{180}=\\dfrac{\\pi}{2}$.\n$l=r\\theta=6\\times\\dfrac{\\pi}{2}=3\\pi\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1060",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $A=45^\\circ$, $B=60^\\circ$ and side $a=10$ cm. Find side $b$.",
+    "options": [
+      "$5\\sqrt{6}\\text{ cm}$",
+      "$\\dfrac{10\\sqrt{6}}{3}\\text{ cm}$",
+      "$5\\sqrt{3}\\text{ cm}$",
+      "$\\dfrac{5\\sqrt{6}}{2}\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Law of sines: $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}$, so $b=\\dfrac{a\\sin B}{\\sin A}$.\n$b=\\dfrac{10\\times\\dfrac{\\sqrt{3}}{2}}{\\dfrac{\\sqrt{2}}{2}}=5\\sqrt{6}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1065",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The sides of a triangle are $a=14$, $b=16$ and $c=26$. Find the angle opposite to side $c$.",
+    "options": [
+      "$45^\\circ$",
+      "$120^\\circ$",
+      "$150^\\circ$",
+      "$60^\\circ$"
+    ],
+    "answer": "B",
+    "solution": "Use the law of cosines for the angle: $\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}$.\n$\\cos C=\\dfrac{196+256-676}{2(14)(16)}=\\dfrac{-224}{448}=-\\dfrac{1}{2}$.\nSo $C=120^\\circ$."
+  },
+  {
+    "id": "MATH-TR-1068",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 10 cm and central angle $120^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{10\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{200\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{20\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{100\\pi}{3}\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "Arc length uses the angle in radians: $120^\\circ=120\\times\\dfrac{\\pi}{180}=\\dfrac{2\\pi}{3}$.\n$l=r\\theta=10\\times\\dfrac{2\\pi}{3}=\\dfrac{20\\pi}{3}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1071",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A kite is flying at a height of 20 m above the ground. If the string makes an angle of $45^\\circ$ with the horizontal ground, find the length of the string.",
+    "options": [
+      "$10\\sqrt{2}\\text{ m}$",
+      "$40\\sqrt{2}\\text{ m}$",
+      "$20\\sqrt{2}\\text{ m}$",
+      "$20\\text{ m}$"
+    ],
+    "answer": "C",
+    "solution": "The string is the hypotenuse and the height is opposite the angle: $\\sin45^\\circ=\\dfrac{20}{L}$.\n$L=\\dfrac{20}{\\sin45^\\circ}=\\dfrac{20}{\\dfrac{\\sqrt{2}}{2}}=20\\sqrt{2}\\text{ m}$."
+  }
+]

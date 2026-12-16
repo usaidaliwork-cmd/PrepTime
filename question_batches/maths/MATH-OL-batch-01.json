@@ -1,0 +1,322 @@
+[
+  {
+    "id": "MATH-OL-2001",
+    "topic": "Other (Logic)",
+    "subtopic": "Truth tables",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "In the truth table of $(p\\rightarrow q)\\wedge(q\\rightarrow p)$, how many of the 4 rows have the value True?",
+    "options": [
+      "$3$",
+      "$2$",
+      "$1$",
+      "$4$"
+    ],
+    "answer": "B",
+    "solution": "$(p\\rightarrow q)\\wedge(q\\rightarrow p)$ is the same as $p\\leftrightarrow q$, which is true exactly when $p$ and $q$ match.\nThat happens in 2 rows: TT and FF."
+  },
+  {
+    "id": "MATH-OL-2002",
+    "topic": "Other (Logic)",
+    "subtopic": "Tautology and contradiction",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "Which of the following is a tautology (true for every choice of truth values)?",
+    "options": [
+      "$\\left(p\\wedge(p\\rightarrow q)\\right)\\rightarrow q$",
+      "$p\\rightarrow(p\\wedge q)$",
+      "$(p\\vee q)\\rightarrow p$",
+      "$p\\wedge\\neg p$"
+    ],
+    "answer": "A",
+    "solution": "If $p$ is true and $p\\rightarrow q$ is true, then $q$ must be true, so $\\left(p\\wedge(p\\rightarrow q)\\right)\\rightarrow q$ is never false (this is modus ponens).\n$p\\rightarrow(p\\wedge q)$ fails when $p$ = T, $q$ = F; $(p\\vee q)\\rightarrow p$ fails when $p$ = F, $q$ = T; $p\\wedge\\neg p$ is always false."
+  },
+  {
+    "id": "MATH-OL-2003",
+    "topic": "Other (Logic)",
+    "subtopic": "Negation of a conditional",
+    "difficulty": "hard",
+    "style": "Formula recall",
+    "question": "$\\neg(p\\rightarrow q)$ is logically equivalent to",
+    "options": [
+      "$\\neg p\\rightarrow\\neg q$",
+      "$\\neg p\\wedge q$",
+      "$q\\rightarrow p$",
+      "$p\\wedge\\neg q$"
+    ],
+    "answer": "D",
+    "solution": "$p\\rightarrow q$ is false only when $p$ is true and $q$ is false.\nSo its negation is true exactly then: $p\\wedge\\neg q$. ($\\neg p\\rightarrow\\neg q$ is the inverse, not the negation.)"
+  },
+  {
+    "id": "MATH-OL-2004",
+    "topic": "Other (Logic)",
+    "subtopic": "Logic laws",
+    "difficulty": "hard",
+    "style": "Formula recall",
+    "question": "$p\\rightarrow q$ is logically equivalent to",
+    "options": [
+      "$p\\vee\\neg q$",
+      "$\\neg p\\wedge q$",
+      "$\\neg p\\vee q$",
+      "$p\\wedge q$"
+    ],
+    "answer": "C",
+    "solution": "$p\\rightarrow q$ is false only for $p$ = T, $q$ = F.\n$\\neg p\\vee q$ is also false only there (both parts false), so they match in every row."
+  },
+  {
+    "id": "MATH-OL-2005",
+    "topic": "Other (Logic)",
+    "subtopic": "De Morgan's laws",
+    "difficulty": "hard",
+    "style": "Formula recall",
+    "question": "$\\neg(p\\wedge q)$ is logically equivalent to",
+    "options": [
+      "$\\neg p\\wedge\\neg q$",
+      "$\\neg p\\vee\\neg q$",
+      "$p\\vee q$",
+      "$\\neg p\\wedge q$"
+    ],
+    "answer": "B",
+    "solution": "De Morgan's law: the negation of 'both' is 'at least one is not'.\n$\\neg(p\\wedge q)\\equiv\\neg p\\vee\\neg q$. ($\\neg p\\wedge\\neg q$ is $\\neg(p\\vee q)$.)"
+  },
+  {
+    "id": "MATH-OL-2006",
+    "topic": "Other (Logic)",
+    "subtopic": "Truth tables",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "How many rows does a truth table for a statement with 4 different variables need?",
+    "options": [
+      "$16$",
+      "$8$",
+      "$4$",
+      "$32$"
+    ],
+    "answer": "A",
+    "solution": "Each variable can be T or F, so $n$ variables give $2^n$ combinations.\n$2^4=16$ rows."
+  },
+  {
+    "id": "MATH-OL-2007",
+    "topic": "Other (Logic)",
+    "subtopic": "Tautology and contradiction",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "Which of the following is a contradiction (false for every choice of truth values)?",
+    "options": [
+      "$(p\\wedge q)\\rightarrow p$",
+      "$p\\vee\\neg q$",
+      "$p\\rightarrow\\neg p$",
+      "$(p\\wedge q)\\wedge\\neg(p\\vee q)$"
+    ],
+    "answer": "D",
+    "solution": "$p\\wedge q$ needs both true, but then $p\\vee q$ is true and $\\neg(p\\vee q)$ is false. So the whole statement can never be true.\n$(p\\wedge q)\\rightarrow p$ is a tautology; the other two are true in some rows."
+  },
+  {
+    "id": "MATH-OL-2008",
+    "topic": "Other (Logic)",
+    "subtopic": "Truth values",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "If $p$ is false and $q$ is true, what is the truth value of $p\\rightarrow q$?",
+    "options": [
+      "False",
+      "It cannot be decided",
+      "True",
+      "True only if $q\\rightarrow p$ is true"
+    ],
+    "answer": "C",
+    "solution": "A conditional is false only when the 'if' part is true and the 'then' part is false.\nHere the 'if' part $p$ is false, so $p\\rightarrow q$ is true."
+  },
+  {
+    "id": "MATH-OL-2009",
+    "topic": "Other (Logic)",
+    "subtopic": "Truth values",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "If $p$ is true, $q$ is false and $r$ is true, what is the truth value of $(p\\vee q)\\rightarrow(q\\wedge r)$?",
+    "options": [
+      "True",
+      "False",
+      "It cannot be decided",
+      "True only if $r$ is false"
+    ],
+    "answer": "B",
+    "solution": "$p\\vee q$ = T ∨ F = T. $q\\wedge r$ = F ∧ T = F.\nT → F is False."
+  },
+  {
+    "id": "MATH-OL-2010",
+    "topic": "Other (Logic)",
+    "subtopic": "Converse, inverse and contrapositive",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "What is the contrapositive of \"If it rains, then the ground is wet\"?",
+    "options": [
+      "If the ground is not wet, then it did not rain.",
+      "If the ground is wet, then it rained.",
+      "If it does not rain, then the ground is not wet.",
+      "It rains and the ground is not wet."
+    ],
+    "answer": "A",
+    "solution": "The contrapositive of $p\\rightarrow q$ is $\\neg q\\rightarrow\\neg p$: swap the parts and negate both.\n\"If the ground is not wet, then it did not rain.\" It means the same as the original.\n(The second option is the converse; the third is the inverse.)"
+  },
+  {
+    "id": "MATH-OL-2011",
+    "topic": "Other (Logic)",
+    "subtopic": "Converse, inverse and contrapositive",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "The inverse of $p\\rightarrow q$, namely $\\neg p\\rightarrow\\neg q$, is logically equivalent to",
+    "options": [
+      "the original $p\\rightarrow q$",
+      "the contrapositive $\\neg q\\rightarrow\\neg p$",
+      "the negation $p\\wedge\\neg q$",
+      "the converse $q\\rightarrow p$"
+    ],
+    "answer": "D",
+    "solution": "The inverse $\\neg p\\rightarrow\\neg q$ is the contrapositive of the converse $q\\rightarrow p$, so the two are equivalent.\nThe inverse is not equivalent to the original: at $p$ = F, $q$ = T the original is true but the inverse is false."
+  },
+  {
+    "id": "MATH-OL-2012",
+    "topic": "Other (Logic)",
+    "subtopic": "Biconditional",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "The biconditional $p\\leftrightarrow q$ is true exactly when",
+    "options": [
+      "at least one of $p$, $q$ is true",
+      "$p$ is true",
+      "$p$ and $q$ have the same truth value",
+      "$p$ and $q$ have different truth values"
+    ],
+    "answer": "C",
+    "solution": "$p\\leftrightarrow q$ means $(p\\rightarrow q)\\wedge(q\\rightarrow p)$.\nIt is true when both are true or both are false, i.e. when $p$ and $q$ match."
+  },
+  {
+    "id": "MATH-OL-2013",
+    "topic": "Other (Logic)",
+    "subtopic": "Truth tables",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "In the truth table of $p\\rightarrow(q\\rightarrow r)$, how many of the 8 rows have the value True?",
+    "options": [
+      "$4$",
+      "$7$",
+      "$6$",
+      "$1$"
+    ],
+    "answer": "B",
+    "solution": "$p\\rightarrow(q\\rightarrow r)$ is false only when $p$ is true and $q\\rightarrow r$ is false, i.e. $p$ = T, $q$ = T, $r$ = F.\nThat is 1 row out of 8, so 7 rows are True."
+  },
+  {
+    "id": "MATH-OL-2014",
+    "topic": "Other (Logic)",
+    "subtopic": "Negation with quantifiers",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "The negation of \"For every real number $x$, $x^2>0$\" is",
+    "options": [
+      "There is a real number $x$ with $x^2\\le0$.",
+      "For every real number $x$, $x^2<0$.",
+      "There is a real number $x$ with $x^2>0$.",
+      "For every real number $x$, $x^2\\le0$."
+    ],
+    "answer": "A",
+    "solution": "The negation of 'for every $x$, $P(x)$' is 'there exists an $x$ with not $P(x)$'.\nNot ($x^2>0$) is $x^2\\le0$. (It is true: $x=0$.)"
+  },
+  {
+    "id": "MATH-OL-2015",
+    "topic": "Other (Logic)",
+    "subtopic": "Negation",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "The negation of \"If it is hot, then I go swimming\" is",
+    "options": [
+      "If it is not hot, then I do not go swimming.",
+      "If it is hot, then I do not go swimming.",
+      "It is not hot and I go swimming.",
+      "It is hot and I do not go swimming."
+    ],
+    "answer": "D",
+    "solution": "$\\neg(p\\rightarrow q)\\equiv p\\wedge\\neg q$: the promise is broken only if it is hot and I do not swim.\n(The second option is the inverse, which is not the negation.)"
+  },
+  {
+    "id": "MATH-OL-2016",
+    "topic": "Other (Logic)",
+    "subtopic": "Logic laws",
+    "difficulty": "medium",
+    "style": "Formula recall",
+    "question": "$p\\vee(p\\wedge q)$ is logically equivalent to",
+    "options": [
+      "$q$",
+      "$p\\wedge q$",
+      "$p$",
+      "$p\\vee q$"
+    ],
+    "answer": "C",
+    "solution": "Absorption law: if $p$ is true the whole statement is true; if $p$ is false then $p\\wedge q$ is false too.\nSo the value always equals $p$."
+  },
+  {
+    "id": "MATH-OL-2017",
+    "topic": "Other (Logic)",
+    "subtopic": "Valid arguments",
+    "difficulty": "hard",
+    "style": "Logical reasoning",
+    "question": "Given \"If A, then B\" and \"If B, then C\", which conclusion follows logically?",
+    "options": [
+      "If C, then A.",
+      "If A, then C.",
+      "If not A, then not C.",
+      "B is true."
+    ],
+    "answer": "B",
+    "solution": "Chain the two conditionals (hypothetical syllogism): $((A\\rightarrow B)\\wedge(B\\rightarrow C))\\rightarrow(A\\rightarrow C)$ is a tautology.\nThe other options are converses or inverses, which do not follow."
+  },
+  {
+    "id": "MATH-OL-2018",
+    "topic": "Other (Logic)",
+    "subtopic": "Valid arguments",
+    "difficulty": "hard",
+    "style": "Logical reasoning",
+    "question": "Given \"If the alarm is set, the light is on\" and \"The light is not on\", which conclusion follows logically?",
+    "options": [
+      "The alarm is not set.",
+      "The alarm is set.",
+      "The light will come on soon.",
+      "Nothing can be concluded."
+    ],
+    "answer": "A",
+    "solution": "From $p\\rightarrow q$ and $\\neg q$ we may conclude $\\neg p$ (modus tollens), because $p\\rightarrow q$ is equivalent to its contrapositive $\\neg q\\rightarrow\\neg p$.\nSo the alarm is not set."
+  },
+  {
+    "id": "MATH-OL-2019",
+    "topic": "Other (Logic)",
+    "subtopic": "Invalid arguments",
+    "difficulty": "hard",
+    "style": "Logical reasoning",
+    "question": "Which of these arguments is NOT valid?",
+    "options": [
+      "If p then q; p is true; so q is true.",
+      "If p then q; q is false; so p is false.",
+      "p or q; p is false; so q is true.",
+      "If p then q; q is true; so p is true."
+    ],
+    "answer": "D",
+    "solution": "From $p\\rightarrow q$ and $q$, $p$ need not follow: with $p$ = F and $q$ = T both premises are true but the conclusion is false (the fallacy of affirming the consequent).\nThe other three are modus ponens, modus tollens and disjunctive syllogism, all valid."
+  },
+  {
+    "id": "MATH-OL-2020",
+    "topic": "Other (Logic)",
+    "subtopic": "Exclusive or",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "The exclusive or of $p$ and $q$ (true when exactly one of them is true) is logically equivalent to",
+    "options": [
+      "$p\\leftrightarrow q$",
+      "$p\\vee q$",
+      "$\\neg(p\\leftrightarrow q)$",
+      "$\\neg(p\\vee q)$"
+    ],
+    "answer": "C",
+    "solution": "'Exactly one is true' means $p$ and $q$ have different truth values.\n$p\\leftrightarrow q$ is true when they are the same, so its negation $\\neg(p\\leftrightarrow q)$ is the exclusive or. ($p\\vee q$ is also true when both are true.)"
+  }
+]

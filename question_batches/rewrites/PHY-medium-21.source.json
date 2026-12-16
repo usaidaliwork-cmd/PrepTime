@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-OW-1051",
+    "topic": "Oscillations & Waves",
+    "subtopic": "speed of sound",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Using v = 331 + 0.6θ (θ in °C), what is the speed of sound in air at 40 °C?",
+    "options": [
+      "355 m/s",
+      "371 m/s",
+      "379 m/s",
+      "571 m/s"
+    ],
+    "answer": "A",
+    "solution": "v = 331 + 0.6×40 = 355 m/s."
+  },
+  {
+    "id": "PHY-OW-1054",
+    "topic": "Oscillations & Waves",
+    "subtopic": "wave quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of wavelength?",
+    "options": [
+      "L",
+      "T⁻¹",
+      "MT⁻²",
+      "LT⁻¹"
+    ],
+    "answer": "A",
+    "solution": "Dimensions of wavelength: L."
+  },
+  {
+    "id": "PHY-OW-1055",
+    "topic": "Oscillations & Waves",
+    "subtopic": "SHM energy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A mass on a spring (k = 100 N/m) oscillates with amplitude 0.05 m. What is the total energy of the oscillation?",
+    "options": [
+      "0.25 J",
+      "0.0625 J",
+      "2.5 J",
+      "0.125 J"
+    ],
+    "answer": "D",
+    "solution": "E = ½kA² = 0.125 J."
+  },
+  {
+    "id": "PHY-OW-1059",
+    "topic": "Oscillations & Waves",
+    "subtopic": "organ pipes",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the fundamental frequency of a pipe open at both ends and 0.5 m long? (Speed of sound = 340 m/s.)",
+    "options": [
+      "3400 Hz",
+      "170 Hz",
+      "680 Hz",
+      "340 Hz"
+    ],
+    "answer": "D",
+    "solution": "f_n = nv/2L = 340 Hz."
+  },
+  {
+    "id": "PHY-OW-1060",
+    "topic": "Oscillations & Waves",
+    "subtopic": "spring-mass SHM",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 0.1 kg mass attached to a spring of force constant 40 N/m executes simple harmonic motion. What is its frequency? (Use π = 3.14.)",
+    "options": [
+      "1.59 Hz",
+      "6.37 Hz",
+      "20 Hz",
+      "3.18 Hz"
+    ],
+    "answer": "D",
+    "solution": "f = (1/2π)√(k/m) = 3.18 Hz."
+  },
+  {
+    "id": "PHY-OW-1063",
+    "topic": "Oscillations & Waves",
+    "subtopic": "speed of sound",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Using v = 331 + 0.6θ (θ in °C), what is the speed of sound in air at 20 °C?",
+    "options": [
+      "451 m/s",
+      "343 m/s",
+      "319 m/s",
+      "355 m/s"
+    ],
+    "answer": "B",
+    "solution": "v = 331 + 0.6×20 = 343 m/s."
+  },
+  {
+    "id": "PHY-OW-1064",
+    "topic": "Oscillations & Waves",
+    "subtopic": "vibrating string frequency",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A string fixed at both ends has length 0.8 m, and waves travel along it at 480 m/s. What is the frequency of its second harmonic?",
+    "options": [
+      "768 Hz",
+      "600 Hz",
+      "1200 Hz",
+      "300 Hz"
+    ],
+    "answer": "B",
+    "solution": "f_n = nv/2L = 600 Hz."
+  },
+  {
+    "id": "PHY-OW-1068",
+    "topic": "Oscillations & Waves",
+    "subtopic": "spring-mass SHM",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 1 kg mass attached to a spring of force constant 4 N/m executes simple harmonic motion. What is its frequency? (Use π = 3.14.)",
+    "options": [
+      "0.318 Hz",
+      "0.637 Hz",
+      "3.14 Hz",
+      "0.0796 Hz"
+    ],
+    "answer": "A",
+    "solution": "f = (1/2π)√(k/m) = 0.318 Hz."
+  },
+  {
+    "id": "PHY-OW-1076",
+    "topic": "Oscillations & Waves",
+    "subtopic": "SHM kinematics",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A particle executes SHM with amplitude 0.2 m and angular frequency 4 rad/s. What is its maximum acceleration?",
+    "options": [
+      "80 m/s²",
+      "0.0125 m/s²",
+      "3.2 m/s²",
+      "1.6 m/s²"
+    ],
+    "answer": "C",
+    "solution": "a_max = Aω² = 3.2 m/s²."
+  },
+  {
+    "id": "PHY-OW-1078",
+    "topic": "Oscillations & Waves",
+    "subtopic": "SHM kinematics",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A particle executes SHM with amplitude 0.5 m and angular frequency 8 rad/s. What is its maximum acceleration?",
+    "options": [
+      "16 m/s²",
+      "0.00781 m/s²",
+      "32 m/s²",
+      "128 m/s²"
+    ],
+    "answer": "C",
+    "solution": "a_max = Aω² = 32 m/s²."
+  },
+  {
+    "id": "PHY-OW-1081",
+    "topic": "Oscillations & Waves",
+    "subtopic": "simple pendulum",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the time period of a simple pendulum of length 0.25 m? (Use g = 9.8 m/s² and π = 3.14.)",
+    "options": [
+      "0.502 s",
+      "2.01 s",
+      "39.3 s",
+      "1 s"
+    ],
+    "answer": "D",
+    "solution": "T = 2π√(L/g) = 2×3.14×√(0.25/9.8) = 1 s."
+  },
+  {
+    "id": "PHY-OW-1091",
+    "topic": "Oscillations & Waves",
+    "subtopic": "applied waves",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A child on a swing is pushed at the right moment each cycle so that the amplitude builds up. This is",
+    "options": [
+      "damping",
+      "resonance",
+      "beats",
+      "diffraction"
+    ],
+    "answer": "B",
+    "solution": "Standard result: the correct option is resonance."
+  },
+  {
+    "id": "PHY-OW-1092",
+    "topic": "Oscillations & Waves",
+    "subtopic": "SHM energy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A mass on a spring (k = 50 N/m) oscillates with amplitude 0.2 m. What is the total energy of the oscillation?",
+    "options": [
+      "1 J",
+      "0.5 J",
+      "5 J",
+      "2 J"
+    ],
+    "answer": "A",
+    "solution": "E = ½kA² = 1 J."
+  },
+  {
+    "id": "PHY-OW-1100",
+    "topic": "Oscillations & Waves",
+    "subtopic": "applied waves",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A guitar string is tightened and plucked again. The pitch of the note",
+    "options": [
+      "stays the same",
+      "becomes zero",
+      "rises",
+      "falls"
+    ],
+    "answer": "C",
+    "solution": "Standard result: the correct option is rises."
+  },
+  {
+    "id": "PHY-OW-1104",
+    "topic": "Oscillations & Waves",
+    "subtopic": "string wave speed",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A string of mass per unit length 0.01 kg/m is stretched with a tension of 144 N. What is the speed of a transverse wave on it?",
+    "options": [
+      "120 m/s",
+      "14400 m/s",
+      "1.44 m/s",
+      "240 m/s"
+    ],
+    "answer": "A",
+    "solution": "v = √(T/μ) = √(144/0.01) = 120 m/s."
+  },
+  {
+    "id": "PHY-OW-1106",
+    "topic": "Oscillations & Waves",
+    "subtopic": "organ pipes",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the fundamental frequency of a pipe closed at one end and 1 m long? (Speed of sound = 340 m/s.)",
+    "options": [
+      "85 Hz",
+      "170 Hz",
+      "340 Hz",
+      "42.5 Hz"
+    ],
+    "answer": "A",
+    "solution": "f₁ = v/4L = 340/(4×1) = 85 Hz."
+  },
+  {
+    "id": "PHY-OW-1112",
+    "topic": "Oscillations & Waves",
+    "subtopic": "string wave speed",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A string of mass per unit length 0.5 kg/m is stretched with a tension of 49 N. What is the speed of a transverse wave on it?",
+    "options": [
+      "24.5 m/s",
+      "9.9 m/s",
+      "19.8 m/s",
+      "4.95 m/s"
+    ],
+    "answer": "B",
+    "solution": "v = √(T/μ) = √(49/0.5) = 9.9 m/s."
+  },
+  {
+    "id": "PHY-OW-1113",
+    "topic": "Oscillations & Waves",
+    "subtopic": "SHM kinematics",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A particle executes SHM with amplitude 0.2 m and angular frequency 2 rad/s. What is its maximum acceleration?",
+    "options": [
+      "0.4 m/s²",
+      "20 m/s²",
+      "0.8 m/s²",
+      "0.05 m/s²"
+    ],
+    "answer": "C",
+    "solution": "a_max = Aω² = 0.8 m/s²."
+  },
+  {
+    "id": "PHY-OW-1114",
+    "topic": "Oscillations & Waves",
+    "subtopic": "SHM kinematics",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A particle executes SHM with amplitude 0.05 m and angular frequency 5 rad/s. What is its speed when its displacement from the mean position is 0.03 m?",
+    "options": [
+      "0.292 m/s",
+      "0.4 m/s",
+      "0.15 m/s",
+      "0.2 m/s"
+    ],
+    "answer": "D",
+    "solution": "v = ω√(A² − x²) = 0.2 m/s."
+  },
+  {
+    "id": "PHY-OW-1122",
+    "topic": "Oscillations & Waves",
+    "subtopic": "spring-mass SHM",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 1 kg mass attached to a spring of force constant 200 N/m executes simple harmonic motion. What is its frequency? (Use π = 3.14.)",
+    "options": [
+      "0.444 Hz",
+      "4.5 Hz",
+      "2.25 Hz",
+      "0.0113 Hz"
+    ],
+    "answer": "C",
+    "solution": "f = (1/2π)√(k/m) = 2.25 Hz."
+  },
+  {
+    "id": "PHY-OW-1124",
+    "topic": "Oscillations & Waves",
+    "subtopic": "speed of sound",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Using v = 331 + 0.6θ (θ in °C), what is the speed of sound in air at 25 °C?",
+    "options": [
+      "316 m/s",
+      "481 m/s",
+      "356 m/s",
+      "346 m/s"
+    ],
+    "answer": "D",
+    "solution": "v = 331 + 0.6×25 = 346 m/s."
+  },
+  {
+    "id": "PHY-OW-1127",
+    "topic": "Oscillations & Waves",
+    "subtopic": "applied waves",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "An earthquake produces both longitudinal (P) waves and transverse (S) waves. A seismograph first detects the",
+    "options": [
+      "P waves",
+      "surface waves",
+      "light waves",
+      "S waves"
+    ],
+    "answer": "A",
+    "solution": "Standard result: the correct option is P waves."
+  },
+  {
+    "id": "PHY-OW-1129",
+    "topic": "Oscillations & Waves",
+    "subtopic": "applied waves",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A wine glass shatters when a singer holds a note at its natural frequency. This is an example of",
+    "options": [
+      "resonance",
+      "refraction",
+      "the Doppler effect",
+      "interference"
+    ],
+    "answer": "A",
+    "solution": "Standard result: the correct option is resonance."
+  },
+  {
+    "id": "PHY-OW-1131",
+    "topic": "Oscillations & Waves",
+    "subtopic": "spring-mass SHM",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 1 kg mass attached to a spring of force constant 25 N/m executes simple harmonic motion. What is its frequency? (Use π = 3.14.)",
+    "options": [
+      "1.26 Hz",
+      "0.0318 Hz",
+      "0.796 Hz",
+      "0.398 Hz"
+    ],
+    "answer": "C",
+    "solution": "f = (1/2π)√(k/m) = 0.796 Hz."
+  },
+  {
+    "id": "PHY-OW-1132",
+    "topic": "Oscillations & Waves",
+    "subtopic": "SHM kinematics",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A particle executes SHM with amplitude 0.05 m and angular frequency 5 rad/s. What is its maximum acceleration?",
+    "options": [
+      "0.002 m/s²",
+      "1.25 m/s²",
+      "0.625 m/s²",
+      "0.25 m/s²"
+    ],
+    "answer": "B",
+    "solution": "a_max = Aω² = 1.25 m/s²."
+  }
+]

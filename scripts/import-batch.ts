@@ -74,13 +74,19 @@ for (const file of files) {
     .select("external_id")
     .in("external_id", questions.map((q) => q.external_id))
     .eq("is_current", true);
-  // Same question text already in the bank under another id = a duplicate.
+  // Same question text already in the bank under another id = a duplicate. Only new
+  // questions are checked: ones already in the bank (such as a solution rewrite) may share a
+  // stem with another old question that has different options.
   const ids = new Set(questions.map((q) => q.external_id));
-  const { data: sameText } = await db
-    .from("questions")
-    .select("external_id, question_text")
-    .in("question_text", questions.map((q) => q.question_text))
-    .eq("is_current", true);
+  const already = new Set((existing ?? []).map((r) => r.external_id));
+  const fresh = questions.filter((q) => !already.has(q.external_id));
+  const { data: sameText } = fresh.length
+    ? await db
+        .from("questions")
+        .select("external_id, question_text")
+        .in("question_text", fresh.map((q) => q.question_text))
+        .eq("is_current", true)
+    : { data: [] as { external_id: string; question_text: string }[] };
   const dupes = (sameText ?? []).filter((r) => !ids.has(r.external_id));
   if (dupes.length) {
     for (const d of dupes) console.error(`  ${file}: same question text as ${d.external_id}: ${d.question_text.slice(0, 80)}`);

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "MATH-DC-1220",
+    "topic": "Differential Calculus",
+    "subtopic": "Chain rule",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left[(2x-2)^{6}\\right]$.",
+    "options": [
+      "$13(2x-2)^{5}$",
+      "$6(2x-2)^{5}$",
+      "$-12(2x-2)^{5}$",
+      "$12(2x-2)^{5}$"
+    ],
+    "answer": "D",
+    "solution": "Chain rule: bring down the power, lower it by one, then multiply by the derivative of the inside.\n$6(2x-2)^{5}\\times(2)=12(2x-2)^{5}$."
+  },
+  {
+    "id": "MATH-DC-1223",
+    "topic": "Differential Calculus",
+    "subtopic": "Chain rule",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left[(2x+2)^{4}\\right]$.",
+    "options": [
+      "$-8(2x+2)^{3}$",
+      "$8(2x+2)^{3}$",
+      "$8(2x+2)^{4}$",
+      "$9(2x+2)^{3}$"
+    ],
+    "answer": "B",
+    "solution": "Chain rule: bring down the power, lower it by one, then multiply by the derivative of the inside.\n$4(2x+2)^{3}\\times(2)=8(2x+2)^{3}$."
+  },
+  {
+    "id": "MATH-FG-1011",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A shirt priced at Rs. 2500 is discounted by 25% and then a 5% sales tax is added to the discounted price. What is the final price?",
+    "options": [
+      "$\\dfrac{4}{7875}$",
+      "$\\dfrac{7863}{4}$",
+      "$\\dfrac{7879}{4}$",
+      "$\\dfrac{7875}{4}$"
+    ],
+    "answer": "D",
+    "solution": "After a 25% discount the price is $2500\\times\\dfrac{3}{4}=1875$.\nAdding 5% tax multiplies by $\\dfrac{21}{20}$: $1875\\times\\dfrac{21}{20}=\\dfrac{7875}{4}$ rupees.\n(The two percentages are applied one after the other, not added.)"
+  },
+  {
+    "id": "MATH-FG-1018",
+    "topic": "Functions & Graphs",
+    "subtopic": "Piecewise and absolute value functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Let $f(x)=\\begin{cases}x^2,&x<0\\\\ 2x+3,&x\\ge0\\end{cases}$. Find $f(-3)$.",
+    "options": [
+      "$8$",
+      "$6$",
+      "$9$",
+      "$12$"
+    ],
+    "answer": "C",
+    "solution": "A piecewise function uses the rule whose condition the input satisfies. Since $-3<0$, use the first rule, $x^2$.\n$f(-3)=(-3)^2=9$."
+  },
+  {
+    "id": "MATH-FG-1023",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A shirt priced at Rs. 5000 is discounted by 10% and then a 5% sales tax is added to the discounted price. What is the final price?",
+    "options": [
+      "$14175$",
+      "$4728$",
+      "$4726$",
+      "$4725$"
+    ],
+    "answer": "D",
+    "solution": "After a 10% discount the price is $5000\\times\\dfrac{9}{10}=4500$.\nAdding 5% tax multiplies by $\\dfrac{21}{20}$: $4500\\times\\dfrac{21}{20}=4725$ rupees.\n(The two percentages are applied one after the other, not added.)"
+  }
+]

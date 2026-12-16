@@ -1,0 +1,482 @@
+[
+  {
+    "id": "MATH-MB-2061",
+    "topic": "Matric Basics",
+    "subtopic": "Speed, distance and time",
+    "difficulty": "easy",
+    "style": "Applied / word problem",
+    "question": "A car travels $150$ km in $2\\tfrac12$ hours. What is its average speed?",
+    "options": [
+      "$75$ km/h",
+      "$60$ km/h",
+      "$50$ km/h",
+      "$375$ km/h"
+    ],
+    "answer": "B",
+    "solution": "Speed $=\\dfrac{\\text{distance}}{\\text{time}}=\\dfrac{150}{2.5}=60$ km/h.\n($75$ divides by 2 hours only; $375$ multiplies instead of dividing.)"
+  },
+  {
+    "id": "MATH-MB-2062",
+    "topic": "Matric Basics",
+    "subtopic": "Average speed",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A cyclist rides $30$ km at $15$ km/h and then another $30$ km at $10$ km/h. What is the average speed for the whole journey?",
+    "options": [
+      "$12$ km/h",
+      "$12.5$ km/h",
+      "$25$ km/h",
+      "$11$ km/h"
+    ],
+    "answer": "A",
+    "solution": "Times: $\\dfrac{30}{15}=2$ h and $\\dfrac{30}{10}=3$ h, so $60$ km in $5$ h.\nAverage speed $=\\dfrac{60}{5}=12$ km/h. ($12.5$ is the plain average of the speeds, which is wrong when the times differ.)"
+  },
+  {
+    "id": "MATH-MB-2063",
+    "topic": "Matric Basics",
+    "subtopic": "Relative speed",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Two trains start at the same time from towns $300$ km apart and move towards each other at $70$ km/h and $80$ km/h. After how long do they meet?",
+    "options": [
+      "$3$ hours",
+      "$30$ hours",
+      "$4$ hours",
+      "$2$ hours"
+    ],
+    "answer": "D",
+    "solution": "Moving towards each other, the gap closes at $70+80=150$ km/h.\nTime $=\\dfrac{300}{150}=2$ hours. ($30$ h uses the difference of speeds, as if they moved the same way.)"
+  },
+  {
+    "id": "MATH-MB-2064",
+    "topic": "Matric Basics",
+    "subtopic": "Unit conversion",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "Convert $72$ km/h into m/s.",
+    "options": [
+      "$72$ m/s",
+      "$259.2$ m/s",
+      "$20$ m/s",
+      "$7.2$ m/s"
+    ],
+    "answer": "C",
+    "solution": "$1$ km/h $=\\dfrac{1000}{3600}=\\dfrac{5}{18}$ m/s.\n$72\\times\\dfrac{5}{18}=20$ m/s. ($259.2$ multiplies by $\\dfrac{18}{5}$ instead.)"
+  },
+  {
+    "id": "MATH-MB-2065",
+    "topic": "Matric Basics",
+    "subtopic": "Age problems",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "A father is now $3$ times as old as his son. In $12$ years he will be twice as old as his son. How old is the son now?",
+    "options": [
+      "$24$",
+      "$12$",
+      "$36$",
+      "$6$"
+    ],
+    "answer": "B",
+    "solution": "Let the son be $x$, the father $3x$. In 12 years: $3x+12=2(x+12)$.\n$3x+12=2x+24$, so $x=12$. (The father is $36$.)"
+  },
+  {
+    "id": "MATH-MB-2066",
+    "topic": "Matric Basics",
+    "subtopic": "Number problems",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "The sum of two numbers is $50$ and their difference is $14$. What is the larger number?",
+    "options": [
+      "$32$",
+      "$18$",
+      "$36$",
+      "$25$"
+    ],
+    "answer": "A",
+    "solution": "Adding the two equations: $2L=50+14=64$, so $L=32$.\nThe smaller one is $50-32=18$."
+  },
+  {
+    "id": "MATH-MB-2067",
+    "topic": "Matric Basics",
+    "subtopic": "Mixtures",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "How many litres of water must be added to $20$ litres of a $30\\%$ salt solution to make it a $20\\%$ solution?",
+    "options": [
+      "$5$ L",
+      "$20$ L",
+      "$6$ L",
+      "$10$ L"
+    ],
+    "answer": "D",
+    "solution": "Salt stays the same: $0.3\\times20=6$ L of salt.\nFor $20\\%$: total $=\\dfrac{6}{0.2}=30$ L, so add $30-20=10$ L of water."
+  },
+  {
+    "id": "MATH-MB-2068",
+    "topic": "Matric Basics",
+    "subtopic": "Discount",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A shirt marked at Rs $1200$ is sold at a $15\\%$ discount. What is the selling price?",
+    "options": [
+      "Rs $1015$",
+      "Rs $1380$",
+      "Rs $1020$",
+      "Rs $180$"
+    ],
+    "answer": "C",
+    "solution": "Discount $=15\\%$ of $1200=180$.\nSelling price $=1200-180=1020$. ($180$ is the discount itself.)"
+  },
+  {
+    "id": "MATH-MB-2069",
+    "topic": "Matric Basics",
+    "subtopic": "Reverse percentages",
+    "difficulty": "hard",
+    "style": "Reverse / find the value",
+    "question": "After a $20\\%$ increase, the price of a book is Rs $600$. What was the price before the increase?",
+    "options": [
+      "Rs $480$",
+      "Rs $500$",
+      "Rs $580$",
+      "Rs $720$"
+    ],
+    "answer": "B",
+    "solution": "New price $=1.2\\times$ old price, so old price $=\\dfrac{600}{1.2}=500$.\n($480$ wrongly takes $20\\%$ off the new price.)"
+  },
+  {
+    "id": "MATH-MB-2070",
+    "topic": "Matric Basics",
+    "subtopic": "Percentage error",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "A length of $50$ cm is measured as $48$ cm. What is the percentage error?",
+    "options": [
+      "$4\\%$",
+      "$2\\%$",
+      "$4.17\\%$",
+      "$96\\%$"
+    ],
+    "answer": "A",
+    "solution": "Percentage error $=\\dfrac{|\\text{measured}-\\text{true}|}{\\text{true}}\\times100=\\dfrac{2}{50}\\times100=4\\%$.\n($4.17\\%$ divides by the measured value instead of the true value.)"
+  },
+  {
+    "id": "MATH-MB-2071",
+    "topic": "Matric Basics",
+    "subtopic": "Coordinate geometry: distance",
+    "difficulty": "easy",
+    "style": "Formula application",
+    "question": "Find the distance between the points $(1,2)$ and $(7,10)$.",
+    "options": [
+      "$14$",
+      "$100$",
+      "$8$",
+      "$10$"
+    ],
+    "answer": "D",
+    "solution": "$d=\\sqrt{(7-1)^2+(10-2)^2}=\\sqrt{36+64}=\\sqrt{100}=10$.\n($14$ just adds $6+8$.)"
+  },
+  {
+    "id": "MATH-MB-2072",
+    "topic": "Matric Basics",
+    "subtopic": "Coordinate geometry: slope",
+    "difficulty": "easy",
+    "style": "Formula application",
+    "question": "Find the slope of the line through $(2,3)$ and $(6,11)$.",
+    "options": [
+      "$\\dfrac12$",
+      "$4$",
+      "$2$",
+      "$-2$"
+    ],
+    "answer": "C",
+    "solution": "$m=\\dfrac{y_2-y_1}{x_2-x_1}=\\dfrac{11-3}{6-2}=\\dfrac84=2$.\n($\\dfrac12$ divides $x$-change by $y$-change.)"
+  },
+  {
+    "id": "MATH-MB-2073",
+    "topic": "Matric Basics",
+    "subtopic": "Trigonometric ratios",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "In a right-angled triangle, the side opposite angle $\\theta$ is $5$ and the hypotenuse is $13$. Find $\\tan\\theta$.",
+    "options": [
+      "$\\dfrac{5}{13}$",
+      "$\\dfrac{5}{12}$",
+      "$\\dfrac{12}{13}$",
+      "$\\dfrac{12}{5}$"
+    ],
+    "answer": "B",
+    "solution": "Adjacent side $=\\sqrt{13^2-5^2}=\\sqrt{144}=12$.\n$\\tan\\theta=\\dfrac{\\text{opposite}}{\\text{adjacent}}=\\dfrac{5}{12}$. ($\\dfrac{5}{13}$ is $\\sin\\theta$.)"
+  },
+  {
+    "id": "MATH-MB-2074",
+    "topic": "Matric Basics",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "From a point $20$ m from the foot of a tower on level ground, the angle of elevation of the top is $45^\\circ$. How tall is the tower?",
+    "options": [
+      "$20$ m",
+      "$20\\sqrt2$ m",
+      "$10$ m",
+      "$\\dfrac{20}{\\sqrt3}$ m"
+    ],
+    "answer": "A",
+    "solution": "$\\tan45^\\circ=\\dfrac{h}{20}$ and $\\tan45^\\circ=1$, so $h=20$ m.\n($20\\sqrt2$ m is the line-of-sight distance to the top.)"
+  },
+  {
+    "id": "MATH-MB-2075",
+    "topic": "Matric Basics",
+    "subtopic": "Mensuration: trapezium",
+    "difficulty": "easy",
+    "style": "Formula application",
+    "question": "A trapezium has parallel sides of $8$ cm and $12$ cm, and the distance between them is $5$ cm. Find its area.",
+    "options": [
+      "$100$ cm$^2$",
+      "$480$ cm$^2$",
+      "$25$ cm$^2$",
+      "$50$ cm$^2$"
+    ],
+    "answer": "D",
+    "solution": "Area $=\\dfrac12(a+b)h=\\dfrac12(8+12)(5)=50$ cm$^2$.\n($100$ forgets the $\\dfrac12$.)"
+  },
+  {
+    "id": "MATH-MB-2076",
+    "topic": "Matric Basics",
+    "subtopic": "Mensuration: cube",
+    "difficulty": "medium",
+    "style": "Reverse / find the value",
+    "question": "The total surface area of a cube is $150$ cm$^2$. Find its volume.",
+    "options": [
+      "$25$ cm$^3$",
+      "$150$ cm$^3$",
+      "$125$ cm$^3$",
+      "$216$ cm$^3$"
+    ],
+    "answer": "C",
+    "solution": "Surface area $=6a^2=150$, so $a^2=25$ and $a=5$ cm.\nVolume $=a^3=125$ cm$^3$."
+  },
+  {
+    "id": "MATH-MB-2077",
+    "topic": "Matric Basics",
+    "subtopic": "Scaling areas and volumes",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "Every edge of a cube is doubled. By what factor does its volume increase?",
+    "options": [
+      "$2$",
+      "$8$",
+      "$4$",
+      "$6$"
+    ],
+    "answer": "B",
+    "solution": "Volume $=a^3$. With edge $2a$: $(2a)^3=8a^3$, so the volume becomes $8$ times as large.\n(The surface area becomes $4$ times as large.)"
+  },
+  {
+    "id": "MATH-MB-2078",
+    "topic": "Matric Basics",
+    "subtopic": "Mensuration: rectangle",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "A rectangle has a perimeter of $34$ cm and a length of $12$ cm. Find the length of its diagonal.",
+    "options": [
+      "$13$ cm",
+      "$17$ cm",
+      "$\\sqrt{119}$ cm",
+      "$22$ cm"
+    ],
+    "answer": "A",
+    "solution": "$2(12+w)=34$, so $w=5$ cm.\nDiagonal $=\\sqrt{12^2+5^2}=\\sqrt{169}=13$ cm."
+  },
+  {
+    "id": "MATH-MB-2079",
+    "topic": "Matric Basics",
+    "subtopic": "Angles in parallel lines",
+    "difficulty": "easy",
+    "style": "Conceptual",
+    "question": "Two parallel lines are cut by a transversal. One of the co-interior (same-side interior) angles is $65^\\circ$. What is the other?",
+    "options": [
+      "$65^\\circ$",
+      "$25^\\circ$",
+      "$295^\\circ$",
+      "$115^\\circ$"
+    ],
+    "answer": "D",
+    "solution": "Co-interior angles add up to $180^\\circ$: $180^\\circ-65^\\circ=115^\\circ$.\n(Alternate angles, not co-interior ones, are equal.)"
+  },
+  {
+    "id": "MATH-MB-2080",
+    "topic": "Matric Basics",
+    "subtopic": "Triangles: angle ratio",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "The angles of a triangle are in the ratio $2:3:4$. What is the largest angle?",
+    "options": [
+      "$90^\\circ$",
+      "$60^\\circ$",
+      "$80^\\circ$",
+      "$40^\\circ$"
+    ],
+    "answer": "C",
+    "solution": "$2x+3x+4x=180^\\circ$, so $9x=180^\\circ$ and $x=20^\\circ$.\nLargest $=4x=80^\\circ$."
+  },
+  {
+    "id": "MATH-MB-2081",
+    "topic": "Matric Basics",
+    "subtopic": "Remainder theorem",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Find the remainder when $x^3-2x^2+5$ is divided by $x+1$.",
+    "options": [
+      "$4$",
+      "$2$",
+      "$8$",
+      "$5$"
+    ],
+    "answer": "B",
+    "solution": "By the remainder theorem, substitute $x=-1$: $(-1)^3-2(-1)^2+5=-1-2+5=2$.\n($4$ uses $x=1$, the root of $x-1$.)"
+  },
+  {
+    "id": "MATH-MB-2082",
+    "topic": "Matric Basics",
+    "subtopic": "Factor theorem",
+    "difficulty": "hard",
+    "style": "Reverse / find the parameter",
+    "question": "If $x-2$ is a factor of $x^3+kx^2-4x+4$, find $k$.",
+    "options": [
+      "$-1$",
+      "$1$",
+      "$2$",
+      "$-2$"
+    ],
+    "answer": "A",
+    "solution": "Factor theorem: $p(2)=0$. $8+4k-8+4=0$, so $4k=-4$ and $k=-1$."
+  },
+  {
+    "id": "MATH-MB-2083",
+    "topic": "Matric Basics",
+    "subtopic": "Square of a binomial",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "If $x+\\dfrac1x=4$, find $x^2+\\dfrac{1}{x^2}$.",
+    "options": [
+      "$16$",
+      "$18$",
+      "$12$",
+      "$14$"
+    ],
+    "answer": "D",
+    "solution": "Square both sides: $x^2+2+\\dfrac{1}{x^2}=16$.\nSo $x^2+\\dfrac{1}{x^2}=16-2=14$. ($16$ forgets the middle term $2$.)"
+  },
+  {
+    "id": "MATH-MB-2084",
+    "topic": "Matric Basics",
+    "subtopic": "Cube identities",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "If $a-b=3$ and $ab=10$, find $a^3-b^3$.",
+    "options": [
+      "$27$",
+      "$57$",
+      "$117$",
+      "$63$"
+    ],
+    "answer": "C",
+    "solution": "$a^3-b^3=(a-b)^3+3ab(a-b)=27+3(10)(3)=27+90=117$.\n(Check: $a=5,\\ b=2$ gives $125-8=117$ ✓. $57$ forgets the factor 3 in $3ab$.)"
+  },
+  {
+    "id": "MATH-MB-2085",
+    "topic": "Matric Basics",
+    "subtopic": "Ratio and proportion",
+    "difficulty": "medium",
+    "style": "Proportional reasoning",
+    "question": "Rs $9000$ is shared among A, B and C in the ratio $2:3:4$. How much does C get?",
+    "options": [
+      "Rs $3000$",
+      "Rs $4000$",
+      "Rs $2000$",
+      "Rs $4500$"
+    ],
+    "answer": "B",
+    "solution": "Total parts $=2+3+4=9$, so one part is Rs $1000$.\nC gets $4$ parts $=$ Rs $4000$."
+  },
+  {
+    "id": "MATH-MB-2086",
+    "topic": "Matric Basics",
+    "subtopic": "Mean of combined groups",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A class has $20$ boys with an average mark of $60$ and $30$ girls with an average mark of $70$. What is the average mark of the whole class?",
+    "options": [
+      "$66$",
+      "$65$",
+      "$64$",
+      "$68$"
+    ],
+    "answer": "A",
+    "solution": "Total marks $=20(60)+30(70)=1200+2100=3300$ for $50$ students.\nAverage $=\\dfrac{3300}{50}=66$. ($65$ ignores that there are more girls.)"
+  },
+  {
+    "id": "MATH-MB-2087",
+    "topic": "Matric Basics",
+    "subtopic": "Statistics: range",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "Find the range of the data $12, 7, 19, 3, 15$.",
+    "options": [
+      "$19$",
+      "$12$",
+      "$11.2$",
+      "$16$"
+    ],
+    "answer": "D",
+    "solution": "Range $=$ largest $-$ smallest $=19-3=16$.\n($11.2$ is the mean.)"
+  },
+  {
+    "id": "MATH-MB-2088",
+    "topic": "Matric Basics",
+    "subtopic": "Changing the mean",
+    "difficulty": "hard",
+    "style": "Reverse / find the value",
+    "question": "The mean of $5$ numbers is $12$. When one number is removed, the mean of the remaining $4$ is $10$. Which number was removed?",
+    "options": [
+      "$2$",
+      "$12$",
+      "$20$",
+      "$22$"
+    ],
+    "answer": "C",
+    "solution": "Total of 5 numbers $=5\\times12=60$; total of the remaining 4 $=4\\times10=40$.\nRemoved number $=60-40=20$."
+  },
+  {
+    "id": "MATH-MB-2089",
+    "topic": "Matric Basics",
+    "subtopic": "Linear equations",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Solve $\\dfrac{x}{3}+\\dfrac{x}{4}=7$.",
+    "options": [
+      "$7$",
+      "$12$",
+      "$\\dfrac{49}{12}$",
+      "$84$"
+    ],
+    "answer": "B",
+    "solution": "Multiply by $12$: $4x+3x=84$, so $7x=84$ and $x=12$."
+  },
+  {
+    "id": "MATH-MB-2090",
+    "topic": "Matric Basics",
+    "subtopic": "Quadratic word problems",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "The length of a rectangular field is $5$ m more than its width, and its area is $84$ m$^2$. Find its width.",
+    "options": [
+      "$7$ m",
+      "$12$ m",
+      "$9$ m",
+      "$6$ m"
+    ],
+    "answer": "A",
+    "solution": "$w(w+5)=84$, so $w^2+5w-84=0$ and $(w+12)(w-7)=0$.\nWidth cannot be negative: $w=7$ m (length $12$ m)."
+  }
+]

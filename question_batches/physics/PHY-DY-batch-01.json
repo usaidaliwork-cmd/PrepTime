@@ -1,0 +1,482 @@
+[
+  {
+    "id": "PHY-DY-2001",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "F = ma",
+    "difficulty": "easy",
+    "style": "Numerical calculation",
+    "question": "What net force gives a 5 kg trolley an acceleration of 2 m/s²?",
+    "options": [
+      "2.5 N",
+      "10 N",
+      "7 N",
+      "0.4 N"
+    ],
+    "answer": "B",
+    "solution": "Newton's second law: F = ma.\nF = 5 × 2 = 10 N."
+  },
+  {
+    "id": "PHY-DY-2002",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "momentum",
+    "difficulty": "easy",
+    "style": "Numerical calculation",
+    "question": "What is the momentum of a 2 kg ball moving at 5 m/s?",
+    "options": [
+      "10 kg m/s",
+      "25 kg m/s",
+      "2.5 kg m/s",
+      "50 kg m/s"
+    ],
+    "answer": "A",
+    "solution": "Momentum p = mv.\np = 2 × 5 = 10 kg m/s. (25 is the kinetic energy ½mv² in joules.)"
+  },
+  {
+    "id": "PHY-DY-2003",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "impulse",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A force of 50 N acts on a ball for 0.2 s. What impulse does it give the ball?",
+    "options": [
+      "250 N s",
+      "0.004 N s",
+      "50.2 N s",
+      "10 N s"
+    ],
+    "answer": "D",
+    "solution": "Impulse = force × time = change in momentum.\nJ = 50 × 0.2 = 10 N s."
+  },
+  {
+    "id": "PHY-DY-2004",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "change in momentum on rebound",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A 0.2 kg ball hits a wall at 20 m/s and bounces straight back at 20 m/s. What is the size of its change in momentum?",
+    "options": [
+      "0 kg m/s",
+      "4 kg m/s",
+      "8 kg m/s",
+      "40 kg m/s"
+    ],
+    "answer": "C",
+    "solution": "Take the incoming direction as positive: p₁ = 0.2 × 20 = +4, p₂ = 0.2 × (−20) = −4 kg m/s.\nΔp = −4 − 4 = −8 kg m/s, size 8 kg m/s.\n(0 forgets that momentum is a vector and the direction reversed.)"
+  },
+  {
+    "id": "PHY-DY-2005",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "lift (elevator)",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 60 kg man stands in a lift accelerating upward at 2 m/s². What force does the floor push on him with? (g = 10 m/s²)",
+    "options": [
+      "600 N",
+      "720 N",
+      "480 N",
+      "120 N"
+    ],
+    "answer": "B",
+    "solution": "Net upward force = ma: N − mg = ma.\nN = m(g + a) = 60 × 12 = 720 N. He feels heavier."
+  },
+  {
+    "id": "PHY-DY-2006",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "lift (elevator)",
+    "difficulty": "hard",
+    "style": "Reverse / find the value",
+    "question": "A 50 kg girl stands on a weighing scale in a lift. The scale reads 400 N. Which describes the lift's motion? (g = 10 m/s²)",
+    "options": [
+      "accelerating downward at 2 m/s²",
+      "accelerating upward at 2 m/s²",
+      "moving at constant speed",
+      "falling freely"
+    ],
+    "answer": "A",
+    "solution": "Her true weight is 50 × 10 = 500 N, but the scale reads less: the net force is downward.\nmg − N = ma ⇒ 500 − 400 = 50a ⇒ a = 2 m/s² downward.\n(At constant speed the scale would read 500 N; in free fall, 0.)"
+  },
+  {
+    "id": "PHY-DY-2007",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "connected bodies",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Blocks of 3 kg and 2 kg touch each other on a smooth table. A 10 N horizontal force pushes the 3 kg block, which pushes the 2 kg block. What force does the 3 kg block exert on the 2 kg block?",
+    "options": [
+      "6 N",
+      "10 N",
+      "5 N",
+      "4 N"
+    ],
+    "answer": "D",
+    "solution": "Both move together: a = 10 ÷ (3 + 2) = 2 m/s².\nThe only horizontal force on the 2 kg block is the push from the 3 kg block: F = 2 × 2 = 4 N.\n(6 N is the net force on the 3 kg block.)"
+  },
+  {
+    "id": "PHY-DY-2008",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "Atwood machine",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Masses of 3 kg and 2 kg hang on either side of a light string over a smooth pulley. What is their acceleration? (g = 10 m/s²)",
+    "options": [
+      "10 m/s²",
+      "5 m/s²",
+      "2 m/s²",
+      "3.3 m/s²"
+    ],
+    "answer": "C",
+    "solution": "Net driving force = (3 − 2)g = 10 N; total mass moved = 3 + 2 = 5 kg.\na = 10 ÷ 5 = 2 m/s²."
+  },
+  {
+    "id": "PHY-DY-2009",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "Atwood machine",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Masses of 3 kg and 2 kg hang on either side of a light string over a smooth pulley. What is the tension in the string? (g = 10 m/s²)",
+    "options": [
+      "20 N",
+      "24 N",
+      "30 N",
+      "50 N"
+    ],
+    "answer": "B",
+    "solution": "The acceleration is a = (3 − 2)g/5 = 2 m/s².\nFor the 2 kg mass going up: T − 20 = 2 × 2 ⇒ T = 24 N.\n(Check with the 3 kg mass going down: 30 − T = 3 × 2 ⇒ T = 24 N ✓.)"
+  },
+  {
+    "id": "PHY-DY-2010",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "friction",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 10 kg box slides across a floor where the coefficient of kinetic friction is 0.3. What is the friction force on it? (g = 10 m/s²)",
+    "options": [
+      "30 N",
+      "3 N",
+      "100 N",
+      "33 N"
+    ],
+    "answer": "A",
+    "solution": "On a level floor the normal force N = mg = 100 N.\nFriction f = μN = 0.3 × 100 = 30 N."
+  },
+  {
+    "id": "PHY-DY-2011",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "friction",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A 10 kg box is pushed across a floor with a horizontal force of 50 N. The coefficient of kinetic friction is 0.3. What is its acceleration? (g = 10 m/s²)",
+    "options": [
+      "5 m/s²",
+      "8 m/s²",
+      "3 m/s²",
+      "2 m/s²"
+    ],
+    "answer": "D",
+    "solution": "Friction f = μmg = 0.3 × 100 = 30 N.\nNet force = 50 − 30 = 20 N, so a = 20 ÷ 10 = 2 m/s². (5 m/s² ignores friction.)"
+  },
+  {
+    "id": "PHY-DY-2012",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "inclined plane",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A block slides down a smooth (frictionless) slope inclined at 30° to the horizontal. What is its acceleration? (g = 10 m/s²)",
+    "options": [
+      "10 m/s²",
+      "8.7 m/s²",
+      "5 m/s²",
+      "0 m/s²"
+    ],
+    "answer": "C",
+    "solution": "Only the component of weight along the slope accelerates it: mg sin θ.\na = g sin 30° = 10 × 0.5 = 5 m/s². The mass cancels. (8.7 m/s² uses cos instead of sin.)"
+  },
+  {
+    "id": "PHY-DY-2013",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "friction on a slope",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A block just stays at rest on a rough slope inclined at 30°. What is the least coefficient of static friction needed?",
+    "options": [
+      "√3",
+      "1/√3",
+      "1/2",
+      "√3/2"
+    ],
+    "answer": "B",
+    "solution": "Along the slope: friction μmg cos θ must balance mg sin θ.\nμ = tan θ = tan 30° = 1/√3 (about 0.58). The mass cancels."
+  },
+  {
+    "id": "PHY-DY-2014",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "recoil",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 4 kg rifle fires a 20 g bullet at 400 m/s. What is the rifle's recoil speed?",
+    "options": [
+      "2 m/s",
+      "20 m/s",
+      "0.2 m/s",
+      "8 m/s"
+    ],
+    "answer": "A",
+    "solution": "Total momentum is zero before firing, so it stays zero: 4V = 0.02 × 400 = 8.\nV = 8 ÷ 4 = 2 m/s, backward. (20 m/s uses 20 instead of 0.02 kg for 20 g.)"
+  },
+  {
+    "id": "PHY-DY-2015",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "inelastic collision",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A 2 kg trolley moving at 6 m/s hits a stationary 1 kg trolley and they stick together. What is their common speed?",
+    "options": [
+      "6 m/s",
+      "3 m/s",
+      "2 m/s",
+      "4 m/s"
+    ],
+    "answer": "D",
+    "solution": "Momentum is conserved: 2 × 6 + 1 × 0 = (2 + 1)v.\nv = 12 ÷ 3 = 4 m/s."
+  },
+  {
+    "id": "PHY-DY-2016",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "energy lost in a collision",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A 2 kg trolley moving at 6 m/s hits a stationary 1 kg trolley and they stick together. How much kinetic energy is lost?",
+    "options": [
+      "24 J",
+      "36 J",
+      "12 J",
+      "0 J"
+    ],
+    "answer": "C",
+    "solution": "Common speed: v = (2 × 6) ÷ 3 = 4 m/s.\nKE before = ½ × 2 × 36 = 36 J; KE after = ½ × 3 × 16 = 24 J.\nLoss = 36 − 24 = 12 J (turned into heat and sound). 24 J is what remains."
+  },
+  {
+    "id": "PHY-DY-2017",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "elastic collision",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "A ball moving at speed v makes a head-on elastic collision with an identical ball at rest. After the collision",
+    "options": [
+      "both move at v/2",
+      "the first ball stops and the second moves at v",
+      "the first ball bounces back at v",
+      "both stop"
+    ],
+    "answer": "B",
+    "solution": "For equal masses in a head-on elastic collision, both momentum and kinetic energy are conserved, and the balls exchange velocities.\nSo the first stops and the second moves off at v. (Both at v/2 keeps momentum but loses half the KE, so it is not elastic.)"
+  },
+  {
+    "id": "PHY-DY-2018",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "Newton's third law",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "Why do the action and reaction forces of Newton's third law never cancel each other?",
+    "options": [
+      "they act on different bodies",
+      "they are of different sizes",
+      "they act in the same direction",
+      "one of them is always friction"
+    ],
+    "answer": "A",
+    "solution": "Action and reaction are equal and opposite, but each acts on a different body.\nForces cancel only when they act on the same body, so a pair never cancels."
+  },
+  {
+    "id": "PHY-DY-2019",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "inertia",
+    "difficulty": "easy",
+    "style": "Conceptual",
+    "question": "The inertia of a body depends on its",
+    "options": [
+      "speed",
+      "shape",
+      "colour",
+      "mass"
+    ],
+    "answer": "D",
+    "solution": "Inertia is a body's resistance to a change in its motion.\nMass is the measure of inertia: the bigger the mass, the harder it is to speed up or stop."
+  },
+  {
+    "id": "PHY-DY-2020",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "force-time graph",
+    "difficulty": "medium",
+    "style": "Graph-based",
+    "question": "The force on a ball rises steadily from 0 to 10 N and falls back to 0 in a total of 4 s, forming a triangle on a force-time graph. What impulse does the ball receive?",
+    "options": [
+      "40 N s",
+      "10 N s",
+      "20 N s",
+      "2.5 N s"
+    ],
+    "answer": "C",
+    "solution": "Impulse is the area under a force-time graph.\nTriangle area = ½ × 4 × 10 = 20 N s. (40 N s forgets the ½.)"
+  },
+  {
+    "id": "PHY-DY-2021",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "momentum and kinetic energy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 2 kg body has 100 J of kinetic energy. What is its momentum?",
+    "options": [
+      "10 kg m/s",
+      "20 kg m/s",
+      "200 kg m/s",
+      "40 kg m/s"
+    ],
+    "answer": "B",
+    "solution": "KE = p²/(2m), so p = √(2m × KE).\np = √(2 × 2 × 100) = √400 = 20 kg m/s. (Check: v = 10 m/s, so p = 2 × 10 ✓.)"
+  },
+  {
+    "id": "PHY-DY-2022",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "momentum and kinetic energy",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "Two bodies of masses 1 kg and 4 kg have the same kinetic energy. What is the ratio of their momenta?",
+    "options": [
+      "1 : 2",
+      "1 : 4",
+      "2 : 1",
+      "1 : 16"
+    ],
+    "answer": "A",
+    "solution": "p = √(2mE). With the same E, p ∝ √m.\np₁ : p₂ = √1 : √4 = 1 : 2."
+  },
+  {
+    "id": "PHY-DY-2023",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "momentum and kinetic energy",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "Two bodies of masses 1 kg and 4 kg have the same momentum. What is the ratio of their kinetic energies?",
+    "options": [
+      "1 : 4",
+      "2 : 1",
+      "1 : 1",
+      "4 : 1"
+    ],
+    "answer": "D",
+    "solution": "KE = p²/(2m). With the same p, KE ∝ 1/m.\nKE₁ : KE₂ = 1/1 : 1/4 = 4 : 1. The lighter body has more kinetic energy."
+  },
+  {
+    "id": "PHY-DY-2024",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "rocket propulsion",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "A rocket can accelerate in empty space, where there is no air to push against, because of",
+    "options": [
+      "conservation of mass",
+      "Newton's first law only",
+      "conservation of momentum",
+      "air resistance"
+    ],
+    "answer": "C",
+    "solution": "The rocket pushes exhaust gas backward at high speed; the gas pushes the rocket forward.\nTotal momentum stays constant, so the rocket gains forward momentum equal to the backward momentum of the gas. No air is needed."
+  },
+  {
+    "id": "PHY-DY-2025",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "impulse and momentum",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A steady 4 N force acts on a 2 kg body at rest for 3 s. What speed does the body reach?",
+    "options": [
+      "24 m/s",
+      "6 m/s",
+      "1.5 m/s",
+      "12 m/s"
+    ],
+    "answer": "B",
+    "solution": "Impulse = change in momentum: Ft = mv.\n4 × 3 = 2v ⇒ v = 6 m/s."
+  },
+  {
+    "id": "PHY-DY-2026",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "explosion",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 3 kg shell at rest explodes into two pieces of 1 kg and 2 kg. The 1 kg piece flies off at 10 m/s. What is the velocity of the 2 kg piece?",
+    "options": [
+      "5 m/s in the opposite direction",
+      "10 m/s in the opposite direction",
+      "5 m/s in the same direction",
+      "20 m/s in the opposite direction"
+    ],
+    "answer": "A",
+    "solution": "Momentum before = 0, so the pieces' momenta cancel: 1 × 10 = 2 × v.\nv = 5 m/s, opposite to the 1 kg piece."
+  },
+  {
+    "id": "PHY-DY-2027",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "force from a stream",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A hose sends 2 kg of water per second horizontally at 10 m/s onto a wall, where the water stops. What force does the water exert on the wall?",
+    "options": [
+      "5 N",
+      "200 N",
+      "10 N",
+      "20 N"
+    ],
+    "answer": "D",
+    "solution": "Force = rate of change of momentum.\nEach second 2 kg of water loses 2 × 10 = 20 kg m/s of momentum, so F = 20 N."
+  },
+  {
+    "id": "PHY-DY-2028",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "lift (elevator)",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "The cable of a lift breaks and the lift falls freely. What does a weighing scale inside it read for a passenger?",
+    "options": [
+      "the passenger's normal weight",
+      "twice the normal weight",
+      "zero",
+      "half the normal weight"
+    ],
+    "answer": "C",
+    "solution": "In free fall the passenger and the scale both accelerate at g.\nN = m(g − a) = m(g − g) = 0, so the scale reads zero: the passenger feels weightless."
+  },
+  {
+    "id": "PHY-DY-2029",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "units",
+    "difficulty": "easy",
+    "style": "Formula recall",
+    "question": "The unit N s (newton second) is a unit of",
+    "options": [
+      "power",
+      "impulse",
+      "work",
+      "pressure"
+    ],
+    "answer": "B",
+    "solution": "Impulse = force × time, so its unit is N s.\nIt equals kg m s⁻¹, the unit of momentum, since impulse is a change in momentum."
+  },
+  {
+    "id": "PHY-DY-2030",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "connected bodies",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A 4 kg block on a smooth table is joined by a string over a pulley at the edge to a 1 kg block hanging freely. What is the acceleration of the system? (g = 10 m/s²)",
+    "options": [
+      "2 m/s²",
+      "2.5 m/s²",
+      "10 m/s²",
+      "8 m/s²"
+    ],
+    "answer": "A",
+    "solution": "Only the hanging weight drives the system: 1 × 10 = 10 N.\nTotal mass moved = 4 + 1 = 5 kg, so a = 10 ÷ 5 = 2 m/s². (2.5 m/s² divides by the 4 kg only.)"
+  }
+]

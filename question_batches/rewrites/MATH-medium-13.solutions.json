@@ -1,0 +1,8 @@
+{
+  "MATH-FG-1074": "After a 20% discount the price is $2000\\times\\dfrac{4}{5}=1600$.\nAdding 10% tax multiplies by $\\dfrac{11}{10}$: $1600\\times\\dfrac{11}{10}=1760$ rupees.\n(The two percentages are applied one after the other, not added.)",
+  "MATH-FG-1079": "Since $x^2\\ge0$, $7-x^2\\le7$, with equality at $x=0$.\nAs $|x|$ grows, $f(x)$ falls without limit, so the range is $(-\\infty,7]$.",
+  "MATH-FG-1084": "After a 25% discount the price is $1000\\times\\dfrac{3}{4}=750$.\nAdding 5% tax multiplies by $\\dfrac{21}{20}$: $750\\times\\dfrac{21}{20}=\\dfrac{1575}{2}$ rupees.\n(The two percentages are applied one after the other, not added.)",
+  "MATH-FG-1106": "A piecewise function uses the rule whose condition the input satisfies. Since $-1<2$, use the first rule, $x^2$.\n$f(-1)=(-1)^2=1$.",
+  "MATH-FG-1108": "Since $x^2\\ge0$, $3-x^2\\le3$, with equality at $x=0$.\nAs $|x|$ grows, $f(x)$ falls without limit, so the range is $(-\\infty,3]$.",
+  "MATH-FG-1117": "Since $x^2\\ge0$, $1-x^2\\le1$, with equality at $x=0$.\nAs $|x|$ grows, $f(x)$ falls without limit, so the range is $(-\\infty,1]$."
+}

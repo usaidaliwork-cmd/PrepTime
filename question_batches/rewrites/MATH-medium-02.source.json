@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-AG-1061",
+    "topic": "Conic Sections",
+    "subtopic": "Parabola",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the length of the latus rectum of the parabola $x^2=-12y$.",
+    "options": [
+      "$24$",
+      "$6$",
+      "$\\dfrac{1}{12}$",
+      "$12$"
+    ],
+    "answer": "D",
+    "solution": "Latus rectum $=|4a|=12$."
+  },
+  {
+    "id": "MATH-AG-1068",
+    "topic": "Conic Sections",
+    "subtopic": "Circles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the centre of the circle $x^2+y^2-6x+8y=0$.",
+    "options": [
+      "$(3,-4)$",
+      "$(-3,4)$",
+      "$(-4,3)$",
+      "$(-3,-4)$"
+    ],
+    "answer": "A",
+    "solution": "Compare with $x^2+y^2+2gx+2fy+c=0$: centre $=(-g,-f)=(3,-4)$."
+  },
+  {
+    "id": "MATH-AG-1072",
+    "topic": "Straight Lines",
+    "subtopic": "Equation of a line",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the equation of the line through $(-2,2)$ and $(0,1)$.",
+    "options": [
+      "$y=-2x+1$",
+      "$y=\\dfrac{1}{2}x+1$",
+      "$y=-\\dfrac{1}{2}x+1$",
+      "$y=-\\dfrac{1}{2}x+2$"
+    ],
+    "answer": "C",
+    "solution": "Slope $m=-\\dfrac{1}{2}$; using $y-y_1=m(x-x_1)$ gives $y=-\\dfrac{1}{2}x+1$."
+  },
+  {
+    "id": "MATH-AG-1073",
+    "topic": "Straight Lines",
+    "subtopic": "Section formula",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the point dividing the line segment from $(1,5)$ to $(-7,-4)$ internally in the ratio $1:2$.",
+    "options": [
+      "$(-\\dfrac{13}{3},-1)$",
+      "$(-3,\\dfrac{1}{2})$",
+      "$(-\\dfrac{5}{2},3)$",
+      "$(-\\dfrac{5}{3},2)$"
+    ],
+    "answer": "D",
+    "solution": "$P=\\left(\\dfrac{1x_2+2x_1}{3},\\dfrac{1y_2+2y_1}{3}\\right)=(-\\dfrac{5}{3},2)$."
+  },
+  {
+    "id": "MATH-AG-1074",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $5x-y-7=0$ and $6x+y+6=0$ are",
+    "options": [
+      "coincident",
+      "parallel",
+      "neither parallel nor perpendicular",
+      "perpendicular"
+    ],
+    "answer": "C",
+    "solution": "Compare the slopes $-a/b$ of the two lines."
+  },
+  {
+    "id": "MATH-AG-1076",
+    "topic": "Conic Sections",
+    "subtopic": "Parabola",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the equation of the directrix of the parabola $y^2=-28x$.",
+    "options": [
+      "$x=-7$",
+      "$y=7$",
+      "$x=7$",
+      "$x=14$"
+    ],
+    "answer": "C",
+    "solution": "With $4a=-28$ the directrix is $x=7$."
+  },
+  {
+    "id": "MATH-AG-1077",
+    "topic": "Straight Lines",
+    "subtopic": "Equation of a line",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the slope of the line through $(-3,-3)$ and $(-1,0)$.",
+    "options": [
+      "$3$",
+      "$\\dfrac{2}{3}$",
+      "$\\dfrac{3}{2}$",
+      "$\\dfrac{9}{2}$"
+    ],
+    "answer": "C",
+    "solution": "$m=\\dfrac{y_2-y_1}{x_2-x_1}=\\dfrac{3}{2}$."
+  },
+  {
+    "id": "MATH-AG-1080",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $5x-4y+4=0$ and $6x-2y+3=0$ are",
+    "options": [
+      "parallel",
+      "neither parallel nor perpendicular",
+      "coincident",
+      "perpendicular"
+    ],
+    "answer": "B",
+    "solution": "Compare the slopes $-a/b$ of the two lines."
+  },
+  {
+    "id": "MATH-AG-1081",
+    "topic": "Conic Sections",
+    "subtopic": "Circles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the radius of the circle $x^2+y^2+6x+10y+30=0$.",
+    "options": [
+      "$2$",
+      "$\\dfrac{1}{2}$",
+      "$-2$",
+      "$1$"
+    ],
+    "answer": "A",
+    "solution": "$r=\\sqrt{g^2+f^2-c}=\\sqrt{9+25-(30)}=2$."
+  },
+  {
+    "id": "MATH-AG-1082",
+    "topic": "Straight Lines",
+    "subtopic": "Distance from a point to a line",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the distance of the point $(1,0)$ from the line $-7x-24y-6=0$.",
+    "options": [
+      "$\\dfrac{13}{25}$",
+      "$13$",
+      "$\\dfrac{13}{625}$",
+      "$\\dfrac{13}{31}$"
+    ],
+    "answer": "A",
+    "solution": "$d=\\dfrac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}=\\dfrac{13}{25}=\\dfrac{13}{25}$."
+  },
+  {
+    "id": "MATH-AG-1083",
+    "topic": "Conic Sections",
+    "subtopic": "Ellipse and hyperbola",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the eccentricity of the hyperbola $\\dfrac{x^2}{49}-\\dfrac{y^2}{576}=1$.",
+    "options": [
+      "$\\dfrac{25}{7}$",
+      "$\\dfrac{25}{24}$",
+      "$\\dfrac{24}{7}$",
+      "$\\dfrac{32}{7}$"
+    ],
+    "answer": "A",
+    "solution": "$e=\\dfrac ca=\\dfrac{25}{7}$."
+  },
+  {
+    "id": "MATH-AG-1086",
+    "topic": "Straight Lines",
+    "subtopic": "Section formula",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the point dividing the line segment from $(3,1)$ to $(-2,0)$ internally in the ratio $3:2$.",
+    "options": [
+      "$(-12,-2)$",
+      "$(\\dfrac{1}{2},\\dfrac{1}{2})$",
+      "$(0,\\dfrac{1}{3})$",
+      "$(0,\\dfrac{2}{5})$"
+    ],
+    "answer": "D",
+    "solution": "$P=\\left(\\dfrac{3x_2+2x_1}{5},\\dfrac{3y_2+2y_1}{5}\\right)=(0,\\dfrac{2}{5})$."
+  },
+  {
+    "id": "MATH-AG-1087",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $x-y-5=0$ and $-x-y-5=0$ are",
+    "options": [
+      "coincident",
+      "perpendicular",
+      "neither parallel nor perpendicular",
+      "parallel"
+    ],
+    "answer": "B",
+    "solution": "Compare the slopes $-a/b$ of the two lines."
+  },
+  {
+    "id": "MATH-AG-1091",
+    "topic": "Straight Lines",
+    "subtopic": "Angle between lines",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find $\\tan\\theta$ for the acute angle $\\theta$ between lines with slopes $-2$ and $-3$.",
+    "options": [
+      "$\\dfrac{1}{7}$",
+      "$1$",
+      "$7$",
+      "$\\dfrac{8}{7}$"
+    ],
+    "answer": "A",
+    "solution": "$\\tan\\theta=\\left|\\dfrac{m_1-m_2}{1+m_1m_2}\\right|=\\dfrac{1}{7}$."
+  },
+  {
+    "id": "MATH-AG-1092",
+    "topic": "Straight Lines",
+    "subtopic": "Section formula",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the point dividing the line segment from $(-5,-2)$ to $(-5,-6)$ internally in the ratio $1:4$.",
+    "options": [
+      "$(-5,-4)$",
+      "$(-5,-\\dfrac{14}{5})$",
+      "$(-5,-\\dfrac{26}{5})$",
+      "$(-\\dfrac{25}{4},-\\dfrac{7}{2})$"
+    ],
+    "answer": "B",
+    "solution": "$P=\\left(\\dfrac{1x_2+4x_1}{5},\\dfrac{1y_2+4y_1}{5}\\right)=(-5,-\\dfrac{14}{5})$."
+  },
+  {
+    "id": "MATH-AG-1093",
+    "topic": "Straight Lines",
+    "subtopic": "Collinearity",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If the points $(4,-4)$, $(-4,12)$ and $(-2,k)$ are collinear, find $k$.",
+    "options": [
+      "$16$",
+      "$8$",
+      "$11$",
+      "$4$"
+    ],
+    "answer": "B",
+    "solution": "Equal slopes give $k=8$."
+  },
+  {
+    "id": "MATH-AG-1096",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $3x+y+4=0$ and $4x+3y-6=0$ are",
+    "options": [
+      "perpendicular",
+      "parallel",
+      "coincident",
+      "neither parallel nor perpendicular"
+    ],
+    "answer": "D",
+    "solution": "Compare the slopes $-a/b$ of the two lines."
+  },
+  {
+    "id": "MATH-AG-1100",
+    "topic": "Conic Sections",
+    "subtopic": "Ellipse and hyperbola",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the eccentricity of the ellipse $\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$.",
+    "options": [
+      "$\\dfrac{4}{3}$",
+      "$\\dfrac{3}{5}$",
+      "$\\dfrac{5}{4}$",
+      "$\\dfrac{4}{5}$"
+    ],
+    "answer": "D",
+    "solution": "$e=\\dfrac ca=\\dfrac{4}{5}$."
+  },
+  {
+    "id": "MATH-AG-1104",
+    "topic": "Conic Sections",
+    "subtopic": "Ellipse and hyperbola",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the length of the major axis of the ellipse $\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$.",
+    "options": [
+      "$5$",
+      "$10$",
+      "$6$",
+      "$8$"
+    ],
+    "answer": "B",
+    "solution": "Major axis $=2a=10$."
+  },
+  {
+    "id": "MATH-AG-1107",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $4x-4y-4=0$ and $-4x-4y+9=0$ are",
+    "options": [
+      "parallel",
+      "neither parallel nor perpendicular",
+      "coincident",
+      "perpendicular"
+    ],
+    "answer": "D",
+    "solution": "Compare the slopes $-a/b$ of the two lines."
+  },
+  {
+    "id": "MATH-AG-1112",
+    "topic": "Conic Sections",
+    "subtopic": "Ellipse and hyperbola",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the length of the transverse axis of the hyperbola $\\dfrac{x^2}{49}-\\dfrac{y^2}{576}=1$.",
+    "options": [
+      "$14$",
+      "$48$",
+      "$50$",
+      "$7$"
+    ],
+    "answer": "A",
+    "solution": "Transverse axis $=2a=14$."
+  },
+  {
+    "id": "MATH-AG-1113",
+    "topic": "Straight Lines",
+    "subtopic": "Distance from a point to a line",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the distance of the point $(-5,5)$ from the line $-8x-15y+11=0$.",
+    "options": [
+      "$24$",
+      "$\\dfrac{24}{17}$",
+      "$\\dfrac{126}{17}$",
+      "$\\dfrac{24}{289}$"
+    ],
+    "answer": "B",
+    "solution": "$d=\\dfrac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}=\\dfrac{24}{17}=\\dfrac{24}{17}$."
+  },
+  {
+    "id": "MATH-AG-1114",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $2x-y-3=0$ and $-x-2y-1=0$ are",
+    "options": [
+      "neither parallel nor perpendicular",
+      "parallel",
+      "perpendicular",
+      "coincident"
+    ],
+    "answer": "C",
+    "solution": "Compare the slopes $-a/b$ of the two lines."
+  },
+  {
+    "id": "MATH-AG-1115",
+    "topic": "Straight Lines",
+    "subtopic": "Section formula",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the point dividing the line segment from $(-6,-1)$ to $(4,-4)$ internally in the ratio $3:2$.",
+    "options": [
+      "$(-1,-\\dfrac{5}{2})$",
+      "$(0,-\\dfrac{14}{5})$",
+      "$(-2,-\\dfrac{11}{5})$",
+      "$(0,-\\dfrac{7}{3})$"
+    ],
+    "answer": "B",
+    "solution": "$P=\\left(\\dfrac{3x_2+2x_1}{5},\\dfrac{3y_2+2y_1}{5}\\right)=(0,-\\dfrac{14}{5})$."
+  },
+  {
+    "id": "MATH-AG-1116",
+    "topic": "Conic Sections",
+    "subtopic": "Circles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The end points of a diameter of a circle are $(3,-5)$ and $(9,-5)$. Find its radius.",
+    "options": [
+      "$-3$",
+      "$\\dfrac{3}{2}$",
+      "$\\dfrac{1}{3}$",
+      "$3$"
+    ],
+    "answer": "D",
+    "solution": "Radius is half the diameter length: $\\dfrac12\\sqrt{36}=3$."
+  }
+]

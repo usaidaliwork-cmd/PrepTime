@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-FT-1039",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "applied fluids and heat",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A sealed syringe's plunger is pushed in at constant temperature. The pressure of the trapped gas",
+    "options": [
+      "stays the same",
+      "increases",
+      "decreases",
+      "becomes zero"
+    ],
+    "answer": "B",
+    "solution": "Standard result: the correct option is increases."
+  },
+  {
+    "id": "PHY-FT-1040",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "first law",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A gas absorbs 800 J of heat and does 300 J of work on its surroundings. What is the change in its internal energy?",
+    "options": [
+      "500 J",
+      "2400 J",
+      "300 J",
+      "800 J"
+    ],
+    "answer": "A",
+    "solution": "ΔU = Q − W = 800 − 300 = 500 J."
+  },
+  {
+    "id": "PHY-FT-1041",
+    "topic": "Fluid Dynamics",
+    "subtopic": "buoyancy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A block of volume 0.001 m³ is completely submerged in water (density 1000 kg/m³). What is the buoyant force on it? (Use g = 9.8 m/s².)",
+    "options": [
+      "19.6 N",
+      "9800000 N",
+      "9.8 N",
+      "0.0098 N"
+    ],
+    "answer": "C",
+    "solution": "F = ρVg = 1000×0.001×9.8 = 9.8 N."
+  },
+  {
+    "id": "PHY-FT-1043",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "gas laws",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A gas at 2 atm occupies 6 L. It is compressed isothermally to 3 L. What is its new pressure?",
+    "options": [
+      "1 atm",
+      "4 atm",
+      "12 atm",
+      "8 atm"
+    ],
+    "answer": "B",
+    "solution": "P₁V₁ = P₂V₂ ⇒ P₂ = 4 atm."
+  },
+  {
+    "id": "PHY-FT-1044",
+    "topic": "Fluid Dynamics",
+    "subtopic": "continuity equation",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "Blood is modelled as an incompressible fluid flowing through an artery of cross-sectional area 2 cm² at 2 m/s. In a narrowed section the area is 0.5 cm². What is the mean speed there?",
+    "options": [
+      "4 m/s",
+      "1 m/s",
+      "8 m/s",
+      "0.5 m/s"
+    ],
+    "answer": "C",
+    "solution": "A₁v₁ = A₂v₂ ⇒ v₂ = 8 m/s."
+  },
+  {
+    "id": "PHY-FT-1045",
+    "topic": "Fluid Dynamics",
+    "subtopic": "hydraulic press",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In a hydraulic press the small piston has an area of 10 cm² and the large piston 50 cm². What force on the large piston results from a 100 N force on the small piston?",
+    "options": [
+      "250 N",
+      "500 N",
+      "105 N",
+      "5000 N"
+    ],
+    "answer": "B",
+    "solution": "F₂ = F₁A₂/A₁ = 500 N."
+  },
+  {
+    "id": "PHY-FT-1047",
+    "topic": "Fluid Dynamics",
+    "subtopic": "floating body",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A solid block of density 600 kg/m³ floats in water (density 1000 kg/m³). What percentage of its volume is submerged?",
+    "options": [
+      "1.67%",
+      "30%",
+      "600%",
+      "60%"
+    ],
+    "answer": "D",
+    "solution": "Floating: submerged fraction = ρ_body/ρ_fluid = 60%."
+  },
+  {
+    "id": "PHY-FT-1049",
+    "topic": "Fluid Dynamics",
+    "subtopic": "floating body",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A solid block of density 500 kg/m³ floats in water (density 1000 kg/m³). What percentage of its volume is submerged?",
+    "options": [
+      "500%",
+      "2%",
+      "25%",
+      "50%"
+    ],
+    "answer": "D",
+    "solution": "Floating: submerged fraction = ρ_body/ρ_fluid = 50%."
+  },
+  {
+    "id": "PHY-FT-1052",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "gas laws",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A gas at 2 atm occupies 4 L. It is compressed isothermally to 0.8 L. What is its new pressure?",
+    "options": [
+      "7 atm",
+      "10 atm",
+      "0.4 atm",
+      "8 atm"
+    ],
+    "answer": "B",
+    "solution": "P₁V₁ = P₂V₂ ⇒ P₂ = 10 atm."
+  },
+  {
+    "id": "PHY-FT-1053",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "gas laws",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What volume does 2 mol of an ideal gas occupy at 273 K and a pressure of 1.0×10⁶ Pa? (R = 8.31 J/mol·K.)",
+    "options": [
+      "9.07×10⁻³ m³",
+      "2.27×10⁻³ m³",
+      "6.09×10⁴ m³",
+      "4.54×10⁻³ m³"
+    ],
+    "answer": "D",
+    "solution": "V = nRT/P = 4.54×10⁻³ m³."
+  },
+  {
+    "id": "PHY-FT-1054",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "heat capacity",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How much heat is needed to raise the temperature of 0.5 kg of iron (specific heat capacity 470 J/kg·K) by 20 K?",
+    "options": [
+      "235 J",
+      "9400 J",
+      "10 J",
+      "4700 J"
+    ],
+    "answer": "D",
+    "solution": "Q = mcΔT = 0.5×470×20 = 4700 J."
+  },
+  {
+    "id": "PHY-FT-1055",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "thermal expansion",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A metal rod of length 1 m has a coefficient of linear expansion of 17 × 10⁻⁶ K⁻¹. By how much does its length increase when heated by 100 K?",
+    "options": [
+      "17 mm",
+      "1.7 mm",
+      "0.85 mm",
+      "1700 mm"
+    ],
+    "answer": "B",
+    "solution": "ΔL = αLΔT = 17×10⁻⁶×1×100 = 1.7 mm."
+  },
+  {
+    "id": "PHY-FT-1056",
+    "topic": "Heat & Thermodynamics",
+    "subtopic": "fluids and heat",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the specific heat capacity?",
+    "options": [
+      "c = mΔT/Q",
+      "c = QmΔT",
+      "c = Q/(mΔT)",
+      "c = Q/(mΔT²)"
+    ],
+    "answer": "C",
+    "solution": "Specific heat capacity = c = Q/(mΔT)."
+  },
+  {
+    "id": "PHY-KN-1001",
+    "topic": "Kinematics",
+    "subtopic": "meeting time",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "Two cars 100 m apart move towards each other at 30 m/s and 10 m/s. After how long do they meet?",
+    "options": [
+      "2.5 s",
+      "3.33 s",
+      "5 s",
+      "10 s"
+    ],
+    "answer": "A",
+    "solution": "Relative speed = 30 + 10 = 40 m/s; t = d/v = 2.5 s."
+  },
+  {
+    "id": "PHY-KN-1004",
+    "topic": "Kinematics",
+    "subtopic": "free fall",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A stone is dropped from rest from a height of 80 m. Ignoring air resistance, what is its speed just before hitting the ground? (Use g = 9.8 m/s².)",
+    "options": [
+      "784 m/s",
+      "39.6 m/s",
+      "28 m/s",
+      "19.8 m/s"
+    ],
+    "answer": "B",
+    "solution": "v = √(2gh) = √(2×9.8×80) = 39.6 m/s."
+  },
+  {
+    "id": "PHY-KN-1007",
+    "topic": "Kinematics",
+    "subtopic": "v² = u² + 2as",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A car starts at 3 m/s and accelerates uniformly at 6 m/s² over a distance of 40 m. What is its final speed?",
+    "options": [
+      "489 m/s",
+      "15.5 m/s",
+      "22.1 m/s",
+      "243 m/s"
+    ],
+    "answer": "C",
+    "solution": "v² = u² + 2as = 489, v = 22.1 m/s."
+  },
+  {
+    "id": "PHY-KN-1008",
+    "topic": "Kinematics",
+    "subtopic": "v² = u² + 2as",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A car starts at 4 m/s and accelerates uniformly at 6 m/s² over a distance of 50 m. What is its final speed?",
+    "options": [
+      "49.6 m/s",
+      "28.5 m/s",
+      "17.3 m/s",
+      "24.8 m/s"
+    ],
+    "answer": "D",
+    "solution": "v² = u² + 2as = 616, v = 24.8 m/s."
+  },
+  {
+    "id": "PHY-KN-1009",
+    "topic": "Kinematics",
+    "subtopic": "vertical throw",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A ball is thrown vertically upward with a speed of 10 m/s. What maximum height does it reach? (Use g = 9.8 m/s².)",
+    "options": [
+      "490 m",
+      "2.55 m",
+      "5.1 m",
+      "10.2 m"
+    ],
+    "answer": "C",
+    "solution": "H = u²/2g = 10²/(2×9.8) = 5.1 m."
+  },
+  {
+    "id": "PHY-KN-1011",
+    "topic": "Kinematics",
+    "subtopic": "average speed",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A car covers the first half of a journey at 60 km/h and the second half (the same distance) at 30 km/h. What is its average speed for the whole journey?",
+    "options": [
+      "45 km/h",
+      "40 km/h",
+      "20 km/h",
+      "42.4 km/h"
+    ],
+    "answer": "B",
+    "solution": "Average speed = total distance / total time = 2v₁v₂/(v₁+v₂) = 40 km/h."
+  },
+  {
+    "id": "PHY-KN-1016",
+    "topic": "Kinematics",
+    "subtopic": "horizontal projection",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A ball rolls off a horizontal table-top that is 45 m high with a horizontal speed of 20 m/s. How far from the base of the table does it land? (Use g = 9.8 m/s².)",
+    "options": [
+      "184 m",
+      "60.6 m",
+      "42.9 m",
+      "121 m"
+    ],
+    "answer": "B",
+    "solution": "t = √(2h/g) = 3.03 s; R = ut = 60.6 m."
+  },
+  {
+    "id": "PHY-KN-1021",
+    "topic": "Kinematics",
+    "subtopic": "braking",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A car travelling at 15 m/s brakes with a constant deceleration of 8 m/s². How long does it take to stop?",
+    "options": [
+      "0.938 s",
+      "0.533 s",
+      "1.88 s",
+      "120 s"
+    ],
+    "answer": "C",
+    "solution": "t = v/a = 1.88 s."
+  },
+  {
+    "id": "PHY-KN-1024",
+    "topic": "Kinematics",
+    "subtopic": "free fall",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A ball is released from rest from a height of 30 m. Ignoring air resistance, how long does it take to reach the ground? (Use g = 9.8 m/s².)",
+    "options": [
+      "6.12 s",
+      "2.47 s",
+      "0.875 s",
+      "4.95 s"
+    ],
+    "answer": "B",
+    "solution": "t = √(2h/g) = √(2×30/9.8) = 2.47 s."
+  },
+  {
+    "id": "PHY-KN-1026",
+    "topic": "Kinematics",
+    "subtopic": "braking",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A car travelling at 25 m/s brakes with a constant deceleration of 10 m/s². What distance does it travel before stopping?",
+    "options": [
+      "3120 m",
+      "2.5 m",
+      "15.6 m",
+      "31.2 m"
+    ],
+    "answer": "D",
+    "solution": "s = v²/2a = 25²/(2×10) = 31.2 m."
+  },
+  {
+    "id": "PHY-KN-1027",
+    "topic": "Kinematics",
+    "subtopic": "average speed",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A car covers the first half of a journey at 60 km/h and the second half (the same distance) at 120 km/h. What is its average speed for the whole journey?",
+    "options": [
+      "84.9 km/h",
+      "80 km/h",
+      "40 km/h",
+      "90 km/h"
+    ],
+    "answer": "B",
+    "solution": "Average speed = total distance / total time = 2v₁v₂/(v₁+v₂) = 80 km/h."
+  },
+  {
+    "id": "PHY-KN-1029",
+    "topic": "Kinematics",
+    "subtopic": "free fall",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A ball is released from rest from a height of 80 m. Ignoring air resistance, how long does it take to reach the ground? (Use g = 9.8 m/s².)",
+    "options": [
+      "39.6 s",
+      "4.04 s",
+      "16.3 s",
+      "8.16 s"
+    ],
+    "answer": "B",
+    "solution": "t = √(2h/g) = √(2×80/9.8) = 4.04 s."
+  }
+]

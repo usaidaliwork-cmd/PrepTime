@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-SS-1186",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{21}k^2$.",
+    "options": [
+      "$9933$",
+      "$3311$",
+      "$3314$",
+      "$3332$"
+    ],
+    "answer": "B",
+    "solution": "Use the standard summation formulae to get $3311$."
+  },
+  {
+    "id": "MATH-SS-1188",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A ball is dropped from a height of 6 m and rebounds to $\\dfrac{2}{3}$ of its previous height each time. Find the total distance it travels before coming to rest.",
+    "options": [
+      "$15$",
+      "$18$",
+      "$-30$",
+      "$30$"
+    ],
+    "answer": "D",
+    "solution": "Distance $=h+2h\\left(q+q^2+\\cdots\\right)=h\\cdot\\dfrac{1+q}{1-q}=30$ m."
+  },
+  {
+    "id": "MATH-SS-1189",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{15}(2k-1)$.",
+    "options": [
+      "$675$",
+      "$240$",
+      "$225$",
+      "$222$"
+    ],
+    "answer": "C",
+    "solution": "Use the standard summation formulae to get $225$."
+  },
+  {
+    "id": "MATH-SS-1190",
+    "topic": "Sequences & Series",
+    "subtopic": "Sequences",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A sequence is defined by $a_1=2$ and $a_{n+1}=3a_n-1$. Find $a_5$.",
+    "options": [
+      "$122$",
+      "$244$",
+      "$61$",
+      "$124$"
+    ],
+    "answer": "A",
+    "solution": "Apply the recurrence four times to reach $a_5=122$."
+  },
+  {
+    "id": "MATH-SS-1191",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A ball is dropped from a height of 6 m and rebounds to $\\dfrac{1}{2}$ of its previous height each time. Find the total distance it travels before coming to rest.",
+    "options": [
+      "$18$",
+      "$15$",
+      "$20$",
+      "$16$"
+    ],
+    "answer": "A",
+    "solution": "Distance $=h+2h\\left(q+q^2+\\cdots\\right)=h\\cdot\\dfrac{1+q}{1-q}=18$ m."
+  },
+  {
+    "id": "MATH-SS-1193",
+    "topic": "Sequences & Series",
+    "subtopic": "Arithmetic progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How many terms are there in the arithmetic progression $1,6,11,\\ldots,191$?",
+    "options": [
+      "$39$",
+      "$42$",
+      "$\\dfrac{1}{39}$",
+      "$117$"
+    ],
+    "answer": "A",
+    "solution": "$n=\\dfrac{l-a}{d}+1=38+1=39$."
+  },
+  {
+    "id": "MATH-SS-1194",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{22}k$.",
+    "options": [
+      "$250$",
+      "$253$",
+      "$759$",
+      "$255$"
+    ],
+    "answer": "B",
+    "solution": "Use the standard summation formulae to get $253$."
+  },
+  {
+    "id": "MATH-SS-1196",
+    "topic": "Sequences & Series",
+    "subtopic": "Arithmetic progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How many terms are there in the arithmetic progression $-1,-2,-3,\\ldots,-32$?",
+    "options": [
+      "$30$",
+      "$33$",
+      "$32$",
+      "$64$"
+    ],
+    "answer": "C",
+    "solution": "$n=\\dfrac{l-a}{d}+1=31+1=32$."
+  },
+  {
+    "id": "MATH-SS-1199",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Ali saves Rs. 100 in the first month, and each following month he saves Rs. 100 more than the previous month. How much has he saved in 10 months?",
+    "options": [
+      "$-5500$",
+      "$5500$",
+      "$5499$",
+      "$16500$"
+    ],
+    "answer": "B",
+    "solution": "$S_n=\\dfrac n2[2a+(n-1)d]=5500$."
+  },
+  {
+    "id": "MATH-SS-1200",
+    "topic": "Sequences & Series",
+    "subtopic": "Arithmetic progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The sum of the first 18 terms of an arithmetic progression is 279 and its first term is 7. Find the common difference.",
+    "options": [
+      "$0$",
+      "$3$",
+      "$-2$",
+      "$1$"
+    ],
+    "answer": "D",
+    "solution": "$S_n=\\dfrac n2[2a+(n-1)d]$ gives $d=1$."
+  },
+  {
+    "id": "MATH-SS-1201",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The first row of a theatre has 15 seats and each next row has 2 more seats than the previous one. How many seats are there in 9 rows?",
+    "options": [
+      "$208$",
+      "$207$",
+      "$210$",
+      "$-207$"
+    ],
+    "answer": "B",
+    "solution": "$S_n=\\dfrac n2[2a+(n-1)d]=207$."
+  },
+  {
+    "id": "MATH-SS-1202",
+    "topic": "Sequences & Series",
+    "subtopic": "Means",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the harmonic mean of 3 and 6.",
+    "options": [
+      "$1$",
+      "$4$",
+      "$6$",
+      "$2$"
+    ],
+    "answer": "B",
+    "solution": "$HM=\\dfrac{2ab}{a+b}=4$."
+  },
+  {
+    "id": "MATH-SS-1207",
+    "topic": "Sequences & Series",
+    "subtopic": "Infinite geometric series",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the sum to infinity of the series $7+\\dfrac{7}{3}+\\dfrac{7}{9}+\\cdots$",
+    "options": [
+      "$\\dfrac{21}{2}$",
+      "$\\dfrac{21}{4}$",
+      "$\\dfrac{28}{3}$",
+      "$21$"
+    ],
+    "answer": "A",
+    "solution": "$S_\\infty=\\dfrac{a}{1-r}=\\dfrac{7}{1-(\\dfrac{1}{3})}=\\dfrac{21}{2}$."
+  },
+  {
+    "id": "MATH-SS-1208",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$3+3(\\dfrac{1}{3})+3(\\dfrac{1}{3})^2+\\cdots$",
+      "$3+3(2)+3(2)^2+\\cdots$",
+      "$3+3(\\dfrac{5}{2})+3(\\dfrac{5}{2})^2+\\cdots$",
+      "$3+3(3)+3(3)^2+\\cdots$"
+    ],
+    "answer": "A",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1210",
+    "topic": "Sequences & Series",
+    "subtopic": "Geometric progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the sum of the first 4 terms of the geometric progression $6,-12,24,-48,\\ldots$",
+    "options": [
+      "$-33$",
+      "$-90$",
+      "$-31$",
+      "$-30$"
+    ],
+    "answer": "D",
+    "solution": "$S_n=\\dfrac{a(r^n-1)}{r-1}=\\dfrac{6(-2^{4}-1)}{-3}=-30$."
+  },
+  {
+    "id": "MATH-TR-1001",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 7 cm and central angle $45^\\circ$. Find its area.",
+    "options": [
+      "$\\dfrac{49\\pi}{4}\\text{ cm}^2$",
+      "$\\dfrac{7\\pi}{4}\\text{ cm}^2$",
+      "$\\dfrac{7\\pi}{8}\\text{ cm}^2$",
+      "$\\dfrac{49\\pi}{8}\\text{ cm}^2$"
+    ],
+    "answer": "D",
+    "solution": "$A=\\dfrac12r^2\\theta=\\dfrac{49\\pi}{8}$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1004",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Using Heron's formula, find the area of the triangle whose sides are 9 cm, 12 cm and 15 cm.",
+    "options": [
+      "$54\\text{ cm}^2$",
+      "$57\\text{ cm}^2$",
+      "$56\\text{ cm}^2$",
+      "$162\\text{ cm}^2$"
+    ],
+    "answer": "A",
+    "solution": "$s=18$, area $=\\sqrt{s(s-a)(s-b)(s-c)}=54$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1006",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 24 cm and central angle $120^\\circ$. Find the length of its arc.",
+    "options": [
+      "$16\\pi\\text{ cm}$",
+      "$192\\pi\\text{ cm}$",
+      "$32\\pi\\text{ cm}$",
+      "$384\\pi\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "$s=r\\theta=24\\cdot\\dfrac{2\\pi}{3}=16\\pi$ cm."
+  },
+  {
+    "id": "MATH-TR-1007",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the amplitude of $y=5\\sin\\,3x+2$?",
+    "options": [
+      "$-5$",
+      "$5$",
+      "$\\dfrac{5}{2}$",
+      "$4$"
+    ],
+    "answer": "B",
+    "solution": "Amplitude $=|a|=5$."
+  },
+  {
+    "id": "MATH-TR-1008",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A pole 15 m high casts a shadow when the angle of elevation of the sun is $30^\\circ$. Find the length of the shadow.",
+    "options": [
+      "$5\\sqrt{3}\\text{ m}$",
+      "$\\dfrac{15}{2}\\text{ m}$",
+      "$30\\sqrt{3}\\text{ m}$",
+      "$15\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "D",
+    "solution": "Shadow $=\\dfrac{h}{\\tan\\theta}=15\\sqrt{3}$ m."
+  },
+  {
+    "id": "MATH-TR-1009",
+    "topic": "Trigonometry",
+    "subtopic": "Inverse functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the principal value of $\\tan^{-1}\\left(0\\right)$.",
+    "options": [
+      "$0$",
+      "$\\dfrac{2\\pi}{3}$",
+      "$\\dfrac{\\pi}{6}$",
+      "$\\dfrac{\\pi}{2}$"
+    ],
+    "answer": "A",
+    "solution": "The principal range of $\\tan^{-1}$ gives $\\tan^{-1}(0)=0$."
+  },
+  {
+    "id": "MATH-TR-1010",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 21 cm and central angle $60^\\circ$. Find its area.",
+    "options": [
+      "$\\dfrac{147\\pi}{2}\\text{ cm}^2$",
+      "$\\dfrac{7\\pi}{2}\\text{ cm}^2$",
+      "$147\\pi\\text{ cm}^2$",
+      "$7\\pi\\text{ cm}^2$"
+    ],
+    "answer": "A",
+    "solution": "$A=\\dfrac12r^2\\theta=\\dfrac{147\\pi}{2}$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1015",
+    "topic": "Trigonometry",
+    "subtopic": "Inverse functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the principal value of $\\cot^{-1}\\left(1\\right)$.",
+    "options": [
+      "$\\dfrac{3\\pi}{4}$",
+      "$\\dfrac{\\pi}{4}$",
+      "$\\dfrac{\\pi}{6}$",
+      "$\\dfrac{2\\pi}{3}$"
+    ],
+    "answer": "B",
+    "solution": "The principal range of $\\cot^{-1}$ gives $\\cot^{-1}(1)=\\dfrac{\\pi}{4}$."
+  },
+  {
+    "id": "MATH-TR-1016",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the amplitude of $y=3\\sin\\,x+1$?",
+    "options": [
+      "$1$",
+      "$-3$",
+      "$3$",
+      "$0$"
+    ],
+    "answer": "C",
+    "solution": "Amplitude $=|a|=3$."
+  },
+  {
+    "id": "MATH-TR-1020",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A kite is flying at a height of 100 m above the ground. If the string makes an angle of $30^\\circ$ with the horizontal ground, find the length of the string.",
+    "options": [
+      "$\\dfrac{200\\sqrt{3}}{3}\\text{ m}$",
+      "$200\\text{ m}$",
+      "$50\\text{ m}$",
+      "$\\dfrac{100\\sqrt{3}}{3}\\text{ m}$"
+    ],
+    "answer": "B",
+    "solution": "String $=\\dfrac{h}{\\sin\\theta}=200$ m."
+  }
+]

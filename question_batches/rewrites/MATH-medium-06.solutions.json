@@ -1,0 +1,8 @@
+{
+  "MATH-BT-1127": "Write $1.03=1+0.03$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.03)^{4}\\approx1+4(0.03)=1.12=\\dfrac{28}{25}$.",
+  "MATH-BT-1134": "Write $1.01=1+0.01$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.01)^{8}\\approx1+8(0.01)=1.08=\\dfrac{27}{25}$.",
+  "MATH-BT-1173": "Write $1.03=1+0.03$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.03)^{6}\\approx1+6(0.03)=1.18=\\dfrac{59}{50}$.",
+  "MATH-BT-1187": "Write $1.03=1+0.03$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.03)^{8}\\approx1+8(0.03)=1.24=\\dfrac{31}{25}$.",
+  "MATH-BT-1189": "Write $1.01=1+0.01$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.01)^{10}\\approx1+10(0.01)=1.1=\\dfrac{11}{10}$.",
+  "MATH-BT-1207": "Write $1.01=1+0.01$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.01)^{6}\\approx1+6(0.01)=1.06=\\dfrac{53}{50}$."
+}

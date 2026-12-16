@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-OL-1010",
+    "topic": "Other (Logic)",
+    "subtopic": "Logical reasoning",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Ali is taller than Ehsan, and Ehsan is taller than Chand. Who is the shortest?",
+    "options": [
+      "Ehsan",
+      "Cannot be determined",
+      "Chand",
+      "Ali"
+    ],
+    "answer": "C",
+    "solution": "The order is Ali > Ehsan > Chand."
+  },
+  {
+    "id": "MATH-OL-1013",
+    "topic": "Other (Logic)",
+    "subtopic": "Logical reasoning",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Chand is taller than Ali, and Ali is taller than Danish. Who is the shortest?",
+    "options": [
+      "Chand",
+      "Ali",
+      "Danish",
+      "Cannot be determined"
+    ],
+    "answer": "C",
+    "solution": "The order is Chand > Ali > Danish."
+  },
+  {
+    "id": "MATH-OL-1021",
+    "topic": "Other (Logic)",
+    "subtopic": "Logical reasoning",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Bilal is older than Chand, and Chand is older than Ali. Who is the youngest?",
+    "options": [
+      "Cannot be determined",
+      "Bilal",
+      "Chand",
+      "Ali"
+    ],
+    "answer": "D",
+    "solution": "The order is Bilal > Chand > Ali."
+  },
+  {
+    "id": "MATH-OL-1028",
+    "topic": "Other (Logic)",
+    "subtopic": "Converse, inverse and contrapositive",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The converse of the statement \"If it rains, then the ground is wet.\" is",
+    "options": [
+      "\"If it is not the case that the ground is wet, then it is not the case that it rains.\"",
+      "\"If it is not the case that it rains, then it is not the case that the ground is wet.\"",
+      "\"If the ground is wet, then it rains.\"",
+      "\"It rains if and only if the ground is wet.\""
+    ],
+    "answer": "C",
+    "solution": "Converse: If the ground is wet, then it rains."
+  },
+  {
+    "id": "MATH-OL-1032",
+    "topic": "Other (Logic)",
+    "subtopic": "Truth tables",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In the truth table of $\\neg(p\\wedge q)$, how many rows have the value True?",
+    "options": [
+      "$2$",
+      "$3$",
+      "$1$",
+      "$0$"
+    ],
+    "answer": "B",
+    "solution": "Evaluate on the four assignments of $(p,q)$: 3 are true."
+  },
+  {
+    "id": "MATH-OL-1033",
+    "topic": "Other (Logic)",
+    "subtopic": "Truth tables",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In the truth table of $(p\\wedge q)\\vee\\neg p$, how many rows have the value True?",
+    "options": [
+      "$1$",
+      "$3$",
+      "$4$",
+      "$2$"
+    ],
+    "answer": "B",
+    "solution": "Evaluate on the four assignments of $(p,q)$: 3 are true."
+  },
+  {
+    "id": "MATH-OL-1035",
+    "topic": "Other (Logic)",
+    "subtopic": "Logical reasoning",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Ali is older than Chand, and Chand is older than Ehsan. Who is the youngest?",
+    "options": [
+      "Ehsan",
+      "Ali",
+      "Cannot be determined",
+      "Chand"
+    ],
+    "answer": "A",
+    "solution": "The order is Ali > Chand > Ehsan."
+  },
+  {
+    "id": "MATH-OL-1039",
+    "topic": "Other (Logic)",
+    "subtopic": "Truth tables",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In the truth table of $p\\wedge q$, how many rows have the value True?",
+    "options": [
+      "$0$",
+      "$3$",
+      "$4$",
+      "$1$"
+    ],
+    "answer": "D",
+    "solution": "Evaluate on the four assignments of $(p,q)$: 1 are true."
+  },
+  {
+    "id": "MATH-OL-1040",
+    "topic": "Other (Logic)",
+    "subtopic": "Converse, inverse and contrapositive",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The converse of the statement \"If a number is divisible by 4, then it is even.\" is",
+    "options": [
+      "\"A number is divisible by 4 if and only if it is even.\"",
+      "\"If it is even, then a number is divisible by 4.\"",
+      "\"If it is not the case that a number is divisible by 4, then it is not the case that it is even.\"",
+      "\"If it is not the case that it is even, then it is not the case that a number is divisible by 4.\""
+    ],
+    "answer": "B",
+    "solution": "Converse: If it is even, then a number is divisible by 4."
+  },
+  {
+    "id": "MATH-OL-1041",
+    "topic": "Other (Logic)",
+    "subtopic": "Converse, inverse and contrapositive",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The converse of the statement \"If a triangle is equilateral, then it is isosceles.\" is",
+    "options": [
+      "\"A triangle is equilateral if and only if it is isosceles.\"",
+      "\"If it is isosceles, then a triangle is equilateral.\"",
+      "\"If it is not the case that a triangle is equilateral, then it is not the case that it is isosceles.\"",
+      "\"If it is not the case that it is isosceles, then it is not the case that a triangle is equilateral.\""
+    ],
+    "answer": "B",
+    "solution": "Converse: If it is isosceles, then a triangle is equilateral."
+  },
+  {
+    "id": "MATH-OL-1047",
+    "topic": "Other (Logic)",
+    "subtopic": "Logical reasoning",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Chand is faster than Bilal, and Bilal is faster than Ali. Who is the slowest?",
+    "options": [
+      "Ali",
+      "Bilal",
+      "Chand",
+      "Cannot be determined"
+    ],
+    "answer": "A",
+    "solution": "The order is Chand > Bilal > Ali."
+  },
+  {
+    "id": "MATH-OL-1052",
+    "topic": "Other (Logic)",
+    "subtopic": "Logical reasoning",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Sara says \"Omar always tells the truth\", and Omar says \"Sara is lying\". If exactly one of them tells the truth, who is lying about the other?",
+    "options": [
+      "Sara",
+      "Omar",
+      "Both",
+      "Neither"
+    ],
+    "answer": "B",
+    "solution": "Test each case: only one consistent assignment leaves exactly one truth-teller."
+  },
+  {
+    "id": "MATH-OL-1057",
+    "topic": "Other (Logic)",
+    "subtopic": "Logical reasoning",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Sara says \"Hina always tells the truth\", and Hina says \"Sara is lying\". If exactly one of them tells the truth, who is lying about the other?",
+    "options": [
+      "Hina",
+      "Sara",
+      "Both",
+      "Neither"
+    ],
+    "answer": "A",
+    "solution": "Test each case: only one consistent assignment leaves exactly one truth-teller."
+  },
+  {
+    "id": "MATH-PR-1002",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Arrangements",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In how many ways can the letters of the word TABLE be arranged?",
+    "options": [
+      "$121$",
+      "$122$",
+      "$119$",
+      "$120$"
+    ],
+    "answer": "D",
+    "solution": "$\\dfrac{5!}{1}=120$."
+  },
+  {
+    "id": "MATH-PR-1004",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Probability",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Two independent events $A$ and $B$ have $P(A)=\\dfrac{3}{10}$ and $P(B)=\\dfrac{1}{5}$. Find $P(A\\cap B)$.",
+    "options": [
+      "$\\dfrac{103}{50}$",
+      "$\\dfrac{3}{50}$",
+      "$-\\dfrac{47}{50}$",
+      "$\\dfrac{3}{100}$"
+    ],
+    "answer": "B",
+    "solution": "For independent events, $P(A\\cap B)=P(A)P(B)=\\dfrac{3}{50}$."
+  },
+  {
+    "id": "MATH-PR-1006",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Selections",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the number of diagonals of a polygon with 5 sides.",
+    "options": [
+      "$5$",
+      "$7$",
+      "$10$",
+      "$2$"
+    ],
+    "answer": "A",
+    "solution": "Diagonals $=\\binom n2-n=\\dfrac{n(n-3)}{2}=5$."
+  },
+  {
+    "id": "MATH-PR-1007",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Selections",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In how many ways can a team of 2 players be chosen from 10 players?",
+    "options": [
+      "$47$",
+      "$43$",
+      "$45$",
+      "$\\dfrac{1}{45}$"
+    ],
+    "answer": "C",
+    "solution": "$\\binom{10}{2}=45$."
+  },
+  {
+    "id": "MATH-PR-1009",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Arrangements",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How many 3-digit numbers can be formed from the digits $1$ to $6$ without repetition?",
+    "options": [
+      "$240$",
+      "$120$",
+      "$60$",
+      "$-120$"
+    ],
+    "answer": "B",
+    "solution": "$^{6}P_{3}=120$."
+  },
+  {
+    "id": "MATH-PR-1010",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Arrangements",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In how many ways can the letters of the word PAKISTAN be arranged?",
+    "options": [
+      "$20163$",
+      "$60480$",
+      "$20162$",
+      "$20160$"
+    ],
+    "answer": "D",
+    "solution": "$\\dfrac{8!}{2!}=20160$."
+  },
+  {
+    "id": "MATH-PR-1022",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Probability",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "If the probability that an event occurs is $\\dfrac{3}{5}$, find the probability that it does not occur.",
+    "options": [
+      "$\\dfrac{2}{5}$",
+      "$\\dfrac{4}{5}$",
+      "$-\\dfrac{3}{5}$",
+      "$-\\dfrac{2}{5}$"
+    ],
+    "answer": "A",
+    "solution": "$P(\\bar A)=1-P(A)=\\dfrac{2}{5}$."
+  },
+  {
+    "id": "MATH-PR-1023",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Arrangements",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In how many ways can 6 people be seated around a circular table?",
+    "options": [
+      "$118$",
+      "$240$",
+      "$120$",
+      "$720$"
+    ],
+    "answer": "C",
+    "solution": "Circular arrangements: $(n-1)!=120$."
+  },
+  {
+    "id": "MATH-PR-1024",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Selections",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In how many ways can a team of 2 players be chosen from 11 players?",
+    "options": [
+      "$52$",
+      "$55$",
+      "$-55$",
+      "$58$"
+    ],
+    "answer": "B",
+    "solution": "$\\binom{11}{2}=55$."
+  },
+  {
+    "id": "MATH-PR-1026",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Probability",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A bag contains 8 red and 3 blue balls. One ball is drawn at random. Find the probability that it is red.",
+    "options": [
+      "$\\dfrac{8}{11}$",
+      "$\\dfrac{4}{11}$",
+      "$\\dfrac{30}{11}$",
+      "$\\dfrac{3}{11}$"
+    ],
+    "answer": "A",
+    "solution": "$P=\\dfrac{8}{11}=\\dfrac{8}{11}$."
+  },
+  {
+    "id": "MATH-PR-1027",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Selections",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In how many ways can a team of 4 players be chosen from 10 players?",
+    "options": [
+      "$420$",
+      "$210$",
+      "$208$",
+      "$630$"
+    ],
+    "answer": "B",
+    "solution": "$\\binom{10}{4}=210$."
+  },
+  {
+    "id": "MATH-PR-1030",
+    "topic": "Permutations, Combinations & Probability",
+    "subtopic": "Probability rules",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $P(A)=\\dfrac{3}{10}$, $P(B)=\\dfrac{3}{10}$ and $P(A\\cap B)=\\dfrac{3}{10}$, find $P(A\\cup B)$.",
+    "options": [
+      "$\\dfrac{3}{10}$",
+      "$\\dfrac{3}{5}$",
+      "$\\dfrac{7}{10}$",
+      "$\\dfrac{9}{10}$"
+    ],
+    "answer": "A",
+    "solution": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)=\\dfrac{3}{10}$."
+  }
+]

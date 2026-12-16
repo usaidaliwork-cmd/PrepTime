@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-AC-1001",
+    "topic": "Alternating Current",
+    "subtopic": "AC power",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An AC circuit has an rms voltage of 220 V, an rms current of 5 A, and a power factor of 0.6. What is the average power consumed?",
+    "options": [
+      "1830 W",
+      "1100 W",
+      "933 W",
+      "660 W"
+    ],
+    "answer": "D",
+    "solution": "P = V_rms I_rms cosφ = 660 W."
+  },
+  {
+    "id": "PHY-AC-1002",
+    "topic": "Alternating Current",
+    "subtopic": "reactance",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A capacitor of 20 µF is connected to an AC source of frequency 1000 Hz. What is its capacitive reactance? (Use π = 3.14.)",
+    "options": [
+      "0.1 Ω",
+      "8.0 Ω",
+      "0.8 Ω",
+      "79.6 Ω"
+    ],
+    "answer": "B",
+    "solution": "X_C = 1/(2πfC) = 1/(2×3.14×1000×20×10⁻⁶) = 7.96 Ω."
+  },
+  {
+    "id": "PHY-AC-1003",
+    "topic": "Alternating Current",
+    "subtopic": "applied AC",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A 50 Hz AC supply is applied to an ideal inductor. The current compared with the voltage",
+    "options": [
+      "lags by 180°",
+      "lags by 90°",
+      "is in phase",
+      "leads by 90°"
+    ],
+    "answer": "B",
+    "solution": "Standard result: the correct option is lags by 90°."
+  },
+  {
+    "id": "PHY-AC-1007",
+    "topic": "Alternating Current",
+    "subtopic": "ac quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the inductive reactance?",
+    "options": [
+      "X_L = 2πL/f",
+      "X_L = πfL",
+      "X_L = 1/(2πfL)",
+      "X_L = 2πfL"
+    ],
+    "answer": "D",
+    "solution": "Inductive reactance = X_L = 2πfL."
+  },
+  {
+    "id": "PHY-AC-1017",
+    "topic": "Alternating Current",
+    "subtopic": "applied AC",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A phone charger converts 220 V AC to a few volts DC. The first component used is",
+    "options": [
+      "an inductor",
+      "a step-up transformer",
+      "a capacitor",
+      "a step-down transformer"
+    ],
+    "answer": "D",
+    "solution": "Standard result: the correct option is a step-down transformer."
+  },
+  {
+    "id": "PHY-AC-1018",
+    "topic": "Alternating Current",
+    "subtopic": "transformer",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An ideal transformer has 500 turns in its primary and 100 turns in its secondary. If the primary voltage is 12 V, what is the secondary voltage?",
+    "options": [
+      "12.2 V",
+      "2.4 V",
+      "1200 V",
+      "10 V"
+    ],
+    "answer": "B",
+    "solution": "Vs/Vp = Ns/Np ⇒ Vs = 2.4 V."
+  },
+  {
+    "id": "PHY-AC-1019",
+    "topic": "Alternating Current",
+    "subtopic": "AC formula extras",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The ratio of secondary to primary voltage in an ideal transformer is",
+    "options": [
+      "N_s N_p",
+      "N_s/N_p",
+      "N_s − N_p",
+      "N_p/N_s"
+    ],
+    "answer": "B",
+    "solution": "Standard result: the correct option is N_s/N_p."
+  },
+  {
+    "id": "PHY-AC-1020",
+    "topic": "Alternating Current",
+    "subtopic": "applied AC",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "Household electricity meters are calibrated in kilowatt-hours because they record",
+    "options": [
+      "power",
+      "voltage",
+      "energy used",
+      "peak current"
+    ],
+    "answer": "C",
+    "solution": "Standard result: the correct option is energy used."
+  },
+  {
+    "id": "PHY-AC-1024",
+    "topic": "Alternating Current",
+    "subtopic": "transformer",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An ideal transformer has 200 turns in its primary and 40 turns in its secondary. If the primary voltage is 240 V, what is the secondary voltage?",
+    "options": [
+      "9600 V",
+      "48 V",
+      "1200 V",
+      "200 V"
+    ],
+    "answer": "B",
+    "solution": "Vs/Vp = Ns/Np ⇒ Vs = 48 V."
+  },
+  {
+    "id": "PHY-AC-1030",
+    "topic": "Alternating Current",
+    "subtopic": "ac quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the power factor?",
+    "options": [
+      "cosφ = Z/R",
+      "cosφ = R/Z",
+      "cosφ = X/Z",
+      "cosφ = R·Z"
+    ],
+    "answer": "B",
+    "solution": "Power factor = cosφ = R/Z."
+  },
+  {
+    "id": "PHY-AC-1032",
+    "topic": "Alternating Current",
+    "subtopic": "reactance",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A capacitor of 150 µF is connected to an AC source of frequency 500 Hz. What is its capacitive reactance? (Use π = 3.14.)",
+    "options": [
+      "2.1 Ω",
+      "0.2 Ω",
+      "0.5 Ω",
+      "21.2 Ω"
+    ],
+    "answer": "A",
+    "solution": "X_C = 1/(2πfC) = 1/(2×3.14×500×150×10⁻⁶) = 2.12 Ω."
+  },
+  {
+    "id": "PHY-AC-1035",
+    "topic": "Alternating Current",
+    "subtopic": "AC formula extras",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The reactance of an inductor of inductance L at frequency f is",
+    "options": [
+      "1/(2πfL)",
+      "2πfL",
+      "πfL",
+      "L/2πf"
+    ],
+    "answer": "B",
+    "solution": "Standard result: the correct option is 2πfL."
+  },
+  {
+    "id": "PHY-AC-1036",
+    "topic": "Alternating Current",
+    "subtopic": "ac quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the impedance?",
+    "options": [
+      "Z = R + X_L − X_C",
+      "Z = R + X_L + X_C",
+      "Z = √(R² + X_L² + X_C²)",
+      "Z = √(R² + (X_L − X_C)²)"
+    ],
+    "answer": "D",
+    "solution": "Impedance = Z = √(R² + (X_L − X_C)²)."
+  },
+  {
+    "id": "PHY-AC-1038",
+    "topic": "Alternating Current",
+    "subtopic": "ac quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the rms current?",
+    "options": [
+      "I_rms = √2 I₀",
+      "I_rms = I₀/√2",
+      "I_rms = 2I₀",
+      "I_rms = I₀/2"
+    ],
+    "answer": "B",
+    "solution": "Rms current = I_rms = I₀/√2."
+  },
+  {
+    "id": "PHY-AC-1040",
+    "topic": "Alternating Current",
+    "subtopic": "AC formula extras",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The reactance of a capacitor of capacitance C at frequency f is",
+    "options": [
+      "1/(2πfC)",
+      "1/(πfC)",
+      "C/2πf",
+      "2πfC"
+    ],
+    "answer": "A",
+    "solution": "Standard result: the correct option is 1/(2πfC)."
+  },
+  {
+    "id": "PHY-AC-1042",
+    "topic": "Alternating Current",
+    "subtopic": "applied AC",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A 220 V rms mains supply is connected to a heater. The peak voltage across the heater is about",
+    "options": [
+      "311 V",
+      "155 V",
+      "440 V",
+      "220 V"
+    ],
+    "answer": "A",
+    "solution": "Standard result: the correct option is 311 V."
+  },
+  {
+    "id": "PHY-AC-1044",
+    "topic": "Alternating Current",
+    "subtopic": "applied AC",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "Power companies transmit electricity at very high voltage mainly to",
+    "options": [
+      "increase the power factor",
+      "reduce I²R losses in the lines",
+      "reduce the frequency",
+      "increase the current"
+    ],
+    "answer": "B",
+    "solution": "Standard result: the correct option is reduce I²R losses in the lines."
+  },
+  {
+    "id": "PHY-AC-1047",
+    "topic": "Alternating Current",
+    "subtopic": "AC formula extras",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The impedance of a series RLC circuit is",
+    "options": [
+      "√(R² + X_L² + X_C²)",
+      "√(R² + (X_L − X_C)²)",
+      "R + X_L + X_C",
+      "R + X_L − X_C"
+    ],
+    "answer": "B",
+    "solution": "Standard result: the correct option is √(R² + (X_L − X_C)²)."
+  },
+  {
+    "id": "PHY-AC-1048",
+    "topic": "Alternating Current",
+    "subtopic": "ac quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the capacitive reactance?",
+    "options": [
+      "X_C = 1/(2πfC)",
+      "X_C = 2πf/C",
+      "X_C = 1/(πfC)",
+      "X_C = 2πfC"
+    ],
+    "answer": "A",
+    "solution": "Capacitive reactance = X_C = 1/(2πfC)."
+  },
+  {
+    "id": "PHY-AC-1051",
+    "topic": "Alternating Current",
+    "subtopic": "reactance",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An inductor of 0.5 H is connected to an AC source of frequency 500 Hz. What is its inductive reactance? (Use π = 3.14.)",
+    "options": [
+      "0.00628 Ω",
+      "157 Ω",
+      "1570 Ω",
+      "785 Ω"
+    ],
+    "answer": "C",
+    "solution": "X_L = 2πfL = 2×3.14×500×0.5 = 1570 Ω."
+  },
+  {
+    "id": "PHY-AC-1053",
+    "topic": "Alternating Current",
+    "subtopic": "transformer",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An ideal transformer has 1000 turns in its primary and 100 turns in its secondary. If the primary voltage is 110 V, what is the secondary voltage?",
+    "options": [
+      "11000 V",
+      "11 V",
+      "110 V",
+      "100 V"
+    ],
+    "answer": "B",
+    "solution": "Vs/Vp = Ns/Np ⇒ Vs = 11 V."
+  },
+  {
+    "id": "PHY-AC-1054",
+    "topic": "Alternating Current",
+    "subtopic": "AC power",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An AC circuit has an rms voltage of 220 V, an rms current of 10 A, and a power factor of 0.8. What is the average power consumed?",
+    "options": [
+      "1410 W",
+      "2750 W",
+      "2200 W",
+      "1760 W"
+    ],
+    "answer": "D",
+    "solution": "P = V_rms I_rms cosφ = 1760 W."
+  },
+  {
+    "id": "PHY-AC-1059",
+    "topic": "Alternating Current",
+    "subtopic": "reactance",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A capacitor of 200 µF is connected to an AC source of frequency 50 Hz. What is its capacitive reactance? (Use π = 3.14.)",
+    "options": [
+      "15.9 Ω",
+      "1.6 Ω",
+      "0.1 Ω",
+      "159.2 Ω"
+    ],
+    "answer": "A",
+    "solution": "X_C = 1/(2πfC) = 1/(2×3.14×50×200×10⁻⁶) = 15.9 Ω."
+  },
+  {
+    "id": "PHY-CE-1003",
+    "topic": "Current Electricity",
+    "subtopic": "series and parallel resistors",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Resistors of 3 Ω and 4 Ω are connected in series. What is their equivalent resistance?",
+    "options": [
+      "3.5 Ω",
+      "7 Ω",
+      "1 Ω",
+      "1.71 Ω"
+    ],
+    "answer": "B",
+    "solution": "R = R₁ + R₂ = 7 Ω."
+  },
+  {
+    "id": "PHY-CE-1005",
+    "topic": "Current Electricity",
+    "subtopic": "heating effect",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A heater coil of resistance 50 Ω carries a current of 2 A for 120 s. How much heat is produced?",
+    "options": [
+      "480 J",
+      "24000 J",
+      "12000 J",
+      "1.67 J"
+    ],
+    "answer": "B",
+    "solution": "H = I²Rt = 24000 J."
+  }
+]

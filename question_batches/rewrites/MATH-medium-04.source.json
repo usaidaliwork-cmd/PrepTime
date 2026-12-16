@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-AG-1181",
+    "topic": "Conic Sections",
+    "subtopic": "Circles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The end points of a diameter of a circle are $(-4,1)$ and $(2,9)$. Find its centre.",
+    "options": [
+      "$(3,4)$",
+      "$(-1,5)$",
+      "$(-2,10)$",
+      "$(-1,6)$"
+    ],
+    "answer": "B",
+    "solution": "The centre is the midpoint: $(-1,5)$."
+  },
+  {
+    "id": "MATH-AG-1183",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $5x+y-1=0$ and $x-5y+6=0$ are",
+    "options": [
+      "neither parallel nor perpendicular",
+      "perpendicular",
+      "parallel",
+      "coincident"
+    ],
+    "answer": "B",
+    "solution": "Compare the slopes $-a/b$ of the two lines."
+  },
+  {
+    "id": "MATH-AG-1184",
+    "topic": "Conic Sections",
+    "subtopic": "Ellipse and hyperbola",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the foci of the ellipse $\\dfrac{x^2}{169}+\\dfrac{y^2}{25}=1$.",
+    "options": [
+      "$(0,12)\\text{ and }(0,-12)$",
+      "$(5,0)\\text{ and }(-5,0)$",
+      "$(13,0)\\text{ and }(-13,0)$",
+      "$(12,0)\\text{ and }(-12,0)$"
+    ],
+    "answer": "D",
+    "solution": "$c^2=a^2-b^2=144$, so $c=12$ and the foci are $(\\pm12,0)$."
+  },
+  {
+    "id": "MATH-AG-1188",
+    "topic": "Conic Sections",
+    "subtopic": "Parabola",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the equation of the directrix of the parabola $x^2=32y$.",
+    "options": [
+      "$y=-16$",
+      "$y=-8$",
+      "$y=8$",
+      "$x=-8$"
+    ],
+    "answer": "B",
+    "solution": "With $4a=32$ the directrix is $y=-8$."
+  },
+  {
+    "id": "MATH-AG-1190",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $5x+y-7=0$ and $6x+3y-9=0$ are",
+    "options": [
+      "perpendicular",
+      "neither parallel nor perpendicular",
+      "parallel",
+      "coincident"
+    ],
+    "answer": "B",
+    "solution": "Compare the slopes $-a/b$ of the two lines."
+  },
+  {
+    "id": "MATH-AG-1191",
+    "topic": "Straight Lines",
+    "subtopic": "Section formula",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the point dividing the line segment from $(0,3)$ to $(0,8)$ internally in the ratio $2:5$.",
+    "options": [
+      "$(0,-\\dfrac{1}{3})$",
+      "$(0,\\dfrac{46}{7})$",
+      "$(0,\\dfrac{31}{7})$",
+      "$(0,\\dfrac{31}{10})$"
+    ],
+    "answer": "C",
+    "solution": "$P=\\left(\\dfrac{2x_2+5x_1}{7},\\dfrac{2y_2+5y_1}{7}\\right)=(0,\\dfrac{31}{7})$."
+  },
+  {
+    "id": "MATH-AG-1193",
+    "topic": "Conic Sections",
+    "subtopic": "Parabola",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the equation of the directrix of the parabola $y^2=-4x$.",
+    "options": [
+      "$y=1$",
+      "$x=2$",
+      "$x=1$",
+      "$x=-1$"
+    ],
+    "answer": "C",
+    "solution": "With $4a=-4$ the directrix is $x=1$."
+  },
+  {
+    "id": "MATH-AG-1198",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $2x-2y-4=0$ and $3x+4=0$ are",
+    "options": [
+      "neither parallel nor perpendicular",
+      "perpendicular",
+      "coincident",
+      "parallel"
+    ],
+    "answer": "A",
+    "solution": "Compare the slopes $-a/b$ of the two lines."
+  },
+  {
+    "id": "MATH-AG-1203",
+    "topic": "Conic Sections",
+    "subtopic": "Circles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The end points of a diameter of a circle are $(2,-5)$ and $(2,5)$. Find its centre.",
+    "options": [
+      "$(4,0)$",
+      "$(2,1)$",
+      "$(2,0)$",
+      "$(0,5)$"
+    ],
+    "answer": "C",
+    "solution": "The centre is the midpoint: $(2,0)$."
+  },
+  {
+    "id": "MATH-AG-1207",
+    "topic": "Conic Sections",
+    "subtopic": "Circles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the equation of the circle with centre $(-1,-5)$ and radius $8$.",
+    "options": [
+      "$x^2+y^2+2x+10y+38=0$",
+      "$x^2+y^2+2x+10y+18=0$",
+      "$x^2+y^2+2x+10y-38=0$",
+      "$x^2+y^2-2x-10y-38=0$"
+    ],
+    "answer": "C",
+    "solution": "$(x--1)^2+(y--5)^2=64$; expanding gives $x^2+y^2+2x+10y-38=0$."
+  },
+  {
+    "id": "MATH-AG-1211",
+    "topic": "Conic Sections",
+    "subtopic": "Circles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the equation of the circle with centre $(4,5)$ and radius $6$.",
+    "options": [
+      "$x^2+y^2-8x-10y-5=0$",
+      "$x^2+y^2+8x+10y+5=0$",
+      "$x^2+y^2-8x-10y+5=0$",
+      "$x^2+y^2-8x-10y+77=0$"
+    ],
+    "answer": "C",
+    "solution": "$(x-4)^2+(y-5)^2=36$; expanding gives $x^2+y^2-8x-10y+5=0$."
+  },
+  {
+    "id": "MATH-AG-1215",
+    "topic": "Straight Lines",
+    "subtopic": "Collinearity",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If the points $(1,2)$, $(6,7)$ and $(-2,k)$ are collinear, find $k$.",
+    "options": [
+      "$-2$",
+      "$-1$",
+      "$2$",
+      "$-4$"
+    ],
+    "answer": "B",
+    "solution": "Equal slopes give $k=-1$."
+  },
+  {
+    "id": "MATH-AG-1219",
+    "topic": "Straight Lines",
+    "subtopic": "Equation of a line",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the slope of the line through $(3,3)$ and $(5,6)$.",
+    "options": [
+      "$\\dfrac{5}{2}$",
+      "$\\dfrac{9}{2}$",
+      "$-\\dfrac{3}{2}$",
+      "$\\dfrac{3}{2}$"
+    ],
+    "answer": "D",
+    "solution": "$m=\\dfrac{y_2-y_1}{x_2-x_1}=\\dfrac{3}{2}$."
+  },
+  {
+    "id": "MATH-AG-1220",
+    "topic": "Straight Lines",
+    "subtopic": "Centroid and area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the area of the triangle with vertices $(-3,-6)$, $(-5,6)$ and $(2,4)$.",
+    "options": [
+      "$40$",
+      "$80$",
+      "$41$",
+      "$81$"
+    ],
+    "answer": "A",
+    "solution": "Area $=\\dfrac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|=\\dfrac{80}{2}=40$."
+  },
+  {
+    "id": "MATH-AG-1224",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $5x-y-2=0$ and $10x-2y+1=0$ are",
+    "options": [
+      "perpendicular",
+      "neither parallel nor perpendicular",
+      "parallel",
+      "coincident"
+    ],
+    "answer": "C",
+    "solution": "Compare the slopes $-a/b$ of the two lines."
+  },
+  {
+    "id": "MATH-AG-1227",
+    "topic": "Straight Lines",
+    "subtopic": "Collinearity",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If the points $(2,2)$, $(-1,5)$ and $(6,k)$ are collinear, find $k$.",
+    "options": [
+      "$-3$",
+      "$0$",
+      "$-2$",
+      "$1$"
+    ],
+    "answer": "C",
+    "solution": "Equal slopes give $k=-2$."
+  },
+  {
+    "id": "MATH-AG-1229",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $5x+3y+4=0$ and $3x-5y=0$ are",
+    "options": [
+      "neither parallel nor perpendicular",
+      "parallel",
+      "coincident",
+      "perpendicular"
+    ],
+    "answer": "D",
+    "solution": "Compare the slopes $-a/b$ of the two lines."
+  },
+  {
+    "id": "MATH-AG-1236",
+    "topic": "Straight Lines",
+    "subtopic": "Distance from a point to a line",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the distance of the point $(1,5)$ from the line $7x+24y+6=0$.",
+    "options": [
+      "$\\dfrac{133}{625}$",
+      "$\\dfrac{107}{25}$",
+      "$\\dfrac{133}{31}$",
+      "$\\dfrac{133}{25}$"
+    ],
+    "answer": "D",
+    "solution": "$d=\\dfrac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}=\\dfrac{133}{25}=\\dfrac{133}{25}$."
+  },
+  {
+    "id": "MATH-AG-1239",
+    "topic": "Straight Lines",
+    "subtopic": "Relation between lines",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "The lines $5x-2y+4=0$ and $-2x-5y-8=0$ are",
+    "options": [
+      "neither parallel nor perpendicular",
+      "perpendicular",
+      "coincident",
+      "parallel"
+    ],
+    "answer": "B",
+    "solution": "Compare the slopes $-a/b$ of the two lines."
+  },
+  {
+    "id": "MATH-AG-1240",
+    "topic": "Straight Lines",
+    "subtopic": "Equation of a line",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the slope of the line through $(-4,5)$ and $(-3,7)$.",
+    "options": [
+      "$2$",
+      "$3$",
+      "$\\dfrac{1}{2}$",
+      "$0$"
+    ],
+    "answer": "A",
+    "solution": "$m=\\dfrac{y_2-y_1}{x_2-x_1}=2$."
+  },
+  {
+    "id": "MATH-BT-1007",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Binomial approximations",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Estimate $(1.02)^{4}$ using the first two terms of the binomial expansion.",
+    "options": [
+      "$\\dfrac{77}{25}$",
+      "$\\dfrac{27}{25}$",
+      "$\\dfrac{2}{25}$",
+      "$\\dfrac{81}{25}$"
+    ],
+    "answer": "B",
+    "solution": "$(1+x)^n\\approx1+nx$ with $x=0.02$: $\\dfrac{27}{25}$."
+  },
+  {
+    "id": "MATH-BT-1011",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Principle of mathematical induction",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Using the result $1+2+3+\\cdots+n=\\dfrac{n(n+1)}{2}$, find the value for $n=10$.",
+    "options": [
+      "$54$",
+      "$57$",
+      "$165$",
+      "$55$"
+    ],
+    "answer": "D",
+    "solution": "Substitute $n=10$: $55$."
+  },
+  {
+    "id": "MATH-BT-1012",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Principle of mathematical induction",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "To prove $P(n):\\ 1+2+3+\\cdots+n=\\dfrac{n(n+1)}{2}$ by induction, the base case $P(1)$ requires showing both sides equal",
+    "options": [
+      "$-2$",
+      "$\\dfrac{1}{2}$",
+      "$0$",
+      "$1$"
+    ],
+    "answer": "D",
+    "solution": "For $n=1$: the right side is $1$."
+  },
+  {
+    "id": "MATH-BT-1015",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Principle of mathematical induction",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Using the result $1^2+2^2+\\cdots+n^2=\\dfrac{n(n+1)(2n+1)}{6}$, find the value for $n=8$.",
+    "options": [
+      "$203$",
+      "$204$",
+      "$140$",
+      "$202$"
+    ],
+    "answer": "B",
+    "solution": "Substitute $n=8$: $204$."
+  },
+  {
+    "id": "MATH-BT-1016",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Binomial approximations",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The number of ways of choosing a subset of any size from 5 distinct objects equals the sum of the binomial coefficients $\\binom{5}{0}+\\cdots+\\binom{5}{5}$. Find it.",
+    "options": [
+      "$35$",
+      "$32$",
+      "$-32$",
+      "$96$"
+    ],
+    "answer": "B",
+    "solution": "The sum of all binomial coefficients is $2^5=32$."
+  }
+]

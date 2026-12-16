@@ -1,0 +1,210 @@
+[
+  {
+    "id": "MATH-TR-1555",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 4 cm and central angle $30^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{8\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{4\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{2\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{\\pi}{3}\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "Arc length uses the angle in radians: $30^\\circ=30\\times\\dfrac{\\pi}{180}=\\dfrac{\\pi}{6}$.\n$l=r\\theta=4\\times\\dfrac{\\pi}{6}=\\dfrac{2\\pi}{3}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1557",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $A=90^\\circ$, $B=60^\\circ$ and side $a=12$ cm. Find side $b$.",
+    "options": [
+      "$6\\sqrt{3}\\text{ cm}$",
+      "$8\\sqrt{3}\\text{ cm}$",
+      "$12\\sqrt{3}\\text{ cm}$",
+      "$24\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Law of sines: $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}$, so $b=\\dfrac{a\\sin B}{\\sin A}$.\n$b=\\dfrac{12\\times\\dfrac{\\sqrt{3}}{2}}{1}=6\\sqrt{3}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1558",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The sides of a triangle are $a=7$, $b=15$ and $c=13$. Find the angle opposite to side $c$.",
+    "options": [
+      "$135^\\circ$",
+      "$60^\\circ$",
+      "$150^\\circ$",
+      "$30^\\circ$"
+    ],
+    "answer": "B",
+    "solution": "Use the law of cosines for the angle: $\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}$.\n$\\cos C=\\dfrac{49+225-169}{2(7)(15)}=\\dfrac{105}{210}=\\dfrac{1}{2}$.\nSo $C=60^\\circ$."
+  },
+  {
+    "id": "MATH-TR-1560",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A ladder 24 m long leans against a vertical wall and makes an angle of $60^\\circ$ with the ground. How high up the wall does it reach?",
+    "options": [
+      "$16\\sqrt{3}\\text{ m}$",
+      "$12\\sqrt{3}\\text{ m}$",
+      "$24\\sqrt{3}\\text{ m}$",
+      "$12\\text{ m}$"
+    ],
+    "answer": "B",
+    "solution": "The ladder is the hypotenuse; the height up the wall is opposite the angle with the ground.\n$h=24\\sin60^\\circ=24\\times\\dfrac{\\sqrt{3}}{2}=12\\sqrt{3}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1568",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $a=11$ cm, $b=12$ cm and the included angle $C=120^\\circ$. Find side $c$.",
+    "options": [
+      "$\\sqrt{133}\\text{ cm}$",
+      "$\\sqrt{265}\\text{ cm}$",
+      "$23\\text{ cm}$",
+      "$\\sqrt{397}\\text{ cm}$"
+    ],
+    "answer": "D",
+    "solution": "Two sides and the included angle are known, so use the law of cosines: $c^2=a^2+b^2-2ab\\cos C$.\n$c^2=121+144-2(11)(12)\\left(-\\dfrac{1}{2}\\right)=397$.\nSo $c=\\sqrt{397}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1589",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $A=120^\\circ$, $B=45^\\circ$ and side $a=6$ cm. Find side $b$.",
+    "options": [
+      "$3\\sqrt{2}\\text{ cm}$",
+      "$2\\sqrt{6}\\text{ cm}$",
+      "$3\\sqrt{6}\\text{ cm}$",
+      "$\\dfrac{3\\sqrt{6}}{2}\\text{ cm}$"
+    ],
+    "answer": "B",
+    "solution": "Law of sines: $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}$, so $b=\\dfrac{a\\sin B}{\\sin A}$.\n$b=\\dfrac{6\\times\\dfrac{\\sqrt{2}}{2}}{\\dfrac{\\sqrt{3}}{2}}=2\\sqrt{6}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1596",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $a=10$ cm, $b=5$ cm and the included angle $C=90^\\circ$. Find side $c$.",
+    "options": [
+      "$5\\sqrt{3}\\text{ cm}$",
+      "$125\\text{ cm}$",
+      "$5\\sqrt{5}\\text{ cm}$",
+      "$15\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "Two sides and the included angle are known, so use the law of cosines: $c^2=a^2+b^2-2ab\\cos C$.\n$c^2=100+25-2(10)(5)\\left(0\\right)=125$.\nSo $c=5\\sqrt{5}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1598",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 17 cm and central angle $135^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{867\\pi}{8}\\text{ cm}$",
+      "$\\dfrac{51\\pi}{2}\\text{ cm}$",
+      "$\\dfrac{51\\pi}{4}\\text{ cm}$",
+      "$\\dfrac{867\\pi}{4}\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "Arc length uses the angle in radians: $135^\\circ=135\\times\\dfrac{\\pi}{180}=\\dfrac{3\\pi}{4}$.\n$l=r\\theta=17\\times\\dfrac{3\\pi}{4}=\\dfrac{51\\pi}{4}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1601",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The sides of a triangle are $a=5$, $b=12$ and $c=13$. Find the angle opposite to side $c$.",
+    "options": [
+      "$60^\\circ$",
+      "$150^\\circ$",
+      "$30^\\circ$",
+      "$90^\\circ$"
+    ],
+    "answer": "D",
+    "solution": "Use the law of cosines for the angle: $\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}$.\n$\\cos C=\\dfrac{25+144-169}{2(5)(12)}=\\dfrac{0}{120}=0$.\nSo $C=90^\\circ$."
+  },
+  {
+    "id": "MATH-TR-1608",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 16 cm and central angle $135^\\circ$. Find the length of its arc.",
+    "options": [
+      "$96\\pi\\text{ cm}$",
+      "$24\\pi\\text{ cm}$",
+      "$12\\pi\\text{ cm}$",
+      "$192\\pi\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "Arc length uses the angle in radians: $135^\\circ=135\\times\\dfrac{\\pi}{180}=\\dfrac{3\\pi}{4}$.\n$l=r\\theta=16\\times\\dfrac{3\\pi}{4}=12\\pi\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1619",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A pole 6 m high casts a shadow when the angle of elevation of the sun is $30^\\circ$. Find the length of the shadow.",
+    "options": [
+      "$12\\sqrt{3}\\text{ m}$",
+      "$2\\sqrt{3}\\text{ m}$",
+      "$12\\text{ m}$",
+      "$6\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "D",
+    "solution": "The pole, its shadow and the sun's ray form a right triangle, with the angle $30^\\circ$ at the tip of the shadow.\n$\\tan30^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{6}{\\tan30^\\circ}=\\dfrac{6}{\\dfrac{1}{\\sqrt{3}}}=6\\sqrt{3}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1628",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "From a point 9 m from the foot of a tower, the angle of elevation of its top is $60^\\circ$. Find the height of the tower.",
+    "options": [
+      "$18\\sqrt{3}\\text{ m}$",
+      "$9\\sqrt{3}\\text{ m}$",
+      "$3\\sqrt{3}\\text{ m}$",
+      "$\\dfrac{9\\sqrt{3}}{2}\\text{ m}$"
+    ],
+    "answer": "B",
+    "solution": "The height is opposite the angle and the distance is adjacent, so $\\tan60^\\circ=\\dfrac{h}{9}$.\n$h=9\\tan60^\\circ=9\\times\\sqrt{3}=9\\sqrt{3}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1630",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 15 cm and central angle $60^\\circ$. Find its area.",
+    "options": [
+      "$\\dfrac{75\\pi}{2}\\text{ cm}^2$",
+      "$\\dfrac{5\\pi}{2}\\text{ cm}^2$",
+      "$75\\pi\\text{ cm}^2$",
+      "$\\dfrac{75\\pi}{4}\\text{ cm}^2$"
+    ],
+    "answer": "A",
+    "solution": "Convert the angle to radians: $60^\\circ=\\dfrac{\\pi}{3}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times225\\times\\dfrac{\\pi}{3}=\\dfrac{75\\pi}{2}\\text{ cm}^2$."
+  }
+]

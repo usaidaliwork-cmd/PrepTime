@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-FG-1026",
+    "topic": "Functions & Graphs",
+    "subtopic": "Inverse functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the inverse of the function $f(x)=3x+8$.",
+    "options": [
+      "$f^{-1}(x)=\\dfrac{x-8}{-3}$",
+      "$f^{-1}(x)=\\dfrac{x+8}{3}$",
+      "$f^{-1}(x)=3x-8$",
+      "$f^{-1}(x)=\\dfrac{x-8}{3}$"
+    ],
+    "answer": "D",
+    "solution": "Let $y=3x+8$ and solve for $x$: $x=\\dfrac{x-8}{3}$."
+  },
+  {
+    "id": "MATH-FG-1028",
+    "topic": "Functions & Graphs",
+    "subtopic": "Absolute value equations and inequalities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Solve $|x-8|>8$.",
+    "options": [
+      "$x<0\\text{ or }x>16$",
+      "$x<-16\\text{ or }x>0$",
+      "$x<0$",
+      "$x>16$"
+    ],
+    "answer": "A",
+    "solution": "Either $x-8>8$ or $x-8<-8$."
+  },
+  {
+    "id": "MATH-FG-1029",
+    "topic": "Functions & Graphs",
+    "subtopic": "Asymptotes",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the vertical asymptote of $y=\\dfrac{1}{x-5}+2$.",
+    "options": [
+      "$x=-5$",
+      "$x=2$",
+      "$x=5$",
+      "$y=5$"
+    ],
+    "answer": "C",
+    "solution": "The denominator vanishes at $x=5$."
+  },
+  {
+    "id": "MATH-FG-1031",
+    "topic": "Functions & Graphs",
+    "subtopic": "Composition of functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $f(x)=x^{2}$ and $g(x)=x+1$, find $(f\\circ g)(1)$.",
+    "options": [
+      "$-4$",
+      "$5$",
+      "$8$",
+      "$4$"
+    ],
+    "answer": "D",
+    "solution": "$g(1)=2$, then $f(2)=4$."
+  },
+  {
+    "id": "MATH-FG-1032",
+    "topic": "Functions & Graphs",
+    "subtopic": "Composition of functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $f(x)=-2x+2$ and $g(x)=-2x-2$, find $(f\\circ g)(x)$.",
+    "options": [
+      "$4x+7$",
+      "$4x+6$",
+      "$4x-6$",
+      "$4x$"
+    ],
+    "answer": "B",
+    "solution": "$f(g(x))=4x+6$."
+  },
+  {
+    "id": "MATH-FG-1035",
+    "topic": "Functions & Graphs",
+    "subtopic": "Absolute value equations and inequalities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Solve $|x-5|<4$.",
+    "options": [
+      "$1<x<9$",
+      "$2<x<10$",
+      "$x<9$",
+      "$x<1\\text{ or }x>9$"
+    ],
+    "answer": "A",
+    "solution": "$-4<x-5<4$ gives $1<x<9$."
+  },
+  {
+    "id": "MATH-FG-1036",
+    "topic": "Functions & Graphs",
+    "subtopic": "Composition of functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $f(x)=x^{2}$ and $g(x)=x+2$, find $(f\\circ g)(3)$.",
+    "options": [
+      "$26$",
+      "$25$",
+      "$\\dfrac{1}{25}$",
+      "$75$"
+    ],
+    "answer": "B",
+    "solution": "$g(3)=5$, then $f(5)=25$."
+  },
+  {
+    "id": "MATH-FG-1038",
+    "topic": "Functions & Graphs",
+    "subtopic": "Inverse functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the inverse of the function $f(x)=2x-6$.",
+    "options": [
+      "$f^{-1}(x)=\\dfrac{2}{x-6}$",
+      "$f^{-1}(x)=\\dfrac{x+6}{2}$",
+      "$f^{-1}(x)=\\dfrac{x+6}{-2}$",
+      "$f^{-1}(x)=\\dfrac{x-6}{2}$"
+    ],
+    "answer": "B",
+    "solution": "Let $y=2x-6$ and solve for $x$: $x=\\dfrac{x+6}{2}$."
+  },
+  {
+    "id": "MATH-FG-1041",
+    "topic": "Functions & Graphs",
+    "subtopic": "Absolute value equations and inequalities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Solve $|x-9|<3$.",
+    "options": [
+      "$7<x<13$",
+      "$-12<x<-6$",
+      "$6<x<12$",
+      "$x<6\\text{ or }x>12$"
+    ],
+    "answer": "C",
+    "solution": "$-3<x-9<3$ gives $6<x<12$."
+  },
+  {
+    "id": "MATH-FG-1042",
+    "topic": "Functions & Graphs",
+    "subtopic": "Piecewise and absolute value functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Let $f(x)=\\begin{cases}x^2,&x<1\\\\ 3x+2,&x\\ge1\\end{cases}$. Find $f(0)$.",
+    "options": [
+      "$-3$",
+      "$0$",
+      "$3$",
+      "$1$"
+    ],
+    "answer": "B",
+    "solution": "Since $x=0$ < $1$, use $x^2$: $f(0)=0$."
+  },
+  {
+    "id": "MATH-FG-1043",
+    "topic": "Functions & Graphs",
+    "subtopic": "Composition of functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "If $f(x)=x^{2}$ and $g(x)=x+5$, find $(f\\circ g)(3)$.",
+    "options": [
+      "$\\dfrac{1}{64}$",
+      "$14$",
+      "$62$",
+      "$64$"
+    ],
+    "answer": "D",
+    "solution": "$g(3)=8$, then $f(8)=64$."
+  },
+  {
+    "id": "MATH-FG-1044",
+    "topic": "Functions & Graphs",
+    "subtopic": "Piecewise and absolute value functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Let $f(x)=\\begin{cases}x^2,&x<0\\\\ 2x+3,&x\\ge0\\end{cases}$. Find $f(0)$.",
+    "options": [
+      "$3$",
+      "$-3$",
+      "$5$",
+      "$6$"
+    ],
+    "answer": "A",
+    "solution": "Since $x=0$ \\ge $0$, use $2x+3$: $f(0)=3$."
+  },
+  {
+    "id": "MATH-FG-1045",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A taxi charges a fixed fare of Rs. 60 plus Rs. 10 per kilometre. What is the fare for a 20 km trip?",
+    "options": [
+      "$263$",
+      "$257$",
+      "$260$",
+      "$200$"
+    ],
+    "answer": "C",
+    "solution": "Fare $=60+10\\times20=260$."
+  },
+  {
+    "id": "MATH-FG-1048",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A shirt priced at Rs. 2000 is discounted by 25% and then a 10% sales tax is added to the discounted price. What is the final price?",
+    "options": [
+      "$1653$",
+      "$1652$",
+      "$4950$",
+      "$1650$"
+    ],
+    "answer": "D",
+    "solution": "Final price $=2000\\times\\dfrac{3}{4}\\times\\dfrac{11}{10}=1650$."
+  },
+  {
+    "id": "MATH-FG-1049",
+    "topic": "Functions & Graphs",
+    "subtopic": "Asymptotes",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the vertical asymptote of $y=\\dfrac{1}{x-2}+5$.",
+    "options": [
+      "$x=5$",
+      "$y=2$",
+      "$x=-2$",
+      "$x=2$"
+    ],
+    "answer": "D",
+    "solution": "The denominator vanishes at $x=2$."
+  },
+  {
+    "id": "MATH-FG-1051",
+    "topic": "Functions & Graphs",
+    "subtopic": "Piecewise and absolute value functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Let $f(x)=\\begin{cases}x^2,&x<0\\\\ 6x+5,&x\\ge0\\end{cases}$. Find $f(3)$.",
+    "options": [
+      "$26$",
+      "$23$",
+      "$-23$",
+      "$25$"
+    ],
+    "answer": "B",
+    "solution": "Since $x=3$ \\ge $0$, use $6x+5$: $f(3)=23$."
+  },
+  {
+    "id": "MATH-FG-1053",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=2x+2$.",
+    "options": [
+      "$[0,\\infty)$",
+      "$\\mathbb{R}\\setminus\\{2\\}$",
+      "$\\mathbb{R}$",
+      "$(-\\infty,2]$"
+    ],
+    "answer": "C",
+    "solution": "Determine the set of values attained by $f$: range $=\\mathbb{R}$."
+  },
+  {
+    "id": "MATH-FG-1054",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A shirt priced at Rs. 4000 is discounted by 10% and then a 5% sales tax is added to the discounted price. What is the final price?",
+    "options": [
+      "$7560$",
+      "$3782$",
+      "$3783$",
+      "$3780$"
+    ],
+    "answer": "D",
+    "solution": "Final price $=4000\\times\\dfrac{9}{10}\\times\\dfrac{21}{20}=3780$."
+  },
+  {
+    "id": "MATH-FG-1056",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The Fahrenheit temperature is given by $F=\\dfrac95C+32$. Find $C$ when $F=95$.",
+    "options": [
+      "$105$",
+      "$35$",
+      "$70$",
+      "$33$"
+    ],
+    "answer": "B",
+    "solution": "$C=\\dfrac59(F-32)=35$."
+  },
+  {
+    "id": "MATH-FG-1058",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=8-x^2$.",
+    "options": [
+      "$[8,\\infty)$",
+      "$(-\\infty,8)$",
+      "$\\mathbb{R}$",
+      "$(-\\infty,8]$"
+    ],
+    "answer": "D",
+    "solution": "Determine the set of values attained by $f$: range $=(-\\infty,8]$."
+  },
+  {
+    "id": "MATH-FG-1059",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=\\dfrac{1}{x}+5$.",
+    "options": [
+      "$\\mathbb{R}\\setminus\\{5\\}$",
+      "$(5,\\infty)$",
+      "$\\mathbb{R}\\setminus\\{0\\}$",
+      "$\\mathbb{R}$"
+    ],
+    "answer": "A",
+    "solution": "Determine the set of values attained by $f$: range $=\\mathbb{R}\\setminus\\{5\\}$."
+  },
+  {
+    "id": "MATH-FG-1062",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The Fahrenheit temperature is given by $F=\\dfrac95C+32$. Find $C$ when $F=86$.",
+    "options": [
+      "$\\dfrac{934}{5}$",
+      "$\\dfrac{1}{30}$",
+      "$30$",
+      "$33$"
+    ],
+    "answer": "C",
+    "solution": "$C=\\dfrac59(F-32)=30$."
+  },
+  {
+    "id": "MATH-FG-1068",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The Fahrenheit temperature is given by $F=\\dfrac95C+32$. Find $F$ when $C=100$.",
+    "options": [
+      "$209$",
+      "$212$",
+      "$106$",
+      "$215$"
+    ],
+    "answer": "B",
+    "solution": "$F=\\dfrac95(100)+32=212$."
+  },
+  {
+    "id": "MATH-FG-1070",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A shirt priced at Rs. 1000 is discounted by 10% and then a 10% sales tax is added to the discounted price. What is the final price?",
+    "options": [
+      "$990$",
+      "$988$",
+      "$1000$",
+      "$495$"
+    ],
+    "answer": "A",
+    "solution": "Final price $=1000\\times\\dfrac{9}{10}\\times\\dfrac{11}{10}=990$."
+  },
+  {
+    "id": "MATH-FG-1071",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The side of a square at time $t$ is $s=t+2$ cm. Find the area of the square at $t=1$.",
+    "options": [
+      "$27$",
+      "$9$",
+      "$\\dfrac{9}{2}$",
+      "$-9$"
+    ],
+    "answer": "B",
+    "solution": "$A=s^2=(1+2)^2=9$ cm$^2$."
+  }
+]

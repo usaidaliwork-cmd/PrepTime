@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-TR-1480",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "From a point 12 m from the foot of a tower, the angle of elevation of its top is $30^\\circ$. Find the height of the tower.",
+    "options": [
+      "$4\\sqrt{3}\\text{ m}$",
+      "$6\\text{ m}$",
+      "$12\\sqrt{3}\\text{ m}$",
+      "$6\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "A",
+    "solution": "Height $=d\\tan\\theta=4\\sqrt{3}$ m."
+  },
+  {
+    "id": "MATH-TR-1481",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Simplify $\\dfrac{1-\\sin^2\\theta}{\\cos\\theta}$.",
+    "options": [
+      "$\\cos\\theta$",
+      "$\\sec\\theta$",
+      "$\\csc\\theta$",
+      "$1$"
+    ],
+    "answer": "A",
+    "solution": "Rewrite using $\\sin^2\\theta+\\cos^2\\theta=1$ and the ratio identities."
+  },
+  {
+    "id": "MATH-TR-1485",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the area of a triangle with two sides $8$ cm and $13$ cm enclosing an angle of $120^\\circ$.",
+    "options": [
+      "$26\\sqrt{3}\\text{ cm}^2$",
+      "$52\\sqrt{3}\\text{ cm}^2$",
+      "$-52\\text{ cm}^2$",
+      "$-52\\sqrt{3}\\text{ cm}^2$"
+    ],
+    "answer": "A",
+    "solution": "Area $=\\dfrac12ab\\sin C=26\\sqrt{3}$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1488",
+    "topic": "Trigonometry",
+    "subtopic": "Compound angles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $\\tan A=\\dfrac{3}{5}$ and $\\tan B=\\dfrac{5}{4}$, find $\\tan(A-B)$.",
+    "options": [
+      "$\\dfrac{13}{35}$",
+      "$-\\dfrac{13}{20}$",
+      "$-\\dfrac{13}{5}$",
+      "$-\\dfrac{13}{35}$"
+    ],
+    "answer": "D",
+    "solution": "$\\tan(A-B)=\\dfrac{\\tan A-\\tan B}{1+\\tan A\\tan B}=-\\dfrac{13}{35}$."
+  },
+  {
+    "id": "MATH-TR-1489",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the maximum value of $24\\sin x+7\\cos x$.",
+    "options": [
+      "$25$",
+      "$17$",
+      "$24$",
+      "$-25$"
+    ],
+    "answer": "A",
+    "solution": "$a\\sin x+b\\cos x$ has extreme values $\\pm\\sqrt{a^2+b^2}=\\pm25$."
+  },
+  {
+    "id": "MATH-TR-1494",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 4 cm and central angle $60^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{2\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{8\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{4\\pi}{3}\\text{ cm}$",
+      "$\\dfrac{16\\pi}{3}\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "$s=r\\theta=4\\cdot\\dfrac{\\pi}{3}=\\dfrac{4\\pi}{3}$ cm."
+  },
+  {
+    "id": "MATH-TR-1495",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "From a point 12 m from the foot of a tower, the angle of elevation of its top is $60^\\circ$. Find the height of the tower.",
+    "options": [
+      "$6\\sqrt{3}\\text{ m}$",
+      "$4\\sqrt{3}\\text{ m}$",
+      "$24\\sqrt{3}\\text{ m}$",
+      "$12\\sqrt{3}\\text{ m}$"
+    ],
+    "answer": "D",
+    "solution": "Height $=d\\tan\\theta=12\\sqrt{3}$ m."
+  },
+  {
+    "id": "MATH-TR-1497",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A kite is flying at a height of 40 m above the ground. If the string makes an angle of $60^\\circ$ with the horizontal ground, find the length of the string.",
+    "options": [
+      "$\\dfrac{80\\sqrt{3}}{3}\\text{ m}$",
+      "$80\\text{ m}$",
+      "$20\\sqrt{3}\\text{ m}$",
+      "$\\dfrac{160\\sqrt{3}}{3}\\text{ m}$"
+    ],
+    "answer": "A",
+    "solution": "String $=\\dfrac{h}{\\sin\\theta}=\\dfrac{80\\sqrt{3}}{3}$ m."
+  },
+  {
+    "id": "MATH-TR-1499",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the period of $y=4\\cos\\,2x+2$?",
+    "options": [
+      "$4\\pi$",
+      "$\\dfrac{\\pi}{2}$",
+      "$\\pi$",
+      "$2\\pi$"
+    ],
+    "answer": "C",
+    "solution": "Period $=\\dfrac{2\\pi}{|b|}=\\pi$."
+  },
+  {
+    "id": "MATH-TR-1500",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the period of $y=2\\sin\\,3x-2$?",
+    "options": [
+      "$6\\pi$",
+      "$\\dfrac{\\pi}{3}$",
+      "$2\\pi$",
+      "$\\dfrac{2\\pi}{3}$"
+    ],
+    "answer": "D",
+    "solution": "Period $=\\dfrac{2\\pi}{|b|}=\\dfrac{2\\pi}{3}$."
+  },
+  {
+    "id": "MATH-TR-1503",
+    "topic": "Trigonometry",
+    "subtopic": "Compound angles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $\\tan A=\\dfrac{2}{3}$ and $\\tan B=\\dfrac{1}{5}$, find $\\tan(A+B)$.",
+    "options": [
+      "$-1$",
+      "$\\dfrac{7}{13}$",
+      "$1$",
+      "$\\dfrac{7}{15}$"
+    ],
+    "answer": "C",
+    "solution": "$\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}=1$."
+  },
+  {
+    "id": "MATH-TR-1508",
+    "topic": "Trigonometry",
+    "subtopic": "Compound angles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If $\\tan A=\\dfrac{1}{2}$ and $\\tan B=\\dfrac{5}{6}$, find $\\tan(A+B)$.",
+    "options": [
+      "$\\dfrac{16}{17}$",
+      "$-\\dfrac{16}{7}$",
+      "$\\dfrac{16}{7}$",
+      "$\\dfrac{4}{3}$"
+    ],
+    "answer": "C",
+    "solution": "$\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}=\\dfrac{16}{7}$."
+  },
+  {
+    "id": "MATH-TR-1513",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Using Heron's formula, find the area of the triangle whose sides are 14 cm, 30 cm and 40 cm.",
+    "options": [
+      "$504\\text{ cm}^2$",
+      "$168\\text{ cm}^2$",
+      "$-168\\text{ cm}^2$",
+      "$170\\text{ cm}^2$"
+    ],
+    "answer": "B",
+    "solution": "$s=42$, area $=\\sqrt{s(s-a)(s-b)(s-c)}=168$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1517",
+    "topic": "Trigonometry",
+    "subtopic": "Compound & multiple angles",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Which of the following equals $\\cos(A-B)$?",
+    "options": [
+      "$\\cos A\\cos B-\\sin A\\sin B$",
+      "$\\sin A\\cos B+\\cos A\\sin B$",
+      "$\\cos A\\sin B-\\sin A\\cos B$",
+      "$\\cos A\\cos B+\\sin A\\sin B$"
+    ],
+    "answer": "D",
+    "solution": "Standard trigonometric identity."
+  },
+  {
+    "id": "MATH-TR-1518",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 13 cm and central angle $90^\\circ$. Find the length of its arc.",
+    "options": [
+      "$\\dfrac{13\\pi}{4}\\text{ cm}$",
+      "$13\\pi\\text{ cm}$",
+      "$\\dfrac{13\\pi}{2}\\text{ cm}$",
+      "$\\dfrac{169\\pi}{4}\\text{ cm}$"
+    ],
+    "answer": "C",
+    "solution": "$s=r\\theta=13\\cdot\\dfrac{\\pi}{2}=\\dfrac{13\\pi}{2}$ cm."
+  },
+  {
+    "id": "MATH-TR-1519",
+    "topic": "Trigonometry",
+    "subtopic": "Compound & multiple angles",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Which of the following equals $\\cos2\\theta$?",
+    "options": [
+      "$1-2\\sin^2\\theta$",
+      "$2\\sin^2\\theta-1$",
+      "$1+2\\sin^2\\theta$",
+      "$2\\sin\\theta\\cos\\theta$"
+    ],
+    "answer": "A",
+    "solution": "Standard trigonometric identity."
+  },
+  {
+    "id": "MATH-TR-1521",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The sides of a triangle are $a=3$, $b=5$ and $c=7$. Find the angle opposite to side $c$.",
+    "options": [
+      "$60^\\circ$",
+      "$120^\\circ$",
+      "$30^\\circ$",
+      "$135^\\circ$"
+    ],
+    "answer": "B",
+    "solution": "$\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}=-\\dfrac{1}{2}$, so $C=120^\\circ$."
+  },
+  {
+    "id": "MATH-TR-1528",
+    "topic": "Trigonometry",
+    "subtopic": "Graphs of trigonometric functions",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "What is the period of $y=4\\sin\\,4x-1$?",
+    "options": [
+      "$\\pi$",
+      "$\\dfrac{\\pi}{4}$",
+      "$\\dfrac{\\pi}{2}$",
+      "$2\\pi$"
+    ],
+    "answer": "C",
+    "solution": "Period $=\\dfrac{2\\pi}{|b|}=\\dfrac{\\pi}{2}$."
+  },
+  {
+    "id": "MATH-TR-1531",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $A=30^\\circ$, $B=120^\\circ$ and side $a=2$ cm. Find side $b$.",
+    "options": [
+      "$2\\sqrt{3}\\text{ cm}$",
+      "$\\dfrac{2\\sqrt{3}}{3}\\text{ cm}$",
+      "$\\dfrac{\\sqrt{3}}{2}\\text{ cm}$",
+      "$4\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Law of sines: $b=\\dfrac{a\\sin B}{\\sin A}=2\\sqrt{3}$ cm."
+  },
+  {
+    "id": "MATH-TR-1539",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 18 cm and central angle $60^\\circ$. Find the length of its arc.",
+    "options": [
+      "$6\\pi\\text{ cm}$",
+      "$108\\pi\\text{ cm}$",
+      "$3\\pi\\text{ cm}$",
+      "$54\\pi\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "$s=r\\theta=18\\cdot\\dfrac{\\pi}{3}=6\\pi$ cm."
+  },
+  {
+    "id": "MATH-TR-1545",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Using Heron's formula, find the area of the triangle whose sides are 8 cm, 29 cm and 35 cm.",
+    "options": [
+      "$85\\text{ cm}^2$",
+      "$84\\text{ cm}^2$",
+      "$87\\text{ cm}^2$",
+      "$42\\text{ cm}^2$"
+    ],
+    "answer": "B",
+    "solution": "$s=36$, area $=\\sqrt{s(s-a)(s-b)(s-c)}=84$ cm$^2$."
+  },
+  {
+    "id": "MATH-TR-1547",
+    "topic": "Trigonometry",
+    "subtopic": "Compound & multiple angles",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Which of the following equals $\\sin C-\\sin D$?",
+    "options": [
+      "$2\\cos\\dfrac{C+D}{2}\\sin\\dfrac{C-D}{2}$",
+      "$-2\\cos\\dfrac{C+D}{2}\\sin\\dfrac{C-D}{2}$",
+      "$2\\sin\\dfrac{C+D}{2}\\sin\\dfrac{C-D}{2}$",
+      "$2\\sin\\dfrac{C+D}{2}\\cos\\dfrac{C-D}{2}$"
+    ],
+    "answer": "A",
+    "solution": "Standard trigonometric identity."
+  },
+  {
+    "id": "MATH-TR-1549",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric functions & identities",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Simplify $(1+\\tan^2\\theta)\\cos^2\\theta$.",
+    "options": [
+      "$1$",
+      "$\\sin\\theta$",
+      "$\\csc\\theta$",
+      "$\\sec\\theta$"
+    ],
+    "answer": "A",
+    "solution": "Rewrite using $\\sin^2\\theta+\\cos^2\\theta=1$ and the ratio identities."
+  },
+  {
+    "id": "MATH-TR-1551",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A pole 12 m high casts a shadow when the angle of elevation of the sun is $30^\\circ$. Find the length of the shadow.",
+    "options": [
+      "$12\\sqrt{3}\\text{ m}$",
+      "$24\\sqrt{3}\\text{ m}$",
+      "$24\\text{ m}$",
+      "$6\\text{ m}$"
+    ],
+    "answer": "A",
+    "solution": "Shadow $=\\dfrac{h}{\\tan\\theta}=12\\sqrt{3}$ m."
+  },
+  {
+    "id": "MATH-TR-1554",
+    "topic": "Trigonometry",
+    "subtopic": "Compound & multiple angles",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Which of the following equals $\\sin2\\theta$?",
+    "options": [
+      "$\\sin^2\\theta-\\cos^2\\theta$",
+      "$2\\sin\\theta+2\\cos\\theta$",
+      "$\\sin\\theta\\cos\\theta$",
+      "$2\\sin\\theta\\cos\\theta$"
+    ],
+    "answer": "D",
+    "solution": "Standard trigonometric identity."
+  }
+]

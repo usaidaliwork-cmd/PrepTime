@@ -1,0 +1,162 @@
+[
+  {
+    "id": "MATH-IC-1059",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "If $\\displaystyle\\int_{3}^{8}f(x)dx=2$ and $\\displaystyle\\int_{3}^{8}g(x)dx=5$, find $\\displaystyle\\int_{3}^{8}[f(x)-g(x)]dx$.",
+    "options": [
+      "$0$",
+      "$-5$",
+      "$-3$",
+      "$-1$"
+    ],
+    "answer": "C",
+    "solution": "Integration is linear: $\\int[f-g]\\,dx=\\int f\\,dx-\\int g\\,dx$ over the same limits.\nSo the answer is $2-5=-3$."
+  },
+  {
+    "id": "MATH-IC-1066",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "If $\\displaystyle\\int_{1}^{4}f(x)dx=2$ and $\\displaystyle\\int_{4}^{6}f(x)dx=4$, find $\\displaystyle\\int_{1}^{6}f(x)dx$.",
+    "options": [
+      "$3$",
+      "$6$",
+      "$-6$",
+      "$\\dfrac{1}{6}$"
+    ],
+    "answer": "B",
+    "solution": "Adjacent intervals add: $\\int_{1}^{6}f\\,dx=\\int_{1}^{4}f\\,dx+\\int_{4}^{6}f\\,dx$.\nSo the answer is $2+4=6$."
+  },
+  {
+    "id": "MATH-IC-1067",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "If $\\displaystyle\\int_{5}^{8}f(x)dx=9$, find $\\displaystyle\\int_{8}^{5}f(x)dx$.",
+    "options": [
+      "$9$",
+      "$-9$",
+      "$-12$",
+      "$-\\dfrac{1}{9}$"
+    ],
+    "answer": "B",
+    "solution": "Swapping the limits of a definite integral changes its sign: $\\int_{8}^{5}f(x)dx=-\\int_{5}^{8}f(x)dx$.\nSo the answer is $-(9)=-9$."
+  },
+  {
+    "id": "MATH-IC-1070",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "If $\\displaystyle\\int_{2}^{6}f(x)dx=7$ and $\\displaystyle\\int_{6}^{8}f(x)dx=3$, find $\\displaystyle\\int_{2}^{8}f(x)dx$.",
+    "options": [
+      "$8$",
+      "$10$",
+      "$20$",
+      "$30$"
+    ],
+    "answer": "B",
+    "solution": "Adjacent intervals add: $\\int_{2}^{8}f\\,dx=\\int_{2}^{6}f\\,dx+\\int_{6}^{8}f\\,dx$.\nSo the answer is $7+3=10$."
+  },
+  {
+    "id": "MATH-IC-1075",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "If $\\displaystyle\\int_{0}^{3}f(x)dx=2$ and $\\displaystyle\\int_{3}^{8}f(x)dx=3$, find $\\displaystyle\\int_{0}^{8}f(x)dx$.",
+    "options": [
+      "$5$",
+      "$10$",
+      "$-5$",
+      "$8$"
+    ],
+    "answer": "A",
+    "solution": "Adjacent intervals add: $\\int_{0}^{8}f\\,dx=\\int_{0}^{3}f\\,dx+\\int_{3}^{8}f\\,dx$.\nSo the answer is $2+3=5$."
+  },
+  {
+    "id": "MATH-IC-1076",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "If $\\displaystyle\\int_{0}^{7}f(x)dx=6$, find $\\displaystyle\\int_{7}^{0}f(x)dx$.",
+    "options": [
+      "$-9$",
+      "$-18$",
+      "$-6$",
+      "$-5$"
+    ],
+    "answer": "C",
+    "solution": "Swapping the limits of a definite integral changes its sign: $\\int_{7}^{0}f(x)dx=-\\int_{0}^{7}f(x)dx$.\nSo the answer is $-(6)=-6$."
+  },
+  {
+    "id": "MATH-IC-1086",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "If $\\displaystyle\\int_{2}^{8}f(x)dx=5$, find $\\displaystyle\\int_{8}^{2}f(x)dx$.",
+    "options": [
+      "$-5$",
+      "$-7$",
+      "$5$",
+      "$-3$"
+    ],
+    "answer": "A",
+    "solution": "Swapping the limits of a definite integral changes its sign: $\\int_{8}^{2}f(x)dx=-\\int_{2}^{8}f(x)dx$.\nSo the answer is $-(5)=-5$."
+  },
+  {
+    "id": "MATH-IC-1108",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "If $\\displaystyle\\int_{1}^{3}f(x)dx=3$ and $\\displaystyle\\int_{1}^{3}g(x)dx=7$, find $\\displaystyle\\int_{1}^{3}[f(x)-g(x)]dx$.",
+    "options": [
+      "$-1$",
+      "$-4$",
+      "$-7$",
+      "$-2$"
+    ],
+    "answer": "B",
+    "solution": "Integration is linear: $\\int[f-g]\\,dx=\\int f\\,dx-\\int g\\,dx$ over the same limits.\nSo the answer is $3-7=-4$."
+  },
+  {
+    "id": "MATH-IC-1109",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "If $\\displaystyle\\int_{0}^{6}f(x)dx=7$ and $\\displaystyle\\int_{6}^{7}f(x)dx=2$, find $\\displaystyle\\int_{0}^{7}f(x)dx$.",
+    "options": [
+      "$\\dfrac{9}{2}$",
+      "$9$",
+      "$6$",
+      "$7$"
+    ],
+    "answer": "B",
+    "solution": "Adjacent intervals add: $\\int_{0}^{7}f\\,dx=\\int_{0}^{6}f\\,dx+\\int_{6}^{7}f\\,dx$.\nSo the answer is $7+2=9$."
+  },
+  {
+    "id": "MATH-IC-1116",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "If $\\displaystyle\\int_{0}^{8}f(x)dx=2$, find $\\displaystyle\\int_{8}^{0}f(x)dx$.",
+    "options": [
+      "$-6$",
+      "$-5$",
+      "$-2$",
+      "$-1$"
+    ],
+    "answer": "C",
+    "solution": "Swapping the limits of a definite integral changes its sign: $\\int_{8}^{0}f(x)dx=-\\int_{0}^{8}f(x)dx$.\nSo the answer is $-(2)=-2$."
+  }
+]

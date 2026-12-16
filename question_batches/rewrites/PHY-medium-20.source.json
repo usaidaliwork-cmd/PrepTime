@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-OE-1091",
+    "topic": "Optics & EM Waves",
+    "subtopic": "refraction",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The refractive index of a transparent material is 2.0. What is the speed of light in it? (c = 3.00 × 10⁸ m/s.)",
+    "options": [
+      "7.5×10⁷ m/s",
+      "3.0×10⁸ m/s",
+      "1.5×10⁸ m/s",
+      "6.0×10⁸ m/s"
+    ],
+    "answer": "C",
+    "solution": "v = c/n = 3×10⁸/2.0 = 1.5×10⁸ m/s."
+  },
+  {
+    "id": "PHY-OE-1095",
+    "topic": "Optics & EM Waves",
+    "subtopic": "applied optics",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A security scanner that detects hidden metal objects in luggage commonly uses",
+    "options": [
+      "ultraviolet",
+      "radio waves only",
+      "X-rays",
+      "sound"
+    ],
+    "answer": "C",
+    "solution": "Standard result: the correct option is X-rays."
+  },
+  {
+    "id": "PHY-OE-1097",
+    "topic": "Optics & EM Waves",
+    "subtopic": "applied optics",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A remote control for a television uses",
+    "options": [
+      "infrared radiation",
+      "microwaves",
+      "X-rays",
+      "ultraviolet radiation"
+    ],
+    "answer": "A",
+    "solution": "Standard result: the correct option is infrared radiation."
+  },
+  {
+    "id": "PHY-OE-1109",
+    "topic": "Optics & EM Waves",
+    "subtopic": "optical fibre / TIR",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "Light travels along a glass optical fibre of refractive index 1.5 surrounded by air. What is the smallest angle of incidence at the wall of the fibre for total internal reflection?",
+    "options": [
+      "48.2°",
+      "41.8°",
+      "62.7°",
+      "20.9°"
+    ],
+    "answer": "B",
+    "solution": "sin θc = 1/n ⇒ θc = 41.8°."
+  },
+  {
+    "id": "PHY-OE-1110",
+    "topic": "Optics & EM Waves",
+    "subtopic": "double-slit fringe spacing",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In Young's double-slit experiment, light of wavelength 500 nm is used with a slit separation of 0.2 mm and a screen 2.5 m away. What is the fringe spacing on the screen?",
+    "options": [
+      "1.25 mm",
+      "12.5 mm",
+      "6.25 mm",
+      "0.00625 mm"
+    ],
+    "answer": "C",
+    "solution": "Δy = λL/d = 500×10⁻⁹×2.5/(0.2×10⁻³) = 6.25 mm."
+  },
+  {
+    "id": "PHY-OE-1111",
+    "topic": "Optics & EM Waves",
+    "subtopic": "optics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the wavelength?",
+    "options": [
+      "λ = c/f",
+      "λ = f/c",
+      "λ = cf",
+      "λ = c/f²"
+    ],
+    "answer": "A",
+    "solution": "Wavelength = λ = c/f."
+  },
+  {
+    "id": "PHY-OE-1113",
+    "topic": "Optics & EM Waves",
+    "subtopic": "Malus' law",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Plane polarised light of intensity 100 W/m² passes through an analyser whose axis makes 30° with the polarisation direction. What is the transmitted intensity?",
+    "options": [
+      "86.6 W/m²",
+      "75 W/m²",
+      "50 W/m²",
+      "25 W/m²"
+    ],
+    "answer": "B",
+    "solution": "Malus' law: I = I₀cos²θ = 75 W/m²."
+  },
+  {
+    "id": "PHY-OE-1116",
+    "topic": "Optics & EM Waves",
+    "subtopic": "applied optics",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A swimming pool appears shallower than it really is because of",
+    "options": [
+      "refraction of light",
+      "reflection",
+      "polarisation",
+      "diffraction"
+    ],
+    "answer": "A",
+    "solution": "Standard result: the correct option is refraction of light."
+  },
+  {
+    "id": "PHY-OE-1119",
+    "topic": "Optics & EM Waves",
+    "subtopic": "refraction",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A ray of light in air strikes a glass-like surface of refractive index 1.5 at an angle of incidence of 45°. What is the angle of refraction?",
+    "options": [
+      "56.3°",
+      "36°",
+      "28.1°",
+      "67.5°"
+    ],
+    "answer": "C",
+    "solution": "sin r = sin i / n = 0.471, so r = 28.1°."
+  },
+  {
+    "id": "PHY-OW-1001",
+    "topic": "Oscillations & Waves",
+    "subtopic": "SHM kinematics",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A particle executes SHM with amplitude 0.02 m and angular frequency 20 rad/s. What is its maximum acceleration?",
+    "options": [
+      "8 m/s²",
+      "4 m/s²",
+      "0.4 m/s²",
+      "20000 m/s²"
+    ],
+    "answer": "A",
+    "solution": "a_max = Aω² = 8 m/s²."
+  },
+  {
+    "id": "PHY-OW-1003",
+    "topic": "Oscillations & Waves",
+    "subtopic": "vibrating string frequency",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A string fixed at both ends has length 0.6 m, and waves travel along it at 300 m/s. What is the frequency of its fundamental mode?",
+    "options": [
+      "250 Hz",
+      "180 Hz",
+      "125 Hz",
+      "500 Hz"
+    ],
+    "answer": "A",
+    "solution": "f_n = nv/2L = 250 Hz."
+  },
+  {
+    "id": "PHY-OW-1007",
+    "topic": "Oscillations & Waves",
+    "subtopic": "speed of sound",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A person shouts and hears the echo from a cliff after 2 s. How far is the cliff? (Speed of sound = 340 m/s.)",
+    "options": [
+      "170 m",
+      "85 m",
+      "340 m",
+      "680 m"
+    ],
+    "answer": "C",
+    "solution": "The sound travels to the cliff and back: d = vt/2 = 340 m."
+  },
+  {
+    "id": "PHY-OW-1008",
+    "topic": "Oscillations & Waves",
+    "subtopic": "simple pendulum",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the time period of a simple pendulum of length 2 m? (Use g = 9.8 m/s² and π = 3.14.)",
+    "options": [
+      "1.28 s",
+      "2.84 s",
+      "5.67 s",
+      "1.42 s"
+    ],
+    "answer": "B",
+    "solution": "T = 2π√(L/g) = 2×3.14×√(2/9.8) = 2.84 s."
+  },
+  {
+    "id": "PHY-OW-1012",
+    "topic": "Oscillations & Waves",
+    "subtopic": "wave quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of sound level?",
+    "options": [
+      "LT⁻¹",
+      "L",
+      "T",
+      "dimensionless"
+    ],
+    "answer": "D",
+    "solution": "Dimensions of sound level: dimensionless."
+  },
+  {
+    "id": "PHY-OW-1016",
+    "topic": "Oscillations & Waves",
+    "subtopic": "spring-mass SHM",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 0.5 kg mass attached to a spring of force constant 200 N/m executes simple harmonic motion. What is its frequency? (Use π = 3.14.)",
+    "options": [
+      "0.314 Hz",
+      "3.18 Hz",
+      "0.00796 Hz",
+      "1.59 Hz"
+    ],
+    "answer": "B",
+    "solution": "f = (1/2π)√(k/m) = 3.18 Hz."
+  },
+  {
+    "id": "PHY-OW-1017",
+    "topic": "Oscillations & Waves",
+    "subtopic": "simple pendulum",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What length of a simple pendulum has a time period of 2 s? (Use g = 9.8 m/s² and π = 3.14.)",
+    "options": [
+      "16.1 m",
+      "0.497 m",
+      "0.994 m",
+      "6.24 m"
+    ],
+    "answer": "C",
+    "solution": "L = gT²/4π² = 9.8×2²/(4×3.14²) = 0.994 m."
+  },
+  {
+    "id": "PHY-OW-1020",
+    "topic": "Oscillations & Waves",
+    "subtopic": "wave quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the sound level?",
+    "options": [
+      "β = log(I/I₀)",
+      "β = 10 log(I/I₀)",
+      "β = 10 log(I₀/I)",
+      "β = 10 (I/I₀)"
+    ],
+    "answer": "B",
+    "solution": "Sound level = β = 10 log(I/I₀)."
+  },
+  {
+    "id": "PHY-OW-1022",
+    "topic": "Oscillations & Waves",
+    "subtopic": "string wave speed",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A string of mass per unit length 0.5 kg/m is stretched with a tension of 36 N. What is the speed of a transverse wave on it?",
+    "options": [
+      "17 m/s",
+      "8.49 m/s",
+      "72 m/s",
+      "18 m/s"
+    ],
+    "answer": "B",
+    "solution": "v = √(T/μ) = √(36/0.5) = 8.49 m/s."
+  },
+  {
+    "id": "PHY-OW-1027",
+    "topic": "Oscillations & Waves",
+    "subtopic": "SHM energy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A mass on a spring (k = 200 N/m) oscillates with amplitude 0.1 m. What is the total energy of the oscillation?",
+    "options": [
+      "1 J",
+      "10 J",
+      "20 J",
+      "2 J"
+    ],
+    "answer": "A",
+    "solution": "E = ½kA² = 1 J."
+  },
+  {
+    "id": "PHY-OW-1028",
+    "topic": "Oscillations & Waves",
+    "subtopic": "SHM energy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A mass on a spring (k = 200 N/m) oscillates with amplitude 0.05 m. What is the total energy of the oscillation?",
+    "options": [
+      "0.25 J",
+      "0.5 J",
+      "10 J",
+      "5 J"
+    ],
+    "answer": "A",
+    "solution": "E = ½kA² = 0.25 J."
+  },
+  {
+    "id": "PHY-OW-1029",
+    "topic": "Oscillations & Waves",
+    "subtopic": "string wave speed",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A string of mass per unit length 0.25 kg/m is stretched with a tension of 16 N. What is the speed of a transverse wave on it?",
+    "options": [
+      "8 m/s",
+      "64 m/s",
+      "2 m/s",
+      "4 m/s"
+    ],
+    "answer": "A",
+    "solution": "v = √(T/μ) = √(16/0.25) = 8 m/s."
+  },
+  {
+    "id": "PHY-OW-1033",
+    "topic": "Oscillations & Waves",
+    "subtopic": "speed of sound",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Using v = 331 + 0.6θ (θ in °C), what is the speed of sound in air at 10 °C?",
+    "options": [
+      "391 m/s",
+      "325 m/s",
+      "337 m/s",
+      "33700 m/s"
+    ],
+    "answer": "C",
+    "solution": "v = 331 + 0.6×10 = 337 m/s."
+  },
+  {
+    "id": "PHY-OW-1043",
+    "topic": "Oscillations & Waves",
+    "subtopic": "organ pipes",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the fundamental frequency of a pipe closed at one end and 0.34 m long? (Speed of sound = 340 m/s.)",
+    "options": [
+      "750 Hz",
+      "250 Hz",
+      "500 Hz",
+      "125 Hz"
+    ],
+    "answer": "B",
+    "solution": "f₁ = v/4L = 340/(4×0.34) = 250 Hz."
+  },
+  {
+    "id": "PHY-OW-1048",
+    "topic": "Oscillations & Waves",
+    "subtopic": "organ pipes",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the second harmonic frequency of a pipe open at both ends and 0.34 m long? (Speed of sound = 340 m/s.)",
+    "options": [
+      "1000 Hz",
+      "500 Hz",
+      "4000 Hz",
+      "2000 Hz"
+    ],
+    "answer": "A",
+    "solution": "f_n = nv/2L = 1000 Hz."
+  },
+  {
+    "id": "PHY-OW-1049",
+    "topic": "Oscillations & Waves",
+    "subtopic": "wave quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the force constant of a spring?",
+    "options": [
+      "k = x/F",
+      "k = F/x",
+      "k = F/x²",
+      "k = Fx"
+    ],
+    "answer": "B",
+    "solution": "Force constant of a spring = k = F/x."
+  }
+]

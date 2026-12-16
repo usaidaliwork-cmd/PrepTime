@@ -1,0 +1,482 @@
+[
+  {
+    "id": "PHY-CR-2031",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "angular velocity",
+    "difficulty": "easy",
+    "style": "Numerical calculation",
+    "question": "What is the angular velocity of the second hand of a clock?",
+    "options": [
+      "2π rad/s",
+      "π/30 rad/s",
+      "π/60 rad/s",
+      "60 rad/s"
+    ],
+    "answer": "B",
+    "solution": "It turns once (2π rad) in 60 s.\nω = 2π ÷ 60 = π/30 rad/s."
+  },
+  {
+    "id": "PHY-CR-2032",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "angular velocity",
+    "difficulty": "easy",
+    "style": "Numerical calculation",
+    "question": "A wheel turns at 5 revolutions per second. What is its angular velocity?",
+    "options": [
+      "10π rad/s",
+      "5π rad/s",
+      "5 rad/s",
+      "2.5π rad/s"
+    ],
+    "answer": "A",
+    "solution": "ω = 2πf, since each revolution is 2π rad.\nω = 2π × 5 = 10π rad/s."
+  },
+  {
+    "id": "PHY-CR-2033",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "v = rω",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A wheel of radius 0.5 m spins at 20 rad/s. What is the speed of a point on its rim?",
+    "options": [
+      "40 m/s",
+      "20.5 m/s",
+      "0.025 m/s",
+      "10 m/s"
+    ],
+    "answer": "D",
+    "solution": "Linear speed v = rω.\nv = 0.5 × 20 = 10 m/s."
+  },
+  {
+    "id": "PHY-CR-2034",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "centripetal acceleration",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A car goes round a bend of radius 5 m at 10 m/s. What is its centripetal acceleration?",
+    "options": [
+      "2 m/s²",
+      "50 m/s²",
+      "20 m/s²",
+      "500 m/s²"
+    ],
+    "answer": "C",
+    "solution": "a = v²/r.\na = 100 ÷ 5 = 20 m/s², directed towards the centre of the bend."
+  },
+  {
+    "id": "PHY-CR-2035",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "turning on a flat road",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A car takes a flat (unbanked) bend of radius 80 m. The coefficient of friction between tyres and road is 0.5. What is the greatest speed at which it can take the bend without skidding? (g = 10 m/s²)",
+    "options": [
+      "40 m/s",
+      "20 m/s",
+      "400 m/s",
+      "10 m/s"
+    ],
+    "answer": "B",
+    "solution": "Friction provides the centripetal force: μmg = mv²/r, and the mass cancels.\nv = √(μgr) = √(0.5 × 10 × 80) = √400 = 20 m/s."
+  },
+  {
+    "id": "PHY-CR-2036",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "tension in a whirled string",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 0.5 kg stone on a 1 m string is whirled in a horizontal circle at 4 m/s. Ignoring gravity, what is the tension in the string?",
+    "options": [
+      "8 N",
+      "2 N",
+      "16 N",
+      "4 N"
+    ],
+    "answer": "A",
+    "solution": "The tension provides the centripetal force: T = mv²/r.\nT = 0.5 × 16 ÷ 1 = 8 N."
+  },
+  {
+    "id": "PHY-CR-2037",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "tension in a whirled string",
+    "difficulty": "hard",
+    "style": "Reverse / find the value",
+    "question": "A string breaks if its tension goes above 32 N. A 0.5 kg stone is whirled on 1 m of this string in a horizontal circle. What is the greatest speed possible? (Ignore gravity.)",
+    "options": [
+      "64 m/s",
+      "16 m/s",
+      "4 m/s",
+      "8 m/s"
+    ],
+    "answer": "D",
+    "solution": "T = mv²/r ⇒ v² = Tr/m = 32 × 1 ÷ 0.5 = 64.\nv = 8 m/s. (64 is v², not v.)"
+  },
+  {
+    "id": "PHY-CR-2038",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "centripetal force scaling",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "A body's speed in a circle is doubled and the radius of the circle is halved. The centripetal force needed becomes",
+    "options": [
+      "4 times",
+      "2 times",
+      "8 times",
+      "unchanged"
+    ],
+    "answer": "C",
+    "solution": "F = mv²/r.\nNew force ∝ (2v)²/(r/2) = 4v² × 2/r = 8 × (v²/r). So 8 times."
+  },
+  {
+    "id": "PHY-CR-2039",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "torque",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 20 N force is applied at right angles to the end of a 0.5 m spanner. What torque does it produce?",
+    "options": [
+      "40 N m",
+      "10 N m",
+      "20.5 N m",
+      "0.025 N m"
+    ],
+    "answer": "B",
+    "solution": "Torque τ = rF sin θ, with θ = 90°.\nτ = 0.5 × 20 × 1 = 10 N m."
+  },
+  {
+    "id": "PHY-CR-2040",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "torque",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A 20 N force is applied to the end of a 0.5 m spanner at 30° to the spanner's length. What torque does it produce?",
+    "options": [
+      "5 N m",
+      "10 N m",
+      "8.66 N m",
+      "0 N m"
+    ],
+    "answer": "A",
+    "solution": "Only the part of the force perpendicular to the spanner turns it: τ = rF sin θ.\nτ = 0.5 × 20 × sin 30° = 10 × 0.5 = 5 N m. (8.66 N m uses cos 30°.)"
+  },
+  {
+    "id": "PHY-CR-2041",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "moment of inertia of a rod",
+    "difficulty": "medium",
+    "style": "Formula recall",
+    "question": "The moment of inertia of a thin uniform rod of mass M and length L about an axis through one end, perpendicular to the rod, is",
+    "options": [
+      "ML²/12",
+      "ML²/2",
+      "ML²",
+      "ML²/3"
+    ],
+    "answer": "D",
+    "solution": "About its centre a rod has I = ML²/12.\nParallel-axis theorem: I_end = ML²/12 + M(L/2)² = ML²/12 + 3ML²/12 = ML²/3."
+  },
+  {
+    "id": "PHY-CR-2042",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "parallel-axis theorem",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A uniform disc of mass 2 kg and radius 0.5 m turns about an axis perpendicular to its face and touching its rim. What is its moment of inertia about this axis?",
+    "options": [
+      "0.25 kg m²",
+      "0.5 kg m²",
+      "0.75 kg m²",
+      "1 kg m²"
+    ],
+    "answer": "C",
+    "solution": "About its centre: I = ½MR² = ½ × 2 × 0.25 = 0.25 kg m².\nParallel-axis theorem adds Md² with d = R: 0.25 + 2 × 0.25 = 0.75 kg m²."
+  },
+  {
+    "id": "PHY-CR-2043",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "conservation of angular momentum",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "A spinning ice skater pulls in her arms so that her moment of inertia halves. Her angular velocity",
+    "options": [
+      "halves",
+      "doubles",
+      "stays the same",
+      "becomes 4 times"
+    ],
+    "answer": "B",
+    "solution": "No outside torque acts, so angular momentum L = Iω stays constant.\nIf I halves, ω must double."
+  },
+  {
+    "id": "PHY-CR-2044",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "conservation of angular momentum",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A spinning skater pulls in her arms so that her moment of inertia halves. Her rotational kinetic energy",
+    "options": [
+      "doubles",
+      "halves",
+      "stays the same",
+      "becomes 4 times"
+    ],
+    "answer": "A",
+    "solution": "L = Iω is constant, so ω doubles. KE = ½Iω² = L²/(2I).\nWith L fixed and I halved, KE doubles. The extra energy comes from the work her muscles do pulling her arms in."
+  },
+  {
+    "id": "PHY-CR-2045",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "τ = Iα",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A torque of 10 N m acts on a wheel with moment of inertia 2 kg m². What is its angular acceleration?",
+    "options": [
+      "20 rad/s²",
+      "0.2 rad/s²",
+      "12 rad/s²",
+      "5 rad/s²"
+    ],
+    "answer": "D",
+    "solution": "The rotational form of F = ma is τ = Iα.\nα = τ/I = 10 ÷ 2 = 5 rad/s²."
+  },
+  {
+    "id": "PHY-CR-2046",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "angular momentum",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A flywheel with moment of inertia 0.5 kg m² spins at 20 rad/s. What is its angular momentum?",
+    "options": [
+      "40 kg m²/s",
+      "100 kg m²/s",
+      "10 kg m²/s",
+      "200 kg m²/s"
+    ],
+    "answer": "C",
+    "solution": "L = Iω.\nL = 0.5 × 20 = 10 kg m²/s. (100 is the rotational KE ½Iω² in joules.)"
+  },
+  {
+    "id": "PHY-CR-2047",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "escape velocity",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "A satellite orbiting just above the Earth's surface moves at about 8 km/s. What is the escape velocity from the Earth's surface?",
+    "options": [
+      "about 16 km/s",
+      "about 11.2 km/s",
+      "about 5.7 km/s",
+      "about 8 km/s"
+    ],
+    "answer": "B",
+    "solution": "Orbital speed near the surface v₀ = √(gR); escape velocity vₑ = √(2gR) = √2 × v₀.\nvₑ ≈ 1.41 × 8 ≈ 11.2 km/s. (16 km/s doubles instead of multiplying by √2.)"
+  },
+  {
+    "id": "PHY-CR-2048",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "Kepler's second law",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "A planet moves in an elliptical orbit around the Sun. Where is its speed greatest?",
+    "options": [
+      "at the point nearest the Sun",
+      "at the point farthest from the Sun",
+      "it is the same everywhere",
+      "halfway between the two"
+    ],
+    "answer": "A",
+    "solution": "Gravity acts along the line to the Sun, so it exerts no torque about the Sun and the planet's angular momentum mvr is constant.\nSmallest r means largest v: fastest when nearest the Sun."
+  },
+  {
+    "id": "PHY-CR-2049",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "centrifugal force",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "A passenger in a car turning a corner feels pushed outward. This 'centrifugal force' is",
+    "options": [
+      "a real force pushing outward from the centre",
+      "the reaction to friction on the tyres",
+      "caused by the car's engine",
+      "a pseudo force seen only in the rotating frame of the car"
+    ],
+    "answer": "D",
+    "solution": "From the road (an inertial frame) the passenger simply tends to keep moving in a straight line while the car turns inward.\nThe outward 'centrifugal force' appears only when we describe things from the car's rotating frame; it is a pseudo force."
+  },
+  {
+    "id": "PHY-CR-2050",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "rolling kinetic energy",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A uniform disc of mass 2 kg rolls without slipping at 4 m/s. What is its total kinetic energy?",
+    "options": [
+      "16 J",
+      "8 J",
+      "24 J",
+      "32 J"
+    ],
+    "answer": "C",
+    "solution": "Translational KE = ½mv² = ½ × 2 × 16 = 16 J.\nRotational KE = ½Iω² with I = ½mr² and ω = v/r: = ¼mv² = 8 J.\nTotal = 24 J. (16 J ignores the spinning.)"
+  },
+  {
+    "id": "PHY-CR-2051",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "rolling sphere",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A uniform solid sphere (I = 2mr²/5) rolls without slipping. What fraction of its total kinetic energy is rotational?",
+    "options": [
+      "2/5",
+      "2/7",
+      "1/3",
+      "5/7"
+    ],
+    "answer": "B",
+    "solution": "Rotational KE = ½ × (2/5)mr² × (v/r)² = (1/5)mv². Translational KE = (1/2)mv².\nTotal = (7/10)mv², so the rotational fraction = (1/5) ÷ (7/10) = 2/7."
+  },
+  {
+    "id": "PHY-CR-2052",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "angular displacement",
+    "difficulty": "easy",
+    "style": "Numerical calculation",
+    "question": "A wheel makes 10 complete revolutions. Through what angle has it turned?",
+    "options": [
+      "20π rad",
+      "10π rad",
+      "10 rad",
+      "3600 rad"
+    ],
+    "answer": "A",
+    "solution": "One revolution = 2π rad.\n10 revolutions = 10 × 2π = 20π rad. (3600 is the angle in degrees.)"
+  },
+  {
+    "id": "PHY-CR-2053",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "rpm to rad/s",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A motor turns at 300 revolutions per minute. What is its angular velocity in rad/s?",
+    "options": [
+      "300π rad/s",
+      "5 rad/s",
+      "600π rad/s",
+      "10π rad/s"
+    ],
+    "answer": "D",
+    "solution": "300 rev/min ÷ 60 = 5 rev/s.\nω = 2π × 5 = 10π rad/s."
+  },
+  {
+    "id": "PHY-CR-2054",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "angular kinematics",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A wheel spinning at 20 rad/s slows down steadily and stops in 10 s. Through what angle does it turn while stopping?",
+    "options": [
+      "200 rad",
+      "2 rad",
+      "100 rad",
+      "50 rad"
+    ],
+    "answer": "C",
+    "solution": "With steady slowing, the average angular velocity = (20 + 0)/2 = 10 rad/s.\nθ = 10 × 10 = 100 rad. (200 rad assumes it kept turning at 20 rad/s.)"
+  },
+  {
+    "id": "PHY-CR-2055",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "car over a hump",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A car drives over a hump-backed bridge whose top is part of a circle of radius 40 m. Above what speed will the car lose contact with the road at the top? (g = 10 m/s²)",
+    "options": [
+      "400 m/s",
+      "20 m/s",
+      "40 m/s",
+      "4 m/s"
+    ],
+    "answer": "B",
+    "solution": "At the top: mg − N = mv²/r. The car just loses contact when N = 0.\nv² = gr = 10 × 40 = 400, so v = 20 m/s."
+  },
+  {
+    "id": "PHY-CR-2056",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "car in a dip",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A 1000 kg car drives at 10 m/s through a dip in the road shaped like part of a circle of radius 50 m. What force does the road exert on the car at the bottom? (g = 10 m/s²)",
+    "options": [
+      "12 000 N",
+      "10 000 N",
+      "8000 N",
+      "2000 N"
+    ],
+    "answer": "A",
+    "solution": "At the bottom the net force must point up towards the centre: N − mg = mv²/r.\nN = 1000 × (10 + 100/50) = 1000 × 12 = 12 000 N. (8000 N is the answer at the top of a hump.)"
+  },
+  {
+    "id": "PHY-CR-2057",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "units",
+    "difficulty": "easy",
+    "style": "Formula recall",
+    "question": "The SI unit of angular momentum is",
+    "options": [
+      "kg m s⁻¹",
+      "kg m² s⁻²",
+      "N m",
+      "kg m² s⁻¹"
+    ],
+    "answer": "D",
+    "solution": "L = Iω: (kg m²) × (s⁻¹) = kg m² s⁻¹ (also written J s).\n(kg m s⁻¹ is linear momentum; kg m² s⁻² = N m is torque or energy.)"
+  },
+  {
+    "id": "PHY-CR-2058",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "moment of inertia",
+    "difficulty": "easy",
+    "style": "Conceptual",
+    "question": "The moment of inertia of a body depends on",
+    "options": [
+      "its mass only",
+      "its angular velocity",
+      "its mass and how the mass is spread about the axis",
+      "the torque acting on it"
+    ],
+    "answer": "C",
+    "solution": "I = Σmr²: it depends on the mass and on how far that mass is from the axis.\nThe same body has different moments of inertia about different axes."
+  },
+  {
+    "id": "PHY-CR-2059",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "gravity with height",
+    "difficulty": "medium",
+    "style": "Proportional reasoning",
+    "question": "At what value does the acceleration due to gravity fall to, at a height above the Earth's surface equal to the Earth's radius R?",
+    "options": [
+      "g/2",
+      "g/4",
+      "g",
+      "2g"
+    ],
+    "answer": "B",
+    "solution": "g ∝ 1/r², measured from the Earth's centre. At height R, r = 2R.\ng' = g × (R/2R)² = g/4."
+  },
+  {
+    "id": "PHY-CR-2060",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "gravity with depth",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "Assuming the Earth is a uniform sphere, what is the acceleration due to gravity at a depth of R/2 below the surface?",
+    "options": [
+      "g/2",
+      "g/4",
+      "g",
+      "2g"
+    ],
+    "answer": "A",
+    "solution": "Inside a uniform sphere only the mass nearer the centre pulls, and g' = g(1 − d/R).\nWith d = R/2: g' = g/2. (g/4 wrongly uses the outside rule for height.)"
+  }
+]

@@ -1,0 +1,210 @@
+[
+  {
+    "id": "MATH-SS-1099",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$3+3(-\\dfrac{1}{2})+3(-\\dfrac{1}{2})^2+\\cdots$",
+      "$3+3(\\dfrac{5}{2})+3(\\dfrac{5}{2})^2+\\cdots$",
+      "$3+3(3)+3(3)^2+\\cdots$",
+      "$3+3(-2)+3(-2)^2+\\cdots$"
+    ],
+    "answer": "A",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $-\\dfrac{1}{2}$, $\\dfrac{5}{2}$, $3$, $-2$.\nOnly $r=-\\dfrac{1}{2}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1101",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$1+1(-3)+1(-3)^2+\\cdots$",
+      "$1+1(-1)+1(-1)^2+\\cdots$",
+      "$1+1(\\dfrac{1}{3})+1(\\dfrac{1}{3})^2+\\cdots$",
+      "$1+1(2)+1(2)^2+\\cdots$"
+    ],
+    "answer": "C",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $-3$, $-1$, $\\dfrac{1}{3}$, $2$.\nOnly $r=\\dfrac{1}{3}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1103",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{10}k^2$.",
+    "options": [
+      "$385$",
+      "$\\dfrac{1}{385}$",
+      "$382$",
+      "$387$"
+    ],
+    "answer": "A",
+    "solution": "Use $\\sum_{k=1}^{n}k^2=\\dfrac{n(n+1)(2n+1)}{6}$ with $n=10$.\n$\\dfrac{10\\cdot11\\cdot21}{6}=\\dfrac{2310}{6}=385$."
+  },
+  {
+    "id": "MATH-SS-1104",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{28}k^2$.",
+    "options": [
+      "$7711$",
+      "$15428$",
+      "$7714$",
+      "$7716$"
+    ],
+    "answer": "C",
+    "solution": "Use $\\sum_{k=1}^{n}k^2=\\dfrac{n(n+1)(2n+1)}{6}$ with $n=28$.\n$\\dfrac{28\\cdot29\\cdot57}{6}=\\dfrac{46284}{6}=7714$."
+  },
+  {
+    "id": "MATH-SS-1106",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$5+5(\\dfrac{5}{2})+5(\\dfrac{5}{2})^2+\\cdots$",
+      "$5+5(-1)+5(-1)^2+\\cdots$",
+      "$5+5(3)+5(3)^2+\\cdots$",
+      "$5+5(\\dfrac{1}{3})+5(\\dfrac{1}{3})^2+\\cdots$"
+    ],
+    "answer": "D",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $\\dfrac{5}{2}$, $-1$, $3$, $\\dfrac{1}{3}$.\nOnly $r=\\dfrac{1}{3}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1114",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{30}k$.",
+    "options": [
+      "$465$",
+      "$466$",
+      "$\\dfrac{465}{2}$",
+      "$495$"
+    ],
+    "answer": "A",
+    "solution": "Use $\\sum_{k=1}^{n}k=\\dfrac{n(n+1)}{2}$ with $n=30$.\n$\\dfrac{30\\cdot31}{2}=465$."
+  },
+  {
+    "id": "MATH-SS-1116",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$1+1(3)+1(3)^2+\\cdots$",
+      "$1+1(-1)+1(-1)^2+\\cdots$",
+      "$1+1(\\dfrac{3}{2})+1(\\dfrac{3}{2})^2+\\cdots$",
+      "$1+1(-\\dfrac{1}{2})+1(-\\dfrac{1}{2})^2+\\cdots$"
+    ],
+    "answer": "D",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $3$, $-1$, $\\dfrac{3}{2}$, $-\\dfrac{1}{2}$.\nOnly $r=-\\dfrac{1}{2}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1121",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$5+5(-1)+5(-1)^2+\\cdots$",
+      "$5+5(\\dfrac{1}{4})+5(\\dfrac{1}{4})^2+\\cdots$",
+      "$5+5(2)+5(2)^2+\\cdots$",
+      "$5+5(3)+5(3)^2+\\cdots$"
+    ],
+    "answer": "B",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $-1$, $\\dfrac{1}{4}$, $2$, $3$.\nOnly $r=\\dfrac{1}{4}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1129",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$2+2(-1)+2(-1)^2+\\cdots$",
+      "$2+2(2)+2(2)^2+\\cdots$",
+      "$2+2(-\\dfrac{1}{2})+2(-\\dfrac{1}{2})^2+\\cdots$",
+      "$2+2(3)+2(3)^2+\\cdots$"
+    ],
+    "answer": "C",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $-1$, $2$, $-\\dfrac{1}{2}$, $3$.\nOnly $r=-\\dfrac{1}{2}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1131",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$4+4(-2)+4(-2)^2+\\cdots$",
+      "$4+4(3)+4(3)^2+\\cdots$",
+      "$4+4(1)+4(1)^2+\\cdots$",
+      "$4+4(\\dfrac{1}{2})+4(\\dfrac{1}{2})^2+\\cdots$"
+    ],
+    "answer": "D",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $-2$, $3$, $1$, $\\dfrac{1}{2}$.\nOnly $r=\\dfrac{1}{2}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1135",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$1+1(1)+1(1)^2+\\cdots$",
+      "$1+1(\\dfrac{5}{2})+1(\\dfrac{5}{2})^2+\\cdots$",
+      "$1+1(\\dfrac{2}{3})+1(\\dfrac{2}{3})^2+\\cdots$",
+      "$1+1(2)+1(2)^2+\\cdots$"
+    ],
+    "answer": "C",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $1$, $\\dfrac{5}{2}$, $\\dfrac{2}{3}$, $2$.\nOnly $r=\\dfrac{2}{3}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1136",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$4+4(-2)+4(-2)^2+\\cdots$",
+      "$4+4(\\dfrac{5}{2})+4(\\dfrac{5}{2})^2+\\cdots$",
+      "$4+4(\\dfrac{3}{2})+4(\\dfrac{3}{2})^2+\\cdots$",
+      "$4+4(\\dfrac{2}{3})+4(\\dfrac{2}{3})^2+\\cdots$"
+    ],
+    "answer": "D",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $-2$, $\\dfrac{5}{2}$, $\\dfrac{3}{2}$, $\\dfrac{2}{3}$.\nOnly $r=\\dfrac{2}{3}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1137",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{7}k$.",
+    "options": [
+      "$31$",
+      "$28$",
+      "$56$",
+      "$84$"
+    ],
+    "answer": "B",
+    "solution": "Use $\\sum_{k=1}^{n}k=\\dfrac{n(n+1)}{2}$ with $n=7$.\n$\\dfrac{7\\cdot8}{2}=28$."
+  }
+]

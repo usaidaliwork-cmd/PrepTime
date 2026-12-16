@@ -23,36 +23,72 @@ All questions are written from scratch. Nothing is copied or reworded from books
 
 ## Imported so far
 
-| Date | File | Topic | Qs | Easy / Medium / Hard |
-|---|---|---|---|---|
-| 16 Dec 2026 | maths/MATH-CS-batch-01.json | Conic Sections | 12 | 0 / 3 / 9 |
-| 16 Dec 2026 | maths/MATH-CS-batch-02.json | Conic Sections | 30 | 6 / 14 / 10 |
-| 16 Dec 2026 | physics/PHY-HT-batch-01.json | Heat & Thermodynamics | 30 | 8 / 12 / 10 |
-| 16 Dec 2026 | physics/PHY-CR-batch-01.json | Circular & Rotational Motion | 30 | 6 / 11 / 13 |
-| 16 Dec 2026 | maths/MATH-LP-batch-01.json | Linear Programming | 30 | 9 / 11 / 10 |
-| 16 Dec 2026 | maths/MATH-MB-batch-01.json | Matric Basics | 30 | 10 / 14 / 6 |
-| 16 Dec 2026 | maths/MATH-IC-batch-01.json | Integral Calculus | 30 | 3 / 15 / 12 |
-| 16 Dec 2026 | maths/MATH-PR-batch-01.json | Permutations, Combinations & Probability | 30 | 4 / 15 / 11 |
-| 16 Dec 2026 | maths/MATH-VC-batch-01.json | Vectors | 30 | 6 / 12 / 12 |
-| 16 Dec 2026 | maths/MATH-CS-batch-03.json | Conic Sections | 30 | 6 / 10 / 14 |
+Rebuilt by `node question_batches/progress.mjs`.
 
-Total new: 282 (Maths 222, Physics 60; 107 hard).
+| File | Topic | Qs | Easy / Medium / Hard |
+|---|---|---|---|
+| maths/MATH-CS-batch-01.json | Conic Sections | 12 | 0 / 3 / 9 |
+| maths/MATH-CS-batch-02.json | Conic Sections | 30 | 6 / 14 / 10 |
+| maths/MATH-LP-batch-01.json | Linear Programming | 30 | 9 / 11 / 10 |
+| maths/MATH-MB-batch-01.json | Matric Basics | 30 | 10 / 14 / 6 |
+| maths/MATH-IC-batch-01.json | Integral Calculus | 30 | 3 / 15 / 12 |
+| maths/MATH-PR-batch-01.json | Permutations, Combinations & Probability | 30 | 4 / 15 / 11 |
+| maths/MATH-VC-batch-01.json | Vectors | 30 | 6 / 12 / 12 |
+| maths/MATH-CS-batch-03.json | Conic Sections | 30 | 6 / 10 / 14 |
+| maths/MATH-DC-batch-01.json | Differential Calculus | 30 | 0 / 12 / 18 |
+| maths/MATH-BT-batch-01.json | Mathematical Induction & Binomial Theorem | 28 | 3 / 10 / 15 |
+| maths/MATH-SS-batch-01.json | Sequences & Series | 28 | 4 / 12 / 12 |
+| maths/MATH-OL-batch-01.json | Other (Logic) | 20 | 0 / 3 / 17 |
+| maths/MATH-MB-batch-02.json | Matric Basics | 30 | 5 / 17 / 8 |
+| maths/MATH-LP-batch-02.json | Linear Programming | 30 | 4 / 13 / 13 |
+| maths/MATH-CS-batch-04.json | Conic Sections | 30 | 6 / 11 / 13 |
+| maths/MATH-IC-batch-02.json | Integral Calculus | 30 | 6 / 12 / 12 |
+| maths/MATH-PR-batch-02.json | Permutations, Combinations & Probability | 30 | 3 / 14 / 13 |
+| maths/MATH-VC-batch-02.json | Vectors | 30 | 4 / 12 / 14 |
+| maths/MATH-MB-batch-03.json | Matric Basics | 30 | 8 / 13 / 9 |
+| maths/MATH-LP-batch-03.json | Linear Programming | 30 | 5 / 10 / 15 |
+| maths/MATH-CS-batch-05.json | Conic Sections | 30 | 5 / 13 / 12 |
+| maths/MATH-CS-batch-06.json | Conic Sections | 30 | 4 / 11 / 15 |
+| maths/MATH-MB-batch-04.json | Matric Basics | 30 | 6 / 11 / 13 |
+| maths/MATH-CS-batch-07.json | Conic Sections | 30 | 4 / 10 / 16 |
+| physics/PHY-HT-batch-01.json | Heat & Thermodynamics | 30 | 8 / 12 / 10 |
+| physics/PHY-CR-batch-01.json | Circular & Rotational Motion | 30 | 6 / 11 / 13 |
+| physics/PHY-HT-batch-02.json | Heat & Thermodynamics | 30 | 6 / 14 / 10 |
+| physics/PHY-KN-batch-01.json | Kinematics | 30 | 4 / 14 / 12 |
+| physics/PHY-DY-batch-01.json | Dynamics & Momentum | 30 | 4 / 11 / 15 |
+| physics/PHY-ES-batch-01.json | Electrostatics | 30 | 5 / 13 / 12 |
+| physics/PHY-CR-batch-02.json | Circular & Rotational Motion | 30 | 5 / 11 / 14 |
+| physics/PHY-FD-batch-01.json | Fluid Dynamics | 20 | 2 / 10 / 8 |
+| physics/PHY-EC-batch-01.json | Electronics & Solid State | 20 | 0 / 4 / 16 |
+| physics/PHY-OE-batch-01.json | Optics & EM Waves | 20 | 0 / 5 / 15 |
+| physics/PHY-WE-batch-01.json | Work, Energy & Power | 20 | 0 / 5 / 15 |
+| physics/PHY-VM-batch-01.json | Vectors & Measurements | 20 | 0 / 6 / 14 |
+| physics/PHY-AC-batch-01.json | Alternating Current | 20 | 0 / 6 / 14 |
+| physics/PHY-ME-batch-01.json | Magnetism & EM Induction | 20 | 0 / 4 / 16 |
+| physics/PHY-HT-batch-03.json | Heat & Thermodynamics | 26 | 4 / 7 / 15 |
+
+Total new: 1064 (Maths 688, Physics 376; 498 hard).
 
 ## Still to do (targets from the report)
 
-| Topic | Now | Target | Still needed |
-|---|---|---|---|
-| Conic Sections | 148 | ~270 | ~120 |
-| Matric Basics | 30 | 120 | 90 |
-| Linear Programming | 30 | 90 | 60 |
-| Integral Calculus | 210 | 240 | 30 |
-| Permutations, Combinations & Probability | 120 | 150 | 30 |
-| Vectors (Maths) | 120 | 150 | 30 |
-| Heat & Thermodynamics | 64 | 120 | 56 |
-| Circular & Rotational Motion | 60 | 90 | 30 |
-| Kinematics / Dynamics / Electrostatics | 90 / 90 / 120 | +30 each | 90 |
+Live counts on 16 Dec 2026. Every topic target from the report is now met:
 
-Hard questions: Maths 235 of 3,222 (7%), Physics 114 of 1,860 (6%); target 20%.
-Topics still with no hard questions: Differential Calculus, Induction & Binomial,
-Sequences & Series, Logic, Fluid Dynamics.
-Then: step-by-step rewrites of the ~1,400 one-line solutions.
+| Topic | Now | Target |
+|---|---|---|
+| Conic Sections | 268 | ~270 |
+| Matric Basics | 120 | 120 |
+| Linear Programming | 90 | 90 |
+| Integral Calculus | 240 | 240 |
+| Permutations, Combinations & Probability | 150 | 150 |
+| Vectors (Maths) | 150 | 150 |
+| Heat & Thermodynamics | 120 | 120 |
+
+Hard questions: Maths 450 of 3,688 (12%, target ~450). Physics 290 of 2,176 (13%, target ~270).
+
+### Step-by-step solutions (see `rewrites/README.md`)
+
+- Hard, one-line solutions: all rewritten (Physics 90, Maths 125).
+- Medium Maths: 340 of 1,064 rewritten (the common question patterns, by `rewrites/templates*.mjs`).
+  About 724 left, to be written by hand in `rewrites/MATH-medium-NN.hand.json`.
+- Medium Physics: 644 left, to be written by hand.
+- Easy: not planned (most easy questions are one-step recall).

@@ -1,0 +1,17 @@
+{
+  "MATH-TR-1331": "Arc length uses the angle in radians: $270^\\circ=270\\times\\dfrac{\\pi}{180}=\\dfrac{3\\pi}{2}$.\n$l=r\\theta=23\\times\\dfrac{3\\pi}{2}=\\dfrac{69\\pi}{2}\\text{ cm}$.",
+  "MATH-TR-1336": "Semi-perimeter $s=\\dfrac{19+20+37}{2}=38$.\n$\\Delta=\\sqrt{s(s-a)(s-b)(s-c)}=\\sqrt{38\\cdot19\\cdot18\\cdot1}=\\sqrt{12996}=114\\text{ cm}^2$.",
+  "MATH-TR-1339": "Semi-perimeter $s=\\dfrac{7+15+20}{2}=21$.\n$\\Delta=\\sqrt{s(s-a)(s-b)(s-c)}=\\sqrt{21\\cdot14\\cdot6\\cdot1}=\\sqrt{1764}=42\\text{ cm}^2$.",
+  "MATH-TR-1352": "Law of sines: $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}$, so $b=\\dfrac{a\\sin B}{\\sin A}$.\n$b=\\dfrac{12\\times\\dfrac{\\sqrt{3}}{2}}{\\dfrac{\\sqrt{2}}{2}}=6\\sqrt{6}\\text{ cm}$.",
+  "MATH-TR-1360": "Two sides and the included angle are known, so use the law of cosines: $c^2=a^2+b^2-2ab\\cos C$.\n$c^2=36+121-2(6)(11)\\left(\\dfrac{1}{2}\\right)=91$.\nSo $c=\\sqrt{91}\\text{ cm}$.",
+  "MATH-TR-1361": "Arc length uses the angle in radians: $60^\\circ=60\\times\\dfrac{\\pi}{180}=\\dfrac{\\pi}{3}$.\n$l=r\\theta=13\\times\\dfrac{\\pi}{3}=\\dfrac{13\\pi}{3}\\text{ cm}$.",
+  "MATH-TR-1362": "The pole, its shadow and the sun's ray form a right triangle, with the angle $60^\\circ$ at the tip of the shadow.\n$\\tan60^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{30}{\\tan60^\\circ}=\\dfrac{30}{\\sqrt{3}}=10\\sqrt{3}\\text{ m}$.",
+  "MATH-TR-1368": "The string is the hypotenuse and the height is opposite the angle: $\\sin60^\\circ=\\dfrac{20}{L}$.\n$L=\\dfrac{20}{\\sin60^\\circ}=\\dfrac{20}{\\dfrac{\\sqrt{3}}{2}}=\\dfrac{40\\sqrt{3}}{3}\\text{ m}$.",
+  "MATH-TR-1369": "Convert the angle to radians: $135^\\circ=\\dfrac{3\\pi}{4}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times289\\times\\dfrac{3\\pi}{4}=\\dfrac{867\\pi}{8}\\text{ cm}^2$.",
+  "MATH-TR-1374": "The pole, its shadow and the sun's ray form a right triangle, with the angle $60^\\circ$ at the tip of the shadow.\n$\\tan60^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{15}{\\tan60^\\circ}=\\dfrac{15}{\\sqrt{3}}=5\\sqrt{3}\\text{ m}$.",
+  "MATH-TR-1384": "The height is opposite the angle and the distance is adjacent, so $\\tan30^\\circ=\\dfrac{h}{18}$.\n$h=18\\tan30^\\circ=18\\times\\dfrac{1}{\\sqrt{3}}=6\\sqrt{3}\\text{ m}$.",
+  "MATH-TR-1390": "Semi-perimeter $s=\\dfrac{9+10+17}{2}=18$.\n$\\Delta=\\sqrt{s(s-a)(s-b)(s-c)}=\\sqrt{18\\cdot9\\cdot8\\cdot1}=\\sqrt{1296}=36\\text{ cm}^2$.",
+  "MATH-TR-1391": "Arc length uses the angle in radians: $180^\\circ=180\\times\\dfrac{\\pi}{180}=\\pi$.\n$l=r\\theta=21\\times\\pi=21\\pi\\text{ cm}$.",
+  "MATH-TR-1395": "Law of sines: $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}$, so $b=\\dfrac{a\\sin B}{\\sin A}$.\n$b=\\dfrac{7\\times\\dfrac{\\sqrt{3}}{2}}{\\dfrac{\\sqrt{2}}{2}}=\\dfrac{7\\sqrt{6}}{2}\\text{ cm}$.",
+  "MATH-TR-1405": "Arc length uses the angle in radians: $150^\\circ=150\\times\\dfrac{\\pi}{180}=\\dfrac{5\\pi}{6}$.\n$l=r\\theta=6\\times\\dfrac{5\\pi}{6}=5\\pi\\text{ cm}$."
+}

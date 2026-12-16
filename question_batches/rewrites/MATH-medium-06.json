@@ -1,0 +1,98 @@
+[
+  {
+    "id": "MATH-BT-1127",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Binomial approximations",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Estimate $(1.03)^{4}$ using the first two terms of the binomial expansion.",
+    "options": [
+      "$\\dfrac{28}{25}$",
+      "$\\dfrac{14}{25}$",
+      "$\\dfrac{53}{25}$",
+      "$-\\dfrac{47}{25}$"
+    ],
+    "answer": "A",
+    "solution": "Write $1.03=1+0.03$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.03)^{4}\\approx1+4(0.03)=1.12=\\dfrac{28}{25}$."
+  },
+  {
+    "id": "MATH-BT-1134",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Binomial approximations",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Estimate $(1.01)^{8}$ using the first two terms of the binomial expansion.",
+    "options": [
+      "$\\dfrac{81}{25}$",
+      "$\\dfrac{77}{25}$",
+      "$\\dfrac{27}{25}$",
+      "$-\\dfrac{27}{25}$"
+    ],
+    "answer": "C",
+    "solution": "Write $1.01=1+0.01$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.01)^{8}\\approx1+8(0.01)=1.08=\\dfrac{27}{25}$."
+  },
+  {
+    "id": "MATH-BT-1173",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Binomial approximations",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Estimate $(1.03)^{6}$ using the first two terms of the binomial expansion.",
+    "options": [
+      "$-\\dfrac{91}{50}$",
+      "$\\dfrac{50}{59}$",
+      "$\\dfrac{59}{50}$",
+      "$\\dfrac{59}{100}$"
+    ],
+    "answer": "C",
+    "solution": "Write $1.03=1+0.03$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.03)^{6}\\approx1+6(0.03)=1.18=\\dfrac{59}{50}$."
+  },
+  {
+    "id": "MATH-BT-1187",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Binomial approximations",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Estimate $(1.03)^{8}$ using the first two terms of the binomial expansion.",
+    "options": [
+      "$\\dfrac{31}{25}$",
+      "$-\\dfrac{31}{25}$",
+      "$-\\dfrac{44}{25}$",
+      "$\\dfrac{93}{25}$"
+    ],
+    "answer": "A",
+    "solution": "Write $1.03=1+0.03$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.03)^{8}\\approx1+8(0.03)=1.24=\\dfrac{31}{25}$."
+  },
+  {
+    "id": "MATH-BT-1189",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Binomial approximations",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Estimate $(1.01)^{10}$ using the first two terms of the binomial expansion.",
+    "options": [
+      "$\\dfrac{11}{10}$",
+      "$\\dfrac{41}{10}$",
+      "$-\\dfrac{9}{10}$",
+      "$-\\dfrac{19}{10}$"
+    ],
+    "answer": "A",
+    "solution": "Write $1.01=1+0.01$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.01)^{10}\\approx1+10(0.01)=1.1=\\dfrac{11}{10}$."
+  },
+  {
+    "id": "MATH-BT-1207",
+    "topic": "Mathematical Induction & Binomial Theorem",
+    "subtopic": "Binomial approximations",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Estimate $(1.01)^{6}$ using the first two terms of the binomial expansion.",
+    "options": [
+      "$\\dfrac{159}{50}$",
+      "$-\\dfrac{47}{50}$",
+      "$\\dfrac{53}{50}$",
+      "$\\dfrac{53}{100}$"
+    ],
+    "answer": "C",
+    "solution": "Write $1.01=1+0.01$. For small $x$, $(1+x)^n\\approx1+nx$.\n$(1.01)^{6}\\approx1+6(0.01)=1.06=\\dfrac{53}{50}$."
+  }
+]

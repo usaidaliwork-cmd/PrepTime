@@ -1,0 +1,258 @@
+[
+  {
+    "id": "MATH-SS-1140",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$2+2(\\dfrac{1}{4})+2(\\dfrac{1}{4})^2+\\cdots$",
+      "$2+2(-3)+2(-3)^2+\\cdots$",
+      "$2+2(2)+2(2)^2+\\cdots$",
+      "$2+2(-2)+2(-2)^2+\\cdots$"
+    ],
+    "answer": "A",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $\\dfrac{1}{4}$, $-3$, $2$, $-2$.\nOnly $r=\\dfrac{1}{4}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1148",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{15}k$.",
+    "options": [
+      "$\\dfrac{1}{120}$",
+      "$240$",
+      "$60$",
+      "$120$"
+    ],
+    "answer": "D",
+    "solution": "Use $\\sum_{k=1}^{n}k=\\dfrac{n(n+1)}{2}$ with $n=15$.\n$\\dfrac{15\\cdot16}{2}=120$."
+  },
+  {
+    "id": "MATH-SS-1150",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{26}(2k-1)$.",
+    "options": [
+      "$674$",
+      "$338$",
+      "$676$",
+      "$677$"
+    ],
+    "answer": "C",
+    "solution": "Split the sum: $\\sum(2k-1)=2\\sum k-1\\cdot n$, with $\\sum_{k=1}^{26}k=\\dfrac{26\\cdot27}{2}=351$.\n$2(351)-1(26)=702-26=676$."
+  },
+  {
+    "id": "MATH-SS-1151",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A ball is dropped from a height of 20 m and rebounds to $\\dfrac{1}{2}$ of its previous height each time. Find the total distance it travels before coming to rest.",
+    "options": [
+      "$59$",
+      "$-60$",
+      "$60$",
+      "$120$"
+    ],
+    "answer": "C",
+    "solution": "The ball falls 20 m, then each bounce goes up and comes down the same height.\nHeights of the bounces: $20\\cdot\\dfrac{1}{2}, 20\\cdot(\\dfrac{1}{2})^2,\\ldots$, a geometric series with sum $\\dfrac{20\\cdot\\dfrac{1}{2}}{1-\\dfrac{1}{2}}=20$.\nTotal $=20+2\\times20=60$ m."
+  },
+  {
+    "id": "MATH-SS-1152",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$2+2(-1)+2(-1)^2+\\cdots$",
+      "$2+2(1)+2(1)^2+\\cdots$",
+      "$2+2(3)+2(3)^2+\\cdots$",
+      "$2+2(\\dfrac{1}{2})+2(\\dfrac{1}{2})^2+\\cdots$"
+    ],
+    "answer": "D",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $-1$, $1$, $3$, $\\dfrac{1}{2}$.\nOnly $r=\\dfrac{1}{2}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1153",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$4+4(\\dfrac{1}{3})+4(\\dfrac{1}{3})^2+\\cdots$",
+      "$4+4(2)+4(2)^2+\\cdots$",
+      "$4+4(3)+4(3)^2+\\cdots$",
+      "$4+4(-1)+4(-1)^2+\\cdots$"
+    ],
+    "answer": "A",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $\\dfrac{1}{3}$, $2$, $3$, $-1$.\nOnly $r=\\dfrac{1}{3}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1156",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A ball is dropped from a height of 6 m and rebounds to $\\dfrac{1}{3}$ of its previous height each time. Find the total distance it travels before coming to rest.",
+    "options": [
+      "$-12$",
+      "$6$",
+      "$12$",
+      "$14$"
+    ],
+    "answer": "C",
+    "solution": "The ball falls 6 m, then each bounce goes up and comes down the same height.\nHeights of the bounces: $6\\cdot\\dfrac{1}{3}, 6\\cdot(\\dfrac{1}{3})^2,\\ldots$, a geometric series with sum $\\dfrac{6\\cdot\\dfrac{1}{3}}{1-\\dfrac{1}{3}}=3$.\nTotal $=6+2\\times3=12$ m."
+  },
+  {
+    "id": "MATH-SS-1159",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{10}k$.",
+    "options": [
+      "$53$",
+      "$55$",
+      "$-55$",
+      "$\\dfrac{1}{55}$"
+    ],
+    "answer": "B",
+    "solution": "Use $\\sum_{k=1}^{n}k=\\dfrac{n(n+1)}{2}$ with $n=10$.\n$\\dfrac{10\\cdot11}{2}=55$."
+  },
+  {
+    "id": "MATH-SS-1161",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$5+5(\\dfrac{3}{2})+5(\\dfrac{3}{2})^2+\\cdots$",
+      "$5+5(\\dfrac{1}{2})+5(\\dfrac{1}{2})^2+\\cdots$",
+      "$5+5(2)+5(2)^2+\\cdots$",
+      "$5+5(-3)+5(-3)^2+\\cdots$"
+    ],
+    "answer": "B",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $\\dfrac{3}{2}$, $\\dfrac{1}{2}$, $2$, $-3$.\nOnly $r=\\dfrac{1}{2}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1166",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$5+5(-1)+5(-1)^2+\\cdots$",
+      "$5+5(-2)+5(-2)^2+\\cdots$",
+      "$5+5(-\\dfrac{1}{2})+5(-\\dfrac{1}{2})^2+\\cdots$",
+      "$5+5(2)+5(2)^2+\\cdots$"
+    ],
+    "answer": "C",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $-1$, $-2$, $-\\dfrac{1}{2}$, $2$.\nOnly $r=-\\dfrac{1}{2}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1169",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$3+3(-3)+3(-3)^2+\\cdots$",
+      "$3+3(2)+3(2)^2+\\cdots$",
+      "$3+3(\\dfrac{3}{2})+3(\\dfrac{3}{2})^2+\\cdots$",
+      "$3+3(\\dfrac{1}{2})+3(\\dfrac{1}{2})^2+\\cdots$"
+    ],
+    "answer": "D",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $-3$, $2$, $\\dfrac{3}{2}$, $\\dfrac{1}{2}$.\nOnly $r=\\dfrac{1}{2}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1171",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$4+4(-2)+4(-2)^2+\\cdots$",
+      "$4+4(-\\dfrac{1}{3})+4(-\\dfrac{1}{3})^2+\\cdots$",
+      "$4+4(\\dfrac{5}{2})+4(\\dfrac{5}{2})^2+\\cdots$",
+      "$4+4(-1)+4(-1)^2+\\cdots$"
+    ],
+    "answer": "B",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $-2$, $-\\dfrac{1}{3}$, $\\dfrac{5}{2}$, $-1$.\nOnly $r=-\\dfrac{1}{3}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1175",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$5+5(-1)+5(-1)^2+\\cdots$",
+      "$5+5(\\dfrac{3}{4})+5(\\dfrac{3}{4})^2+\\cdots$",
+      "$5+5(1)+5(1)^2+\\cdots$",
+      "$5+5(2)+5(2)^2+\\cdots$"
+    ],
+    "answer": "B",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $-1$, $\\dfrac{3}{4}$, $1$, $2$.\nOnly $r=\\dfrac{3}{4}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1178",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{13}(2k-2)$.",
+    "options": [
+      "$158$",
+      "$156$",
+      "$157$",
+      "$312$"
+    ],
+    "answer": "B",
+    "solution": "Split the sum: $\\sum(2k-2)=2\\sum k-2\\cdot n$, with $\\sum_{k=1}^{13}k=\\dfrac{13\\cdot14}{2}=91$.\n$2(91)-2(13)=182-26=156$."
+  },
+  {
+    "id": "MATH-SS-1181",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$3+3(-2)+3(-2)^2+\\cdots$",
+      "$3+3(2)+3(2)^2+\\cdots$",
+      "$3+3(-\\dfrac{1}{3})+3(-\\dfrac{1}{3})^2+\\cdots$",
+      "$3+3(3)+3(3)^2+\\cdots$"
+    ],
+    "answer": "C",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $-2$, $2$, $-\\dfrac{1}{3}$, $3$.\nOnly $r=-\\dfrac{1}{3}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1185",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{29}(4k+5)$.",
+    "options": [
+      "$1914$",
+      "$1885$",
+      "$1888$",
+      "$1886$"
+    ],
+    "answer": "B",
+    "solution": "Split the sum: $\\sum(4k+5)=4\\sum k+5\\cdot n$, with $\\sum_{k=1}^{29}k=\\dfrac{29\\cdot30}{2}=435$.\n$4(435)+5(29)=1740+145=1885$."
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "MATH-SS-1004",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{16}(3k+0)$.",
+    "options": [
+      "$405$",
+      "$-408$",
+      "$408$",
+      "$407$"
+    ],
+    "answer": "C",
+    "solution": "Split the sum: $\\sum(3k+0)=3\\sum k+0\\cdot n$, with $\\sum_{k=1}^{16}k=\\dfrac{16\\cdot17}{2}=136$.\n$3(136)+0(16)=408+0=408$."
+  },
+  {
+    "id": "MATH-SS-1007",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$3+3(3)+3(3)^2+\\cdots$",
+      "$3+3(-2)+3(-2)^2+\\cdots$",
+      "$3+3(\\dfrac{1}{4})+3(\\dfrac{1}{4})^2+\\cdots$",
+      "$3+3(2)+3(2)^2+\\cdots$"
+    ],
+    "answer": "C",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $3$, $-2$, $\\dfrac{1}{4}$, $2$.\nOnly $r=\\dfrac{1}{4}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1013",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$1+1(\\dfrac{1}{2})+1(\\dfrac{1}{2})^2+\\cdots$",
+      "$1+1(3)+1(3)^2+\\cdots$",
+      "$1+1(-3)+1(-3)^2+\\cdots$",
+      "$1+1(\\dfrac{3}{2})+1(\\dfrac{3}{2})^2+\\cdots$"
+    ],
+    "answer": "A",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $\\dfrac{1}{2}$, $3$, $-3$, $\\dfrac{3}{2}$.\nOnly $r=\\dfrac{1}{2}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1015",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$3+3(-2)+3(-2)^2+\\cdots$",
+      "$3+3(\\dfrac{3}{4})+3(\\dfrac{3}{4})^2+\\cdots$",
+      "$3+3(-3)+3(-3)^2+\\cdots$",
+      "$3+3(\\dfrac{3}{2})+3(\\dfrac{3}{2})^2+\\cdots$"
+    ],
+    "answer": "B",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $-2$, $\\dfrac{3}{4}$, $-3$, $\\dfrac{3}{2}$.\nOnly $r=\\dfrac{3}{4}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1017",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$4+4(-1)+4(-1)^2+\\cdots$",
+      "$4+4(-3)+4(-3)^2+\\cdots$",
+      "$4+4(1)+4(1)^2+\\cdots$",
+      "$4+4(-\\dfrac{1}{2})+4(-\\dfrac{1}{2})^2+\\cdots$"
+    ],
+    "answer": "D",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $-1$, $-3$, $1$, $-\\dfrac{1}{2}$.\nOnly $r=-\\dfrac{1}{2}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1021",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$5+5(\\dfrac{2}{3})+5(\\dfrac{2}{3})^2+\\cdots$",
+      "$5+5(-3)+5(-3)^2+\\cdots$",
+      "$5+5(1)+5(1)^2+\\cdots$",
+      "$5+5(-2)+5(-2)^2+\\cdots$"
+    ],
+    "answer": "A",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $\\dfrac{2}{3}$, $-3$, $1$, $-2$.\nOnly $r=\\dfrac{2}{3}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1023",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{18}k^2$.",
+    "options": [
+      "$2107$",
+      "$2110$",
+      "$2109$",
+      "$\\dfrac{2109}{2}$"
+    ],
+    "answer": "C",
+    "solution": "Use $\\sum_{k=1}^{n}k^2=\\dfrac{n(n+1)(2n+1)}{6}$ with $n=18$.\n$\\dfrac{18\\cdot19\\cdot37}{6}=\\dfrac{12654}{6}=2109$."
+  },
+  {
+    "id": "MATH-SS-1024",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$5+5(\\dfrac{3}{2})+5(\\dfrac{3}{2})^2+\\cdots$",
+      "$5+5(-2)+5(-2)^2+\\cdots$",
+      "$5+5(-3)+5(-3)^2+\\cdots$",
+      "$5+5(-\\dfrac{1}{3})+5(-\\dfrac{1}{3})^2+\\cdots$"
+    ],
+    "answer": "D",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $\\dfrac{3}{2}$, $-2$, $-3$, $-\\dfrac{1}{3}$.\nOnly $r=-\\dfrac{1}{3}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1025",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$3+3(3)+3(3)^2+\\cdots$",
+      "$3+3(2)+3(2)^2+\\cdots$",
+      "$3+3(-2)+3(-2)^2+\\cdots$",
+      "$3+3(\\dfrac{2}{3})+3(\\dfrac{2}{3})^2+\\cdots$"
+    ],
+    "answer": "D",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $3$, $2$, $-2$, $\\dfrac{2}{3}$.\nOnly $r=\\dfrac{2}{3}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1026",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$4+4(2)+4(2)^2+\\cdots$",
+      "$4+4(1)+4(1)^2+\\cdots$",
+      "$4+4(\\dfrac{3}{4})+4(\\dfrac{3}{4})^2+\\cdots$",
+      "$4+4(\\dfrac{5}{2})+4(\\dfrac{5}{2})^2+\\cdots$"
+    ],
+    "answer": "C",
+    "solution": "An infinite geometric series has a finite sum only when the common ratio satisfies $|r|<1$.\nThe ratios in the options are $2$, $1$, $\\dfrac{3}{4}$, $\\dfrac{5}{2}$.\nOnly $r=\\dfrac{3}{4}$ has $|r|<1$, so that series converges; the others grow without limit (or swing with growing size)."
+  },
+  {
+    "id": "MATH-SS-1027",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{9}(4k+4)$.",
+    "options": [
+      "$432$",
+      "$214$",
+      "$219$",
+      "$216$"
+    ],
+    "answer": "D",
+    "solution": "Split the sum: $\\sum(4k+4)=4\\sum k+4\\cdot n$, with $\\sum_{k=1}^{9}k=\\dfrac{9\\cdot10}{2}=45$.\n$4(45)+4(9)=180+36=216$."
+  },
+  {
+    "id": "MATH-SS-1028",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{5}(3k+2)$.",
+    "options": [
+      "$58$",
+      "$\\dfrac{1}{55}$",
+      "$165$",
+      "$55$"
+    ],
+    "answer": "D",
+    "solution": "Split the sum: $\\sum(3k+2)=3\\sum k+2\\cdot n$, with $\\sum_{k=1}^{5}k=\\dfrac{5\\cdot6}{2}=15$.\n$3(15)+2(5)=45+10=55$."
+  },
+  {
+    "id": "MATH-SS-1031",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A ball is dropped from a height of 16 m and rebounds to $\\dfrac{2}{3}$ of its previous height each time. Find the total distance it travels before coming to rest.",
+    "options": [
+      "$240$",
+      "$-80$",
+      "$160$",
+      "$80$"
+    ],
+    "answer": "D",
+    "solution": "The ball falls 16 m, then each bounce goes up and comes down the same height.\nHeights of the bounces: $16\\cdot\\dfrac{2}{3}, 16\\cdot(\\dfrac{2}{3})^2,\\ldots$, a geometric series with sum $\\dfrac{16\\cdot\\dfrac{2}{3}}{1-\\dfrac{2}{3}}=32$.\nTotal $=16+2\\times32=80$ m."
+  },
+  {
+    "id": "MATH-SS-1036",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{25}k$.",
+    "options": [
+      "$325$",
+      "$328$",
+      "$324$",
+      "$-325$"
+    ],
+    "answer": "A",
+    "solution": "Use $\\sum_{k=1}^{n}k=\\dfrac{n(n+1)}{2}$ with $n=25$.\n$\\dfrac{25\\cdot26}{2}=325$."
+  },
+  {
+    "id": "MATH-SS-1037",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{17}k$.",
+    "options": [
+      "$151$",
+      "$153$",
+      "$152$",
+      "$150$"
+    ],
+    "answer": "B",
+    "solution": "Use $\\sum_{k=1}^{n}k=\\dfrac{n(n+1)}{2}$ with $n=17$.\n$\\dfrac{17\\cdot18}{2}=153$."
+  }
+]

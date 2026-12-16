@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-FG-1231",
+    "topic": "Functions & Graphs",
+    "subtopic": "Inverse functions",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the inverse of the function $f(x)=2x+2$.",
+    "options": [
+      "$f^{-1}(x)=\\dfrac{x+2}{2}$",
+      "$f^{-1}(x)=\\dfrac{x-2}{2}$",
+      "$f^{-1}(x)=\\dfrac{x-2}{-2}$",
+      "$f^{-1}(x)=\\dfrac{2}{x+2}$"
+    ],
+    "answer": "B",
+    "solution": "Let $y=2x+2$ and solve for $x$: $x=\\dfrac{x-2}{2}$."
+  },
+  {
+    "id": "MATH-FG-1234",
+    "topic": "Functions & Graphs",
+    "subtopic": "Vertex and intercepts",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find the $y$-intercept of the graph of $y=3x^{2}-24x+45$.",
+    "options": [
+      "$45$",
+      "$42$",
+      "$-45$",
+      "$\\dfrac{1}{45}$"
+    ],
+    "answer": "A",
+    "solution": "Set $x=0$: $y=45$."
+  },
+  {
+    "id": "MATH-FG-1236",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=\\sqrt{x}+5$.",
+    "options": [
+      "$[0,\\infty)$",
+      "$(5,\\infty)$",
+      "$(-\\infty,5]$",
+      "$[5,\\infty)$"
+    ],
+    "answer": "D",
+    "solution": "Determine the set of values attained by $f$: range $=[5,\\infty)$."
+  },
+  {
+    "id": "MATH-FG-1237",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A taxi charges a fixed fare of Rs. 50 plus Rs. 15 per kilometre. What is the fare for a 19 km trip?",
+    "options": [
+      "$337$",
+      "$333$",
+      "$335$",
+      "$334$"
+    ],
+    "answer": "C",
+    "solution": "Fare $=50+15\\times19=335$."
+  },
+  {
+    "id": "MATH-IC-1001",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "If $\\displaystyle\\int_{6}^{8}f(x)dx=9$, find $\\displaystyle\\int_{8}^{6}f(x)dx$.",
+    "options": [
+      "$-12$",
+      "$-27$",
+      "$-8$",
+      "$-9$"
+    ],
+    "answer": "D",
+    "solution": "Reversing the limits changes the sign: $-9$."
+  },
+  {
+    "id": "MATH-IC-1003",
+    "topic": "Integral Calculus",
+    "subtopic": "Definite integrals",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Evaluate $\\displaystyle\\int_1^{4}\\dfrac{dx}{x}$.",
+    "options": [
+      "$4$",
+      "$\\dfrac{1}{4}$",
+      "$\\ln 5$",
+      "$\\ln 4$"
+    ],
+    "answer": "D",
+    "solution": "$[\\ln x]_1^{4}=\\ln 4-\\ln1=\\ln 4$."
+  },
+  {
+    "id": "MATH-IC-1004",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "If $\\displaystyle\\int_{4}^{8}f(x)dx=4$, find $\\displaystyle\\int_{8}^{4}f(x)dx$.",
+    "options": [
+      "$-6$",
+      "$-12$",
+      "$-1$",
+      "$-4$"
+    ],
+    "answer": "D",
+    "solution": "Reversing the limits changes the sign: $-4$."
+  },
+  {
+    "id": "MATH-IC-1012",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle moves with velocity $v=8t$ m/s. Find the distance travelled in the first 5 seconds.",
+    "options": [
+      "$300$",
+      "$100$",
+      "$\\dfrac{1}{100}$",
+      "$102$"
+    ],
+    "answer": "B",
+    "solution": "$s=\\int_0^{5}8t\\,dt=100$ m."
+  },
+  {
+    "id": "MATH-IC-1013",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "If $\\displaystyle\\int_{6}^{7}f(x)dx=5$ and $\\displaystyle\\int_{7}^{8}f(x)dx=3$, find $\\displaystyle\\int_{6}^{8}f(x)dx$.",
+    "options": [
+      "$15$",
+      "$7$",
+      "$\\dfrac{1}{8}$",
+      "$8$"
+    ],
+    "answer": "D",
+    "solution": "By additivity of intervals: $5+3=8$."
+  },
+  {
+    "id": "MATH-IC-1015",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "The marginal cost of producing $x$ items is $MC=8x+17$ rupees. Find the total variable cost of producing the first 6 items.",
+    "options": [
+      "$123$",
+      "$738$",
+      "$-246$",
+      "$246$"
+    ],
+    "answer": "D",
+    "solution": "$\\int_0^{6}(8x+17)dx=246$."
+  },
+  {
+    "id": "MATH-IC-1018",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Find the area bounded by $y=x^{3}$, the $x$-axis and the line $x=5$.",
+    "options": [
+      "$\\dfrac{625}{4}$",
+      "$125$",
+      "$\\dfrac{4}{625}$",
+      "$-\\dfrac{625}{4}$"
+    ],
+    "answer": "A",
+    "solution": "$A=\\displaystyle\\int_0^{5}x^{3}dx=\\dfrac{625}{4}$ square units."
+  },
+  {
+    "id": "MATH-IC-1019",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "If $\\displaystyle\\int_{4}^{8}f(x)dx=9$ and $\\displaystyle\\int_{4}^{8}g(x)dx=4$, find $\\displaystyle\\int_{4}^{8}[f(x)-g(x)]dx$.",
+    "options": [
+      "$\\dfrac{1}{5}$",
+      "$5$",
+      "$7$",
+      "$2$"
+    ],
+    "answer": "B",
+    "solution": "Integrals are linear: $9-4=5$."
+  },
+  {
+    "id": "MATH-IC-1020",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "If $\\displaystyle\\int_{2}^{6}f(x)dx=4$, find $\\displaystyle\\int_{2}^{6}4f(x)dx$.",
+    "options": [
+      "$-16$",
+      "$16$",
+      "$19$",
+      "$14$"
+    ],
+    "answer": "B",
+    "solution": "Constants come out of the integral: $4\\cdot4=16$."
+  },
+  {
+    "id": "MATH-IC-1022",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle starts from rest with constant acceleration 4 m/s$^2$. Find its velocity after 5 seconds.",
+    "options": [
+      "$10$",
+      "$20$",
+      "$-20$",
+      "$17$"
+    ],
+    "answer": "B",
+    "solution": "$v=\\int a\\,dt=at=20$ m/s."
+  },
+  {
+    "id": "MATH-IC-1026",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "If $\\displaystyle\\int_{3}^{8}f(x)dx=4$, find $\\displaystyle\\int_{8}^{3}f(x)dx$.",
+    "options": [
+      "$-12$",
+      "$-8$",
+      "$-6$",
+      "$-4$"
+    ],
+    "answer": "D",
+    "solution": "Reversing the limits changes the sign: $-4$."
+  },
+  {
+    "id": "MATH-IC-1030",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "If $\\displaystyle\\int_{3}^{8}f(x)dx=3$ and $\\displaystyle\\int_{3}^{8}g(x)dx=5$, find $\\displaystyle\\int_{3}^{8}[f(x)-g(x)]dx$.",
+    "options": [
+      "$-\\dfrac{1}{2}$",
+      "$-3$",
+      "$-4$",
+      "$-2$"
+    ],
+    "answer": "D",
+    "solution": "Integrals are linear: $3-5=-2$."
+  },
+  {
+    "id": "MATH-IC-1036",
+    "topic": "Integral Calculus",
+    "subtopic": "Definite integrals",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Evaluate $\\displaystyle\\int_1^{2}\\dfrac{dx}{x}$.",
+    "options": [
+      "$2$",
+      "$\\ln 2$",
+      "$\\ln 3$",
+      "$\\dfrac{1}{2}$"
+    ],
+    "answer": "B",
+    "solution": "$[\\ln x]_1^{2}=\\ln 2-\\ln1=\\ln 2$."
+  },
+  {
+    "id": "MATH-IC-1038",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle moves with velocity $v=8t$ m/s. Find the distance travelled in the first 2 seconds.",
+    "options": [
+      "$17$",
+      "$16$",
+      "$13$",
+      "$19$"
+    ],
+    "answer": "B",
+    "solution": "$s=\\int_0^{2}8t\\,dt=16$ m."
+  },
+  {
+    "id": "MATH-IC-1041",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "If $\\displaystyle\\int_{0}^{6}f(x)dx=9$, find $\\displaystyle\\int_{6}^{0}f(x)dx$.",
+    "options": [
+      "$-12$",
+      "$-18$",
+      "$-\\dfrac{9}{2}$",
+      "$-9$"
+    ],
+    "answer": "D",
+    "solution": "Reversing the limits changes the sign: $-9$."
+  },
+  {
+    "id": "MATH-IC-1042",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle starts from rest with constant acceleration 3 m/s$^2$. Find its velocity after 5 seconds.",
+    "options": [
+      "$12$",
+      "$18$",
+      "$15$",
+      "$17$"
+    ],
+    "answer": "C",
+    "solution": "$v=\\int a\\,dt=at=15$ m/s."
+  },
+  {
+    "id": "MATH-IC-1043",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "If $\\displaystyle\\int_{2}^{8}f(x)dx=5$ and $\\displaystyle\\int_{2}^{8}g(x)dx=8$, find $\\displaystyle\\int_{2}^{8}[f(x)-g(x)]dx$.",
+    "options": [
+      "$-\\dfrac{3}{2}$",
+      "$-3$",
+      "$13$",
+      "$-6$"
+    ],
+    "answer": "B",
+    "solution": "Integrals are linear: $5-8=-3$."
+  },
+  {
+    "id": "MATH-IC-1044",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "If $\\displaystyle\\int_{1}^{8}f(x)dx=9$, find $\\displaystyle\\int_{8}^{1}f(x)dx$.",
+    "options": [
+      "$-9$",
+      "$-\\dfrac{1}{9}$",
+      "$-12$",
+      "$-\\dfrac{9}{2}$"
+    ],
+    "answer": "A",
+    "solution": "Reversing the limits changes the sign: $-9$."
+  },
+  {
+    "id": "MATH-IC-1053",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle starts from rest with constant acceleration 5 m/s$^2$. Find its velocity after 4 seconds.",
+    "options": [
+      "$10$",
+      "$20$",
+      "$21$",
+      "$23$"
+    ],
+    "answer": "B",
+    "solution": "$v=\\int a\\,dt=at=20$ m/s."
+  },
+  {
+    "id": "MATH-IC-1054",
+    "topic": "Integral Calculus",
+    "subtopic": "Definite integrals",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Evaluate $\\displaystyle\\int_0^{2}x\\,dx$.",
+    "options": [
+      "$2$",
+      "$\\dfrac{1}{2}$",
+      "$-1$",
+      "$-2$"
+    ],
+    "answer": "A",
+    "solution": "$\\left[\\dfrac{x^{2}}{2}\\right]_0^{2}=2$."
+  },
+  {
+    "id": "MATH-IC-1055",
+    "topic": "Integral Calculus",
+    "subtopic": "Definite integrals",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Evaluate $\\displaystyle\\int_0^{\\pi/2}\\cos x\\,dx$.",
+    "options": [
+      "$1$",
+      "$-1$",
+      "$0$",
+      "$2$"
+    ],
+    "answer": "A",
+    "solution": "$[\\sin x]_0^{\\pi/2}=1$."
+  }
+]

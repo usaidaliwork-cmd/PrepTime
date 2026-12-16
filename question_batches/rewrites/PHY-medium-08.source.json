@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-EC-1030",
+    "topic": "Electronics & Solid State",
+    "subtopic": "antenna and communication",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "What is the length of a half-wave antenna for a transmitter operating at 100 MHz? (c = 3.00 × 10⁸ m/s.)",
+    "options": [
+      "0.375 m",
+      "3000000 m",
+      "3 m",
+      "1.5 m"
+    ],
+    "answer": "D",
+    "solution": "λ = c/f = 3 m; length = 1.5 m."
+  },
+  {
+    "id": "PHY-EC-1035",
+    "topic": "Electronics & Solid State",
+    "subtopic": "transistor currents",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A transistor has a current gain β = 50. If the base current is 100 µA, what is the collector current?",
+    "options": [
+      "10 mA",
+      "5000 mA",
+      "5 mA",
+      "2 mA"
+    ],
+    "answer": "C",
+    "solution": "I_C = βI_B = 50 × 100 µA = 5 mA."
+  },
+  {
+    "id": "PHY-EC-1037",
+    "topic": "Electronics & Solid State",
+    "subtopic": "antenna and communication",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "What is the length of a quarter-wave antenna for a transmitter operating at 10 MHz? (c = 3.00 × 10⁸ m/s.)",
+    "options": [
+      "60 m",
+      "7.5 m",
+      "30 m",
+      "3.75 m"
+    ],
+    "answer": "B",
+    "solution": "λ = c/f = 30 m; length = 7.5 m."
+  },
+  {
+    "id": "PHY-EC-1038",
+    "topic": "Electronics & Solid State",
+    "subtopic": "electronics formulas",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The voltage gain of a non-inverting op-amp is",
+    "options": [
+      "1 + R_f/R_in",
+      "1 − R_f/R_in",
+      "R_f/R_in",
+      "−R_f/R_in"
+    ],
+    "answer": "A",
+    "solution": "Standard result: the correct option is 1 + R_f/R_in."
+  },
+  {
+    "id": "PHY-EC-1042",
+    "topic": "Electronics & Solid State",
+    "subtopic": "transistor currents",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In a transistor the base current is 200 µA and the collector current is 10 mA. What is the emitter current?",
+    "options": [
+      "20.4 mA",
+      "10.2 mA",
+      "0.2 mA",
+      "9.8 mA"
+    ],
+    "answer": "B",
+    "solution": "I_E = I_B + I_C = 10.2 mA."
+  },
+  {
+    "id": "PHY-EC-1043",
+    "topic": "Electronics & Solid State",
+    "subtopic": "transistor currents",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In a transistor the base current is 50 µA and the collector current is 5 mA. What is the emitter current?",
+    "options": [
+      "0.05 mA",
+      "50.5 mA",
+      "5.05 mA",
+      "10.1 mA"
+    ],
+    "answer": "C",
+    "solution": "I_E = I_B + I_C = 5.05 mA."
+  },
+  {
+    "id": "PHY-EC-1044",
+    "topic": "Electronics & Solid State",
+    "subtopic": "antenna and communication",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "What is the length of a half-wave antenna for a transmitter operating at 300 MHz? (c = 3.00 × 10⁸ m/s.)",
+    "options": [
+      "1 m",
+      "1000000 m",
+      "0.5 m",
+      "0.125 m"
+    ],
+    "answer": "C",
+    "solution": "λ = c/f = 1 m; length = 0.5 m."
+  },
+  {
+    "id": "PHY-EC-1046",
+    "topic": "Electronics & Solid State",
+    "subtopic": "modulation",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In an AM wave the carrier amplitude is 6 V and the modulating signal amplitude is 2 V. What is the modulation index?",
+    "options": [
+      "8",
+      "0.667",
+      "0.333",
+      "12"
+    ],
+    "answer": "C",
+    "solution": "m = V_m/V_c = 0.333."
+  },
+  {
+    "id": "PHY-EC-1047",
+    "topic": "Electronics & Solid State",
+    "subtopic": "electronics formulas",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The Boolean expression of a NAND gate is",
+    "options": [
+      "A·B",
+      "NOT(A + B)",
+      "A + B",
+      "NOT(A·B)"
+    ],
+    "answer": "D",
+    "solution": "Standard result: the correct option is NOT(A·B)."
+  },
+  {
+    "id": "PHY-EC-1051",
+    "topic": "Electronics & Solid State",
+    "subtopic": "electronics formulas",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The output frequency of a full-wave rectifier fed by a supply of frequency f is",
+    "options": [
+      "f",
+      "4f",
+      "2f",
+      "f/2"
+    ],
+    "answer": "C",
+    "solution": "Standard result: the correct option is 2f."
+  },
+  {
+    "id": "PHY-EC-1052",
+    "topic": "Electronics & Solid State",
+    "subtopic": "electronics formulas",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The modulation index of an AM wave is",
+    "options": [
+      "V_m V_c",
+      "V_m/V_c",
+      "V_m + V_c",
+      "V_c/V_m"
+    ],
+    "answer": "B",
+    "solution": "Standard result: the correct option is V_m/V_c."
+  },
+  {
+    "id": "PHY-EC-1054",
+    "topic": "Electronics & Solid State",
+    "subtopic": "op-amp gain",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An ideal inverting op-amp has a feedback resistor of 100 kΩ and an input resistor of 22 kΩ. What is its voltage gain?",
+    "options": [
+      "5.55",
+      "4.55",
+      "−0.22",
+      "−4.55"
+    ],
+    "answer": "D",
+    "solution": "A = −R_f/R_in = −4.55."
+  },
+  {
+    "id": "PHY-EC-1055",
+    "topic": "Electronics & Solid State",
+    "subtopic": "antenna and communication",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "What is the length of a half-wave antenna for a transmitter operating at 10 MHz? (c = 3.00 × 10⁸ m/s.)",
+    "options": [
+      "60 m",
+      "15 m",
+      "30 m",
+      "3.75 m"
+    ],
+    "answer": "B",
+    "solution": "λ = c/f = 30 m; length = 15 m."
+  },
+  {
+    "id": "PHY-EC-1056",
+    "topic": "Electronics & Solid State",
+    "subtopic": "electronics formulas",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The voltage gain of an inverting op-amp is",
+    "options": [
+      "−R_in/R_f",
+      "−R_f/R_in",
+      "1 + R_f/R_in",
+      "R_f/R_in"
+    ],
+    "answer": "B",
+    "solution": "Standard result: the correct option is −R_f/R_in."
+  },
+  {
+    "id": "PHY-EC-1062",
+    "topic": "Electronics & Solid State",
+    "subtopic": "amplifier gain in dB",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An amplifier has a voltage gain of 10. What is the gain in decibels?",
+    "options": [
+      "10 dB",
+      "20 dB",
+      "1 dB",
+      "40 dB"
+    ],
+    "answer": "B",
+    "solution": "Gain(dB) = 20 log A = 20 dB."
+  },
+  {
+    "id": "PHY-EC-1063",
+    "topic": "Electronics & Solid State",
+    "subtopic": "antenna and communication",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "What is the length of a quarter-wave antenna for a transmitter operating at 100 MHz? (c = 3.00 × 10⁸ m/s.)",
+    "options": [
+      "6 m",
+      "3 m",
+      "0.75 m",
+      "3000000 m"
+    ],
+    "answer": "C",
+    "solution": "λ = c/f = 3 m; length = 0.75 m."
+  },
+  {
+    "id": "PHY-EC-1072",
+    "topic": "Electronics & Solid State",
+    "subtopic": "antenna and communication",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "What is the length of a quarter-wave antenna for a transmitter operating at 30 MHz? (c = 3.00 × 10⁸ m/s.)",
+    "options": [
+      "10 m",
+      "1.25 m",
+      "2.5 m",
+      "20 m"
+    ],
+    "answer": "C",
+    "solution": "λ = c/f = 10 m; length = 2.5 m."
+  },
+  {
+    "id": "PHY-EC-1073",
+    "topic": "Electronics & Solid State",
+    "subtopic": "modulation",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An AM signal is modulated by an audio signal of maximum frequency 10 kHz. What is the bandwidth of the AM wave?",
+    "options": [
+      "20 kHz",
+      "10 kHz",
+      "5 kHz",
+      "40 kHz"
+    ],
+    "answer": "A",
+    "solution": "Bandwidth = 2 f_m = 20 kHz."
+  },
+  {
+    "id": "PHY-EC-1074",
+    "topic": "Electronics & Solid State",
+    "subtopic": "modulation",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An AM signal is modulated by an audio signal of maximum frequency 15 kHz. What is the bandwidth of the AM wave?",
+    "options": [
+      "30 kHz",
+      "60 kHz",
+      "15 kHz",
+      "225 kHz"
+    ],
+    "answer": "A",
+    "solution": "Bandwidth = 2 f_m = 30 kHz."
+  },
+  {
+    "id": "PHY-EC-1078",
+    "topic": "Electronics & Solid State",
+    "subtopic": "transistor currents",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In a transistor the base current is 20 µA and the collector current is 1 mA. What is the emitter current?",
+    "options": [
+      "1.02 mA",
+      "0.98 mA",
+      "0.02 mA",
+      "2.04 mA"
+    ],
+    "answer": "A",
+    "solution": "I_E = I_B + I_C = 1.02 mA."
+  },
+  {
+    "id": "PHY-EC-1081",
+    "topic": "Electronics & Solid State",
+    "subtopic": "electronics formulas",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "The length of a quarter-wave antenna is",
+    "options": [
+      "λ",
+      "λ/4",
+      "4λ",
+      "λ/2"
+    ],
+    "answer": "B",
+    "solution": "Standard result: the correct option is λ/4."
+  },
+  {
+    "id": "PHY-EC-1082",
+    "topic": "Electronics & Solid State",
+    "subtopic": "transistor currents",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In a transistor the base current is 200 µA and the collector current is 20 mA. What is the emitter current?",
+    "options": [
+      "0.2 mA",
+      "20.2 mA",
+      "202 mA",
+      "40.4 mA"
+    ],
+    "answer": "B",
+    "solution": "I_E = I_B + I_C = 20.2 mA."
+  },
+  {
+    "id": "PHY-EC-1083",
+    "topic": "Electronics & Solid State",
+    "subtopic": "antenna and communication",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "What is the length of a quarter-wave antenna for a transmitter operating at 3 MHz? (c = 3.00 × 10⁸ m/s.)",
+    "options": [
+      "100 m",
+      "25 m",
+      "12.5 m",
+      "200 m"
+    ],
+    "answer": "B",
+    "solution": "λ = c/f = 100 m; length = 25 m."
+  },
+  {
+    "id": "PHY-EC-1084",
+    "topic": "Electronics & Solid State",
+    "subtopic": "electronics quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the voltage gain?",
+    "options": [
+      "A = V_out − V_in",
+      "A = V_out/V_in",
+      "A = V_in/V_out",
+      "A = V_out × V_in"
+    ],
+    "answer": "B",
+    "solution": "Voltage gain = A = V_out/V_in."
+  },
+  {
+    "id": "PHY-ES-1003",
+    "topic": "Electrostatics",
+    "subtopic": "Coulomb's law",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Two point charges of 1 µC and 8 µC are placed 5 cm apart in vacuum. What is the magnitude of the force between them? (k = 9.0 × 10⁹ N·m²/C².)",
+    "options": [
+      "1.44 N",
+      "28.8 N",
+      "0.00288 N",
+      "115 N"
+    ],
+    "answer": "B",
+    "solution": "F = kq₁q₂/r² = 9×10⁹×1×10⁻⁶×8×10⁻⁶/(5×10⁻²)² = 28.8 N."
+  }
+]

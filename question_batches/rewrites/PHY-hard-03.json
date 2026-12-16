@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-MN-1107",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "uncertainty and Compton",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "An electron's position is known to within 1.0×10⁻¹² m. What is the minimum uncertainty in its momentum? (Use Δx·Δp ≥ h/4π, h = 6.63 × 10⁻³⁴ J·s, π = 3.14.)",
+    "options": [
+      "5.28×10⁻⁴⁷ kg·m/s",
+      "6.63×10⁻²² kg·m/s",
+      "1.06×10⁻²² kg·m/s",
+      "5.28×10⁻²³ kg·m/s"
+    ],
+    "answer": "D",
+    "solution": "Heisenberg's uncertainty principle: Δx·Δp ≥ h/(4π), so the smallest Δp is h/(4πΔx).\n4πΔx = 4 × 3.14 × 1.0 × 10⁻¹² = 1.256 × 10⁻¹¹ m.\nΔp = 6.63 × 10⁻³⁴/1.256 × 10⁻¹¹ ≈ 5.28 × 10⁻²³ kg·m/s."
+  },
+  {
+    "id": "PHY-MN-1113",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "Bohr model",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "What is the energy of the photon emitted when a hydrogen electron falls from n = 4 to n = 2? (E_n = −13.6/n² eV.)",
+    "options": [
+      "2.55 eV",
+      "1.13 eV",
+      "27.2 eV",
+      "3.4 eV"
+    ],
+    "answer": "A",
+    "solution": "Photon energy = E₄ − E₂ = 13.6(1/2² − 1/4²) eV.\n1/4 − 1/16 = 3/16, so E = 13.6 × 3/16 = 2.55 eV.\n(This is the blue-green Balmer line.)"
+  },
+  {
+    "id": "PHY-MN-1116",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "X-rays",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "An X-ray tube operates at 40 kV. What is the minimum wavelength of the X-rays produced? (hc = 1240 eV·nm.)",
+    "options": [
+      "32.3 nm",
+      "31 nm",
+      "0.031 nm",
+      "0.124 nm"
+    ],
+    "answer": "C",
+    "solution": "All of one electron's energy eV goes into one photon: hc/λ_min = eV.\neV = 40 keV = 40 × 10³ eV.\nλ_min = 1240/(40 × 10³) = 0.031 nm."
+  },
+  {
+    "id": "PHY-MN-1145",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "uncertainty and Compton",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "An X-ray photon is Compton-scattered through 90° by a free electron. What is the shift in wavelength? (Compton wavelength h/mc = 2.43 pm.)",
+    "options": [
+      "0.0243 pm",
+      "4.86 pm",
+      "7.29 pm",
+      "2.43 pm"
+    ],
+    "answer": "D",
+    "solution": "Compton shift: Δλ = (h/mc)(1 − cos θ).\ncos 90° = 0, so Δλ = 2.43 × (1 − 0) = 2.43 pm, exactly one Compton wavelength."
+  },
+  {
+    "id": "PHY-MN-1148",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "Bohr model",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "What is the energy of the photon emitted when a hydrogen electron falls from n = 6 to n = 2? (E_n = −13.6/n² eV.)",
+    "options": [
+      "3.78 eV",
+      "3.02 eV",
+      "4.53 eV",
+      "0.425 eV"
+    ],
+    "answer": "B",
+    "solution": "Photon energy = E₆ − E₂ = 13.6(1/2² − 1/6²) eV.\n1/4 − 1/36 = 9/36 − 1/36 = 8/36 = 2/9, so E = 13.6 × 2/9 ≈ 3.02 eV."
+  },
+  {
+    "id": "PHY-MN-1160",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "binding energy",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A nucleus of mass number 12 has a mass defect of 0.1 u. What is its binding energy per nucleon? (1 u = 931.5 MeV/c².)",
+    "options": [
+      "3.88 MeV",
+      "0.00833 MeV",
+      "7.76 MeV",
+      "93.2 MeV"
+    ],
+    "answer": "C",
+    "solution": "Total binding energy = 0.1 × 931.5 ≈ 93.2 MeV.\nThe nucleus has A = 12 nucleons: BE per nucleon = 93.2/12 ≈ 7.76 MeV."
+  },
+  {
+    "id": "PHY-MN-1185",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "Bohr model",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "What is the energy of the photon emitted when a hydrogen electron falls from n = 5 to n = 1? (E_n = −13.6/n² eV.)",
+    "options": [
+      "13.1 eV",
+      "0.567 eV",
+      "54.4 eV",
+      "10.9 eV"
+    ],
+    "answer": "A",
+    "solution": "Photon energy = E₅ − E₁ = 13.6(1/1² − 1/5²) eV.\n1 − 1/25 = 24/25, so E = 13.6 × 0.96 ≈ 13.1 eV (an ultraviolet Lyman line)."
+  },
+  {
+    "id": "PHY-MN-1196",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "binding energy",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A nucleus of mass number 20 has a mass defect of 0.01 u. What is its binding energy per nucleon? (1 u = 931.5 MeV/c².)",
+    "options": [
+      "186 MeV",
+      "0.466 MeV",
+      "9.31 MeV",
+      "0.233 MeV"
+    ],
+    "answer": "B",
+    "solution": "Total binding energy = 0.01 × 931.5 ≈ 9.31 MeV.\nWith A = 20 nucleons: BE per nucleon = 9.31/20 ≈ 0.466 MeV."
+  },
+  {
+    "id": "PHY-MN-1222",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "X-rays",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "An X-ray tube operates at 100 kV. What is the minimum wavelength of the X-rays produced? (hc = 1240 eV·nm.)",
+    "options": [
+      "0.0124 nm",
+      "80.6 nm",
+      "12.4 nm",
+      "0.0496 nm"
+    ],
+    "answer": "A",
+    "solution": "The shortest wavelength is when one electron's full energy eV becomes one photon: λ_min = hc/(eV).\neV = 100 keV = 10⁵ eV, so λ_min = 1240/10⁵ = 0.0124 nm."
+  },
+  {
+    "id": "PHY-MN-1229",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "binding energy",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The mass defect of a nucleus is 0.15 u. What is its binding energy? (1 u = 931.5 MeV/c².)",
+    "options": [
+      "279 MeV",
+      "140 MeV",
+      "0.14 MeV",
+      "140000 MeV"
+    ],
+    "answer": "B",
+    "solution": "Binding energy E = Δm c², with 1 u ↔ 931.5 MeV.\nE = 0.15 × 931.5 ≈ 140 MeV."
+  },
+  {
+    "id": "PHY-MN-1230",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "Bohr model",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "What is the energy of the photon emitted when a hydrogen electron falls from n = 3 to n = 1? (E_n = −13.6/n² eV.)",
+    "options": [
+      "15.1 eV",
+      "9.07 eV",
+      "12.1 eV",
+      "27.2 eV"
+    ],
+    "answer": "C",
+    "solution": "Photon energy = E₃ − E₁ = 13.6(1/1² − 1/3²) eV.\n1 − 1/9 = 8/9, so E = 13.6 × 8/9 ≈ 12.1 eV."
+  },
+  {
+    "id": "PHY-MN-1235",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "Bohr model",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "What is the wavelength of the photon emitted when a hydrogen electron falls from n = 4 to n = 2? (E_n = −13.6/n² eV; hc = 1240 eV·nm.)",
+    "options": [
+      "973 nm",
+      "486 nm",
+      "3160 nm",
+      "232 nm"
+    ],
+    "answer": "B",
+    "solution": "First the photon energy: E = 13.6(1/2² − 1/4²) = 13.6 × 3/16 = 2.55 eV.\nThen λ = hc/E = 1240 eV·nm / 2.55 eV ≈ 486 nm (blue-green light)."
+  },
+  {
+    "id": "PHY-MN-1238",
+    "topic": "Modern Physics & Nuclear",
+    "subtopic": "X-rays",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "An X-ray tube operates at 10 kV. What is the minimum wavelength of the X-rays produced? (hc = 1240 eV·nm.)",
+    "options": [
+      "0.124 nm",
+      "0.062 nm",
+      "124 nm",
+      "8.06 nm"
+    ],
+    "answer": "A",
+    "solution": "One electron's full energy becomes one photon: λ_min = hc/(eV).\neV = 10 keV = 10⁴ eV, so λ_min = 1240/10⁴ = 0.124 nm."
+  },
+  {
+    "id": "PHY-OE-1015",
+    "topic": "Optics & EM Waves",
+    "subtopic": "grating",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "Light of wavelength 400 nm falls normally on a diffraction grating with 600 lines per mm. At what angle is the order n = 1 maximum observed?",
+    "options": [
+      "13.9°",
+      "28.7°",
+      "6.89°",
+      "16.5°"
+    ],
+    "answer": "A",
+    "solution": "The line spacing d = 1/600 mm ≈ 1.67 × 10⁻⁶ m = 1670 nm.\nGrating equation d sin θ = nλ: sin θ = 1 × 400/1670 ≈ 0.24.\nθ = sin⁻¹(0.24) ≈ 13.9°."
+  },
+  {
+    "id": "PHY-OE-1112",
+    "topic": "Optics & EM Waves",
+    "subtopic": "grating",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "Light of wavelength 500 nm falls normally on a diffraction grating with 600 lines per mm. At what angle is the order n = 2 maximum observed?",
+    "options": [
+      "8.63°",
+      "34°",
+      "18.4°",
+      "36.9°"
+    ],
+    "answer": "D",
+    "solution": "The line spacing d = 1/600 mm ≈ 1670 nm.\nd sin θ = nλ: sin θ = 2 × 500/1670 ≈ 0.6.\nθ = sin⁻¹(0.6) ≈ 36.9°. (18.4° is the first order.)"
+  },
+  {
+    "id": "PHY-OE-1118",
+    "topic": "Optics & EM Waves",
+    "subtopic": "grating",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "Light of wavelength 550 nm falls normally on a diffraction grating with 400 lines per mm. At what angle is the order n = 1 maximum observed?",
+    "options": [
+      "26.1°",
+      "15.4°",
+      "6.35°",
+      "12.7°"
+    ],
+    "answer": "D",
+    "solution": "The line spacing d = 1/400 mm = 2.5 × 10⁻⁶ m = 2500 nm.\nd sin θ = nλ: sin θ = 550/2500 = 0.22.\nθ = sin⁻¹(0.22) ≈ 12.7°."
+  },
+  {
+    "id": "PHY-OW-1004",
+    "topic": "Oscillations & Waves",
+    "subtopic": "Doppler effect",
+    "difficulty": "hard",
+    "style": "Applied / scenario",
+    "question": "A siren emitting 400 Hz moves towards a stationary listener at 10 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+    "options": [
+      "103 Hz",
+      "389 Hz",
+      "412 Hz",
+      "1240 Hz"
+    ],
+    "answer": "C",
+    "solution": "A source moving towards the listener squeezes the waves, so the frequency rises: f′ = f·v/(v − v_s).\nf′ = 400 × 340/(340 − 10) = 400 × 340/330 ≈ 412 Hz."
+  },
+  {
+    "id": "PHY-OW-1014",
+    "topic": "Oscillations & Waves",
+    "subtopic": "Doppler effect",
+    "difficulty": "hard",
+    "style": "Applied / scenario",
+    "question": "A siren emitting 500 Hz moves towards a stationary listener at 20 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+    "options": [
+      "53100 Hz",
+      "531 Hz",
+      "471 Hz",
+      "520 Hz"
+    ],
+    "answer": "B",
+    "solution": "Source approaching: f′ = f·v/(v − v_s).\nf′ = 500 × 340/(340 − 20) = 500 × 340/320 ≈ 531 Hz."
+  },
+  {
+    "id": "PHY-OW-1035",
+    "topic": "Oscillations & Waves",
+    "subtopic": "sound intensity level",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "For a point source radiating uniformly, the distance from the source is multiplied by 5. By what factor does the intensity decrease?",
+    "options": [
+      "1/125",
+      "1/5",
+      "5",
+      "1/25"
+    ],
+    "answer": "D",
+    "solution": "From a point source the power spreads over a sphere of area 4πr², so I ∝ 1/r².\nMultiplying r by 5 multiplies r² by 25, so the intensity falls to 1/25."
+  },
+  {
+    "id": "PHY-OW-1042",
+    "topic": "Oscillations & Waves",
+    "subtopic": "sound intensity level",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A sound has an intensity of 10⁻⁸ W/m². What is its sound level in decibels? (Reference intensity I₀ = 10⁻¹² W/m².)",
+    "options": [
+      "120 dB",
+      "40 dB",
+      "80 dB",
+      "4 dB"
+    ],
+    "answer": "B",
+    "solution": "Sound level β = 10 log₁₀(I/I₀) dB.\nI/I₀ = 10⁻⁸/10⁻¹² = 10⁴, and log₁₀(10⁴) = 4.\nβ = 10 × 4 = 40 dB."
+  },
+  {
+    "id": "PHY-OW-1044",
+    "topic": "Oscillations & Waves",
+    "subtopic": "Doppler effect",
+    "difficulty": "hard",
+    "style": "Applied / scenario",
+    "question": "A siren emitting 600 Hz moves away from a stationary listener at 10 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+    "options": [
+      "618 Hz",
+      "1170 Hz",
+      "874 Hz",
+      "583 Hz"
+    ],
+    "answer": "D",
+    "solution": "A source moving away stretches the waves, so the frequency falls: f′ = f·v/(v + v_s).\nf′ = 600 × 340/(340 + 10) = 600 × 340/350 ≈ 583 Hz."
+  },
+  {
+    "id": "PHY-OW-1050",
+    "topic": "Oscillations & Waves",
+    "subtopic": "Doppler effect",
+    "difficulty": "hard",
+    "style": "Applied / scenario",
+    "question": "A siren emitting 1000 Hz moves towards a stationary listener at 20 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+    "options": [
+      "1060 Hz",
+      "708 Hz",
+      "944 Hz",
+      "1020 Hz"
+    ],
+    "answer": "A",
+    "solution": "Source approaching: f′ = f·v/(v − v_s).\nf′ = 1000 × 340/(340 − 20) = 1000 × 340/320 ≈ 1062 Hz, about 1060 Hz."
+  },
+  {
+    "id": "PHY-OW-1066",
+    "topic": "Oscillations & Waves",
+    "subtopic": "Doppler effect",
+    "difficulty": "hard",
+    "style": "Applied / scenario",
+    "question": "A siren emitting 440 Hz moves towards a stationary listener at 34 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+    "options": [
+      "489 Hz",
+      "400 Hz",
+      "474 Hz",
+      "244 Hz"
+    ],
+    "answer": "A",
+    "solution": "Source approaching: f′ = f·v/(v − v_s).\nf′ = 440 × 340/(340 − 34) = 440 × 340/306 ≈ 489 Hz."
+  },
+  {
+    "id": "PHY-OW-1067",
+    "topic": "Oscillations & Waves",
+    "subtopic": "Doppler effect",
+    "difficulty": "hard",
+    "style": "Applied / scenario",
+    "question": "A siren emitting 400 Hz moves away from a stationary listener at 10 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+    "options": [
+      "412 Hz",
+      "389 Hz",
+      "3890 Hz",
+      "38.9 Hz"
+    ],
+    "answer": "B",
+    "solution": "Source moving away: f′ = f·v/(v + v_s).\nf′ = 400 × 340/(340 + 10) = 400 × 340/350 ≈ 389 Hz."
+  },
+  {
+    "id": "PHY-OW-1088",
+    "topic": "Oscillations & Waves",
+    "subtopic": "Doppler effect",
+    "difficulty": "hard",
+    "style": "Applied / scenario",
+    "question": "A siren emitting 400 Hz moves towards a stationary listener at 20 m/s. What frequency does the listener hear? (Speed of sound = 340 m/s.)",
+    "options": [
+      "850 Hz",
+      "142 Hz",
+      "425 Hz",
+      "376 Hz"
+    ],
+    "answer": "C",
+    "solution": "Source approaching: f′ = f·v/(v − v_s).\nf′ = 400 × 340/(340 − 20) = 400 × 340/320 = 425 Hz."
+  }
+]

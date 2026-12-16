@@ -1,0 +1,322 @@
+[
+  {
+    "id": "PHY-AC-2001",
+    "topic": "Alternating Current",
+    "subtopic": "rms and peak values",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "The mains voltage is 220 V rms. What is its peak value?",
+    "options": [
+      "220 V",
+      "220√2 V ≈ 311 V",
+      "110√2 V ≈ 156 V",
+      "440 V"
+    ],
+    "answer": "B",
+    "solution": "For a sine wave, V₀ = √2 × V_rms = 220√2 ≈ 311 V.\n(The rms value is what meters show and what gives the heating effect.)"
+  },
+  {
+    "id": "PHY-AC-2002",
+    "topic": "Alternating Current",
+    "subtopic": "instantaneous value",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "An AC voltage is V = 100 sin(100πt) volts. What is its value at t = 1/600 s?",
+    "options": [
+      "50 V",
+      "100 V",
+      "86.6 V",
+      "0 V"
+    ],
+    "answer": "A",
+    "solution": "100π × (1/600) = π/6 rad = 30°.\nV = 100 sin 30° = 50 V."
+  },
+  {
+    "id": "PHY-AC-2003",
+    "topic": "Alternating Current",
+    "subtopic": "frequency from the equation",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "An AC current is I = 5 sin(100πt) amperes. What are its frequency and rms value?",
+    "options": [
+      "100 Hz and 5 A",
+      "50 Hz and 5 A",
+      "100π Hz and 5/√2 A",
+      "50 Hz and 5/√2 A"
+    ],
+    "answer": "D",
+    "solution": "ω = 2πf = 100π, so f = 50 Hz.\nI_rms = I₀/√2 = 5/√2 ≈ 3.5 A."
+  },
+  {
+    "id": "PHY-AC-2004",
+    "topic": "Alternating Current",
+    "subtopic": "inductive reactance",
+    "difficulty": "hard",
+    "style": "Formula application",
+    "question": "What is the reactance of a 0.1 H inductor at 50 Hz?",
+    "options": [
+      "5 Ω",
+      "100π Ω",
+      "10π Ω ≈ 31.4 Ω",
+      "1/(10π) Ω"
+    ],
+    "answer": "C",
+    "solution": "X_L = 2πfL = 2π × 50 × 0.1 = 10π ≈ 31.4 Ω."
+  },
+  {
+    "id": "PHY-AC-2005",
+    "topic": "Alternating Current",
+    "subtopic": "capacitive reactance",
+    "difficulty": "hard",
+    "style": "Formula application",
+    "question": "What is the reactance of a 100 μF capacitor at a frequency of 500/π Hz?",
+    "options": [
+      "100 Ω",
+      "10 Ω",
+      "0.1 Ω",
+      "1 Ω"
+    ],
+    "answer": "B",
+    "solution": "X_C = 1/(2πfC) = 1/(2π × (500/π) × 100 × 10⁻⁶) = 1/(1000 × 10⁻⁴) = 1/0.1 = 10 Ω."
+  },
+  {
+    "id": "PHY-AC-2006",
+    "topic": "Alternating Current",
+    "subtopic": "reactance and frequency",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "The frequency of the supply to a capacitor is doubled. What happens to the current through it (same voltage)?",
+    "options": [
+      "it doubles",
+      "it halves",
+      "it stays the same",
+      "it becomes four times"
+    ],
+    "answer": "A",
+    "solution": "X_C = 1/(2πfC), so doubling f halves X_C.\nI = V/X_C therefore doubles. (For an inductor the current would halve.)"
+  },
+  {
+    "id": "PHY-AC-2007",
+    "topic": "Alternating Current",
+    "subtopic": "RL impedance",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A 30 Ω resistor is in series with an inductor of reactance 40 Ω on a 100 V AC supply. What current flows?",
+    "options": [
+      "1.43 A",
+      "3.33 A",
+      "2.5 A",
+      "2 A"
+    ],
+    "answer": "D",
+    "solution": "Impedance Z = √(R² + X_L²) = √(900 + 1600) = 50 Ω.\nI = V/Z = 100/50 = 2 A. (1.43 A wrongly adds 30 + 40 = 70 Ω.)"
+  },
+  {
+    "id": "PHY-AC-2008",
+    "topic": "Alternating Current",
+    "subtopic": "phase angle",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "In a series RL circuit, R = 30 Ω and X_L = 40 Ω. By what angle does the current lag the voltage?",
+    "options": [
+      "37° (tan φ = 3/4)",
+      "90°",
+      "53° (tan φ = 4/3)",
+      "45°"
+    ],
+    "answer": "C",
+    "solution": "tan φ = X_L/R = 40/30 = 4/3, so φ ≈ 53°.\nThe current lags because the circuit is inductive."
+  },
+  {
+    "id": "PHY-AC-2009",
+    "topic": "Alternating Current",
+    "subtopic": "power factor",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A series circuit has R = 30 Ω and impedance 50 Ω. With 100 V rms across it, what average power is used?",
+    "options": [
+      "200 W",
+      "120 W",
+      "333 W",
+      "160 W"
+    ],
+    "answer": "B",
+    "solution": "I = V/Z = 2 A. Power factor cos φ = R/Z = 0.6.\nP = VI cos φ = 100 × 2 × 0.6 = 120 W (equivalently I²R = 4 × 30)."
+  },
+  {
+    "id": "PHY-AC-2010",
+    "topic": "Alternating Current",
+    "subtopic": "power in a pure inductor",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "What is the average power used by an ideal (pure) inductor in an AC circuit?",
+    "options": [
+      "zero",
+      "V_rms × I_rms",
+      "V₀I₀",
+      "V₀I₀/2"
+    ],
+    "answer": "A",
+    "solution": "In a pure inductor the current lags the voltage by 90°, so cos φ = 0 and P = VI cos φ = 0.\nEnergy is stored and returned each cycle (a \"wattless\" current)."
+  },
+  {
+    "id": "PHY-AC-2011",
+    "topic": "Alternating Current",
+    "subtopic": "resonance frequency",
+    "difficulty": "hard",
+    "style": "Formula application",
+    "question": "An LC circuit has L = 1 mH and C = 1 μF. What is its resonant angular frequency ω?",
+    "options": [
+      "10⁶ rad/s",
+      "10³ rad/s",
+      "10⁹ rad/s",
+      "3.16 × 10⁴ rad/s"
+    ],
+    "answer": "D",
+    "solution": "ω = 1/√(LC) = 1/√(10⁻³ × 10⁻⁶) = 1/√(10⁻⁹) = 10^4.5 ≈ 3.16 × 10⁴ rad/s."
+  },
+  {
+    "id": "PHY-AC-2012",
+    "topic": "Alternating Current",
+    "subtopic": "resonance",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "A series RLC circuit is at resonance. Which statement is true?",
+    "options": [
+      "the impedance is zero",
+      "the current is smallest",
+      "the impedance equals R and the current is largest",
+      "the current lags the voltage by 90°"
+    ],
+    "answer": "C",
+    "solution": "At resonance X_L = X_C, so they cancel: Z = √(R² + 0) = R, its smallest value.\nThe current is therefore largest and in phase with the voltage."
+  },
+  {
+    "id": "PHY-AC-2013",
+    "topic": "Alternating Current",
+    "subtopic": "resonance: changing C",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "The capacitance in an LC circuit is made 4 times larger. What happens to the resonant frequency?",
+    "options": [
+      "it doubles",
+      "it halves",
+      "it becomes 1/4",
+      "it is unchanged"
+    ],
+    "answer": "B",
+    "solution": "f = 1/(2π√(LC)) ∝ 1/√C.\nMultiplying C by 4 divides f by √4 = 2."
+  },
+  {
+    "id": "PHY-AC-2014",
+    "topic": "Alternating Current",
+    "subtopic": "RLC impedance",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A series circuit has R = 8 Ω, X_L = 10 Ω and X_C = 4 Ω. What is its impedance?",
+    "options": [
+      "10 Ω",
+      "22 Ω",
+      "14 Ω",
+      "√180 Ω"
+    ],
+    "answer": "A",
+    "solution": "Z = √(R² + (X_L − X_C)²) = √(64 + 36) = 10 Ω.\n(22 Ω just adds everything; √180 Ω forgets that X_L and X_C oppose each other.)"
+  },
+  {
+    "id": "PHY-AC-2015",
+    "topic": "Alternating Current",
+    "subtopic": "transformer",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "A transformer has 200 turns on the primary and 50 turns on the secondary. If 240 V is applied to the primary, what is the secondary voltage?",
+    "options": [
+      "960 V",
+      "240 V",
+      "48 V",
+      "60 V"
+    ],
+    "answer": "D",
+    "solution": "V_s/V_p = N_s/N_p = 50/200 = 1/4.\nV_s = 240/4 = 60 V (a step-down transformer)."
+  },
+  {
+    "id": "PHY-AC-2016",
+    "topic": "Alternating Current",
+    "subtopic": "transformer currents",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "An ideal transformer steps 240 V down to 12 V. A 24 W lamp is connected to the secondary. What current flows in the primary?",
+    "options": [
+      "2 A",
+      "20 A",
+      "0.1 A",
+      "0.5 A"
+    ],
+    "answer": "C",
+    "solution": "Ideal: power in = power out = 24 W.\nI_p = P/V_p = 24/240 = 0.1 A. (2 A is the secondary current.)"
+  },
+  {
+    "id": "PHY-AC-2017",
+    "topic": "Alternating Current",
+    "subtopic": "transformer efficiency",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A transformer takes 5 A from a 200 V supply and delivers 8 A at 100 V. What is its efficiency?",
+    "options": [
+      "62.5%",
+      "80%",
+      "100%",
+      "40%"
+    ],
+    "answer": "B",
+    "solution": "Input = 200 × 5 = 1000 W; output = 100 × 8 = 800 W.\nEfficiency = 800/1000 = 80%."
+  },
+  {
+    "id": "PHY-AC-2018",
+    "topic": "Alternating Current",
+    "subtopic": "power transmission",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "Power is sent along a transmission line. If the transmission voltage is raised 10 times (same power), by what factor does the power lost in the line change?",
+    "options": [
+      "it becomes 1/100",
+      "it becomes 1/10",
+      "it becomes 10 times",
+      "it is unchanged"
+    ],
+    "answer": "A",
+    "solution": "Same power, 10 times the voltage → 1/10 of the current.\nLine loss = I²R, so it falls to (1/10)² = 1/100."
+  },
+  {
+    "id": "PHY-AC-2019",
+    "topic": "Alternating Current",
+    "subtopic": "average over a cycle",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "What is the average value of a sinusoidal alternating current over one complete cycle?",
+    "options": [
+      "I₀/√2",
+      "2I₀/π",
+      "I₀",
+      "zero"
+    ],
+    "answer": "D",
+    "solution": "The positive half-cycle and the negative half-cycle are equal and opposite, so they cancel: the average over a full cycle is 0.\n(2I₀/π is the average over a half-cycle; I₀/√2 is the rms value.)"
+  },
+  {
+    "id": "PHY-AC-2020",
+    "topic": "Alternating Current",
+    "subtopic": "capacitor and DC",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "Why does a capacitor block steady DC but allow AC to pass?",
+    "options": [
+      "it has a very large resistance at all frequencies",
+      "AC has a higher voltage than DC",
+      "its reactance 1/(2πfC) is infinite at f = 0 and finite for AC",
+      "its reactance increases with frequency"
+    ],
+    "answer": "C",
+    "solution": "X_C = 1/(2πfC). For DC, f = 0 and X_C is infinite, so no steady current flows once it is charged.\nFor AC, X_C is finite and falls as f rises."
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "id": "MATH-IC-2031",
+    "topic": "Integral Calculus",
+    "subtopic": "Standard integrals",
+    "difficulty": "easy",
+    "style": "Formula recall",
+    "question": "Evaluate $\\displaystyle\\int\\sec^2x\\,dx$.",
+    "options": [
+      "$\\sec x\\tan x+C$",
+      "$\\tan x+C$",
+      "$\\dfrac{\\sec^3x}{3}+C$",
+      "$-\\cot x+C$"
+    ],
+    "answer": "B",
+    "solution": "Since $\\dfrac{d}{dx}\\tan x=\\sec^2x$, the integral is $\\tan x+C$.\n($\\sec x\\tan x$ is the derivative of $\\sec x$.)"
+  },
+  {
+    "id": "MATH-IC-2032",
+    "topic": "Integral Calculus",
+    "subtopic": "Standard integrals",
+    "difficulty": "easy",
+    "style": "Formula application",
+    "question": "Evaluate $\\displaystyle\\int e^{3x}\\,dx$.",
+    "options": [
+      "$\\dfrac{e^{3x}}{3}+C$",
+      "$3e^{3x}+C$",
+      "$e^{3x}+C$",
+      "$\\dfrac{e^{3x+1}}{3x+1}+C$"
+    ],
+    "answer": "A",
+    "solution": "$\\displaystyle\\int e^{ax}\\,dx=\\dfrac{e^{ax}}{a}+C$.\nWith $a=3$: $\\dfrac{e^{3x}}{3}+C$. (The power rule does not apply to $e^{3x}$.)"
+  },
+  {
+    "id": "MATH-IC-2033",
+    "topic": "Integral Calculus",
+    "subtopic": "Standard integrals",
+    "difficulty": "easy",
+    "style": "Formula application",
+    "question": "Evaluate $\\displaystyle\\int\\dfrac{dx}{x+2}$.",
+    "options": [
+      "$-\\dfrac{1}{(x+2)^2}+C$",
+      "$\\dfrac{(x+2)^2}{2}+C$",
+      "$\\ln|x|+2+C$",
+      "$\\ln|x+2|+C$"
+    ],
+    "answer": "D",
+    "solution": "$\\displaystyle\\int\\dfrac{dx}{ax+b}=\\dfrac1a\\ln|ax+b|+C$; here $a=1$.\nSo the answer is $\\ln|x+2|+C$."
+  },
+  {
+    "id": "MATH-IC-2034",
+    "topic": "Integral Calculus",
+    "subtopic": "Trigonometric integrals",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int\\cos^2x\\,dx$.",
+    "options": [
+      "$\\dfrac{x}{2}-\\dfrac{\\sin2x}{4}+C$",
+      "$\\dfrac{\\cos^3x}{3}+C$",
+      "$\\dfrac{x}{2}+\\dfrac{\\sin2x}{4}+C$",
+      "$\\sin^2x+C$"
+    ],
+    "answer": "C",
+    "solution": "Use $\\cos^2x=\\dfrac{1+\\cos2x}{2}$.\n$\\displaystyle\\int\\dfrac{1+\\cos2x}{2}dx=\\dfrac{x}{2}+\\dfrac{\\sin2x}{4}+C$. (The minus version is $\\displaystyle\\int\\sin^2x\\,dx$.)"
+  },
+  {
+    "id": "MATH-IC-2035",
+    "topic": "Integral Calculus",
+    "subtopic": "Integrals of the form f'/f",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int\\dfrac{x}{x^2+4}\\,dx$.",
+    "options": [
+      "$\\ln(x^2+4)+C$",
+      "$\\dfrac12\\ln(x^2+4)+C$",
+      "$\\dfrac12\\tan^{-1}\\dfrac{x}{2}+C$",
+      "$2\\ln(x^2+4)+C$"
+    ],
+    "answer": "B",
+    "solution": "The derivative of $x^2+4$ is $2x$, so the numerator is half of it.\n$\\displaystyle\\int\\dfrac{x}{x^2+4}dx=\\dfrac12\\int\\dfrac{2x}{x^2+4}dx=\\dfrac12\\ln(x^2+4)+C$."
+  },
+  {
+    "id": "MATH-IC-2036",
+    "topic": "Integral Calculus",
+    "subtopic": "Inverse trigonometric integrals",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "Evaluate $\\displaystyle\\int\\dfrac{dx}{x^2+9}$.",
+    "options": [
+      "$\\dfrac13\\tan^{-1}\\dfrac{x}{3}+C$",
+      "$\\tan^{-1}\\dfrac{x}{3}+C$",
+      "$3\\tan^{-1}\\dfrac{x}{3}+C$",
+      "$\\dfrac19\\tan^{-1}x+C$"
+    ],
+    "answer": "A",
+    "solution": "$\\displaystyle\\int\\dfrac{dx}{x^2+a^2}=\\dfrac1a\\tan^{-1}\\dfrac{x}{a}+C$ with $a=3$.\nAnswer: $\\dfrac13\\tan^{-1}\\dfrac{x}{3}+C$."
+  },
+  {
+    "id": "MATH-IC-2037",
+    "topic": "Integral Calculus",
+    "subtopic": "Inverse trigonometric integrals",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "Evaluate $\\displaystyle\\int\\dfrac{dx}{\\sqrt{4-x^2}}$.",
+    "options": [
+      "$\\dfrac12\\sin^{-1}\\dfrac{x}{2}+C$",
+      "$\\sin^{-1}2x+C$",
+      "$\\dfrac12\\tan^{-1}\\dfrac{x}{2}+C$",
+      "$\\sin^{-1}\\dfrac{x}{2}+C$"
+    ],
+    "answer": "D",
+    "solution": "$\\displaystyle\\int\\dfrac{dx}{\\sqrt{a^2-x^2}}=\\sin^{-1}\\dfrac{x}{a}+C$ with $a=2$ (no $\\dfrac1a$ in front for this one).\nAnswer: $\\sin^{-1}\\dfrac{x}{2}+C$."
+  },
+  {
+    "id": "MATH-IC-2038",
+    "topic": "Integral Calculus",
+    "subtopic": "Integration by parts twice",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int x^2e^x\\,dx$.",
+    "options": [
+      "$e^x(x^2+2x+2)+C$",
+      "$e^x(x^2-2x)+C$",
+      "$e^x(x^2-2x+2)+C$",
+      "$\\dfrac{x^3}{3}e^x+C$"
+    ],
+    "answer": "C",
+    "solution": "Parts with $u=x^2$: $x^2e^x-\\displaystyle\\int2xe^x\\,dx$.\nParts again: $\\displaystyle\\int2xe^x\\,dx=2xe^x-2e^x$.\nTotal: $x^2e^x-2xe^x+2e^x=e^x(x^2-2x+2)+C$."
+  },
+  {
+    "id": "MATH-IC-2039",
+    "topic": "Integral Calculus",
+    "subtopic": "Integration by parts",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int x\\sin x\\,dx$.",
+    "options": [
+      "$x\\cos x-\\sin x+C$",
+      "$\\sin x-x\\cos x+C$",
+      "$-x\\cos x-\\sin x+C$",
+      "$\\dfrac{x^2}{2}\\sin x+C$"
+    ],
+    "answer": "B",
+    "solution": "Parts with $u=x$, $dv=\\sin x\\,dx$: $v=-\\cos x$.\n$=-x\\cos x+\\displaystyle\\int\\cos x\\,dx=-x\\cos x+\\sin x+C$."
+  },
+  {
+    "id": "MATH-IC-2040",
+    "topic": "Integral Calculus",
+    "subtopic": "Integrals of the form e^x(f+f')",
+    "difficulty": "hard",
+    "style": "Pattern recognition",
+    "question": "Evaluate $\\displaystyle\\int e^x\\left(\\dfrac1x-\\dfrac{1}{x^2}\\right)dx$.",
+    "options": [
+      "$\\dfrac{e^x}{x}+C$",
+      "$e^x\\ln x+C$",
+      "$-\\dfrac{e^x}{x^2}+C$",
+      "$\\dfrac{e^x}{x^2}+C$"
+    ],
+    "answer": "A",
+    "solution": "With $f(x)=\\dfrac1x$, $f'(x)=-\\dfrac{1}{x^2}$, so the integrand is $e^x(f+f')$.\n$\\displaystyle\\int e^x(f+f')\\,dx=e^xf(x)+C=\\dfrac{e^x}{x}+C$."
+  },
+  {
+    "id": "MATH-IC-2041",
+    "topic": "Integral Calculus",
+    "subtopic": "Products of sines and cosines",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int\\sin3x\\cos x\\,dx$.",
+    "options": [
+      "$\\dfrac{\\cos4x}{8}+\\dfrac{\\cos2x}{4}+C$",
+      "$-\\dfrac{\\cos3x\\sin x}{3}+C$",
+      "$-\\dfrac{\\cos4x}{4}-\\dfrac{\\cos2x}{2}+C$",
+      "$-\\dfrac{\\cos4x}{8}-\\dfrac{\\cos2x}{4}+C$"
+    ],
+    "answer": "D",
+    "solution": "Product to sum: $\\sin3x\\cos x=\\dfrac12(\\sin4x+\\sin2x)$.\nIntegrate: $\\dfrac12\\left(-\\dfrac{\\cos4x}{4}-\\dfrac{\\cos2x}{2}\\right)=-\\dfrac{\\cos4x}{8}-\\dfrac{\\cos2x}{4}+C$."
+  },
+  {
+    "id": "MATH-IC-2042",
+    "topic": "Integral Calculus",
+    "subtopic": "Definite integrals",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "Evaluate $\\displaystyle\\int_0^{\\pi/2}\\cos x\\,dx$.",
+    "options": [
+      "$0$",
+      "$-1$",
+      "$1$",
+      "$\\dfrac{\\pi}{2}$"
+    ],
+    "answer": "C",
+    "solution": "$\\left[\\sin x\\right]_0^{\\pi/2}=\\sin\\dfrac{\\pi}{2}-\\sin0=1-0=1$."
+  },
+  {
+    "id": "MATH-IC-2043",
+    "topic": "Integral Calculus",
+    "subtopic": "Definite integrals",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "Evaluate $\\displaystyle\\int_0^1e^x\\,dx$.",
+    "options": [
+      "$e$",
+      "$e-1$",
+      "$1$",
+      "$e+1$"
+    ],
+    "answer": "B",
+    "solution": "$\\left[e^x\\right]_0^1=e^1-e^0=e-1$. ($e$ forgets that $e^0=1$, not $0$.)"
+  },
+  {
+    "id": "MATH-IC-2044",
+    "topic": "Integral Calculus",
+    "subtopic": "Definite integrals",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int_0^{\\pi/2}\\sin^2x\\,dx$.",
+    "options": [
+      "$\\dfrac{\\pi}{4}$",
+      "$\\dfrac{\\pi}{2}$",
+      "$\\dfrac12$",
+      "$1$"
+    ],
+    "answer": "A",
+    "solution": "$\\displaystyle\\int\\sin^2x\\,dx=\\dfrac{x}{2}-\\dfrac{\\sin2x}{4}$.\n$\\left[\\dfrac{x}{2}-\\dfrac{\\sin2x}{4}\\right]_0^{\\pi/2}=\\dfrac{\\pi}{4}-0=\\dfrac{\\pi}{4}$."
+  },
+  {
+    "id": "MATH-IC-2045",
+    "topic": "Integral Calculus",
+    "subtopic": "Odd and even functions",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int_{-2}^{2}(x^3+1)\\,dx$.",
+    "options": [
+      "$0$",
+      "$8$",
+      "$2$",
+      "$4$"
+    ],
+    "answer": "D",
+    "solution": "$x^3$ is odd, so $\\displaystyle\\int_{-2}^{2}x^3\\,dx=0$.\nThe constant part gives $\\displaystyle\\int_{-2}^{2}1\\,dx=4$. Total $=4$."
+  },
+  {
+    "id": "MATH-IC-2046",
+    "topic": "Integral Calculus",
+    "subtopic": "Definite integrals",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Evaluate $\\displaystyle\\int_0^3(x^2-2x)\\,dx$.",
+    "options": [
+      "$9$",
+      "$18$",
+      "$0$",
+      "$-9$"
+    ],
+    "answer": "C",
+    "solution": "$\\left[\\dfrac{x^3}{3}-x^2\\right]_0^3=(9-9)-0=0$.\n(The parts below and above the $x$-axis cancel exactly; this is a signed total, not an area.)"
+  },
+  {
+    "id": "MATH-IC-2047",
+    "topic": "Integral Calculus",
+    "subtopic": "Area between curves",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the area enclosed between the curves $y=x^2$ and $y=2x$.",
+    "options": [
+      "$\\dfrac83$",
+      "$\\dfrac43$",
+      "$4$",
+      "$\\dfrac23$"
+    ],
+    "answer": "B",
+    "solution": "They meet where $x^2=2x$: $x=0$ and $x=2$. On $(0,2)$, $2x>x^2$.\nArea $=\\displaystyle\\int_0^2(2x-x^2)\\,dx=\\left[x^2-\\dfrac{x^3}{3}\\right]_0^2=4-\\dfrac83=\\dfrac43$."
+  },
+  {
+    "id": "MATH-IC-2048",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Find the area under $y=\\dfrac1x$ from $x=1$ to $x=e^2$.",
+    "options": [
+      "$2$",
+      "$e^2$",
+      "$e^2-1$",
+      "$1$"
+    ],
+    "answer": "A",
+    "solution": "Area $=\\displaystyle\\int_1^{e^2}\\dfrac{dx}{x}=\\left[\\ln x\\right]_1^{e^2}=2-0=2$."
+  },
+  {
+    "id": "MATH-IC-2049",
+    "topic": "Integral Calculus",
+    "subtopic": "Area under a curve",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "Find the total area between the curve $y=\\sin x$ and the $x$-axis from $x=0$ to $x=2\\pi$.",
+    "options": [
+      "$0$",
+      "$2$",
+      "$2\\pi$",
+      "$4$"
+    ],
+    "answer": "D",
+    "solution": "$\\displaystyle\\int_0^{2\\pi}\\sin x\\,dx=0$ because the part below the axis cancels the part above. Area must be counted as positive.\nArea $=\\displaystyle\\int_0^{\\pi}\\sin x\\,dx+\\left|\\int_{\\pi}^{2\\pi}\\sin x\\,dx\\right|=2+2=4$."
+  },
+  {
+    "id": "MATH-IC-2050",
+    "topic": "Integral Calculus",
+    "subtopic": "Integrals with absolute value",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int_0^{\\pi}|\\cos x|\\,dx$.",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$\\pi$"
+    ],
+    "answer": "C",
+    "solution": "$\\cos x\\ge0$ on $\\left[0,\\dfrac{\\pi}{2}\\right]$ and $\\le0$ on $\\left[\\dfrac{\\pi}{2},\\pi\\right]$.\n$\\displaystyle\\int_0^{\\pi/2}\\cos x\\,dx-\\int_{\\pi/2}^{\\pi}\\cos x\\,dx=1-(-1)=2$."
+  },
+  {
+    "id": "MATH-IC-2051",
+    "topic": "Integral Calculus",
+    "subtopic": "Initial conditions",
+    "difficulty": "medium",
+    "style": "Reverse / find the value",
+    "question": "If $F'(x)=3x^2$ and $F(1)=5$, then $F(x)$ equals",
+    "options": [
+      "$x^3+5$",
+      "$x^3+4$",
+      "$6x$",
+      "$x^3-4$"
+    ],
+    "answer": "B",
+    "solution": "$F(x)=\\displaystyle\\int3x^2\\,dx=x^3+C$.\n$F(1)=1+C=5$, so $C=4$ and $F(x)=x^3+4$."
+  },
+  {
+    "id": "MATH-IC-2052",
+    "topic": "Integral Calculus",
+    "subtopic": "Applications: displacement",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A particle moves with velocity $v=3t^2$ m/s. How far does it travel between $t=0$ and $t=2$ s?",
+    "options": [
+      "$8$ m",
+      "$12$ m",
+      "$6$ m",
+      "$24$ m"
+    ],
+    "answer": "A",
+    "solution": "Displacement $=\\displaystyle\\int_0^2v\\,dt=\\int_0^23t^2\\,dt=\\left[t^3\\right]_0^2=8$ m.\n($12$ is the velocity at $t=2$.)"
+  },
+  {
+    "id": "MATH-IC-2053",
+    "topic": "Integral Calculus",
+    "subtopic": "Trigonometric integrals",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int\\tan^2x\\,dx$.",
+    "options": [
+      "$\\dfrac{\\tan^3x}{3}+C$",
+      "$\\sec^2x+C$",
+      "$\\tan x+x+C$",
+      "$\\tan x-x+C$"
+    ],
+    "answer": "D",
+    "solution": "Use $\\tan^2x=\\sec^2x-1$.\n$\\displaystyle\\int(\\sec^2x-1)\\,dx=\\tan x-x+C$."
+  },
+  {
+    "id": "MATH-IC-2054",
+    "topic": "Integral Calculus",
+    "subtopic": "Integration by substitution",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int\\dfrac{dx}{x\\ln x}$ for $x>1$.",
+    "options": [
+      "$\\dfrac{(\\ln x)^2}{2}+C$",
+      "$\\ln x+C$",
+      "$\\ln(\\ln x)+C$",
+      "$\\dfrac{1}{\\ln x}+C$"
+    ],
+    "answer": "C",
+    "solution": "Let $u=\\ln x$, so $du=\\dfrac{dx}{x}$.\n$\\displaystyle\\int\\dfrac{du}{u}=\\ln u+C=\\ln(\\ln x)+C$."
+  },
+  {
+    "id": "MATH-IC-2055",
+    "topic": "Integral Calculus",
+    "subtopic": "Integration by substitution",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int\\dfrac{\\ln x}{x}\\,dx$.",
+    "options": [
+      "$\\ln(\\ln x)+C$",
+      "$\\dfrac{(\\ln x)^2}{2}+C$",
+      "$\\dfrac{\\ln x}{x^2}+C$",
+      "$x\\ln x-x+C$"
+    ],
+    "answer": "B",
+    "solution": "Let $u=\\ln x$, $du=\\dfrac{dx}{x}$: $\\displaystyle\\int u\\,du=\\dfrac{u^2}{2}+C=\\dfrac{(\\ln x)^2}{2}+C$.\n($x\\ln x-x$ is $\\displaystyle\\int\\ln x\\,dx$.)"
+  },
+  {
+    "id": "MATH-IC-2056",
+    "topic": "Integral Calculus",
+    "subtopic": "Properties of definite integrals",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int_0^1x(1-x)^9\\,dx$.",
+    "options": [
+      "$\\dfrac{1}{110}$",
+      "$\\dfrac{1}{10}$",
+      "$\\dfrac{1}{11}$",
+      "$\\dfrac{1}{90}$"
+    ],
+    "answer": "A",
+    "solution": "Use $\\displaystyle\\int_0^1f(x)\\,dx=\\int_0^1f(1-x)\\,dx$: the integral becomes $\\displaystyle\\int_0^1(1-x)x^9\\,dx$.\n$=\\displaystyle\\int_0^1(x^9-x^{10})\\,dx=\\dfrac{1}{10}-\\dfrac{1}{11}=\\dfrac{1}{110}$."
+  },
+  {
+    "id": "MATH-IC-2057",
+    "topic": "Integral Calculus",
+    "subtopic": "Fundamental theorem of calculus",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "$\\dfrac{d}{dx}\\displaystyle\\int_0^xt^2\\,dt$ equals",
+    "options": [
+      "$\\dfrac{x^3}{3}$",
+      "$2x$",
+      "$0$",
+      "$x^2$"
+    ],
+    "answer": "D",
+    "solution": "By the fundamental theorem of calculus, differentiating an integral with respect to its upper limit gives back the integrand at that limit: $x^2$.\n(Check: $\\displaystyle\\int_0^xt^2\\,dt=\\dfrac{x^3}{3}$, whose derivative is $x^2$.)"
+  },
+  {
+    "id": "MATH-IC-2058",
+    "topic": "Integral Calculus",
+    "subtopic": "Trigonometric integrals",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\int\\dfrac{dx}{1+\\cos x}$.",
+    "options": [
+      "$\\ln|1+\\cos x|+C$",
+      "$\\cot\\dfrac{x}{2}+C$",
+      "$\\tan\\dfrac{x}{2}+C$",
+      "$2\\tan\\dfrac{x}{2}+C$"
+    ],
+    "answer": "C",
+    "solution": "Use $1+\\cos x=2\\cos^2\\dfrac{x}{2}$: the integrand is $\\dfrac12\\sec^2\\dfrac{x}{2}$.\n$\\displaystyle\\int\\dfrac12\\sec^2\\dfrac{x}{2}\\,dx=\\dfrac12\\cdot2\\tan\\dfrac{x}{2}=\\tan\\dfrac{x}{2}+C$."
+  },
+  {
+    "id": "MATH-IC-2059",
+    "topic": "Integral Calculus",
+    "subtopic": "Power rule",
+    "difficulty": "easy",
+    "style": "Formula application",
+    "question": "Evaluate $\\displaystyle\\int\\sqrt{x}\\,dx$.",
+    "options": [
+      "$\\dfrac32x^{3/2}+C$",
+      "$\\dfrac23x^{3/2}+C$",
+      "$\\dfrac{1}{2\\sqrt x}+C$",
+      "$x^{3/2}+C$"
+    ],
+    "answer": "B",
+    "solution": "$\\sqrt x=x^{1/2}$; raise the power by 1 and divide by the new power:\n$\\dfrac{x^{3/2}}{3/2}=\\dfrac23x^{3/2}+C$. ($\\dfrac{1}{2\\sqrt x}$ is the derivative.)"
+  },
+  {
+    "id": "MATH-IC-2060",
+    "topic": "Integral Calculus",
+    "subtopic": "Simplifying before integrating",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "Evaluate $\\displaystyle\\int e^{\\ln x}\\,dx$ for $x>0$.",
+    "options": [
+      "$\\dfrac{x^2}{2}+C$",
+      "$e^{\\ln x}+C$",
+      "$x\\,e^{\\ln x}+C$",
+      "$\\ln x+C$"
+    ],
+    "answer": "A",
+    "solution": "$e^{\\ln x}=x$, because $e^x$ and $\\ln x$ undo each other.\nSo the integral is $\\displaystyle\\int x\\,dx=\\dfrac{x^2}{2}+C$."
+  }
+]

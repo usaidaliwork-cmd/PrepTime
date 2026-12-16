@@ -1,0 +1,50 @@
+[
+  {
+    "id": "MATH-DC-1014",
+    "topic": "Differential Calculus",
+    "subtopic": "Chain rule",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left[(2x)^{2}\\right]$.",
+    "options": [
+      "$-4(2x)$",
+      "$8(2x)$",
+      "$4(2x)^{2}$",
+      "$4(2x)$"
+    ],
+    "answer": "D",
+    "solution": "Chain rule: bring down the power, lower it by one, then multiply by the derivative of the inside.\n$2(2x)\\times(2)=4(2x)$."
+  },
+  {
+    "id": "MATH-DC-1017",
+    "topic": "Differential Calculus",
+    "subtopic": "Chain rule",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left[(-2x+5)^{6}\\right]$.",
+    "options": [
+      "$6(-2x+5)^{5}$",
+      "$-12(-2x+5)^{5}$",
+      "$12(-2x+5)^{5}$",
+      "$-12(-2x+5)^{6}$"
+    ],
+    "answer": "B",
+    "solution": "Chain rule: bring down the power, lower it by one, then multiply by the derivative of the inside.\n$6(-2x+5)^{5}\\times(-2)=-12(-2x+5)^{5}$."
+  },
+  {
+    "id": "MATH-DC-1049",
+    "topic": "Differential Calculus",
+    "subtopic": "Chain rule",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Find $\\dfrac{d}{dx}\\left[(4x+3)^{3}\\right]$.",
+    "options": [
+      "$12(4x+3)^{3}$",
+      "$4(4x+3)^{2}$",
+      "$12(4x+3)^{2}$",
+      "$-12(4x+3)^{2}$"
+    ],
+    "answer": "C",
+    "solution": "Chain rule: bring down the power, lower it by one, then multiply by the derivative of the inside.\n$3(4x+3)^{2}\\times(4)=12(4x+3)^{2}$."
+  }
+]

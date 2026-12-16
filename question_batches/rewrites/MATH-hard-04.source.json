@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-OA-1084",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(7,0)$, $(4,2)$, $(0,6)$. Find the maximum value of $Z=3x+5y$.",
+    "options": [
+      "$22$",
+      "$33$",
+      "$30$",
+      "$35$"
+    ],
+    "answer": "C",
+    "solution": "Evaluate $Z$ at each corner: 0, 21, 22, 30. The maximum is $30$."
+  },
+  {
+    "id": "MATH-OA-1089",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A shop makes profit of Rs. 50 on each chair and Rs. 30 on each table. If it makes $x$ chairs and $y$ tables, the objective function to be maximised is",
+    "options": [
+      "$Z=50x+30y$",
+      "$Z=80(x+y)$",
+      "$Z=50xy$",
+      "$Z=30x+50y$"
+    ],
+    "answer": "A",
+    "solution": "Total profit $=$ (profit per chair)$x$ + (profit per table)$y$."
+  },
+  {
+    "id": "MATH-OA-1097",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(8,0)$, $(3,4)$, $(0,3)$. Find the minimum value of $Z=4x+1y$.",
+    "options": [
+      "$16$",
+      "$1$",
+      "$0$",
+      "$3$"
+    ],
+    "answer": "C",
+    "solution": "Evaluate $Z$ at each corner: 0, 32, 16, 3. The minimum is $0$."
+  },
+  {
+    "id": "MATH-OA-1098",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(7,0)$, $(6,4)$, $(0,4)$. Find the maximum value of $Z=4x+6y$.",
+    "options": [
+      "$48$",
+      "$100$",
+      "$52$",
+      "$24$"
+    ],
+    "answer": "A",
+    "solution": "Evaluate $Z$ at each corner: 0, 28, 48, 24. The maximum is $48$."
+  },
+  {
+    "id": "MATH-OA-1099",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A workshop can produce at most 3 units of product A or at most 8 units of product B per day (not both). If profit per unit is Rs. 50 for A and Rs. 20 for B, what is the maximum daily profit?",
+    "options": [
+      "$160$",
+      "$310$",
+      "$159$",
+      "$\\dfrac{1}{160}$"
+    ],
+    "answer": "A",
+    "solution": "Compare $50\\times3=150$ and $20\\times8=160$; the larger is the maximum."
+  },
+  {
+    "id": "MATH-OA-1111",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(3,0)$, $(6,4)$, $(0,3)$. Find the maximum value of $Z=3x+1y$.",
+    "options": [
+      "$22$",
+      "$0$",
+      "$34$",
+      "$9$"
+    ],
+    "answer": "A",
+    "solution": "Evaluate $Z$ at each corner: 0, 9, 22, 3. The maximum is $22$."
+  },
+  {
+    "id": "MATH-OA-1113",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A workshop can produce at most 5 units of product A or at most 6 units of product B per day (not both). If profit per unit is Rs. 20 for A and Rs. 80 for B, what is the maximum daily profit?",
+    "options": [
+      "$1440$",
+      "$479$",
+      "$480$",
+      "$477$"
+    ],
+    "answer": "C",
+    "solution": "Compare $20\\times5=100$ and $80\\times6=480$; the larger is the maximum."
+  },
+  {
+    "id": "MATH-OA-1115",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(7,0)$, $(3,4)$, $(0,7)$. Find the maximum value of $Z=4x+4y$.",
+    "options": [
+      "$32$",
+      "$0$",
+      "$84$",
+      "$28$"
+    ],
+    "answer": "D",
+    "solution": "Evaluate $Z$ at each corner: 0, 28, 28, 28. The maximum is $28$."
+  },
+  {
+    "id": "MATH-OA-1125",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(5,0)$, $(3,3)$, $(0,3)$. Find the maximum value of $Z=2x+2y$.",
+    "options": [
+      "$10$",
+      "$0$",
+      "$12$",
+      "$6$"
+    ],
+    "answer": "C",
+    "solution": "Evaluate $Z$ at each corner: 0, 10, 12, 6. The maximum is $12$."
+  },
+  {
+    "id": "MATH-OA-1126",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(4,0)$, $(5,3)$, $(0,3)$. Find the maximum value of $Z=6x+6y$.",
+    "options": [
+      "$48$",
+      "$18$",
+      "$90$",
+      "$54$"
+    ],
+    "answer": "A",
+    "solution": "Evaluate $Z$ at each corner: 0, 24, 48, 18. The maximum is $48$."
+  },
+  {
+    "id": "MATH-OA-1136",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(7,0)$, $(6,2)$, $(0,8)$. Find the minimum value of $Z=3x+6y$.",
+    "options": [
+      "$21$",
+      "$48$",
+      "$30$",
+      "$0$"
+    ],
+    "answer": "D",
+    "solution": "Evaluate $Z$ at each corner: 0, 21, 30, 48. The minimum is $0$."
+  },
+  {
+    "id": "MATH-OA-1137",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(3,0)$, $(6,2)$, $(0,6)$. Find the maximum value of $Z=5x+2y$.",
+    "options": [
+      "$39$",
+      "$34$",
+      "$61$",
+      "$15$"
+    ],
+    "answer": "B",
+    "solution": "Evaluate $Z$ at each corner: 0, 15, 34, 12. The maximum is $34$."
+  },
+  {
+    "id": "MATH-OA-1138",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(4,0)$, $(3,2)$, $(0,5)$. Find the maximum value of $Z=5x+4y$.",
+    "options": [
+      "$63$",
+      "$23$",
+      "$20$",
+      "$28$"
+    ],
+    "answer": "B",
+    "solution": "Evaluate $Z$ at each corner: 0, 20, 23, 20. The maximum is $23$."
+  },
+  {
+    "id": "MATH-OA-1142",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(8,0)$, $(4,3)$, $(0,4)$. Find the maximum value of $Z=2x+1y$.",
+    "options": [
+      "$18$",
+      "$17$",
+      "$11$",
+      "$16$"
+    ],
+    "answer": "D",
+    "solution": "Evaluate $Z$ at each corner: 0, 16, 11, 4. The maximum is $16$."
+  },
+  {
+    "id": "MATH-OA-1146",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(4,0)$, $(6,3)$, $(0,5)$. Find the minimum value of $Z=1x+5y$.",
+    "options": [
+      "$1$",
+      "$0$",
+      "$5$",
+      "$21$"
+    ],
+    "answer": "B",
+    "solution": "Evaluate $Z$ at each corner: 0, 4, 21, 25. The minimum is $0$."
+  },
+  {
+    "id": "MATH-OA-1149",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(8,0)$, $(4,4)$, $(0,8)$. Find the maximum value of $Z=6x+3y$.",
+    "options": [
+      "$54$",
+      "$51$",
+      "$108$",
+      "$48$"
+    ],
+    "answer": "D",
+    "solution": "Evaluate $Z$ at each corner: 0, 48, 36, 24. The maximum is $48$."
+  },
+  {
+    "id": "MATH-OA-1153",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(8,0)$, $(6,5)$, $(0,3)$. Find the minimum value of $Z=4x+5y$.",
+    "options": [
+      "$96$",
+      "$5$",
+      "$4$",
+      "$0$"
+    ],
+    "answer": "D",
+    "solution": "Evaluate $Z$ at each corner: 0, 32, 49, 15. The minimum is $0$."
+  },
+  {
+    "id": "MATH-OA-1157",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A shop makes profit of Rs. 80 on each chair and Rs. 70 on each table. If it makes $x$ chairs and $y$ tables, the objective function to be maximised is",
+    "options": [
+      "$Z=80x+70y$",
+      "$Z=150(x+y)$",
+      "$Z=70x+80y$",
+      "$Z=80xy$"
+    ],
+    "answer": "A",
+    "solution": "Total profit $=$ (profit per chair)$x$ + (profit per table)$y$."
+  },
+  {
+    "id": "MATH-OA-1158",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(8,0)$, $(3,5)$, $(0,3)$. Find the maximum value of $Z=5x+4y$.",
+    "options": [
+      "$40$",
+      "$0$",
+      "$44$",
+      "$45$"
+    ],
+    "answer": "A",
+    "solution": "Evaluate $Z$ at each corner: 0, 40, 35, 12. The maximum is $40$."
+  },
+  {
+    "id": "MATH-OA-1167",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(5,0)$, $(3,3)$, $(0,6)$. Find the minimum value of $Z=1x+3y$.",
+    "options": [
+      "$0$",
+      "$12$",
+      "$5$",
+      "$3$"
+    ],
+    "answer": "A",
+    "solution": "Evaluate $Z$ at each corner: 0, 5, 12, 18. The minimum is $0$."
+  },
+  {
+    "id": "MATH-OA-1168",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A workshop can produce at most 7 units of product A or at most 7 units of product B per day (not both). If profit per unit is Rs. 20 for A and Rs. 90 for B, what is the maximum daily profit?",
+    "options": [
+      "$315$",
+      "$\\dfrac{1}{630}$",
+      "$627$",
+      "$630$"
+    ],
+    "answer": "D",
+    "solution": "Compare $20\\times7=140$ and $90\\times7=630$; the larger is the maximum."
+  },
+  {
+    "id": "MATH-OA-1172",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(7,0)$, $(4,3)$, $(0,3)$. Find the minimum value of $Z=3x+5y$.",
+    "options": [
+      "$0$",
+      "$21$",
+      "$15$",
+      "$63$"
+    ],
+    "answer": "A",
+    "solution": "Evaluate $Z$ at each corner: 0, 21, 27, 15. The minimum is $0$."
+  },
+  {
+    "id": "MATH-OA-1174",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(6,0)$, $(6,5)$, $(0,5)$. Find the maximum value of $Z=6x+6y$.",
+    "options": [
+      "$72$",
+      "$36$",
+      "$66$",
+      "$132$"
+    ],
+    "answer": "C",
+    "solution": "Evaluate $Z$ at each corner: 0, 36, 66, 30. The maximum is $66$."
+  },
+  {
+    "id": "MATH-OA-1182",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A shop makes profit of Rs. 80 on each chair and Rs. 60 on each table. If it makes $x$ chairs and $y$ tables, the objective function to be maximised is",
+    "options": [
+      "$Z=80xy$",
+      "$Z=80x+60y$",
+      "$Z=60x+80y$",
+      "$Z=140(x+y)$"
+    ],
+    "answer": "B",
+    "solution": "Total profit $=$ (profit per chair)$x$ + (profit per table)$y$."
+  },
+  {
+    "id": "MATH-OA-1185",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A shop makes profit of Rs. 30 on each chair and Rs. 40 on each table. If it makes $x$ chairs and $y$ tables, the objective function to be maximised is",
+    "options": [
+      "$Z=70(x+y)$",
+      "$Z=30x+40y$",
+      "$Z=30xy$",
+      "$Z=40x+30y$"
+    ],
+    "answer": "B",
+    "solution": "Total profit $=$ (profit per chair)$x$ + (profit per table)$y$."
+  }
+]

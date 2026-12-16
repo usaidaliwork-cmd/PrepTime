@@ -1,0 +1,7 @@
+{
+  "MATH-DC-1220": "Chain rule: bring down the power, lower it by one, then multiply by the derivative of the inside.\n$6(2x-2)^{5}\\times(2)=12(2x-2)^{5}$.",
+  "MATH-DC-1223": "Chain rule: bring down the power, lower it by one, then multiply by the derivative of the inside.\n$4(2x+2)^{3}\\times(2)=8(2x+2)^{3}$.",
+  "MATH-FG-1011": "After a 25% discount the price is $2500\\times\\dfrac{3}{4}=1875$.\nAdding 5% tax multiplies by $\\dfrac{21}{20}$: $1875\\times\\dfrac{21}{20}=\\dfrac{7875}{4}$ rupees.\n(The two percentages are applied one after the other, not added.)",
+  "MATH-FG-1018": "A piecewise function uses the rule whose condition the input satisfies. Since $-3<0$, use the first rule, $x^2$.\n$f(-3)=(-3)^2=9$.",
+  "MATH-FG-1023": "After a 10% discount the price is $5000\\times\\dfrac{9}{10}=4500$.\nAdding 5% tax multiplies by $\\dfrac{21}{20}$: $4500\\times\\dfrac{21}{20}=4725$ rupees.\n(The two percentages are applied one after the other, not added.)"
+}

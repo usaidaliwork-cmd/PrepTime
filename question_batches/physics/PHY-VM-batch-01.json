@@ -1,0 +1,322 @@
+[
+  {
+    "id": "PHY-VM-2001",
+    "topic": "Vectors & Measurements",
+    "subtopic": "resultant of two forces",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Two forces of 3 N and 5 N act on a point at 60° to each other. What is the magnitude of their resultant?",
+    "options": [
+      "8 N",
+      "7 N",
+      "√34 N",
+      "√19 N"
+    ],
+    "answer": "B",
+    "solution": "R² = A² + B² + 2AB cos θ = 9 + 25 + 2(3)(5)(½) = 34 + 15 = 49.\nR = 7 N. (√34 N would be for perpendicular forces; √19 N uses the minus sign.)"
+  },
+  {
+    "id": "PHY-VM-2002",
+    "topic": "Vectors & Measurements",
+    "subtopic": "range of a resultant",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "Two forces of 6 N and 8 N act at a point. Which of these CANNOT be the magnitude of their resultant?",
+    "options": [
+      "15 N",
+      "2 N",
+      "10 N",
+      "14 N"
+    ],
+    "answer": "A",
+    "solution": "The resultant lies between |8 − 6| = 2 N and 8 + 6 = 14 N.\n15 N is outside this range. (10 N occurs when they are perpendicular.)"
+  },
+  {
+    "id": "PHY-VM-2003",
+    "topic": "Vectors & Measurements",
+    "subtopic": "angle for a given resultant",
+    "difficulty": "hard",
+    "style": "Reverse / find the value",
+    "question": "Two equal forces F act at a point. Their resultant is also F. What is the angle between them?",
+    "options": [
+      "60°",
+      "90°",
+      "180°",
+      "120°"
+    ],
+    "answer": "D",
+    "solution": "F² = F² + F² + 2F² cos θ, so 2F² cos θ = −F² and cos θ = −½.\nθ = 120°."
+  },
+  {
+    "id": "PHY-VM-2004",
+    "topic": "Vectors & Measurements",
+    "subtopic": "direction of a resultant",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A vector A = 3i + 4j and a vector B = 5i − 4j are added. What angle does the resultant make with the x-axis?",
+    "options": [
+      "45°",
+      "90°",
+      "0°",
+      "53°"
+    ],
+    "answer": "C",
+    "solution": "A + B = (3 + 5)i + (4 − 4)j = 8i.\nThe resultant lies along the x-axis, so the angle is 0°."
+  },
+  {
+    "id": "PHY-VM-2005",
+    "topic": "Vectors & Measurements",
+    "subtopic": "rectangular components",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "A force of 20 N acts at 30° above the horizontal. What are its horizontal and vertical components?",
+    "options": [
+      "10 N and 10√3 N",
+      "10√3 N and 10 N",
+      "20 N and 0 N",
+      "10 N and 10 N"
+    ],
+    "answer": "B",
+    "solution": "F_x = F cos 30° = 20 × (√3/2) = 10√3 N.\nF_y = F sin 30° = 20 × ½ = 10 N."
+  },
+  {
+    "id": "PHY-VM-2006",
+    "topic": "Vectors & Measurements",
+    "subtopic": "angle between vectors",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "What is the angle between the vectors A = i + j and B = 2i?",
+    "options": [
+      "45°",
+      "90°",
+      "0°",
+      "60°"
+    ],
+    "answer": "A",
+    "solution": "cos θ = A·B/(|A||B|) = (1×2 + 1×0)/(√2 × 2) = 2/(2√2) = 1/√2.\nSo θ = 45°."
+  },
+  {
+    "id": "PHY-VM-2007",
+    "topic": "Vectors & Measurements",
+    "subtopic": "perpendicular vectors",
+    "difficulty": "hard",
+    "style": "Reverse / find the parameter",
+    "question": "For what value of a are the vectors A = 2i + 3j and B = ai − 4j perpendicular?",
+    "options": [
+      "−6",
+      "8/3",
+      "−8/3",
+      "6"
+    ],
+    "answer": "D",
+    "solution": "Perpendicular means A·B = 0: 2a + 3(−4) = 0, so 2a = 12 and a = 6."
+  },
+  {
+    "id": "PHY-VM-2008",
+    "topic": "Vectors & Measurements",
+    "subtopic": "cross product",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Two vectors of magnitudes 4 and 5 have a dot product of 10. What is the magnitude of their cross product?",
+    "options": [
+      "10",
+      "20",
+      "10√3",
+      "√10"
+    ],
+    "answer": "C",
+    "solution": "A·B = AB cos θ: 10 = 20 cos θ, so cos θ = ½ and θ = 60°.\n|A × B| = AB sin θ = 20 × (√3/2) = 10√3."
+  },
+  {
+    "id": "PHY-VM-2009",
+    "topic": "Vectors & Measurements",
+    "subtopic": "torque as a cross product",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A force F = 4j N acts at the point r = 3i m. What is the torque about the origin?",
+    "options": [
+      "−12k N m",
+      "12k N m",
+      "12 N m along i",
+      "7 N m"
+    ],
+    "answer": "B",
+    "solution": "τ = r × F = 3i × 4j = 12 (i × j) = 12k N m (out of the xy-plane, anticlockwise).\nThe order matters: F × r would give −12k."
+  },
+  {
+    "id": "PHY-VM-2010",
+    "topic": "Vectors & Measurements",
+    "subtopic": "dimensional analysis",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "The time period T of a simple pendulum depends on its length l and g. Using dimensions, which formula is possible (k a pure number)?",
+    "options": [
+      "T = k√(l/g)",
+      "T = k√(g/l)",
+      "T = k·l·g",
+      "T = k·l/g"
+    ],
+    "answer": "A",
+    "solution": "[l] = L and [g] = LT⁻². Then [l/g] = T², so √(l/g) has dimension T, as a time must.\nThe other forms give T⁻¹, L²T⁻² and T², so they are impossible."
+  },
+  {
+    "id": "PHY-VM-2011",
+    "topic": "Vectors & Measurements",
+    "subtopic": "dimensions",
+    "difficulty": "medium",
+    "style": "Formula recall",
+    "question": "What are the dimensions of power?",
+    "options": [
+      "[ML²T⁻²]",
+      "[MLT⁻²]",
+      "[ML²T⁻¹]",
+      "[ML²T⁻³]"
+    ],
+    "answer": "D",
+    "solution": "Power = work/time. Work has [ML²T⁻²]; dividing by T gives [ML²T⁻³].\n([ML²T⁻²] is energy; [MLT⁻²] is force.)"
+  },
+  {
+    "id": "PHY-VM-2012",
+    "topic": "Vectors & Measurements",
+    "subtopic": "dimensions of a constant",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "In the equation F = kv², where F is force and v is speed, what are the dimensions of k?",
+    "options": [
+      "[MLT⁻²]",
+      "[ML⁻¹T⁻¹]",
+      "[ML⁻¹]",
+      "[M]"
+    ],
+    "answer": "C",
+    "solution": "k = F/v². [F] = MLT⁻², [v²] = L²T⁻².\n[k] = MLT⁻² / L²T⁻² = ML⁻¹ (mass per unit length)."
+  },
+  {
+    "id": "PHY-VM-2013",
+    "topic": "Vectors & Measurements",
+    "subtopic": "percentage uncertainty",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "The radius of a sphere is measured with an uncertainty of 2%. What is the percentage uncertainty in its volume?",
+    "options": [
+      "2%",
+      "6%",
+      "8%",
+      "4%"
+    ],
+    "answer": "B",
+    "solution": "V = (4/3)πr³. For a power, the percentage uncertainty is multiplied by the power: 3 × 2% = 6%.\n(Constants such as 4/3 and π add no uncertainty.)"
+  },
+  {
+    "id": "PHY-VM-2014",
+    "topic": "Vectors & Measurements",
+    "subtopic": "combining uncertainties",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "In an experiment, g = 4π²l/T². The length l has 1% uncertainty and the period T has 2% uncertainty. What is the percentage uncertainty in g?",
+    "options": [
+      "5%",
+      "3%",
+      "4%",
+      "1%"
+    ],
+    "answer": "A",
+    "solution": "Percentage uncertainties add, each multiplied by its power: 1% (for l) + 2 × 2% (for T²) = 5%."
+  },
+  {
+    "id": "PHY-VM-2015",
+    "topic": "Vectors & Measurements",
+    "subtopic": "absolute uncertainty in a sum",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Two lengths are (12.0 ± 0.2) cm and (8.0 ± 0.1) cm. What is their difference, with its uncertainty?",
+    "options": [
+      "(4.0 ± 0.1) cm",
+      "(4.0 ± 0.2) cm",
+      "(20.0 ± 0.3) cm",
+      "(4.0 ± 0.3) cm"
+    ],
+    "answer": "D",
+    "solution": "Difference = 12.0 − 8.0 = 4.0 cm.\nFor a sum or a difference, absolute uncertainties always add: 0.2 + 0.1 = 0.3 cm."
+  },
+  {
+    "id": "PHY-VM-2016",
+    "topic": "Vectors & Measurements",
+    "subtopic": "significant figures",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "How many significant figures are there in 0.004060?",
+    "options": [
+      "6",
+      "3",
+      "4",
+      "7"
+    ],
+    "answer": "C",
+    "solution": "Leading zeros only place the decimal point and do not count. The digits 4, 0, 6, 0 count (the middle zero and the trailing zero after the decimal point are significant).\nSo there are 4 significant figures."
+  },
+  {
+    "id": "PHY-VM-2017",
+    "topic": "Vectors & Measurements",
+    "subtopic": "vernier calipers",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "On a vernier caliper, 10 vernier divisions equal 9 main-scale divisions of 1 mm. The main scale reads 2.3 cm and the 6th vernier division lines up. What is the reading?",
+    "options": [
+      "2.30 cm",
+      "2.36 cm",
+      "2.306 cm",
+      "2.9 cm"
+    ],
+    "answer": "B",
+    "solution": "Least count = 1 MSD − 1 VSD = 1 mm − 0.9 mm = 0.1 mm = 0.01 cm.\nReading = 2.3 + 6 × 0.01 = 2.36 cm."
+  },
+  {
+    "id": "PHY-VM-2018",
+    "topic": "Vectors & Measurements",
+    "subtopic": "screw gauge",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A screw gauge has a pitch of 0.5 mm and 50 divisions on its circular scale. The linear scale shows 3 mm and the 20th circular division lines up. What is the reading?",
+    "options": [
+      "3.20 mm",
+      "3.10 mm",
+      "3.40 mm",
+      "4.0 mm"
+    ],
+    "answer": "A",
+    "solution": "Least count = pitch ÷ divisions = 0.5/50 = 0.01 mm.\nReading = 3 + 20 × 0.01 = 3.20 mm."
+  },
+  {
+    "id": "PHY-VM-2019",
+    "topic": "Vectors & Measurements",
+    "subtopic": "equilibrium of three forces",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A 10 kg mass hangs from two strings, each making 30° with the vertical, in equilibrium. What is the tension in each string? (g = 10 m/s²)",
+    "options": [
+      "50 N",
+      "100 N",
+      "200 N",
+      "100/√3 N ≈ 57.7 N"
+    ],
+    "answer": "D",
+    "solution": "Vertical balance: 2T cos 30° = mg = 100 N.\nT = 100/(2 × √3/2) = 100/√3 ≈ 57.7 N. The horizontal components cancel."
+  },
+  {
+    "id": "PHY-VM-2020",
+    "topic": "Vectors & Measurements",
+    "subtopic": "unit vectors",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "What is the unit vector along A = 6i − 8j?",
+    "options": [
+      "6i − 8j",
+      "0.8i − 0.6j",
+      "0.6i − 0.8j",
+      "(6i − 8j)/100"
+    ],
+    "answer": "C",
+    "solution": "|A| = √(36 + 64) = 10. Unit vector = A/|A| = 0.6i − 0.8j.\n(Its length is √(0.36 + 0.64) = 1 ✓.)"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "MATH-IC-1122": "Integration is linear: $\\int[f-g]\\,dx=\\int f\\,dx-\\int g\\,dx$ over the same limits.\nSo the answer is $8-3=5$.",
+  "MATH-IC-1127": "Swapping the limits of a definite integral changes its sign: $\\int_{7}^{1}f(x)dx=-\\int_{1}^{7}f(x)dx$.\nSo the answer is $-(3)=-3$.",
+  "MATH-IC-1136": "Adjacent intervals add: $\\int_{0}^{6}f\\,dx=\\int_{0}^{4}f\\,dx+\\int_{4}^{6}f\\,dx$.\nSo the answer is $4+3=7$.",
+  "MATH-IC-1141": "Swapping the limits of a definite integral changes its sign: $\\int_{5}^{0}f(x)dx=-\\int_{0}^{5}f(x)dx$.\nSo the answer is $-(3)=-3$.",
+  "MATH-IC-1142": "Integration is linear: $\\int[f-g]\\,dx=\\int f\\,dx-\\int g\\,dx$ over the same limits.\nSo the answer is $6-3=3$.",
+  "MATH-IC-1149": "Swapping the limits of a definite integral changes its sign: $\\int_{7}^{1}f(x)dx=-\\int_{1}^{7}f(x)dx$.\nSo the answer is $-(8)=-8$.",
+  "MATH-IC-1151": "Swapping the limits of a definite integral changes its sign: $\\int_{7}^{1}f(x)dx=-\\int_{1}^{7}f(x)dx$.\nSo the answer is $-(7)=-7$.",
+  "MATH-IC-1164": "Adjacent intervals add: $\\int_{6}^{8}f\\,dx=\\int_{6}^{7}f\\,dx+\\int_{7}^{8}f\\,dx$.\nSo the answer is $9+3=12$.",
+  "MATH-IC-1178": "Integration is linear: $\\int[f-g]\\,dx=\\int f\\,dx-\\int g\\,dx$ over the same limits.\nSo the answer is $7-7=0$."
+}

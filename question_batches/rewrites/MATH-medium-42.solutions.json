@@ -1,0 +1,15 @@
+{
+  "MATH-TR-1555": "Arc length uses the angle in radians: $30^\\circ=30\\times\\dfrac{\\pi}{180}=\\dfrac{\\pi}{6}$.\n$l=r\\theta=4\\times\\dfrac{\\pi}{6}=\\dfrac{2\\pi}{3}\\text{ cm}$.",
+  "MATH-TR-1557": "Law of sines: $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}$, so $b=\\dfrac{a\\sin B}{\\sin A}$.\n$b=\\dfrac{12\\times\\dfrac{\\sqrt{3}}{2}}{1}=6\\sqrt{3}\\text{ cm}$.",
+  "MATH-TR-1558": "Use the law of cosines for the angle: $\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}$.\n$\\cos C=\\dfrac{49+225-169}{2(7)(15)}=\\dfrac{105}{210}=\\dfrac{1}{2}$.\nSo $C=60^\\circ$.",
+  "MATH-TR-1560": "The ladder is the hypotenuse; the height up the wall is opposite the angle with the ground.\n$h=24\\sin60^\\circ=24\\times\\dfrac{\\sqrt{3}}{2}=12\\sqrt{3}\\text{ m}$.",
+  "MATH-TR-1568": "Two sides and the included angle are known, so use the law of cosines: $c^2=a^2+b^2-2ab\\cos C$.\n$c^2=121+144-2(11)(12)\\left(-\\dfrac{1}{2}\\right)=397$.\nSo $c=\\sqrt{397}\\text{ cm}$.",
+  "MATH-TR-1589": "Law of sines: $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}$, so $b=\\dfrac{a\\sin B}{\\sin A}$.\n$b=\\dfrac{6\\times\\dfrac{\\sqrt{2}}{2}}{\\dfrac{\\sqrt{3}}{2}}=2\\sqrt{6}\\text{ cm}$.",
+  "MATH-TR-1596": "Two sides and the included angle are known, so use the law of cosines: $c^2=a^2+b^2-2ab\\cos C$.\n$c^2=100+25-2(10)(5)\\left(0\\right)=125$.\nSo $c=5\\sqrt{5}\\text{ cm}$.",
+  "MATH-TR-1598": "Arc length uses the angle in radians: $135^\\circ=135\\times\\dfrac{\\pi}{180}=\\dfrac{3\\pi}{4}$.\n$l=r\\theta=17\\times\\dfrac{3\\pi}{4}=\\dfrac{51\\pi}{4}\\text{ cm}$.",
+  "MATH-TR-1601": "Use the law of cosines for the angle: $\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}$.\n$\\cos C=\\dfrac{25+144-169}{2(5)(12)}=\\dfrac{0}{120}=0$.\nSo $C=90^\\circ$.",
+  "MATH-TR-1608": "Arc length uses the angle in radians: $135^\\circ=135\\times\\dfrac{\\pi}{180}=\\dfrac{3\\pi}{4}$.\n$l=r\\theta=16\\times\\dfrac{3\\pi}{4}=12\\pi\\text{ cm}$.",
+  "MATH-TR-1619": "The pole, its shadow and the sun's ray form a right triangle, with the angle $30^\\circ$ at the tip of the shadow.\n$\\tan30^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{6}{\\tan30^\\circ}=\\dfrac{6}{\\dfrac{1}{\\sqrt{3}}}=6\\sqrt{3}\\text{ m}$.",
+  "MATH-TR-1628": "The height is opposite the angle and the distance is adjacent, so $\\tan60^\\circ=\\dfrac{h}{9}$.\n$h=9\\tan60^\\circ=9\\times\\sqrt{3}=9\\sqrt{3}\\text{ m}$.",
+  "MATH-TR-1630": "Convert the angle to radians: $60^\\circ=\\dfrac{\\pi}{3}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times225\\times\\dfrac{\\pi}{3}=\\dfrac{75\\pi}{2}\\text{ cm}^2$."
+}

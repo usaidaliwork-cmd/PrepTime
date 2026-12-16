@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-VM-1090",
+    "topic": "Vectors & Measurements",
+    "subtopic": "units and dimensions",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the pressure?",
+    "options": [
+      "P = FA",
+      "P = F/A",
+      "P = A/F",
+      "P = F/A²"
+    ],
+    "answer": "B",
+    "solution": "Pressure = P = F/A."
+  },
+  {
+    "id": "PHY-VM-1091",
+    "topic": "Vectors & Measurements",
+    "subtopic": "components",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A force of 50 N acts at 45° above the horizontal. What is its vertical component?",
+    "options": [
+      "50 N",
+      "25 N",
+      "70.7 N",
+      "35.4 N"
+    ],
+    "answer": "D",
+    "solution": "Fx = F cosθ, Fy = F sinθ; vertical component = 35.4 N."
+  },
+  {
+    "id": "PHY-VM-1094",
+    "topic": "Vectors & Measurements",
+    "subtopic": "combined uncertainty",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "The radius of a circle is measured as (4.0 ± 0.4) cm. What is the percentage uncertainty in its area?",
+    "options": [
+      "10%",
+      "20%",
+      "40%",
+      "9.5%"
+    ],
+    "answer": "B",
+    "solution": "A ∝ r², so %ΔA = 2 × %Δr = 20%."
+  },
+  {
+    "id": "PHY-VM-1095",
+    "topic": "Vectors & Measurements",
+    "subtopic": "screw gauge / vernier",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A screw gauge has a pitch of 0.5 mm and 50 divisions on its circular scale. The main scale reads 1.5 mm and the circular scale reading is 34. Assuming no zero error, what is the diameter of the wire?",
+    "options": [
+      "1.84 mm",
+      "1.67 mm",
+      "4.9 mm",
+      "1.5 mm"
+    ],
+    "answer": "A",
+    "solution": "Least count = pitch/divisions = 0.01 mm; reading = 1.5 + 34 × 0.01 = 1.840 mm."
+  },
+  {
+    "id": "PHY-VM-1096",
+    "topic": "Vectors & Measurements",
+    "subtopic": "units and dimensions",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the speed?",
+    "options": [
+      "speed = distance² / time",
+      "speed = distance / time",
+      "speed = time / distance",
+      "speed = distance × time"
+    ],
+    "answer": "B",
+    "solution": "Speed = speed = distance / time."
+  },
+  {
+    "id": "PHY-VM-1098",
+    "topic": "Vectors & Measurements",
+    "subtopic": "combined uncertainty",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A rectangle has length (8.0 ± 0.1) cm and width (10.0 ± 0.2) cm. What is the percentage uncertainty in its area?",
+    "options": [
+      "3.25%",
+      "0.75%",
+      "6.5%",
+      "2%"
+    ],
+    "answer": "A",
+    "solution": "Percentage errors add for a product: 1.25% + 2%."
+  },
+  {
+    "id": "PHY-VM-1103",
+    "topic": "Vectors & Measurements",
+    "subtopic": "units and dimensions",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the density?",
+    "options": [
+      "ρ = V/m",
+      "ρ = m/V",
+      "ρ = m/V²",
+      "ρ = mV"
+    ],
+    "answer": "B",
+    "solution": "Density = ρ = m/V."
+  },
+  {
+    "id": "PHY-VM-1106",
+    "topic": "Vectors & Measurements",
+    "subtopic": "units and dimensions",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the force?",
+    "options": [
+      "F = ma",
+      "F = mv",
+      "F = ma²",
+      "F = m/a"
+    ],
+    "answer": "A",
+    "solution": "Force = F = ma."
+  },
+  {
+    "id": "PHY-VM-1108",
+    "topic": "Vectors & Measurements",
+    "subtopic": "river crossing",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A boat heads straight across a 300 m wide river at 12 m/s relative to the water while the river flows at 9 m/s. How long does the crossing take?",
+    "options": [
+      "14.3 s",
+      "25 s",
+      "20 s",
+      "33.3 s"
+    ],
+    "answer": "B",
+    "solution": "Time = width / cross-stream speed = 300/12 = 25 s."
+  },
+  {
+    "id": "PHY-VM-1110",
+    "topic": "Vectors & Measurements",
+    "subtopic": "components",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A force of 10 N acts at 30° above the horizontal. What is its vertical component?",
+    "options": [
+      "5.77 N",
+      "5 N",
+      "8.66 N",
+      "10 N"
+    ],
+    "answer": "B",
+    "solution": "Fx = F cosθ, Fy = F sinθ; vertical component = 5 N."
+  },
+  {
+    "id": "PHY-VM-1112",
+    "topic": "Vectors & Measurements",
+    "subtopic": "resultant of perpendicular vectors",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Vector U has a magnitude of 9.0 m along the positive x-axis and vector V has a magnitude of 10.0 m along the positive y-axis. What is the magnitude of R = U + V?",
+    "options": [
+      "19.0 m",
+      "90.0 m",
+      "13.45 m",
+      "181.0 m"
+    ],
+    "answer": "C",
+    "solution": "R = √(9² + 10²) = 13.45 m."
+  },
+  {
+    "id": "PHY-VM-1116",
+    "topic": "Vectors & Measurements",
+    "subtopic": "simplest radical form",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A particle's position vector in a plane is r = (5i + 5j) m. What is the magnitude of this vector in simplest radical form?",
+    "options": [
+      "√10 m",
+      "5 m",
+      "10 m",
+      "5√2 m"
+    ],
+    "answer": "D",
+    "solution": "|r| = √(5²+5²) = √50 = 5√2 m."
+  },
+  {
+    "id": "PHY-WE-1011",
+    "topic": "Work, Energy & Power",
+    "subtopic": "energy conservation",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A small block slides from rest down a smooth curved track from a height of 20 m. What is its speed at the bottom? (Use g = 9.8 m/s².)",
+    "options": [
+      "14 m/s",
+      "9.9 m/s",
+      "19.8 m/s",
+      "392 m/s"
+    ],
+    "answer": "C",
+    "solution": "mgh = ½mv² ⇒ v = √(2gh) = 19.8 m/s."
+  },
+  {
+    "id": "PHY-WE-1012",
+    "topic": "Work, Energy & Power",
+    "subtopic": "power of pump",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A pump lifts 500 kg of water through a height of 5 m in 100 s. What is the minimum power required? (Use g = 9.8 m/s².)",
+    "options": [
+      "245 W",
+      "24500 W",
+      "122 W",
+      "490 W"
+    ],
+    "answer": "A",
+    "solution": "P = mgh/t = 245 W."
+  },
+  {
+    "id": "PHY-WE-1014",
+    "topic": "Work, Energy & Power",
+    "subtopic": "spring energy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 1 kg block on a smooth horizontal surface is pushed against a spring (k = 50 N/m) compressing it by 0.2 m and then released. What is the block's speed as it leaves the spring?",
+    "options": [
+      "1.41 m/s",
+      "10 m/s",
+      "0.0283 m/s",
+      "2.83 m/s"
+    ],
+    "answer": "A",
+    "solution": "½kx² = ½mv² ⇒ v = x√(k/m) = 1.41 m/s."
+  },
+  {
+    "id": "PHY-WE-1023",
+    "topic": "Work, Energy & Power",
+    "subtopic": "energy conservation",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A small block slides from rest down a smooth curved track from a height of 45 m. What is its speed at the bottom? (Use g = 9.8 m/s².)",
+    "options": [
+      "882 m/s",
+      "21 m/s",
+      "29.7 m/s",
+      "441 m/s"
+    ],
+    "answer": "C",
+    "solution": "mgh = ½mv² ⇒ v = √(2gh) = 29.7 m/s."
+  },
+  {
+    "id": "PHY-WE-1026",
+    "topic": "Work, Energy & Power",
+    "subtopic": "efficiency",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A motor with an efficiency of 90% consumes 800 W of electrical power. What is its useful output power?",
+    "options": [
+      "720 W",
+      "80 W",
+      "8.89 W",
+      "1520 W"
+    ],
+    "answer": "A",
+    "solution": "Output = efficiency × input = 720 W."
+  },
+  {
+    "id": "PHY-WE-1028",
+    "topic": "Work, Energy & Power",
+    "subtopic": "energy conservation",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A ball is thrown vertically upward at 20 m/s. Using energy conservation, find the maximum height it reaches. (Use g = 9.8 m/s².)",
+    "options": [
+      "10.2 m",
+      "40.8 m",
+      "1960 m",
+      "20.4 m"
+    ],
+    "answer": "D",
+    "solution": "½mv² = mgH ⇒ H = v²/2g = 20.4 m."
+  },
+  {
+    "id": "PHY-WE-1029",
+    "topic": "Work, Energy & Power",
+    "subtopic": "efficiency",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A machine takes in 100 W of power and delivers 90 W of useful power. What is its efficiency?",
+    "options": [
+      "10%",
+      "111%",
+      "45%",
+      "90%"
+    ],
+    "answer": "D",
+    "solution": "Efficiency = output/input × 100 = 90%."
+  },
+  {
+    "id": "PHY-WE-1030",
+    "topic": "Work, Energy & Power",
+    "subtopic": "power of pump",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A pump lifts 100 kg of water through a height of 5 m in 20 s. What is the minimum power required? (Use g = 9.8 m/s².)",
+    "options": [
+      "3920 W",
+      "245 W",
+      "25 W",
+      "4900 W"
+    ],
+    "answer": "B",
+    "solution": "P = mgh/t = 245 W."
+  },
+  {
+    "id": "PHY-WE-1032",
+    "topic": "Work, Energy & Power",
+    "subtopic": "spring energy",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A spring of force constant 200 N/m is compressed by 0.05 m. How much elastic potential energy is stored in it?",
+    "options": [
+      "0.125 J",
+      "0.5 J",
+      "5 J",
+      "0.25 J"
+    ],
+    "answer": "D",
+    "solution": "U = ½kx² = ½×200×0.05² = 0.25 J."
+  },
+  {
+    "id": "PHY-WE-1033",
+    "topic": "Work, Energy & Power",
+    "subtopic": "work-energy theorem",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 5 kg body moving at 30 m/s is brought to rest over a distance of 2 m by a constant force. What is the magnitude of this force?",
+    "options": [
+      "75 N",
+      "562 N",
+      "1120 N",
+      "2250 N"
+    ],
+    "answer": "C",
+    "solution": "Work-energy theorem: F×d = ½mv² ⇒ F = 1120 N."
+  },
+  {
+    "id": "PHY-WE-1037",
+    "topic": "Work, Energy & Power",
+    "subtopic": "energy conservation",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A ball is thrown vertically upward at 8 m/s. Using energy conservation, find the maximum height it reaches. (Use g = 9.8 m/s².)",
+    "options": [
+      "3.27 m",
+      "314 m",
+      "0.816 m",
+      "1.63 m"
+    ],
+    "answer": "A",
+    "solution": "½mv² = mgH ⇒ H = v²/2g = 3.27 m."
+  },
+  {
+    "id": "PHY-WE-1040",
+    "topic": "Work, Energy & Power",
+    "subtopic": "energy quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the kinetic energy?",
+    "options": [
+      "KE = ½mv²",
+      "KE = ½mv",
+      "KE = mv²",
+      "KE = ½m²v"
+    ],
+    "answer": "A",
+    "solution": "Kinetic energy = KE = ½mv²."
+  },
+  {
+    "id": "PHY-WE-1049",
+    "topic": "Work, Energy & Power",
+    "subtopic": "work from F-x graph",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A force increases uniformly from 0 to 40 N over the first 2 m of displacement and then stays at 40 N for the next 2 m. What is the total work done?",
+    "options": [
+      "40 J",
+      "80 J",
+      "160 J",
+      "120 J"
+    ],
+    "answer": "D",
+    "solution": "Area = ½×2×40 + 40×2 = 120 J."
+  }
+]

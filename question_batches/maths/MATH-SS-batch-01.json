@@ -1,0 +1,450 @@
+[
+  {
+    "id": "MATH-SS-2001",
+    "topic": "Sequences & Series",
+    "subtopic": "nth term of an AP",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "Find the 20th term of the arithmetic sequence $3, 7, 11, 15, \\ldots$",
+    "options": [
+      "$83$",
+      "$79$",
+      "$80$",
+      "$76$"
+    ],
+    "answer": "B",
+    "solution": "$a_n=a+(n-1)d$ with $a=3$, $d=4$.\n$a_{20}=3+19\\times4=79$. ($83$ uses $20d$ instead of $19d$.)"
+  },
+  {
+    "id": "MATH-SS-2002",
+    "topic": "Sequences & Series",
+    "subtopic": "Sum of an AP",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Find the sum of the first 20 terms of $3, 7, 11, 15, \\ldots$",
+    "options": [
+      "$820$",
+      "$790$",
+      "$1640$",
+      "$800$"
+    ],
+    "answer": "A",
+    "solution": "$S_n=\\dfrac{n}{2}\\left[2a+(n-1)d\\right]=\\dfrac{20}{2}\\left[6+19\\times4\\right]=10\\times82=820$."
+  },
+  {
+    "id": "MATH-SS-2003",
+    "topic": "Sequences & Series",
+    "subtopic": "AP from two terms",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "The 5th term of an arithmetic sequence is $17$ and its 10th term is $32$. Find its 20th term.",
+    "options": [
+      "$64$",
+      "$59$",
+      "$47$",
+      "$62$"
+    ],
+    "answer": "D",
+    "solution": "$a_{10}-a_5=5d=32-17=15$, so $d=3$.\n$a=a_5-4d=17-12=5$, and $a_{20}=5+19\\times3=62$."
+  },
+  {
+    "id": "MATH-SS-2004",
+    "topic": "Sequences & Series",
+    "subtopic": "Number of terms",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "How many terms are there in the sequence $5, 8, 11, \\ldots, 98$?",
+    "options": [
+      "$31$",
+      "$33$",
+      "$32$",
+      "$30$"
+    ],
+    "answer": "C",
+    "solution": "$98=5+(n-1)\\times3$, so $(n-1)=31$ and $n=32$.\n($31$ forgets to add the first term.)"
+  },
+  {
+    "id": "MATH-SS-2005",
+    "topic": "Sequences & Series",
+    "subtopic": "Sum of multiples",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the sum of all two-digit numbers that are multiples of 7.",
+    "options": [
+      "$735$",
+      "$728$",
+      "$700$",
+      "$630$"
+    ],
+    "answer": "B",
+    "solution": "They are $14, 21, \\ldots, 98$: an AP with $a=14$, $d=7$, $n=\\dfrac{98-14}{7}+1=13$.\nSum $=\\dfrac{13}{2}(14+98)=13\\times56=728$."
+  },
+  {
+    "id": "MATH-SS-2006",
+    "topic": "Sequences & Series",
+    "subtopic": "Arithmetic mean",
+    "difficulty": "easy",
+    "style": "Formula application",
+    "question": "Find the arithmetic mean of $4$ and $16$.",
+    "options": [
+      "$10$",
+      "$8$",
+      "$6.4$",
+      "$12$"
+    ],
+    "answer": "A",
+    "solution": "$A=\\dfrac{a+b}{2}=\\dfrac{4+16}{2}=10$.\n($8$ is the geometric mean and $6.4$ the harmonic mean.)"
+  },
+  {
+    "id": "MATH-SS-2007",
+    "topic": "Sequences & Series",
+    "subtopic": "Geometric mean",
+    "difficulty": "easy",
+    "style": "Formula application",
+    "question": "Find the positive geometric mean of $4$ and $16$.",
+    "options": [
+      "$10$",
+      "$6.4$",
+      "$64$",
+      "$8$"
+    ],
+    "answer": "D",
+    "solution": "$G=\\sqrt{ab}=\\sqrt{4\\times16}=\\sqrt{64}=8$.\n(Check: $4, 8, 16$ is a GP with ratio $2$.)"
+  },
+  {
+    "id": "MATH-SS-2008",
+    "topic": "Sequences & Series",
+    "subtopic": "Harmonic mean",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "Find the harmonic mean of $4$ and $16$.",
+    "options": [
+      "$10$",
+      "$8$",
+      "$6.4$",
+      "$5$"
+    ],
+    "answer": "C",
+    "solution": "$H=\\dfrac{2ab}{a+b}=\\dfrac{2\\times4\\times16}{20}=\\dfrac{128}{20}=6.4$."
+  },
+  {
+    "id": "MATH-SS-2009",
+    "topic": "Sequences & Series",
+    "subtopic": "Relation between means",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "$A$, $G$ and $H$ are the arithmetic, geometric and harmonic means of two different positive numbers. Which statement is true?",
+    "options": [
+      "$G^2=AH$ and $H>G>A$",
+      "$G^2=AH$ and $A>G>H$",
+      "$A^2=GH$ and $A>G>H$",
+      "$A=G=H$"
+    ],
+    "answer": "B",
+    "solution": "$AH=\\dfrac{a+b}{2}\\cdot\\dfrac{2ab}{a+b}=ab=G^2$.\nFor different positive numbers $A>G>H$. (Check with $4, 16$: $10>8>6.4$ and $10\\times6.4=64=8^2$ ✓.)"
+  },
+  {
+    "id": "MATH-SS-2010",
+    "topic": "Sequences & Series",
+    "subtopic": "nth term of a GP",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Find the 6th term of the geometric sequence $2, 6, 18, \\ldots$",
+    "options": [
+      "$486$",
+      "$1458$",
+      "$162$",
+      "$36$"
+    ],
+    "answer": "A",
+    "solution": "$a_n=ar^{n-1}$ with $a=2$, $r=3$.\n$a_6=2\\times3^5=2\\times243=486$. ($1458$ uses $3^6$.)"
+  },
+  {
+    "id": "MATH-SS-2011",
+    "topic": "Sequences & Series",
+    "subtopic": "Sum of a GP",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Find $1+2+4+8+\\cdots+2^9$.",
+    "options": [
+      "$1024$",
+      "$511$",
+      "$2047$",
+      "$1023$"
+    ],
+    "answer": "D",
+    "solution": "A GP with $a=1$, $r=2$ and $10$ terms ($2^0$ to $2^9$).\n$S=\\dfrac{2^{10}-1}{2-1}=1023$."
+  },
+  {
+    "id": "MATH-SS-2012",
+    "topic": "Sequences & Series",
+    "subtopic": "Infinite GP",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "Find the sum to infinity of $8+4+2+1+\\cdots$",
+    "options": [
+      "$15$",
+      "$\\infty$",
+      "$16$",
+      "$12$"
+    ],
+    "answer": "C",
+    "solution": "$|r|=\\dfrac12<1$, so $S_\\infty=\\dfrac{a}{1-r}=\\dfrac{8}{1/2}=16$."
+  },
+  {
+    "id": "MATH-SS-2013",
+    "topic": "Sequences & Series",
+    "subtopic": "Recurring decimals",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Write the recurring decimal $0.\\overline{36}=0.363636\\ldots$ as a fraction in lowest terms.",
+    "options": [
+      "$\\dfrac{9}{25}$",
+      "$\\dfrac{4}{11}$",
+      "$\\dfrac{36}{100}$",
+      "$\\dfrac{12}{33}$"
+    ],
+    "answer": "B",
+    "solution": "$0.3636\\ldots=\\dfrac{36}{100}+\\dfrac{36}{100^2}+\\cdots$, an infinite GP with $r=\\dfrac{1}{100}$.\nSum $=\\dfrac{36/100}{1-1/100}=\\dfrac{36}{99}=\\dfrac{4}{11}$. ($\\dfrac{12}{33}$ is equal but not in lowest terms.)"
+  },
+  {
+    "id": "MATH-SS-2014",
+    "topic": "Sequences & Series",
+    "subtopic": "Infinite GP",
+    "difficulty": "hard",
+    "style": "Reverse / find the parameter",
+    "question": "An infinite geometric series has first term $8$ and sum $12$. Find its common ratio.",
+    "options": [
+      "$\\dfrac13$",
+      "$\\dfrac23$",
+      "$\\dfrac12$",
+      "$\\dfrac32$"
+    ],
+    "answer": "A",
+    "solution": "$\\dfrac{a}{1-r}=12$ ⇒ $\\dfrac{8}{1-r}=12$ ⇒ $1-r=\\dfrac23$ ⇒ $r=\\dfrac13$."
+  },
+  {
+    "id": "MATH-SS-2015",
+    "topic": "Sequences & Series",
+    "subtopic": "Three numbers in AP",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Three numbers in arithmetic progression have sum $15$ and product $80$. What is the largest of them?",
+    "options": [
+      "$10$",
+      "$5$",
+      "$7$",
+      "$8$"
+    ],
+    "answer": "D",
+    "solution": "Take them as $a-d$, $a$, $a+d$. Sum $3a=15$, so $a=5$.\nProduct $5(25-d^2)=80$ ⇒ $d^2=9$ ⇒ $d=\\pm3$. The numbers are $2, 5, 8$; the largest is $8$."
+  },
+  {
+    "id": "MATH-SS-2016",
+    "topic": "Sequences & Series",
+    "subtopic": "Three numbers in GP",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "Three real numbers in geometric progression have product $216$. What is the middle number?",
+    "options": [
+      "$72$",
+      "$36$",
+      "$6$",
+      "$3$"
+    ],
+    "answer": "C",
+    "solution": "Take them as $\\dfrac{a}{r}$, $a$, $ar$. Their product is $a^3=216$, so $a=6$, whatever $r$ is."
+  },
+  {
+    "id": "MATH-SS-2017",
+    "topic": "Sequences & Series",
+    "subtopic": "Sum of natural numbers",
+    "difficulty": "easy",
+    "style": "Formula application",
+    "question": "Find $1+2+3+\\cdots+50$.",
+    "options": [
+      "$1250$",
+      "$1275$",
+      "$2550$",
+      "$1225$"
+    ],
+    "answer": "B",
+    "solution": "$\\sum_{k=1}^{n}k=\\dfrac{n(n+1)}{2}=\\dfrac{50\\times51}{2}=1275$."
+  },
+  {
+    "id": "MATH-SS-2018",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\displaystyle\\sum_{k=1}^{10}(2k+1)$.",
+    "options": [
+      "$120$",
+      "$110$",
+      "$111$",
+      "$65$"
+    ],
+    "answer": "A",
+    "solution": "Split it: $2\\sum k+\\sum1=2\\times55+10=120$.\n($111$ adds the $1$ only once instead of ten times.)"
+  },
+  {
+    "id": "MATH-SS-2019",
+    "topic": "Sequences & Series",
+    "subtopic": "Sum of products",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find $1\\cdot2+2\\cdot3+3\\cdot4+4\\cdot5+5\\cdot6$.",
+    "options": [
+      "$55$",
+      "$90$",
+      "$112$",
+      "$70$"
+    ],
+    "answer": "D",
+    "solution": "$\\sum k(k+1)=\\sum k^2+\\sum k=\\dfrac{n(n+1)(2n+1)}{6}+\\dfrac{n(n+1)}{2}=\\dfrac{n(n+1)(n+2)}{3}$.\nFor $n=5$: $\\dfrac{5\\cdot6\\cdot7}{3}=70$. (Directly: $2+6+12+20+30=70$ ✓.)"
+  },
+  {
+    "id": "MATH-SS-2020",
+    "topic": "Sequences & Series",
+    "subtopic": "Telescoping series",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Evaluate $\\dfrac{1}{1\\cdot2}+\\dfrac{1}{2\\cdot3}+\\dfrac{1}{3\\cdot4}+\\cdots+\\dfrac{1}{99\\cdot100}$.",
+    "options": [
+      "$1$",
+      "$\\dfrac{1}{100}$",
+      "$\\dfrac{99}{100}$",
+      "$\\dfrac{100}{99}$"
+    ],
+    "answer": "C",
+    "solution": "Each term splits: $\\dfrac{1}{k(k+1)}=\\dfrac1k-\\dfrac{1}{k+1}$.\nThe sum telescopes: $\\left(1-\\dfrac12\\right)+\\left(\\dfrac12-\\dfrac13\\right)+\\cdots+\\left(\\dfrac{1}{99}-\\dfrac{1}{100}\\right)=1-\\dfrac{1}{100}=\\dfrac{99}{100}$."
+  },
+  {
+    "id": "MATH-SS-2021",
+    "topic": "Sequences & Series",
+    "subtopic": "Condition for an AP",
+    "difficulty": "medium",
+    "style": "Reverse / find the parameter",
+    "question": "Find $x$ if $x+1$, $3x$ and $4x+2$ are consecutive terms of an arithmetic progression.",
+    "options": [
+      "$1$",
+      "$3$",
+      "$-3$",
+      "$2$"
+    ],
+    "answer": "B",
+    "solution": "For an AP the middle term is the average: $2(3x)=(x+1)+(4x+2)$.\n$6x=5x+3$, so $x=3$. (Check: $4, 9, 14$ ✓.)"
+  },
+  {
+    "id": "MATH-SS-2022",
+    "topic": "Sequences & Series",
+    "subtopic": "Condition for a GP",
+    "difficulty": "hard",
+    "style": "Reverse / find the parameter",
+    "question": "Find $k$ if $k$, $2k+2$ and $3k+3$ are consecutive terms of a geometric progression (with $k\\ne-1$).",
+    "options": [
+      "$-4$",
+      "$4$",
+      "$-1$",
+      "$1$"
+    ],
+    "answer": "A",
+    "solution": "For a GP: (middle)$^2$ = product of the outer terms: $(2k+2)^2=k(3k+3)$.\n$4(k+1)^2=3k(k+1)$; divide by $k+1\\ne0$: $4k+4=3k$, so $k=-4$.\nCheck: $-4, -6, -9$ has ratio $\\dfrac32$ ✓."
+  },
+  {
+    "id": "MATH-SS-2023",
+    "topic": "Sequences & Series",
+    "subtopic": "Harmonic progression",
+    "difficulty": "medium",
+    "style": "Pattern recognition",
+    "question": "What is the next term of the harmonic progression $\\dfrac12, \\dfrac14, \\dfrac16, \\ldots$?",
+    "options": [
+      "$\\dfrac{1}{12}$",
+      "$\\dfrac{1}{10}$",
+      "$\\dfrac{1}{36}$",
+      "$\\dfrac18$"
+    ],
+    "answer": "D",
+    "solution": "A harmonic progression is one whose reciprocals form an AP.\nReciprocals $2, 4, 6$ continue with $8$, so the next term is $\\dfrac18$."
+  },
+  {
+    "id": "MATH-SS-2024",
+    "topic": "Sequences & Series",
+    "subtopic": "Harmonic progression",
+    "difficulty": "medium",
+    "style": "Pattern recognition",
+    "question": "The $n$th term of the harmonic progression $1, \\dfrac13, \\dfrac15, \\dfrac17, \\ldots$ is",
+    "options": [
+      "$\\dfrac{1}{2n+1}$",
+      "$\\dfrac{1}{n+2}$",
+      "$\\dfrac{1}{2n-1}$",
+      "$2n-1$"
+    ],
+    "answer": "C",
+    "solution": "The reciprocals $1, 3, 5, 7, \\ldots$ form an AP with $n$th term $2n-1$.\nSo the $n$th term of the HP is $\\dfrac{1}{2n-1}$. ($2n-1$ forgets to take the reciprocal back.)"
+  },
+  {
+    "id": "MATH-SS-2025",
+    "topic": "Sequences & Series",
+    "subtopic": "Sum of an AP",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "An arithmetic series has 17 terms. Its first term is 2 and its last term is 50. Find its sum.",
+    "options": [
+      "$884$",
+      "$442$",
+      "$416$",
+      "$468$"
+    ],
+    "answer": "B",
+    "solution": "$S_n=\\dfrac{n}{2}(\\text{first}+\\text{last})=\\dfrac{17}{2}(2+50)=17\\times26=442$."
+  },
+  {
+    "id": "MATH-SS-2026",
+    "topic": "Sequences & Series",
+    "subtopic": "GP from two terms",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "The 4th term of a geometric progression is $24$ and its 7th term is $192$. Find its first term.",
+    "options": [
+      "$3$",
+      "$6$",
+      "$2$",
+      "$12$"
+    ],
+    "answer": "A",
+    "solution": "$\\dfrac{a_7}{a_4}=r^3=\\dfrac{192}{24}=8$, so $r=2$.\n$a_4=ar^3$ ⇒ $24=8a$ ⇒ $a=3$."
+  },
+  {
+    "id": "MATH-SS-2027",
+    "topic": "Sequences & Series",
+    "subtopic": "Number of terms of a GP",
+    "difficulty": "hard",
+    "style": "Reverse / find the parameter",
+    "question": "How many terms of the series $3+6+12+24+\\cdots$ must be added to get $765$?",
+    "options": [
+      "$7$",
+      "$9$",
+      "$255$",
+      "$8$"
+    ],
+    "answer": "D",
+    "solution": "$S_n=\\dfrac{3(2^n-1)}{2-1}=765$, so $2^n-1=255$ and $2^n=256=2^8$.\n$n=8$."
+  },
+  {
+    "id": "MATH-SS-2028",
+    "topic": "Sequences & Series",
+    "subtopic": "Infinite GP",
+    "difficulty": "hard",
+    "style": "Formula application",
+    "question": "Find the sum to infinity of $1-\\dfrac12+\\dfrac14-\\dfrac18+\\cdots$",
+    "options": [
+      "$2$",
+      "$\\dfrac12$",
+      "$\\dfrac23$",
+      "$\\dfrac43$"
+    ],
+    "answer": "C",
+    "solution": "A GP with $a=1$ and $r=-\\dfrac12$ (the signs alternate).\n$S_\\infty=\\dfrac{1}{1-(-1/2)}=\\dfrac{1}{3/2}=\\dfrac23$. ($2$ ignores the minus signs.)"
+  }
+]

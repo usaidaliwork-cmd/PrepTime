@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-ES-1009",
+    "topic": "Electrostatics",
+    "subtopic": "Gauss's law",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the net electric flux through a closed surface enclosing a charge of 8 µC? (ε₀ = 8.85 × 10⁻¹² C²/N·m².)",
+    "options": [
+      "9.04×10⁵ N·m²/C",
+      "7.2×10⁴ N·m²/C",
+      "1.11×10⁻⁶ N·m²/C",
+      "1.14×10⁷ N·m²/C"
+    ],
+    "answer": "A",
+    "solution": "Φ = Q/ε₀ = 9.04×10⁵ N·m²/C."
+  },
+  {
+    "id": "PHY-ES-1012",
+    "topic": "Electrostatics",
+    "subtopic": "electric potential",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How much work is needed to move a 1 µC charge through a potential difference of 50 V?",
+    "options": [
+      "5.0×10¹ J",
+      "5.0×10⁷ J",
+      "5.0×10⁻⁸ J",
+      "5.0×10⁻⁵ J"
+    ],
+    "answer": "D",
+    "solution": "W = qΔV = 1×10⁻⁶×50 = 5.0×10⁻⁵ J."
+  },
+  {
+    "id": "PHY-ES-1016",
+    "topic": "Electrostatics",
+    "subtopic": "applied electrostatics",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A photocopier drum is charged and then toner particles stick to it. This works because",
+    "options": [
+      "the drum is magnetic",
+      "like charges attract",
+      "toner is radioactive",
+      "oppositely charged bodies attract"
+    ],
+    "answer": "D",
+    "solution": "Standard result: the correct option is oppositely charged bodies attract."
+  },
+  {
+    "id": "PHY-ES-1017",
+    "topic": "Electrostatics",
+    "subtopic": "Gauss's law",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the net electric flux through a closed surface enclosing a charge of 3 µC? (ε₀ = 8.85 × 10⁻¹² C²/N·m².)",
+    "options": [
+      "3.39×10⁵ N·m²/C",
+      "2.65×10⁻¹⁷ N·m²/C",
+      "2.95×10⁻⁶ N·m²/C",
+      "4.26×10⁶ N·m²/C"
+    ],
+    "answer": "A",
+    "solution": "Φ = Q/ε₀ = 3.39×10⁵ N·m²/C."
+  },
+  {
+    "id": "PHY-ES-1024",
+    "topic": "Electrostatics",
+    "subtopic": "Gauss's law",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the net electric flux through a closed surface enclosing a charge of 10 µC? (ε₀ = 8.85 × 10⁻¹² C²/N·m².)",
+    "options": [
+      "8.85×10⁻¹⁷ N·m²/C",
+      "8.85×10⁻⁷ N·m²/C",
+      "1.13×10⁶ N·m²/C",
+      "9.0×10⁴ N·m²/C"
+    ],
+    "answer": "C",
+    "solution": "Φ = Q/ε₀ = 1.13×10⁶ N·m²/C."
+  },
+  {
+    "id": "PHY-ES-1032",
+    "topic": "Electrostatics",
+    "subtopic": "electrostatic quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "What are the dimensions of electric charge?",
+    "options": [
+      "MLT⁻³A⁻¹",
+      "AT",
+      "M⁻¹L⁻²T⁴A²",
+      "M⁻¹L⁻³T⁴A²"
+    ],
+    "answer": "B",
+    "solution": "Dimensions of electric charge: AT."
+  },
+  {
+    "id": "PHY-ES-1036",
+    "topic": "Electrostatics",
+    "subtopic": "applied electrostatics",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A balloon rubbed on hair sticks to a wall. This is best explained by",
+    "options": [
+      "gravity",
+      "magnetism",
+      "induced charges on the wall surface",
+      "the nuclear force"
+    ],
+    "answer": "C",
+    "solution": "The charged balloon polarises the neutral wall, attracting it."
+  },
+  {
+    "id": "PHY-ES-1048",
+    "topic": "Electrostatics",
+    "subtopic": "applied electrostatics",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A camera flash stores energy in a capacitor. Doubling the voltage across the capacitor makes the stored energy",
+    "options": [
+      "four times larger",
+      "twice as large",
+      "unchanged",
+      "half as large"
+    ],
+    "answer": "A",
+    "solution": "Standard result: the correct option is four times larger."
+  },
+  {
+    "id": "PHY-ES-1049",
+    "topic": "Electrostatics",
+    "subtopic": "capacitor",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An air capacitor of 1 µF is completely filled with a dielectric of dielectric constant 4. What is the new capacitance?",
+    "options": [
+      "4 µF",
+      "16 µF",
+      "0.25 µF",
+      "1 µF"
+    ],
+    "answer": "A",
+    "solution": "C' = KC = 4 µF."
+  },
+  {
+    "id": "PHY-ES-1052",
+    "topic": "Electrostatics",
+    "subtopic": "capacitor",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An air capacitor of 2 µF is completely filled with a dielectric of dielectric constant 3. What is the new capacitance?",
+    "options": [
+      "5 µF",
+      "6 µF",
+      "0.667 µF",
+      "18 µF"
+    ],
+    "answer": "B",
+    "solution": "C' = KC = 6 µF."
+  },
+  {
+    "id": "PHY-ES-1053",
+    "topic": "Electrostatics",
+    "subtopic": "capacitor",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Capacitors of 2 µF and 3 µF are connected in series. What is the equivalent capacitance?",
+    "options": [
+      "2.5 µF",
+      "5 µF",
+      "1.2 µF",
+      "1 µF"
+    ],
+    "answer": "C",
+    "solution": "1/C = 1/C₁ + 1/C₂ ⇒ C = 1.2 µF."
+  },
+  {
+    "id": "PHY-ES-1060",
+    "topic": "Electrostatics",
+    "subtopic": "electric potential",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the electric potential at a distance of 0.5 m from a point charge of 5 µC? (k = 9.0 × 10⁹ N·m²/C².)",
+    "options": [
+      "90000 V",
+      "60000 V",
+      "180000 V",
+      "45000 V"
+    ],
+    "answer": "A",
+    "solution": "V = kq/r = 90000 V."
+  },
+  {
+    "id": "PHY-ES-1063",
+    "topic": "Electrostatics",
+    "subtopic": "electric potential",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the electric potential at a distance of 0.2 m from a point charge of 2 µC? (k = 9.0 × 10⁹ N·m²/C².)",
+    "options": [
+      "45000 V",
+      "180000 V",
+      "90000 V",
+      "450000 V"
+    ],
+    "answer": "C",
+    "solution": "V = kq/r = 90000 V."
+  },
+  {
+    "id": "PHY-ES-1064",
+    "topic": "Electrostatics",
+    "subtopic": "electric potential",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "What is the electric potential at a distance of 2 m from a point charge of 2 µC? (k = 9.0 × 10⁹ N·m²/C².)",
+    "options": [
+      "9000 V",
+      "18000 V",
+      "90000 V",
+      "4500 V"
+    ],
+    "answer": "A",
+    "solution": "V = kq/r = 9000 V."
+  },
+  {
+    "id": "PHY-ES-1067",
+    "topic": "Electrostatics",
+    "subtopic": "applied numeric electrostatics",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A van de Graaff generator's metal dome of radius 0.3 m is charged to +3.0×10⁻⁶ C. The potential at its surface is (k = 9.0×10⁹ N·m²/C²)",
+    "options": [
+      "9.0×10⁴ V",
+      "2.7×10⁴ V",
+      "9.0×10³ V",
+      "9.0×10⁵ V"
+    ],
+    "answer": "A",
+    "solution": "V = kQ/R = 9×10⁹×3×10⁻⁶/0.3 = 9×10⁴ V."
+  },
+  {
+    "id": "PHY-ES-1073",
+    "topic": "Electrostatics",
+    "subtopic": "applied electrostatics",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "A charged capacitor is connected across a battery and its plate separation is halved. The stored charge",
+    "options": [
+      "becomes zero",
+      "remains the same",
+      "halves",
+      "doubles"
+    ],
+    "answer": "D",
+    "solution": "Standard result: the correct option is doubles."
+  },
+  {
+    "id": "PHY-ES-1077",
+    "topic": "Electrostatics",
+    "subtopic": "Coulomb's law",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Two point charges of 6 µC and 10 µC are placed 2 cm apart in vacuum. What is the magnitude of the force between them? (k = 9.0 × 10⁹ N·m²/C².)",
+    "options": [
+      "27 N",
+      "2700 N",
+      "337 N",
+      "1350 N"
+    ],
+    "answer": "D",
+    "solution": "F = kq₁q₂/r² = 9×10⁹×6×10⁻⁶×10×10⁻⁶/(2×10⁻²)² = 1350 N."
+  },
+  {
+    "id": "PHY-ES-1080",
+    "topic": "Electrostatics",
+    "subtopic": "electrostatic quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the electric field strength?",
+    "options": [
+      "E = F/q",
+      "E = Fq",
+      "E = q/F",
+      "E = F/q²"
+    ],
+    "answer": "A",
+    "solution": "Electric field strength = E = F/q."
+  },
+  {
+    "id": "PHY-ES-1081",
+    "topic": "Electrostatics",
+    "subtopic": "Coulomb's law",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Two point charges of 1 µC and 2 µC are placed 10 cm apart in vacuum. What is the magnitude of the force between them? (k = 9.0 × 10⁹ N·m²/C².)",
+    "options": [
+      "7.2 N",
+      "1.8 N",
+      "0.18 N",
+      "0.45 N"
+    ],
+    "answer": "B",
+    "solution": "F = kq₁q₂/r² = 9×10⁹×1×10⁻⁶×2×10⁻⁶/(10×10⁻²)² = 1.8 N."
+  },
+  {
+    "id": "PHY-ES-1088",
+    "topic": "Electrostatics",
+    "subtopic": "capacitor",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A parallel-plate capacitor has plates of area 0.01 m² separated by 0.001 m in air. What is its capacitance? (ε₀ = 8.85 × 10⁻¹² C²/N·m².)",
+    "options": [
+      "8.85×10⁻¹² F",
+      "8.85×10⁻¹⁰ F",
+      "8.85×10⁻¹¹ F",
+      "8.85×10⁻¹⁷ F"
+    ],
+    "answer": "C",
+    "solution": "C = ε₀A/d = 8.85×10⁻¹¹ F."
+  },
+  {
+    "id": "PHY-ES-1092",
+    "topic": "Electrostatics",
+    "subtopic": "electrostatic quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the energy stored in a capacitor?",
+    "options": [
+      "U = ½C²V",
+      "U = ½CV²",
+      "U = CV²",
+      "U = ½CV"
+    ],
+    "answer": "B",
+    "solution": "Energy stored in a capacitor = U = ½CV²."
+  },
+  {
+    "id": "PHY-ES-1093",
+    "topic": "Electrostatics",
+    "subtopic": "electrostatic quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the electric potential?",
+    "options": [
+      "V = Wq",
+      "V = W/q",
+      "V = W/q²",
+      "V = q/W"
+    ],
+    "answer": "B",
+    "solution": "Electric potential = V = W/q."
+  },
+  {
+    "id": "PHY-ES-1095",
+    "topic": "Electrostatics",
+    "subtopic": "electrostatic quantities",
+    "difficulty": "medium",
+    "style": "Formula / expression",
+    "question": "Which expression correctly gives the capacitance?",
+    "options": [
+      "C = V/Q",
+      "C = QV",
+      "C = Q/V²",
+      "C = Q/V"
+    ],
+    "answer": "D",
+    "solution": "Capacitance = C = Q/V."
+  },
+  {
+    "id": "PHY-ES-1097",
+    "topic": "Electrostatics",
+    "subtopic": "applied electrostatics",
+    "difficulty": "medium",
+    "style": "Applied / scenario",
+    "question": "Two charges repel each other with a force F. If the distance between them is tripled, the force becomes",
+    "options": [
+      "F/9",
+      "3F",
+      "9F",
+      "F/3"
+    ],
+    "answer": "A",
+    "solution": "Standard result: the correct option is F/9."
+  },
+  {
+    "id": "PHY-ES-1099",
+    "topic": "Electrostatics",
+    "subtopic": "capacitor",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A parallel-plate capacitor has plates of area 0.1 m² separated by 0.005 m in air. What is its capacitance? (ε₀ = 8.85 × 10⁻¹² C²/N·m².)",
+    "options": [
+      "2.26×10¹² F",
+      "4.42×10⁻¹³ F",
+      "1.77×10⁻⁹ F",
+      "1.77×10⁻¹⁰ F"
+    ],
+    "answer": "D",
+    "solution": "C = ε₀A/d = 1.77×10⁻¹⁰ F."
+  }
+]

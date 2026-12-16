@@ -1,0 +1,98 @@
+[
+  {
+    "id": "MATH-NS-1120",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=\\dfrac{ab}{5}$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$5$",
+      "$6$",
+      "$1$",
+      "$4$"
+    ],
+    "answer": "A",
+    "solution": "The identity $e$ must satisfy $a*e=a$ for every $a$: $\\dfrac{ae}{5}=a$.\nDivide by $a$ (for $a\\ne0$): $e=5$."
+  },
+  {
+    "id": "MATH-NS-1125",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=a+b+7$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$1$",
+      "$-7$",
+      "$0$",
+      "$-8$"
+    ],
+    "answer": "B",
+    "solution": "The identity $e$ must satisfy $a*e=a$: $a+e+7=a$.\nSo $e=-7$."
+  },
+  {
+    "id": "MATH-NS-1129",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=\\dfrac{ab}{8}$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$9$",
+      "$8$"
+    ],
+    "answer": "D",
+    "solution": "The identity $e$ must satisfy $a*e=a$ for every $a$: $\\dfrac{ae}{8}=a$.\nDivide by $a$ (for $a\\ne0$): $e=8$."
+  },
+  {
+    "id": "MATH-NS-1130",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=\\dfrac{ab}{9}$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$18$",
+      "$1$",
+      "$10$",
+      "$9$"
+    ],
+    "answer": "D",
+    "solution": "The identity $e$ must satisfy $a*e=a$ for every $a$: $\\dfrac{ae}{9}=a$.\nDivide by $a$ (for $a\\ne0$): $e=9$."
+  },
+  {
+    "id": "MATH-NS-1132",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=a+b+8$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$16$",
+      "$-8$",
+      "$-9$",
+      "$0$"
+    ],
+    "answer": "B",
+    "solution": "The identity $e$ must satisfy $a*e=a$: $a+e+8=a$.\nSo $e=-8$."
+  },
+  {
+    "id": "MATH-NS-1150",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Modular and binary operations",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "For the binary operation $a*b=\\dfrac{ab}{7}$ on $\\mathbb{R}$, what is the identity element $e$ (satisfying $a*e=a$)?",
+    "options": [
+      "$0$",
+      "$14$",
+      "$7$",
+      "$1$"
+    ],
+    "answer": "C",
+    "solution": "The identity $e$ must satisfy $a*e=a$ for every $a$: $\\dfrac{ae}{7}=a$.\nDivide by $a$ (for $a\\ne0$): $e=7$."
+  }
+]

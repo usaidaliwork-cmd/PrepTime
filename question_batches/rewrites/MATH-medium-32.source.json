@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-SS-1138",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{29}k^3$.",
+    "options": [
+      "$189226$",
+      "$\\dfrac{189225}{2}$",
+      "$189222$",
+      "$189225$"
+    ],
+    "answer": "D",
+    "solution": "Use the standard summation formulae to get $189225$."
+  },
+  {
+    "id": "MATH-SS-1139",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{16}k^3$.",
+    "options": [
+      "$18495$",
+      "$18499$",
+      "$55488$",
+      "$18496$"
+    ],
+    "answer": "D",
+    "solution": "Use the standard summation formulae to get $18496$."
+  },
+  {
+    "id": "MATH-SS-1140",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$2+2(\\dfrac{1}{4})+2(\\dfrac{1}{4})^2+\\cdots$",
+      "$2+2(-3)+2(-3)^2+\\cdots$",
+      "$2+2(2)+2(2)^2+\\cdots$",
+      "$2+2(-2)+2(-2)^2+\\cdots$"
+    ],
+    "answer": "A",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1146",
+    "topic": "Sequences & Series",
+    "subtopic": "Arithmetic progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How many terms are there in the arithmetic progression $6,5,4,\\ldots,-27$?",
+    "options": [
+      "$\\dfrac{1}{34}$",
+      "$36$",
+      "$102$",
+      "$34$"
+    ],
+    "answer": "D",
+    "solution": "$n=\\dfrac{l-a}{d}+1=33+1=34$."
+  },
+  {
+    "id": "MATH-SS-1148",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{15}k$.",
+    "options": [
+      "$\\dfrac{1}{120}$",
+      "$240$",
+      "$60$",
+      "$120$"
+    ],
+    "answer": "D",
+    "solution": "Use the standard summation formulae to get $120$."
+  },
+  {
+    "id": "MATH-SS-1150",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{26}(2k-1)$.",
+    "options": [
+      "$674$",
+      "$338$",
+      "$676$",
+      "$677$"
+    ],
+    "answer": "C",
+    "solution": "Use the standard summation formulae to get $676$."
+  },
+  {
+    "id": "MATH-SS-1151",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A ball is dropped from a height of 20 m and rebounds to $\\dfrac{1}{2}$ of its previous height each time. Find the total distance it travels before coming to rest.",
+    "options": [
+      "$59$",
+      "$-60$",
+      "$60$",
+      "$120$"
+    ],
+    "answer": "C",
+    "solution": "Distance $=h+2h\\left(q+q^2+\\cdots\\right)=h\\cdot\\dfrac{1+q}{1-q}=60$ m."
+  },
+  {
+    "id": "MATH-SS-1152",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$2+2(-1)+2(-1)^2+\\cdots$",
+      "$2+2(1)+2(1)^2+\\cdots$",
+      "$2+2(3)+2(3)^2+\\cdots$",
+      "$2+2(\\dfrac{1}{2})+2(\\dfrac{1}{2})^2+\\cdots$"
+    ],
+    "answer": "D",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1153",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$4+4(\\dfrac{1}{3})+4(\\dfrac{1}{3})^2+\\cdots$",
+      "$4+4(2)+4(2)^2+\\cdots$",
+      "$4+4(3)+4(3)^2+\\cdots$",
+      "$4+4(-1)+4(-1)^2+\\cdots$"
+    ],
+    "answer": "A",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1155",
+    "topic": "Sequences & Series",
+    "subtopic": "Means",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "If 3 arithmetic means are inserted between 15 and 27, find the first mean.",
+    "options": [
+      "$9$",
+      "$18$",
+      "$19$",
+      "$15$"
+    ],
+    "answer": "B",
+    "solution": "$d=\\dfrac{27-15}{4}=3$, so the first mean is $18$."
+  },
+  {
+    "id": "MATH-SS-1156",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A ball is dropped from a height of 6 m and rebounds to $\\dfrac{1}{3}$ of its previous height each time. Find the total distance it travels before coming to rest.",
+    "options": [
+      "$-12$",
+      "$6$",
+      "$12$",
+      "$14$"
+    ],
+    "answer": "C",
+    "solution": "Distance $=h+2h\\left(q+q^2+\\cdots\\right)=h\\cdot\\dfrac{1+q}{1-q}=12$ m."
+  },
+  {
+    "id": "MATH-SS-1159",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{10}k$.",
+    "options": [
+      "$53$",
+      "$55$",
+      "$-55$",
+      "$\\dfrac{1}{55}$"
+    ],
+    "answer": "B",
+    "solution": "Use the standard summation formulae to get $55$."
+  },
+  {
+    "id": "MATH-SS-1161",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$5+5(\\dfrac{3}{2})+5(\\dfrac{3}{2})^2+\\cdots$",
+      "$5+5(\\dfrac{1}{2})+5(\\dfrac{1}{2})^2+\\cdots$",
+      "$5+5(2)+5(2)^2+\\cdots$",
+      "$5+5(-3)+5(-3)^2+\\cdots$"
+    ],
+    "answer": "B",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1163",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Logs are stacked so that the bottom row has 12 logs and each row above has one fewer, up to a single log on top. How many logs are there in total?",
+    "options": [
+      "$39$",
+      "$156$",
+      "$78$",
+      "$77$"
+    ],
+    "answer": "C",
+    "solution": "$1+2+\\cdots+12=\\dfrac{12\\cdot13}{2}=78$."
+  },
+  {
+    "id": "MATH-SS-1166",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$5+5(-1)+5(-1)^2+\\cdots$",
+      "$5+5(-2)+5(-2)^2+\\cdots$",
+      "$5+5(-\\dfrac{1}{2})+5(-\\dfrac{1}{2})^2+\\cdots$",
+      "$5+5(2)+5(2)^2+\\cdots$"
+    ],
+    "answer": "C",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1169",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$3+3(-3)+3(-3)^2+\\cdots$",
+      "$3+3(2)+3(2)^2+\\cdots$",
+      "$3+3(\\dfrac{3}{2})+3(\\dfrac{3}{2})^2+\\cdots$",
+      "$3+3(\\dfrac{1}{2})+3(\\dfrac{1}{2})^2+\\cdots$"
+    ],
+    "answer": "D",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1170",
+    "topic": "Sequences & Series",
+    "subtopic": "Arithmetic progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In an arithmetic progression the 13th term is 28 and the common difference is 2. Find the first term.",
+    "options": [
+      "$8$",
+      "$4$",
+      "$3$",
+      "$-4$"
+    ],
+    "answer": "B",
+    "solution": "$a=a_p-(p-1)d=4$."
+  },
+  {
+    "id": "MATH-SS-1171",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$4+4(-2)+4(-2)^2+\\cdots$",
+      "$4+4(-\\dfrac{1}{3})+4(-\\dfrac{1}{3})^2+\\cdots$",
+      "$4+4(\\dfrac{5}{2})+4(\\dfrac{5}{2})^2+\\cdots$",
+      "$4+4(-1)+4(-1)^2+\\cdots$"
+    ],
+    "answer": "B",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1172",
+    "topic": "Sequences & Series",
+    "subtopic": "Infinite geometric series",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the sum to infinity of the series $12+\\dfrac{12}{5}+\\dfrac{12}{25}+\\cdots$",
+    "options": [
+      "$10$",
+      "$15$",
+      "$60$",
+      "$\\dfrac{72}{5}$"
+    ],
+    "answer": "B",
+    "solution": "$S_\\infty=\\dfrac{a}{1-r}=\\dfrac{12}{1-(\\dfrac{1}{5})}=15$."
+  },
+  {
+    "id": "MATH-SS-1174",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Logs are stacked so that the bottom row has 15 logs and each row above has one fewer, up to a single log on top. How many logs are there in total?",
+    "options": [
+      "$-120$",
+      "$\\dfrac{1}{120}$",
+      "$60$",
+      "$120$"
+    ],
+    "answer": "D",
+    "solution": "$1+2+\\cdots+15=\\dfrac{15\\cdot16}{2}=120$."
+  },
+  {
+    "id": "MATH-SS-1175",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$5+5(-1)+5(-1)^2+\\cdots$",
+      "$5+5(\\dfrac{3}{4})+5(\\dfrac{3}{4})^2+\\cdots$",
+      "$5+5(1)+5(1)^2+\\cdots$",
+      "$5+5(2)+5(2)^2+\\cdots$"
+    ],
+    "answer": "B",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1178",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{13}(2k-2)$.",
+    "options": [
+      "$158$",
+      "$156$",
+      "$157$",
+      "$312$"
+    ],
+    "answer": "B",
+    "solution": "Use the standard summation formulae to get $156$."
+  },
+  {
+    "id": "MATH-SS-1179",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{15}k^3$.",
+    "options": [
+      "$14399$",
+      "$14400$",
+      "$14403$",
+      "$14397$"
+    ],
+    "answer": "B",
+    "solution": "Use the standard summation formulae to get $14400$."
+  },
+  {
+    "id": "MATH-SS-1181",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$3+3(-2)+3(-2)^2+\\cdots$",
+      "$3+3(2)+3(2)^2+\\cdots$",
+      "$3+3(-\\dfrac{1}{3})+3(-\\dfrac{1}{3})^2+\\cdots$",
+      "$3+3(3)+3(3)^2+\\cdots$"
+    ],
+    "answer": "C",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1185",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{29}(4k+5)$.",
+    "options": [
+      "$1914$",
+      "$1885$",
+      "$1888$",
+      "$1886$"
+    ],
+    "answer": "B",
+    "solution": "Use the standard summation formulae to get $1885$."
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "id": "PHY-ES-2001",
+    "topic": "Electrostatics",
+    "subtopic": "Coulomb's law",
+    "difficulty": "easy",
+    "style": "Numerical calculation",
+    "question": "Two charges of 1 μC each are 1 m apart in air. What is the force between them? (k = 9 × 10⁹ N m² C⁻²)",
+    "options": [
+      "9 × 10³ N",
+      "9 × 10⁻³ N",
+      "9 × 10⁻⁶ N",
+      "1 × 10⁻¹² N"
+    ],
+    "answer": "B",
+    "solution": "F = kq₁q₂/r².\nF = 9 × 10⁹ × (10⁻⁶ × 10⁻⁶) ÷ 1² = 9 × 10⁹ × 10⁻¹² = 9 × 10⁻³ N."
+  },
+  {
+    "id": "PHY-ES-2002",
+    "topic": "Electrostatics",
+    "subtopic": "Coulomb's law scaling",
+    "difficulty": "medium",
+    "style": "Proportional reasoning",
+    "question": "The distance between two point charges is halved. The force between them becomes",
+    "options": [
+      "4 times",
+      "2 times",
+      "half",
+      "one quarter"
+    ],
+    "answer": "A",
+    "solution": "F ∝ 1/r². Halving r multiplies F by 1/(½)² = 4."
+  },
+  {
+    "id": "PHY-ES-2003",
+    "topic": "Electrostatics",
+    "subtopic": "Coulomb's law scaling",
+    "difficulty": "medium",
+    "style": "Proportional reasoning",
+    "question": "Both charges are doubled and the distance between them is also doubled. The force between them",
+    "options": [
+      "doubles",
+      "becomes 4 times",
+      "halves",
+      "stays the same"
+    ],
+    "answer": "D",
+    "solution": "F ∝ q₁q₂/r². New force ∝ (2 × 2)/2² = 4/4 = 1 times the old force.\nSo it stays the same."
+  },
+  {
+    "id": "PHY-ES-2004",
+    "topic": "Electrostatics",
+    "subtopic": "force in a medium",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "Two charges in air are moved, at the same separation, into a liquid of relative permittivity 4. The force between them becomes",
+    "options": [
+      "4 times",
+      "half",
+      "one quarter",
+      "unchanged"
+    ],
+    "answer": "C",
+    "solution": "In a medium F = q₁q₂/(4πε₀εᵣr²), so the force is divided by εᵣ.\nF_medium = F_air ÷ 4."
+  },
+  {
+    "id": "PHY-ES-2005",
+    "topic": "Electrostatics",
+    "subtopic": "electric field",
+    "difficulty": "easy",
+    "style": "Numerical calculation",
+    "question": "A charge of 4 μC feels a force of 0.02 N at a point. What is the electric field strength there?",
+    "options": [
+      "8 × 10⁻⁸ N/C",
+      "5000 N/C",
+      "200 N/C",
+      "500 N/C"
+    ],
+    "answer": "B",
+    "solution": "E = F/q.\nE = 0.02 ÷ (4 × 10⁻⁶) = 5000 N/C."
+  },
+  {
+    "id": "PHY-ES-2006",
+    "topic": "Electrostatics",
+    "subtopic": "field of a point charge",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the electric field 3 m from a point charge of 2 μC. (k = 9 × 10⁹ N m² C⁻²)",
+    "options": [
+      "2000 N/C",
+      "6000 N/C",
+      "18 000 N/C",
+      "667 N/C"
+    ],
+    "answer": "A",
+    "solution": "E = kq/r².\nE = 9 × 10⁹ × 2 × 10⁻⁶ ÷ 9 = 2000 N/C. (6000 N/C divides by r instead of r².)"
+  },
+  {
+    "id": "PHY-ES-2007",
+    "topic": "Electrostatics",
+    "subtopic": "null point",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Charges +4q and +q are 3 m apart. At what distance from the +4q charge, on the line between them, is the electric field zero?",
+    "options": [
+      "1 m",
+      "1.5 m",
+      "2.4 m",
+      "2 m"
+    ],
+    "answer": "D",
+    "solution": "Let the point be x from +4q. The two fields cancel when k(4q)/x² = kq/(3 − x)².\nTake square roots: 2/x = 1/(3 − x) ⇒ 6 − 2x = x ⇒ x = 2 m.\nThe null point is nearer the smaller charge, as expected."
+  },
+  {
+    "id": "PHY-ES-2008",
+    "topic": "Electrostatics",
+    "subtopic": "field of a dipole",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Charges +1 μC and −1 μC are 2 m apart. What is the electric field at the midpoint? (k = 9 × 10⁹ N m² C⁻²)",
+    "options": [
+      "0 N/C",
+      "9000 N/C",
+      "18 000 N/C",
+      "4500 N/C"
+    ],
+    "answer": "C",
+    "solution": "Each charge is 1 m away: each field = 9 × 10⁹ × 10⁻⁶ ÷ 1 = 9000 N/C.\nThe field of +q points away from it and the field of −q points towards it, so at the midpoint both point the same way (towards −q).\nTotal = 18 000 N/C. (0 would be right for two equal like charges.)"
+  },
+  {
+    "id": "PHY-ES-2009",
+    "topic": "Electrostatics",
+    "subtopic": "electric potential",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the electric potential 3 m from a point charge of 1 μC. (k = 9 × 10⁹ N m² C⁻²)",
+    "options": [
+      "1000 V",
+      "3000 V",
+      "9000 V",
+      "27 000 V"
+    ],
+    "answer": "B",
+    "solution": "V = kq/r (not r²).\nV = 9 × 10⁹ × 10⁻⁶ ÷ 3 = 3000 V. (1000 V divides by r².)"
+  },
+  {
+    "id": "PHY-ES-2010",
+    "topic": "Electrostatics",
+    "subtopic": "potential of a dipole",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "Charges +q and −q are a distance d apart. What is the electric potential at the midpoint between them?",
+    "options": [
+      "zero",
+      "2kq/d",
+      "4kq/d",
+      "4kq/d²"
+    ],
+    "answer": "A",
+    "solution": "Potential is a scalar, so the contributions simply add with their signs:\nV = kq/(d/2) + k(−q)/(d/2) = 0.\n(The electric field there is not zero; only the potential is.)"
+  },
+  {
+    "id": "PHY-ES-2011",
+    "topic": "Electrostatics",
+    "subtopic": "work and potential difference",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How much work is done in moving a 2 μC charge through a potential difference of 500 V?",
+    "options": [
+      "250 J",
+      "1000 J",
+      "4 × 10⁻⁹ J",
+      "1 × 10⁻³ J"
+    ],
+    "answer": "D",
+    "solution": "W = qV.\nW = 2 × 10⁻⁶ × 500 = 1 × 10⁻³ J."
+  },
+  {
+    "id": "PHY-ES-2012",
+    "topic": "Electrostatics",
+    "subtopic": "electron-volt",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "An electron is accelerated from rest through a potential difference of 100 V. What kinetic energy does it gain? (e = 1.6 × 10⁻¹⁹ C)",
+    "options": [
+      "1.6 × 10⁻¹⁹ J",
+      "100 J",
+      "1.6 × 10⁻¹⁷ J",
+      "1.6 × 10⁻²¹ J"
+    ],
+    "answer": "C",
+    "solution": "KE gained = eV = 100 eV.\nIn joules: 1.6 × 10⁻¹⁹ × 100 = 1.6 × 10⁻¹⁷ J."
+  },
+  {
+    "id": "PHY-ES-2013",
+    "topic": "Electrostatics",
+    "subtopic": "uniform field between plates",
+    "difficulty": "easy",
+    "style": "Numerical calculation",
+    "question": "Two parallel plates 2 cm apart have a potential difference of 200 V. What is the electric field between them?",
+    "options": [
+      "100 V/m",
+      "1 × 10⁴ V/m",
+      "400 V/m",
+      "4 V/m"
+    ],
+    "answer": "B",
+    "solution": "For a uniform field E = V/d, with d in metres: 2 cm = 0.02 m.\nE = 200 ÷ 0.02 = 10 000 V/m. (100 V/m divides by 2 instead of 0.02.)"
+  },
+  {
+    "id": "PHY-ES-2014",
+    "topic": "Electrostatics",
+    "subtopic": "electron in a field",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "An electron is between two plates where the field is 1 × 10⁴ V/m. What force acts on it? (e = 1.6 × 10⁻¹⁹ C)",
+    "options": [
+      "1.6 × 10⁻¹⁵ N",
+      "1.6 × 10⁻²³ N",
+      "6.25 × 10²² N",
+      "1 × 10⁴ N"
+    ],
+    "answer": "A",
+    "solution": "F = eE.\nF = 1.6 × 10⁻¹⁹ × 10⁴ = 1.6 × 10⁻¹⁵ N, directed opposite to the field because the electron is negative."
+  },
+  {
+    "id": "PHY-ES-2015",
+    "topic": "Electrostatics",
+    "subtopic": "balancing a charged drop",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "An oil drop of mass 1.6 × 10⁻¹⁵ kg floats at rest between plates where the field is 5 × 10⁴ N/C. How many extra electrons does it carry? (g = 10 m/s², e = 1.6 × 10⁻¹⁹ C)",
+    "options": [
+      "1",
+      "4",
+      "20",
+      "2"
+    ],
+    "answer": "D",
+    "solution": "Balanced: qE = mg ⇒ q = mg/E = (1.6 × 10⁻¹⁵ × 10) ÷ (5 × 10⁴) = 3.2 × 10⁻¹⁹ C.\nNumber of electrons = 3.2 × 10⁻¹⁹ ÷ 1.6 × 10⁻¹⁹ = 2."
+  },
+  {
+    "id": "PHY-ES-2016",
+    "topic": "Electrostatics",
+    "subtopic": "capacitor charge",
+    "difficulty": "easy",
+    "style": "Numerical calculation",
+    "question": "A 10 μF capacitor is connected to a 12 V battery. What charge does it store?",
+    "options": [
+      "1.2 μC",
+      "0.83 μC",
+      "120 μC",
+      "22 μC"
+    ],
+    "answer": "C",
+    "solution": "Charge stored on a capacitor: Q = CV.\nQ = 10 μF × 12 V = 120 μC."
+  },
+  {
+    "id": "PHY-ES-2017",
+    "topic": "Electrostatics",
+    "subtopic": "energy in a capacitor",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A 10 μF capacitor is charged to 100 V. How much energy does it store?",
+    "options": [
+      "0.1 J",
+      "0.05 J",
+      "500 J",
+      "1 × 10⁻³ J"
+    ],
+    "answer": "B",
+    "solution": "U = ½CV².\nU = ½ × 10 × 10⁻⁶ × 100² = ½ × 10⁻⁵ × 10⁴ = 0.05 J. (0.1 J forgets the ½.)"
+  },
+  {
+    "id": "PHY-ES-2018",
+    "topic": "Electrostatics",
+    "subtopic": "capacitors in series",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Capacitors of 6 μF and 3 μF are joined in series. What is their combined capacitance?",
+    "options": [
+      "2 μF",
+      "9 μF",
+      "4.5 μF",
+      "18 μF"
+    ],
+    "answer": "A",
+    "solution": "In series: 1/C = 1/6 + 1/3 = 1/6 + 2/6 = 3/6.\nC = 2 μF. (9 μF is the parallel value.)"
+  },
+  {
+    "id": "PHY-ES-2019",
+    "topic": "Electrostatics",
+    "subtopic": "capacitors in parallel",
+    "difficulty": "easy",
+    "style": "Numerical calculation",
+    "question": "Capacitors of 6 μF and 3 μF are joined in parallel. What is their combined capacitance?",
+    "options": [
+      "2 μF",
+      "18 μF",
+      "3 μF",
+      "9 μF"
+    ],
+    "answer": "D",
+    "solution": "In parallel the capacitances simply add: C = 6 + 3 = 9 μF.\n(Capacitors combine the opposite way to resistors.)"
+  },
+  {
+    "id": "PHY-ES-2020",
+    "topic": "Electrostatics",
+    "subtopic": "parallel-plate capacitor",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "The plate separation of a parallel-plate capacitor is halved and the gap is filled with a dielectric of relative permittivity 3. Its capacitance becomes",
+    "options": [
+      "1.5 times",
+      "3 times",
+      "6 times",
+      "2/3 of the original"
+    ],
+    "answer": "C",
+    "solution": "C = εᵣε₀A/d.\nHalving d doubles C, and the dielectric multiplies it by 3: 2 × 3 = 6 times."
+  },
+  {
+    "id": "PHY-ES-2021",
+    "topic": "Electrostatics",
+    "subtopic": "isolated capacitor",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A parallel-plate capacitor is charged and then disconnected from the battery. Its plates are then pulled apart to twice the separation. The stored energy",
+    "options": [
+      "halves",
+      "doubles",
+      "stays the same",
+      "becomes 4 times"
+    ],
+    "answer": "B",
+    "solution": "Disconnected, so the charge Q cannot change. Doubling d halves C.\nU = Q²/(2C), so halving C doubles U. The extra energy comes from the work done pulling the plates apart."
+  },
+  {
+    "id": "PHY-ES-2022",
+    "topic": "Electrostatics",
+    "subtopic": "dielectric with battery connected",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "A capacitor stays connected to a battery while a dielectric of relative permittivity k is slid between its plates. The charge on the capacitor",
+    "options": [
+      "becomes k times",
+      "becomes 1/k times",
+      "stays the same",
+      "becomes k² times"
+    ],
+    "answer": "A",
+    "solution": "Connected to the battery, so V stays fixed. The dielectric makes C k times larger.\nQ = CV, so Q also becomes k times (extra charge flows from the battery)."
+  },
+  {
+    "id": "PHY-ES-2023",
+    "topic": "Electrostatics",
+    "subtopic": "Gauss's law",
+    "difficulty": "medium",
+    "style": "Formula application",
+    "question": "A closed surface contains a total charge q. According to Gauss's law, the total electric flux through the surface is",
+    "options": [
+      "ε₀q",
+      "q/(4πε₀)",
+      "zero",
+      "q/ε₀"
+    ],
+    "answer": "D",
+    "solution": "Gauss's law: total flux through a closed surface = enclosed charge ÷ ε₀ = q/ε₀.\nIt does not depend on the shape or size of the surface."
+  },
+  {
+    "id": "PHY-ES-2024",
+    "topic": "Electrostatics",
+    "subtopic": "field inside a conductor",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "A hollow metal sphere carries a charge. The electric field at a point inside the hollow is",
+    "options": [
+      "the same as at the surface",
+      "largest at the centre",
+      "zero",
+      "kq/r² towards the centre"
+    ],
+    "answer": "C",
+    "solution": "The charge sits on the outer surface. A Gaussian surface drawn inside encloses no charge, so by Gauss's law the field inside is zero.\n(This is why a metal cage shields its inside.)"
+  },
+  {
+    "id": "PHY-ES-2025",
+    "topic": "Electrostatics",
+    "subtopic": "flux through one face",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "A charge q is placed at the centre of a cube. What is the electric flux through one face of the cube?",
+    "options": [
+      "q/ε₀",
+      "q/(6ε₀)",
+      "q/(4ε₀)",
+      "6q/ε₀"
+    ],
+    "answer": "B",
+    "solution": "Total flux through the whole cube = q/ε₀ (Gauss's law).\nBy symmetry all 6 faces share it equally: q/(6ε₀) each."
+  },
+  {
+    "id": "PHY-ES-2026",
+    "topic": "Electrostatics",
+    "subtopic": "charge quantization",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How many electrons make up a charge of 1 C? (e = 1.6 × 10⁻¹⁹ C)",
+    "options": [
+      "6.25 × 10¹⁸",
+      "1.6 × 10¹⁹",
+      "1.6 × 10⁻¹⁹",
+      "6.25 × 10⁻¹⁸"
+    ],
+    "answer": "A",
+    "solution": "q = ne, so n = q/e.\nn = 1 ÷ 1.6 × 10⁻¹⁹ = 6.25 × 10¹⁸ electrons."
+  },
+  {
+    "id": "PHY-ES-2027",
+    "topic": "Electrostatics",
+    "subtopic": "equipotential surfaces",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "How much work is done in moving a charge along an equipotential surface?",
+    "options": [
+      "qV",
+      "it depends on the path",
+      "q/V",
+      "zero"
+    ],
+    "answer": "D",
+    "solution": "W = qΔV, and on an equipotential surface ΔV = 0 everywhere.\nSo W = 0. (Field lines cross equipotentials at right angles, so the force is always perpendicular to the motion.)"
+  },
+  {
+    "id": "PHY-ES-2028",
+    "topic": "Electrostatics",
+    "subtopic": "capacitor combinations",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Three 2 μF capacitors are connected: two are in series, and that pair is in parallel with the third. What is the total capacitance?",
+    "options": [
+      "6 μF",
+      "2/3 μF",
+      "3 μF",
+      "4 μF"
+    ],
+    "answer": "C",
+    "solution": "Two 2 μF in series: 1/C = 1/2 + 1/2, so C = 1 μF.\nIn parallel with the third: 1 + 2 = 3 μF."
+  },
+  {
+    "id": "PHY-ES-2029",
+    "topic": "Electrostatics",
+    "subtopic": "electric field lines",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "Why can two electric field lines never cross?",
+    "options": [
+      "the lines would repel each other",
+      "the field would then have two directions at one point",
+      "the charge would be destroyed",
+      "the field is zero where lines meet"
+    ],
+    "answer": "B",
+    "solution": "A field line's tangent gives the direction of the field at each point.\nIf two lines crossed, the field would have two directions at the same point, which is impossible."
+  },
+  {
+    "id": "PHY-ES-2030",
+    "topic": "Electrostatics",
+    "subtopic": "acceleration through a potential difference",
+    "difficulty": "hard",
+    "style": "Proportional reasoning",
+    "question": "A proton and an alpha particle (charge 2e) are each accelerated from rest through the same potential difference. What is the ratio of their kinetic energies, proton : alpha?",
+    "options": [
+      "1 : 2",
+      "2 : 1",
+      "1 : 4",
+      "1 : 1"
+    ],
+    "answer": "A",
+    "solution": "KE gained = qV, which depends on charge only, not mass.\nProton: eV; alpha: 2eV. Ratio 1 : 2."
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "MATH-TR-1413",
+    "topic": "Trigonometry",
+    "subtopic": "Arc length and sector area",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A sector of a circle has radius 12 cm and central angle $60^\\circ$. Find its area.",
+    "options": [
+      "$4\\pi\\text{ cm}^2$",
+      "$12\\pi\\text{ cm}^2$",
+      "$24\\pi\\text{ cm}^2$",
+      "$48\\pi\\text{ cm}^2$"
+    ],
+    "answer": "C",
+    "solution": "Convert the angle to radians: $60^\\circ=\\dfrac{\\pi}{3}$.\n$A=\\dfrac12r^2\\theta=\\dfrac12\\times144\\times\\dfrac{\\pi}{3}=24\\pi\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1416",
+    "topic": "Trigonometry",
+    "subtopic": "Solution of triangles",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In triangle $ABC$, $A=60^\\circ$, $B=45^\\circ$ and side $a=2$ cm. Find side $b$.",
+    "options": [
+      "$\\dfrac{2\\sqrt{6}}{3}\\text{ cm}$",
+      "$2\\sqrt{2}\\text{ cm}$",
+      "$\\sqrt{2}\\text{ cm}$",
+      "$3\\text{ cm}$"
+    ],
+    "answer": "A",
+    "solution": "Law of sines: $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}$, so $b=\\dfrac{a\\sin B}{\\sin A}$.\n$b=\\dfrac{2\\times\\dfrac{\\sqrt{2}}{2}}{\\dfrac{\\sqrt{3}}{2}}=\\dfrac{2\\sqrt{6}}{3}\\text{ cm}$."
+  },
+  {
+    "id": "MATH-TR-1424",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A ladder 24 m long leans against a vertical wall and makes an angle of $30^\\circ$ with the ground. How high up the wall does it reach?",
+    "options": [
+      "$12\\sqrt{3}\\text{ m}$",
+      "$24\\text{ m}$",
+      "$8\\sqrt{3}\\text{ m}$",
+      "$12\\text{ m}$"
+    ],
+    "answer": "D",
+    "solution": "The ladder is the hypotenuse; the height up the wall is opposite the angle with the ground.\n$h=24\\sin30^\\circ=24\\times\\dfrac{1}{2}=12\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1431",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A ladder 12 m long leans against a vertical wall and makes an angle of $30^\\circ$ with the ground. How high up the wall does it reach?",
+    "options": [
+      "$6\\sqrt{3}\\text{ m}$",
+      "$12\\text{ m}$",
+      "$24\\text{ m}$",
+      "$6\\text{ m}$"
+    ],
+    "answer": "D",
+    "solution": "The ladder is the hypotenuse; the height up the wall is opposite the angle with the ground.\n$h=12\\sin30^\\circ=12\\times\\dfrac{1}{2}=6\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1434",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A pole 18 m high casts a shadow when the angle of elevation of the sun is $45^\\circ$. Find the length of the shadow.",
+    "options": [
+      "$36\\text{ m}$",
+      "$18\\sqrt{2}\\text{ m}$",
+      "$18\\text{ m}$",
+      "$9\\sqrt{2}\\text{ m}$"
+    ],
+    "answer": "C",
+    "solution": "The pole, its shadow and the sun's ray form a right triangle, with the angle $45^\\circ$ at the tip of the shadow.\n$\\tan45^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{18}{\\tan45^\\circ}=\\dfrac{18}{1}=18\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1451",
+    "topic": "Trigonometry",
+    "subtopic": "Heights and distances",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A ladder 8 m long leans against a vertical wall and makes an angle of $60^\\circ$ with the ground. How high up the wall does it reach?",
+    "options": [
+      "$8\\sqrt{3}\\text{ m}$",
+      "$4\\sqrt{3}\\text{ m}$",
+      "$\\dfrac{16\\sqrt{3}}{3}\\text{ m}$",
+      "$4\\text{ m}$"
+    ],
+    "answer": "B",
+    "solution": "The ladder is the hypotenuse; the height up the wall is opposite the angle with the ground.\n$h=8\\sin60^\\circ=8\\times\\dfrac{\\sqrt{3}}{2}=4\\sqrt{3}\\text{ m}$."
+  },
+  {
+    "id": "MATH-TR-1453",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Using Heron's formula, find the area of the triangle whose sides are 12 cm, 16 cm and 20 cm.",
+    "options": [
+      "$48\\text{ cm}^2$",
+      "$93\\text{ cm}^2$",
+      "$96\\text{ cm}^2$",
+      "$\\dfrac{1}{96}\\text{ cm}^2$"
+    ],
+    "answer": "C",
+    "solution": "Semi-perimeter $s=\\dfrac{12+16+20}{2}=24$.\n$\\Delta=\\sqrt{s(s-a)(s-b)(s-c)}=\\sqrt{24\\cdot12\\cdot8\\cdot4}=\\sqrt{9216}=96\\text{ cm}^2$."
+  },
+  {
+    "id": "MATH-TR-1473",
+    "topic": "Trigonometry",
+    "subtopic": "Area of triangle",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the area of a triangle with two sides $8$ cm and $11$ cm enclosing an angle of $30^\\circ$.",
+    "options": [
+      "$44\\text{ cm}^2$",
+      "$\\dfrac{44\\sqrt{3}}{3}\\text{ cm}^2$",
+      "$22\\sqrt{3}\\text{ cm}^2$",
+      "$22\\text{ cm}^2$"
+    ],
+    "answer": "D",
+    "solution": "Area of a triangle from two sides and the angle between them: $\\Delta=\\dfrac12ab\\sin C$.\n$\\Delta=\\dfrac12\\times8\\times11\\times\\dfrac{1}{2}=22\\text{ cm}^2$."
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "MATH-TR-1021": "Area of a triangle from two sides and the angle between them: $\\Delta=\\dfrac12ab\\sin C$.\n$\\Delta=\\dfrac12\\times7\\times5\\times1=\\dfrac{35}{2}\\text{ cm}^2$.",
+  "MATH-TR-1023": "Semi-perimeter $s=\\dfrac{18+24+30}{2}=36$.\n$\\Delta=\\sqrt{s(s-a)(s-b)(s-c)}=\\sqrt{36\\cdot18\\cdot12\\cdot6}=\\sqrt{46656}=216\\text{ cm}^2$.",
+  "MATH-TR-1025": "The string is the hypotenuse and the height is opposite the angle: $\\sin60^\\circ=\\dfrac{50}{L}$.\n$L=\\dfrac{50}{\\sin60^\\circ}=\\dfrac{50}{\\dfrac{\\sqrt{3}}{2}}=\\dfrac{100\\sqrt{3}}{3}\\text{ m}$.",
+  "MATH-TR-1038": "Law of sines: $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}$, so $b=\\dfrac{a\\sin B}{\\sin A}$.\n$b=\\dfrac{10\\times\\dfrac{1}{2}}{1}=5\\text{ cm}$.",
+  "MATH-TR-1039": "Arc length uses the angle in radians: $60^\\circ=60\\times\\dfrac{\\pi}{180}=\\dfrac{\\pi}{3}$.\n$l=r\\theta=16\\times\\dfrac{\\pi}{3}=\\dfrac{16\\pi}{3}\\text{ cm}$.",
+  "MATH-TR-1041": "Two sides and the included angle are known, so use the law of cosines: $c^2=a^2+b^2-2ab\\cos C$.\n$c^2=100+4-2(10)(2)\\left(0\\right)=104$.\nSo $c=2\\sqrt{26}\\text{ cm}$.",
+  "MATH-TR-1042": "Two sides and the included angle are known, so use the law of cosines: $c^2=a^2+b^2-2ab\\cos C$.\n$c^2=25+4-2(5)(2)\\left(-\\dfrac{1}{2}\\right)=39$.\nSo $c=\\sqrt{39}\\text{ cm}$.",
+  "MATH-TR-1045": "The pole, its shadow and the sun's ray form a right triangle, with the angle $60^\\circ$ at the tip of the shadow.\n$\\tan60^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{12}{\\tan60^\\circ}=\\dfrac{12}{\\sqrt{3}}=4\\sqrt{3}\\text{ m}$.",
+  "MATH-TR-1046": "Use the law of cosines for the angle: $\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}$.\n$\\cos C=\\dfrac{49+64-169}{2(7)(8)}=\\dfrac{-56}{112}=-\\dfrac{1}{2}$.\nSo $C=120^\\circ$.",
+  "MATH-TR-1055": "The pole, its shadow and the sun's ray form a right triangle, with the angle $30^\\circ$ at the tip of the shadow.\n$\\tan30^\\circ=\\dfrac{\\text{height}}{\\text{shadow}}$, so shadow $=\\dfrac{3}{\\tan30^\\circ}=\\dfrac{3}{\\dfrac{1}{\\sqrt{3}}}=3\\sqrt{3}\\text{ m}$.",
+  "MATH-TR-1057": "Two sides and the included angle are known, so use the law of cosines: $c^2=a^2+b^2-2ab\\cos C$.\n$c^2=81+16-2(9)(4)\\left(0\\right)=97$.\nSo $c=\\sqrt{97}\\text{ cm}$.",
+  "MATH-TR-1058": "Arc length uses the angle in radians: $90^\\circ=90\\times\\dfrac{\\pi}{180}=\\dfrac{\\pi}{2}$.\n$l=r\\theta=6\\times\\dfrac{\\pi}{2}=3\\pi\\text{ cm}$.",
+  "MATH-TR-1060": "Law of sines: $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}$, so $b=\\dfrac{a\\sin B}{\\sin A}$.\n$b=\\dfrac{10\\times\\dfrac{\\sqrt{3}}{2}}{\\dfrac{\\sqrt{2}}{2}}=5\\sqrt{6}\\text{ cm}$.",
+  "MATH-TR-1065": "Use the law of cosines for the angle: $\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}$.\n$\\cos C=\\dfrac{196+256-676}{2(14)(16)}=\\dfrac{-224}{448}=-\\dfrac{1}{2}$.\nSo $C=120^\\circ$.",
+  "MATH-TR-1068": "Arc length uses the angle in radians: $120^\\circ=120\\times\\dfrac{\\pi}{180}=\\dfrac{2\\pi}{3}$.\n$l=r\\theta=10\\times\\dfrac{2\\pi}{3}=\\dfrac{20\\pi}{3}\\text{ cm}$.",
+  "MATH-TR-1071": "The string is the hypotenuse and the height is opposite the angle: $\\sin45^\\circ=\\dfrac{20}{L}$.\n$L=\\dfrac{20}{\\sin45^\\circ}=\\dfrac{20}{\\dfrac{\\sqrt{2}}{2}}=20\\sqrt{2}\\text{ m}$."
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "MATH-FG-1042",
+    "topic": "Functions & Graphs",
+    "subtopic": "Piecewise and absolute value functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Let $f(x)=\\begin{cases}x^2,&x<1\\\\ 3x+2,&x\\ge1\\end{cases}$. Find $f(0)$.",
+    "options": [
+      "$-3$",
+      "$0$",
+      "$3$",
+      "$1$"
+    ],
+    "answer": "B",
+    "solution": "A piecewise function uses the rule whose condition the input satisfies. Since $0<1$, use the first rule, $x^2$.\n$f(0)=0^2=0$."
+  },
+  {
+    "id": "MATH-FG-1044",
+    "topic": "Functions & Graphs",
+    "subtopic": "Piecewise and absolute value functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Let $f(x)=\\begin{cases}x^2,&x<0\\\\ 2x+3,&x\\ge0\\end{cases}$. Find $f(0)$.",
+    "options": [
+      "$3$",
+      "$-3$",
+      "$5$",
+      "$6$"
+    ],
+    "answer": "A",
+    "solution": "A piecewise function uses the rule whose condition the input satisfies. Since $0\\ge0$, use the second rule, $2x+3$.\n$f(0)=2(0)+3=3$."
+  },
+  {
+    "id": "MATH-FG-1048",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A shirt priced at Rs. 2000 is discounted by 25% and then a 10% sales tax is added to the discounted price. What is the final price?",
+    "options": [
+      "$1653$",
+      "$1652$",
+      "$4950$",
+      "$1650$"
+    ],
+    "answer": "D",
+    "solution": "After a 25% discount the price is $2000\\times\\dfrac{3}{4}=1500$.\nAdding 10% tax multiplies by $\\dfrac{11}{10}$: $1500\\times\\dfrac{11}{10}=1650$ rupees.\n(The two percentages are applied one after the other, not added.)"
+  },
+  {
+    "id": "MATH-FG-1051",
+    "topic": "Functions & Graphs",
+    "subtopic": "Piecewise and absolute value functions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Let $f(x)=\\begin{cases}x^2,&x<0\\\\ 6x+5,&x\\ge0\\end{cases}$. Find $f(3)$.",
+    "options": [
+      "$26$",
+      "$23$",
+      "$-23$",
+      "$25$"
+    ],
+    "answer": "B",
+    "solution": "A piecewise function uses the rule whose condition the input satisfies. Since $3\\ge0$, use the second rule, $6x+5$.\n$f(3)=6(3)+5=23$."
+  },
+  {
+    "id": "MATH-FG-1054",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A shirt priced at Rs. 4000 is discounted by 10% and then a 5% sales tax is added to the discounted price. What is the final price?",
+    "options": [
+      "$7560$",
+      "$3782$",
+      "$3783$",
+      "$3780$"
+    ],
+    "answer": "D",
+    "solution": "After a 10% discount the price is $4000\\times\\dfrac{9}{10}=3600$.\nAdding 5% tax multiplies by $\\dfrac{21}{20}$: $3600\\times\\dfrac{21}{20}=3780$ rupees.\n(The two percentages are applied one after the other, not added.)"
+  },
+  {
+    "id": "MATH-FG-1058",
+    "topic": "Functions & Graphs",
+    "subtopic": "Range of a function",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Find the range of $f(x)=8-x^2$.",
+    "options": [
+      "$[8,\\infty)$",
+      "$(-\\infty,8)$",
+      "$\\mathbb{R}$",
+      "$(-\\infty,8]$"
+    ],
+    "answer": "D",
+    "solution": "Since $x^2\\ge0$, $8-x^2\\le8$, with equality at $x=0$.\nAs $|x|$ grows, $f(x)$ falls without limit, so the range is $(-\\infty,8]$."
+  },
+  {
+    "id": "MATH-FG-1070",
+    "topic": "Functions & Graphs",
+    "subtopic": "Applications of functions",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A shirt priced at Rs. 1000 is discounted by 10% and then a 10% sales tax is added to the discounted price. What is the final price?",
+    "options": [
+      "$990$",
+      "$988$",
+      "$1000$",
+      "$495$"
+    ],
+    "answer": "A",
+    "solution": "After a 10% discount the price is $1000\\times\\dfrac{9}{10}=900$.\nAdding 10% tax multiplies by $\\dfrac{11}{10}$: $900\\times\\dfrac{11}{10}=990$ rupees.\n(The two percentages are applied one after the other, not added.)"
+  }
+]

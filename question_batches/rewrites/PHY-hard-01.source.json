@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PHY-AC-1029",
+    "topic": "Alternating Current",
+    "subtopic": "resonance",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A series LC circuit has L = 0.1 H and C = 2 µF. What is its resonant frequency? (Use π = 3.14.)",
+    "options": [
+      "178 Hz",
+      "356 Hz",
+      "0.00281 Hz",
+      "712 Hz"
+    ],
+    "answer": "B",
+    "solution": "f₀ = 1/(2π√LC) = 356 Hz."
+  },
+  {
+    "id": "PHY-AC-1039",
+    "topic": "Alternating Current",
+    "subtopic": "series RLC impedance",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A series circuit with R = 3 Ω, X_L = 6 Ω and X_C = 2 Ω is connected to a 220 V (rms) AC supply. What is the rms current?",
+    "options": [
+      "44 A",
+      "20 A",
+      "88 A",
+      "55 A"
+    ],
+    "answer": "A",
+    "solution": "Z = 5 Ω; I = V/Z = 44 A."
+  },
+  {
+    "id": "PHY-AC-1043",
+    "topic": "Alternating Current",
+    "subtopic": "series RLC impedance",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A series circuit has R = 6 Ω, X_L = 10 Ω and X_C = 2 Ω. What is its impedance?",
+    "options": [
+      "13.7 Ω",
+      "14 Ω",
+      "10 Ω",
+      "18 Ω"
+    ],
+    "answer": "C",
+    "solution": "Z = √(R² + (X_L − X_C)²) = 10 Ω."
+  },
+  {
+    "id": "PHY-AC-1050",
+    "topic": "Alternating Current",
+    "subtopic": "resonance",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A series LC circuit has L = 2 H and C = 10 µF. What is its resonant frequency? (Use π = 3.14.)",
+    "options": [
+      "35.6 Hz",
+      "224 Hz",
+      "17.8 Hz",
+      "71.2 Hz"
+    ],
+    "answer": "A",
+    "solution": "f₀ = 1/(2π√LC) = 35.6 Hz."
+  },
+  {
+    "id": "PHY-AC-1056",
+    "topic": "Alternating Current",
+    "subtopic": "series RLC impedance",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A series circuit has R = 8 Ω, X_L = 12 Ω and X_C = 6 Ω. What is its impedance?",
+    "options": [
+      "26 Ω",
+      "20.4 Ω",
+      "10 Ω",
+      "14 Ω"
+    ],
+    "answer": "C",
+    "solution": "Z = √(R² + (X_L − X_C)²) = 10 Ω."
+  },
+  {
+    "id": "PHY-CE-1012",
+    "topic": "Current Electricity",
+    "subtopic": "galvanometer conversion",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A galvanometer of resistance 50 Ω gives full-scale deflection for 1 mA. What series resistance converts it into a voltmeter reading up to 10 V?",
+    "options": [
+      "500 Ω",
+      "500000 Ω",
+      "9950 Ω",
+      "19900 Ω"
+    ],
+    "answer": "C",
+    "solution": "R = V/I_g − G = 9950 Ω."
+  },
+  {
+    "id": "PHY-CE-1056",
+    "topic": "Current Electricity",
+    "subtopic": "galvanometer conversion",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A galvanometer of resistance 50 Ω gives full-scale deflection for 2 mA. What series resistance converts it into a voltmeter reading up to 5 V?",
+    "options": [
+      "2450 Ω",
+      "2550 Ω",
+      "250 Ω",
+      "125000 Ω"
+    ],
+    "answer": "A",
+    "solution": "R = V/I_g − G = 2450 Ω."
+  },
+  {
+    "id": "PHY-CE-1065",
+    "topic": "Current Electricity",
+    "subtopic": "galvanometer conversion",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A galvanometer of resistance 50 Ω gives full-scale deflection for 5 mA. What series resistance converts it into a voltmeter reading up to 3 V?",
+    "options": [
+      "150 Ω",
+      "600 Ω",
+      "30000 Ω",
+      "550 Ω"
+    ],
+    "answer": "D",
+    "solution": "R = V/I_g − G = 550 Ω."
+  },
+  {
+    "id": "PHY-CE-1091",
+    "topic": "Current Electricity",
+    "subtopic": "drift velocity",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A copper wire of cross-sectional area 2 mm² carries a current of 2 A. What is the drift speed of the free electrons? (n = 8.5 × 10²⁸ m⁻³, e = 1.6 × 10⁻¹⁹ C.)",
+    "options": [
+      "1.47×10⁻¹⁰ m/s",
+      "7.35×10⁻⁵ m/s",
+      "7.35×10⁻² m/s",
+      "7.35×10⁻⁸ m/s"
+    ],
+    "answer": "B",
+    "solution": "v = I/(nAe) = 7.35×10⁻⁵ m/s."
+  },
+  {
+    "id": "PHY-CE-1132",
+    "topic": "Current Electricity",
+    "subtopic": "drift velocity",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A copper wire of cross-sectional area 2 mm² carries a current of 1 A. What is the drift speed of the free electrons? (n = 8.5 × 10²⁸ m⁻³, e = 1.6 × 10⁻¹⁹ C.)",
+    "options": [
+      "3.68×10⁻⁵ m/s",
+      "2.72×10⁴ m/s",
+      "7.35×10⁻¹¹ m/s",
+      "3.68×10⁻⁸ m/s"
+    ],
+    "answer": "A",
+    "solution": "v = I/(nAe) = 3.68×10⁻⁵ m/s."
+  },
+  {
+    "id": "PHY-CE-1166",
+    "topic": "Current Electricity",
+    "subtopic": "galvanometer conversion",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A galvanometer of resistance 400 Ω gives full-scale deflection for 1 mA. What shunt resistance (in parallel) converts it into an ammeter reading up to 10 A?",
+    "options": [
+      "0.4 Ω",
+      "0.02 Ω",
+      "4000000 Ω",
+      "0.04 Ω"
+    ],
+    "answer": "D",
+    "solution": "S = I_g G/(I − I_g) = 0.04 Ω."
+  },
+  {
+    "id": "PHY-CE-1184",
+    "topic": "Current Electricity",
+    "subtopic": "drift velocity",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A copper wire of cross-sectional area 4 mm² carries a current of 10 A. What is the drift speed of the free electrons? (n = 8.5 × 10²⁸ m⁻³, e = 1.6 × 10⁻¹⁹ C.)",
+    "options": [
+      "1.84×10⁻⁷ m/s",
+      "7.35×10⁻¹⁰ m/s",
+      "5.44×10⁵ m/s",
+      "1.84×10⁻⁴ m/s"
+    ],
+    "answer": "D",
+    "solution": "v = I/(nAe) = 1.84×10⁻⁴ m/s."
+  },
+  {
+    "id": "PHY-CE-1221",
+    "topic": "Current Electricity",
+    "subtopic": "galvanometer conversion",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A galvanometer of resistance 100 Ω gives full-scale deflection for 2 mA. What shunt resistance (in parallel) converts it into an ammeter reading up to 2 A?",
+    "options": [
+      "0.01 Ω",
+      "100000 Ω",
+      "1 Ω",
+      "0.1 Ω"
+    ],
+    "answer": "D",
+    "solution": "S = I_g G/(I − I_g) = 0.1 Ω."
+  },
+  {
+    "id": "PHY-CR-1001",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "angular momentum conservation",
+    "difficulty": "hard",
+    "style": "Applied / scenario",
+    "question": "A skater spinning at 4 rad/s with a moment of inertia of 5 kg·m² pulls in her arms so that the moment of inertia becomes 1 kg·m². What is her new angular speed?",
+    "options": [
+      "0.8 rad/s",
+      "10 rad/s",
+      "8 rad/s",
+      "20 rad/s"
+    ],
+    "answer": "D",
+    "solution": "I₁ω₁ = I₂ω₂ ⇒ ω₂ = 20 rad/s."
+  },
+  {
+    "id": "PHY-CR-1017",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "angular momentum conservation",
+    "difficulty": "hard",
+    "style": "Applied / scenario",
+    "question": "A skater spinning at 2 rad/s with a moment of inertia of 8 kg·m² pulls in her arms so that the moment of inertia becomes 4 kg·m². What is her new angular speed?",
+    "options": [
+      "64 rad/s",
+      "4 rad/s",
+      "2 rad/s",
+      "6 rad/s"
+    ],
+    "answer": "B",
+    "solution": "I₁ω₁ = I₂ω₂ ⇒ ω₂ = 4 rad/s."
+  },
+  {
+    "id": "PHY-CR-1023",
+    "topic": "Circular & Rotational Motion",
+    "subtopic": "max speed on a curve",
+    "difficulty": "hard",
+    "style": "Applied / scenario",
+    "question": "A car rounds a flat circular bend of radius 40 m. The coefficient of friction between the tyres and road is 0.4. What is the maximum speed at which it can turn without skidding? (Use g = 9.8 m/s².)",
+    "options": [
+      "12.5 m/s",
+      "17.7 m/s",
+      "25 m/s",
+      "19.8 m/s"
+    ],
+    "answer": "A",
+    "solution": "μmg = mv²/r ⇒ v = √(μgr) = 12.5 m/s."
+  },
+  {
+    "id": "PHY-DY-1055",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "Atwood machine",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "Two masses of 4 kg and 1 kg hang over a light frictionless pulley. What is the tension in the string? (Use g = 9.8 m/s².)",
+    "options": [
+      "29.4 N",
+      "15.7 N",
+      "49 N",
+      "9.8 N"
+    ],
+    "answer": "B",
+    "solution": "T = 2m₁m₂g/(m₁+m₂) = 15.7 N."
+  },
+  {
+    "id": "PHY-DY-1060",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "elastic collision",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A 2 kg ball moving at 8 m/s collides elastically head-on with a stationary 1 kg ball. What is the speed of the 1 kg ball after the collision?",
+    "options": [
+      "5.33 m/s",
+      "10.7 m/s",
+      "16 m/s",
+      "8 m/s"
+    ],
+    "answer": "B",
+    "solution": "v₂ = 2m₁u/(m₁+m₂) = 10.7 m/s."
+  },
+  {
+    "id": "PHY-DY-1078",
+    "topic": "Dynamics & Momentum",
+    "subtopic": "Atwood machine",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "Two masses of 4 kg and 1 kg hang over a light frictionless pulley. What is the acceleration of the masses? (Use g = 9.8 m/s².)",
+    "options": [
+      "11.8 m/s²",
+      "16.3 m/s²",
+      "5.88 m/s²",
+      "7.35 m/s²"
+    ],
+    "answer": "C",
+    "solution": "a = (m₁ − m₂)g/(m₁ + m₂) = 5.88 m/s²."
+  },
+  {
+    "id": "PHY-ES-1014",
+    "topic": "Electrostatics",
+    "subtopic": "net force from two charges",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A charge q₃ = −6 µC is at the origin. Charge q₁ = +6 µC is on the y-axis at 3 cm and charge q₂ = +8 µC is on the x-axis at 5 cm. What is the magnitude of the net electrostatic force on q₃? (k = 9.0 × 10⁹ N·m²/C².)",
+    "options": [
+      "399 N",
+      "62200 N",
+      "187 N",
+      "266 N"
+    ],
+    "answer": "A",
+    "solution": "F₁ = 360 N (along +y), F₂ = 173 N (along +x); F = √(F₁² + F₂²) = 399 N."
+  },
+  {
+    "id": "PHY-ES-1026",
+    "topic": "Electrostatics",
+    "subtopic": "electron in a field",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "An electron is accelerated from rest through a potential difference of 1000 V. What kinetic energy does it gain? (e = 1.6 × 10⁻¹⁹ C.)",
+    "options": [
+      "1.6×10⁻²² J",
+      "8.0×10⁻¹⁷ J",
+      "1.6×10⁻¹⁶ J",
+      "3.2×10⁻¹⁶ J"
+    ],
+    "answer": "C",
+    "solution": "KE = eV = 1.6×10⁻¹⁹×1000 = 1.6×10⁻¹⁶ J."
+  },
+  {
+    "id": "PHY-ES-1027",
+    "topic": "Electrostatics",
+    "subtopic": "electron in a field",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "An electron is accelerated from rest through a potential difference of 100 V. What kinetic energy does it gain? (e = 1.6 × 10⁻¹⁹ C.)",
+    "options": [
+      "8.0×10⁻¹⁸ J",
+      "1.6×10⁻¹⁷ J",
+      "3.2×10⁻¹⁷ J",
+      "6.25×10²⁰ J"
+    ],
+    "answer": "B",
+    "solution": "KE = eV = 1.6×10⁻¹⁹×100 = 1.6×10⁻¹⁷ J."
+  },
+  {
+    "id": "PHY-ES-1035",
+    "topic": "Electrostatics",
+    "subtopic": "net force from two charges",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A charge q₃ = −2 µC is at the origin. Charge q₁ = +4 µC is on the y-axis at 4 cm and charge q₂ = +4 µC is on the x-axis at 8 cm. What is the magnitude of the net electrostatic force on q₃? (k = 9.0 × 10⁹ N·m²/C².)",
+    "options": [
+      "45 N",
+      "28.1 N",
+      "46.4 N",
+      "33.7 N"
+    ],
+    "answer": "C",
+    "solution": "F₁ = 45 N (along +y), F₂ = 11.2 N (along +x); F = √(F₁² + F₂²) = 46.4 N."
+  },
+  {
+    "id": "PHY-ES-1068",
+    "topic": "Electrostatics",
+    "subtopic": "electron in a field",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "An electron is accelerated from rest through a potential difference of 500 V. What kinetic energy does it gain? (e = 1.6 × 10⁻¹⁹ C.)",
+    "options": [
+      "1.6×10⁻¹⁶ J",
+      "8.0×10⁻¹⁷ J",
+      "3.13×10²¹ J",
+      "3.2×10⁻²² J"
+    ],
+    "answer": "B",
+    "solution": "KE = eV = 1.6×10⁻¹⁹×500 = 8.0×10⁻¹⁷ J."
+  },
+  {
+    "id": "PHY-ES-1071",
+    "topic": "Electrostatics",
+    "subtopic": "net force from two charges",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "A charge q₃ = −6 µC is at the origin. Charge q₁ = +5 µC is on the y-axis at 6 cm and charge q₂ = +4 µC is on the x-axis at 5 cm. What is the magnitude of the net electrostatic force on q₃? (k = 9.0 × 10⁹ N·m²/C².)",
+    "options": [
+      "11.4 N",
+      "86.4 N",
+      "114 N",
+      "6480 N"
+    ],
+    "answer": "C",
+    "solution": "F₁ = 75 N (along +y), F₂ = 86.4 N (along +x); F = √(F₁² + F₂²) = 114 N."
+  }
+]

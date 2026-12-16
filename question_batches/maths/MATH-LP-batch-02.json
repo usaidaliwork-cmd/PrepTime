@@ -1,0 +1,482 @@
+[
+  {
+    "id": "MATH-LP-2031",
+    "topic": "Linear Programming",
+    "subtopic": "Feasible points",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "Which point lies in the region $x+y\\le4$, $x\\ge0$, $y\\ge0$?",
+    "options": [
+      "$(3,2)$",
+      "$(1,2)$",
+      "$(-1,1)$",
+      "$(5,0)$"
+    ],
+    "answer": "B",
+    "solution": "Test each point in all three inequalities.\n$(1,2)$: $1+2=3\\le4$ and both coordinates are non-negative ✓.\n$(3,2)$ and $(5,0)$ break $x+y\\le4$; $(-1,1)$ breaks $x\\ge0$."
+  },
+  {
+    "id": "MATH-LP-2032",
+    "topic": "Linear Programming",
+    "subtopic": "Feasible region",
+    "difficulty": "easy",
+    "style": "Conceptual",
+    "question": "In a linear programming problem, the feasible region is",
+    "options": [
+      "the set of points that satisfy all the constraints",
+      "the point where the objective function is largest",
+      "the region where at least one constraint holds",
+      "the area under the objective function"
+    ],
+    "answer": "A",
+    "solution": "A point is feasible when it obeys every constraint at once.\nThe feasible region is the set of all such points; the optimum is then searched for inside it."
+  },
+  {
+    "id": "MATH-LP-2033",
+    "topic": "Linear Programming",
+    "subtopic": "Corner points",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "What are the corner points of the region $x+y\\le4$, $x\\ge0$, $y\\ge0$?",
+    "options": [
+      "$(0,0)$, $(4,4)$",
+      "$(4,0)$, $(0,4)$ only",
+      "$(0,0)$, $(2,2)$, $(4,4)$",
+      "$(0,0)$, $(4,0)$, $(0,4)$"
+    ],
+    "answer": "D",
+    "solution": "The region is a triangle bounded by the two axes and the line $x+y=4$.\nIts vertices are the origin and the two intercepts: $(0,0)$, $(4,0)$, $(0,4)$."
+  },
+  {
+    "id": "MATH-LP-2034",
+    "topic": "Linear Programming",
+    "subtopic": "Maximising",
+    "difficulty": "medium",
+    "style": "Multi-step reasoning",
+    "question": "Find the maximum of $z=3x+2y$ subject to $x+y\\le4$, $x\\ge0$, $y\\ge0$.",
+    "options": [
+      "$8$",
+      "$20$",
+      "$12$",
+      "$10$"
+    ],
+    "answer": "C",
+    "solution": "Check the corners: $(0,0)\\to0$, $(4,0)\\to12$, $(0,4)\\to8$.\nThe maximum is $12$, at $(4,0)$."
+  },
+  {
+    "id": "MATH-LP-2035",
+    "topic": "Linear Programming",
+    "subtopic": "Corner points",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "The lines $2x+y=8$ and $x+2y=8$ meet at which point?",
+    "options": [
+      "$(4,0)$",
+      "$\\left(\\dfrac83,\\dfrac83\\right)$",
+      "$(2,4)$",
+      "$(4,4)$"
+    ],
+    "answer": "B",
+    "solution": "Add the equations: $3x+3y=16$, so $x+y=\\dfrac{16}{3}$. Subtract them: $x-y=0$.\nSo $x=y=\\dfrac83$."
+  },
+  {
+    "id": "MATH-LP-2036",
+    "topic": "Linear Programming",
+    "subtopic": "Maximising",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the maximum of $z=x+y$ subject to $2x+y\\le8$, $x+2y\\le8$, $x\\ge0$, $y\\ge0$.",
+    "options": [
+      "$\\dfrac{16}{3}$",
+      "$4$",
+      "$8$",
+      "$\\dfrac83$"
+    ],
+    "answer": "A",
+    "solution": "Corners: $(0,0)$, $(4,0)$, $(0,4)$ and $\\left(\\dfrac83,\\dfrac83\\right)$ where the two lines meet.\n$z$: $0$, $4$, $4$, $\\dfrac{16}{3}$. The maximum is $\\dfrac{16}{3}$ at $\\left(\\dfrac83,\\dfrac83\\right)$."
+  },
+  {
+    "id": "MATH-LP-2037",
+    "topic": "Linear Programming",
+    "subtopic": "Maximising",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the maximum of $z=3x+y$ subject to $2x+y\\le8$, $x+2y\\le8$, $x\\ge0$, $y\\ge0$.",
+    "options": [
+      "$\\dfrac{32}{3}$",
+      "$4$",
+      "$16$",
+      "$12$"
+    ],
+    "answer": "D",
+    "solution": "Corners: $(0,0)\\to0$, $(4,0)\\to12$, $(0,4)\\to4$, $\\left(\\dfrac83,\\dfrac83\\right)\\to\\dfrac{32}{3}$.\nThe maximum is $12$ at $(4,0)$. The optimum moves to a different corner when the objective changes."
+  },
+  {
+    "id": "MATH-LP-2038",
+    "topic": "Linear Programming",
+    "subtopic": "Minimising",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the minimum of $z=2x+3y$ subject to $x+y\\ge5$, $x\\ge1$, $y\\ge1$.",
+    "options": [
+      "$14$",
+      "$5$",
+      "$11$",
+      "$10$"
+    ],
+    "answer": "C",
+    "solution": "The region is unbounded, with corners $(4,1)$ and $(1,4)$.\n$z(4,1)=8+3=11$ and $z(1,4)=2+12=14$. Moving further out only makes $z$ larger, so the minimum is $11$."
+  },
+  {
+    "id": "MATH-LP-2039",
+    "topic": "Linear Programming",
+    "subtopic": "Objective function",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "In linear programming, the function $z=ax+by$ that is to be maximised or minimised is called the",
+    "options": [
+      "constraint",
+      "objective function",
+      "feasible function",
+      "boundary function"
+    ],
+    "answer": "B",
+    "solution": "The objective function expresses the goal (such as profit or cost) in terms of the decision variables.\nThe constraints are the inequalities that limit the choice."
+  },
+  {
+    "id": "MATH-LP-2040",
+    "topic": "Linear Programming",
+    "subtopic": "Graphing inequalities",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "The graph of $x\\ge2$ in the $xy$-plane is",
+    "options": [
+      "the line $x=2$ and the half-plane to its right",
+      "the line $x=2$ and the half-plane to its left",
+      "the half-plane above $y=2$",
+      "only the line $x=2$"
+    ],
+    "answer": "A",
+    "solution": "Points with $x\\ge2$ are on or to the right of the vertical line $x=2$.\nThe line itself is included because of the '$\\ge$' sign."
+  },
+  {
+    "id": "MATH-LP-2041",
+    "topic": "Linear Programming",
+    "subtopic": "Inequality from a region",
+    "difficulty": "medium",
+    "style": "Reverse / find the value",
+    "question": "A region is bounded by the line through $(0,3)$ and $(3,0)$ and contains the origin, with the line included. Which inequality describes it?",
+    "options": [
+      "$x+y\\ge3$",
+      "$x-y\\le3$",
+      "$x+y<3$",
+      "$x+y\\le3$"
+    ],
+    "answer": "D",
+    "solution": "The line through $(0,3)$ and $(3,0)$ is $x+y=3$.\nThe origin gives $0\\le3$, so the side containing it is $x+y\\le3$ ('$\\le$' because the line is included)."
+  },
+  {
+    "id": "MATH-LP-2042",
+    "topic": "Linear Programming",
+    "subtopic": "Redundant constraints",
+    "difficulty": "hard",
+    "style": "Conceptual",
+    "question": "Which constraint is redundant (it does not change the feasible region) in: $x+y\\le10$, $x\\le4$, $y\\le4$, $x\\ge0$, $y\\ge0$?",
+    "options": [
+      "$x\\le4$",
+      "$y\\le4$",
+      "$x+y\\le10$",
+      "$x\\ge0$"
+    ],
+    "answer": "C",
+    "solution": "With $x\\le4$ and $y\\le4$, the largest possible $x+y$ is $8$, so $x+y\\le10$ is always satisfied.\nRemoving it leaves the region unchanged; removing any of the others would enlarge it."
+  },
+  {
+    "id": "MATH-LP-2043",
+    "topic": "Linear Programming",
+    "subtopic": "Word problems",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A factory makes products A and B. A gives Rs 30 profit and needs 2 machine hours and 1 labour hour; B gives Rs 20 profit and needs 1 machine hour and 2 labour hours. At most 10 machine hours and 8 labour hours are available. What is the maximum profit?",
+    "options": [
+      "Rs 150",
+      "Rs 160",
+      "Rs 120",
+      "Rs 180"
+    ],
+    "answer": "B",
+    "solution": "Constraints: $2x+y\\le10$, $x+2y\\le8$, $x,y\\ge0$; profit $P=30x+20y$.\nCorners: $(0,0)$, $(5,0)$, $(0,4)$ and $(4,2)$ (where the two lines meet).\n$P$: $0$, $150$, $80$, $120+40=160$. Maximum Rs 160."
+  },
+  {
+    "id": "MATH-LP-2044",
+    "topic": "Linear Programming",
+    "subtopic": "Word problems",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "In the factory problem ($2x+y\\le10$ machine hours, $x+2y\\le8$ labour hours, profit $30x+20y$), how many units of product A should be made for the maximum profit?",
+    "options": [
+      "$4$",
+      "$5$",
+      "$2$",
+      "$0$"
+    ],
+    "answer": "A",
+    "solution": "The maximum profit Rs 160 occurs at the corner $(4,2)$, where both resources are fully used.\nSo make 4 units of A (and 2 of B). Making 5 of A uses all machine time but gives only Rs 150."
+  },
+  {
+    "id": "MATH-LP-2045",
+    "topic": "Linear Programming",
+    "subtopic": "Feasible points",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Which inequality does the point $(2,3)$ satisfy?",
+    "options": [
+      "$2x+3y\\le12$",
+      "$x-y\\ge0$",
+      "$y\\le2$",
+      "$x+y\\le6$"
+    ],
+    "answer": "D",
+    "solution": "Substitute $x=2$, $y=3$:\n$x+y=5\\le6$ ✓; $2x+3y=13>12$ ✗; $x-y=-1<0$ ✗; $y=3>2$ ✗."
+  },
+  {
+    "id": "MATH-LP-2046",
+    "topic": "Linear Programming",
+    "subtopic": "Boundary points",
+    "difficulty": "hard",
+    "style": "Reverse / find the parameter",
+    "question": "The point $(a,2)$ lies in the region $x+2y\\le10$, $x\\ge0$. What is the largest possible value of $a$?",
+    "options": [
+      "$8$",
+      "$10$",
+      "$6$",
+      "$4$"
+    ],
+    "answer": "C",
+    "solution": "Substitute $y=2$: $a+4\\le10$, so $a\\le6$.\nThe largest value is $a=6$, where the point lies on the boundary line."
+  },
+  {
+    "id": "MATH-LP-2047",
+    "topic": "Linear Programming",
+    "subtopic": "Corner points",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Where does the boundary line $x=3$ meet the boundary line $x+y=5$?",
+    "options": [
+      "$(2,3)$",
+      "$(3,2)$",
+      "$(3,5)$",
+      "$(5,3)$"
+    ],
+    "answer": "B",
+    "solution": "Put $x=3$ into $x+y=5$: $y=2$.\nThe corner is $(3,2)$."
+  },
+  {
+    "id": "MATH-LP-2048",
+    "topic": "Linear Programming",
+    "subtopic": "Corner point theorem",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "If a linear objective function has a maximum on a bounded feasible region, where must that maximum occur?",
+    "options": [
+      "at a corner point of the region",
+      "at the centre of the region",
+      "at the origin",
+      "anywhere inside the region"
+    ],
+    "answer": "A",
+    "solution": "The level lines $ax+by=k$ are parallel; sliding them across the region, the last point touched is always a vertex.\nThat is why only the corner points need to be checked."
+  },
+  {
+    "id": "MATH-LP-2049",
+    "topic": "Linear Programming",
+    "subtopic": "Minimising",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the minimum of $z=x-y$ over the region $0\\le x\\le3$, $0\\le y\\le2$.",
+    "options": [
+      "$0$",
+      "$1$",
+      "$-3$",
+      "$-2$"
+    ],
+    "answer": "D",
+    "solution": "The region is a rectangle with corners $(0,0)$, $(3,0)$, $(3,2)$, $(0,2)$.\n$z$: $0$, $3$, $1$, $-2$. The minimum is $-2$ at $(0,2)$."
+  },
+  {
+    "id": "MATH-LP-2050",
+    "topic": "Linear Programming",
+    "subtopic": "Maximising",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the maximum of $z=5x+4y$ subject to $x\\le4$, $y\\le3$, $x+y\\le6$, $x\\ge0$, $y\\ge0$.",
+    "options": [
+      "$27$",
+      "$32$",
+      "$28$",
+      "$20$"
+    ],
+    "answer": "C",
+    "solution": "Corners: $(0,0)$, $(4,0)$, $(4,2)$, $(3,3)$, $(0,3)$.\n$z$: $0$, $20$, $28$, $27$, $12$. Maximum $28$ at $(4,2)$.\n($32$ comes from $(4,3)$, which breaks $x+y\\le6$.)"
+  },
+  {
+    "id": "MATH-LP-2051",
+    "topic": "Linear Programming",
+    "subtopic": "Graphing inequalities",
+    "difficulty": "easy",
+    "style": "Conceptual",
+    "question": "The region $y\\le2$ is",
+    "options": [
+      "on and above the line $y=2$",
+      "on and below the line $y=2$",
+      "to the left of the line $x=2$",
+      "only the line $y=2$"
+    ],
+    "answer": "B",
+    "solution": "Points with $y\\le2$ have a $y$-coordinate of at most $2$.\nThey lie on the horizontal line $y=2$ or below it."
+  },
+  {
+    "id": "MATH-LP-2052",
+    "topic": "Linear Programming",
+    "subtopic": "Intercepts of boundary lines",
+    "difficulty": "easy",
+    "style": "Direct calculation",
+    "question": "Where does the boundary line $3x+2y=12$ cut the $x$-axis?",
+    "options": [
+      "$(4,0)$",
+      "$(0,6)$",
+      "$(6,0)$",
+      "$(12,0)$"
+    ],
+    "answer": "A",
+    "solution": "On the $x$-axis $y=0$: $3x=12$, so $x=4$.\nThe point is $(4,0)$. ($(0,6)$ is the $y$-intercept.)"
+  },
+  {
+    "id": "MATH-LP-2053",
+    "topic": "Linear Programming",
+    "subtopic": "Feasible points",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Which point does NOT satisfy $x-2y\\ge0$?",
+    "options": [
+      "$(3,1)$",
+      "$(4,2)$",
+      "$(2,0)$",
+      "$(1,1)$"
+    ],
+    "answer": "D",
+    "solution": "Substitute: $(1,1)$: $1-2=-1<0$ ✗.\n$(3,1)$: $1\\ge0$ ✓; $(4,2)$: $0\\ge0$ ✓ (on the line); $(2,0)$: $2\\ge0$ ✓."
+  },
+  {
+    "id": "MATH-LP-2054",
+    "topic": "Linear Programming",
+    "subtopic": "Maximising",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the maximum of $z=y$ subject to $x+y\\le6$, $x-y\\ge0$, $x\\ge0$, $y\\ge0$.",
+    "options": [
+      "$6$",
+      "$0$",
+      "$3$",
+      "$2$"
+    ],
+    "answer": "C",
+    "solution": "The region is the triangle with corners $(0,0)$, $(6,0)$ and $(3,3)$ (where $x+y=6$ meets $x=y$).\nThe largest $y$ is $3$, at $(3,3)$. ($6$ comes from $(0,6)$, which breaks $x-y\\ge0$.)"
+  },
+  {
+    "id": "MATH-LP-2055",
+    "topic": "Linear Programming",
+    "subtopic": "Area of a feasible region",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "Find the area of the feasible region $x+y\\le4$, $x\\ge0$, $y\\ge0$.",
+    "options": [
+      "$16$",
+      "$8$",
+      "$4$",
+      "$2$"
+    ],
+    "answer": "B",
+    "solution": "It is a right triangle with legs $4$ and $4$ along the axes.\nArea $=\\dfrac12\\times4\\times4=8$. ($16$ forgets the $\\dfrac12$.)"
+  },
+  {
+    "id": "MATH-LP-2056",
+    "topic": "Linear Programming",
+    "subtopic": "Area of a feasible region",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the area of the feasible region $x+y\\le6$, $x-y\\ge0$, $y\\ge0$.",
+    "options": [
+      "$9$",
+      "$18$",
+      "$12$",
+      "$6$"
+    ],
+    "answer": "A",
+    "solution": "Corners: $(0,0)$, $(6,0)$ and $(3,3)$.\nBase along the $x$-axis $=6$, height $=3$: area $=\\dfrac12\\times6\\times3=9$."
+  },
+  {
+    "id": "MATH-LP-2057",
+    "topic": "Linear Programming",
+    "subtopic": "Maximising",
+    "difficulty": "hard",
+    "style": "Multi-step reasoning",
+    "question": "Find the maximum of $z=2x+5y$ subject to $x+y\\le6$, $x-y\\ge0$, $y\\ge0$.",
+    "options": [
+      "$12$",
+      "$30$",
+      "$15$",
+      "$21$"
+    ],
+    "answer": "D",
+    "solution": "Corners: $(0,0)\\to0$, $(6,0)\\to12$, $(3,3)\\to6+15=21$.\nMaximum $21$ at $(3,3)$. ($30$ uses $(0,6)$, which is not in the region.)"
+  },
+  {
+    "id": "MATH-LP-2058",
+    "topic": "Linear Programming",
+    "subtopic": "Corner points",
+    "difficulty": "medium",
+    "style": "Direct calculation",
+    "question": "How many corner points does the region $0\\le x\\le4$, $0\\le y\\le3$ have?",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$6$"
+    ],
+    "answer": "C",
+    "solution": "It is a rectangle with corners $(0,0)$, $(4,0)$, $(4,3)$ and $(0,3)$: 4 corner points."
+  },
+  {
+    "id": "MATH-LP-2059",
+    "topic": "Linear Programming",
+    "subtopic": "Word problems",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "Food A costs Rs 4 per unit and gives 2 units of protein; food B costs Rs 3 per unit and gives 1 unit of protein. A diet must have at least 8 units of protein and at least 6 units of food in total. What is the minimum cost?",
+    "options": [
+      "Rs 24",
+      "Rs 20",
+      "Rs 18",
+      "Rs 16"
+    ],
+    "answer": "B",
+    "solution": "Constraints: $2x+y\\ge8$, $x+y\\ge6$, $x,y\\ge0$; cost $C=4x+3y$.\nCorners: $(0,8)\\to24$, $(2,4)\\to8+12=20$, $(6,0)\\to24$.\nThe region is unbounded but the cost only grows further out, so the minimum is Rs 20 at $(2,4)$."
+  },
+  {
+    "id": "MATH-LP-2060",
+    "topic": "Linear Programming",
+    "subtopic": "Decision variables",
+    "difficulty": "medium",
+    "style": "Conceptual",
+    "question": "In a linear programming problem, the unknown quantities $x$ and $y$ that we choose (such as how many of each product to make) are called",
+    "options": [
+      "decision variables",
+      "objective functions",
+      "constraints",
+      "corner points"
+    ],
+    "answer": "A",
+    "solution": "The decision variables are the quantities under our control.\nThe constraints limit them, and the objective function measures how good a choice is."
+  }
+]

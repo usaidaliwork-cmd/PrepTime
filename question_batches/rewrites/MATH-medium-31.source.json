@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-SS-1099",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$3+3(-\\dfrac{1}{2})+3(-\\dfrac{1}{2})^2+\\cdots$",
+      "$3+3(\\dfrac{5}{2})+3(\\dfrac{5}{2})^2+\\cdots$",
+      "$3+3(3)+3(3)^2+\\cdots$",
+      "$3+3(-2)+3(-2)^2+\\cdots$"
+    ],
+    "answer": "A",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1101",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$1+1(-3)+1(-3)^2+\\cdots$",
+      "$1+1(-1)+1(-1)^2+\\cdots$",
+      "$1+1(\\dfrac{1}{3})+1(\\dfrac{1}{3})^2+\\cdots$",
+      "$1+1(2)+1(2)^2+\\cdots$"
+    ],
+    "answer": "C",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1102",
+    "topic": "Sequences & Series",
+    "subtopic": "Means",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the arithmetic mean of 18 and 23.",
+    "options": [
+      "$\\dfrac{47}{2}$",
+      "$\\dfrac{41}{2}$",
+      "$\\dfrac{2}{41}$",
+      "$\\dfrac{123}{2}$"
+    ],
+    "answer": "B",
+    "solution": "$AM=\\dfrac{a+b}{2}=\\dfrac{41}{2}$."
+  },
+  {
+    "id": "MATH-SS-1103",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{10}k^2$.",
+    "options": [
+      "$385$",
+      "$\\dfrac{1}{385}$",
+      "$382$",
+      "$387$"
+    ],
+    "answer": "A",
+    "solution": "Use the standard summation formulae to get $385$."
+  },
+  {
+    "id": "MATH-SS-1104",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{28}k^2$.",
+    "options": [
+      "$7711$",
+      "$15428$",
+      "$7714$",
+      "$7716$"
+    ],
+    "answer": "C",
+    "solution": "Use the standard summation formulae to get $7714$."
+  },
+  {
+    "id": "MATH-SS-1105",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{14}k^3$.",
+    "options": [
+      "$\\dfrac{11025}{2}$",
+      "$11028$",
+      "$11025$",
+      "$11024$"
+    ],
+    "answer": "C",
+    "solution": "Use the standard summation formulae to get $11025$."
+  },
+  {
+    "id": "MATH-SS-1106",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$5+5(\\dfrac{5}{2})+5(\\dfrac{5}{2})^2+\\cdots$",
+      "$5+5(-1)+5(-1)^2+\\cdots$",
+      "$5+5(3)+5(3)^2+\\cdots$",
+      "$5+5(\\dfrac{1}{3})+5(\\dfrac{1}{3})^2+\\cdots$"
+    ],
+    "answer": "D",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1107",
+    "topic": "Sequences & Series",
+    "subtopic": "Arithmetic progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In an arithmetic progression the 11th term is 42 and the common difference is 4. Find the first term.",
+    "options": [
+      "$2$",
+      "$6$",
+      "$4$",
+      "$\\dfrac{1}{2}$"
+    ],
+    "answer": "A",
+    "solution": "$a=a_p-(p-1)d=2$."
+  },
+  {
+    "id": "MATH-SS-1108",
+    "topic": "Sequences & Series",
+    "subtopic": "Infinite geometric series",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the sum to infinity of the series $10+\\dfrac{10}{3}+\\dfrac{10}{9}+\\cdots$",
+    "options": [
+      "$30$",
+      "$\\dfrac{15}{2}$",
+      "$\\dfrac{40}{3}$",
+      "$15$"
+    ],
+    "answer": "D",
+    "solution": "$S_\\infty=\\dfrac{a}{1-r}=\\dfrac{10}{1-(\\dfrac{1}{3})}=15$."
+  },
+  {
+    "id": "MATH-SS-1110",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "Logs are stacked so that the bottom row has 16 logs and each row above has one fewer, up to a single log on top. How many logs are there in total?",
+    "options": [
+      "$\\dfrac{1}{136}$",
+      "$408$",
+      "$136$",
+      "$134$"
+    ],
+    "answer": "C",
+    "solution": "$1+2+\\cdots+16=\\dfrac{16\\cdot17}{2}=136$."
+  },
+  {
+    "id": "MATH-SS-1112",
+    "topic": "Sequences & Series",
+    "subtopic": "Infinite geometric series",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the sum to infinity of the series $11+\\dfrac{11}{3}+\\dfrac{11}{9}+\\cdots$",
+    "options": [
+      "$\\dfrac{33}{2}$",
+      "$\\dfrac{22}{3}$",
+      "$\\dfrac{33}{4}$",
+      "$\\dfrac{44}{3}$"
+    ],
+    "answer": "A",
+    "solution": "$S_\\infty=\\dfrac{a}{1-r}=\\dfrac{11}{1-(\\dfrac{1}{3})}=\\dfrac{33}{2}$."
+  },
+  {
+    "id": "MATH-SS-1113",
+    "topic": "Sequences & Series",
+    "subtopic": "Infinite geometric series",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "Find the sum to infinity of the series $2-\\dfrac{2}{3}+\\dfrac{2}{9}+\\cdots$",
+    "options": [
+      "$\\dfrac{8}{3}$",
+      "$\\dfrac{3}{2}$",
+      "$3$",
+      "$\\dfrac{4}{3}$"
+    ],
+    "answer": "B",
+    "solution": "$S_\\infty=\\dfrac{a}{1-r}=\\dfrac{2}{1-(-\\dfrac{1}{3})}=\\dfrac{3}{2}$."
+  },
+  {
+    "id": "MATH-SS-1114",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{30}k$.",
+    "options": [
+      "$465$",
+      "$466$",
+      "$\\dfrac{465}{2}$",
+      "$495$"
+    ],
+    "answer": "A",
+    "solution": "Use the standard summation formulae to get $465$."
+  },
+  {
+    "id": "MATH-SS-1115",
+    "topic": "Sequences & Series",
+    "subtopic": "Arithmetic progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "In an arithmetic progression the 11th term is 39 and the common difference is 3. Find the first term.",
+    "options": [
+      "$10$",
+      "$6$",
+      "$7$",
+      "$9$"
+    ],
+    "answer": "D",
+    "solution": "$a=a_p-(p-1)d=9$."
+  },
+  {
+    "id": "MATH-SS-1116",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$1+1(3)+1(3)^2+\\cdots$",
+      "$1+1(-1)+1(-1)^2+\\cdots$",
+      "$1+1(\\dfrac{3}{2})+1(\\dfrac{3}{2})^2+\\cdots$",
+      "$1+1(-\\dfrac{1}{2})+1(-\\dfrac{1}{2})^2+\\cdots$"
+    ],
+    "answer": "D",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1120",
+    "topic": "Sequences & Series",
+    "subtopic": "Sequences",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "A sequence is defined by $a_1=4$ and $a_{n+1}=3a_n-1$. Find $a_5$.",
+    "options": [
+      "$284$",
+      "$281$",
+      "$286$",
+      "$142$"
+    ],
+    "answer": "A",
+    "solution": "Apply the recurrence four times to reach $a_5=284$."
+  },
+  {
+    "id": "MATH-SS-1121",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$5+5(-1)+5(-1)^2+\\cdots$",
+      "$5+5(\\dfrac{1}{4})+5(\\dfrac{1}{4})^2+\\cdots$",
+      "$5+5(2)+5(2)^2+\\cdots$",
+      "$5+5(3)+5(3)^2+\\cdots$"
+    ],
+    "answer": "B",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1122",
+    "topic": "Sequences & Series",
+    "subtopic": "Arithmetic progressions",
+    "difficulty": "medium",
+    "style": "Numerical calculation",
+    "question": "How many terms are there in the arithmetic progression $10,11,12,\\ldots,21$?",
+    "options": [
+      "$12$",
+      "$15$",
+      "$-12$",
+      "$13$"
+    ],
+    "answer": "A",
+    "solution": "$n=\\dfrac{l-a}{d}+1=11+1=12$."
+  },
+  {
+    "id": "MATH-SS-1126",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A person's starting monthly salary is Rs. 25000 and increases by Rs. 500 every year. What is the monthly salary in year 8?",
+    "options": [
+      "$28500$",
+      "$28499$",
+      "$28503$",
+      "$57000$"
+    ],
+    "answer": "A",
+    "solution": "AP with $a=25000$, $d=500$: $a_{8}=28500$."
+  },
+  {
+    "id": "MATH-SS-1129",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$2+2(-1)+2(-1)^2+\\cdots$",
+      "$2+2(2)+2(2)^2+\\cdots$",
+      "$2+2(-\\dfrac{1}{2})+2(-\\dfrac{1}{2})^2+\\cdots$",
+      "$2+2(3)+2(3)^2+\\cdots$"
+    ],
+    "answer": "C",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1131",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$4+4(-2)+4(-2)^2+\\cdots$",
+      "$4+4(3)+4(3)^2+\\cdots$",
+      "$4+4(1)+4(1)^2+\\cdots$",
+      "$4+4(\\dfrac{1}{2})+4(\\dfrac{1}{2})^2+\\cdots$"
+    ],
+    "answer": "D",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1133",
+    "topic": "Sequences & Series",
+    "subtopic": "Applications of sequences",
+    "difficulty": "medium",
+    "style": "Applied / word problem",
+    "question": "A bacterial culture doubles every hour. If it starts with 1000 bacteria, how many are there after 4 hours?",
+    "options": [
+      "$16001$",
+      "$15998$",
+      "$16002$",
+      "$16000$"
+    ],
+    "answer": "D",
+    "solution": "GP with ratio 2: $1000\\cdot2^{4}=16000$."
+  },
+  {
+    "id": "MATH-SS-1135",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$1+1(1)+1(1)^2+\\cdots$",
+      "$1+1(\\dfrac{5}{2})+1(\\dfrac{5}{2})^2+\\cdots$",
+      "$1+1(\\dfrac{2}{3})+1(\\dfrac{2}{3})^2+\\cdots$",
+      "$1+1(2)+1(2)^2+\\cdots$"
+    ],
+    "answer": "C",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1136",
+    "topic": "Sequences & Series",
+    "subtopic": "Convergence of series",
+    "difficulty": "medium",
+    "style": "Concept / definition",
+    "question": "Which of the following infinite geometric series has a finite sum?",
+    "options": [
+      "$4+4(-2)+4(-2)^2+\\cdots$",
+      "$4+4(\\dfrac{5}{2})+4(\\dfrac{5}{2})^2+\\cdots$",
+      "$4+4(\\dfrac{3}{2})+4(\\dfrac{3}{2})^2+\\cdots$",
+      "$4+4(\\dfrac{2}{3})+4(\\dfrac{2}{3})^2+\\cdots$"
+    ],
+    "answer": "D",
+    "solution": "A geometric series converges only if $|r|<1$."
+  },
+  {
+    "id": "MATH-SS-1137",
+    "topic": "Sequences & Series",
+    "subtopic": "Sigma notation",
+    "difficulty": "medium",
+    "style": "Formula / identity",
+    "question": "Evaluate $\\sum_{k=1}^{7}k$.",
+    "options": [
+      "$31$",
+      "$28$",
+      "$56$",
+      "$84$"
+    ],
+    "answer": "B",
+    "solution": "Use the standard summation formulae to get $28$."
+  }
+]

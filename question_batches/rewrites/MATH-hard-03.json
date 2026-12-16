@@ -1,0 +1,402 @@
+[
+  {
+    "id": "MATH-MD-1181",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Applications of matrices",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 2 pens and 2 notebooks cost Rs. 20, while 4 pens and 3 notebooks cost Rs. 38. Find the cost of a pen.",
+    "options": [
+      "$-8$",
+      "$8$",
+      "$7$",
+      "$\\dfrac{1}{8}$"
+    ],
+    "answer": "B",
+    "solution": "The equations are $2x+2y=20$ and $4x+3y=38$.\nCramer's rule: $D=2\\cdot3-2\\cdot4=-2$, $D_x=20\\cdot3-2\\cdot38=-16$, $D_y=2\\cdot38-20\\cdot4=-4$.\nSo $x=\\dfrac{-16}{-2}=8$ and $y=\\dfrac{-4}{-2}=2$: a pen costs Rs. 8."
+  },
+  {
+    "id": "MATH-MD-1195",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Applications of matrices",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 1 pens and 1 notebooks cost Rs. 12, while 1 pens and 2 notebooks cost Rs. 17. Find the cost of a notebook.",
+    "options": [
+      "$4$",
+      "$2$",
+      "$\\dfrac{1}{5}$",
+      "$5$"
+    ],
+    "answer": "D",
+    "solution": "The equations are $x+y=12$ and $x+2y=17$.\nCramer's rule: $D=1\\cdot2-1\\cdot1=1$, $D_x=12\\cdot2-1\\cdot17=7$, $D_y=1\\cdot17-12\\cdot1=5$.\nSo $x=\\dfrac{7}{1}=7$ and $y=\\dfrac{5}{1}=5$: a notebook costs Rs. 5."
+  },
+  {
+    "id": "MATH-MD-1205",
+    "topic": "Matrices & Determinants",
+    "subtopic": "Applications of matrices",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A pen costs Rs. $x$ and a notebook costs Rs. $y$. 4 pens and 4 notebooks cost Rs. 68, while 3 pens and 2 notebooks cost Rs. 42. Find the cost of a notebook.",
+    "options": [
+      "$7$",
+      "$12$",
+      "$9$",
+      "$18$"
+    ],
+    "answer": "C",
+    "solution": "The equations are $4x+4y=68$ and $3x+2y=42$.\nCramer's rule: $D=4\\cdot2-4\\cdot3=-4$, $D_x=68\\cdot2-4\\cdot42=-32$, $D_y=4\\cdot42-68\\cdot3=-36$.\nSo $x=\\dfrac{-32}{-4}=8$ and $y=\\dfrac{-36}{-4}=9$: a notebook costs Rs. 9."
+  },
+  {
+    "id": "MATH-NS-1015",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "In a survey, 31 people read newspaper $A$, 34 read $B$ and 28 read $C$. Also 6 read both $A$ and $B$, 3 read both $B$ and $C$, 5 read both $C$ and $A$, and 1 read all three. How many read at least one newspaper?",
+    "options": [
+      "$79$",
+      "$78$",
+      "$80$",
+      "$81$"
+    ],
+    "answer": "C",
+    "solution": "Use $n(A\\cup B\\cup C)=n(A)+n(B)+n(C)-n(A\\cap B)-n(B\\cap C)-n(C\\cap A)+n(A\\cap B\\cap C)$.\nAdding the three sets counts each pair overlap twice, so subtract the overlaps; that removes the triple overlap completely, so add it back once.\n$31+34+28=93$, $6+3+5=14$, so the answer is $93-14+1=80$."
+  },
+  {
+    "id": "MATH-NS-1021",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "In a survey, 29 people read newspaper $A$, 32 read $B$ and 35 read $C$. Also 5 read both $A$ and $B$, 8 read both $B$ and $C$, 8 read both $C$ and $A$, and 4 read all three. How many read at least one newspaper?",
+    "options": [
+      "$96$",
+      "$77$",
+      "$83$",
+      "$79$"
+    ],
+    "answer": "D",
+    "solution": "Use $n(A\\cup B\\cup C)=n(A)+n(B)+n(C)-n(A\\cap B)-n(B\\cap C)-n(C\\cap A)+n(A\\cap B\\cap C)$.\nAdding the three sets counts each pair overlap twice, so subtract the overlaps; that removes the triple overlap completely, so add it back once.\n$29+32+35=96$, $5+8+8=21$, so the answer is $96-21+4=79$."
+  },
+  {
+    "id": "MATH-NS-1049",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "In a survey, 31 people read newspaper $A$, 33 read $B$ and 30 read $C$. Also 4 read both $A$ and $B$, 9 read both $B$ and $C$, 4 read both $C$ and $A$, and 3 read all three. How many read at least one newspaper?",
+    "options": [
+      "$83$",
+      "$78$",
+      "$80$",
+      "$94$"
+    ],
+    "answer": "C",
+    "solution": "Use $n(A\\cup B\\cup C)=n(A)+n(B)+n(C)-n(A\\cap B)-n(B\\cap C)-n(C\\cap A)+n(A\\cap B\\cap C)$.\nAdding the three sets counts each pair overlap twice, so subtract the overlaps; that removes the triple overlap completely, so add it back once.\n$31+33+30=94$, $4+9+4=17$, so the answer is $94-17+3=80$."
+  },
+  {
+    "id": "MATH-NS-1059",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "In a survey, 30 people read newspaper $A$, 32 read $B$ and 22 read $C$. Also 7 read both $A$ and $B$, 5 read both $B$ and $C$, 6 read both $C$ and $A$, and 4 read all three. How many read at least one newspaper?",
+    "options": [
+      "$84$",
+      "$74$",
+      "$70$",
+      "$71$"
+    ],
+    "answer": "C",
+    "solution": "Use $n(A\\cup B\\cup C)=n(A)+n(B)+n(C)-n(A\\cap B)-n(B\\cap C)-n(C\\cap A)+n(A\\cap B\\cap C)$.\nAdding the three sets counts each pair overlap twice, so subtract the overlaps; that removes the triple overlap completely, so add it back once.\n$30+32+22=84$, $7+5+6=18$, so the answer is $84-18+4=70$."
+  },
+  {
+    "id": "MATH-NS-1077",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "In a survey, 33 people read newspaper $A$, 29 read $B$ and 35 read $C$. Also 4 read both $A$ and $B$, 4 read both $B$ and $C$, 7 read both $C$ and $A$, and 2 read all three. How many read at least one newspaper?",
+    "options": [
+      "$82$",
+      "$97$",
+      "$84$",
+      "$85$"
+    ],
+    "answer": "C",
+    "solution": "Use $n(A\\cup B\\cup C)=n(A)+n(B)+n(C)-n(A\\cap B)-n(B\\cap C)-n(C\\cap A)+n(A\\cap B\\cap C)$.\nAdding the three sets counts each pair overlap twice, so subtract the overlaps; that removes the triple overlap completely, so add it back once.\n$33+29+35=97$, $4+4+7=15$, so the answer is $97-15+2=84$."
+  },
+  {
+    "id": "MATH-NS-1103",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "In a survey, 31 people read newspaper $A$, 25 read $B$ and 27 read $C$. Also 4 read both $A$ and $B$, 8 read both $B$ and $C$, 5 read both $C$ and $A$, and 2 read all three. How many read at least one newspaper?",
+    "options": [
+      "$68$",
+      "$70$",
+      "$66$",
+      "$83$"
+    ],
+    "answer": "A",
+    "solution": "Use $n(A\\cup B\\cup C)=n(A)+n(B)+n(C)-n(A\\cap B)-n(B\\cap C)-n(C\\cap A)+n(A\\cap B\\cap C)$.\nAdding the three sets counts each pair overlap twice, so subtract the overlaps; that removes the triple overlap completely, so add it back once.\n$31+25+27=83$, $4+8+5=17$, so the answer is $83-17+2=68$."
+  },
+  {
+    "id": "MATH-NS-1152",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "In a survey, 26 people read newspaper $A$, 20 read $B$ and 21 read $C$. Also 4 read both $A$ and $B$, 5 read both $B$ and $C$, 3 read both $C$ and $A$, and 1 read all three. How many read at least one newspaper?",
+    "options": [
+      "$54$",
+      "$67$",
+      "$57$",
+      "$56$"
+    ],
+    "answer": "D",
+    "solution": "Use $n(A\\cup B\\cup C)=n(A)+n(B)+n(C)-n(A\\cap B)-n(B\\cap C)-n(C\\cap A)+n(A\\cap B\\cap C)$.\nAdding the three sets counts each pair overlap twice, so subtract the overlaps; that removes the triple overlap completely, so add it back once.\n$26+20+21=67$, $4+5+3=12$, so the answer is $67-12+1=56$."
+  },
+  {
+    "id": "MATH-NS-1190",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "In a survey, 21 people read newspaper $A$, 25 read $B$ and 30 read $C$. Also 4 read both $A$ and $B$, 4 read both $B$ and $C$, 3 read both $C$ and $A$, and 2 read all three. How many read at least one newspaper?",
+    "options": [
+      "$65$",
+      "$68$",
+      "$69$",
+      "$67$"
+    ],
+    "answer": "D",
+    "solution": "Use $n(A\\cup B\\cup C)=n(A)+n(B)+n(C)-n(A\\cap B)-n(B\\cap C)-n(C\\cap A)+n(A\\cap B\\cap C)$.\nAdding the three sets counts each pair overlap twice, so subtract the overlaps; that removes the triple overlap completely, so add it back once.\n$21+25+30=76$, $4+4+3=11$, so the answer is $76-11+2=67$."
+  },
+  {
+    "id": "MATH-NS-1199",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "In a survey, 35 people read newspaper $A$, 30 read $B$ and 25 read $C$. Also 3 read both $A$ and $B$, 3 read both $B$ and $C$, 7 read both $C$ and $A$, and 2 read all three. How many read at least one newspaper?",
+    "options": [
+      "$79$",
+      "$80$",
+      "$77$",
+      "$81$"
+    ],
+    "answer": "A",
+    "solution": "Use $n(A\\cup B\\cup C)=n(A)+n(B)+n(C)-n(A\\cap B)-n(B\\cap C)-n(C\\cap A)+n(A\\cap B\\cap C)$.\nAdding the three sets counts each pair overlap twice, so subtract the overlaps; that removes the triple overlap completely, so add it back once.\n$35+30+25=90$, $3+3+7=13$, so the answer is $90-13+2=79$."
+  },
+  {
+    "id": "MATH-NS-1211",
+    "topic": "Number Systems & Complex Numbers",
+    "subtopic": "Sets",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "In a survey, 25 people read newspaper $A$, 29 read $B$ and 28 read $C$. Also 8 read both $A$ and $B$, 5 read both $B$ and $C$, 6 read both $C$ and $A$, and 1 read all three. How many read at least one newspaper?",
+    "options": [
+      "$64$",
+      "$82$",
+      "$62$",
+      "$65$"
+    ],
+    "answer": "A",
+    "solution": "Use $n(A\\cup B\\cup C)=n(A)+n(B)+n(C)-n(A\\cap B)-n(B\\cap C)-n(C\\cap A)+n(A\\cap B\\cap C)$.\nAdding the three sets counts each pair overlap twice, so subtract the overlaps; that removes the triple overlap completely, so add it back once.\n$25+29+28=82$, $8+5+6=19$, so the answer is $82-19+1=64$."
+  },
+  {
+    "id": "MATH-OA-1010",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A workshop can produce at most 5 units of product A or at most 10 units of product B per day (not both). If profit per unit is Rs. 60 for A and Rs. 70 for B, what is the maximum daily profit?",
+    "options": [
+      "$697$",
+      "$700$",
+      "$350$",
+      "$2100$"
+    ],
+    "answer": "B",
+    "solution": "Only one product can be made in a day, so compare the two choices.\nAll A: $5\\times60=300$. All B: $10\\times70=700$.\nThe better choice gives Rs. 700."
+  },
+  {
+    "id": "MATH-OA-1025",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(4,0)$, $(6,2)$, $(0,5)$. Find the minimum value of $Z=5x+3y$.",
+    "options": [
+      "$36$",
+      "$5$",
+      "$0$",
+      "$71$"
+    ],
+    "answer": "C",
+    "solution": "In linear programming the minimum of $Z$ over the feasible region occurs at a corner point, so test each corner.\n$(0,0):\\ 5(0)+3(0)=0$, $(4,0):\\ 5(4)+3(0)=20$, $(6,2):\\ 5(6)+3(2)=36$, $(0,5):\\ 5(0)+3(5)=15$.\nThe smallest value is $0$, at $(0,0)$."
+  },
+  {
+    "id": "MATH-OA-1031",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(8,0)$, $(6,4)$, $(0,6)$. Find the minimum value of $Z=4x+6y$.",
+    "options": [
+      "$36$",
+      "$116$",
+      "$0$",
+      "$6$"
+    ],
+    "answer": "C",
+    "solution": "In linear programming the minimum of $Z$ over the feasible region occurs at a corner point, so test each corner.\n$(0,0):\\ 4(0)+6(0)=0$, $(8,0):\\ 4(8)+6(0)=32$, $(6,4):\\ 4(6)+6(4)=48$, $(0,6):\\ 4(0)+6(6)=36$.\nThe smallest value is $0$, at $(0,0)$."
+  },
+  {
+    "id": "MATH-OA-1033",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(8,0)$, $(3,2)$, $(0,3)$. Find the maximum value of $Z=1x+1y$.",
+    "options": [
+      "$3$",
+      "$9$",
+      "$0$",
+      "$8$"
+    ],
+    "answer": "D",
+    "solution": "In linear programming the maximum of $Z$ over the feasible region occurs at a corner point, so test each corner.\n$(0,0):\\ 1(0)+1(0)=0$, $(8,0):\\ 1(8)+1(0)=8$, $(3,2):\\ 1(3)+1(2)=5$, $(0,3):\\ 1(0)+1(3)=3$.\nThe largest value is $8$, at $(8,0)$."
+  },
+  {
+    "id": "MATH-OA-1044",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A workshop can produce at most 4 units of product A or at most 3 units of product B per day (not both). If profit per unit is Rs. 90 for A and Rs. 40 for B, what is the maximum daily profit?",
+    "options": [
+      "$359$",
+      "$480$",
+      "$360$",
+      "$358$"
+    ],
+    "answer": "C",
+    "solution": "Only one product can be made in a day, so compare the two choices.\nAll A: $4\\times90=360$. All B: $3\\times40=120$.\nThe better choice gives Rs. 360."
+  },
+  {
+    "id": "MATH-OA-1053",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Applied / word problem",
+    "question": "A shop makes profit of Rs. 40 on each chair and Rs. 30 on each table. If it makes $x$ chairs and $y$ tables, the objective function to be maximised is",
+    "options": [
+      "$Z=70(x+y)$",
+      "$Z=30x+40y$",
+      "$Z=40x+30y$",
+      "$Z=40xy$"
+    ],
+    "answer": "C",
+    "solution": "Profit from $x$ chairs at Rs. 40 each is $40x$; profit from $y$ tables at Rs. 30 each is $30y$.\nThe total profit to maximise is the sum: $Z=40x+30y$.\n($Z=30x+40y$ swaps the prices; $40xy$ multiplies instead of adding.)"
+  },
+  {
+    "id": "MATH-OA-1054",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(7,0)$, $(3,5)$, $(0,5)$. Find the minimum value of $Z=4x+1y$.",
+    "options": [
+      "$4$",
+      "$0$",
+      "$50$",
+      "$5$"
+    ],
+    "answer": "B",
+    "solution": "In linear programming the minimum of $Z$ over the feasible region occurs at a corner point, so test each corner.\n$(0,0):\\ 4(0)+1(0)=0$, $(7,0):\\ 4(7)+1(0)=28$, $(3,5):\\ 4(3)+1(5)=17$, $(0,5):\\ 4(0)+1(5)=5$.\nThe smallest value is $0$, at $(0,0)$."
+  },
+  {
+    "id": "MATH-OA-1059",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(4,0)$, $(4,4)$, $(0,3)$. Find the minimum value of $Z=5x+3y$.",
+    "options": [
+      "$0$",
+      "$3$",
+      "$5$",
+      "$9$"
+    ],
+    "answer": "A",
+    "solution": "In linear programming the minimum of $Z$ over the feasible region occurs at a corner point, so test each corner.\n$(0,0):\\ 5(0)+3(0)=0$, $(4,0):\\ 5(4)+3(0)=20$, $(4,4):\\ 5(4)+3(4)=32$, $(0,3):\\ 5(0)+3(3)=9$.\nThe smallest value is $0$, at $(0,0)$."
+  },
+  {
+    "id": "MATH-OA-1068",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(7,0)$, $(5,5)$, $(0,7)$. Find the maximum value of $Z=4x+3y$.",
+    "options": [
+      "$84$",
+      "$35$",
+      "$0$",
+      "$38$"
+    ],
+    "answer": "B",
+    "solution": "In linear programming the maximum of $Z$ over the feasible region occurs at a corner point, so test each corner.\n$(0,0):\\ 4(0)+3(0)=0$, $(7,0):\\ 4(7)+3(0)=28$, $(5,5):\\ 4(5)+3(5)=35$, $(0,7):\\ 4(0)+3(7)=21$.\nThe largest value is $35$, at $(5,5)$."
+  },
+  {
+    "id": "MATH-OA-1069",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(4,0)$, $(6,5)$, $(0,8)$. Find the maximum value of $Z=2x+3y$.",
+    "options": [
+      "$30$",
+      "$27$",
+      "$24$",
+      "$0$"
+    ],
+    "answer": "B",
+    "solution": "In linear programming the maximum of $Z$ over the feasible region occurs at a corner point, so test each corner.\n$(0,0):\\ 2(0)+3(0)=0$, $(4,0):\\ 2(4)+3(0)=8$, $(6,5):\\ 2(6)+3(5)=27$, $(0,8):\\ 2(0)+3(8)=24$.\nThe largest value is $27$, at $(6,5)$."
+  },
+  {
+    "id": "MATH-OA-1071",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(5,0)$, $(6,4)$, $(0,3)$. Find the minimum value of $Z=2x+6y$.",
+    "options": [
+      "$6$",
+      "$0$",
+      "$10$",
+      "$36$"
+    ],
+    "answer": "B",
+    "solution": "In linear programming the minimum of $Z$ over the feasible region occurs at a corner point, so test each corner.\n$(0,0):\\ 2(0)+6(0)=0$, $(5,0):\\ 2(5)+6(0)=10$, $(6,4):\\ 2(6)+6(4)=36$, $(0,3):\\ 2(0)+6(3)=18$.\nThe smallest value is $0$, at $(0,0)$."
+  },
+  {
+    "id": "MATH-OA-1077",
+    "topic": "Other (Algebra)",
+    "subtopic": "Linear programming",
+    "difficulty": "hard",
+    "style": "Numerical calculation",
+    "question": "The corner points of a feasible region are $(0,0)$, $(7,0)$, $(3,3)$, $(0,3)$. Find the minimum value of $Z=5x+3y$.",
+    "options": [
+      "$35$",
+      "$9$",
+      "$24$",
+      "$0$"
+    ],
+    "answer": "D",
+    "solution": "In linear programming the minimum of $Z$ over the feasible region occurs at a corner point, so test each corner.\n$(0,0):\\ 5(0)+3(0)=0$, $(7,0):\\ 5(7)+3(0)=35$, $(3,3):\\ 5(3)+3(3)=24$, $(0,3):\\ 5(0)+3(3)=9$.\nThe smallest value is $0$, at $(0,0)$."
+  }
+]

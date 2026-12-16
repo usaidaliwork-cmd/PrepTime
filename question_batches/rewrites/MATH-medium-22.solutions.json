@@ -1,0 +1,8 @@
+{
+  "MATH-NS-1120": "The identity $e$ must satisfy $a*e=a$ for every $a$: $\\dfrac{ae}{5}=a$.\nDivide by $a$ (for $a\\ne0$): $e=5$.",
+  "MATH-NS-1125": "The identity $e$ must satisfy $a*e=a$: $a+e+7=a$.\nSo $e=-7$.",
+  "MATH-NS-1129": "The identity $e$ must satisfy $a*e=a$ for every $a$: $\\dfrac{ae}{8}=a$.\nDivide by $a$ (for $a\\ne0$): $e=8$.",
+  "MATH-NS-1130": "The identity $e$ must satisfy $a*e=a$ for every $a$: $\\dfrac{ae}{9}=a$.\nDivide by $a$ (for $a\\ne0$): $e=9$.",
+  "MATH-NS-1132": "The identity $e$ must satisfy $a*e=a$: $a+e+8=a$.\nSo $e=-8$.",
+  "MATH-NS-1150": "The identity $e$ must satisfy $a*e=a$ for every $a$: $\\dfrac{ae}{7}=a$.\nDivide by $a$ (for $a\\ne0$): $e=7$."
+}
