@@ -133,7 +133,7 @@ async function Overview() {
             Aggregate calculator
           </Link>
           <Link href="/study-guide" className="text-sm font-semibold text-brand-700 hover:underline">
-            Formula guide (PDF)
+            Study guide (PDF)
           </Link>
         </div>
       </Card>
