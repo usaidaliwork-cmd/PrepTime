@@ -13,8 +13,8 @@ export function SiteFooter() {
           <Link href="/try" className="hover:text-ink">
             Try 10 questions
           </Link>
-          <Link href="/study-guide" className="hover:text-ink">
-            Study guide
+          <Link href="/books" className="hover:text-ink">
+            Books
           </Link>
           <Link href="/aggregate-calculator" className="hover:text-ink">
             Aggregate calculator

@@ -15,7 +15,7 @@ export const PUBLIC_PAGES: { path: string; priority: number; changeFrequency: "w
   { path: "/", priority: 1, changeFrequency: "weekly" },
   { path: "/try", priority: 0.9, changeFrequency: "monthly" },
   { path: "/aggregate-calculator", priority: 0.9, changeFrequency: "monthly" },
-  { path: "/study-guide", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/books", priority: 0.9, changeFrequency: "monthly" },
   { path: "/signup", priority: 0.7, changeFrequency: "yearly" },
   { path: "/about", priority: 0.5, changeFrequency: "yearly" },
   { path: "/privacy", priority: 0.2, changeFrequency: "yearly" },

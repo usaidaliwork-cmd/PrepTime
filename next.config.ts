@@ -63,6 +63,10 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  async redirects() {
+    // The study guide is now part of the question book; keep old links and search results working.
+    return ["/study-guide", "/downloads/preptime-formula-guide.pdf"].map((source) => ({ source, destination: "/books", permanent: true }));
+  },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },

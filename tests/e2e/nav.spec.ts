@@ -12,21 +12,40 @@ const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY ?? "";
 const configured = url.startsWith("https://") && !url.includes("your-project-ref") && serviceKey.length > 20;
 const admin = () => createClient(url, serviceKey, { auth: { persistSession: false } });
 
-test("logged out: the menu (phones) or the header (desktop) links to the study guide", async ({ page, isMobile }) => {
+test("logged out: the menu (phones) or the header (desktop) links to the books", async ({ page, isMobile }) => {
   await page.goto("/");
   if (isMobile) {
     await page.getByRole("button", { name: "Open menu" }).click();
     const menu = page.getByRole("navigation", { name: "Menu" });
     await expect(menu.getByRole("link", { name: "About" })).toBeVisible();
-    await menu.getByRole("link", { name: "Study guide" }).click();
-    await expect(page).toHaveURL(/\/study-guide$/);
+    await menu.getByRole("link", { name: "Books" }).click();
+    await expect(page).toHaveURL(/\/books$/);
     await expect(page.getByRole("navigation", { name: "Menu" })).toBeHidden(); // closes after following a link
   } else {
     await expect(page.getByRole("button", { name: "Open menu" })).toBeHidden();
-    await page.getByRole("banner").getByRole("link", { name: "Study guide" }).click();
-    await expect(page).toHaveURL(/\/study-guide$/);
+    await page.getByRole("banner").getByRole("link", { name: "Books" }).click();
+    await expect(page).toHaveURL(/\/books$/);
   }
-  await expect(page.getByRole("link", { name: "Download PDF" })).toBeVisible();
+  const downloads = page.getByRole("link", { name: /^Download / });
+  await expect(downloads).toHaveCount(2);
+  for (const link of await downloads.all()) {
+    const file = await page.request.head((await link.getAttribute("href"))!);
+    expect(file.status()).toBe(200);
+    expect(file.headers()["content-type"]).toContain("application/pdf");
+  }
+});
+
+test("old study guide links open the books page", async ({ page }) => {
+  for (const old of ["/study-guide", "/downloads/preptime-formula-guide.pdf"]) {
+    await page.goto(old);
+    await expect(page).toHaveURL(/\/books$/);
+  }
+});
+
+test("the home page advertises the books", async ({ page }) => {
+  await page.goto("/");
+  await page.getByRole("link", { name: "Get the free books" }).click();
+  await expect(page).toHaveURL(/\/books$/);
 });
 
 test.describe("logged in", () => {
@@ -58,7 +77,7 @@ test.describe("logged in", () => {
     if (isMobile) {
       await header.getByRole("button", { name: "Open menu" }).click();
       const menu = page.getByRole("navigation", { name: "Menu" });
-      for (const name of ["Dashboard", "Tests", "Progress", "History", "Study guide", "Aggregate calculator", "Settings"]) {
+      for (const name of ["Dashboard", "Tests", "Progress", "History", "Books", "Aggregate calculator", "Settings"]) {
         await expect(menu.getByRole("link", { name })).toBeVisible();
       }
       await expect(menu.getByRole("link", { name: "Admin" })).toHaveCount(0); // students only

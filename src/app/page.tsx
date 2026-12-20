@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import campus from "@/assets/campus.webp";
 import { ButtonLink } from "@/components/ui/Button";
+import { books } from "@/lib/books";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
@@ -91,6 +92,36 @@ export default function HomePage() {
           </div>
 
           <HeroPreview />
+        </div>
+      </section>
+
+      {/* ---------- Free books ---------- */}
+      <section className="mx-auto max-w-5xl px-4 pt-4 pb-8 sm:pt-8">
+        <div className="grid items-center gap-8 overflow-hidden rounded-card border border-brand-200 bg-gradient-to-br from-brand-50 to-surface p-6 shadow-card sm:p-8 md:grid-cols-[1fr_auto]">
+          <div>
+            <p className="text-sm font-semibold tracking-wide text-brand-700 uppercase">New · Free PDF books</p>
+            <h2 className="mt-1 text-2xl font-bold sm:text-3xl">7,000+ NET practice MCQs, with worked solutions</h2>
+            <p className="mt-3 max-w-xl text-muted">
+              Chapter-wise Maths, Physics and English, a study guide with the key formulas, and a second book that explains every answer.
+            </p>
+            <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center">
+              <ButtonLink href="/books" size="lg">
+                Get the free books
+              </ButtonLink>
+              <span className="text-sm text-muted">No sign-up needed</span>
+            </div>
+          </div>
+          <Link href="/books" aria-hidden tabIndex={-1} className="flex justify-center gap-4 px-2 py-2">
+            {books.map((b, i) => (
+              <Image
+                key={b.file}
+                src={b.cover}
+                alt=""
+                sizes="160px"
+                className={`h-auto w-32 rounded-md shadow-xl sm:w-40 ${i === 0 ? "-rotate-3" : "rotate-3"}`}
+              />
+            ))}
+          </Link>
         </div>
       </section>
 

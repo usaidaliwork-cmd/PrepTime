@@ -341,6 +341,9 @@ Add sensible indexes (e.g. on questions by subject, topic and difficulty; attemp
   - It uses the mock tests' exam screen (CBNET layout) in a guest mode: three sections, and a 9-minute timer, which is the real NET's pace of 54 seconds a question.
   - The questions are a copy kept in `questions.ts` (server only), so the page is static and uses no database. The answers reach the browser only after the visitor finishes.
   - Nothing is saved.
+- **Books** (`/books`, public, 20 Dec 2026): replaces the old study guide page; `/study-guide` and the old PDF link redirect here.
+  - Two free PDFs in `public/downloads`: the question book (which includes the study guide) and the book of worked solutions. Details and covers are in `src/lib/books.ts`.
+  - Advertised on the home page under the top section; linked from the header, footer and dashboard.
 - **NUST aggregate calculator** (`/aggregate-calculator`, public, `src/features/aggregate`):
   - formula: NET 75% + HSSC 15% + SSC 10% (weights in `calc.ts`);
   - shows the NET score needed for a target aggregate, and warns below the 60% SSC/HSSC minimum;

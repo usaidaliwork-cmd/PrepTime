@@ -32,8 +32,8 @@ async function HeaderNav() {
     return (
       <div className="flex items-center gap-1 sm:gap-2">
         <nav className="flex items-center gap-1 sm:gap-2">
-          <ButtonLink href="/study-guide" variant="ghost" size="nav" className="hidden md:inline-flex">
-            Study guide
+          <ButtonLink href="/books" variant="ghost" size="nav" className="hidden md:inline-flex">
+            Books
           </ButtonLink>
           <ButtonLink href="/aggregate-calculator" variant="ghost" size="nav" className="hidden md:inline-flex">
             Aggregate calculator
@@ -47,7 +47,7 @@ async function HeaderNav() {
           className="md:hidden"
           links={[
             { href: "/try", label: "Try 10 questions" },
-            { href: "/study-guide", label: "Study guide" },
+            { href: "/books", label: "Books" },
             { href: "/aggregate-calculator", label: "Aggregate calculator" },
             { href: "/about", label: "About" },
           ]}
@@ -61,7 +61,7 @@ async function HeaderNav() {
     { href: "/tests", label: "Tests" },
     { href: "/progress", label: "Progress" },
     { href: "/history", label: "History" },
-    { href: "/study-guide", label: "Study guide" },
+    { href: "/books", label: "Books" },
     { href: "/aggregate-calculator", label: "Aggregate calculator" },
     { href: "/settings", label: "Settings" },
     ...(user.role === "admin" ? [{ href: "/admin", label: "Admin" }] : []),
@@ -78,8 +78,8 @@ async function HeaderNav() {
         <ButtonLink href="/progress" variant="ghost" size="nav" className="hidden lg:inline-flex">
           Progress
         </ButtonLink>
-        <ButtonLink href="/study-guide" variant="ghost" size="nav" className="hidden lg:inline-flex">
-          Study guide
+        <ButtonLink href="/books" variant="ghost" size="nav" className="hidden lg:inline-flex">
+          Books
         </ButtonLink>
         <ButtonLink href="/aggregate-calculator" variant="ghost" size="nav" className="hidden lg:inline-flex">
           Aggregate
