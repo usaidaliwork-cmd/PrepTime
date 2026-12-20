@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { MathText } from "@/components/math/MathText";
 import { afterSave, numberInSection, sectionSummary, statusOf, target, type Move, type Status } from "../engine/navigation";
@@ -29,6 +30,9 @@ import {
  * SaveQueue (works offline, retries). The countdown comes from the server's
  * end time. Correct answers are never on this page: grading happens on the
  * server after "Finish".
+ *
+ * The public sample (/try) passes `onGuestFinish`: then nothing is saved or
+ * sent while answering, and the chosen options are handed to it at the end.
  */
 
 type Answer = { selected: number | null; marked: boolean; visited: boolean };
@@ -42,7 +46,15 @@ const STATUS_TEXT: Record<SaveStatus, string> = {
   closed: "Time is up",
 };
 
-export function ExamScreen({ attempt }: { attempt: ExamAttempt }) {
+export function ExamScreen({
+  attempt,
+  onGuestFinish,
+}: {
+  attempt: ExamAttempt;
+  /** Guest mode: receives the chosen options; throw if they could not be handed in. */
+  onGuestFinish?: (selected: (number | null)[]) => Promise<void>;
+}) {
+  const guest = onGuestFinish !== undefined;
   const questions = attempt.questions;
   const sections = attempt.sections;
 
@@ -106,7 +118,7 @@ export function ExamScreen({ attempt }: { attempt: ExamAttempt }) {
     const offset = clockOffset(attempt.server_now, Date.now());
     enteredAtRef.current = performance.now();
 
-    const queue = new SaveQueue({
+    const queue = guest ? null : new SaveQueue({
       send: async (items, { keepalive }): Promise<SendResult> => {
         const res = await fetch(`/api/attempts/${attempt.id}/responses`, {
           method: "POST",
@@ -131,9 +143,10 @@ export function ExamScreen({ attempt }: { attempt: ExamAttempt }) {
     queueRef.current = queue;
 
     // Answers saved on this device during an earlier visit but never sent.
-    const restored = queue.restore();
+    const restored = queue?.restore() ?? [];
 
     const tick = () => {
+      if (!attempt.ends_at) return; // the sample has no end time until it starts in the browser
       const now = Date.now();
       setClock({ now, offset });
       if (remainingMs(attempt.ends_at, offset, now) <= 0) finishRef.current();
@@ -154,9 +167,9 @@ export function ExamScreen({ attempt }: { attempt: ExamAttempt }) {
     return () => {
       clearTimeout(first);
       clearInterval(interval);
-      queue.dispose();
+      queue?.dispose();
     };
-  }, [attempt.id, attempt.server_now, attempt.ends_at, setAnswersNow]);
+  }, [attempt.id, attempt.server_now, attempt.ends_at, guest, setAnswersNow]);
 
   // Keep the page behind the exam screen from scrolling.
   useEffect(() => {
@@ -197,8 +210,10 @@ export function ExamScreen({ attempt }: { attempt: ExamAttempt }) {
     update(currentRef.current, {});
     setSavedNote(true);
     setTimeout(() => setSavedNote(false), 1500);
-    goTo(afterSave(questions, currentRef.current));
-  }, [goTo, questions, update]);
+    const next = afterSave(questions, currentRef.current);
+    if (next === null && guest) setOverlay("finish"); // newcomers may not know to look for FINISH
+    goTo(next);
+  }, [goTo, guest, questions, update]);
 
   // ---------- finishing ----------
   const finish = useCallback(async () => {
@@ -210,6 +225,10 @@ export function ExamScreen({ attempt }: { attempt: ExamAttempt }) {
     const pos = currentRef.current;
     queueRef.current?.enqueue(itemFor(pos, { ...answersRef.current[pos], visited: true }));
     try {
+      if (onGuestFinish) {
+        await onGuestFinish(answersRef.current.map((x) => x.selected));
+        return;
+      }
       // send any waiting answers first (two rounds in case one was already on its way)
       await queueRef.current?.flush();
       await queueRef.current?.flush();
@@ -228,7 +247,7 @@ export function ExamScreen({ attempt }: { attempt: ExamAttempt }) {
       finishingRef.current = false;
       setPhase("submit-failed");
     }
-  }, [attempt.id, commitTime, itemFor]);
+  }, [attempt.id, commitTime, itemFor, onGuestFinish]);
 
   // The timer and the save queue call this when time is up.
   useEffect(() => {
@@ -297,7 +316,7 @@ export function ExamScreen({ attempt }: { attempt: ExamAttempt }) {
         >
           {minutes ?? "--"} min <span className="text-xs font-normal">Remaining</span>
         </div>
-        <SaveIndicator status={saveStatus} />
+        {guest ? <SampleNote /> : <SaveIndicator status={saveStatus} />}
       </div>
 
       <div className="m-1 border-4 border-double border-exam-border pb-20 md:pb-0">
@@ -451,7 +470,7 @@ export function ExamScreen({ attempt }: { attempt: ExamAttempt }) {
             </div>
           </div>
           <div className="mt-1 flex items-center justify-between text-sm">
-            <SaveIndicator status={saveStatus} />
+            {guest ? <SampleNote /> : <SaveIndicator status={saveStatus} />}
             <button type="button" onClick={() => setOverlay("finish")} className="text-exam-blue underline">
               Click here to <span className="text-lg font-bold">FINISH</span> Your Test
             </button>
@@ -471,6 +490,14 @@ export function ExamScreen({ attempt }: { attempt: ExamAttempt }) {
 
       <p className="px-2 py-2 text-center text-sm text-exam-red md:pb-4">
         Practice simulation, not affiliated with NUST.
+        {guest && (
+          <>
+            {" "}
+            <Link href="/" className="font-semibold whitespace-nowrap text-exam-blue underline">
+              Exit to Preptime
+            </Link>
+          </>
+        )}
       </p>
 
       {/* Mobile bottom bar */}
@@ -539,7 +566,7 @@ export function ExamScreen({ attempt }: { attempt: ExamAttempt }) {
       {overlay === "help" && (
         <Sheet title="Help" onClose={() => setOverlay(null)}>
           <ul className="space-y-2 text-sm">
-            <HelpRow name="Save">Saves your answer and moves to the next question. Answers are also saved automatically as soon as you choose an option.</HelpRow>
+            <HelpRow name="Save">Keeps your answer and moves to the next question.{guest ? "" : " Answers are also saved automatically as soon as you choose an option."}</HelpRow>
             <HelpRow name="Next / Prev">Next or previous question in this section.</HelpRow>
             <HelpRow name="First / Last">First or last question of this section.</HelpRow>
             <HelpRow name="Next Section / Prev Section">Jump to the next or previous subject. You can move freely between sections; one timer runs for the whole test.</HelpRow>
@@ -550,8 +577,9 @@ export function ExamScreen({ attempt }: { attempt: ExamAttempt }) {
             <HelpRow name="Keyboard">Keys 1 to 4 choose an option; the right and left arrow keys move to the next or previous question.</HelpRow>
           </ul>
           <p className="mt-3 text-sm text-gray-600">
-            If your internet drops, keep going: your answers are kept on this device and saved when you are back online. If
-            you close this page, you can continue from the Tests page until the time runs out.
+            {guest
+              ? "This is a free sample. Nothing is saved, so closing or refreshing this page starts it again."
+              : "If your internet drops, keep going: your answers are kept on this device and saved when you are back online. If you close this page, you can continue from the Tests page until the time runs out."}
           </p>
         </Sheet>
       )}
@@ -607,7 +635,7 @@ export function ExamScreen({ attempt }: { attempt: ExamAttempt }) {
               <>
                 <p className="font-bold text-exam-red">Could not submit</p>
                 <p className="mt-1 text-sm text-gray-600">
-                  Check your internet connection. Your answers are kept on this device.
+                  Check your internet connection. {guest ? "Keep this page open and try again." : "Your answers are kept on this device."}
                 </p>
                 <button type="button" onClick={() => void finish()} className="mt-3 w-full rounded bg-exam-border py-2.5 font-semibold text-white">
                   Try again
@@ -661,6 +689,10 @@ function SaveIndicator({ status }: { status: SaveStatus }) {
       {STATUS_TEXT[status]}
     </span>
   );
+}
+
+function SampleNote() {
+  return <span className="text-xs text-gray-600">Free sample, not saved</span>;
 }
 
 const STATUS_STYLE: Record<Status, string> = {

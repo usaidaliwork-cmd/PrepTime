@@ -13,7 +13,7 @@ export default function TryPage() {
   return (
     <div className="mx-auto max-w-2xl px-4 py-6 sm:py-10">
       <h1 className="text-2xl font-bold sm:text-3xl">Try 10 NET questions</h1>
-      <p className="mt-1 mb-5 text-muted">Maths, Physics and English. No sign-up, no timer. Solutions at the end.</p>
+      <p className="mt-1 mb-5 text-muted">Maths, Physics and English, on a screen laid out like the computer-based test. No sign-up.</p>
       <SampleTest questions={sampleQuestions} />
     </div>
   );

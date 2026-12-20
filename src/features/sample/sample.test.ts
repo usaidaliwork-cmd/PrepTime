@@ -4,6 +4,7 @@ vi.mock("server-only", () => ({}));
 
 const { sampleKeys, sampleQuestions } = await import("./questions");
 const { finishSampleAction } = await import("./actions");
+const { buildSampleAttempt } = await import("./attempt");
 const { scoreSample } = await import("./score");
 
 describe("sample questions", () => {
@@ -14,6 +15,14 @@ describe("sample questions", () => {
     for (const k of sampleKeys) expect(k.solution).not.toBe("");
     const count = (s: string) => sampleQuestions.filter((q) => q.subject === s).length;
     expect([count("Mathematics"), count("Physics"), count("English")]).toEqual([5, 3, 2]);
+  });
+
+  it("fill three sections on the exam screen, at the real NET's pace", () => {
+    const a = buildSampleAttempt(sampleQuestions, 0);
+    expect(a.sections.map((s) => [s.name, s.count])).toEqual([["Mathematics", 5], ["Physics", 3], ["English", 2]]);
+    expect(a.questions.map((q) => q.section_index)).toEqual([0, 0, 0, 0, 0, 1, 1, 1, 2, 2]);
+    expect(Date.parse(a.ends_at)).toBe(9 * 60_000);
+    expect(buildSampleAttempt(sampleQuestions, null).ends_at).toBe("");
   });
 
   it("carry no answer or solution to the browser", () => {

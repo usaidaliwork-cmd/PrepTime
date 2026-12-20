@@ -1,134 +1,55 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { MathText } from "@/components/math/MathText";
 import { Button, ButtonLink } from "@/components/ui/Button";
+import { ExamScreen } from "@/features/tests/components/ExamScreen";
 import { finishSampleAction } from "./actions";
+import { buildSampleAttempt } from "./attempt";
 import { scoreSample } from "./score";
 import type { SampleAnswers, SampleKey, SampleQuestion } from "./types";
 
-const LETTERS = ["A", "B", "C", "D"];
-
-/** Ten questions, one at a time, then the score and solutions. Nothing is saved. */
+/** The ten questions on the same exam screen as the real mocks, then the score and solutions. Nothing is saved. */
 export function SampleTest({ questions }: { questions: SampleQuestion[] }) {
-  const [index, setIndex] = useState(0);
-  const [answers, setAnswers] = useState<SampleAnswers>(() => questions.map(() => null));
-  const [keys, setKeys] = useState<SampleKey[] | null>(null);
-  const [busy, setBusy] = useState(false);
-  const [failed, setFailed] = useState(false);
+  // Set in the browser: the page itself is built in advance and cannot know the time.
+  const [startedAt, setStartedAt] = useState<number | null>(null);
+  const [result, setResult] = useState<{ answers: SampleAnswers; keys: SampleKey[] } | null>(null);
   const top = useRef<HTMLDivElement>(null);
-  const moved = useRef(false);
 
-  // After Next, Back or Finish: bring the new content to the top and tell screen readers.
   useEffect(() => {
-    if (!moved.current) return;
+    if (startedAt !== null) return;
+    const t = setTimeout(() => setStartedAt(Date.now()), 0);
+    return () => clearTimeout(t);
+  }, [startedAt]);
+
+  // Show the result from its top and move screen readers to it.
+  useEffect(() => {
+    if (!result) return;
+    window.scrollTo(0, 0);
     top.current?.focus({ preventScroll: true });
-    top.current?.scrollIntoView({ block: "start" });
-  }, [index, keys]);
+  }, [result]);
 
-  const go = (to: number) => {
-    moved.current = true;
-    setIndex(to);
-  };
+  const attempt = useMemo(() => buildSampleAttempt(questions, startedAt), [questions, startedAt]);
 
-  async function finish() {
-    setBusy(true);
-    setFailed(false);
-    const result = await finishSampleAction(answers).catch(() => null);
-    setBusy(false);
-    if (!result) return setFailed(true);
-    moved.current = true;
-    setKeys(result);
-  }
+  const finish = useCallback(async (answers: SampleAnswers) => {
+    const keys = await finishSampleAction(answers);
+    if (!keys) throw new Error("The answers were not accepted");
+    setResult({ answers, keys });
+  }, []);
 
-  if (keys) {
-    return (
-      <div ref={top} tabIndex={-1} className="scroll-mt-20 outline-none!">
-        <SampleResult
-          questions={questions}
-          keys={keys}
-          answers={answers}
-          onRestart={() => {
-            setAnswers(questions.map(() => null));
-            setKeys(null);
-            go(0);
-          }}
-        />
-      </div>
-    );
-  }
-
-  const q = questions[index];
-  const last = index === questions.length - 1;
-  const skipped = answers.filter((a) => a === null).length;
+  if (!result) return <ExamScreen attempt={attempt} onGuestFinish={finish} />;
 
   return (
-    <div ref={top} tabIndex={-1} className="scroll-mt-20 rounded-card border border-line bg-surface p-4 shadow-card outline-none! sm:p-6">
-      <div className="flex items-center justify-between gap-3 text-sm">
-        <span className="font-semibold">
-          Question {index + 1} of {questions.length}
-        </span>
-        <span className="text-muted">{q.subject}</span>
-      </div>
-      <div aria-hidden className="mt-2 h-1.5 overflow-hidden rounded-full bg-line">
-        <div
-          className="h-full rounded-full bg-brand-600 transition-[width] motion-reduce:transition-none"
-          style={{ width: `${((index + 1) / questions.length) * 100}%` }}
-        />
-      </div>
-
-      <fieldset key={q.id} className="mt-5 min-w-0">
-        <legend className="text-lg break-words whitespace-pre-wrap">
-          <MathText text={q.text} latex={q.latex} />
-        </legend>
-        <div className="mt-4 space-y-2">
-          {q.options.map((option, i) => (
-            <label
-              key={i}
-              className="flex min-h-12 cursor-pointer items-center gap-3 rounded-control border border-line px-3 py-2 hover:border-brand-500 has-checked:border-brand-600 has-checked:bg-brand-50 has-focus-visible:ring-2 has-focus-visible:ring-brand-500"
-            >
-              <input
-                type="radio"
-                name={q.id}
-                checked={answers[index] === i}
-                onChange={() => setAnswers((a) => a.map((v, n) => (n === index ? i : v)))}
-                className="size-4 shrink-0 accent-brand-700"
-              />
-              <span aria-hidden className="font-semibold text-muted">
-                {LETTERS[i]}
-              </span>
-              <span className="min-w-0 flex-1 break-words">
-                <MathText text={option} latex={q.latex} />
-              </span>
-            </label>
-          ))}
-        </div>
-      </fieldset>
-
-      {failed && (
-        <p role="alert" className="mt-4 text-sm text-danger">
-          We could not check your answers. Check your connection and try again.
-        </p>
-      )}
-      <div className="mt-6 flex items-center justify-between gap-3">
-        <Button variant="secondary" size="lg" disabled={index === 0 || busy} onClick={() => go(index - 1)}>
-          Back
-        </Button>
-        {last ? (
-          <Button size="lg" disabled={busy} onClick={finish}>
-            {busy ? "Checking…" : "See my score"}
-          </Button>
-        ) : (
-          <Button size="lg" onClick={() => go(index + 1)}>
-            {answers[index] === null ? "Skip" : "Next"}
-          </Button>
-        )}
-      </div>
-      {last && skipped > 0 && (
-        <p className="mt-3 text-right text-sm text-muted">
-          {skipped} not answered. Wrong answers cost nothing, so guess.
-        </p>
-      )}
+    <div ref={top} tabIndex={-1} className="outline-none!">
+      <SampleResult
+        questions={questions}
+        keys={result.keys}
+        answers={result.answers}
+        onRestart={() => {
+          setStartedAt(null);
+          setResult(null);
+        }}
+      />
     </div>
   );
 }

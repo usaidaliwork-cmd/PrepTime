@@ -338,6 +338,7 @@ Add sensible indexes (e.g. on questions by subject, topic and difficulty; attemp
 - **Header:** the name shows on phones too, with compact `nav` buttons that fit at 360 px.
 - **Try 10 questions** (`/try`, public, `src/features/sample`, 20 Dec 2026): ten fixed questions (5 Maths, 3 Physics, 2 English) without an account, then the score and solutions.
   - It is the main button on the home page; sign-up is the second.
+  - It uses the mock tests' exam screen (CBNET layout) in a guest mode: three sections, and a 9-minute timer, which is the real NET's pace of 54 seconds a question.
   - The questions are a copy kept in `questions.ts` (server only), so the page is static and uses no database. The answers reach the browser only after the visitor finishes.
   - Nothing is saved.
 - **NUST aggregate calculator** (`/aggregate-calculator`, public, `src/features/aggregate`):

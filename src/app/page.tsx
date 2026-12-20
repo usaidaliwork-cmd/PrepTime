@@ -87,7 +87,7 @@ export default function HomePage() {
                 Create a free account
               </ButtonLink>
             </div>
-            <p className="mt-3 text-sm text-muted">No sign-up needed to try. Score and solutions at the end.</p>
+            <p className="mt-3 text-sm text-muted">Exam-style screen, no sign-up. Score and solutions at the end.</p>
           </div>
 
           <HeroPreview />
