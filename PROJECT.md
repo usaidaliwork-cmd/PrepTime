@@ -336,6 +336,10 @@ Add sensible indexes (e.g. on questions by subject, topic and difficulty; attemp
   - **Streak:** a day counts at 10 answered questions in finished tests, using Pakistan time. One missed day in any 7 days becomes a rest day; two misses in a row end the streak.
   - **NET countdown:** the student's date is stored in their auth `user_metadata.net_date`, so it needed no database change.
 - **Header:** the name shows on phones too, with compact `nav` buttons that fit at 360 px.
+- **Try 10 questions** (`/try`, public, `src/features/sample`, 20 Dec 2026): ten fixed questions (5 Maths, 3 Physics, 2 English) without an account, then the score and solutions.
+  - It is the main button on the home page; sign-up is the second.
+  - The questions are a copy kept in `questions.ts` (server only), so the page is static and uses no database. The answers reach the browser only after the visitor finishes.
+  - Nothing is saved.
 - **NUST aggregate calculator** (`/aggregate-calculator`, public, `src/features/aggregate`):
   - formula: NET 75% + HSSC 15% + SSC 10% (weights in `calc.ts`);
   - shows the NET score needed for a target aggregate, and warns below the 60% SSC/HSSC minimum;

@@ -13,6 +13,7 @@ export const SITE_URL = "https://www.preptime.pk";
 /** Public pages for the sitemap, most important first. */
 export const PUBLIC_PAGES: { path: string; priority: number; changeFrequency: "weekly" | "monthly" | "yearly" }[] = [
   { path: "/", priority: 1, changeFrequency: "weekly" },
+  { path: "/try", priority: 0.9, changeFrequency: "monthly" },
   { path: "/aggregate-calculator", priority: 0.9, changeFrequency: "monthly" },
   { path: "/study-guide", priority: 0.9, changeFrequency: "monthly" },
   { path: "/signup", priority: 0.7, changeFrequency: "yearly" },

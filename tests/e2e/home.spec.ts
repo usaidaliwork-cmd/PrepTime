@@ -3,6 +3,7 @@ import { expect, test } from "@playwright/test";
 test("home page shows the main call to action", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("Practise for NET");
+  await expect(page.getByRole("link", { name: "Try 10 NET questions" })).toBeVisible();
   await expect(page.getByRole("link", { name: "Create a free account" })).toBeVisible();
   await expect(page.getByText("not affiliated with NUST")).toBeVisible();
 });

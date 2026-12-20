@@ -10,6 +10,9 @@ export function SiteFooter() {
           with NUST.
         </p>
         <nav className="flex flex-wrap gap-x-4 gap-y-2">
+          <Link href="/try" className="hover:text-ink">
+            Try 10 questions
+          </Link>
           <Link href="/study-guide" className="hover:text-ink">
             Study guide
           </Link>

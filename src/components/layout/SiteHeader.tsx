@@ -46,6 +46,7 @@ async function HeaderNav() {
         <MobileMenu
           className="md:hidden"
           links={[
+            { href: "/try", label: "Try 10 questions" },
             { href: "/study-guide", label: "Study guide" },
             { href: "/aggregate-calculator", label: "Aggregate calculator" },
             { href: "/about", label: "About" },

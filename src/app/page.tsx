@@ -80,13 +80,14 @@ export default function HomePage() {
               Totally free until August 2027
             </p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-              <ButtonLink href="/signup" size="lg" className="shadow-lg shadow-brand-700/20">
+              <ButtonLink href="/try" size="lg" className="shadow-lg shadow-brand-700/20">
+                Try 10 NET questions
+              </ButtonLink>
+              <ButtonLink href="/signup" size="lg" variant="secondary">
                 Create a free account
               </ButtonLink>
-              <ButtonLink href="/login" size="lg" variant="secondary">
-                I already have an account
-              </ButtonLink>
             </div>
+            <p className="mt-3 text-sm text-muted">No sign-up needed to try. Score and solutions at the end.</p>
           </div>
 
           <HeroPreview />
