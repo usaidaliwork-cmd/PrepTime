@@ -1,6 +1,5 @@
-import Image from "next/image";
-import { ButtonLink, buttonClasses } from "@/components/ui/Button";
-import { books } from "@/lib/books";
+import { ButtonLink } from "@/components/ui/Button";
+import { BookDownloads } from "@/features/books/BookDownloads";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
@@ -20,40 +19,7 @@ export default function BooksPage() {
         Two free PDFs that work as a pair: one has the questions, the other shows how to solve them. No sign-up needed.
       </p>
 
-      <div className="mt-8 grid gap-6 lg:grid-cols-2">
-        {books.map((b) => (
-          <section key={b.file} className="flex flex-col gap-5 rounded-card border border-line bg-surface p-5 shadow-card sm:flex-row">
-            <Image
-              src={b.cover}
-              alt={`Cover of ${b.title}`}
-              sizes="176px"
-              priority
-              className="h-auto w-36 shrink-0 self-start rounded-md shadow-lg sm:w-44"
-            />
-            <div className="flex min-w-0 flex-col items-start">
-              <p className="text-xs font-semibold tracking-wide text-brand-700 uppercase">{b.kind}</p>
-              <h2 className="mt-1 text-lg leading-snug font-bold">{b.title}</h2>
-              <p className="mt-2 text-sm text-muted">{b.text}</p>
-              <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-muted">
-                {b.points.map((p) => (
-                  <li key={p}>{p}</li>
-                ))}
-              </ul>
-              <div className="mt-auto pt-5">
-                <a href={b.file} download aria-label={`Download ${b.title} (PDF)`} className={buttonClasses("primary", "lg")}>
-                  Download PDF
-                </a>
-                <p className="mt-2 text-sm text-muted">
-                  {b.pages} pages, {b.size} ·{" "}
-                  <a href={b.file} target="_blank" rel="noopener" aria-label={`Open ${b.title} in a new tab`} className="font-semibold text-brand-700 hover:underline">
-                    Open
-                  </a>
-                </p>
-              </div>
-            </div>
-          </section>
-        ))}
-      </div>
+      <BookDownloads />
 
       <p className="mt-6 text-sm text-muted">
         These are practice questions written in the style of the test, not official NUST papers.

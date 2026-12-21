@@ -36,6 +36,9 @@ test("a visitor can try ten questions on the exam screen and see the score and s
 
   await dialog.getByRole("button", { name: "Yes, finish test" }).click();
   await expect(page.getByTestId("sample-score")).toHaveText("4/10");
+  const share = page.getByRole("link", { name: "Challenge a friend" });
+  await expect(share).toHaveAttribute("href", /^https:\/\/wa\.me\/\?text=I%20got%204%2F10%20/);
+  await expect(share).toHaveAttribute("target", "_blank");
   await expect(exam).toBeHidden();
   await expect(page.getByTestId("sample-review")).toHaveCount(10);
   await expect(page.getByText("○ Not answered")).toHaveCount(1);
