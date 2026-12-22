@@ -127,9 +127,9 @@ test.describe("results and progress", () => {
       await page.getByLabel("Email").fill(otherEmail);
       await page.getByLabel("Password").fill(password);
       await page.getByRole("button", { name: "Log in" }).click();
-      await expect(page.getByText("Page not found").filter({ visible: true })).toBeVisible();
+      await expect(page.getByRole("heading", { name: "Page not found" })).toBeVisible();
       await page.goto(`/results/${attemptId}/review`);
-      await expect(page.getByText("Page not found").filter({ visible: true })).toBeVisible();
+      await expect(page.getByRole("heading", { name: "Page not found" })).toBeVisible();
     } finally {
       await admin().auth.admin.deleteUser(data.user!.id);
     }
