@@ -326,6 +326,7 @@ Add sensible indexes (e.g. on questions by subject, topic and difficulty; attemp
   - `E2E_BASE_URL=<address> npx playwright test tests/e2e/main-flow.spec.ts` runs the browser test against the live site.
 
 **After Phase 9 (14 Dec 2026), the look and retention work:**
+- **Look (22 Dec 2026):** matches the book covers: deep green bands with graph paper and curves (`PageHeader`, `GraphPaper`), white headings, amber for emphasis and the main button on dark areas. This replaces the plain white look and the dashboard preview described below. On phones, logged-in students get a tab bar at the bottom (`TabBar`). The exam screen is unchanged.
 - **Name:** the site is called **Preptime** (`src/lib/site.ts`; logo badge "PT"). The home page says "Totally free until August 2027" and no longer shows question or topic counts.
 - **Home page:**
   - a faint campus photo behind the top section (`src/assets/campus.webp`, 58 KB);

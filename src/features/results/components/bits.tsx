@@ -3,10 +3,11 @@ import { STATUS_LABEL, type Status, type Trend } from "../analysis";
 /** A thin horizontal bar showing a percentage, with the number beside it. */
 export function AccuracyBar({ value, className = "" }: { value: number; className?: string }) {
   const v = Math.max(0, Math.min(100, value));
+  const color = v >= 80 ? "bg-brand-600" : v >= 60 ? "bg-accent-500" : "bg-danger";
   return (
     <span className={`flex items-center gap-2 ${className}`}>
       <span className="h-2 w-full min-w-12 overflow-hidden rounded-full bg-line" aria-hidden>
-        <span className="block h-full rounded-full bg-brand-600" style={{ width: `${v}%` }} />
+        <span className={`block h-full rounded-full ${color}`} style={{ width: `${v}%` }} />
       </span>
       <span className="w-10 shrink-0 text-right tabular-nums">{v}%</span>
     </span>

@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { Card } from "@/components/ui/Card";
+import { Icon } from "@/components/ui/Icon";
+import { ScoreRing } from "@/components/ui/ScoreRing";
 import { buttonClasses } from "@/components/ui/Button";
 import { PracticeTopicButton } from "@/features/results/components/PracticeTopicButton";
 import { MAX_NET_DAYS_AHEAD, type Countdown } from "../countdown";
@@ -14,8 +16,8 @@ export function CountdownCard({ countdown, today }: { countdown: Countdown; toda
   const max = addDays(today, MAX_NET_DAYS_AHEAD);
   if (countdown.kind === "unset" || countdown.kind === "passed") {
     return (
-      <Card className="h-full">
-        <h2 className="font-semibold">{countdown.kind === "unset" ? "When is your NET?" : "Your NET date has passed"}</h2>
+      <Card>
+        <h2 className="text-lg font-semibold">{countdown.kind === "unset" ? "When is your NET?" : "Your NET date has passed"}</h2>
         <p className="mt-1 text-sm text-muted">
           {countdown.kind === "unset"
             ? "Set your test date and we will count down the days with you."
@@ -27,7 +29,7 @@ export function CountdownCard({ countdown, today }: { countdown: Countdown; toda
   }
   if (countdown.kind === "today") {
     return (
-      <Card tone="brand" className="h-full">
+      <Card tone="brand">
         <h2 className="text-xl font-bold">Your NET is today</h2>
         <p className="mt-1 text-brand-100">Best of luck! Read every question carefully and keep an eye on the clock.</p>
       </Card>
@@ -36,10 +38,10 @@ export function CountdownCard({ countdown, today }: { countdown: Countdown; toda
   const { daysLeft, netDate } = countdown;
   const weeks = Math.floor(daysLeft / 7);
   return (
-    <Card className="h-full">
+    <Card>
       <h2 className="text-sm font-semibold text-muted">Countdown to your NET</h2>
       <p className="mt-1 flex items-baseline gap-2">
-        <span className="text-4xl font-bold text-brand-700 tabular-nums">{daysLeft}</span>
+        <span className="text-5xl font-bold tracking-tight text-brand-700 tabular-nums">{daysLeft}</span>
         <span className="font-semibold">{daysLeft === 1 ? "day to go" : "days to go"}</span>
       </p>
       <p className="mt-1 text-sm text-muted">
@@ -65,46 +67,63 @@ const REASON: Record<TodayPick["reason"], string> = {
 export function TodayCard({ pick, streak }: { pick: TodayPick | null; streak: Streak }) {
   const progress = Math.min(streak.todayCount, DAILY_GOAL);
   return (
-    <Card tone="soft" className="h-full">
-      <div className="flex items-baseline justify-between gap-2">
-        <h2 className="font-semibold">Today&apos;s practice</h2>
-        <span className="text-xs font-semibold text-brand-800 tabular-nums">
-          {progress}/{DAILY_GOAL} today
-        </span>
+    <Card className="flex gap-5 sm:items-center sm:gap-8 sm:p-7">
+      <div className="hidden sm:block">
+        <ScoreRing value={(progress / DAILY_GOAL) * 100} size={136} stroke={13}>
+          {streak.doneToday ? (
+            <Icon name="check" className="mx-auto size-12 text-brand-700" />
+          ) : (
+            <p aria-hidden className="text-sm leading-tight text-muted">
+              <span className="block text-4xl font-bold tracking-tight text-ink tabular-nums">{DAILY_GOAL - progress}</span>to go
+            </p>
+          )}
+        </ScoreRing>
       </div>
-      <span className="mt-2 block h-2 overflow-hidden rounded-full bg-brand-100" aria-hidden>
-        <span className="block h-full rounded-full bg-brand-600" style={{ width: `${(progress / DAILY_GOAL) * 100}%` }} />
-      </span>
+      <div className="min-w-0 flex-1">
+        <div className="flex items-baseline justify-between gap-2">
+          <h2 className="font-semibold text-brand-700">Today&apos;s practice</h2>
+          <span className="text-sm font-semibold text-muted tabular-nums">
+            {progress}/{DAILY_GOAL} today
+          </span>
+        </div>
+        <span className="mt-2 block h-2 overflow-hidden rounded-full bg-line sm:hidden" aria-hidden>
+          <span className="block h-full rounded-full bg-brand-600" style={{ width: `${(progress / DAILY_GOAL) * 100}%` }} />
+        </span>
 
-      {streak.doneToday ? (
-        <p className="mt-3 text-sm">
-          <strong>Done for today.</strong> You answered {streak.todayCount} questions. Extra practice always helps.
-        </p>
-      ) : null}
-
-      {pick ? (
-        <>
-          <p className="mt-3 font-semibold">
-            {pick.topic} <span className="font-normal text-muted">· {pick.subject}</span>
-          </p>
-          <p className="text-sm text-muted">
-            {TODAY_PRACTICE_COUNT} questions, about 15 minutes. {REASON[pick.reason]}
-          </p>
-          <div className="mt-4">
-            <PracticeTopicButton
-              topicId={pick.topicId}
-              count={TODAY_PRACTICE_COUNT}
-              label={streak.doneToday ? "Practise 10 more" : "Start today's 10 questions"}
-              className={buttonClasses(streak.doneToday ? "secondary" : "primary", "lg", "w-full sm:w-auto disabled:opacity-60")}
-            />
-          </div>
-        </>
-      ) : (
-        <Link href="/tests" className={buttonClasses("primary", "lg", "mt-4")}>
-          Choose a test
-        </Link>
-      )}
+        {pick ? (
+          <>
+            <p className="mt-2 text-2xl leading-tight font-bold tracking-tight text-balance">{pick.topic}</p>
+            <p className="mt-1.5 text-muted">
+              {pick.subject}. {TODAY_PRACTICE_COUNT} questions, about {Math.ceil((TODAY_PRACTICE_COUNT * 54) / 60)} minutes. {REASON[pick.reason]}
+            </p>
+            {streak.doneToday ? <DoneLine count={streak.todayCount} /> : null}
+            <div className="mt-5">
+              <PracticeTopicButton
+                topicId={pick.topicId}
+                count={TODAY_PRACTICE_COUNT}
+                label={streak.doneToday ? "Practise 10 more" : "Start today's 10 questions"}
+                className={buttonClasses(streak.doneToday ? "secondary" : "primary", "lg", "w-full sm:w-auto disabled:opacity-60")}
+              />
+            </div>
+          </>
+        ) : (
+          <>
+            {streak.doneToday ? <DoneLine count={streak.todayCount} /> : null}
+            <Link href="/tests" className={buttonClasses("primary", "lg", "mt-4")}>
+              Choose a test
+            </Link>
+          </>
+        )}
+      </div>
     </Card>
+  );
+}
+
+function DoneLine({ count }: { count: number }) {
+  return (
+    <p className="mt-3 text-sm">
+      <strong>Done for today.</strong> You answered {count} questions. Extra practice always helps.
+    </p>
   );
 }
 
@@ -134,11 +153,11 @@ export function StreakCard({ streak }: { streak: Streak }) {
   else message = `Answer ${DAILY_GOAL} questions today to start a streak.`;
 
   return (
-    <Card className="h-full">
+    <Card>
       <div className="flex items-center gap-3">
         <FlameIcon active={current > 0} />
         <p>
-          <span className="text-3xl font-bold tabular-nums">{current}</span>{" "}
+          <span className="text-4xl font-bold tracking-tight tabular-nums">{current}</span>{" "}
           <span className="font-semibold">day streak</span>
         </p>
       </div>

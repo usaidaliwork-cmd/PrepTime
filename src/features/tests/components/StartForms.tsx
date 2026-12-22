@@ -46,55 +46,60 @@ export function PracticeForm({ subjects }: { subjects: Subject[] }) {
     });
 
   return (
-    <form action={action} className="space-y-5">
+    <form action={action} className="space-y-7">
       <FormMessage message={state.message} />
 
       <div>
-        <label htmlFor="subjectId" className="block text-sm font-semibold">
-          Subject
-        </label>
-        <select
-          id="subjectId"
-          name="subjectId"
-          value={subjectId}
-          onChange={(e) => {
-            setSubjectId(e.target.value);
-            setChosen(new Set());
-          }}
-          className="mt-1 w-full rounded-control border border-line bg-surface px-3 py-2.5"
-        >
-          {subjects.map((s) => (
-            <option key={s.id} value={s.id}>
-              {s.name}
-            </option>
-          ))}
-        </select>
+        <fieldset>
+          <legend className="text-sm font-semibold">Subject</legend>
+          <div className="mt-2 grid grid-cols-3 gap-1 rounded-control bg-canvas p-1 ring-1 ring-line sm:inline-grid sm:min-w-96">
+            {subjects.map((s) => (
+              <label
+                key={s.id}
+                className="cursor-pointer rounded-md px-2 py-2.5 text-center text-sm font-semibold text-muted transition-colors hover:text-ink has-checked:bg-brand-700 has-checked:text-white has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-brand-600"
+              >
+                <input
+                  type="radio"
+                  name="subjectId"
+                  value={s.id}
+                  checked={subjectId === s.id}
+                  onChange={() => {
+                    setSubjectId(s.id);
+                    setChosen(new Set());
+                  }}
+                  className="sr-only"
+                />
+                {s.name}
+              </label>
+            ))}
+          </div>
+        </fieldset>
         {state.fieldErrors?.subjectId && <p className="mt-1 text-sm text-danger">{state.fieldErrors.subjectId}</p>}
       </div>
 
       <fieldset>
         <legend className="text-sm font-semibold">
-          Topics <span className="font-normal text-muted">(none ticked = all topics)</span>
+          Topics <span className="font-normal text-muted">{chosen.size > 0 ? `(${chosen.size} chosen)` : "(tap the ones you want, or none for a mix of all)"}</span>
         </legend>
-        <div className="mt-2 grid max-h-64 gap-1 overflow-y-auto rounded-control border border-line p-2 sm:grid-cols-2">
+        <div className="mt-2 flex flex-wrap gap-2">
           {subject?.topics.map((t) => (
-            <label key={t.id} className="flex cursor-pointer items-center gap-2 rounded px-2 py-1.5 hover:bg-canvas">
+            <label key={t.id} className="cursor-pointer rounded-full border border-field/70 px-3.5 py-2 text-sm font-medium transition-colors hover:border-brand-600 has-checked:border-brand-700 has-checked:bg-brand-50 has-checked:text-brand-800 has-checked:ring-1 has-checked:ring-brand-700 has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-brand-600">
               <input
                 type="checkbox"
                 name="topicIds"
                 value={t.id}
                 checked={chosen.has(t.id)}
                 onChange={() => toggle(t.id)}
-                className="size-4 accent-brand-600"
+                className="sr-only"
               />
-              <span className="text-sm">{t.name}</span>
+              {t.name}
             </label>
           ))}
         </div>
         {state.fieldErrors?.topicIds && <p className="mt-1 text-sm text-danger">{state.fieldErrors.topicIds}</p>}
       </fieldset>
 
-      <div className="grid gap-5 sm:grid-cols-2">
+      <div className="grid gap-7 sm:grid-cols-2 sm:gap-10">
         <div>
           <label htmlFor="count" className="block text-sm font-semibold">
             Number of questions: <span className="text-brand-700">{count}</span>
@@ -117,7 +122,7 @@ export function PracticeForm({ subjects }: { subjects: Subject[] }) {
           <label htmlFor="difficulty" className="block text-sm font-semibold">
             Difficulty
           </label>
-          <select id="difficulty" name="difficulty" defaultValue="mixed" className="mt-1 w-full rounded-control border border-line bg-surface px-3 py-2.5">
+          <select id="difficulty" name="difficulty" defaultValue="mixed" className="mt-1 w-full rounded-control border border-field bg-surface px-3 py-2.5">
             {DIFFICULTIES.map((d) => (
               <option key={d} value={d}>
                 {DIFFICULTY_LABEL[d]}

@@ -10,11 +10,14 @@
   --color-brand-50: #ecfdf5;
   --color-brand-100: #d1fae5;
   --color-brand-200: #a7f3d0;
+  --color-brand-300: #6ee7b7;
+  --color-brand-400: #34d399;
   --color-brand-500: #10b981;
   --color-brand-600: #059669;
   --color-brand-700: #047857;
   --color-brand-800: #065f46;
   --color-brand-900: #064e3b;
+  --color-brand-950: #04332a; /* the dark bands: page headers, footer, home top section */
 
   /* Accent (amber, for highlights and calls to action) */
   --color-accent-400: #fbbf24;
@@ -25,8 +28,9 @@
   --color-muted: #475569;
   --color-subtle: #94a3b8;
   --color-line: #e2e8f0;
+  --color-field: #a3b1c2; /* edges of inputs, selects and secondary buttons: must be easy to see */
   --color-surface: #ffffff;
-  --color-canvas: #f8fafc;
+  --color-canvas: #f6f9f8;
 
   /* Feedback */
   --color-success: #16a34a;
@@ -63,6 +67,41 @@ body {
   background: var(--color-canvas);
   color: var(--color-ink);
   font-family: var(--font-sans);
+}
+
+@layer base {
+  h1,
+  h2 {
+    letter-spacing: -0.022em;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+}
+
+::selection {
+  background: var(--color-brand-200);
+  color: var(--color-ink);
+}
+
+/* On phones a logged-in student has a tab bar at the bottom: leave room for it inside the footer. */
+@media (max-width: 47.99rem) {
+  body:has([data-tab-bar]) > footer {
+    padding-bottom: calc(4rem + env(safe-area-inset-bottom));
+  }
+}
+
+/* Score rings and bars fill once when they appear. */
+@keyframes ring-fill {
+  from {
+    stroke-dashoffset: var(--ring-length);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ring-fill {
+    animation: ring-fill 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
 }
 
 :focus-visible {

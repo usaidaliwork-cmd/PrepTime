@@ -36,9 +36,9 @@ async function Instructions({ params }: { params: PageProps<"/tests/[slug]">["pa
   const total = template.sections.reduce((n, s) => n + s.count, 0);
 
   return (
-    <Card className="mt-4">
+    <Card className="mt-4 sm:p-8">
       <div className="flex items-start justify-between gap-3">
-        <h1 className="text-2xl font-bold">{template.name}</h1>
+        <h1 className="text-3xl font-bold">{template.name}</h1>
         <span className="rounded bg-canvas px-2 py-1 text-xs font-medium text-muted">{template.code}</span>
       </div>
       <p className="mt-1 text-muted">{template.description}</p>
@@ -64,8 +64,8 @@ async function Instructions({ params }: { params: PageProps<"/tests/[slug]">["pa
         </tbody>
       </table>
 
-      <h2 className="mt-6 font-semibold">Before you start</h2>
-      <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm text-muted">
+      <h2 className="mt-8 text-xl font-semibold">Before you start</h2>
+      <ul className="mt-3 list-disc space-y-2 pl-5 text-muted marker:text-brand-600">
         <li>
           You have <strong className="text-ink">{template.duration_minutes} minutes</strong> for the whole test. The timer keeps
           running if you leave the page.

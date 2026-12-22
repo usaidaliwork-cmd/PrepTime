@@ -18,6 +18,8 @@ const admin = () => createClient(url, serviceKey, { auth: { persistSession: fals
 
 /** Collect console errors and security-policy violations for the whole test. */
 async function watchProblems(page: Page): Promise<string[]> {
+  // Vercel serves this script only on its own hosting; elsewhere stand in an empty one
+  await page.route("**/_vercel/insights/script.js", (r) => r.fulfill({ contentType: "text/javascript", body: "" }));
   const problems: string[] = [];
   // Some blocked actions (e.g. a library testing whether eval() is allowed) are not logged by the browser,
   // so report every Content-Security-Policy violation explicitly.

@@ -23,7 +23,7 @@ export type ProgressRow = {
 
 type Sort = "weakest" | "strongest" | "most" | "name";
 
-const STATUS_ORDER: Record<Status, number> = { weak: 0, okay: 1, strong: 2, "not-enough-data": 3 };
+const SUMMARY: Status[] = ["weak", "okay", "strong", "not-enough-data"];
 
 function sortRows(rows: ProgressRow[], sort: Sort): ProgressRow[] {
   const copy = [...rows];
@@ -56,12 +56,22 @@ export function ProgressTable({ rows, subjects }: { rows: ProgressRow[]; subject
 
   return (
     <>
+      <ul className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4" aria-label="Summary">
+        {SUMMARY.map((s) => (
+          <li key={s} className="rounded-card border border-line bg-surface p-4 shadow-card">
+            <p className="text-3xl font-bold tracking-tight tabular-nums">{counts[s]}</p>
+            <p className="mt-1">
+              <StatusBadge status={s} />
+            </p>
+          </li>
+        ))}
+      </ul>
       <div className="mt-6 flex flex-wrap items-end gap-3">
         <div>
           <label htmlFor="subject-filter" className="block text-xs font-medium text-muted">
             Subject
           </label>
-          <select id="subject-filter" value={subject} onChange={(e) => setSubject(e.target.value)} className="mt-1 rounded-control border border-line bg-surface px-3 py-2 text-sm">
+          <select id="subject-filter" value={subject} onChange={(e) => setSubject(e.target.value)} className="mt-1 rounded-control border border-field bg-surface px-3 py-2 text-sm">
             <option value="all">All subjects</option>
             {subjects.map((s) => (
               <option key={s.id} value={s.id}>
@@ -74,35 +84,26 @@ export function ProgressTable({ rows, subjects }: { rows: ProgressRow[]; subject
           <label htmlFor="sort" className="block text-xs font-medium text-muted">
             Sort by
           </label>
-          <select id="sort" value={sort} onChange={(e) => setSort(e.target.value as Sort)} className="mt-1 rounded-control border border-line bg-surface px-3 py-2 text-sm">
+          <select id="sort" value={sort} onChange={(e) => setSort(e.target.value as Sort)} className="mt-1 rounded-control border border-field bg-surface px-3 py-2 text-sm">
             <option value="weakest">Weakest first</option>
             <option value="strongest">Strongest first</option>
             <option value="most">Most practised</option>
             <option value="name">Name</option>
           </select>
         </div>
-        <p className="ml-auto flex flex-wrap gap-2 text-xs" aria-label="Summary">
-          {(Object.keys(STATUS_ORDER) as Status[]).map((s) =>
-            counts[s] > 0 ? (
-              <span key={s} className="flex items-center gap-1">
-                <StatusBadge status={s} /> {counts[s]}
-              </span>
-            ) : null,
-          )}
-        </p>
       </div>
 
-      <ul className="mt-4 space-y-3">
+      <ul className="mt-4 divide-y divide-line overflow-hidden rounded-card border border-line bg-surface shadow-card">
         {shown.map((r) => (
-          <li key={r.key} className="rounded-card border border-line bg-surface p-4 shadow-card" data-testid="progress-topic">
+          <li key={r.key} className="px-4 py-4 sm:px-6" data-testid="progress-topic">
             <TopicLine row={r} />
             {r.subtopics.length > 0 && (
-              <details className="group mt-3">
+              <details className="group mt-1.5">
                 <summary className="cursor-pointer list-none text-sm font-medium text-brand-700">
                   <span aria-hidden className="inline-block transition group-open:rotate-90">▸</span> {r.subtopics.length} subtopic
                   {r.subtopics.length === 1 ? "" : "s"}
                 </summary>
-                <ul className="mt-2 space-y-3 border-l-2 border-line pl-3">
+                <ul className="mt-2 space-y-4 border-l-2 border-brand-200 py-1 pl-4">
                   {sortRows(r.subtopics, sort).map((s) => (
                     <li key={s.key}>
                       <TopicLine row={s} small />
@@ -121,30 +122,29 @@ export function ProgressTable({ rows, subjects }: { rows: ProgressRow[]; subject
 function TopicLine({ row, small = false }: { row: ProgressRow; small?: boolean }) {
   const slow = row.avgSeconds > REAL_TEST_SECONDS_PER_QUESTION;
   return (
-    <div className="grid gap-x-4 gap-y-2 sm:grid-cols-[1fr_auto]">
+    <div className="grid grid-cols-[1fr_auto] items-center gap-x-4 gap-y-2 md:grid-cols-[minmax(0,1fr)_11rem_8rem_auto] md:gap-x-6">
       <div className="min-w-0">
-        <div className="flex flex-wrap items-center gap-2">
-          <h3 className={small ? "text-sm font-medium" : "font-semibold"}>{small ? row.subtopic : row.name}</h3>
+        <h3 className={small ? "text-sm font-medium" : "font-semibold"}>{small ? row.subtopic : row.name}</h3>
+        <p className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-muted">
           <StatusBadge status={row.status} />
-          {!small && <span className="text-xs text-muted">{row.subject}</span>}
-        </div>
-        <div className="mt-2 grid max-w-xl grid-cols-[1fr_auto] items-center gap-x-4 gap-y-1 text-sm sm:grid-cols-[10rem_auto_auto]">
-          <AccuracyBar value={row.accuracy} />
-          <span className="text-xs text-muted">{row.attempted} answered</span>
-          <span className="flex items-center gap-2">
-            <Sparkline values={row.series} />
-            <TrendLabel trend={row.trend} />
-          </span>
-        </div>
-        <p className="mt-1 text-xs text-muted">
-          Average time {formatSeconds(row.avgSeconds)} per question{" "}
-          <span className={slow ? "text-warning" : "text-success"}>
-            ({slow ? "slower than" : "within"} the real test&apos;s {REAL_TEST_SECONDS_PER_QUESTION} s)
+          {!small && <span>{row.subject}</span>}
+        </p>
+      </div>
+      <div className="col-span-2 row-start-2 md:col-span-1 md:row-start-auto">
+        <AccuracyBar value={row.accuracy} className="text-sm font-semibold" />
+        <p className="mt-0.5 text-xs text-muted">
+          {row.attempted} answered,{" "}
+          <span className={slow ? "text-warning" : undefined} title={`The real test gives ${REAL_TEST_SECONDS_PER_QUESTION} s per question`}>
+            {formatSeconds(row.avgSeconds)} each{slow ? " (slow)" : ""}
           </span>
         </p>
       </div>
-      <div className="sm:self-center">
-        <PracticeTopicButton topicId={row.topicId} subtopic={row.subtopic} label={small ? "Practice" : "Practice this topic"} />
+      <div className={`col-span-2 items-center gap-2 md:col-span-1 md:flex md:flex-col md:items-start md:gap-0 ${row.trend ? "flex" : "hidden"}`}>
+        {row.trend && <Sparkline values={row.series} />}
+        {row.trend && <TrendLabel trend={row.trend} />}
+      </div>
+      <div className="col-start-2 row-start-1 md:col-start-auto md:row-start-auto">
+        <PracticeTopicButton topicId={row.topicId} subtopic={row.subtopic} label="Practice" srSuffix={small ? undefined : " this topic"} />
       </div>
     </div>
   );

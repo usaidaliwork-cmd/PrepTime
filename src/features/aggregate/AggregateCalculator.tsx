@@ -33,8 +33,8 @@ export function AggregateCalculator() {
   return (
     <div className="grid gap-4 lg:grid-cols-[1fr_1fr]">
       {/* ---------- inputs ---------- */}
-      <div className="rounded-card border border-line bg-surface p-5 shadow-card">
-        <h2 className="font-semibold">Your marks</h2>
+      <div className="rounded-card border border-line bg-surface p-5 shadow-card sm:p-7">
+        <h2 className="text-xl font-semibold">Your marks</h2>
         <MarksRow
           label="Matric / SSC"
           weight={WEIGHTS.ssc}
@@ -70,11 +70,11 @@ export function AggregateCalculator() {
 
       {/* ---------- results ---------- */}
       <div className="space-y-4">
-        <div className="rounded-card bg-gradient-to-br from-brand-800 via-brand-700 to-brand-600 p-5 text-white shadow-lg" aria-live="polite">
-          <h2 className="text-sm font-semibold text-brand-100">Your aggregate</h2>
+        <div className="rounded-card bg-brand-700 p-5 text-white shadow-lg sm:p-7" aria-live="polite">
+          <h2 className="font-semibold">Your aggregate</h2>
           {result ? (
             <>
-              <p className="mt-1 text-5xl font-bold tabular-nums">{fmt(result.aggregate)}%</p>
+              <p className="mt-1 text-6xl font-bold tracking-tight tabular-nums">{fmt(result.aggregate)}%</p>
               <ul className="mt-4 space-y-2 text-sm">
                 <Part label="NET" detail={`${fmt(result.netPercent)}% × 75%`} points={result.parts.net} max={75} />
                 <Part label="FSc / HSSC" detail={`${fmt(result.hsscPercent)}% × 15%`} points={result.parts.hssc} max={15} />
@@ -93,8 +93,8 @@ export function AggregateCalculator() {
           </p>
         )}
 
-        <div className="rounded-card border border-line bg-surface p-5 shadow-card">
-          <h2 className="font-semibold">What NET score do I need?</h2>
+        <div className="rounded-card border border-line bg-surface p-5 shadow-card sm:p-7">
+          <h2 className="text-xl font-semibold">What NET score do I need?</h2>
           <label className="mt-3 block text-sm font-medium" htmlFor="target">
             Target aggregate (%)
           </label>
@@ -108,7 +108,7 @@ export function AggregateCalculator() {
               step="0.01"
               value={target}
               onChange={(e) => setTarget(e.target.value)}
-              className="h-10 w-24 rounded-control border border-line bg-surface px-3 text-base outline-none focus:border-brand-600 focus:ring-2 focus:ring-brand-100"
+              className="h-10 w-24 rounded-control border border-field bg-surface px-3 text-base outline-none focus:border-brand-600 focus:ring-2 focus:ring-brand-100"
             />
             {TARGETS.map((t) => (
               <button
@@ -117,7 +117,7 @@ export function AggregateCalculator() {
                 onClick={() => setTarget(String(t))}
                 aria-pressed={target === String(t)}
                 className={`h-9 rounded-full border px-3 text-sm font-semibold ${
-                  target === String(t) ? "border-brand-700 bg-brand-700 text-white" : "border-line text-ink hover:bg-canvas"
+                  target === String(t) ? "border-brand-700 bg-brand-700 text-white" : "border-field/70 text-ink hover:bg-brand-50"
                 }`}
               >
                 {t}%
@@ -225,7 +225,7 @@ function Input(props: { id: string; value: string; onChange: (v: string) => void
       aria-invalid={props.invalid || undefined}
       aria-describedby={props.describedBy}
       className={`mt-1 h-11 w-full rounded-control border bg-surface px-3 text-base text-ink outline-none focus:border-brand-600 focus:ring-2 focus:ring-brand-100 ${
-        props.invalid ? "border-danger" : "border-line"
+        props.invalid ? "border-danger" : "border-field"
       }`}
     />
   );

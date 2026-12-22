@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Suspense } from "react";
 import { ButtonLink, buttonClasses } from "@/components/ui/Button";
+import { NavLink } from "./NavLink";
 import { signOutAction } from "@/features/auth/actions";
 import { getCurrentUser } from "@/features/auth/session";
 import { siteConfig } from "@/lib/site";
@@ -9,9 +10,9 @@ import { MobileMenu } from "./MobileMenu";
 export function SiteHeader() {
   return (
     <header className="sticky top-0 z-20 border-b border-line bg-surface/95 backdrop-blur">
-      <div className="mx-auto flex h-14 max-w-5xl items-center justify-between gap-2 px-3 sm:px-4">
+      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-2 px-3 sm:px-4">
         <Link href="/" aria-label={`${siteConfig.name} home`} className="flex items-center gap-2 font-bold text-ink">
-          <span aria-hidden className="grid size-8 place-items-center rounded-lg bg-gradient-to-br from-brand-800 to-brand-700 text-sm text-white shadow-sm">
+          <span aria-hidden className="grid size-8 place-items-center rounded-lg bg-brand-950 text-sm text-accent-400">
             {siteConfig.shortName}
           </span>
           <span>{siteConfig.name}</span>
@@ -32,15 +33,10 @@ async function HeaderNav() {
     return (
       <div className="flex items-center gap-1 sm:gap-2">
         <nav className="flex items-center gap-1 sm:gap-2">
-          <ButtonLink href="/books" variant="ghost" size="nav" className="hidden md:inline-flex">
-            Books
-          </ButtonLink>
-          <ButtonLink href="/aggregate-calculator" variant="ghost" size="nav" className="hidden md:inline-flex">
-            Aggregate calculator
-          </ButtonLink>
-          <ButtonLink href="/login" variant="ghost" size="nav">
-            Log in
-          </ButtonLink>
+          <NavLink href="/try" className="hidden md:inline-flex">Try 10 questions</NavLink>
+          <NavLink href="/books" className="hidden md:inline-flex">Books</NavLink>
+          <NavLink href="/aggregate-calculator" className="hidden md:inline-flex">Aggregate calculator</NavLink>
+          <NavLink href="/login">Log in</NavLink>
           <ButtonLink href="/signup" size="nav">Sign up</ButtonLink>
         </nav>
         <MobileMenu
@@ -69,28 +65,14 @@ async function HeaderNav() {
   return (
     <div className="flex items-center gap-1 sm:gap-2">
       <nav className="flex items-center gap-0.5 sm:gap-2">
-        <ButtonLink href="/dashboard" variant="ghost" size="nav">
-          Dashboard
-        </ButtonLink>
-        <ButtonLink href="/tests" variant="ghost" size="nav">
-          Tests
-        </ButtonLink>
-        <ButtonLink href="/progress" variant="ghost" size="nav" className="hidden lg:inline-flex">
-          Progress
-        </ButtonLink>
-        <ButtonLink href="/books" variant="ghost" size="nav" className="hidden lg:inline-flex">
-          Books
-        </ButtonLink>
-        <ButtonLink href="/aggregate-calculator" variant="ghost" size="nav" className="hidden lg:inline-flex">
-          Aggregate
-        </ButtonLink>
-        <ButtonLink href="/settings" variant="ghost" size="nav" className="hidden lg:inline-flex">
-          Settings
-        </ButtonLink>
+        <NavLink href="/dashboard" className="hidden md:inline-flex">Dashboard</NavLink>
+        <NavLink href="/tests" className="hidden md:inline-flex">Tests</NavLink>
+        <NavLink href="/progress" className="hidden lg:inline-flex">Progress</NavLink>
+        <NavLink href="/books" className="hidden lg:inline-flex">Books</NavLink>
+        <NavLink href="/aggregate-calculator" className="hidden lg:inline-flex">Aggregate</NavLink>
+        <NavLink href="/settings" className="hidden lg:inline-flex">Settings</NavLink>
         {user.role === "admin" ? (
-          <ButtonLink href="/admin" variant="ghost" size="nav" className="hidden lg:inline-flex">
-            Admin
-          </ButtonLink>
+          <NavLink href="/admin" className="hidden lg:inline-flex">Admin</NavLink>
         ) : null}
         <form action={signOutAction} className="hidden lg:block">
           <button type="submit" className={buttonClasses("secondary", "nav")}>

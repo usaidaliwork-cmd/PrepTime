@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
+import { PageHeader } from "@/components/layout/PageHeader";
 import { ButtonLink } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { requireUser } from "@/features/auth/session";
@@ -13,13 +14,14 @@ const PAGE_SIZE = 20;
 
 export default function HistoryPage({ searchParams }: PageProps<"/history">) {
   return (
-    <div className="mx-auto max-w-4xl px-4 py-8">
-      <h1 className="text-2xl font-bold">Your tests</h1>
-      <p className="mt-1 text-muted">Every test you have taken, newest first.</p>
+    <>
+      <PageHeader title="Your tests" width="max-w-5xl">Every test you have taken, newest first.</PageHeader>
+    <div className="mx-auto max-w-5xl px-4 pb-12">
       <Suspense fallback={<div className="mt-6 h-72 animate-pulse rounded-card bg-line" />}>
         <History searchParams={searchParams} />
       </Suspense>
     </div>
+    </>
   );
 }
 
@@ -45,54 +47,41 @@ async function History({ searchParams }: { searchParams: PageProps<"/history">["
 
   return (
     <>
-      <Card className="mt-6 overflow-x-auto p-0">
-        <table className="w-full min-w-[34rem] text-sm">
-          <thead>
-            <tr className="border-b border-line text-left text-muted">
-              <th className="px-4 py-3 font-medium">Test</th>
-              <th className="px-4 py-3 font-medium">Date</th>
-              <th className="px-4 py-3 text-right font-medium">Score</th>
-              <th className="px-4 py-3 text-right font-medium">
-                <span className="sr-only">Open</span>
-              </th>
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map((r) => {
-              const running = r.status === "in_progress";
-              return (
-                <tr key={r.id} className="border-b border-line last:border-0" data-testid="history-row">
-                  <td className="px-4 py-3">
-                    <p className="font-medium">{r.name}</p>
-                    <p className="text-xs text-muted">
+      <Card className="mt-6 overflow-hidden p-0 sm:p-0">
+        <ul className="divide-y divide-line">
+          {rows.map((r) => {
+            const running = r.status === "in_progress";
+            return (
+              <li key={r.id} data-testid="history-row">
+                <Link
+                  href={running ? `/tests/attempt/${r.id}` : `/results/${r.id}`}
+                  className="group grid grid-cols-[1fr_auto] items-center gap-x-4 gap-y-1 px-4 py-4 transition-colors hover:bg-brand-50/60 sm:grid-cols-[1fr_11rem_10rem_7rem] sm:px-6"
+                >
+                  <span className="min-w-0">
+                    <span className="block font-semibold">{r.name}</span>
+                    <span className="text-sm text-muted">
                       {r.code}
                       {r.total ? ` · ${r.total} questions` : ""}
                       {r.status === "expired" ? " · time ran out" : ""}
-                    </p>
-                  </td>
-                  <td className="px-4 py-3 whitespace-nowrap text-muted">{formatDateTime(r.started_at)}</td>
-                  <td className="px-4 py-3 text-right whitespace-nowrap">
-                    {running ? (
-                      <span className="text-warning">In progress</span>
-                    ) : (
-                      <>
-                        <span className="font-semibold tabular-nums">
-                          {r.score} / {r.max_score}
-                        </span>
-                        <span className="ml-2 text-muted tabular-nums">{r.percentage}%</span>
-                      </>
-                    )}
-                  </td>
-                  <td className="px-4 py-3 text-right">
-                    <Link href={running ? `/tests/attempt/${r.id}` : `/results/${r.id}`} className="font-semibold whitespace-nowrap text-brand-700 hover:underline">
-                      {running ? "Resume" : "View result"}
-                    </Link>
-                  </td>
-                </tr>
-              );
-            })}
-          </tbody>
-        </table>
+                    </span>
+                  </span>
+                  <span className="order-last text-sm text-muted sm:order-none">{formatDateTime(r.started_at)}</span>
+                  {running ? (
+                    <span className="text-right font-semibold text-warning">In progress</span>
+                  ) : (
+                    <span className="text-right whitespace-nowrap tabular-nums sm:text-left">
+                      <span className="text-xl font-bold">{r.percentage}%</span>{" "}
+                      <span className="text-sm text-muted">
+                        {r.score} / {r.max_score}
+                      </span>
+                    </span>
+                  )}
+                  <span className="order-last justify-self-end text-sm font-semibold whitespace-nowrap text-brand-700 group-hover:underline">{running ? "Resume" : "View result"}</span>
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
       </Card>
       {pages > 1 && (
         <nav className="mt-4 flex items-center justify-between text-sm" aria-label="Pages">

@@ -1,17 +1,19 @@
 import Link from "next/link";
 import type { ComponentProps } from "react";
 
-type Variant = "primary" | "secondary" | "ghost" | "inverse" | "danger";
+type Variant = "primary" | "secondary" | "ghost" | "inverse" | "accent" | "outlineInverse" | "danger";
 type Size = "nav" | "md" | "lg";
 
 const base =
-  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-control font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50";
+  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-control font-semibold transition active:translate-y-px motion-reduce:transform-none disabled:cursor-not-allowed disabled:opacity-50";
 
 const variants: Record<Variant, string> = {
   primary: "bg-brand-700 text-white hover:bg-brand-800",
-  secondary: "border border-line bg-surface text-ink hover:bg-canvas",
+  secondary: "border border-field/70 bg-surface text-ink hover:border-brand-600 hover:bg-brand-50",
   ghost: "text-brand-700 hover:bg-brand-50",
   inverse: "bg-white text-brand-800 hover:bg-brand-50",
+  accent: "bg-accent-400 text-brand-950 hover:bg-accent-500",
+  outlineInverse: "border border-white/35 text-white hover:bg-white/10",
   danger: "bg-danger text-white hover:bg-red-700",
 };
 

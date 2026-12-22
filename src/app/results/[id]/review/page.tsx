@@ -90,7 +90,7 @@ async function ReviewContent({
       <Link href={`/results/${id}`} className="text-sm font-medium text-brand-700 hover:underline">
         ← Back to result
       </Link>
-      <h1 className="mt-2 text-2xl font-bold">Review: {review.name}</h1>
+      <h1 className="mt-2 text-3xl font-bold">Review: {review.name}</h1>
 
       {multi && (
         <nav className="mt-4 flex flex-wrap gap-2" aria-label="Sections">
@@ -99,7 +99,7 @@ async function ReviewContent({
               key={value}
               href={href({ section: value })}
               aria-current={String(section) === value ? "page" : undefined}
-              className={`rounded-full px-3 py-1 text-sm font-medium ${String(section) === value ? "bg-brand-700 text-white" : "bg-surface text-ink ring-1 ring-line hover:ring-brand-500"}`}
+              className={`rounded-full px-3.5 py-1.5 text-sm font-medium ${String(section) === value ? "bg-brand-700 text-white" : "bg-surface text-ink ring-1 ring-line hover:ring-brand-500"}`}
             >
               {name}
             </Link>
@@ -113,7 +113,7 @@ async function ReviewContent({
             key={value}
             href={href({ filter: value })}
             aria-current={filter === value ? "page" : undefined}
-            className={`rounded-control px-3 py-1 text-sm ${filter === value ? "bg-ink text-white" : "bg-surface ring-1 ring-line hover:ring-brand-500"}`}
+            className={`rounded-full px-3.5 py-1.5 text-sm font-medium ${filter === value ? "bg-brand-950 text-white" : "bg-surface ring-1 ring-line hover:ring-brand-500"}`}
           >
             {name}
           </Link>
@@ -127,7 +127,7 @@ async function ReviewContent({
           <label htmlFor="topic" className="text-sm text-muted">
             Topic
           </label>
-          <select id="topic" name="topic" defaultValue={topic} className="rounded-control border border-line bg-surface px-2 py-1.5 text-sm">
+          <select id="topic" name="topic" defaultValue={topic} className="rounded-control border border-field bg-surface px-2 py-1.5 text-sm">
             <option value="">All topics</option>
             {topics.map(([tid, name]) => (
               <option key={tid} value={tid}>
@@ -135,7 +135,7 @@ async function ReviewContent({
               </option>
             ))}
           </select>
-          <button type="submit" className="rounded-control border border-line bg-surface px-3 py-1.5 text-sm font-medium hover:border-brand-500">
+          <button type="submit" className="rounded-control border border-field bg-surface px-3 py-1.5 text-sm font-medium hover:border-brand-500">
             Apply
           </button>
         </form>
@@ -167,7 +167,7 @@ function QuestionCard({ q, label }: { q: ReviewQuestion; label: string }) {
     unanswered: ["bg-slate-50 text-slate-700 ring-slate-400/30", "○ Not answered"],
   }[outcome];
   return (
-    <li id={`q-${q.position}`} className="scroll-mt-20 rounded-card border border-line bg-surface p-4 shadow-card" data-testid="review-question">
+    <li id={`q-${q.position}`} className="scroll-mt-20 rounded-card border border-line bg-surface p-4 shadow-card sm:p-6" data-testid="review-question">
       <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-muted">
         <span className="font-semibold text-ink">{label}</span>
         <span>·</span>
@@ -185,7 +185,7 @@ function QuestionCard({ q, label }: { q: ReviewQuestion; label: string }) {
         </span>
       </div>
 
-      <div className="mt-3 whitespace-pre-wrap break-words">
+      <div className="mt-3 text-lg leading-relaxed whitespace-pre-wrap break-words">
         <MathText text={q.text} latex={q.has_latex} />
       </div>
 
@@ -200,8 +200,11 @@ function QuestionCard({ q, label }: { q: ReviewQuestion; label: string }) {
               : "border-line";
           return (
             <li key={i} className={`flex items-start gap-2 rounded-control border px-3 py-2 ${style}`}>
-              <span className="mt-0.5 w-4 shrink-0 text-center font-bold" aria-hidden>
-                {isCorrect ? <span className="text-green-700">✓</span> : isMine ? <span className="text-red-600">✗</span> : ""}
+              <span
+                className={`grid size-6 shrink-0 place-items-center rounded-full text-xs font-bold ${isCorrect ? "bg-green-700 text-white" : isMine ? "bg-red-600 text-white" : "bg-canvas text-muted ring-1 ring-line"}`}
+                aria-hidden
+              >
+                {isCorrect ? "✓" : isMine ? "✗" : "ABCD"[i]}
               </span>
               <span className="min-w-0 flex-1 break-words whitespace-pre-wrap">
                 <MathText text={option} latex={q.has_latex} />
@@ -217,9 +220,9 @@ function QuestionCard({ q, label }: { q: ReviewQuestion; label: string }) {
       </ul>
 
       {q.solution && (
-        <div className="mt-3 rounded-control bg-canvas p-3 text-sm">
+        <div className="mt-4 rounded-control bg-brand-50 p-4">
           <p className="font-semibold">Solution</p>
-          <div className="mt-1 whitespace-pre-wrap break-words text-muted">
+          <div className="mt-1 whitespace-pre-wrap break-words text-ink/85">
             <MathText text={q.solution} latex={q.has_latex} />
           </div>
         </div>

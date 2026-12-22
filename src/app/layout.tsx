@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import { Analytics } from "@vercel/analytics/next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { SiteFooter } from "@/components/layout/SiteFooter";
+import { TabBar } from "@/components/layout/TabBar";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { Notice } from "@/components/ui/Notice";
 import { SITE_URL } from "@/lib/seo";
@@ -24,7 +25,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#059669",
+  themeColor: "#04332a",
   width: "device-width",
   initialScale: 1,
 };
@@ -39,6 +40,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </Suspense>
         <main className="flex-1">{children}</main>
         <SiteFooter />
+        <Suspense>
+          <TabBar />
+        </Suspense>
         <Analytics />
       </body>
     </html>

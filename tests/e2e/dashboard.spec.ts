@@ -32,7 +32,7 @@ test.describe("dashboard daily habit", () => {
     if (userId) await admin().auth.admin.deleteUser(userId);
   });
 
-  test("new student: start a streak, set the NET date, start today's practice", async ({ page }, info) => {
+  test("new student: start a streak, set the NET date, start today's practice", async ({ page, isMobile }, info) => {
     await page.goto("/login?next=%2Fdashboard");
     await page.getByLabel("Email").fill(email);
     await page.getByLabel("Password").fill(password);
@@ -60,6 +60,7 @@ test.describe("dashboard daily habit", () => {
     await page.reload();
     await expect(page.getByText("10/10 today")).toBeVisible();
     await expect(page.getByText("Done for today.")).toBeVisible();
+    if (!isMobile) await expect(page.locator(".ring-fill")).toHaveCSS("stroke-dashoffset", "0px"); // the ring ends up full (phones show a bar instead)
     await expect(page.getByText(/^1$/).first()).toBeVisible();
     await expect(page.getByText("Today counts. Come back tomorrow to keep it going.")).toBeVisible();
 

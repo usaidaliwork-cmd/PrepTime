@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
-import { ButtonLink } from "@/components/ui/Button";
+import { PageHeader } from "@/components/layout/PageHeader";
 import { Card } from "@/components/ui/Card";
+import { Icon, type IconName } from "@/components/ui/Icon";
 import { requireUser } from "@/features/auth/session";
 import { percent, topicStatus } from "@/features/results/analysis";
 import { AccuracyBar } from "@/features/results/components/bits";
@@ -21,31 +22,44 @@ export const metadata: Metadata = { title: "Dashboard" };
 
 export default function DashboardPage() {
   return (
-    <div className="mx-auto max-w-5xl px-4 py-8">
-      <Suspense fallback={<div className="h-8 w-64 animate-pulse rounded bg-line" />}>
-        <Greeting />
-      </Suspense>
-      <Suspense fallback={<div className="mt-6 h-56 animate-pulse rounded-card bg-line" />}>
-        <DailyHabit />
-      </Suspense>
-      <Suspense fallback={<div className="mt-6 h-80 animate-pulse rounded-card bg-line" />}>
-        <Overview />
-      </Suspense>
-    </div>
+    <>
+      <PageHeader title={<Suspense fallback="Welcome"><Greeting /></Suspense>} overlap />
+      <div className="relative mx-auto -mt-14 max-w-6xl px-4 pb-12">
+        <Suspense fallback={<div className="h-[40rem] animate-pulse rounded-card border border-line bg-surface shadow-card" />}>
+          <Overview />
+        </Suspense>
+      </div>
+    </>
   );
 }
 
 async function Greeting() {
   const user = await requireUser("/dashboard");
-  const first = user.fullName.split(" ")[0] || "there";
-  return <h1 className="text-2xl font-bold">Welcome, {first}</h1>;
+  return `Welcome, ${user.fullName.split(" ")[0] || "there"}`;
 }
 
-/** Today’s practice, the streak and the NET countdown. */
-async function DailyHabit() {
+const shortcuts: { href: string; label: string; icon: IconName }[] = [
+  { href: "/tests", label: "Choose a test", icon: "clock" },
+  { href: "/tests#practice", label: "Topic practice", icon: "target" },
+  { href: "/books", label: "Books (PDF)", icon: "book" },
+  { href: "/aggregate-calculator", label: "Aggregate calculator", icon: "calculator" },
+];
+
+/**
+ * Two columns that fill up on their own: today's practice and scores on the
+ * left; streak, countdown and weak topics on the right. On phones they become
+ * one column, in the order given by the order-* classes.
+ */
+async function Overview() {
   const user = await requireUser("/dashboard");
   const today = dayKey(new Date());
-  const [answered, progress, catalogue] = await Promise.all([getAnsweredByDay(today), getTopicProgress(), listCatalogueTopics()]);
+  const [answered, progress, catalogue, finished, recent] = await Promise.all([
+    getAnsweredByDay(today),
+    getTopicProgress(),
+    listCatalogueTopics(),
+    listFinishedAttempts(30),
+    listHistory(1, 5),
+  ]);
   const streak = computeStreak(answered, today);
   const pick = pickTodayTopic(
     catalogue,
@@ -56,20 +70,6 @@ async function DailyHabit() {
       weak: topicStatus(t.stat.attempted, t.stat.correct) === "weak",
     })),
   );
-  return (
-    <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-      <div className="md:col-span-2 lg:col-span-1">
-        <TodayCard pick={pick} streak={streak} />
-      </div>
-      <StreakCard streak={streak} />
-      <CountdownCard countdown={countdownFor(user.netDate, today)} today={today} />
-    </div>
-  );
-}
-
-async function Overview() {
-  await requireUser("/dashboard");
-  const [finished, recent, progress] = await Promise.all([listFinishedAttempts(30), listHistory(1, 5), getTopicProgress()]);
 
   const weak = progress.topics
     .map((t) => ({ ...t, accuracy: percent(t.stat.correct, t.stat.attempted), status: topicStatus(t.stat.attempted, t.stat.correct) }))
@@ -82,10 +82,29 @@ async function Overview() {
     .map((a) => ({ id: a.id, label: a.name, date: formatShortDate(a.started_at), value: Math.round(a.percentage!) }));
 
   return (
-    <div className="mt-6 grid gap-4 lg:grid-cols-[1.6fr_1fr]">
-      <Card className="lg:row-span-2">
+    <div className="flex flex-col gap-4 lg:grid lg:grid-cols-[minmax(0,1.75fr)_minmax(0,1fr)] lg:items-start">
+      <div className="contents lg:flex lg:flex-col lg:gap-4">
+        <div className="order-1">
+          <TodayCard pick={pick} streak={streak} />
+        </div>
+        <nav aria-label="Shortcuts" className="order-3">
+          <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+            {shortcuts.map((s) => (
+              <li key={s.label}>
+                <Link
+                  href={s.href}
+                  className="flex h-full flex-col gap-3 rounded-card border border-line bg-surface p-4 text-sm font-semibold shadow-card transition hover:border-brand-600 hover:text-brand-800"
+                >
+                  <Icon name={s.icon} className="size-6 text-brand-700" />
+                  {s.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+        <Card className="order-5 sm:p-6">
         <div className="flex items-baseline justify-between gap-2">
-          <h2 className="font-semibold">Your scores</h2>
+          <h2 className="text-lg font-semibold">Your scores</h2>
           <Link href="/history" className="text-sm font-semibold text-brand-700 hover:underline">
             History
           </Link>
@@ -97,50 +116,19 @@ async function Overview() {
             <ProgressChart points={points} />
           </div>
         )}
-
-        <h3 className="mt-6 text-sm font-semibold">Recent tests</h3>
-        {recent.rows.length === 0 ? (
-          <p className="mt-1 text-sm text-muted">No tests yet.</p>
-        ) : (
-          <ul className="mt-2 divide-y divide-line text-sm">
-            {recent.rows.map((r) => (
-              <li key={r.id} className="flex items-center justify-between gap-3 py-2">
-                <span className="min-w-0">
-                  <span className="block truncate font-medium">{r.name}</span>
-                  <span className="text-xs text-muted">{formatShortDate(r.started_at)}</span>
-                </span>
-                {r.status === "in_progress" ? (
-                  <Link href={`/tests/attempt/${r.id}`} className="font-semibold text-warning hover:underline">
-                    Resume
-                  </Link>
-                ) : (
-                  <Link href={`/results/${r.id}`} className="font-semibold whitespace-nowrap text-brand-700 hover:underline">
-                    {r.percentage}%
-                  </Link>
-                )}
-              </li>
-            ))}
-          </ul>
-        )}
       </Card>
+      </div>
 
-      <Card>
-        <h2 className="font-semibold">Start a test</h2>
-        <p className="mt-1 text-sm text-muted">Full mocks, subject tests and topic practice, timed like the real test.</p>
-        <div className="mt-4 flex flex-wrap items-center gap-3">
-          <ButtonLink href="/tests">Choose a test</ButtonLink>
-          <Link href="/aggregate-calculator" className="text-sm font-semibold text-brand-700 hover:underline">
-            Aggregate calculator
-          </Link>
-          <Link href="/books" className="text-sm font-semibold text-brand-700 hover:underline">
-            Books (PDF)
-          </Link>
+      <div className="contents lg:flex lg:flex-col lg:gap-4">
+        <div className="order-2">
+          <StreakCard streak={streak} />
         </div>
-      </Card>
-
-      <Card>
+        <div className="order-4">
+          <CountdownCard countdown={countdownFor(user.netDate, today)} today={today} />
+        </div>
+        <Card className="order-6">
         <div className="flex items-baseline justify-between gap-2">
-          <h2 className="font-semibold">Weak topics</h2>
+          <h2 className="text-lg font-semibold">Weak topics</h2>
           <Link href="/progress" className="text-sm font-semibold text-brand-700 hover:underline">
             All topics
           </Link>
@@ -169,7 +157,34 @@ async function Overview() {
             ))}
           </ul>
         )}
-      </Card>
+        </Card>
+        <Card className="order-7">
+        <h2 className="text-lg font-semibold">Recent tests</h2>
+        {recent.rows.length === 0 ? (
+          <p className="mt-1 text-sm text-muted">No tests yet.</p>
+        ) : (
+          <ul className="mt-2 divide-y divide-line text-sm">
+            {recent.rows.map((r) => (
+              <li key={r.id} className="flex items-center justify-between gap-3 py-2">
+                <span className="min-w-0">
+                  <span className="block truncate font-medium">{r.name}</span>
+                  <span className="text-xs text-muted">{formatShortDate(r.started_at)}</span>
+                </span>
+                {r.status === "in_progress" ? (
+                  <Link href={`/tests/attempt/${r.id}`} className="font-semibold text-warning hover:underline">
+                    Resume
+                  </Link>
+                ) : (
+                  <Link href={`/results/${r.id}`} className="font-semibold whitespace-nowrap text-brand-700 hover:underline">
+                    {r.percentage}%
+                  </Link>
+                )}
+              </li>
+            ))}
+          </ul>
+        )}
+        </Card>
+      </div>
     </div>
   );
 }

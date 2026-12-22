@@ -45,7 +45,7 @@ export function QuickQuiz({ questions }: { questions: QuizQuestion[] }) {
   };
 
   return (
-    <section aria-label="Quick quiz" className="relative rounded-card border border-line bg-surface/95 p-5 shadow-xl shadow-brand-900/10 backdrop-blur sm:p-6">
+    <section aria-label="Quick quiz" className="relative rounded-card bg-surface p-5 text-ink shadow-2xl shadow-black/30 sm:p-6">
       <div className="flex items-center justify-between gap-3">
         <p className="text-sm font-bold text-ink">
           Quick quiz: try one now <span className="hidden font-normal text-muted sm:inline">· no sign-up</span>
@@ -88,7 +88,7 @@ export function QuickQuiz({ questions }: { questions: QuizQuestion[] }) {
             {q.options.map((o, i) => {
               const state = key === null ? (picked === i ? "picked" : "idle") : i === key.correct ? "right" : picked === i ? "wrong" : "idle";
               const look = {
-                idle: "border-line bg-surface hover:border-brand-500 hover:bg-brand-50",
+                idle: "border-line bg-surface enabled:hover:border-brand-500 enabled:hover:bg-brand-50",
                 picked: "border-brand-500 bg-brand-50",
                 right: "border-green-600 bg-green-50 text-green-900",
                 wrong: "border-red-500 bg-red-50 text-red-900",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
+import { PageHeader } from "@/components/layout/PageHeader";
 import { Card } from "@/components/ui/Card";
 import { ChangePasswordForm, DeleteAccountForm, ProfileForm } from "@/features/auth/components/forms";
 import { FormSkeleton } from "@/features/auth/components/FormSkeleton";
@@ -9,12 +10,14 @@ export const metadata: Metadata = { title: "Settings" };
 
 export default function SettingsPage() {
   return (
-    <div className="mx-auto max-w-2xl px-4 py-8">
-      <h1 className="text-2xl font-bold">Settings</h1>
+    <>
+      <PageHeader title="Settings" width="max-w-3xl" />
+    <div className="mx-auto max-w-3xl px-4 pb-12">
       <Suspense fallback={<Card className="mt-6"><FormSkeleton rows={1} /></Card>}>
         <SettingsContent />
       </Suspense>
     </div>
+    </>
   );
 }
 

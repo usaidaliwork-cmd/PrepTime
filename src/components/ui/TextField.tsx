@@ -21,7 +21,7 @@ export function TextField({ label, name, error, hint, id, className = "", ...pro
         aria-invalid={error ? true : undefined}
         aria-describedby={describedBy}
         className={`h-11 w-full rounded-control border bg-surface px-3 text-base text-ink outline-none transition-colors placeholder:text-subtle focus:border-brand-600 focus:ring-2 focus:ring-brand-100 ${
-          error ? "border-danger" : "border-line"
+          error ? "border-danger" : "border-field"
         }`}
         {...props}
       />

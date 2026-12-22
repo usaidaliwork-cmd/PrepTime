@@ -53,6 +53,7 @@ export function ProgressChart({ points }: { points: ChartPoint[] }) {
           {a && active !== null && (
             <line x1={x(active)} x2={x(active)} y1={m.top} y2={m.top + plotH} stroke="var(--color-subtle)" strokeWidth="1" strokeDasharray="3 3" />
           )}
+          {points.length > 1 && <path d={`${path} L${x(points.length - 1).toFixed(1)},${y(0)} L${x(0).toFixed(1)},${y(0)} Z`} fill="var(--color-brand-100)" opacity="0.55" />}
           <path d={path} fill="none" stroke="var(--color-brand-600)" strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" />
           {points.map((p, i) => (
             <circle

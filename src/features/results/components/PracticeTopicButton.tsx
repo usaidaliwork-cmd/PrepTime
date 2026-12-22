@@ -11,6 +11,7 @@ export function PracticeTopicButton({
   label = "Practice this topic",
   count,
   className,
+  srSuffix,
 }: {
   topicId: string;
   subtopic?: string;
@@ -19,6 +20,8 @@ export function PracticeTopicButton({
   count?: number;
   /** replaces the default outline button style */
   className?: string;
+  /** extra words after the label for screen readers only */
+  srSuffix?: string;
 }) {
   const [state, action] = useActionState<FocusState, FormData>(startFocusPracticeAction, {});
   return (
@@ -26,7 +29,7 @@ export function PracticeTopicButton({
       <input type="hidden" name="topicId" value={topicId} />
       <input type="hidden" name="subtopic" value={subtopic} />
       {count !== undefined && <input type="hidden" name="count" value={count} />}
-      <Submit label={label} className={className} />
+      <Submit label={label} className={className} srSuffix={srSuffix} />
       {state.message && (
         <span role="alert" className="mt-1 text-xs text-danger">
           {state.message}
@@ -36,7 +39,7 @@ export function PracticeTopicButton({
   );
 }
 
-function Submit({ label, className }: { label: string; className?: string }) {
+function Submit({ label, className, srSuffix }: { label: string; className?: string; srSuffix?: string }) {
   const { pending } = useFormStatus();
   return (
     <button
@@ -48,6 +51,7 @@ function Submit({ label, className }: { label: string; className?: string }) {
       }
     >
       {pending ? "Preparing…" : label}
+      {srSuffix && !pending && <span className="sr-only">{srSuffix}</span>}
     </button>
   );
 }

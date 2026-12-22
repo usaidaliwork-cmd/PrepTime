@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { Suspense } from "react";
+import { GraphPaper } from "@/components/layout/PageHeader";
 import { ButtonLink } from "@/components/ui/Button";
+import { ScoreRing } from "@/components/ui/ScoreRing";
 import { Card } from "@/components/ui/Card";
 import { requireUser } from "@/features/auth/session";
 import {
@@ -24,7 +26,7 @@ export const metadata: Metadata = { title: "Result" };
 
 export default function ResultPage({ params }: PageProps<"/results/[id]">) {
   return (
-    <div className="mx-auto max-w-4xl px-4 py-8">
+    <div className="mx-auto max-w-5xl px-4 py-8 sm:py-10">
       <Suspense fallback={<div className="h-96 animate-pulse rounded-card bg-line" />}>
         <Result params={params} />
       </Suspense>
@@ -52,36 +54,46 @@ async function Result({ params }: { params: PageProps<"/results/[id]">["params"]
         {attempt.code} · {formatDateTime(attempt.started_at)} ·{" "}
         {attempt.status === "expired" ? "finished when time ran out" : "submitted"}
       </p>
-      <h1 className="mt-1 text-2xl font-bold">{attempt.name}</h1>
+      <h1 className="mt-1 text-3xl font-bold sm:text-4xl">{attempt.name}</h1>
 
       {/* Score */}
-      <div className="mt-4 grid gap-3 sm:grid-cols-[1.3fr_1fr]">
-        <Card tone="brand">
-          <p className="text-sm opacity-90">Your score</p>
-          <p className="mt-1 text-4xl font-bold" data-testid="score">
-            {r.score} <span className="text-2xl font-semibold opacity-80">/ {r.max_score}</span>
-          </p>
-          <p className="mt-1 text-lg">{r.percentage}%</p>
-          <PercentileLine percentile={percentile} />
-        </Card>
-        <div className="grid grid-cols-3 gap-3 text-center sm:grid-cols-1 sm:text-left">
-          <Count value={r.correct} label="Correct" className="text-success" />
-          <Count value={r.wrong} label="Wrong" className="text-danger" />
-          <Count value={r.unanswered} label="Unanswered" className="text-muted" />
+      <section aria-label="Score" className="relative isolate mt-5 overflow-hidden rounded-card bg-brand-950 p-5 text-white shadow-lg sm:p-8">
+        <GraphPaper />
+        <div className="flex flex-wrap items-center gap-6 sm:gap-10">
+          <ScoreRing value={r.percentage} size={148} stroke={13} track="rgb(255 255 255 / 0.14)" color="var(--color-accent-400)">
+            <p className="text-4xl font-bold tracking-tight">{r.percentage}%</p>
+          </ScoreRing>
+          <div className="min-w-60 flex-1">
+            <p className="text-brand-100">Your score</p>
+            <p className="text-4xl font-bold tracking-tight" data-testid="score">
+              {r.score} <span className="text-2xl font-semibold text-brand-200">/ {r.max_score}</span>
+            </p>
+            <div aria-hidden className="mt-4 flex h-2.5 gap-0.5 overflow-hidden rounded-full bg-white/15">
+              <span className="bg-brand-400" style={{ width: `${(r.correct / r.total) * 100}%` }} />
+              <span className="bg-red-400" style={{ width: `${(r.wrong / r.total) * 100}%` }} />
+            </div>
+            <dl className="mt-3 flex flex-wrap gap-x-7 gap-y-2">
+              <Count value={r.correct} label="Correct" dot="bg-brand-400" />
+              <Count value={r.wrong} label="Wrong" dot="bg-red-400" />
+              <Count value={r.unanswered} label="Unanswered" dot="bg-white/40" />
+            </dl>
+            <PercentileLine percentile={percentile} />
+          </div>
         </div>
-      </div>
-
-      <div className="mt-4 flex flex-wrap gap-3">
-        <ButtonLink href={`/results/${id}/review`}>Review answers and solutions</ButtonLink>
-        <ButtonLink href="/tests" variant="secondary">
-          Take another test
-        </ButtonLink>
-      </div>
+        <div className="mt-7 flex flex-wrap gap-3">
+          <ButtonLink href={`/results/${id}/review`} size="lg" variant="accent">
+            Review answers and solutions
+          </ButtonLink>
+          <ButtonLink href="/tests" size="lg" variant="outlineInverse">
+            Take another test
+          </ButtonLink>
+        </div>
+      </section>
 
       {/* Sections */}
       {r.sections.length > 1 && (
         <Card className="mt-6 overflow-x-auto">
-          <h2 className="font-semibold">By section</h2>
+          <h2 className="text-lg font-semibold">By section</h2>
           <table className="mt-3 w-full min-w-[32rem] text-sm">
             <thead>
               <tr className="border-b border-line text-left text-muted">
@@ -112,7 +124,7 @@ async function Result({ params }: { params: PageProps<"/results/[id]">["params"]
       {/* Strengths and weaknesses */}
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
         <Card>
-          <h2 className="font-semibold">Work on these</h2>
+          <h2 className="text-lg font-semibold">Work on these</h2>
           {judged === 0 ? (
             <p className="mt-2 text-sm text-muted">
               Each topic had fewer than 3 questions in this test, which is too few to judge. Your{" "}
@@ -132,7 +144,7 @@ async function Result({ params }: { params: PageProps<"/results/[id]">["params"]
           )}
         </Card>
         <Card>
-          <h2 className="font-semibold">Your strengths</h2>
+          <h2 className="text-lg font-semibold">Your strengths</h2>
           {strongest.length === 0 ? (
             <p className="mt-2 text-sm text-muted">Strengths show up here once you score 60% or more in a topic with 3+ questions.</p>
           ) : (
@@ -147,7 +159,7 @@ async function Result({ params }: { params: PageProps<"/results/[id]">["params"]
 
       {/* Topics and subtopics */}
       <Card className="mt-6">
-        <h2 className="font-semibold">By topic</h2>
+        <h2 className="text-lg font-semibold">By topic</h2>
         <p className="text-sm text-muted">Tap a topic to see its subtopics.</p>
         {r.sections.map((s) => {
           const topics = r.topics.filter((t) => t.section_index === s.index);
@@ -177,12 +189,13 @@ async function Result({ params }: { params: PageProps<"/results/[id]">["params"]
   );
 }
 
-function Count({ value, label, className }: { value: number; label: string; className: string }) {
+function Count({ value, label, dot }: { value: number; label: string; dot: string }) {
   return (
-    <Card className="py-3">
-      <p className={`text-2xl font-bold ${className}`}>{value}</p>
-      <p className="text-sm text-muted">{label}</p>
-    </Card>
+    <div className="flex items-center gap-2">
+      <span aria-hidden className={`size-2.5 rounded-full ${dot}`} />
+      <dt className="order-last text-brand-100">{label}</dt>
+      <dd className="font-bold tabular-nums">{value}</dd>
+    </div>
   );
 }
 
@@ -282,7 +295,7 @@ function TimeAnalysis({ r, id, label }: { r: ResultSummary; id: string; label: L
   const link = (position: number) => `/results/${id}/review?section=${label(position).section}#q-${position}`;
   return (
     <Card className="mt-6">
-      <h2 className="font-semibold">Time</h2>
+      <h2 className="text-lg font-semibold">Time</h2>
       <p className="mt-2 text-sm">
         You spent <strong>{formatSeconds(r.time_spent_seconds)}</strong>, an average of{" "}
         <strong>{formatSeconds(avg)}</strong> per question. That is {pace} the real test&apos;s pace of{" "}
@@ -300,7 +313,7 @@ function TimeAnalysis({ r, id, label }: { r: ResultSummary; id: string; label: L
                   <Link href={link(s.position)} className="text-brand-700 hover:underline">
                     {label(s.position).text} <span className="text-muted">· {label(s.position).topic}</span>
                   </Link>
-                  <span className="tabular-nums">{formatSeconds(s.seconds)}</span>
+                  <span className="whitespace-nowrap tabular-nums">{formatSeconds(s.seconds)}</span>
                 </li>
               ))}
             </ul>

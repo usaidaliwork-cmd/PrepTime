@@ -1,4 +1,5 @@
 import { pageMetadata } from "@/lib/seo";
+import { PageHeader } from "@/components/layout/PageHeader";
 import { ButtonLink } from "@/components/ui/Button";
 import { AggregateCalculator } from "@/features/aggregate/AggregateCalculator";
 
@@ -12,18 +13,14 @@ export const metadata = pageMetadata({
 
 export default function AggregateCalculatorPage() {
   return (
-    <div className="mx-auto max-w-5xl px-4 py-8 sm:py-12">
-      <p className="mb-2 text-sm font-semibold tracking-wide text-brand-700 uppercase">Free tool</p>
-      <h1 className="text-3xl font-bold">NUST aggregate calculator</h1>
-      <p className="mt-2 max-w-2xl text-muted">
-        Your aggregate is <strong className="text-ink">NET 75%</strong> + <strong className="text-ink">FSc 15%</strong> +{" "}
-        <strong className="text-ink">Matric 10%</strong>. Enter your marks to see your aggregate, or the NET score you need for your
+    <>
+      <PageHeader title="NUST aggregate calculator" overlap>
+        Your aggregate is <strong className="text-white">NET 75%</strong> + <strong className="text-white">FSc 15%</strong> +{" "}
+        <strong className="text-white">Matric 10%</strong>. Enter your marks to see your aggregate, or the NET score you need for your
         target.
-      </p>
-
-      <div className="mt-6">
-        <AggregateCalculator />
-      </div>
+      </PageHeader>
+    <div className="relative mx-auto -mt-12 max-w-6xl px-4 pb-12">
+      <AggregateCalculator />
 
       <div className="mt-8 flex flex-col items-start gap-4 rounded-card border border-brand-200 bg-brand-50 p-5 sm:flex-row sm:items-center sm:justify-between">
         <div>
@@ -40,5 +37,6 @@ export default function AggregateCalculatorPage() {
         official website. Closing merit differs by programme, campus and year. Your marks stay on your device; nothing is sent or saved.
       </p>
     </div>
+    </>
   );
 }

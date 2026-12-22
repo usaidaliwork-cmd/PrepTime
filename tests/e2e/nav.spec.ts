@@ -74,7 +74,16 @@ test.describe("logged in", () => {
     await expect(page).toHaveURL(/\/dashboard$/);
 
     const header = page.getByRole("banner");
+    const tabs = page.getByRole("navigation", { name: "Main pages" });
     if (isMobile) {
+      // the tab bar at the bottom shows where you are and moves between the main pages
+      await expect(tabs.getByRole("link", { name: "Home" })).toHaveAttribute("aria-current", "page");
+      await tabs.getByRole("link", { name: "Tests" }).click();
+      await expect(page).toHaveURL(/\/tests$/);
+      await expect(tabs.getByRole("link", { name: "Tests" })).toHaveAttribute("aria-current", "page");
+      await tabs.getByRole("link", { name: "Home" }).click();
+      await expect(page).toHaveURL(/\/dashboard$/);
+
       await header.getByRole("button", { name: "Open menu" }).click();
       const menu = page.getByRole("navigation", { name: "Menu" });
       for (const name of ["Dashboard", "Tests", "Progress", "History", "Books", "Aggregate calculator", "Settings"]) {
@@ -94,6 +103,7 @@ test.describe("logged in", () => {
 
       await header.getByRole("button", { name: "Open menu" }).click();
     } else {
+      await expect(tabs).toBeHidden();
       await expect(header.getByRole("button", { name: "Open menu" })).toBeHidden();
       await header.getByRole("link", { name: "Settings" }).click();
       await expect(page).toHaveURL(/\/settings$/);

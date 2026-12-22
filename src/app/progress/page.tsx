@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
+import { PageHeader } from "@/components/layout/PageHeader";
 import { ButtonLink } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { requireUser } from "@/features/auth/session";
@@ -12,15 +13,16 @@ export const metadata: Metadata = { title: "Topic progress" };
 
 export default function ProgressPage() {
   return (
-    <div className="mx-auto max-w-4xl px-4 py-8">
-      <h1 className="text-2xl font-bold">Topic progress</h1>
-      <p className="mt-1 text-muted">
+    <>
+      <PageHeader title="Topic progress" width="max-w-5xl">
         Built from all your tests and practice. Strong is 80% or more, Okay 60–79%, Weak below 60%.
-      </p>
+      </PageHeader>
+    <div className="mx-auto max-w-5xl px-4 pb-12">
       <Suspense fallback={<div className="mt-6 h-96 animate-pulse rounded-card bg-line" />}>
         <Progress />
       </Suspense>
     </div>
+    </>
   );
 }
 

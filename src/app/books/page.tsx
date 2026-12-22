@@ -1,3 +1,4 @@
+import { PageHeader } from "@/components/layout/PageHeader";
 import { ButtonLink } from "@/components/ui/Button";
 import { BookDownloads } from "@/features/books/BookDownloads";
 import { pageMetadata } from "@/lib/seo";
@@ -12,13 +13,11 @@ export const metadata = pageMetadata({
 
 export default function BooksPage() {
   return (
-    <div className="mx-auto max-w-5xl px-4 py-8 sm:py-12">
-      <p className="mb-2 text-sm font-semibold tracking-wide text-brand-700 uppercase">Free download</p>
-      <h1 className="text-3xl font-bold">Books for NET Engineering</h1>
-      <p className="mt-2 max-w-2xl text-muted">
+    <>
+      <PageHeader title="Books for NET Engineering" overlap>
         Two free PDFs that work as a pair: one has the questions, the other shows how to solve them. No sign-up needed.
-      </p>
-
+      </PageHeader>
+    <div className="relative mx-auto -mt-12 max-w-6xl px-4 pb-12">
       <BookDownloads />
 
       <p className="mt-6 text-sm text-muted">
@@ -35,5 +34,6 @@ export default function BooksPage() {
         </ButtonLink>
       </div>
     </div>
+    </>
   );
 }

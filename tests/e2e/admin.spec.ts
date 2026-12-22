@@ -73,7 +73,7 @@ test.describe("admin panel", () => {
     await page.screenshot({ path: "test-results/admin-overview.png", fullPage: true });
 
     // search the bank
-    await shown(page.getByRole("link", { name: "Questions" })).click();
+    await shown(page.getByRole("link", { name: "Questions", exact: true })).click();
     await shown(page.getByLabel("Search")).fill("PHY-");
     await shown(page.getByRole("button", { name: "Filter" })).click();
     await expect(shown(page.getByTestId("question-row")).first()).toBeVisible();

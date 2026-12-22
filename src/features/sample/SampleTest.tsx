@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { MathText } from "@/components/math/MathText";
 import { Button, ButtonLink, buttonClasses } from "@/components/ui/Button";
+import { ScoreRing } from "@/components/ui/ScoreRing";
 import { SITE_URL } from "@/lib/seo";
 import { ExamScreen } from "@/features/tests/components/ExamScreen";
 import { finishSampleAction } from "./actions";
@@ -70,21 +71,30 @@ function SampleResult({
   return (
     <>
       <section className="rounded-card border border-line bg-surface p-5 shadow-card sm:p-6">
-        <h2 className="text-sm font-semibold text-muted">Your score</h2>
-        <p className="mt-1 text-4xl font-bold text-brand-700" data-testid="sample-score">
-          {score.correct}/{score.total}
-        </p>
-        <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-sm">
-          {score.subjects.map((s) => (
-            <li key={s.subject}>
-              {s.subject}{" "}
-              <span className="font-semibold">
-                {s.correct}/{s.total}
-              </span>
-            </li>
-          ))}
-        </ul>
-        <div className="mt-4 flex flex-wrap gap-3">
+        <div className="flex flex-wrap items-center gap-6">
+          <ScoreRing value={(score.correct / score.total) * 100} size={128} stroke={12}>
+            <p className="text-3xl font-bold tracking-tight" data-testid="sample-score">
+              {score.correct}/{score.total}
+            </p>
+          </ScoreRing>
+          <div className="min-w-48 flex-1">
+            <h2 className="text-xl font-bold">Your score</h2>
+            <ul className="mt-3 space-y-2 text-sm">
+              {score.subjects.map((s) => (
+                <li key={s.subject} className="grid grid-cols-[6.5rem_1fr_2rem] items-center gap-2">
+                  {s.subject}
+                  <span aria-hidden className="h-2 overflow-hidden rounded-full bg-line">
+                    <span className="block h-full rounded-full bg-brand-600" style={{ width: `${(s.correct / s.total) * 100}%` }} />
+                  </span>
+                  <span className="text-right font-semibold tabular-nums">
+                    {s.correct}/{s.total}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+        <div className="mt-6 flex flex-wrap gap-3">
           <a
             href={`https://wa.me/?text=${encodeURIComponent(`I got ${score.correct}/${score.total} on these NET practice questions. Can you beat me? ${SITE_URL}/try`)}`}
             target="_blank"
