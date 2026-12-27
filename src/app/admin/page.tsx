@@ -3,7 +3,8 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { Card } from "@/components/ui/Card";
 import { AttemptsChart } from "@/features/admin/components/AttemptsChart";
-import { getAdminStats, listAudit, type StatQuestion } from "@/features/admin/queries";
+import { getAdminStats, getBookTotals, listAudit, type StatQuestion } from "@/features/admin/queries";
+import { books } from "@/lib/books";
 import { requireAdmin } from "@/features/auth/session";
 import { formatDateTime } from "@/features/results/format";
 
@@ -21,7 +22,7 @@ const LETTERS = ["A", "B", "C", "D"];
 
 async function Overview() {
   await requireAdmin();
-  const [s, audit] = await Promise.all([getAdminStats(), listAudit(20)]);
+  const [s, audit, downloads] = await Promise.all([getAdminStats(), listAudit(20), getBookTotals()]);
   return (
     <>
       <h1 className="text-2xl font-bold">Admin overview</h1>
@@ -31,6 +32,34 @@ async function Overview() {
         <Stat label="Active questions" value={s.active_questions} note={`${s.inactive_questions} deactivated`} />
         <Stat label="Possible wrong keys" value={s.suspicious.length} note={`questions with ${s.min_answers}+ answers`} />
       </div>
+
+      <Card className="mt-4">
+        <h2 className="font-semibold">Book downloads</h2>
+        <p className="text-sm text-muted">Clicks on Download or Open since 27 December 2026. The same person clicking twice counts twice.</p>
+        <table className="mt-3 w-full text-sm" data-testid="book-downloads">
+          <thead>
+            <tr className="border-b border-line text-left text-muted">
+              <th className="py-2 font-medium">Book</th>
+              <th className="py-2 text-right font-medium">Today</th>
+              <th className="py-2 text-right font-medium">Last 7 days</th>
+              <th className="py-2 text-right font-medium">Total</th>
+            </tr>
+          </thead>
+          <tbody>
+            {books.map((b) => {
+              const n = downloads.find((d) => d.book === b.id);
+              return (
+                <tr key={b.id} className="border-b border-line last:border-0">
+                  <td className="py-2">{b.kind}</td>
+                  <td className="py-2 text-right tabular-nums">{n?.today ?? 0}</td>
+                  <td className="py-2 text-right tabular-nums">{n?.last_7_days ?? 0}</td>
+                  <td className="py-2 text-right font-semibold tabular-nums">{n?.total ?? 0}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </Card>
 
       <Card className="mt-4">
         <h2 className="font-semibold">Tests started per day (last 30 days)</h2>

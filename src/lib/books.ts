@@ -3,8 +3,9 @@ import practiceCover from "@/assets/book-practice-mcqs.webp";
 import solutionsCover from "@/assets/book-worked-solutions.webp";
 
 /** The free books. The PDFs live in public/downloads; page counts and sizes are for those files. */
-export const books: { title: string; kind: string; file: string; cover: StaticImageData; text: string; points: string[]; pages: number; size: string }[] = [
+export const books: { id: "practice-mcqs" | "worked-solutions"; title: string; kind: string; file: string; cover: StaticImageData; text: string; points: string[]; pages: number; size: string }[] = [
   {
+    id: "practice-mcqs",
     title: "NET Engineering: 7,000+ Practice MCQs",
     kind: "Question book",
     file: "/downloads/NET-Engineering-7000-Practice-MCQs.pdf",
@@ -15,6 +16,7 @@ export const books: { title: string; kind: string; file: string; cover: StaticIm
     size: "5.1 MB",
   },
   {
+    id: "worked-solutions",
     title: "NET Engineering: 7,000+ Worked Solutions",
     kind: "Answer book",
     file: "/downloads/NET-Engineering-7000-Worked-Solutions.pdf",

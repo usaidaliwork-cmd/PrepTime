@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Suspense } from "react";
-import { Analytics } from "@vercel/analytics/next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { SiteAnalytics } from "@/components/layout/SiteAnalytics";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { TabBar } from "@/components/layout/TabBar";
 import { SiteHeader } from "@/components/layout/SiteHeader";
@@ -43,7 +43,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Suspense>
           <TabBar />
         </Suspense>
-        <Analytics />
+        <SiteAnalytics />
       </body>
     </html>
   );

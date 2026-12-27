@@ -344,6 +344,7 @@ Add sensible indexes (e.g. on questions by subject, topic and difficulty; attemp
   - Nothing is saved.
 - **Books** (`/books`, public, 20 Dec 2026): replaces the old study guide page; `/study-guide` and the old PDF link redirect here.
   - Two free PDFs in `public/downloads`: the question book (which includes the study guide) and the book of worked solutions. Details and covers are in `src/lib/books.ts`.
+  - **Download counts** (27 Dec 2026, migration `…14_book_downloads.sql`): clicks on Download or Open, one number per book per day (Pakistan time), shown on the admin overview. Nothing about the visitor is stored. Automated browsers (`navigator.webdriver`) are left out here and in Vercel Analytics.
   - Advertised on the home page under the top section; linked from the header, footer and dashboard.
 - **NUST aggregate calculator** (`/aggregate-calculator`, public, `src/features/aggregate`):
   - formula: NET 75% + HSSC 15% + SSC 10% (weights in `calc.ts`);

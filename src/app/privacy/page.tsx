@@ -8,7 +8,7 @@ export const metadata: Metadata = pageMetadata({ title: "Privacy", description: 
 
 export default function PrivacyPage() {
   return (
-    <TextPage title="Privacy" updated="17 December 2026">
+    <TextPage title="Privacy" updated="27 December 2026">
       <p>This page explains what {siteConfig.name} stores about you and why. In short: only what the site needs to work.</p>
       <h2>What we store</h2>
       <ul>
@@ -36,6 +36,7 @@ export default function PrivacyPage() {
         We count visits with Vercel Web Analytics, our hosting provider&apos;s privacy-friendly tool: which pages are viewed, the
         referring website, and the device and country. It uses no cookies and does not identify you or follow you across other sites.
       </p>
+      <p>We also count how many times each free book is downloaded per day. That is only a number: nothing about you is stored with it.</p>
       <h2>Cookies</h2>
       <p>We use only the cookies needed to keep you logged in. There are no tracking or advertising cookies.</p>
       <h2>Your choices</h2>

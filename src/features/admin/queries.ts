@@ -253,6 +253,16 @@ export async function getAdminStats(): Promise<AdminStats> {
   return data as AdminStats;
 }
 
+export type BookTotal = { book: string; total: number; last_7_days: number; today: number };
+
+/** Clicks on Download or Open per book, counted since 27 Dec 2026. */
+export async function getBookTotals(): Promise<BookTotal[]> {
+  const supabase = await createSupabaseServerClient();
+  const { data, error } = await supabase.rpc("book_download_totals");
+  if (error) throw new Error("Could not load book downloads");
+  return data as BookTotal[];
+}
+
 export type AuditEntry = { id: number; action: string; target: string; details: Record<string, unknown>; created_at: string; admin: string };
 
 export async function listAudit(limit = 30): Promise<AuditEntry[]> {

@@ -5,6 +5,12 @@ import { useState } from "react";
 import { ButtonLink, buttonClasses } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { books } from "@/lib/books";
+import { countBookDownloadAction } from "./actions";
+
+/** Counts the click; the download itself does not wait for it. Our automated tests are left out. */
+function count(id: string) {
+  if (!navigator.webdriver) void countBookDownloadAction(id).catch(() => {});
+}
 
 /** The two books, and once one is downloading, a next step so the visit does not end there. */
 export function BookDownloads() {
@@ -30,12 +36,15 @@ export function BookDownloads() {
                 ))}
               </ul>
               <div className="mt-auto pt-5">
-                <a href={b.file} download onClick={() => setStarted(b.kind)} aria-label={`Download ${b.title} (PDF)`} className={buttonClasses("primary", "lg")}>
+                <a href={b.file} download onClick={() => {
+                    setStarted(b.kind);
+                    count(b.id);
+                  }} aria-label={`Download ${b.title} (PDF)`} className={buttonClasses("primary", "lg")}>
                   Download PDF
                 </a>
                 <p className="mt-2 text-sm text-muted">
                   {b.pages} pages, {b.size} ·{" "}
-                  <a href={b.file} target="_blank" rel="noopener" aria-label={`Open ${b.title} in a new tab`} className="font-semibold text-brand-700 hover:underline">
+                  <a href={b.file} target="_blank" rel="noopener" onClick={() => count(b.id)} aria-label={`Open ${b.title} in a new tab`} className="font-semibold text-brand-700 hover:underline">
                     Open
                   </a>
                 </p>
